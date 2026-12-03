@@ -38283,6 +38283,85 @@
       "maj": "2026-12-03T23:07:40.040Z"
     },
     {
+      "id": "2026-09-23-pl-starlink-incendies-gang-daltons",
+      "date": "2026-09-23",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Station Starlink incendiée en Pologne : la piste d'un gang turc payé par le renseignement russe",
+      "resume": "Le 23 septembre 2026, une station Starlink a été incendiée à Wola Krobowska, en Pologne. Varsovie parle de sabotage et accuse la Russie. Selon Der Spiegel, le renseignement russe aurait engagé le gang turc des Daltons. L'institut polonais OSW relie cette piste à des incendies semblables en Lituanie et en Bulgarie.",
+      "details": "L'attaque. Selon l'OSW, la station aidait l'armée ukrainienne à communiquer sur le front. Le 12 octobre, deux ressortissants turcs ont été arrêtés en Allemagne à la demande de la Pologne. Le 3 novembre, un troisième y a été arrêté, soupçonné d'avoir commandé l'attaque. Un tribunal de Stuttgart devait se prononcer sur l'extradition des deux premiers. Tous sont présumés innocents.\n\nLes autres feux. Des attaques semblables ont visé Starlink en Lituanie et en Bulgarie en octobre. L'OSW cite deux Allemands soupçonnés, dont l'un est aussi turc.\n\nLa piste russe. Der Spiegel dit que les deux premiers suspects appartiennent sans doute aux Daltons ou ont agi pour leurs partisans. Le chef du gang a été arrêté en Russie en 2024. La Turquie réclame son extradition, sans succès. Selon des médias turcs cités par l'OSW, il vit à Moscou sous protection et dirige encore le groupe. Meduza dit qu'on ne sait pas s'il est encore en Russie.\n\nInconnus. Le lien entre le gang et le renseignement russe n'est pas prouvé publiquement. La réponse de Moscou ne figure pas dans les sources lues. L'issue de la procédure d'extradition n'est pas connue.",
+      "tweet": "🇵🇱🇷🇺👁️ SABOTAGE | Une station STARLINK qui aidait l'armée ukrainienne incendiée en Pologne : la piste mène à un gang turc.\n\nLe renseignement russe l'aurait engagé, selon Der Spiegel. Trois Turcs arrêtés en Allemagne (OSW).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Merrallan%2C_Wisconsin_Star_Link.jpg/1280px-Merrallan%2C_Wisconsin_Star_Link.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Merrallan%2C_Wisconsin_Star_Link.jpg",
+        "licence": "CC0",
+        "credit": "Wikideas1",
+        "alt": "Station Starlink à Merrillan, au Wisconsin (États-Unis)."
+      },
+      "apercu": {
+        "url": "https://meduza.io/imgly/share/1792178647/en/news/2026/10/16/russian-intelligence-may-have-hired-a-turkish-crime-gang-to-set-fire-to-a-starlink-ground-station-in-poland-spiegel-reports",
+        "page": "https://meduza.io/en/news/2026/10/16/russian-intelligence-may-have-hired-a-turkish-crime-gang-to-set-fire-to-a-starlink-ground-station-in-poland-spiegel-reports",
+        "media": "Meduza",
+        "droits": "Meduza",
+        "origineDroits": "données de l’article"
+      },
+      "veille": "pologne",
+      "territoire": "interieur",
+      "lieu": "Wola Krobowska",
+      "province": null,
+      "pays": "Pologne",
+      "lat": 51.9,
+      "lon": 20.85,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Russie",
+        "Gang des Daltons"
+      ],
+      "cibles": [
+        "Starlink",
+        "Communications ukrainiennes"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Des incendies semblables touchent trois pays en quelques semaines.",
+        "Le chef du gang, arrêté en Russie en 2024, n'a jamais été remis à la Turquie.",
+        "Der Spiegel y voit un changement : un gang organisé plutôt que de petits délinquants isolés."
+      ],
+      "hypotheses": [
+        "Le renseignement russe a payé le gang par des intermédiaires.",
+        "Les suspects ont agi pour de l'argent sans connaître le commanditaire.",
+        "Les incendies ont des auteurs et des motifs différents."
+      ],
+      "dossier": null,
+      "tags": [
+        "Starlink",
+        "Daltons",
+        "sabotage",
+        "Pologne",
+        "Turquie"
+      ],
+      "sources": [
+        {
+          "titre": "Turkey: new-generation gangs as instruments of Russian sabotage",
+          "media": "OSW",
+          "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-11-20/turkey-new-generation-gangs-instruments-russian-sabotage",
+          "date": "2026-11-20"
+        },
+        {
+          "titre": "Russian intelligence may have hired a Turkish crime gang to set fire to a Starlink ground station in Poland, Spiegel reports",
+          "media": "Meduza",
+          "url": "https://meduza.io/en/news/2026/10/16/russian-intelligence-may-have-hired-a-turkish-crime-gang-to-set-fire-to-a-starlink-ground-station-in-poland-spiegel-reports",
+          "date": "2026-10-16"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.137Z"
+    },
+    {
       "id": "2026-09-24-angoud-complot-arme-chimique-etat-islamique",
       "date": "2026-09-24",
       "date_precision": "jour",
@@ -49005,6 +49084,74 @@
       "maj": "2026-12-03T23:07:43.910Z"
     },
     {
+      "id": "2026-11-12-ps-frappe-hopital-nasser",
+      "date": "2026-11-12",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Gaza : six morts dans une frappe israélienne sur l'hôpital Nasser; Israël dit avoir visé un chef du Hamas",
+      "resume": "Le 12 novembre 2026, une frappe aérienne israélienne sur l'hôpital Nasser, à Khan Younès, a tué six personnes, dont un médecin, selon le ministère de la Santé de Gaza, contrôlé par le Hamas. L'armée israélienne dit avoir visé un haut responsable du Hamas et d'autres combattants, sans fournir de preuve. Dix-huit pays, dont la Turquie, ont condamné la frappe.",
+      "details": "Le ministère de la Santé dit que le service de chirurgie a été touché et qu'au moins douze personnes ont été blessées. Un journaliste de l'agence AP a vu une partie du deuxième étage détruite. L'armée israélienne dit que l'hôpital servait de centre de commandement au Hamas.\n\nLa déclaration commune, datée du 14 novembre, dit que la frappe viole le droit international humanitaire et affaiblit le cessez-le-feu. L'identité des personnes visées et leur présence sur place n'ont pas été confirmées de façon indépendante dans les sources lues.",
+      "tweet": "🇵🇸🇮🇱👁️ GUERRE | Une frappe israélienne sur l'HÔPITAL Nasser de Gaza tue six personnes, dont un médecin, selon le ministère de la Santé du Hamas.\n\nIsraël dit avoir visé un chef du Hamas sur place, sans donner de preuve (réseau CBS).",
+      "image": null,
+      "apercu": {
+        "url": "https://assets2.cbsnewsstatic.com/hub/i/r/2026/11/12/3f571a9f-a79d-4807-a89d-2b54295c1488/thumbnail/1200x630/695160aa0b40055cac8a269b31aa6fed/2026-11-12t043325z-1772503551-rc23moa2ukyo-rtrmadp-3-israel-palestinians-gaza.jpg",
+        "page": "https://www.cbsnews.com/news/israel-strike-gaza-hospital-kills-several/",
+        "media": "CBS News",
+        "droits": "REUTERS",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "palestine",
+      "territoire": "interieur",
+      "lieu": "Khan Younès",
+      "province": "GAZ",
+      "pays": "Palestine",
+      "lat": 31.35,
+      "lon": 34.29,
+      "categorie": "guerre",
+      "acteurs": [
+        "Israël"
+      ],
+      "cibles": [
+        "Hôpital Nasser",
+        "Hamas (selon Israël)"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Frappe sur un hôpital pendant un cessez-le-feu.",
+        "Aucune preuve publiée d'un centre de commandement dans l'hôpital."
+      ],
+      "hypotheses": [
+        "Un chef du Hamas se trouvait sur place, comme le dit Israël.",
+        "Renseignement erroné."
+      ],
+      "dossier": null,
+      "tags": [
+        "Gaza",
+        "hôpital Nasser",
+        "cessez-le-feu"
+      ],
+      "sources": [
+        {
+          "titre": "Joint Statement by the Foreign Ministers regarding the Israeli airstrike on the Nasser Medical Complex",
+          "media": "Ministère turc des Affaires étrangères",
+          "url": "http://www.mfa.gov.tr/condemn-in-the-strongest-terms-the-israeli-airstrike-on-the-nasser-medical-complex-in-khan-younis.en.mfa",
+          "date": "2026-11-14"
+        },
+        {
+          "titre": "Israeli strike on Gaza hospital kills 6, health authorities say",
+          "media": "CBS News",
+          "url": "https://www.cbsnews.com/news/israel-strike-gaza-hospital-kills-several/",
+          "date": "2026-11-12"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.016Z",
+      "maj": "2026-12-03T23:57:04.088Z"
+    },
+    {
       "id": "2026-11-12-reseau-stolen-faces-tiktok-instagram",
       "date": "2026-11-12",
       "date_precision": "jour",
@@ -50720,6 +50867,78 @@
       "maj": "2026-12-03T23:19:47.149Z"
     },
     {
+      "id": "2026-11-22-ua-corvette-merkury-benghazi",
+      "date": "2026-11-22",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "L'Ukraine dit avoir coulé la corvette russe Merkury dans le port libyen de Benghazi",
+      "resume": "Le 22 novembre 2026, un navire de guerre russe a explosé dans le port de Benghazi, en Libye. Le lendemain, Volodymyr Zelensky a affirmé que sept drones navals ukrainiens avaient coulé la corvette Merkury et que le cargo Angara avait aussi été touché. Le 3 décembre, Saddam Haftar, numéro deux des forces de l'Est libyen, a annoncé à Rome la fin de l'enquête préliminaire.",
+      "details": "L'attaque. Selon Volodymyr Zelensky, la Merkury, l'un des navires russes les plus récents, a coulé et un hélicoptère KA-27 a été détruit. Il a qualifié l'opération d'« exemplaire ». Il dit que l'Angara servait à transporter des armes.\n\nLa Libye. Les autorités de l'Est indiquent que le navire était à quai. Selon la correspondante d'Al Jazeera à Moscou, la partie libyenne parle d'une escale de ravitaillement sur le retour vers la Russie. Saddam Haftar refuse que le territoire libyen serve à « régler des comptes ». La mission de l'ONU a demandé une enquête immédiate, indépendante et transparente.\n\nLes suites. Selon Rai News, Giorgia Meloni a condamné le raid. Volodymyr Zelensky a dû revenir sur l'affirmation que ses alliés connaissaient le projet. Le 3 décembre, le ministre italien Antonio Tajani a dit vouloir éviter que la guerre gagne la Méditerranée occidentale. Il a aussi jugé que la présence russe en Libye n'apporte pas la sécurité. Saddam Haftar a annoncé des démarches judiciaires et diplomatiques contre les responsables.\n\nInconnus. Le bilan humain à bord de la Merkury n'est pas établi dans les sources lues. Le ministère de la Santé de l'Est dit que tout l'équipage de l'Angara a été secouru. Moscou n'avait pas commenté officiellement le 23 novembre. Le point de départ des drones n'est pas connu.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | L'Ukraine dit avoir COULÉ un navire de guerre russe dans un port de Libye, avec sept drones navals.\n\nLe bilan à bord est inconnu. L'Est libyen annonce des démarches contre les responsables (Al Jazeera, Rai News).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.rainews.it/cropgd/1200x630/dl/img/2026/12/03/1796333382667_rainewsceacb.jpg",
+        "page": "https://www.rainews.it/articoli/2026/12/saddam-haftar-a-roma-doppio-altola-di-tajani-no-a-guerra-nel-mediterraneo-stop-a-russia-in-libia-5d569dc8-af66-4e38-8753-9c0b6c7059c3.html",
+        "media": "Rai News",
+        "droits": "ansa",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "ukraine",
+      "territoire": "etranger",
+      "lieu": "Benghazi",
+      "province": null,
+      "pays": "Libye",
+      "lat": 32.11,
+      "lon": 20.05,
+      "categorie": "guerre",
+      "acteurs": [
+        "Ukraine"
+      ],
+      "cibles": [
+        "Marine russe",
+        "Port de Benghazi"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "L'attaque a lieu dans le port d'un pays qui n'est pas en guerre, loin du front.",
+        "Selon Rai News, Kiev est revenu sur l'affirmation que ses alliés étaient prévenus.",
+        "Le point de départ des sept drones n'est pas connu."
+      ],
+      "hypotheses": [
+        "Les drones sont partis d'un navire en mer.",
+        "Une équipe les a lancés depuis la côte libyenne ou un pays voisin.",
+        "L'Ukraine a visé un navire militaire en escale, qu'elle juge être une cible légitime."
+      ],
+      "dossier": null,
+      "tags": [
+        "Merkury",
+        "Benghazi",
+        "drones navals",
+        "Haftar",
+        "Italie"
+      ],
+      "sources": [
+        {
+          "titre": "Saddam Haftar a Roma, doppio altolà di Tajani: no a guerra nel Mediterraneo, stop a Russia in Libia",
+          "media": "Rai News",
+          "url": "https://www.rainews.it/articoli/2026/12/saddam-haftar-a-roma-doppio-altola-di-tajani-no-a-guerra-nel-mediterraneo-stop-a-russia-in-libia-5d569dc8-af66-4e38-8753-9c0b6c7059c3.html",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Zelenskyy says Ukraine was behind drone attacks on Russian ships off Libya",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/23/zelenskyy-says-ukraine-behind-drone-attacks-on-russian-ships-near-libya",
+          "date": "2026-11-23"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.016Z",
+      "maj": "2026-12-03T23:57:04.517Z"
+    },
+    {
       "id": "2026-11-23-canada-masar-badil-alias-samidoun",
       "date": "2026-11-23",
       "date_precision": "jour",
@@ -51185,6 +51404,75 @@
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.316Z",
       "maj": "2026-12-03T23:53:02.560Z"
+    },
+    {
+      "id": "2026-11-24-sa-volant-manticore-iran-sante",
+      "date": "2026-11-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Check Point attribue à l'Iran un groupe de pirates inconnu qui vise Chypre et la santé en Arabie saoudite",
+      "resume": "Le 24 novembre 2026, l'entreprise israélienne Check Point a décrit un groupe de pirates nommé Volant Manticore, qu'elle relie au ministère iranien du Renseignement. Chypre serait sa cible principale. Depuis septembre 2026, le groupe viserait aussi des organismes de santé saoudiens.",
+      "details": "L'enquête part d'un faux CV, celui d'une professionnelle du tourisme inventée par IA. Selon Check Point, il visait probablement une compagnie aérienne chypriote. Le document menait à KuboShell, un programme d'accès caché piloté par un réseau public de partage de fichiers.\n\nFin septembre, des messages piégés sur le thème de l'IA en santé ont visé l'Arabie saoudite. Le compte de courriel lié à l'un des fichiers appartient à un hôpital privé saoudien et a probablement été piraté. Check Point pense que le groupe réunit probablement d'anciens membres de MuddyWater, un autre groupe lié à l'Iran. L'ampleur des vols n'est pas connue et l'analyse vient d'une seule entreprise.",
+      "tweet": "🇸🇦🇮🇷👁️ CYBERATTAQUE | Des pirates liés à l'Iran viseraient la SANTÉ en Arabie saoudite et des compagnies à Chypre.\n\nL'un de leurs pièges : le CV d'une fausse employée créée par IA, selon l'entreprise israélienne Check Point.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Aerial_view_of_the_Larnaca_International_Airport_in_2022.jpg/1280px-Aerial_view_of_the_Larnaca_International_Airport_in_2022.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Larnaca_International_Airport_in_2022.jpg",
+        "licence": "CC BY 4.0",
+        "credit": "Mosbatho",
+        "alt": "Vue aérienne de l'aéroport de Larnaca, à Chypre, en 2022."
+      },
+      "apercu": {
+        "url": "https://research.checkpoint.com/wp-content/uploads/2026/11/volant-manticore-thumb-100x563px.jpg",
+        "page": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+        "media": "Check Point Research",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "arabie-saoudite",
+      "territoire": "cyber",
+      "lieu": "Arabie saoudite et Chypre",
+      "province": null,
+      "pays": "Arabie saoudite",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Volant Manticore",
+        "Iran (selon Check Point)"
+      ],
+      "cibles": [
+        "Santé en Arabie saoudite",
+        "Transport aérien et télécommunications à Chypre"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Changement soudain de cible en pleine tension entre Riyad et les Houthis."
+      ],
+      "hypotheses": [
+        "Espionnage pour le renseignement iranien.",
+        "Groupe distinct qui réutilise les outils de MuddyWater."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "MuddyWater",
+        "KuboShell",
+        "Chypre"
+      ],
+      "sources": [
+        {
+          "titre": "Volant Manticore: Flying Under the Radar",
+          "media": "Check Point Research",
+          "url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
+          "date": "2026-11-24"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.014Z",
+      "maj": "2026-12-03T23:57:04.050Z"
     },
     {
       "id": "2026-11-24-suvorov-plaide-coupable-composants-russie",
@@ -51744,6 +52032,75 @@
       "maj": "2026-12-03T23:06:04.772Z"
     },
     {
+      "id": "2026-11-26-sa-jazan-raffinerie-ouvrier-tue",
+      "date": "2026-11-26",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Arabie saoudite : un ouvrier tué dans l'attaque de la raffinerie de Jazan, attribuée aux Houthis",
+      "resume": "Le 26 novembre 2026, un projectile a frappé la raffinerie de Jazan. Le ministère saoudien de l'Énergie dit qu'un travailleur népalais est mort et que plusieurs autres personnes ont été blessées. La coalition menée par Riyad accuse les Houthis, qui n'avaient pas réagi aussitôt. Le Qatar, qui condamne l'attaque, parle d'un seul blessé.",
+      "details": "Les effets. Le ministère signale un incendie et l'arrêt temporaire de certaines activités. La raffinerie peut traiter jusqu'à 400 000 barils par jour, selon Al Jazeera.\n\nL'attribution. Le ministère n'a pas nommé l'auteur. La coalition a accusé les Houthis et dit avoir détruit à Hodeïda la rampe de lancement utilisée.\n\nLa veille. Les Houthis avaient revendiqué des attaques contre la raffinerie de Ras Tanura et les ports de Djeddah et de Jazan.\n\nInconnus. Le type exact de projectile n'est pas donné par le ministère. Le nombre de blessés diffère selon les sources.",
+      "tweet": "🇸🇦🇾🇪👁️ GUERRE | Une raffinerie saoudienne de 400 000 barils par jour est frappée à Jazan : un ouvrier népalais TUÉ.\n\nLa coalition accuse les Houthis, qui n'ont pas réagi aussitôt (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/11/ap_6b089a77b51e8-1795725943.jpg?resize=1920%2C1440",
+        "page": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations",
+        "media": "Al Jazeera",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Jazan",
+      "province": null,
+      "pays": "Arabie saoudite",
+      "lat": 16.98,
+      "lon": 42.55,
+      "categorie": "guerre",
+      "acteurs": [
+        "Houthis"
+      ],
+      "cibles": [
+        "Raffinerie de Jazan",
+        "Aramco"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Le ministère de l'Énergie ne nomme pas l'auteur, alors que la coalition accuse les Houthis.",
+        "Le Qatar parle d'un blessé, Riyad de plusieurs."
+      ],
+      "hypotheses": [
+        "Le ministère laisse l'attribution aux militaires.",
+        "Le bilan qatari était partiel."
+      ],
+      "dossier": null,
+      "tags": [
+        "Houthis",
+        "Jazan",
+        "raffinerie",
+        "pétrole"
+      ],
+      "sources": [
+        {
+          "titre": "Qatar Strongly Condemns Houthi Attack on Oil Refinery in Saudi Arabia's Jazan",
+          "media": "Ministère des Affaires étrangères du Qatar",
+          "url": "https://mofa.gov.qa/en/latest-articles/statements/qatar-strongly-condemns-houthi-attack-on-oil-refinery-in-saudi-arabia's-jazan",
+          "date": "2026-11-27"
+        },
+        {
+          "titre": "Attack on Saudi’s Jazan refinery kills one person, disrupts operations",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/26/attack-on-saudi-aramcos-jazan-refinery-kills-worker-disrupts-operations",
+          "date": "2026-11-26"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.240Z"
+    },
+    {
       "id": "2026-11-26-tr-cyberespionnage-wifi",
       "date": "2026-11-26",
       "date_precision": "jour",
@@ -52060,6 +52417,70 @@
       "maj": "2026-12-03T23:06:05.032Z"
     },
     {
+      "id": "2026-11-28-de-cyberattaque-sites-juifs",
+      "date": "2026-11-28",
+      "date_precision": "jour",
+      "date_fin": "2026-11-29",
+      "titre": "Allemagne : au moins 14 organisations et entreprises juives visées par une cyberattaque coordonnée",
+      "resume": "Le week-end des 28 et 29 novembre 2026, des sites juifs ont été piratés en Allemagne. Selon le journal Jüdische Allgemeine, cité par Ynet, 14 organisations confirment une attaque. Les pirates se présentent comme la « Résistance palestinienne en Allemagne ». Aucun vol de données n'est signalé par les organisations interrogées.",
+      "details": "L'attaque. Des bannières avec des photos d'enfants blessés ou morts et des messages antisémites ont été affichées sur plusieurs sites. Entre le samedi soir et le dimanche, les victimes ont aussi reçu des centaines de courriels de réinitialisation de mot de passe et des inscriptions massives.\n\nLes cibles. Elles vont de fédérations nationales à de petits blogs et des commerces. Beaucoup n'ont aucun lien avec Israël. Parmi elles se trouvent le magazine juif Raawi et un studio de photographie. Un site a dû être entièrement refait.\n\nLa piste. Des traces mènent à un serveur à Zurich, en Suisse. Des experts pensent qu'un VPN a pu cacher l'origine. Un gestionnaire de sites touchés y voit une « campagne d'intimidation » plutôt qu'un vol de données.\n\nInconnus. L'identité des pirates n'est pas établie et aucun lien avec un État n'est affirmé. Aucune arrestation ni réponse de la police n'est citée. Ynet reprend le journal allemand : il n'y a donc qu'une source d'origine.",
+      "tweet": "🇩🇪👁️ CYBERATTAQUE | Au moins 14 organisations et entreprises JUIVES attaquées en ligne en Allemagne, avec des messages antisémites affichés sur des sites.\n\nLes traces mènent à Zurich, l'auteur reste inconnu (Jüdische Allgemeine, via Ynet).",
+      "image": null,
+      "apercu": {
+        "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/r1Y6XEn1Qg/r1Y6XEn1Qg_0_0_660_440_0_large.jpg",
+        "page": "https://www.ynetnews.com/article/hyfs583k7g",
+        "media": "Ynet",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "allemagne",
+      "territoire": "cyber",
+      "lieu": "Allemagne",
+      "province": null,
+      "pays": "Allemagne",
+      "lat": 51.16,
+      "lon": 10.45,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Organisations et entreprises juives"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "De nombreuses cibles n'ont aucun lien avec Israël.",
+        "Les attaques visent en même temps de grandes fédérations et de petits sites.",
+        "Les traces mènent en Suisse, mais un VPN a pu servir."
+      ],
+      "hypotheses": [
+        "Des militants ont agi seuls, sans soutien d'un État.",
+        "Un groupe étranger se cache derrière un nom inventé.",
+        "Les sites partageaient un même gestionnaire ou une même faille."
+      ],
+      "dossier": null,
+      "tags": [
+        "antisémitisme",
+        "DDoS",
+        "défiguration",
+        "Allemagne"
+      ],
+      "sources": [
+        {
+          "titre": "‘A campaign of intimidation’: Massive cyberattack targets Jewish websites across Germany",
+          "media": "Ynet",
+          "url": "https://www.ynetnews.com/article/hyfs583k7g",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.016Z",
+      "maj": "2026-12-03T23:57:05.053Z"
+    },
+    {
       "id": "2026-11-28-ua-tatar-crimee-mort-mourmansk",
       "date": "2026-11-28",
       "date_precision": "jour",
@@ -52216,6 +52637,148 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:01:57.033Z",
       "maj": "2026-12-03T23:06:04.920Z"
+    },
+    {
+      "id": "2026-11-29-ir-bateau-peche-sirik-drone",
+      "date": "2026-11-29",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "L'Iran accuse un drone américain d'avoir frappé un bateau de pêche près d'Ormuz ; un disparu",
+      "resume": "Le 29 novembre 2026, l'armée iranienne a affirmé qu'un drone américain avait frappé un bateau de pêche au large de Sirik, dans le détroit d'Ormuz. Trois personnes étaient à bord : deux ont été hospitalisées et le propriétaire était recherché. Selon DroneXL, l'affirmation ne vient que de l'Iran.",
+      "details": "L'accusation. L'armée iranienne situe la frappe à 3 h 30. Une autre agence iranienne donne 3 h. Le type de drone, l'arme et la façon dont il a été identifié comme américain ne sont pas précisés.\n\nLes précédents. Selon DroneXL, c'est la troisième frappe de drone contre des bateaux de pêche rapportée par des responsables iraniens depuis la mi-octobre. C'est la deuxième qu'ils attribuent aux États-Unis. Le 14 octobre, trois pêcheurs ont été blessés par un drone d'origine inconnue, selon la province.\n\nLe contexte. Les forces américaines escortent des navires dans le détroit, que l'Iran cherche à fermer.\n\nInconnus. DroneXL n'avait trouvé aucune réponse du commandement américain le 29 novembre. Ni photos ni débris ne figurent dans les récits qu'il a lus. Le sort du propriétaire n'est pas connu.",
+      "tweet": "🇮🇷🇺🇸👁️ GUERRE | L'Iran accuse un drone AMÉRICAIN d'avoir frappé un bateau de pêche dans le détroit d'Ormuz : deux hospitalisés, un disparu.\n\nAucune réponse américaine trouvée ce jour-là, aucune preuve indépendante (DroneXL).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/STS004-37-716_-_Strait_of_Hormuz.jpg/1280px-STS004-37-716_-_Strait_of_Hormuz.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:STS004-37-716_-_Strait_of_Hormuz.jpg",
+        "licence": "Public domain",
+        "credit": "NASA",
+        "alt": "Le détroit d'Ormuz vu de l'espace en 1982."
+      },
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-11/1895626_0.jpeg.webp?VersionId=eEjNXAAqOchvLb9IsKHKZ.Gk9FR8rzqR",
+        "page": "https://english.aawsat.com/node/5346845",
+        "media": "Asharq Al-Awsat",
+        "droits": "Vessels at the Strait of Hormuz, as seen from Musandam, Oman, July 9, 2026",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Au large de Sirik",
+      "province": null,
+      "pays": "Iran",
+      "lat": 26.5,
+      "lon": 56.9,
+      "categorie": "guerre",
+      "acteurs": [
+        "États-Unis"
+      ],
+      "cibles": [
+        "Pêcheurs iraniens"
+      ],
+      "statut": "non-verifie",
+      "fiabilite": "faible",
+      "suspicion": 3,
+      "anomalies": [
+        "L'Iran n'explique pas comment il a identifié le drone comme américain.",
+        "L'heure de la frappe varie selon les agences.",
+        "C'est la troisième frappe de ce genre rapportée depuis la mi-octobre."
+      ],
+      "hypotheses": [
+        "Un drone américain a pris le bateau pour une menace.",
+        "Un drone d'une autre origine, même iranienne, a causé la frappe.",
+        "L'accusation sert la communication de guerre de l'Iran."
+      ],
+      "dossier": null,
+      "tags": [
+        "Ormuz",
+        "drone",
+        "pêche",
+        "Iran"
+      ],
+      "sources": [
+        {
+          "titre": "Iran Says US Drone Struck Fishing Boat in Hormuz",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5346845",
+          "date": "2026-11-29"
+        },
+        {
+          "titre": "Iran Claims a US Drone Hit a Fishing Boat Near Hormuz; One Missing",
+          "media": "DroneXL",
+          "url": "https://dronexl.co/2026/11/29/iran-us-drone-fishing-boat-sirik/",
+          "date": "2026-11-29"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.168Z"
+    },
+    {
+      "id": "2026-11-29-sa-pakistan-envoie-troupes",
+      "date": "2026-11-29",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le Pakistan annonce l'envoi de soldats en Arabie saoudite, attaquée par les Houthis",
+      "resume": "Le 29 novembre 2026, l'armée pakistanaise a annoncé l'envoi de soldats pour renforcer la défense de l'Arabie saoudite. Al Jazeera parle d'environ 100 soldats. Ils doivent rester sur le territoire saoudien. Un pacte du 7 août entre l'Arabie saoudite, le Pakistan et la Turquie prévoit que l'attaque d'un membre vise les trois.",
+      "details": "L'annonce. Une cérémonie de départ a eu lieu le 28 novembre avec le ministre pakistanais de la Défense, Khawaja Asif, et l'ambassadeur saoudien.\n\nLe pacte. Deux jours avant l'annonce, des responsables des trois pays avaient réaffirmé à Islamabad leur soutien à Riyad. Ils disent que l'accord est défensif et ne vise aucun État.\n\nLa limite. Selon Al Jazeera, le Pakistan et la Turquie disent vouloir défendre le royaume, sans attaquer les Houthis au Yémen.\n\nInconnus. L'armée pakistanaise n'a pas donné d'effectif dans les textes lus. Le chiffre d'environ 100 vient du chef du bureau d'Al Jazeera à Islamabad. La mission précise et sa durée sont inconnues.",
+      "tweet": "🇵🇰🇸🇦👁️ GUERRE | Le Pakistan envoie des SOLDATS défendre l'Arabie saoudite, attaquée par les Houthis.\n\nIls seraient environ 100. Un pacte avec la Turquie dit : attaquer un membre, c'est attaquer les trois (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-11/1895690_0.jpeg.webp?VersionId=1aWAw4aMPAsJ0soEReDR8Sag2EgqUxWz",
+        "page": "https://english.aawsat.com/node/5346876",
+        "media": "Asharq Al-Awsat",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Arabie saoudite",
+      "province": null,
+      "pays": "Arabie saoudite",
+      "lat": 24,
+      "lon": 45,
+      "categorie": "guerre",
+      "acteurs": [
+        "Pakistan"
+      ],
+      "cibles": [
+        "Houthis"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "L'effectif et la mission ne sont pas annoncés dans les textes lus."
+      ],
+      "hypotheses": [
+        "L'envoi est surtout symbolique, vu le nombre avancé.",
+        "Il prépare un déploiement plus grand."
+      ],
+      "dossier": null,
+      "tags": [
+        "Pakistan",
+        "Arabie saoudite",
+        "pacte de La Mecque"
+      ],
+      "sources": [
+        {
+          "titre": "Pakistan Sends Troops to Saudi Arabia to Bolster Defenses",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5346876",
+          "date": "2026-11-29"
+        },
+        {
+          "titre": "Pakistan sends troops to Saudi Arabia to boost defences against Houthis",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis",
+          "date": "2026-11-29"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.208Z"
     },
     {
       "id": "2026-11-29-toronto-evenement-masar-badil-84-arrestations",
@@ -52456,6 +53019,221 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:01:57.033Z",
       "maj": "2026-12-03T23:06:05.076Z"
+    },
+    {
+      "id": "2026-11-30-pl-abw-monuments-upa-telegram-russie",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Pologne : l'ABW dit que des services russes paient par Telegram des tags pro-UPA sur des monuments",
+      "resume": "Le 30 novembre 2026, l'ABW, le contre-espionnage polonais, a décrit des provocations sur des monuments, commandées selon elle par les services russes. Les exécutants, surtout des Ukrainiens, auraient été payés par Telegram, jusqu'à environ 500 dollars par inscription. Trois affaires ont mené à des arrestations en novembre; certains suspects sont accusés d'espionnage.",
+      "details": "La méthode décrite. Des inscriptions évoquant l'Armée insurrectionnelle ukrainienne (UPA) apparaissent sur des monuments, avec des codes QR menant à un site insultant. Les exécutants photographient leur travail pour être payés. Selon l'ABW, des tâches plus graves, comme un incendie ou l'agression d'une personne désignée, étaient mieux payées. L'agence juge que le but est de nourrir les tensions entre Polonais et Ukrainiens autour de la fête nationale du 11 novembre.\n\nŁódź et Varsovie. Un Ukrainien est arrêté le 19 novembre. Il aurait peint un monument à Łódź et organisé la dégradation de trois autres à Varsovie. Deux exécutants ont été arrêtés par la police. Accusé de travail pour un renseignement étranger, il a reconnu les faits selon l'ABW. Il est détenu pour trois mois.\n\nPoznań. Trois Ukrainiens sont arrêtés les 11 et 12 novembre. Deux sont accusés d'activité pour un renseignement étranger. Le tribunal a refusé la détention; le parquet a fait appel.\n\nGdańsk et Gdynia. Un Ukrainien arrêté le 11 novembre est accusé d'outrage à des monuments et de promotion publique d'un régime totalitaire. Il reste libre sous conditions.\n\nLes suites. Le site des codes QR a été bloqué par les grands réseaux polonais à la demande de l'ABW. L'agence rappelle une affaire semblable d'août 2025. Les suspects sont présumés innocents.\n\nInconnus. Le texte ne donne pas les preuves du lien avec la Russie, ni l'identité des commanditaires, ni la réaction de Moscou.",
+      "tweet": "🇵🇱🇷🇺👁️ INGÉRENCE | Jusqu'à 500 dollars pour TAGUER un monument : la Pologne accuse les services russes de payer des provocations par Telegram.\n\nLe but serait de dresser Polonais et Ukrainiens. Arrestations dans trois affaires (l'ABW).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.abw.gov.pl/dokumenty/zalaczniki/24/oryginal/24-4977.jpg",
+        "page": "https://www.abw.gov.pl/pl/aktualnosci/2854,Rosyjskie-sluzby-placa-za-prowokacje-w-Polsce-ABW-ujawnia-mechanizm-i-zatrzymuje.html",
+        "media": "ABW",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "pologne",
+      "territoire": "interieur",
+      "lieu": "Varsovie, Łódź, Poznań, Gdańsk et Gdynia",
+      "province": null,
+      "pays": "Pologne",
+      "lat": 52.23,
+      "lon": 21.01,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Relations entre Polonais et Ukrainiens",
+        "Monuments polonais"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le même scénario apparaît dans plusieurs villes : inscription, code QR, photo, paiement.",
+        "Les faits se concentrent autour de la fête nationale polonaise.",
+        "Le tribunal a refusé la détention demandée dans l'affaire de Poznań."
+      ],
+      "hypotheses": [
+        "Les services russes font faire ces actes par des intermédiaires payés.",
+        "Une partie des exécutants ignorait pour qui elle travaillait.",
+        "Certains actes sont des imitations ou des initiatives privées."
+      ],
+      "dossier": null,
+      "tags": [
+        "ABW",
+        "Telegram",
+        "UPA",
+        "monuments",
+        "Russie"
+      ],
+      "sources": [
+        {
+          "titre": "Rosyjskie służby płacą za prowokacje w Polsce. ABW ujawnia mechanizm i zatrzymuje wykonawców",
+          "media": "ABW",
+          "url": "https://www.abw.gov.pl/pl/aktualnosci/2854,Rosyjskie-sluzby-placa-za-prowokacje-w-Polsce-ABW-ujawnia-mechanizm-i-zatrzymuje.html",
+          "date": "2026-11-30"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.709Z"
+    },
+    {
+      "id": "2026-11-30-pl-lettre-kukula-otan-defense-aerienne",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Dans une lettre vue par Reuters, le chef d'état-major polonais juge la défense aérienne de l'OTAN insuffisante",
+      "resume": "Le général Wiesław Kukuła a écrit le 30 novembre 2026 à ses homologues de l'OTAN que l'alliance n'a pas assez de moyens de défense aérienne. Selon Reuters, qui a vu la lettre, il juge leur nombre « très insuffisant » face aux menaces russes. Un peu plus d'une semaine avant, trois missiles Kh-101 étaient entrés dans le ciel polonais, selon la Pologne. La Russie nie toute responsabilité.",
+      "details": "La lettre. Elle demande aux alliés de fournir plus de moyens au commandant suprême de l'OTAN en Europe, le général américain Alexus Grynkewich : défense antiaérienne au sol, lutte contre les drones, avions de surveillance et capteurs. Le général Kukuła écrit que l'OTAN lui a donné les plans et les pouvoirs, mais pas assez de ressources.\n\nLes missiles. Le général y voit un signal du mécontentement russe envers l'aide occidentale à l'Ukraine et un effort pour diviser les alliés.\n\nLes réponses. Mark Rutte, secrétaire général de l'OTAN, a dit la même semaine que le général Grynkewich a tous les outils voulus pour défendre le territoire allié. Un responsable de l'OTAN ne commente pas les fuites présumées. L'état-major polonais ne commente pas non plus cette lettre. L'OTAN a autorisé le déploiement d'un avion radar AWACS après l'incident.\n\nInconnus. L'article lu ne donne ni le texte complet de la lettre, ni l'origine de la fuite, ni les réponses des alliés.",
+      "tweet": "🇵🇱🇷🇺👁️ SÉCURITÉ | Le chef de l'armée polonaise juge la défense aérienne de l'OTAN TRÈS insuffisante face à la Russie.\n\nLa lettre suit l'entrée de 3 missiles en Pologne. Moscou nie toute responsabilité (Reuters).",
+      "image": null,
+      "apercu": {
+        "url": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/749168",
+        "page": "https://www.jpost.com/international/article-917060",
+        "media": "Reuters, dans The Jerusalem Post",
+        "droits": "REUTERS/INTS KALNINS)",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "pologne",
+      "territoire": "interieur",
+      "lieu": "Varsovie",
+      "province": null,
+      "pays": "Pologne",
+      "lat": 52.23,
+      "lon": 21.01,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "OTAN",
+        "Espace aérien polonais"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "La lettre contredit l'assurance donnée la même semaine par le secrétaire général de l'OTAN."
+      ],
+      "hypotheses": [
+        "Le général cherche à obtenir plus de moyens de ses alliés.",
+        "La lettre a été divulguée pour faire pression sur l'OTAN."
+      ],
+      "dossier": null,
+      "tags": [
+        "OTAN",
+        "Pologne",
+        "missiles",
+        "défense aérienne"
+      ],
+      "sources": [
+        {
+          "titre": "Polish defense chief warns NATO lacks air defense to handle Russian threats, letter shows",
+          "media": "Reuters, dans The Jerusalem Post",
+          "url": "https://www.jpost.com/international/article-917060",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.435Z"
+    },
+    {
+      "id": "2026-11-30-ru-estonie-ferme-frontiere",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "L'Estonie ferme ses passages routiers avec la Russie pour au moins six mois après une tentative d'incendie attribuée au GRU",
+      "resume": "Le 30 novembre 2026, l'Estonie a fermé ses passages routiers avec la Russie pour au moins six mois. Elle invoque une tentative d'incendie chez le fabricant de drones Threod Systems, qu'elle attribue au renseignement militaire russe (GRU). Le Kremlin critique une politique « inamicale ».",
+      "details": "L'attaque. Le 14 novembre à 3 h 06, des auteurs ont tenté de provoquer une explosion et un incendie à Viimsi, près de Tallinn, selon le parquet estonien. L'entreprise n'a pas subi de dégât important. Huit personnes ont été arrêtées; elles sont présumées innocentes. Le service de sécurité letton dit que ce sont huit ressortissants lettons et qu'il avait averti l'Estonie.\n\nLes mots employés. L'AFP et l'OSW parlent d'un sabotage déjoué, Al Jazeera et AeroTime d'une attaque. Ces textes décrivent le même fait : une tentative qui a échoué.\n\nLa frontière. La fermeture a pris effet le 30 novembre à 19 h, heure locale, selon l'AFP. Seul le passage ferroviaire de marchandises de Narva reste ouvert, selon l'OSW. Le ministre de l'Intérieur, Igor Taro, parle d'une réouverture si la Russie cesse la guerre et ses actes agressifs.\n\nLes réactions. Moscou dénonce de la « russophobie » et a convoqué le chargé d'affaires estonien. La Lettonie juge la décision hâtive. Les autorités de Narva, ville où plus de 95 % des habitants parlent russe, s'opposent à la fermeture. Le président de son conseil y voit un geste politique avant des élections.\n\nInconnus. Les preuves visant le GRU ne sont pas publiées dans les sources lues.",
+      "tweet": "🇪🇪🇷🇺👁️ SABOTAGE | L'Estonie FERME ses routes vers la Russie pour six mois ou plus, après un incendie raté chez un fabricant de drones.\n\nTallinn accuse le renseignement militaire russe; Moscou dénonce de la « russophobie » (AFP, Al Jazeera).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/4538-3._Friendship_bridge_%28Narva%29.jpg/1280px-4538-3._Friendship_bridge_%28Narva%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:4538-3._Friendship_bridge_%28Narva%29.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "GAlexandrova",
+        "alt": "Le pont de l'Amitié entre Narva et Ivangorod, en 2015."
+      },
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-11/1897426.jpeg.webp?VersionId=k9Cd5Xph.mSxWezhKOSqdCmhA4O0Wnay",
+        "page": "https://english.aawsat.com/node/5347445",
+        "media": "Asharq Al-Awsat en anglais",
+        "droits": "AFP",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "russie",
+      "territoire": "etranger",
+      "lieu": "Narva",
+      "province": null,
+      "pays": "Estonie",
+      "lat": 59.38,
+      "lon": 28.2,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "GRU (selon l'Estonie)",
+        "Estonie"
+      ],
+      "cibles": [
+        "Threod Systems",
+        "Frontière russo-estonienne"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Les exécutants présumés viennent de Lettonie, un autre pays de l'Union européenne."
+      ],
+      "hypotheses": [
+        "Mesure de sécurité contre le sabotage.",
+        "Geste politique avant des élections, selon Narva."
+      ],
+      "dossier": null,
+      "tags": [
+        "Estonie",
+        "Narva",
+        "GRU",
+        "Threod"
+      ],
+      "sources": [
+        {
+          "titre": "Estonia Shuts Russia Border Over Ukraine War, Alleged Sabotage",
+          "media": "Asharq Al-Awsat en anglais",
+          "url": "https://english.aawsat.com/node/5347445",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "Estonia to close border crossings with Russia after attack on drone maker",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/15/estonia-to-close-border-crossings-with-russia-after-attack-on-drone-maker",
+          "date": "2026-11-15"
+        },
+        {
+          "titre": "Estonia closes its road border crossings with Russia",
+          "media": "OSW",
+          "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-02/estonia-closes-its-road-border-crossings-russia",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Estonia blames Russian GRU for arson plot targeting drone maker Threod Systems",
+          "media": "AeroTime",
+          "url": "https://www.aerotime.aero/articles/estonia-russia-gru-arson-drone-maker-threod/amp",
+          "date": "2026-11-16"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.013Z",
+      "maj": "2026-12-03T23:57:04.279Z"
     },
     {
       "id": "2026-12-01-cyberattaque-bred-fuite-donnees",
@@ -52701,6 +53479,206 @@
       "maj": "2026-12-03T23:06:05.258Z"
     },
     {
+      "id": "2026-12-01-gb-deux-arrestations-renseignement-iran",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Royaume-Uni : deux personnes arrêtées, soupçonnées d'avoir aidé le renseignement extérieur iranien",
+      "resume": "Un homme de 45 ans et une femme de 28 ans ont été arrêtés le 1er décembre 2026 au titre de la loi sur la sécurité nationale. Selon la police antiterroriste britannique, ils sont soupçonnés d'avoir aidé le service de renseignement extérieur de l'Iran. La police ne croit pas à une menace directe ou imminente pour le public.",
+      "details": "Les faits. La police a annoncé les arrestations le 2 décembre. Les deux personnes étaient toujours en garde à vue. Elles sont présumées innocentes et aucune inculpation n'est mentionnée.\n\nLe contexte. Selon l'article d'Asharq Al-Awsat, plusieurs incidents ont touché des bases militaires au Royaume-Uni. Londres en a lié un publiquement à l'Iran, qui nie. Le jour des arrestations, un colis suspect a été signalé à la base de RAF Molesworth, utilisée par les forces américaines et l'OTAN pour le renseignement. Le mois précédent, des militaires américains avaient réagi à une activité de drones non autorisée présumée à RAF Lakenheath.\n\nCe que dit la police. Ces arrestations ne sont liées à aucune autre enquête récente de sécurité nationale.\n\nInconnus. La nationalité des suspects, le lieu des arrestations et les actes reprochés ne sont pas donnés. Une seule source a été lue.",
+      "tweet": "🇬🇧🇮🇷👁️ ESPIONNAGE | Un homme et une femme ARRÊTÉS au Royaume-Uni, soupçonnés d'avoir aidé le renseignement extérieur iranien.\n\nLa police n'y voit aucune menace imminente pour le public et ne cite aucune inculpation (Asharq Al-Awsat).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/London_New_Scotland_Yard_Sign.jpg/1280px-London_New_Scotland_Yard_Sign.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:London_New_Scotland_Yard_Sign.jpg",
+        "licence": "CC0",
+        "credit": "Gary Todd",
+        "alt": "Enseigne de New Scotland Yard à Londres, en 2017."
+      },
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1899895.jpeg.webp?VersionId=BdjgkyeAbXwlrMFqn.JGPtbIQgOXLtbh",
+        "page": "https://english.aawsat.com/node/5348329",
+        "media": "Asharq Al-Awsat",
+        "droits": "AFP",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Royaume-Uni",
+      "province": null,
+      "pays": "Royaume-Uni",
+      "lat": null,
+      "lon": null,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Iran"
+      ],
+      "cibles": [
+        "Sécurité nationale britannique"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Les arrestations ont lieu le jour où un colis suspect est signalé à une base de renseignement; la police exclut un lien avec d'autres enquêtes récentes.",
+        "Ni le lieu ni les actes reprochés ne sont publics."
+      ],
+      "hypotheses": [
+        "L'enquête est distincte et la date une coïncidence.",
+        "Les suspects ont rendu des services mineurs à des agents iraniens.",
+        "Les soupçons peuvent être levés sans inculpation."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "National Security Act",
+        "arrestations"
+      ],
+      "sources": [
+        {
+          "titre": "UK Police Arrest Two People on Suspicion of Assisting Iranian Intelligence",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5348329",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.016Z",
+      "maj": "2026-12-03T23:57:04.361Z"
+    },
+    {
+      "id": "2026-12-01-lb-explosifs-conseil-justice-soldat-tue",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Liban : l'affaire des explosifs du Hezbollah confiée à une cour d'exception; un soldat tué lors des protestations",
+      "resume": "Le 1er décembre 2026, le gouvernement libanais a confié au Conseil de justice l'affaire des explosifs saisis à Dahr el-Baidar, que le Hezbollah dit lui appartenir. Ses deux ministres ont quitté la réunion et des partisans ont bloqué des routes. Un soldat, percuté par un véhicule en marge des manifestations, est mort, selon l'armée.",
+      "details": "Les explosifs ont été saisis au début d'octobre. Le Hezbollah dit qu'ils devaient servir contre Israël. Treize personnes ont été accusées devant la justice militaire, selon Ynet; elles sont présumées innocentes. Le Hezbollah et le mouvement Amal voulaient que le dossier y reste.\n\nLe conducteur du véhicule a été arrêté. Le premier ministre Nawaf Salam parle d'un « acte criminel ». Le Hezbollah dénonce une décision « américano-israélienne ». Le secrétaire d'État américain, Marco Rubio, l'a saluée. On ignore si le soldat a été percuté volontairement.",
+      "tweet": "🇱🇧👁️ SÉCURITÉ | Le Liban envoie devant une cour spéciale l'affaire d'EXPLOSIFS que le Hezbollah dit être à lui.\n\nDes partisans bloquent des routes; un soldat, percuté par un véhicule, meurt (armée). Le Hezbollah dénonce une décision « de discorde ».",
+      "image": null,
+      "apercu": {
+        "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/rJl9T3002yQg/rJl9T3002yQg_0_0_1280_720_0_large.jpg",
+        "page": "https://www.ynetnews.com/article/rj5yqy3jxl",
+        "media": "Ynetnews",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "liban",
+      "territoire": "interieur",
+      "lieu": "Beyrouth",
+      "province": "BEY",
+      "pays": "Liban",
+      "lat": 33.89,
+      "lon": 35.5,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Hezbollah",
+        "Gouvernement du Liban"
+      ],
+      "cibles": [
+        "Armée libanaise",
+        "Conseil de justice"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Un parti membre du gouvernement revendique une cargaison clandestine d'explosifs.",
+        "Les circonstances de la mort du soldat restent à établir."
+      ],
+      "hypotheses": [
+        "Le gouvernement affirme le monopole de l'État sur les armes.",
+        "Une pression étrangère a pesé sur la décision, comme le dit le Hezbollah.",
+        "La mort du soldat est un accident de circulation."
+      ],
+      "dossier": null,
+      "tags": [
+        "Hezbollah",
+        "explosifs",
+        "Conseil de justice"
+      ],
+      "sources": [
+        {
+          "titre": "Beirut in turmoil: Hezbollah supporters riot as Lebanon escalates explosives smuggling case",
+          "media": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/rj5yqy3jxl",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Le Liban durcit sa position sur le Hezbollah, qui bloque les routes",
+          "media": "Le360",
+          "url": "https://fr.le360.ma/monde/le-liban-durcit-sa-position-sur-le-hezbollah-qui-bloque-les-routes_BF76MPTB2JAJLASH4JNQ6LGSAQ/",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.013Z",
+      "maj": "2026-12-03T23:57:04.316Z"
+    },
+    {
+      "id": "2026-12-01-lb-onu-rapport-crimes-guerre",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Liban : un rapport de l'ONU accuse Israël et le Hezbollah de crimes de guerre; Israël le rejette",
+      "resume": "Le 1er décembre 2026, le bureau des droits de la personne de l'ONU a publié un rapport accusant Israël de crimes de guerre et de probables crimes contre l'humanité au Liban. Il accuse aussi le Hezbollah d'attaques constituant des crimes de guerre. Israël rejette le rapport, qu'il juge politisé.",
+      "details": "Le rapport couvre la période du 2 mars au 15 juin 2026. Le 2 décembre, à Genève, le haut-commissaire Volker Türk a demandé aux États de poursuivre les responsables, même hors des pays en guerre, au nom de la compétence universelle.\n\nL'ambassadeur israélien dit que le Hezbollah porte seul la responsabilité des torts subis par les civils. Le vice-premier ministre libanais Tarek Mitri dit que l'État veut le monopole des armes et que reconnaître la Cour pénale internationale reste en débat. L'article lu ne donne pas de réponse du Hezbollah. Aucune poursuite n'est annoncée.",
+      "tweet": "🇱🇧🇮🇱👁️ GUERRE | L'ONU accuse Israël ET le Hezbollah de CRIMES de guerre au Liban et demande des poursuites dans d'autres pays.\n\nIsraël rejette le rapport et accuse le seul Hezbollah des torts subis par les civils (Asharq Al-Awsat).",
+      "image": null,
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1899779.jpeg.webp?VersionId=KGXPVP3HE7m6wM_sgZ7F3tJ0jyO2bRMG",
+        "page": "https://english.aawsat.com/node/5348302",
+        "media": "Asharq Al-Awsat en anglais",
+        "droits": "AFP",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "liban",
+      "territoire": "interieur",
+      "lieu": "Liban",
+      "province": null,
+      "pays": "Liban",
+      "lat": null,
+      "lon": null,
+      "categorie": "guerre",
+      "acteurs": [
+        "Israël",
+        "Hezbollah"
+      ],
+      "cibles": [
+        "Civils au Liban et en Israël"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Le rapport vise les deux camps; aucune poursuite n'est annoncée."
+      ],
+      "hypotheses": [
+        "Le rapport pourrait servir à des procès dans des pays tiers.",
+        "Il pourrait rester sans suite judiciaire."
+      ],
+      "dossier": null,
+      "tags": [
+        "ONU",
+        "crimes de guerre",
+        "Hezbollah",
+        "Israël"
+      ],
+      "sources": [
+        {
+          "titre": "UN Urges Action on Israeli ‘War Crimes’ in Lebanon",
+          "media": "Asharq Al-Awsat en anglais",
+          "url": "https://english.aawsat.com/node/5348302",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.014Z",
+      "maj": "2026-12-03T23:57:04.395Z"
+    },
+    {
       "id": "2026-12-01-nexcol-affaires-mondiales-125000-documents",
       "date": "2026-12-01",
       "date_precision": "jour",
@@ -52791,6 +53769,137 @@
       "maj": "2026-12-03T23:06:05.315Z"
     },
     {
+      "id": "2026-12-01-ps-cisjordanie-eglises-taybeh-aboud",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Cisjordanie : deux églises et un monastère attaqués; des responsables israéliens disent manquer de renseignement",
+      "resume": "Tôt le 1er décembre 2026, deux églises et un monastère de Cisjordanie ont été attaqués par des colons israéliens, selon des habitants et des autorités religieuses. L'église melkite de Taybeh a été incendiée. Un responsable israélien y voit une action planifiée pour nuire aux relations avec les États-Unis. Aucune arrestation n'était connue à midi.",
+      "details": "Taybeh et Aboud. À Taybeh, on a peint « guerre religieuse » en hébreu sur l'église Saint-Georges. À Aboud, des assaillants ont tenté de brûler l'église et ont mis le feu à la voiture du prêtre, selon le Patriarcat latin.\n\nLe monastère. La mission ecclésiastique russe à Jérusalem dit qu'un moine a surpris deux assaillants qui tentaient de mettre le feu, vers 2 h 30. Un graffiti visait l'ambassadeur américain Mike Huckabee, selon Ynetnews.\n\nLes responsables israéliens. Ynetnews cite des sources non nommées : incidents presque chaque nuit, peu de renseignement, certains suspects vite relâchés. L'armée dit n'avoir reçu aucun avertissement avant ces attaques.\n\nInconnus. Les auteurs ne sont pas identifiés dans les articles lus et le lien entre les trois sites n'est pas prouvé.",
+      "tweet": "🇵🇸🇮🇱👁️ SÉCURITÉ | Deux églises et un monastère ATTAQUÉS la même nuit en Cisjordanie, par des colons selon des habitants.\n\nL'armée israélienne dit n'avoir reçu aucune alerte. Aucune arrestation connue à midi (AP, Ynetnews).",
+      "image": null,
+      "apercu": {
+        "url": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/01/Hk0RDQh1mg/Hk0RDQh1mg_1_248_3000_1689_0_large.jpg",
+        "page": "https://www.ynetnews.com/article/s1luhhh1xg",
+        "media": "Ynetnews",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "palestine",
+      "territoire": "interieur",
+      "lieu": "Taybeh",
+      "province": null,
+      "pays": "Palestine",
+      "lat": 31.95,
+      "lon": 35.3,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Colons israéliens (selon des habitants)"
+      ],
+      "cibles": [
+        "Églises de Taybeh et Aboud",
+        "Monastère de Faran"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Trois sites chrétiens distincts sont touchés la même nuit.",
+        "Un graffiti s'adresse à l'ambassadeur américain."
+      ],
+      "hypotheses": [
+        "Des groupes distincts ont agi par imitation.",
+        "Une même équipe a planifié les attaques."
+      ],
+      "dossier": null,
+      "tags": [
+        "Cisjordanie",
+        "églises",
+        "colons",
+        "Taybeh"
+      ],
+      "sources": [
+        {
+          "titre": "West Bank church arson attacks aimed at damaging Israel-US ties, security officials warn",
+          "media": "Ynetnews",
+          "url": "https://www.ynetnews.com/article/s1luhhh1xg",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "2 churches and a monastery attacked in the West Bank",
+          "media": "AP, dans CP24",
+          "url": "https://www.cp24.com/news/world/2026/12/01/2-churches-and-a-monastery-attacked-in-the-west-bank-as-israeli-settler-violence-surges/",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.472Z"
+    },
+    {
+      "id": "2026-12-01-ru-omsk-recrutement-force-disparu",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Omsk : sorti faire ses courses, un homme de 60 ans se retrouve au front puis disparaît; sa famille accuse des recruteurs",
+      "resume": "Le 1er décembre 2026, Mediazona a raconté le cas d'un électricien de 60 ans d'Omsk, sorti acheter du lait et du pain le 15 avril. Le jour même, il a reçu un nouveau passeport, un compte bancaire et un contrat militaire. Il est porté disparu. Sa famille croit que des recruteurs l'ont forcé. La police a refusé deux fois d'ouvrir une enquête pénale.",
+      "details": "La journée. Un voisin l'a vu monter dans une voiture. Le lendemain matin, il partait vers une unité de la région de Rostov, nommé aide-grenadier. Ses proches disent qu'il avait des problèmes d'alcool et de santé et n'avait ni téléphone ni papiers sur lui.\n\nLa disparition. Le bureau militaire la date du 30 août. Un policier du quartier écrit le 24 juillet. Les proches ont bloqué sa carte bancaire en août.\n\nL'enquête. La police n'a rien trouvé de suspect. Un document dit que le personnel du centre de recrutement refuse toute explication.\n\nLe contexte. Selon Mediazona, des intermédiaires touchent une prime par recrue. Le projet d'aide « Idite lessom » avait reçu 12 signalements d'enlèvement à la mi-novembre. Des affaires d'enlèvement sont ouvertes dans d'autres régions.\n\nInconnus. Aucune preuve lue ne montre qu'il a été contraint. Son sort est inconnu. Une seule source a été lue.",
+      "tweet": "🇷🇺👁️ GUERRE | Sorti acheter du lait, un Russe de 60 ans a signé un contrat militaire LE JOUR MÊME. Il est porté disparu.\n\nSa famille croit que des recruteurs l'ont forcé. La police n'a rien trouvé de suspect (Mediazona).",
+      "image": null,
+      "apercu": {
+        "url": "https://s3.zona.media/e4784395c74a8d3854c059f8c9eb08d6.webp",
+        "page": "https://zona.media/article/2026/12/01/gelmanov",
+        "media": "Mediazona",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "interieur",
+      "lieu": "Omsk",
+      "province": null,
+      "pays": "Russie",
+      "lat": 54.99,
+      "lon": 73.37,
+      "categorie": "guerre",
+      "acteurs": [
+        "Recruteurs (selon la famille)"
+      ],
+      "cibles": [
+        "Hommes vulnérables"
+      ],
+      "statut": "non-verifie",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Passeport, compte bancaire et contrat ont été obtenus en une demi-journée.",
+        "Deux dates officielles de disparition diffèrent de cinq semaines.",
+        "Le personnel du centre refuse de s'expliquer à la police."
+      ],
+      "hypotheses": [
+        "Il a signé de son plein gré, sans prévenir sa famille.",
+        "Des recruteurs l'ont contraint pour toucher une prime."
+      ],
+      "dossier": null,
+      "tags": [
+        "Omsk",
+        "recrutement forcé",
+        "armée russe"
+      ],
+      "sources": [
+        {
+          "titre": "Работают людоловы. 60‑летний омич вышел в магазин, оказался на фронте и там пропал",
+          "media": "Mediazona",
+          "url": "https://zona.media/article/2026/12/01/gelmanov",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.870Z"
+    },
+    {
       "id": "2026-12-01-sanctions-programme-missiles-russe",
       "date": "2026-12-01",
       "date_precision": "jour",
@@ -52865,6 +53974,149 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:01:57.034Z",
       "maj": "2026-12-03T23:07:44.680Z"
+    },
+    {
+      "id": "2026-12-01-tr-trump-f35-s400",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Trump annonce des F-35 pour la Turquie, qui aurait accepté de se défaire de ses S-400 russes",
+      "resume": "Le 1er décembre 2026, Donald Trump a dit que les États-Unis fourniraient des F-35 à la Turquie. Selon lui, Ankara accepte de se défaire de ses systèmes antiaériens russes S-400, qui l'avaient fait exclure du programme en 2019. Aucun pays d'accueil ni calendrier n'est annoncé.",
+      "details": "L'annonce. « Nous allons fournir les F-35 à la Turquie », a dit Donald Trump à la Maison-Blanche, aux côtés du président azerbaïdjanais Ilham Aliyev. Elle suit une rencontre (le 30 novembre selon Bianet, le 1er décembre selon Hürriyet) entre les ministres Yaşar Güler et Pete Hegseth au Pentagone. Selon Bianet, Yaşar Güler a dit qu'Ankara était depuis un certain temps prête à renoncer à la propriété des S-400.\n\nLes conditions. Pete Hegseth a dit que la Turquie cherche un pays prêt à recevoir les systèmes. Lui et Marco Rubio doivent vérifier le transfert avant une décision finale. La loi américaine exige que la Turquie n'ait plus les S-400. Les déplacer sans en céder la possession ne suffit pas, écrit Bianet.\n\nLe destinataire. Bianet cite l'Azerbaïdjan et l'Arabie saoudite, Hürriyet Daily News les Émirats et l'Arabie saoudite. Rien n'est confirmé. Selon Bianet, Sergueï Lavrov a dit en septembre qu'un transfert exigeait l'accord de Moscou. Selon Hürriyet, il pourrait accepter un pays tiers « ami ».\n\nLe passé. La Turquie a acheté les S-400 pour environ 2,5 milliards de dollars. Les premiers sont arrivés le 12 juillet 2019 et son exclusion du programme F-35 a été annoncée cinq jours plus tard. Elle veut maintenant au moins 40 F-35; six appareils construits pour elle sont entreposés aux États-Unis.\n\nInconnus. Les deux gouvernements n'ont rendu public ni accord final, ni lieu, ni date. La position actuelle de la Russie sur ce transfert n'est pas donnée.",
+      "tweet": "🇹🇷🇺🇸👁️ TECHNO | Trump promet des F-35 à la Turquie, EXCLUE du programme en 2019. Il dit qu'elle accepte de céder ses S-400 russes.\n\nWashington doit d'abord vérifier le transfert. Aucun pays d'accueil annoncé (Bianet, Hürriyet).",
+      "image": null,
+      "apercu": {
+        "url": "https://image.hurimg.com/i/hurriyet/75/200x200/6b0f099c716333c09cfecd83.jpg",
+        "page": "https://www.hurriyetdailynews.com/trump-says-us-will-supply-f-35-jets-to-turkiye-230056",
+        "media": "Hürriyet Daily News",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "turquie",
+      "territoire": "etranger",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "militaire-arctique",
+      "acteurs": [
+        "États-Unis",
+        "Turquie",
+        "Russie"
+      ],
+      "cibles": [
+        "Programme F-35",
+        "Systèmes S-400"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "L'annonce précède la vérification que le ministre américain dit nécessaire.",
+        "Les médias ne citent pas les mêmes pays d'accueil possibles.",
+        "Moscou garde, selon son ministre, un droit de regard sur le transfert."
+      ],
+      "hypotheses": [
+        "Un accord de principe existe et les détails restent à régler.",
+        "L'annonce sert à faire pression avant le changement de majorité au Congrès.",
+        "Le transfert échouera faute d'accord russe ou de pays d'accueil."
+      ],
+      "dossier": null,
+      "tags": [
+        "F-35",
+        "S-400",
+        "Turquie",
+        "Trump"
+      ],
+      "sources": [
+        {
+          "titre": "Turkey may finally get F-35s a decade after it turned to Russia for air defense",
+          "media": "Bianet",
+          "url": "https://bianet.org/haber/turkey-may-finally-get-f-35s-a-decade-after-it-turned-to-russia-for-air-defense-325996",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Trump says US will supply F-35 jets to Türkiye",
+          "media": "Hürriyet Daily News",
+          "url": "https://www.hurriyetdailynews.com/trump-says-us-will-supply-f-35-jets-to-turkiye-230056",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.553Z"
+    },
+    {
+      "id": "2026-12-01-ua-pont-tcherkassy-missiles",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Des missiles russes font s'effondrer une partie du pont sur le Dniepr à Tcherkassy",
+      "resume": "Le 1er décembre 2026, des missiles russes ont frappé le pont sur le Dniepr à Tcherkassy, au centre de l'Ukraine. Selon l'institut polonais OSW, plusieurs missiles Kh-101 ont fait tomber une partie des travées. Selon Meduza, c'est le seul passage permanent sur le fleuve près de la ville.",
+      "details": "La frappe. Selon l'OSW, les travées d'une des deux sections sont tombées dans l'eau et l'autre est moins abîmée. Selon des données ouvertes citées par l'institut, la Russie a lancé 45 Kh-101, dont 25 ont été abattus. Volodymyr Zelensky dit que les dégâts et la durée des réparations sont en cours d'évaluation. La route est fermée et des détours sont organisés.\n\nKyiv. Le même jour, cinq personnes y ont été tuées et plus de 60 blessées, selon le maire Vitali Klitschko. Ses ponts, fermés par précaution, n'ont pas été touchés selon l'OSW.\n\nLa portée. L'OSW juge que la frappe ne compliquera pas beaucoup la logistique ukrainienne. Elle montre toutefois que la Russie peut détruire des passages sur le Dniepr avec des frappes précises. L'OSW compte 23 ponts encore sous contrôle ukrainien. L'attaque suit une frappe ukrainienne sur le pont de Crimée, le 17 novembre.\n\nInconnus. Meduza parle d'un pont endommagé, l'OSW d'un effondrement partiel. La position russe sur cette frappe n'est pas citée. La durée des réparations n'est pas connue.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | Des missiles russes ont DÉTRUIT une partie du pont de Tcherkassy, seul passage permanent sur le Dniepr près de la ville.\n\nL'institut OSW juge l'effet limité sur la logistique ukrainienne (OSW, Meduza).",
+      "image": null,
+      "apercu": {
+        "url": "https://meduza.io/imgly/share/1796150914/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy",
+        "page": "https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy",
+        "media": "Meduza",
+        "droits": "Meduza",
+        "origineDroits": "données de l’article"
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Tcherkassy",
+      "province": null,
+      "pays": "Ukraine",
+      "lat": 49.47,
+      "lon": 32.06,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Pont de Tcherkassy",
+        "Logistique ukrainienne"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "L'OSW relève que cette frappe contredit l'idée que ces ponts résistent aux armes classiques.",
+        "Les sources ne décrivent pas les mêmes dégâts."
+      ],
+      "hypotheses": [
+        "La Russie répond à l'attaque du pont de Crimée.",
+        "Elle cherche à couper les passages du Dniepr un par un.",
+        "La frappe vise surtout à gêner les civils et la circulation locale."
+      ],
+      "dossier": null,
+      "tags": [
+        "Tcherkassy",
+        "pont",
+        "Dniepr",
+        "Kh-101"
+      ],
+      "sources": [
+        {
+          "titre": "Russian missiles destroy a bridge over the Dnipro in Cherkasy. Day 1742 of the war",
+          "media": "OSW",
+          "url": "https://www.osw.waw.pl/en/publikacje/analyses/2026-12-01/russian-missiles-destroy-a-bridge-over-dnipro-cherkasy-day-1742-war",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Russian strikes kill 5, injure more than 60 in Kyiv, and damage a Dnipro bridge in Cherkasy",
+          "media": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/12/01/russian-strikes-kill-5-injure-more-than-60-in-kyiv-and-damage-a-dnipro-bridge-in-cherkasy",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.599Z"
     },
     {
       "id": "2026-12-01-us-nvidia-huang-audition-chambre-chine",
@@ -52946,6 +54198,126 @@
       "origine": "rapports",
       "cree": "2026-12-03T20:30:07.020Z",
       "maj": "2026-12-03T23:06:05.369Z"
+    },
+    {
+      "id": "2026-12-02-ae-retrait-quad-soudan",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Les Émirats arabes unis quittent le groupe de quatre pays qui cherchait un cessez-le-feu au Soudan",
+      "resume": "Le 2 décembre 2026, les Émirats arabes unis ont quitté, avec effet immédiat, le groupe formé avec les États-Unis, l'Arabie saoudite et l'Égypte pour mettre fin à la guerre au Soudan. Ils invoquent une différence d'approche. Ils sont souvent accusés d'armer les paramilitaires, ce qu'ils ont toujours nié.",
+      "details": "Abou Dhabi dit ne plus participer à aucune discussion sur l'avenir du Soudan et se limiter à l'aide humanitaire. La guerre oppose l'armée aux Forces de soutien rapide depuis 2023; elle a fait plus de 200 000 morts, selon l'article.\n\nUne diplomate émiratie, Lana Nusseibeh, est candidate à la tête de l'ONU. Le chercheur Federico Donelli voit un lien étroit entre ce calendrier et le retrait. L'Égypte est proche de l'armée soudanaise, qui contestait la présence des Émirats dans le groupe. Le secrétaire d'État Marco Rubio dit vouloir au moins 90 jours de trêve humanitaire.",
+      "tweet": "🇦🇪👁️ GUERRE | Les Émirats QUITTENT d'un coup le groupe de quatre pays qui cherchait la paix au Soudan, en invoquant une « différence d'approche ».\n\nAccusés d'armer les paramilitaires, ils l'ont toujours nié (Le360).",
+      "image": null,
+      "apercu": {
+        "url": "https://fr.le360.ma/resizer/v2/7SKCSA3NKNEUJEQ3VTUUWH6G5A.jpg?auth=773fa1c71459e4d1486eca4ae88ae99f629b62b779bf03ea2df7b5f4da331e14&smart=true&width=1200&height=630",
+        "page": "https://fr.le360.ma/monde/guerre-au-soudan-les-emirats-arabes-unis-quittent-le-groupe-de-mediateurs_MQVVY4RABBDE3FZIGILCFHOZWE/",
+        "media": "Le360",
+        "droits": "AFP",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "emirats",
+      "territoire": "etranger",
+      "lieu": "Abou Dhabi et Soudan",
+      "province": null,
+      "pays": "Soudan",
+      "lat": null,
+      "lon": null,
+      "categorie": "guerre",
+      "acteurs": [
+        "Émirats arabes unis"
+      ],
+      "cibles": [
+        "Médiation au Soudan"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le retrait survient pendant la candidature d'une diplomate émiratie à la tête de l'ONU."
+      ],
+      "hypotheses": [
+        "Désaccord réel sur la méthode, comme le dit Abou Dhabi.",
+        "Volonté de protéger cette candidature, selon un chercheur."
+      ],
+      "dossier": null,
+      "tags": [
+        "Soudan",
+        "FSR",
+        "médiation"
+      ],
+      "sources": [
+        {
+          "titre": "Guerre au Soudan: les Émirats arabes unis quittent le groupe de médiateurs",
+          "media": "Le360",
+          "url": "https://fr.le360.ma/monde/guerre-au-soudan-les-emirats-arabes-unis-quittent-le-groupe-de-mediateurs_MQVVY4RABBDE3FZIGILCFHOZWE/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.014Z",
+      "maj": "2026-12-03T23:57:04.753Z"
+    },
+    {
+      "id": "2026-12-02-de-arrestation-com-eterssa-1414",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Allemagne : un membre présumé des groupes Eterssa et 1414 arrêté, soupçonné d'avoir préparé une attaque au couteau en direct",
+      "resume": "Le 2 décembre 2026, le parquet fédéral allemand a fait arrêter un Irakien dans l'arrondissement de Herford. Il le soupçonne d'appartenir au groupe terroriste présumé « Eterssa » et d'avoir dirigé le groupe « 1414 », liés au réseau en ligne COM. Il aurait préparé en avril 2026 une attaque au couteau à diffuser en direct. Il est présumé innocent.",
+      "details": "L'arrestation. La police criminelle fédérale a agi sur un mandat daté du 17 novembre 2026. Les soupçons portent sur l'appartenance à un groupe terroriste, la direction d'un groupe criminel et des menaces troublant la paix publique. Les faits auraient été commis alors qu'il était mineur, d'où l'application du droit des jeunes.\n\nLe réseau COM. Selon le parquet, ses membres cherchent de très jeunes personnes, surtout des filles, sur les réseaux sociaux et les plateformes de jeux. Ils les manipulent pour obtenir des données ou des images, puis les poussent à des actes humiliants et à se faire du mal.\n\nLes deux groupes. Le parquet décrit Eterssa comme fondé fin mars 2024 et marqué par l'idéologie d'extrême droite. Son but serait de faire tomber l'ordre social occidental par des incendies, des violences et des meurtres. Un cofondateur présumé est poursuivi à part. Le groupe 1414 viserait des infractions graves, dont des violences et des crimes sexuels.\n\nLe rôle reproché. Le suspect aurait rejoint 1414 en septembre 2025 et en aurait pris la tête en mars 2026, après l'arrestation du cofondateur présumé d'Eterssa. Depuis le printemps, il aurait participé aux groupes de planification d'Eterssa.\n\nInconnus. Le parquet dit ne pas savoir jusqu'où était allée la préparation de l'attaque. La décision du juge sur la détention n'est pas connue ici. La réponse de la défense n'est pas donnée. Aucun lien avec un État étranger n'est signalé.",
+      "tweet": "🇩🇪👁️ TERRORISME | Un homme est arrêté en Allemagne, soupçonné d'avoir préparé une attaque au couteau à diffuser EN DIRECT.\n\nIl aurait agi comme mineur et dirigé le groupe en ligne « 1414 ». Il est présumé innocent (parquet fédéral).",
+      "image": null,
+      "apercu": null,
+      "veille": "allemagne",
+      "territoire": "interieur",
+      "lieu": "Arrondissement de Herford",
+      "province": "NW",
+      "pays": "Allemagne",
+      "lat": 52.12,
+      "lon": 8.68,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Eterssa",
+        "1414"
+      ],
+      "cibles": [
+        "Jeunes internautes",
+        "Population allemande"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Selon le parquet, une attaque devait être annoncée puis diffusée en direct pour promouvoir le groupe.",
+        "Le groupe 1414 aurait continué sous une nouvelle direction après une première arrestation."
+      ],
+      "hypotheses": [
+        "Le suspect dirigeait bien un groupe prêt à passer à l'acte.",
+        "Le projet relevait surtout de la provocation en ligne.",
+        "Son rôle est moins important que ne le pense le parquet."
+      ],
+      "dossier": null,
+      "tags": [
+        "COM",
+        "Eterssa",
+        "1414",
+        "terrorisme",
+        "mineurs"
+      ],
+      "sources": [
+        {
+          "titre": "Festnahme eines mutmaßlichen Mitglieds einer terroristischen und einer kriminellen Vereinigung im Zusammenhang mit dem „COM“-Netzwerk",
+          "media": "Parquet fédéral allemand",
+          "url": "https://www.generalbundesanwalt.de/SharedDocs/Pressemitteilungen/DE/2026/Pressemitteilung-vom-02-12-2026.html",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:56:39.017Z"
     },
     {
       "id": "2026-12-02-drone-invalides-deux-russes-expulses",
@@ -53032,6 +54404,358 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:13:15.728Z",
       "maj": "2026-12-03T23:06:05.576Z"
+    },
+    {
+      "id": "2026-12-02-fr-bassam-hassan-extrade-ghouta",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "France : un ancien conseiller d'Assad extradé du Liban dans l'enquête sur les attaques chimiques de 2013",
+      "resume": "Le 2 décembre 2026, le Liban a remis à la France Bassam al-Hassan, ancien conseiller de Bachar al-Assad. Le parquet antiterroriste français a annoncé une enquête pour complicité présumée de crimes de guerre et pour crimes contre l'humanité, et dit qu'il reste détenu. Le dossier porte sur les attaques chimiques d'août 2013 près de Damas.",
+      "details": "La justice française enquête depuis 2021, après la plainte d'une Franco-Syrienne et d'une organisation syrienne. Elle a émis un mandat d'arrêt le 14 novembre 2023. L'homme a été arrêté au Liban le 18 novembre 2026, puis conduit à Paris par des policiers français. Il est présumé innocent.\n\nSelon une enquête de la BBC et de NPR, rapportée par Arab News, il était protégé à Beyrouth par les autorités américaines et libanaises, car il acceptait de parler de la disparition du journaliste américain Austin Tice. Washington l'avait pourtant sanctionné en 2014. En 2025, il a affirmé au réseau CNN que Tice avait été exécuté sur ordre d'Assad.\n\nAssad, son frère Maher et un général visés par les mêmes mandats restent en fuite. Le bilan de l'attaque de la Ghouta dépasse 1 400 morts, selon les États-Unis. On ignore la date d'un éventuel procès.",
+      "tweet": "🇫🇷👁️ GUERRE | Le Liban remet à la France un ex-conseiller d'Assad, visé par une enquête sur les attaques CHIMIQUES de 2013 près de Damas.\n\nIl aurait été protégé à Beyrouth par Washington, selon une enquête de la BBC et de NPR (Arab News).",
+      "image": null,
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1901007_0.jpeg.webp?VersionId=Gk5UqXSRk15dP07sb3ttkdIRX0vt5MZ1",
+        "page": "https://english.aawsat.com/node/5348711",
+        "media": "Asharq Al-Awsat en anglais",
+        "droits": "A general view of Damascus during the year's first sunrise on New Year's Day, after the ou",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "france",
+      "territoire": "interieur",
+      "lieu": "Paris",
+      "province": "IDF",
+      "pays": "France",
+      "lat": 49.01,
+      "lon": 2.55,
+      "categorie": "guerre",
+      "acteurs": [
+        "Ancien régime syrien"
+      ],
+      "cibles": [
+        "Civils syriens"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Sanctionné par Washington en 2014, il aurait ensuite été protégé par Washington.",
+        "Extradition rapide après près de deux ans à Beyrouth."
+      ],
+      "hypotheses": [
+        "Coopération judiciaire ordinaire.",
+        "Fin de son utilité dans le dossier Tice, hypothèse non établie."
+      ],
+      "dossier": null,
+      "tags": [
+        "Syrie",
+        "armes chimiques",
+        "Ghouta",
+        "Austin Tice"
+      ],
+      "sources": [
+        {
+          "titre": "France Opens Probe into ex-Assad Adviser after Extradition from Lebanon",
+          "media": "Asharq Al-Awsat en anglais",
+          "url": "https://english.aawsat.com/node/5348711",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Could the extradition of a former Assad adviser unlock justice for Syria’s chemical attack victims?",
+          "media": "Arab News",
+          "url": "https://www.arabnews.com/middle-east/could-the-extradition-of-a-former-assad-adviser-unlock-justice-for-syrias-chemical-attack-victims-3015046",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.013Z",
+      "maj": "2026-12-03T23:57:04.634Z"
+    },
+    {
+      "id": "2026-12-02-it-ricine-pietracatella-aucune-trace",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Italie : aucune trace de ricine dans la maison de deux femmes empoisonnées, selon des experts allemands",
+      "resume": "Le 2 décembre 2026, l'agence ANSA a rapporté que des experts de l'Institut Robert Koch, à Berlin, n'ont trouvé aucune trace de ricine sur 131 objets et au moins 70 aliments. Ils venaient de la maison de Pietracatella où vivaient une mère et sa fille, mortes empoisonnées un an plus tôt. Le parquet précise qu'aucun résultat n'est encore déposé.",
+      "details": "Au printemps 2026, le centre antipoison de Pavie a conclu que la ricine avait tué les deux femmes, d'abord crues victimes d'une intoxication alimentaire. Une enquête pour double meurtre prémédité a suivi.\n\nDes sources proches des enquêteurs disent que ce résultat ne change pas la piste : des restes d'aliments ont été jetés et des proches ont fait du ménage. Le 3 décembre, ANSA écrivait que les enquêteurs vérifiaient ce ménage; le service de santé local dit qu'il n'y a eu qu'un prélèvement d'échantillons. Cinq objets sont encore analysés. Cinq médecins font l'objet d'une enquête distincte pour homicide involontaire et sont présumés innocents. La provenance du poison et son auteur restent inconnus. Aucun lien avec un État n'est évoqué.",
+      "tweet": "🇮🇹👁️ SÉCURITÉ | Deux femmes meurent empoisonnées à la ricine en Italie, mais des experts ne trouvent AUCUNE trace du poison chez elles : 131 objets et 70 aliments testés.\n\nAuteur inconnu; le parquet attend le rapport officiel (ANSA).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Wedding_Nordufer_Robert_Koch_Institut-2.jpg/1280px-Wedding_Nordufer_Robert_Koch_Institut-2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Wedding_Nordufer_Robert_Koch_Institut-2.jpg",
+        "licence": "CC BY-SA 3.0",
+        "credit": "Fridolin freudenfett (Peter Kuley)",
+        "alt": "Façade de l'Institut Robert Koch à Berlin, en 2011."
+      },
+      "apercu": {
+        "url": "https://www.ansa.it/webimages/img_1280x720/2026/6/19/9dace5410fc8589f40ceffc0c3185978.jpg",
+        "page": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/nessuna-traccia-di-ricina-su-alimenti-e-reperti-della-casa-di-pietracatella_30c46149-c995-4cae-9b6a-29e5ae6ee0f6.html",
+        "media": "ANSA",
+        "droits": "ANSA",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "italie",
+      "territoire": "interieur",
+      "lieu": "Pietracatella",
+      "province": "MOL",
+      "pays": "Italie",
+      "lat": 41.58,
+      "lon": 14.87,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Deux résidentes de Pietracatella"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Poison établi dans les corps, mais introuvable dans la maison.",
+        "Des restes d'aliments ont été jetés et un ménage est à l'étude."
+      ],
+      "hypotheses": [
+        "Traces effacées par le ménage et les déchets jetés.",
+        "Empoisonnement survenu ailleurs, non établi.",
+        "Affaire privée sans dimension étrangère."
+      ],
+      "dossier": null,
+      "tags": [
+        "ricine",
+        "empoisonnement",
+        "Molise"
+      ],
+      "sources": [
+        {
+          "titre": "Morte avvelenate, nessuna traccia della ricina negli alimenti e nei reperti in casa dei Di Vita",
+          "media": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/02/nessuna-traccia-di-ricina-su-alimenti-e-reperti-della-casa-di-pietracatella_30c46149-c995-4cae-9b6a-29e5ae6ee0f6.html",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Ricina, ora si indaga sulle pulizie nella casa di Pietracatella",
+          "media": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/cronaca/2026/12/03/ricina-ora-si-indaga-sulle-pulizie-nella-casa-di-pietracatella_e198418e-f80a-4c40-a2da-4c8757e40caa.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.016Z",
+      "maj": "2026-12-03T23:57:04.981Z"
+    },
+    {
+      "id": "2026-12-02-ru-condamne-cheremetievo-trahison",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Russie : déjà condamné pour un projet d'explosion à Cheremetievo, un homme est poursuivi pour trahison",
+      "resume": "Mediazona a révélé le 2 décembre 2026 qu'un Russe de 30 ans, condamné à 15 ans pour un projet d'attentat à l'aéroport de Cheremetievo, est visé par une nouvelle affaire de trahison. Les faits reprochés ne sont pas connus. L'affaire date au plus tard du 16 septembre.",
+      "details": "La condamnation. En juillet 2024, un tribunal militaire lui inflige 15 ans de prison et 600 000 roubles d'amende pour tentative d'attentat et fabrication d'explosifs. Selon l'accusation, lui et un autre homme, condamné à 22 ans, voulaient faire sauter des réservoirs de carburant d'une station-service de l'aéroport. Ils auraient aussi fait la propagande du terrorisme sur Telegram. Les deux ont reconnu les faits.\n\nLes traces de coups. Mediazona écrit qu'il portait des traces de coups à sa première audience. Il avait dit : « Je ne suis pas pour l'Ukraine, j'ai pitié des gens. »\n\nLa nouvelle affaire. Le 16 septembre, le tribunal Lefortovski de Moscou ordonne sa détention provisoire. Son recours doit être examiné le 8 décembre par le tribunal de Moscou.\n\nInconnus. Le contenu de l'accusation n'est pas public. L'article ne donne pas la position de la défense ni d'explication officielle des traces de coups. Une seule source a été lue. Il est présumé innocent de trahison.",
+      "tweet": "🇷🇺👁️ RÉPRESSION | Condamné à 15 ans pour un projet d'explosion à l'aéroport de Moscou-Cheremetievo, un Russe est poursuivi pour TRAHISON.\n\nLes faits reprochés restent secrets. Présumé innocent, source unique (Mediazona).",
+      "image": null,
+      "apercu": {
+        "url": "https://s3.zona.media/08b6629c194fcac7296d550616939f7e.webp",
+        "page": "https://zona.media/news/2026/12/02/kovylkov",
+        "media": "Mediazona",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "interieur",
+      "lieu": "Moscou",
+      "province": "MOW",
+      "pays": "Russie",
+      "lat": 55.75,
+      "lon": 37.62,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Aéroport de Cheremetievo"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "La nouvelle affaire vise un homme déjà emprisonné.",
+        "Le contenu de l'accusation de trahison n'est pas connu.",
+        "Mediazona signale des traces de coups lors de la première affaire."
+      ],
+      "hypotheses": [
+        "L'enquête a trouvé des contacts avec un service étranger.",
+        "Les mêmes faits sont repris sous une accusation plus lourde.",
+        "Le dossier vient d'aveux ou de témoignages obtenus en détention."
+      ],
+      "dossier": null,
+      "tags": [
+        "Cheremetievo",
+        "trahison",
+        "Lefortovo"
+      ],
+      "sources": [
+        {
+          "titre": "На осужденного по делу о подготовке взрыва в Шереметьево Илью Ковылкова завели дело о госизмене",
+          "media": "Mediazona",
+          "url": "https://zona.media/news/2026/12/02/kovylkov",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.918Z"
+    },
+    {
+      "id": "2026-12-02-ua-ambassade-allemande-kyiv-drone",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : au moins 17 morts dans des frappes russes; un drone explose devant l'ambassade d'Allemagne",
+      "resume": "Le 2 décembre 2026, des frappes russes ont tué au moins 17 personnes en Ukraine, dont huit à Kyiv et six dans une gare routière de Kharkiv, selon les autorités ukrainiennes. Un drone a explosé devant l'ambassade d'Allemagne à Kyiv, sans blesser son personnel. Le 3 décembre, Berlin a convoqué l'ambassadeur russe. Moscou dit que rien ne prouve qu'un drone russe a causé les dégâts.",
+      "details": "Deux autres personnes ont été tuées à Zaporijjia et une à Poltava. À Kharkiv, au moins 13 personnes ont été blessées, selon le président Zelensky.\n\nDevant l'ambassade, des voitures ont brûlé. La façade a été endommagée et des vitres ont éclaté. La veille, des éclats avaient touché la résidence de l'ambassadeur britannique.\n\nLe ministre allemand Johann Wadephul dit ignorer la nature exacte du projectile et si l'attaque était ciblée. Le chancelier Merz attribue les dégâts aux attaques russes. L'ambassade de Russie à Berlin évoque une possible intervention de la défense antiaérienne ukrainienne et rejette l'accusation de viser des sites civils. Le 2 décembre, Moscou a de nouveau invité le Royaume-Uni et d'autres pays à évacuer leurs diplomates d'Ukraine.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | Un drone explose devant l'AMBASSADE d'Allemagne à Kyiv, lors de frappes russes qui tuent au moins 17 personnes en Ukraine, selon Kyiv.\n\nMoscou dit que Berlin n'a pas prouvé qu'il s'agit d'un drone russe (Anadolu).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/Embassy_of_Germany_in_Kyiv_2017.jpg/1280px-Embassy_of_Germany_in_Kyiv_2017.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Embassy_of_Germany_in_Kyiv_2017.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Tohaomg",
+        "alt": "L'ambassade d'Allemagne à Kyiv en 2017, avant la frappe."
+      },
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1899701.jpeg.webp?VersionId=QEyo6qrcdGNuVBwMBp_o2mhr0KxwS_9a",
+        "page": "https://english.aawsat.com/node/5348281",
+        "media": "Asharq Al-Awsat en anglais",
+        "droits": "Reuters",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Kyiv et Kharkiv",
+      "province": "KV",
+      "pays": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.51,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Civils",
+        "Ambassade d'Allemagne"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Deux sites diplomatiques occidentaux touchés en deux jours.",
+        "Berlin convoque l'ambassadeur tout en disant ignorer le type de projectile."
+      ],
+      "hypotheses": [
+        "Tir visant un autre bâtiment du centre de Kyiv.",
+        "Drone dévié ou abattu par la défense antiaérienne.",
+        "Pression voulue sur les diplomates occidentaux, non établie."
+      ],
+      "dossier": null,
+      "tags": [
+        "Kyiv",
+        "Kharkiv",
+        "ambassade",
+        "drones"
+      ],
+      "sources": [
+        {
+          "titre": "Russia Pounds Ukraine with Waves of Drones, Kills at Least 17",
+          "media": "Asharq Al-Awsat en anglais",
+          "url": "https://english.aawsat.com/node/5348281",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "L’Allemagne convoque l’ambassadeur russe après la chute d’un drone près de son ambassade à Kiev",
+          "media": "Anadolu - en français",
+          "url": "https://www.aa.com.tr/fr/politique/l-allemagne-convoque-l-ambassadeur-russe-apr%C3%A8s-la-chute-d-un-drone-pr%C3%A8s-de-son-ambassade-%C3%A0-kiev/4147164",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Merz reacts to Russian drone strike near German Embassy in Kyiv",
+          "media": "Ukrinform",
+          "url": "https://www.ukrinform.net/rubric-polytics/4191255-merz-reacts-to-russian-drone-strike-near-german-embassy-in-kyiv.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.012Z",
+      "maj": "2026-12-03T23:57:04.671Z"
+    },
+    {
+      "id": "2026-12-02-uk-sanctions-rassvet-gru-tokyo",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Londres sanctionne le réseau de satellites russe Rassvet et un officier présumé du GRU accusé d'achats secrets à Tokyo",
+      "resume": "Le 2 décembre 2026, le Royaume-Uni a annoncé 17 sanctions contre l'appareil militaire russe : 16 entités et une personne. Cinq sociétés développent Rassvet, présenté par Londres comme la réponse russe à Starlink. La personne visée est un officier présumé du GRU, le renseignement militaire russe. Londres l'accuse de s'être fait passer pour un employé d'Aeroflot afin d'acheter en secret des composants.",
+      "details": "L'annonce. Le ministère britannique des Affaires étrangères a publié ces mesures le jour où Ed Miliband, son ministre, rencontrait ses homologues de l'OTAN à Bruxelles. Londres se dit le premier pays de l'OTAN à sanctionner le principal développeur et exploitant de Rassvet.\n\nRassvet. Selon Londres, ce système doit améliorer les communications militaires russes, les frappes à longue portée et l'emploi de drones. S'il devient opérationnel, il pourrait rendre les drones plus difficiles à brouiller et permettre de corriger leur trajectoire en vol.\n\nL'officier présumé. Il appartiendrait à la 20e direction du GRU. Londres l'accuse d'avoir dirigé un réseau clandestin d'achat d'équipements utilisés dans des missiles et des drones russes. Le communiqué situe à Tokyo ces achats de technologie étrangère.\n\nLes autres cibles. Huit sociétés fournissent des biens de la liste prioritaire du G7. Deux soutiennent le secteur russe de l'information et des communications. La dernière, installée au Togo, exploite le service de paiement AMANI AI, lié selon Londres au réseau A7. Ce réseau servirait à payer des fournisseurs étrangers de l'industrie militaire.\n\nInconnus. Le communiqué ne publie pas les preuves. Il ne donne ni la réaction de Moscou, ni celle des personnes et sociétés visées. Il ne fait état d'aucune poursuite pénale.",
+      "tweet": "🇬🇧🇷🇺👁️ SANCTIONS | Londres accuse un officier présumé du GRU d'avoir joué l'employé d'Aeroflot pour acheter en SECRET des pièces de missiles et de drones.\n\nCinq sociétés du « Starlink russe » sont aussi visées (gouvernement britannique).",
+      "image": {
+        "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Soyuz_2.1b_GLONASS-K2_13L_launch_01.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Soyuz_2.1b_GLONASS-K2_13L_launch_01.jpg",
+        "licence": "CC BY 4.0",
+        "credit": "Ministry of Defence of the Russian Federation",
+        "alt": "Décollage d'une fusée russe Soyouz 2.1b portant un satellite Glonass, en août 2023 (image d'illustration)."
+      },
+      "apercu": null,
+      "veille": "royaume-uni",
+      "territoire": "etranger",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.5,
+      "lon": -0.13,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Industrie militaire russe",
+        "Réseaux d'achat de technologie"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Selon Londres, une couverture de compagnie aérienne civile aurait servi à des achats militaires.",
+        "Une société installée au Togo se retrouve dans un montage lié à l'effort de guerre russe."
+      ],
+      "hypotheses": [
+        "Londres vise des maillons réels d'un réseau d'achat militaire.",
+        "Certaines sociétés visées ont aussi une activité civile ordinaire.",
+        "L'annonce sert aussi un message politique pendant la réunion de l'OTAN."
+      ],
+      "dossier": null,
+      "tags": [
+        "Rassvet",
+        "GRU",
+        "A7",
+        "sanctions",
+        "satellites"
+      ],
+      "sources": [
+        {
+          "titre": "UK targets Kremlin’s attempts to weaponise space with new round of sanctions",
+          "media": "Gouvernement britannique",
+          "url": "https://www.gov.uk/government/news/uk-targets-kremlins-attempts-to-weaponise-space-with-new-round-of-sanctions",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:56:39.017Z"
     },
     {
       "id": "2026-12-02-us-iran-operation-economic-outcast-100-jours",
@@ -53184,6 +54908,412 @@
       "origine": "rapports",
       "cree": "2026-12-03T20:30:07.018Z",
       "maj": "2026-12-03T22:01:39.640Z"
+    },
+    {
+      "id": "2026-12-03-dk-france-dissuasion-nucleaire",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le Danemark annonce la signature à Paris d'une déclaration sur la dissuasion nucléaire française",
+      "resume": "Le 3 décembre 2026, le bureau de la première ministre danoise a annoncé que Mette Frederiksen se rendait à Paris pour signer avec Emmanuel Macron une déclaration d'intention sur la dissuasion nucléaire. Elle invoque la guerre en Ukraine et des actes russes de sabotage en Europe, y compris au Danemark.",
+      "details": "Mette Frederiksen dit que l'accord complète la mission nucléaire de l'OTAN. Elle cite aussi des cyberattaques et des attentats en Europe. Le communiqué rappelle la participation française à l'exercice Arctic Endurance, plus tôt dans l'année.\n\nLe communiqué annonce la signature; il ne donne ni le texte ni les engagements précis.",
+      "tweet": "🇩🇰🇫🇷👁️ SÉCURITÉ | Le Danemark annonce une déclaration avec la France sur la dissuasion NUCLÉAIRE.\n\nLa première ministre cite la guerre en Ukraine et des sabotages russes, « aussi sur le sol danois ». Elle dit compléter l'OTAN (gouvernement danois).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mette_Frederiksen_-_July_2025.jpg/1280px-Mette_Frederiksen_-_July_2025.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Mette_Frederiksen_-_July_2025.jpg",
+        "licence": "CC BY 4.0",
+        "credit": "European Parliament",
+        "alt": "La première ministre danoise Mette Frederiksen au Parlement européen, en juillet 2025."
+      },
+      "apercu": null,
+      "veille": "danemark",
+      "territoire": "etranger",
+      "lieu": "Paris",
+      "province": null,
+      "pays": "France",
+      "lat": 48.87,
+      "lon": 2.32,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Danemark",
+        "France"
+      ],
+      "cibles": [
+        "Défense de l'Europe"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le contenu précis de la déclaration n'est pas publié dans le communiqué."
+      ],
+      "hypotheses": [
+        "Geste politique envers Moscou.",
+        "Volonté de dépendre moins de la protection américaine, non dite dans le communiqué."
+      ],
+      "dossier": null,
+      "tags": [
+        "nucléaire",
+        "dissuasion",
+        "Danemark",
+        "France"
+      ],
+      "sources": [
+        {
+          "titre": "Statsministeren mødes med Frankrigs præsident for at indgå aftale om nuklear afskrækkelse",
+          "media": "Bureau de la première ministre du Danemark",
+          "url": "https://www.stm.dk/presse/pressemeddelelser/2026/statsministeren-moedes-med-frankrigs-praesident-for-at-indgaa-aftale-om-nuklear-afskraekkelse/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.014Z",
+      "maj": "2026-12-03T23:56:39.014Z"
+    },
+    {
+      "id": "2026-12-03-fr-faux-document-macron-burnham-moscou",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Moscou convoque les ambassadeurs français et britannique à propos d'un document que Paris et Londres disent faux",
+      "resume": "Le 3 décembre 2026, l'Élysée a qualifié de « faux grossier » une transcription d'un entretien entre Emmanuel Macron et Andy Burnham. Moscou s'en est servi pour convoquer les ambassadeurs de France et du Royaume-Uni. Selon l'agence Anadolu, les captures citées par la presse française portent la date du 16 octobre 2008.",
+      "details": "Le document. Il circule depuis le 2 décembre dans des médias russes et sur les réseaux sociaux. Il prête à Emmanuel Macron l'intention de prolonger la guerre en Ukraine au moins jusqu'en 2029. Il prête à Andy Burnham le souhait que la Russie perde la Crimée et Kaliningrad. Aucun des deux n'était en fonction en 2008.\n\nCe que dit Moscou. Sergueï Lavrov affirme avoir « toutes les raisons de croire » que le texte est authentique. Il place l'entretien au 16 octobre 2026 et accuse les deux dirigeants de vouloir se disculper. Maria Zakharova a confirmé la convocation à l'agence TASS. Dmitri Peskov voit dans ces propos une menace pour le littoral russe de la mer Noire.\n\nCe que disent Paris et Londres. Downing Street dément aussi et rappelle que ses comptes rendus officiels sont publics.\n\nLe contexte. Paris et Londres doivent présider le 4 décembre une conférence sur la flotte fantôme russe.\n\nInconnus. L'auteur du document et sa première publication ne sont pas connus. La source lue est une seule dépêche, qui cite la presse française et TASS.",
+      "tweet": "🇫🇷🇷🇺👁️ INGÉRENCE | Moscou convoque les ambassadeurs français et britannique pour un document que l'Élysée appelle un « FAUX grossier ».\n\nLavrov le dit authentique. Les captures sont datées de 2008 (agence Anadolu).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_%2827-10-2025%29.jpg/1280px-%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_%2827-10-2025%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9B%D0%B0%D0%B2%D1%80%D0%BE%D0%B2_%2827-10-2025%29.jpg",
+        "licence": "CC BY 4.0",
+        "credit": "Вячеслав Прокофьев / Пресс-служба Президента РФ / ТАСС",
+        "alt": "Sergueï Lavrov, ministre russe des Affaires étrangères, en octobre 2025."
+      },
+      "apercu": {
+        "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/03/thumbs_b_c_aca07087acc8f07f29f43d889a9d361c.jpg",
+        "page": "https://www.aa.com.tr/fr/politique/ukraine-paris-d%C3%A9ment-le-document-attribu%C3%A9-%C3%A0-macron-et-burnham-qui-a-motiv%C3%A9-la-convocation-des-ambassadeurs/4147258",
+        "media": "Agence Anadolu",
+        "droits": "Anadolu",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "france",
+      "territoire": "mixte",
+      "lieu": "Moscou",
+      "province": null,
+      "pays": "Russie",
+      "lat": 55.75,
+      "lon": 37.62,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Emmanuel Macron",
+        "Andy Burnham",
+        "Soutien à l'Ukraine"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Les captures portent une date de 2008, quand aucun des deux dirigeants n'était en poste.",
+        "Un État convoque deux ambassadeurs sur la base d'un texte que les deux pays démentent.",
+        "L'affaire sort juste avant une conférence sur la flotte fantôme russe."
+      ],
+      "hypotheses": [
+        "La date de 2008 est une erreur d'affichage ou de saisie.",
+        "Le document a été fabriqué pour nuire à Paris et à Londres avant la conférence.",
+        "Moscou a été trompé par un faux venu d'un tiers."
+      ],
+      "dossier": null,
+      "tags": [
+        "Macron",
+        "Burnham",
+        "Lavrov",
+        "faux document",
+        "flotte fantôme"
+      ],
+      "sources": [
+        {
+          "titre": "Ukraine : Paris dément le document attribué à Macron et Burnham qui a motivé la convocation des ambassadeurs",
+          "media": "Agence Anadolu",
+          "url": "https://www.aa.com.tr/fr/politique/ukraine-paris-d%C3%A9ment-le-document-attribu%C3%A9-%C3%A0-macron-et-burnham-qui-a-motiv%C3%A9-la-convocation-des-ambassadeurs/4147258",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.016Z",
+      "maj": "2026-12-03T23:57:05.012Z"
+    },
+    {
+      "id": "2026-12-03-no-pst-storskog-avertissement",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Norvège : le PST avertit à la frontière de Storskog que les services russes peuvent faire pression sur les voyageurs",
+      "resume": "Depuis le 3 décembre 2026, des écrans avertissent les voyageurs à Storskog, seul passage ouvert entre la Norvège et la Russie. Le service de renseignement intérieur (PST) dit que des personnes ont vécu en Russie des situations proches d'un interrogatoire. On les a questionnées sur des personnes en Norvège et sur leurs opinions politiques.",
+      "details": "L'avertissement. Il paraît en norvégien, en anglais et en russe. Selon Johan Roaldsnes, chef du PST au Finnmark, la dernière année montre que la Russie accepte plus de risques.\n\nLes pressions. Le PST parle de menaces pour faire accomplir des missions, ou pour obtenir des informations sur les milieux en exil en Norvège et en Europe. Il y voit de la répression transnationale et une partie du renseignement russe contre la Norvège.\n\nLe motif. Le service cite une série d'événements graves en Europe, sans les nommer.\n\nInconnus. Le nombre de personnes interrogées, leurs noms et les dates ne sont pas donnés. Aucune réponse russe ne figure dans le communiqué.",
+      "tweet": "🇳🇴🇷🇺👁️ ESPIONNAGE | La Norvège avertit les voyageurs à sa frontière : en Russie, des gens ont vécu une sorte d'INTERROGATOIRE.\n\nOn les a questionnés sur des personnes en Norvège et sur la politique (le PST).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Storskog_Grenze.jpg/1280px-Storskog_Grenze.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Storskog_Grenze.jpg",
+        "licence": "CC BY 3.0",
+        "credit": "Clemensfranz",
+        "alt": "Le poste-frontière norvégien de Storskog en 2007."
+      },
+      "apercu": {
+        "url": "https://www.pst.no/wp-content/uploads/2026/02/pst_share_1.jpg",
+        "page": "https://www.pst.no/personer-pa-reise-i-russland-kan-bli-utsatt-for-russisk-etterretning/",
+        "media": "PST",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "norvege",
+      "territoire": "interieur",
+      "lieu": "Storskog",
+      "province": null,
+      "pays": "Norvège",
+      "lat": 69.66,
+      "lon": 30.21,
+      "categorie": "repression-transnationale",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Voyageurs",
+        "Exilés en Norvège"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "L'avertissement paraît trois jours après la fermeture des passages routiers de l'Estonie."
+      ],
+      "hypotheses": [
+        "Il s'agit de contrôles frontaliers russes ordinaires.",
+        "Les services russes cherchent des informateurs dans la diaspora."
+      ],
+      "dossier": null,
+      "tags": [
+        "PST",
+        "Storskog",
+        "Russie",
+        "voyageurs"
+      ],
+      "sources": [
+        {
+          "titre": "Personer på reise i Russland kan bli utsatt for russisk etterretning",
+          "media": "PST",
+          "url": "https://www.pst.no/personer-pa-reise-i-russland-kan-bli-utsatt-for-russisk-etterretning/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.952Z"
+    },
+    {
+      "id": "2026-12-03-sa-officiers-syriens-morts-exercice-naval",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Arabie saoudite : des officiers syriens tués et blessés pendant un exercice naval commun",
+      "resume": "Le 3 décembre 2026, le ministère saoudien de la Défense a annoncé que plusieurs officiers syriens avaient été tués et blessés pendant un exercice avec la marine saoudienne. La cause n'est pas donnée. Une commission d'enquête commune est créée.",
+      "details": "L'annonce. Le porte-parole Turki Al-Malki a présenté les condoléances du ministère à la Défense syrienne et aux familles. Il a dit que les blessés recevaient tous les soins nécessaires. La commission commune doit établir les causes de l'incident.\n\nInconnus. Le texte lu ne donne ni le lieu, ni la date exacte de l'accident, ni le nombre de morts et de blessés, ni le type d'exercice. Il ne parle ni d'attaque ni d'un tiers. Un titre du Saudi Gazette signale aussi ces décès; son article n'a pas été lu. Le média est proche du pouvoir saoudien.",
+      "tweet": "🇸🇦🇸🇾👁️ SÉCURITÉ | Plusieurs officiers syriens ont été TUÉS pendant un exercice naval avec l'Arabie saoudite, annonce Riyad.\n\nNi la cause ni le bilan exact ne sont donnés. Une enquête commune est ouverte (Asharq Al-Awsat).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Royal_Saudi_Navy_frigate_Al_Dammam_%28816%29_in_May_2014.JPG/1280px-Royal_Saudi_Navy_frigate_Al_Dammam_%28816%29_in_May_2014.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:Royal_Saudi_Navy_frigate_Al_Dammam_(816)_in_May_2014.JPG",
+        "licence": "Public domain",
+        "credit": "U.S. Navy",
+        "alt": "La frégate saoudienne Al Dammam en mer et un hélicoptère, en mai 2014 (image d'illustration)."
+      },
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1900659_0.jpeg.webp?VersionId=UeV.m..dfikdoSmcrDNAdoaj67MMuEnk",
+        "page": "https://english.aawsat.com/node/5348660",
+        "media": "Asharq Al-Awsat",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Lieu non précisé",
+      "province": null,
+      "pays": "Arabie saoudite",
+      "lat": null,
+      "lon": null,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Officiers syriens"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Ni le lieu, ni la cause, ni le bilan ne sont publiés.",
+        "L'accident survient pendant les tirs houthis contre l'Arabie saoudite."
+      ],
+      "hypotheses": [
+        "Un accident d'entraînement ordinaire.",
+        "Une erreur de manœuvre ou un défaut de matériel.",
+        "Une cause hostile que l'enquête devrait établir; rien ne l'indique ici."
+      ],
+      "dossier": null,
+      "tags": [
+        "Syrie",
+        "marine saoudienne",
+        "exercice"
+      ],
+      "sources": [
+        {
+          "titre": "Saudi Defense Ministry: Syrian Officers Killed, Injured During Joint Naval Exercise",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5348660",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.791Z"
+    },
+    {
+      "id": "2026-12-03-sa-riyad-tour-missile-debris",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Riyad : quatre blessés dans une tour de bureaux touchée par les débris d'un missile attribué aux Houthis",
+      "resume": "Le 3 décembre 2026 à 1 h 59, les secours saoudiens sont intervenus dans une tour de bureaux de Riyad touchée par des débris. La Protection civile dit qu'ils viennent d'un missile de croisière des Houthis, détruit en vol. Deux Saoudiens et deux résidents égyptiens ont été blessés, de façon légère à modérée.",
+      "details": "L'attaque. Selon Turki Al-Maliki, porte-parole de la coalition menée par l'Arabie saoudite, la défense aérienne a abattu le missile et les débris sont tombés sur la tour.\n\nLes autres tirs. La coalition dit avoir aussi intercepté un missile de croisière vers l'ouest du royaume et un missile balistique vers Jazan. Elle dit avoir détruit un lanceur à Hajjah, au Yémen.\n\nInconnus. La tour n'est pas nommée et la cible visée n'est pas connue. Les textes lus viennent de médias saoudiens et ne donnent pas la version des Houthis.",
+      "tweet": "🇸🇦🇾🇪👁️ GUERRE | Les débris d'un missile tombent sur une TOUR DE BUREAUX à Riyad : quatre blessés.\n\nL'Arabie saoudite attribue le missile aux Houthis et dit l'avoir abattu en vol (Protection civile saoudienne).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_%28KAFD%29_and_the_famous_Kingdom_Tower_.jpg/1280px-Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_%28KAFD%29_and_the_famous_Kingdom_Tower_.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_%28KAFD%29_and_the_famous_Kingdom_Tower_.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "B.alotaby",
+        "alt": "Vue de Riyad au coucher du soleil en 2016."
+      },
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-12/1900110_0.jpeg.webp?VersionId=z_9PxLfKb2DAouMqiZI_DFUsp.M_u9xO",
+        "page": "https://english.aawsat.com/node/5348466",
+        "media": "Asharq Al-Awsat",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Riyad",
+      "province": null,
+      "pays": "Arabie saoudite",
+      "lat": 24.71,
+      "lon": 46.68,
+      "categorie": "guerre",
+      "acteurs": [
+        "Houthis"
+      ],
+      "cibles": [
+        "Riyad"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Ni la tour ni la cible visée ne sont nommées."
+      ],
+      "hypotheses": [
+        "La tour a été touchée par hasard par les débris.",
+        "Le missile visait ce quartier."
+      ],
+      "dossier": null,
+      "tags": [
+        "Houthis",
+        "Riyad",
+        "missile"
+      ],
+      "sources": [
+        {
+          "titre": "Saudi Civil Defense: Four Injured at Riyadh Office Tower by Debris from Intercepted Houthi Missile",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5348466",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Missiles launched by Houthi militia toward Western region and Jazan intercepted",
+          "media": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/666700/saudi-arabia/missiles-launched-by-houthi-militia-toward-western-region-and-jazan-intercepted",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:57:04.835Z"
+    },
+    {
+      "id": "2026-12-03-tr-mumcu-mossad-aeroport-esenboga",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Assassinat d'Uğur Mumcu : un tribunal d'Ankara demande si les contrôles d'Esenboğa étaient en panne le jour du meurtre",
+      "resume": "Selon l'ONG MLSA le 3 décembre 2026, un tribunal d'Ankara a demandé des vérifications sur l'aéroport d'Esenboğa le 24 janvier 1993, jour du meurtre du journaliste Uğur Mumcu. Un général retraité venait de répéter ses accusations contre le Mossad, le renseignement israélien. Il dit s'appuyer surtout sur des sources ouvertes; ses affirmations ne sont pas prouvées.",
+      "details": "Le procès. Le procès Umut porte sur 22 meurtres non élucidés, dont ceux d'Uğur Mumcu, Ahmet Taner Kışlalı, Muammer Aksoy et Bahriye Üçok. La 15e audience a eu lieu devant la 5e cour criminelle d'Ankara.\n\nLe témoin. Erdoğan Karakuş, général retraité de l'armée de l'air, avait dit à la télévision le 6 décembre 2023 que cinq personnes, présentées par lui comme des agents du Mossad, avaient quitté le pays par Esenboğa. Il affirme que des membres du réseau FETÖ ont coupé un moment les appareils de contrôle des passeports. Il dit tenir cela de sources ouvertes, surtout d'un livre de Güldal Mumcu. Il parle aussi d'une lettre anonyme reçue, évoquant une panne et le passage rapide de cinq ou six étrangers.\n\nLa décision. Le tribunal demande à l'aéroport si un système de sécurité ou de passeports est tombé en panne ce jour-là, de quelle façon, et qui dirigeait la sécurité. La prochaine audience est prévue le 8 septembre 2027.\n\nInconnus. La demande vérifie une affirmation; elle ne dit pas que le tribunal y croit. Une seule source a été lue et elle ne donne pas de réponse d'Israël. Rien n'indique que les registres de 1993 existent encore.",
+      "tweet": "🇹🇷👁️ SÉCURITÉ | Journaliste tué en 1993 : un tribunal turc demande si les contrôles de passeports d'Ankara étaient EN PANNE ce jour-là.\n\nUn général retraité accuse le Mossad, sans preuve publique. Source unique : l'ONG MLSA.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Esenbo%C4%9Fa_Airport_Domestic_and_International_Terminal_%281%29.jpg/1280px-Esenbo%C4%9Fa_Airport_Domestic_and_International_Terminal_%281%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Esenbo%C4%9Fa_Airport_Domestic_and_International_Terminal_(1).jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Vasyatka1",
+        "alt": "Terminal de l'aéroport d'Esenboğa à Ankara, en 2015."
+      },
+      "apercu": null,
+      "veille": "turquie",
+      "territoire": "interieur",
+      "lieu": "Ankara",
+      "province": "ANK",
+      "pays": "Turquie",
+      "lat": 39.93,
+      "lon": 32.86,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Uğur Mumcu",
+        "Journalistes"
+      ],
+      "statut": "non-verifie",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Une panne alléguée des contrôles n'est vérifiée que plus de trente ans après.",
+        "Le témoin s'appuie sur un livre et une lettre anonyme."
+      ],
+      "hypotheses": [
+        "Aucune panne n'a eu lieu et le récit est faux.",
+        "Une panne banale a été liée au meurtre après coup.",
+        "Les auteurs du meurtre ont bien quitté le pays par l'aéroport."
+      ],
+      "dossier": null,
+      "tags": [
+        "Uğur Mumcu",
+        "procès Umut",
+        "Esenboğa"
+      ],
+      "sources": [
+        {
+          "titre": "Court hears witness Karakuş in Umut trial, orders inquiry into Esenboğa Airport",
+          "media": "MLSA",
+          "url": "https://www.mlsaturkey.com/en/court-hears-witness-karakus-in-umut-trial-orders-inquiry-into-esenboga-airport",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-03T23:56:39.017Z",
+      "maj": "2026-12-03T23:56:39.017Z"
     },
     {
       "id": "2026-12-03-ua-tatar-crimee-cancer-mort-arkhangelsk",
