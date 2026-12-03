@@ -160,7 +160,7 @@
                 }
               }
             }, 'Copier le tweet'),
-            h('p', { class: 'note-analyse' }, 'La théorie est une hypothèse, pas un fait établi.')
+            h('p', { class: 'note-analyse' }, 'La dernière partie est une interprétation, pas un fait établi.')
           )
         : null,
 

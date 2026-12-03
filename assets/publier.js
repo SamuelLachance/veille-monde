@@ -111,7 +111,7 @@ ${u}`;
       h('div', { class: 'pub-haut' }, rang ? h('span', { class: 'pub-rang' }, String(rang)) : null, h('span', { class: 'pub-type ' + c.type }, c.type === 'signal' ? 'Nouveau rapport' : 'Fiche vérifiée'), h('span', { class: 'direct-meta' }, V.nomPays(c.pays))),
       h('h3', { class: 'direct-titre' }, c.titre),
       h('p', { class: 'direct-pourquoi' }, c.pourquoi.join(' · ')),
-      c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique, sans théorie : lisez la source avant de publier.') : null,
+      c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
         h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(V.tweetAvecSource(zone.value, sourceDe(c))); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),

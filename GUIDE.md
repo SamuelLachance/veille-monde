@@ -97,9 +97,10 @@ un texte qui garde des marques certaines. Il complète la réécriture par le sk
 - **Les faits rapportés** (`resume`, `details`) : registre professionnel. Chiffres, dates,
   noms, citations, négations et attributions (« selon… ») restent identiques. Rien n'est ajouté.
 - **Tweet** (`tweet`, 250 caractères au plus; le site ajoute le lien de la source) : les faits
-  exacts et attribués, puis « Théorie : », critique et directe, à l'indicatif, sans conditionnel.
+  exacts et attribués, puis la théorie, sans étiquette, en fin de tweet : affirmative et forte, à l'indicatif, sans conditionnel.
   Elle accuse un État, un service, une institution, une entreprise ou un groupe appuyé par la fiche.
-  Elle ne vise jamais un particulier ni une communauté. Sans indice : « Théorie : auteur inconnu. »
+  Elle ne vise jamais un particulier ni une communauté. Sans indice : « Auteur inconnu. » « Mon avis : » la précède
+  si le statut est accusations, démenti ou non vérifié, ou si elle vise une entreprise.
 
 ## Tenir le registre à jour
 
