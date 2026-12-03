@@ -3,11 +3,16 @@ on:
   schedule:
     - cron: '3,13,23,33,43,53 * * * *'
   workflow_dispatch:
+    inputs:
+      secondes:
+        description: Durée du relevé continu
+        default: '2400'
   push:
     branches: [main]
     paths: ['data/flux/**', 'lib/flux.js', 'outils/collecter.js', '.github/workflows/releve.yml']
 permissions:
   contents: write
+  actions: write # pour lancer le relevé suivant
 concurrency:
   group: releve
   cancel-in-progress: false
@@ -33,9 +38,10 @@ jobs:
       - name: Relever en continu
         env:
           JETON: ${{ github.token }}
+          DUREE: ${{ inputs.secondes || '2400' }}
         run: |
           set -uo pipefail
-          fin=$((SECONDS + 2400)); echecs=0
+          fin=$((SECONDS + DUREE)); echecs=0
           while [ $SECONDS -lt $fin ]; do
             debut=$SECONDS
             if node outils/collecter.js --minutes 4; then
@@ -45,5 +51,11 @@ jobs:
                 git push -q --force "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}.git" flux ) && echecs=0 || echecs=$((echecs+1))
             else echecs=$((echecs+1)); fi
             [ $echecs -ge 3 ] && { echo "::error::Trois relevés ratés de suite"; exit 1; }
-            pause=$((300 - (SECONDS - debut))); [ $pause -gt 0 ] && sleep $pause
+            pause=$((300 - (SECONDS - debut))); [ $pause -gt 0 ] && [ $((SECONDS + pause)) -lt $fin ] && sleep $pause
           done
+      # L'horaire de GitHub saute des passages : chaque relevé réussi lance le suivant. Pour tout arrêter : désactiver ce flux de travail.
+      - name: Lancer le relevé suivant
+        if: success()
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run releve.yml -R "$GITHUB_REPOSITORY" --ref main
