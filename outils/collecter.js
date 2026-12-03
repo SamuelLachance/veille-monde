@@ -292,11 +292,23 @@ async function principal() {
         id: x.id, source: s.id, service: s.nom, famille: s.famille || 'police', pays: s.pays, region: s.region || null,
         regles: 2, titre: x.titre, lien: x.lien, agence: x.agence || undefined, date: x.date || x.vu, dateConnue: Boolean(x.date), vu: x.vu,
         note: res.note, niveau: res.niveau, themes: res.themes, etats: res.etats.map((y) => y.id), raisons: res.raisons,
-        texteLu: lu, motifNonLu: lu ? undefined : motif || undefined
+        extrait: String(element.page || x.texte || x.resume || '').slice(0, 1800), texteLu: lu, motifNonLu: lu ? undefined : motif || undefined
       });
     }
   });
   etat.attente = reste.slice(0, 6000);
+
+  // Rapports retenus avant l'ajout de l'extrait : on le complète peu à peu.
+  let complements = 0;
+  await enParallele([...signaux.values()].filter((x) => x.extrait == null && (x.essaisExtrait || 0) < 3).slice(0, 60), 6, async (x) => {
+    try {
+      x.extrait = (await lirePage(x.lien)).slice(0, 1800);
+      complements++;
+    } catch {
+      x.essaisExtrait = (x.essaisExtrait || 0) + 1;
+    }
+  });
+  if (complements) console.log(complements + ' extraits complétés');
 
   // 3. Recoupement avec le registre, ménage, écriture.
   const duRegistre = new Map();

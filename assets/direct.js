@@ -70,7 +70,7 @@
     const liste = d.signaux.map((s) => {
       const mots = (s.raisons || []).filter((r) => r.points > 0).slice(0, 4).map((r) => `« ${r.mot.replace(/\*/g, '…')} »`).join(', ');
       const acteurs = (s.etats || []).map((x) => ACTEUR[x]).filter(Boolean);
-      const e = { id: 'direct-' + s.id, signal: s, service: s.service, date: V.jourLocal(s.date), tri: s.date, date_precision: 'jour', titre: s.titre, resume: `Repéré pour : ${mots || 'source à fort intérêt'}.`, details: '', veille: s.pays, territoire: '', lieu: s.region ? V.nomRegion(s.pays, s.region) : V.nomPays(s.pays), pays: V.nomPays(s.pays), province: s.region, categorie: CATEGORIE[s.themes[0]] || 'inexplique', acteurs: acteurs.length ? acteurs : ['Inconnu'], cibles: [], statut: 'non-verifie', fiabilite: '', suspicion: 1, anomalies: [], hypotheses: [], dossier: null, tags: [], sources: [{ titre: s.titre, media: s.service, url: s.lien }], cree: s.vu };
+      const e = { id: 'direct-' + s.id, signal: s, service: s.service, date: V.jourLocal(s.date), tri: s.date, date_precision: 'jour', titre: s.titre, resume: (s.extrait || '').trim() ? s.extrait.trim().slice(0, 260) + (s.extrait.trim().length > 260 ? '…' : '') : `Repéré pour : ${mots || 'source à fort intérêt'}.`, details: (s.extrait || '').trim().length > 260 ? '…' + s.extrait.trim().slice(260) + (s.extrait.length >= 1800 ? '… (suite dans le rapport officiel)' : '') : '', pourquoi: `Repéré pour : ${mots || 'source à fort intérêt'}. ${s.texteLu ? 'Texte complet lu par le programme.' : 'Titre et résumé seulement.'}`, tweet: V.brouillonSignal ? V.brouillonSignal(s) : '', suivi: '', maj: s.vu, veille: s.pays, territoire: '', lieu: s.region ? V.nomRegion(s.pays, s.region) : V.nomPays(s.pays), pays: V.nomPays(s.pays), province: s.region, categorie: CATEGORIE[s.themes[0]] || 'inexplique', acteurs: acteurs.length ? acteurs : ['Inconnu'], cibles: [], statut: 'non-verifie', fiabilite: '', suspicion: 1, anomalies: [], hypotheses: [], dossier: null, tags: [], sources: [{ titre: s.titre, media: s.service, url: s.lien }], cree: s.vu };
       e._txt = V.simplifier([e.titre, s.service, s.agence, e.lieu, e.pays, ...e.acteurs].join(' '));
       etat.parId.set(e.id, e);
       return e;
@@ -78,19 +78,6 @@
     cache = { source: d, liste };
     return liste;
   }
-
-  V.ficheSignal = function (e) {
-    const s = e.signal;
-    const url = V.urlSure(s.lien);
-    return h('div', { class: 'detail' },
-      h('span', { class: 'direct-niveau ' + s.niveau }, s.niveau === 'prioritaire' ? 'Prioritaire' : 'À examiner'),
-      h('h2', { id: 'tiroir-titre' }, e.titre),
-      h('div', { class: 'quand' }, `${s.dateConnue === false ? 'Vu le ' : ''}${V.formaterDate(e.date, 'jour')} · ${e.lieu}`),
-      h('section', null, h('h3', null, 'Le rapport'), h('p', null, `Publié par : ${s.service}${s.agence && s.agence !== s.service ? ' — ' + s.agence : ''}.`), url ? h('p', null, h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, 'Lire le rapport officiel')) : null, h('p', null, s.texteLu ? 'Le programme a lu le texte complet.' : `Le programme n’a lu que le titre et le résumé${s.motifNonLu ? ` (${s.motifNonLu})` : ''}.`)),
-      h('section', null, h('h3', null, 'Pourquoi il est ici'), h('ul', null, (s.raisons || []).filter((r) => r.points > 0).map((r) => h('li', null, `« ${r.mot.replace(/\*/g, '…')} » dans le ${r.ou}`))), (s.etats || []).length ? h('p', null, `Pays cités : ${s.etats.map((x) => nomDe(D.donnees.etats, x)).join(', ')}.`) : null),
-      s.registre && etat.parId.has(s.registre) ? h('button', { class: 'bouton', type: 'button', onclick: () => V.ouvrirEvenement(s.registre) }, 'Voir la fiche vérifiée') : null,
-      h('p', { class: 'note-analyse' }, 'Rapport non vérifié. Toute personne nommée est présumée innocente.'));
-  };
 
   function rendreDirect(liste) {
     if (!enCours && (!D.donnees ? !D.erreur : Date.now() - D.charge > RELANCE_MS)) charger();

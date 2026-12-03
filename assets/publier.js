@@ -20,6 +20,15 @@
     return `${debut}${titre.length > place ? titre.slice(0, place - 1).join('') + '…' : s.titre} »\n\n${s.lien}`;
   }
 
+  /* Le lien vers la source est toujours dans le message, même après une retouche. */
+  V.tweetAvecSource = function (texte, url) {
+    const u = V.urlSure(url);
+    return !u || texte.includes(u) ? texte : `${texte.trimEnd()}
+
+${u}`;
+  };
+  const sourceDe = (c) => (c.type === 'signal' ? c.x.lien : (c.x.sources.find((s) => V.urlSure(s.url)) || {}).url);
+
   function candidats() {
     const l = [];
     const sujets = new Set();
@@ -42,7 +51,9 @@
     }
     for (const c of l) {
       const m = M.suivi[c.cle];
-      if (m && m.texte) c.texte = m.texte;
+      if (m && m.texte && m.base === c.texte) c.texte = m.texte;
+      c.base = c.type === 'fiche' ? c.x.tweet : c.texte;
+      c.texte = V.tweetAvecSource(c.texte, sourceDe(c));
       c.etat = (m && m.etat) || '';
       c.quand = m && m.quand;
     }
@@ -79,18 +90,18 @@
     const compte = h('span', { class: 'pub-compte', 'aria-live': 'off' });
     const bPublier = h('button', { class: 'bouton principal', type: 'button' }, 'Ouvrir dans X');
     const maj = () => {
-      const n = compter(zone.value);
+      const n = compter(V.tweetAvecSource(zone.value, sourceDe(c)));
       compte.textContent = `${n} / 280`;
       compte.classList.toggle('trop', n > 280);
       bPublier.disabled = n > 280 || !zone.value.trim();
     };
     zone.addEventListener('input', () => {
       c.texte = zone.value;
-      M.suivi[c.cle] = { ...(M.suivi[c.cle] || {}), texte: zone.value };
+      M.suivi[c.cle] = { ...(M.suivi[c.cle] || {}), texte: zone.value, base: c.base };
       garder();
       maj();
     });
-    bPublier.addEventListener('click', () => window.open('https://x.com/intent/post?text=' + encodeURIComponent(zone.value), '_blank', 'noopener'));
+    bPublier.addEventListener('click', () => window.open('https://x.com/intent/post?text=' + encodeURIComponent(V.tweetAvecSource(zone.value, sourceDe(c))), '_blank', 'noopener'));
     maj();
     const lien = c.type === 'signal' ? V.urlSure(c.x.lien) : c.x.sources[0] && V.urlSure(c.x.sources[0].url);
     return h(
@@ -102,7 +113,7 @@
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique, sans théorie : lisez la source avant de publier.') : null,
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
-        h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
+        h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(V.tweetAvecSource(zone.value, sourceDe(c))); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
         c.etat === 'publie' ? null : h('button', { class: 'bouton', type: 'button', onclick: () => marquer(c, 'publie') }, 'C’est publié'),
         c.etat ? h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, '') }, 'Remettre') : [h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, 'garde') }, 'Plus tard'), h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, 'ecarte') }, 'Écarter')]),
       h('p', { class: 'pub-liens' }, lien ? h('a', { href: lien, target: '_blank', rel: 'noopener noreferrer' }, 'Lire la source') : null, c.type === 'fiche' ? [' · ', h('button', { class: 'bouton discret', type: 'button', onclick: () => V.ouvrirEvenement(c.x.id) }, 'Voir la fiche')] : null)
@@ -137,6 +148,7 @@
     ];
   }
 
+  V.brouillonSignal = brouillonSignal;
   V.surDirect = function (d) {
     if (!d) return;
     const prio = d.signaux.filter((s) => s.niveau === 'prioritaire' && Date.now() - Date.parse(s.date) < 48 * 36e5);

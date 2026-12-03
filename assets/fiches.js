@@ -129,7 +129,7 @@
     return h(
       'div',
       { class: 'detail' },
-      V.puces(e, { acteurs: false }),
+      e.signal ? h('span', { class: 'pub-type signal' }, 'Nouveau rapport, non vérifié') : V.puces(e, { acteurs: false }),
       h('h2', { id: 'tiroir-titre' }, e.titre),
       h(
         'div',
@@ -138,7 +138,7 @@
         e.date_fin ? ` → ${V.formaterDate(e.date_fin)}` : '',
         V.lieu(e) ? ` · ${V.lieu(e)}` : ''
       ),
-      h('div', { style: { marginTop: '10px' } }, V.jaugeSuspicion(e.suspicion, niveau.nom), h('span', { style: { color: 'var(--encre-2)', fontSize: '13px', marginLeft: '8px' } }, `${niveau.nom} — ${niveau.description}`)),
+      e.signal ? h('p', { class: 'direct-pourquoi' }, e.pourquoi) : h('div', { style: { marginTop: '10px' } }, V.jaugeSuspicion(e.suspicion, niveau.nom), h('span', { style: { color: 'var(--encre-2)', fontSize: '13px', marginLeft: '8px' } }, `${niveau.nom} — ${niveau.description}`)),
 
       h('section', null, h('h3', null, 'Les faits rapportés'), paragraphes(e.resume), paragraphes(e.details)),
 
@@ -147,20 +147,20 @@
             'section',
             null,
             h('h3', null, 'Tweet prêt à publier'),
-            h('p', { style: { whiteSpace: 'pre-line' } }, e.tweet),
+            h('p', { style: { whiteSpace: 'pre-line', overflowWrap: 'anywhere' } }, V.tweetAvecSource(e.tweet, (e.sources[0] || {}).url)),
             h('button', {
               class: 'bouton',
               type: 'button',
               async onclick() {
                 try {
-                  await navigator.clipboard.writeText(e.tweet);
+                  await navigator.clipboard.writeText(V.tweetAvecSource(e.tweet, (e.sources[0] || {}).url));
                   V.avis('Tweet copié.');
                 } catch {
                   V.avis('Copie impossible : sélectionnez le texte à la main.', true);
                 }
               }
             }, 'Copier le tweet'),
-            h('p', { class: 'note-analyse' }, `${e.tweet.length} / 280 caractères. La théorie est une hypothèse, pas un fait établi.`)
+            h('p', { class: 'note-analyse' }, 'La théorie est une hypothèse, pas un fait établi.')
           )
         : null,
 
@@ -195,10 +195,8 @@
           e.cibles.length ? [h('dt', null, 'Cibles'), h('dd', null, e.cibles.join(' · '))] : null,
           h('dt', null, 'Statut'),
           h('dd', null, `${V.nom('statuts', e.statut)} — ${V.description('statuts', e.statut)}`),
-          h('dt', null, 'Fiabilité des sources'),
-          h('dd', null, `${V.nom('fiabilites', e.fiabilite)} — ${V.description('fiabilites', e.fiabilite)}`),
-          h('dt', null, 'État du dossier public'),
-          h('dd', null, V.nom('suivis', e.suivi)),
+          e.signal ? null : [h('dt', null, 'Fiabilité des sources'), h('dd', null, `${V.nom('fiabilites', e.fiabilite)} — ${V.description('fiabilites', e.fiabilite)}`)],
+          e.signal ? null : [h('dt', null, 'État du dossier public'), h('dd', null, V.nom('suivis', e.suivi))],
           dossier ? [h('dt', null, 'Dossier'), h('dd', null, dossier)] : null,
           e.tags.length ? [h('dt', null, 'Mots-clés'), h('dd', null, e.tags.join(', '))] : null,
           h('dt', null, 'Fiche mise à jour'),
@@ -265,8 +263,8 @@
           },
           'Copier le lien'
         ),
-        etat.serveur ? h('button', { class: 'bouton', type: 'button', onclick: () => V.ouvrirFormulaire(e) }, 'Modifier') : null,
-        etat.serveur
+        etat.serveur && !e.signal ? h('button', { class: 'bouton', type: 'button', onclick: () => V.ouvrirFormulaire(e) }, 'Modifier') : null,
+        etat.serveur && !e.signal
           ? h(
               'button',
               {
@@ -324,7 +322,7 @@
     }
     if (affiche !== e.id) {
       envoyerNotes();
-      V.vider(document.getElementById('tiroir-corps')).appendChild(e.signal ? V.ficheSignal(e) : construireFiche(e));
+      V.vider(document.getElementById('tiroir-corps')).appendChild(construireFiche(e));
       document.getElementById('tiroir-corps').scrollTop = 0;
       affiche = e.id;
     }

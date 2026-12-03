@@ -93,10 +93,10 @@ après la relecture des sources et avant l'importation.
 
 - **Les faits rapportés** (`resume`, `details`) : registre professionnel. Chiffres, dates,
   noms, citations, négations et attributions (« selon… ») restent identiques. Rien n'est ajouté.
-- **Tweet** (`tweet`, 280 caractères au plus) : les faits en une ou deux phrases courtes, puis
-  « Théorie : » et l'auteur réel le plus probable, nommé clairement. L'auteur est un État, un service ou
-  un groupe soutenu par les sources de la fiche. Une personne non condamnée n'est jamais
-  présentée comme coupable. Sans indice suffisant : « Théorie : auteur inconnu » et pourquoi.
+- **Tweet** (`tweet`, 250 caractères au plus; le site ajoute le lien de la source) : les faits
+  exacts et attribués, puis « Théorie : », critique et directe, à l'indicatif, sans conditionnel.
+  Elle accuse un État, un service, une institution, une entreprise ou un groupe appuyé par la fiche.
+  Elle ne vise jamais un particulier ni une communauté. Sans indice : « Théorie : auteur inconnu. »
 
 ## Tenir le registre à jour
 
