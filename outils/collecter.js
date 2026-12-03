@@ -27,7 +27,7 @@ const option = (nom, defaut) => {
 };
 const dossierEtat = path.resolve(option('etat', path.join(racine, 'data', 'flux', 'etat')));
 const seule = option('source', null);
-const MAX_PAGES = Number(option('max-pages', 250));
+const MAX_PAGES = Number(option('max-pages', 800));
 const DEPUIS = option('depuis', '2026-11-13');
 const LIMITE_MS = Number(option('minutes', 12)) * 60000;
 const AGENT = 'VeilleMonde-collecteur/1.0';
@@ -186,6 +186,8 @@ async function principal() {
   const regles = flux.compilerRegles(lire(path.join(racine, 'data', 'flux', 'regles.json')));
   const etat = lire(path.join(dossierEtat, 'etat.json'), { sources: {}, vus: {}, attente: [], parJour: {} });
   const base = lire(path.join(dossierEtat, 'signaux.json'), { signaux: [] });
+  // Anciens signaux retenus sur de simples mots du texte, avant le resserrement des règles.
+  base.signaux = base.signaux.filter((s) => s.regles === 2 || s.raisons.some((r) => r.ou === 'titre' && r.points > 0));
   const signaux = new Map(base.signaux.map((s) => [s.id, s]));
   const actives = new Map(config.sources.filter((s) => s.actif !== false).map((s) => [s.id, s]));
 
@@ -243,7 +245,7 @@ async function principal() {
   // 2. Examen de chaque publication, texte complet compris.
   let pages = 0;
   const reste = [];
-  const ordre = [...enAttente.values()].sort((a, b) => (a.essais - b.essais) || ((b.date || b.vu) < (a.date || a.vu) ? -1 : 1));
+  const ordre = [...enAttente.values()].sort((a, b) => a.essais - b.essais || String(b.date || b.vu).localeCompare(String(a.date || a.vu)));
   await enParallele(ordre, 10, async (x) => {
     const s = actives.get(x.source);
     if (!s) return;
@@ -288,7 +290,7 @@ async function principal() {
       e.retenus++;
       signaux.set(x.id, {
         id: x.id, source: s.id, service: s.nom, famille: s.famille || 'police', pays: s.pays, region: s.region || null,
-        titre: x.titre, lien: x.lien, agence: x.agence || undefined, date: x.date || x.vu, dateConnue: Boolean(x.date), vu: x.vu,
+        regles: 2, titre: x.titre, lien: x.lien, agence: x.agence || undefined, date: x.date || x.vu, dateConnue: Boolean(x.date), vu: x.vu,
         note: res.note, niveau: res.niveau, themes: res.themes, etats: res.etats.map((y) => y.id), raisons: res.raisons,
         texteLu: lu, motifNonLu: lu ? undefined : motif || undefined
       });

@@ -24,14 +24,14 @@
     const l = [];
     const sujets = new Set();
     for (const s of (etat.direct.donnees && etat.direct.donnees.signaux) || []) {
-      if (s.registre) continue;
+      if (s.registre || s.dateConnue === false) continue;
       const cle = V.simplifier(s.titre).slice(0, 80);
       if (sujets.has(cle)) continue;
       sujets.add(cle);
       const heures = Math.max(0, (Date.now() - Date.parse(s.date)) / 36e5);
       if (heures > 21 * 24) continue;
       const frais = heures < 24 ? 45 : heures < 72 ? 30 : heures < 168 ? 15 : 3;
-      l.push({ cle: 's:' + s.id, type: 'signal', x: s, pays: s.pays, theme: s.themes[0] || '', date: s.date, titre: s.titre, texte: brouillonSignal(s), points: frais + Math.min(30, s.note * 2) + (s.texteLu ? 5 : 0), pourquoi: [heures < 24 ? 'moins de 24 h' : `paru ${V.ilYa(s.date)}`, s.niveau === 'prioritaire' ? 'sujet prioritaire' : 'à examiner', s.texteLu ? 'texte complet lu par le programme' : 'texte complet non lu'] });
+      l.push({ cle: 's:' + s.id, type: 'signal', x: s, pays: s.pays, theme: s.themes[0] || '', date: s.date, titre: s.titre, texte: brouillonSignal(s), points: frais * 0.6 + Math.min(40, s.note * 3) + (s.texteLu ? 5 : 0), pourquoi: [heures < 24 ? 'moins de 24 h' : `paru ${V.ilYa(s.date)}`, s.niveau === 'prioritaire' ? 'sujet prioritaire' : 'à examiner', s.texteLu ? 'texte complet lu par le programme' : 'texte complet non lu'] });
     }
     for (const e of etat.d.evenements) {
       if (!e.tweet) continue;
@@ -119,7 +119,7 @@
     const faits = Object.values(M.suivi).filter((m) => m.etat === 'publie' && m.quand && V.jourLocal(m.quand) === aujourdhui).length;
     const mots = V.simplifier(P.q).split(/\s+/).filter(Boolean);
     const chercher = (l) => l.filter((c) => mots.every((m) => V.simplifier(c.titre + ' ' + c.texte).includes(m)));
-    const choix = selection(libres, M.objectif);
+    const choix = selection(libres.filter((c) => c.type === 'fiche' || c.x.niveau === 'prioritaire'), M.objectif);
     const listes = { choix, rapports: chercher(libres.filter((c) => c.type === 'signal').sort((a, b) => (a.date < b.date ? 1 : -1))), fiches: chercher(libres.filter((c) => c.type === 'fiche')), garde: tous.filter((c) => c.etat === 'garde'), publie: tous.filter((c) => c.etat === 'publie').sort((a, b) => (a.quand < b.quand ? 1 : -1)), ecarte: tous.filter((c) => c.etat === 'ecarte') };
     const noms = { choix: 'Choix du jour', rapports: 'Nouveaux rapports', fiches: 'Fiches vérifiées', garde: 'Plus tard', publie: 'Publiés', ecarte: 'Écartés' };
     const liste = listes[P.onglet];
