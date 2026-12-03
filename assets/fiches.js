@@ -324,7 +324,7 @@
     }
     if (affiche !== e.id) {
       envoyerNotes();
-      V.vider(document.getElementById('tiroir-corps')).appendChild(construireFiche(e));
+      V.vider(document.getElementById('tiroir-corps')).appendChild(e.signal ? V.ficheSignal(e) : construireFiche(e));
       document.getElementById('tiroir-corps').scrollTop = 0;
       affiche = e.id;
     }

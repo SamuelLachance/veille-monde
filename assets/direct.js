@@ -49,115 +49,51 @@
 
   const nombre = (n) => Number(n || 0).toLocaleString('fr-CA');
   const nomDe = (liste, id) => ((liste || []).find((x) => x.id === id) || { nom: id }).nom;
-  const nomPays = (id) => ((etat.d.meta.paysSuivis || []).find((p) => p.id === id) || { nom: id }).nom;
 
-  function choix(titre, cle, valeur, options, surChoix) {
-    return h(
-      'label',
-      { class: 'champ', style: { flex: '0 1 220px' } },
-      h('span', null, titre),
-      h('select', { value: valeur, 'data-cle': cle, onchange: (ev) => surChoix(ev.target.value) }, options.map(([v, n]) => h('option', { value: v }, n)))
-    );
-  }
+  const CATEGORIE = { espionnage: 'espionnage', ingerence: 'ingerence-politique', cyber: 'cyber', sabotage: 'sabotage-infrastructure', terrorisme: 'violence-ciblee', militaire: 'militaire-arctique', sanctions: 'reponse-officielle', detention: 'canadiens-etranger', controle: 'reponse-officielle' };
+  const ACTEUR = { russie: 'Russie', chine: 'Chine', iran: 'Iran', 'coree-nord': 'Corée du Nord', inde: 'Inde' };
+  let cache = { source: null, liste: [] };
 
-  function carte(s, d) {
-    const url = V.urlSure(s.lien);
-    const pourquoi = (s.raisons || []).filter((r) => r.points > 0).slice(0, 5);
-    const pays = nomPays(s.pays) + (s.region ? ` (${s.region})` : '');
-    return h(
-      'article',
-      { class: 'anomalie' },
-      h(
-        'header',
-        null,
-        h('span', { class: 'direct-niveau ' + s.niveau }, s.niveau === 'prioritaire' ? 'Prioritaire' : 'À examiner'),
-        h('span', { class: 'direct-meta' }, `${s.service}${s.agence && s.agence !== s.service ? ' — ' + s.agence : ''} · ${pays} · ${s.dateConnue === false ? 'vu le ' : ''}${V.dateCourte(V.jourLocal(s.date))} (${ilYa(s.date)})`)
-      ),
-      h('h3', { class: 'direct-titre' }, url ? h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, s.titre) : s.titre),
-      h('p', { class: 'direct-pourquoi' }, 'Pourquoi : ', pourquoi.length ? pourquoi.map((r) => `« ${r.mot.replace(/\*/g, '…')} » (${r.ou})`).join(', ') : 'source à fort intérêt', s.etats && s.etats.length ? ` · pays cités : ${s.etats.map((e) => nomDe(d.etats, e)).join(', ')}` : '', ` · note ${String(s.note).replace('.', ',')}`),
-      h(
-        'p',
-        { class: 'direct-pourquoi' },
-        s.texteLu ? 'Texte complet examiné.' : `Titre et résumé seulement${s.motifNonLu ? ` (${s.motifNonLu})` : ''}.`,
-        s.registre && etat.parId.has(s.registre) ? [' ', h('button', { class: 'bouton discret', type: 'button', onclick: () => V.ouvrirEvenement(s.registre) }, 'Déjà au registre : voir la fiche')] : null
-      )
-    );
-  }
-
-  function rendreDirect() {
-    if (!D.donnees && !enCours && !D.erreur) charger();
-    else if (Date.now() - D.charge > RELANCE_MS && !enCours) charger();
-    if (!D.donnees) {
-      return h('div', { class: 'cadre' }, D.erreur ? V.vide('Le direct est indisponible.', `Détail : ${D.erreur}. Nouvel essai automatique dans quelques minutes.`) : V.vide('Chargement du direct…'));
-    }
+  /* Chaque rapport prend la forme d'une fiche : mêmes filtres, même liste, même tiroir que la chronologie. */
+  V.evenementsDirect = function () {
     const d = D.donnees;
-    const pays = etat.filtres.veille || '';
-    const base = d.signaux.filter((s) => !pays || s.pays === pays);
-    const mots = V.simplifier(D.q).split(/\s+/).filter(Boolean);
-    const visibles = base.filter(
-      (s) =>
-        (!D.theme || s.themes.includes(D.theme)) &&
-        (!D.niveau || s.niveau === D.niveau) &&
-        (!D.famille || s.famille === D.famille) &&
-        mots.every((m) => V.simplifier(`${s.titre} ${s.service} ${s.agence || ''} ${s.region || ''}`).includes(m))
-    );
-    const sources = d.sources.filter((s) => !pays || s.pays === pays);
-    const pannes = sources.filter((s) => s.erreur);
-    const jamais = sources.filter((s) => !s.succes);
-    const refaire = (champ) => (v) => {
-      D[champ] = v;
-      D.limite = LOT;
-      V.rendre();
-    };
-    const retard = Date.now() - Date.parse(d.genere) > 3 * 36e5;
+    if (!d) return [];
+    if (cache.source === d) return cache.liste;
+    const liste = d.signaux.map((s) => {
+      const mots = (s.raisons || []).filter((r) => r.points > 0).slice(0, 4).map((r) => `« ${r.mot.replace(/\*/g, '…')} »`).join(', ');
+      const acteurs = (s.etats || []).map((x) => ACTEUR[x]).filter(Boolean);
+      const e = { id: 'direct-' + s.id, signal: s, service: s.service, date: V.jourLocal(s.date), tri: s.date, date_precision: 'jour', titre: s.titre, resume: `Repéré pour : ${mots || 'source à fort intérêt'}.`, details: '', veille: s.pays, territoire: '', lieu: s.region ? V.nomRegion(s.pays, s.region) : V.nomPays(s.pays), pays: V.nomPays(s.pays), province: s.region, categorie: CATEGORIE[s.themes[0]] || 'inexplique', acteurs: acteurs.length ? acteurs : ['Inconnu'], cibles: [], statut: 'non-verifie', fiabilite: '', suspicion: 1, anomalies: [], hypotheses: [], dossier: null, tags: [], sources: [{ titre: s.titre, media: s.service, url: s.lien }], cree: s.vu };
+      e._txt = V.simplifier([e.titre, s.service, s.agence, e.lieu, e.pays, ...e.acteurs].join(' '));
+      etat.parId.set(e.id, e);
+      return e;
+    });
+    cache = { source: d, liste };
+    return liste;
+  };
 
-    return h(
-      'div',
-      { class: 'cadre' },
-      h(
-        'div',
-        { class: 'carte direct-tete' },
-        h('p', null, h('strong', null, `Dernier relevé : ${ilYa(d.genere)}.`), ` ${sources.length - jamais.length} sources officielles lues sur ${sources.length}. Sur 7 jours, tous pays : ${nombre(d.sept.examines)} publications examinées, ${nombre(d.sept.retenus)} retenues.`),
-        retard ? h('p', { class: 'direct-alerte' }, 'Attention : le relevé automatique a plus de trois heures de retard.') : null,
-        d.enAttente ? h('p', null, `${nombre(d.enAttente)} publications attendent la lecture de leur texte.`) : null,
-        D.erreur ? h('p', { class: 'direct-alerte' }, `La dernière actualisation a échoué (${D.erreur}); voici la version précédente.`) : null,
-        h('p', { class: 'direct-note' }, 'Ce sont des signaux, pas des fiches. Un programme les choisit d’après des mots précis, sans jugement humain. Un communiqué n’est pas une preuve : toute personne nommée est présumée innocente. Les publications non retenues ne sont pas conservées.')
-      ),
-      h(
-        'div',
-        { class: 'filtres-rangee', style: { margin: '14px 0' } },
-        h('label', { class: 'champ', style: { flex: '0 1 200px' } }, h('span', null, 'Pays suivi'), V.selectPays('direct-pays')),
-        choix('Thème', 'direct-theme', D.theme, [['', 'Tous les thèmes'], ...d.themes.map((t) => [t.id, `${t.nom} (${base.filter((s) => s.themes.includes(t.id)).length})`])], refaire('theme')),
-        choix('Niveau', 'direct-niveau', D.niveau, [['', 'Tous'], ['prioritaire', 'Prioritaire'], ['examiner', 'À examiner']], refaire('niveau')),
-        choix('Origine', 'direct-famille', D.famille, [['', 'Toutes'], ['police', 'Police et justice'], ['agence', 'Autres agences publiques']], refaire('famille')),
-        h('label', { class: 'champ', style: { flex: '1 1 220px' } }, h('span', null, 'Recherche'), h('input', { type: 'search', value: D.q, 'data-cle': 'direct-q', placeholder: 'Mot, service, région…', oninput: V.delai((ev) => refaire('q')(ev.target.value), 220) }))
-      ),
-      h('p', { class: 'direct-note', 'aria-live': 'polite' }, `${nombre(visibles.length)} signal${visibles.length > 1 ? 's' : ''}`),
-      visibles.length ? visibles.slice(0, D.limite).map((s) => carte(s, d)) : V.vide('Aucun signal ne correspond.'),
-      visibles.length > D.limite ? h('p', { style: { textAlign: 'center' } }, h('button', { class: 'bouton', type: 'button', 'data-cle': 'direct-plus', onclick: () => { D.limite += LOT; V.rendre(); } }, 'Afficher la suite')) : null,
-      h(
-        'details',
-        { class: 'carte', style: { marginTop: '18px' } },
-        h('summary', null, `Sources surveillées : ${sources.length}, dont ${pannes.length} en panne au dernier relevé`),
-        h(
-          'div',
-          { class: 'direct-sources' },
-          h(
-            'table',
-            { class: 'tableau' },
-            h('thead', null, h('tr', null, ['Source', 'Pays', 'Dernière lecture', 'Plus récente publication', 'Examinées', 'Retenues'].map((t) => h('th', { scope: 'col' }, t)))),
-            h(
-              'tbody',
-              null,
-              sources
-                .slice()
-                .sort((a, b) => (a.erreur ? 0 : 1) - (b.erreur ? 0 : 1) || a.nom.localeCompare(b.nom, 'fr'))
-                .map((s) => h('tr', null, h('td', null, s.nom, s.erreur ? h('div', { class: 'direct-alerte' }, `Panne : ${s.erreur}`) : null), h('td', null, nomPays(s.pays) + (s.region ? ` (${s.region})` : '')), h('td', null, s.succes ? ilYa(s.succes) : 'jamais'), h('td', null, s.dernier ? V.dateCourte(V.jourLocal(s.dernier)) : '—'), h('td', null, nombre(s.examines)), h('td', null, nombre(s.retenus))))
-            )
-          )
-        )
-      )
-    );
+  V.ficheSignal = function (e) {
+    const s = e.signal;
+    const url = V.urlSure(s.lien);
+    return h('div', { class: 'detail' },
+      h('span', { class: 'direct-niveau ' + s.niveau }, s.niveau === 'prioritaire' ? 'Prioritaire' : 'À examiner'),
+      h('h2', { id: 'tiroir-titre' }, e.titre),
+      h('div', { class: 'quand' }, `${s.dateConnue === false ? 'Vu le ' : ''}${V.formaterDate(e.date, 'jour')} · ${e.lieu}`),
+      h('section', null, h('h3', null, 'Le rapport'), h('p', null, `Publié par : ${s.service}${s.agence && s.agence !== s.service ? ' — ' + s.agence : ''}.`), url ? h('p', null, h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, 'Lire le rapport officiel')) : null, h('p', null, s.texteLu ? 'Le programme a lu le texte complet.' : `Le programme n’a lu que le titre et le résumé${s.motifNonLu ? ` (${s.motifNonLu})` : ''}.`)),
+      h('section', null, h('h3', null, 'Pourquoi il est ici'), h('ul', null, (s.raisons || []).filter((r) => r.points > 0).map((r) => h('li', null, `« ${r.mot.replace(/\*/g, '…')} » dans le ${r.ou}`))), (s.etats || []).length ? h('p', null, `Pays cités : ${s.etats.map((x) => nomDe(D.donnees.etats, x)).join(', ')}.`) : null),
+      s.registre && etat.parId.has(s.registre) ? h('button', { class: 'bouton', type: 'button', onclick: () => V.ouvrirEvenement(s.registre) }, 'Voir la fiche vérifiée') : null,
+      h('p', { class: 'note-analyse' }, 'Rapport non vérifié. Toute personne nommée est présumée innocente.'));
+  };
+
+  function rendreDirect(liste) {
+    if (!enCours && (!D.donnees ? !D.erreur : Date.now() - D.charge > RELANCE_MS)) charger();
+    if (!D.donnees) return D.erreur ? V.vide('Le direct est indisponible.', `Détail : ${D.erreur}.`) : V.vide('Chargement du direct…');
+    const d = D.donnees;
+    const pannes = d.sources.filter((s) => s.erreur);
+    const retard = Date.now() - Date.parse(d.genere) > 36e5;
+    return [
+      V.rendreChronologie(liste, `Dernier relevé ${ilYa(d.genere)}${retard ? ' (en retard)' : ''}. Rapports officiels repérés par un programme, non vérifiés. Cliquez pour le détail.`),
+      h('details', { class: 'carte', style: { marginTop: '18px' } }, h('summary', null, `Sources : ${d.sources.length - pannes.length} lues sur ${d.sources.length} · ${nombre(d.enAttente)} publications en attente de lecture`), h('div', { class: 'direct-sources' }, h('table', { class: 'tableau' }, h('thead', null, h('tr', null, ['Source', 'Pays', 'Dernière lecture'].map((x) => h('th', { scope: 'col' }, x)))), h('tbody', null, d.sources.slice().sort((a, b) => (a.erreur ? 0 : 1) - (b.erreur ? 0 : 1) || a.nom.localeCompare(b.nom, 'fr')).map((s) => h('tr', null, h('td', null, s.nom, s.erreur ? h('div', { class: 'direct-alerte' }, `Panne : ${s.erreur}`) : null), h('td', null, V.nomPays(s.pays)), h('td', null, s.succes ? ilYa(s.succes) : 'jamais')))))))
+    ];
   }
 
   etat.rendus.direct = rendreDirect;

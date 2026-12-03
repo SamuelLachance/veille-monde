@@ -19,7 +19,7 @@
     { id: 'synthese', nom: 'Synthèse' },
     { id: 'methode', nom: 'Méthode' }
   ];
-  const VUES_SANS_FILTRES = new Set(['publier', 'direct', 'pistes', 'synthese', 'methode']);
+  const VUES_SANS_FILTRES = new Set(['publier', 'pistes', 'synthese', 'methode']);
   const PAR_PAGE = 50;
   const PAR_LOT = 60;
   const MOIS_MAX = 36;
@@ -261,7 +261,7 @@
     const f = { ...etat.filtres, ...(sauf || {}) };
     const [du, au] = bornes(f);
     const mots = V.simplifier(f.q).split(/\s+/).filter(Boolean);
-    return etat.d.evenements.filter((e) => {
+    return (etat.vue === 'direct' && V.evenementsDirect ? V.evenementsDirect() : etat.d.evenements).filter((e) => {
       if (f.veille && e.veille !== f.veille) return false;
       if (du && e.date < du) return false;
       if (au && e.date > au) return false;
@@ -774,6 +774,7 @@
   };
 
   V.carteEvenement = function (e) {
+    const s = e.signal;
     const article = h(
       'article',
       {
@@ -803,16 +804,16 @@
           )
         ),
         h('p', { class: 'resume' }, e.resume),
-        V.puces(e),
+        s ? null : V.puces(e),
         h(
           'div',
           { class: 'pied' },
           e.anomalies.length ? h('span', null, V.pluriel(e.anomalies.length, 'anomalie relevée', 'anomalies relevées')) : null,
-          h('span', null, V.pluriel(e.sources.length, 'source')),
+          s ? h('span', null, `${e.service} · ${V.ilYa(s.date)}`) : h('span', null, V.pluriel(e.sources.length, 'source')),
           e.dossier ? h('span', null, `Dossier : ${V.titreDossier(e.dossier)}`) : null
         )
       ),
-      h('div', { class: 'cote' }, V.jaugeSuspicion(e.suspicion, V.niveau(e.suspicion).nom), V.boutonSuivi(e))
+      h('div', { class: 'cote' }, s ? h('span', { class: 'direct-niveau ' + s.niveau }, s.niveau === 'prioritaire' ? 'Prioritaire' : 'À examiner') : V.jaugeSuspicion(e.suspicion, V.niveau(e.suspicion).nom), s ? null : V.boutonSuivi(e))
     );
     return article;
   };
@@ -1109,15 +1110,15 @@
     );
   }
 
-  function rendreChronologie(liste) {
-    const tri = liste.slice().sort((a, b) => (a.date < b.date ? -1 : a.date > b.date ? 1 : a.id < b.id ? -1 : 1));
+  function rendreChronologie(liste, direct) {
+    const tri = liste.slice().sort((a, b) => ((a.tri || a.date) < (b.tri || b.date) ? -1 : (a.tri || a.date) > (b.tri || b.date) ? 1 : a.id < b.id ? -1 : 1));
     if (etat.ordre === 'desc') tri.reverse();
     const zone = h('div');
     let rendu = 0;
     let moisCourant = null;
     let sentinelle = null;
     // Nombre de fiches déjà affichées, gardé d'un rendu à l'autre tant que les filtres et l'ordre ne changent pas.
-    const cleChrono = `${requeteFiltres()}|${etat.ordre}`;
+    const cleChrono = `${requeteFiltres()}|${etat.ordre}|${direct ? 'd' : ''}`;
     if (!etat.chrono || etat.chrono.cle !== cleChrono) etat.chrono = { cle: cleChrono, n: 0 };
     const memoire = etat.chrono;
 
@@ -1160,7 +1161,7 @@
     return h(
       'div',
       null,
-      titreVue('Chronologie', 'Chaque fiche sépare les faits rapportés de l’analyse. Cliquez pour le détail, les sources et vos notes.', [
+      titreVue(direct ? 'En direct' : 'Chronologie', direct || 'Chaque fiche sépare les faits rapportés de l’analyse. Cliquez pour le détail, les sources et vos notes.', [
         h(
           'button',
           {
@@ -1176,10 +1177,12 @@
           etat.ordre === 'desc' ? 'Ordre : du plus récent' : 'Ordre : du plus ancien'
         )
       ]),
-      enteteDossier(),
+      direct ? null : enteteDossier(),
       zone
     );
   }
+
+  V.rendreChronologie = rendreChronologie;
 
   /* ---------- Registre ---------- */
 
