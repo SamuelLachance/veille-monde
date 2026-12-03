@@ -96,11 +96,10 @@ un texte qui garde des marques certaines. Il complète la réécriture par le sk
 
 - **Les faits rapportés** (`resume`, `details`) : registre professionnel. Chiffres, dates,
   noms, citations, négations et attributions (« selon… ») restent identiques. Rien n'est ajouté.
-- **Tweet** (`tweet`, 250 caractères au plus; le lien va dans une réponse sous le tweet) : trois blocs. 1. L'accroche :
+- **Tweet** (`tweet`, 250 caractères au plus; le lien va dans une réponse sous le tweet) : deux blocs, rien que des faits. 1. L'accroche :
   le danger ou le geste concret en mots simples, sans sigle ni organisme, compris sans ouvrir le lien.
-  2. La preuve : qui, quoi, le chiffre frappant, l'attribution. 3. Une phrase finale affirmative et forte
-  contre un État, une institution ou un groupe, jamais un particulier ni une communauté. « Mon avis : »
-  la précède si le statut est accusations, dementi ou non-verifie ou si elle vise une entreprise.
+  2. La preuve : qui, quoi, le chiffre frappant, l'attribution. Aucune opinion, aucune morale, aucune théorie, pas de « Mon avis », pas de flèche
+  finale : le lecteur juge, quelle que soit son opinion. Les hypothèses restent dans la fiche.
   L'accroche ne dit rien que la fiche ne dit. Sans coupable établi, on le dit.
 
 Dans un tweet, tout sigle prend son article : « le FBI », « la GRC », « l’ONU ». Un nom de groupe ou

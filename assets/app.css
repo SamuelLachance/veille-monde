@@ -1695,3 +1695,7 @@ button.puce:hover {
 .pub-adresse { flex: 1 1 170px; min-width: 0; padding: 8px; font: inherit; }
 
 .pub-actions a.bouton { text-decoration: none; }
+
+.pub-droits { display: grid; grid-template-columns: auto 1fr; gap: 3px 10px; font-size: 13px; margin: 8px 0; }
+.pub-droits dt { font-weight: 700; }
+.pub-droits dd { margin: 0; overflow-wrap: anywhere; }

@@ -32,6 +32,7 @@ exports.controler = (e) => {
   const d = [];
   const s = RE_SIGLE.exec(sansCitations(e.tweet).replace(/\([^)]*\)/g, ''));
   if (s) d.push('tweet : sigle sans article (« ' + s[0].trim() + ' ») : écrire « le », « la » ou « l’ »');
+  if (/mon avis|➡|théories*:/iu.test(e.tweet || '')) d.push('tweet : opinion interdite, rien que des faits');
   for (const champ of ['resume', 'details', 'tweet', 'anomalies', 'hypotheses']) {
     for (const t0 of [].concat(e[champ] || [])) {
       // Dans un tweet, l'en-tête « drapeaux + œil » et la flèche finale font partie du style.

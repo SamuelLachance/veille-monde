@@ -145,15 +145,39 @@ ${u}`;
     }
   };
 
-  /* L'aperçu reste chez le média; il ne se charge que si l'utilisateur le demande. */
-  V.blocApercu = function (a) {
+  /* L'aperçu reste chez le média. L'utilisateur voit à qui il appartient, puis décide de l'intégrer ou non. */
+  V.blocApercu = function (a, texte) {
     if (!a || !V.urlSure(a.url)) return null;
     const boite = h('div', { class: 'pub-image' });
+    const connu = a.droits && a.droits !== 'non indiqué';
+    const ligne = (nom, valeur) => [h('dt', null, nom), h('dd', null, valeur)];
     boite.appendChild(h('button', { class: 'bouton', type: 'button', onclick() {
       V.vider(boite);
-      boite.appendChild(h('a', { href: a.url, target: '_blank', rel: 'noopener noreferrer' }, h('img', { src: a.url, alt: 'Aperçu de l’article de ' + a.media, referrerpolicy: 'no-referrer' })));
-      boite.appendChild(h('figcaption', null, 'Image de ' + a.media + '. Cliquez pour l’ouvrir : à vous de juger si votre usage est équitable, en nommant la source.'));
-    } }, 'Voir l’image de l’article'));
+      boite.appendChild(h('img', { src: a.url, alt: 'Image de l’article de ' + a.media, referrerpolicy: 'no-referrer' }));
+      boite.appendChild(h('dl', { class: 'pub-droits' },
+        ligne('Droits', connu ? a.droits : 'Non indiqué : présumez le média, l’agence ou le photographe'),
+        ligne('Trouvé dans', connu ? a.origineDroits : 'rien dans l’article'),
+        ligne('Média', a.media),
+        ligne('Licence', 'Aucune licence libre trouvée. Autorisation non obtenue.'),
+        ligne('Risque', connu && /AFP|Reuters|Getty|Associated Press|\bAP\b|Presse Canadienne|Canadian Press|Bloomberg|EPA|dpa/i.test(a.droits) ? 'Élevé : agence qui réclame souvent' : 'Réel : à vous de juger si votre usage est équitable')));
+      const accord = h('input', { type: 'checkbox' });
+      const integrer = h('button', { class: 'bouton principal', type: 'button', disabled: true, async onclick() {
+        const lienX = 'https://x.com/intent/post?text=' + encodeURIComponent(texte());
+        try {
+          await navigator.clipboard.write([new ClipboardItem({ 'image/png': V.imagePng(a.url) })]);
+          V.avis('Image copiée : dans X, faites Ctrl+V.');
+          window.open(lienX, '_blank', 'noopener');
+        } catch {
+          V.avis('Ce média bloque la copie : l’image s’ouvre, copiez-la à la main.', true);
+          window.open(a.url, '_blank', 'noopener');
+          window.open(lienX, '_blank', 'noopener');
+        }
+      } }, 'Intégrer cette image au tweet');
+      accord.addEventListener('change', () => { integrer.disabled = !accord.checked; });
+      boite.appendChild(h('label', { class: 'case' }, accord, 'J’ai lu à qui appartient l’image et je décide de l’utiliser.'));
+      boite.appendChild(h('div', { class: 'pub-actions' }, integrer, h('a', { class: 'bouton', href: a.page, target: '_blank', rel: 'noopener noreferrer' }, 'Vérifier dans l’article')));
+      boite.appendChild(h('p', { class: 'direct-note' }, 'Crédit à mettre dans la réponse : Image : ' + (connu ? a.droits + ', via ' : '') + a.media));
+    } }, 'Image de l’article : voir et ses droits'));
     return boite;
   };
 
@@ -209,7 +233,7 @@ ${u}`;
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
       c.type === 'fiche' ? V.blocImage(c.x) : null,
       photo ? h('p', { class: 'direct-note' }, 'Sur PC : la photo est copiée, faites Ctrl+V dans X. Sur téléphone : choisissez X dans le menu de partage.') : null,
-      c.type === 'fiche' ? V.blocApercu(c.x.apercu) : null,
+      c.type === 'fiche' ? V.blocApercu(c.x.apercu, () => zone.value) : null,
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
         h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
