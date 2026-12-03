@@ -25,8 +25,13 @@ const REGLES = [
 ];
 // Une citation reste telle quelle : le style appartient à la personne citée.
 const sansCitations = (t) => String(t || '').replace(/«[^»]*»/g, '« »');
+// SIGLE : « selon la CBC », « le FBI dit », jamais « selon CBC » ni « FBI dit ».
+const SIGLES = 'CBC|CTV|FBI|CIA|NSA|CISA|DOJ|USDA|NASA|GRC|SCRS|CST|ASFC|CRTC|OSSNR|SPVM|SQ|DGSI|DGSE|ANSSI|SGDSN|DRSD|AP|AFP|ONU|OTAN|UE|RSF|HRW|UNN|TASS|NBC|RFI|RT|CGTN|LFI|HAYI|TCL|NEXCOL|WTOP|CP24|PAX|MAPNA|DARC|NCIC|GAO|ODNI|NGA|CENTCOM|SOUTHCOM|NORAD|FSB|GRU|SVR|CGRI|MSS|MOIS';
+const RE_SIGLE = new RegExp('(?:^|[.:!?]\\s+|\\n|(?:^|\\s)(?:selon|par|avec|contre|pour|et|de|à|dit|rapporte|révèle|cite|poursuit)\\s+)(' + SIGLES + ')(?![\\w-])');
 exports.controler = (e) => {
   const d = [];
+  const s = RE_SIGLE.exec(sansCitations(e.tweet));
+  if (s) d.push('tweet : sigle sans article (« ' + s[0].trim() + ' ») : écrire « le », « la » ou « l’ »');
   for (const champ of ['resume', 'details', 'tweet', 'anomalies', 'hypotheses']) {
     for (const t of [].concat(e[champ] || [])) {
       for (const [nom, re] of REGLES) {

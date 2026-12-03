@@ -102,6 +102,9 @@ un texte qui garde des marques certaines. Il complète la réécriture par le sk
   Elle ne vise jamais un particulier ni une communauté. Sans indice : « Auteur inconnu. » « Mon avis : » la précède
   si le statut est accusations, démenti ou non vérifié, ou si elle vise une entreprise.
 
+Dans un tweet, tout sigle prend son article : « le FBI », « la GRC », « l’ONU ». Un nom de groupe ou
+de média peut prendre un mot devant : « le groupe HAYI », « le réseau CTV ». `outils/humanizer.js` refuse le reste.
+
 ## Tenir le registre à jour
 
 ### À la main
