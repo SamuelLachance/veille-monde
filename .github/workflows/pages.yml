@@ -36,6 +36,8 @@ jobs:
             # 2 = la branche n'existe pas encore; tout autre code est une vraie panne.
             [ "$code" = 2 ] || exit "$code"
           fi
+      - name: Vérifier la syntaxe
+        run: for f in assets/*.js lib/*.js outils/*.js serveur.js; do node --check "$f"; done
       - name: Valider le registre
         run: node outils/valider.js
       - name: Contrôle Humanizer-FR
