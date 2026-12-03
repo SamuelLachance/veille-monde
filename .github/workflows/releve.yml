@@ -50,9 +50,12 @@ jobs:
                 git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "État du collecteur"
                 git push -q --force "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}.git" flux ) && echecs=0 || echecs=$((echecs+1))
             else echecs=$((echecs+1)); fi
-            [ $echecs -ge 3 ] && { echo "::error::Trois relevés ratés de suite"; exit 1; }
-            pause=$((300 - (SECONDS - debut))); [ $pause -gt 0 ] && [ $((SECONDS + pause)) -lt $fin ] && sleep $pause
+            if [ $echecs -ge 3 ]; then echo "::error::Trois relevés ratés de suite"; exit 1; fi
+            pause=$((300 - (SECONDS - debut)))
+            if [ $((SECONDS + (pause > 0 ? pause : 0))) -ge $fin ]; then break; fi
+            if [ $pause -gt 0 ]; then sleep $pause; fi
           done
+          if [ $echecs -gt 0 ]; then exit 1; fi
       # L'horaire de GitHub saute des passages : chaque relevé réussi lance le suivant. Pour tout arrêter : désactiver ce flux de travail.
       - name: Lancer le relevé suivant
         if: success()
