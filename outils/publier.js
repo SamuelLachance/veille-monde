@@ -37,6 +37,11 @@ const signaux = path.resolve(process.env.VM_FLUX || path.join(racine, 'data', 'f
 if (fs.existsSync(signaux)) fs.copyFileSync(signaux, path.join(sortie, 'data', 'flux.json'));
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
+// Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.
+const version = Date.now().toString(36);
+const page = path.join(sortie, 'index.html');
+fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replace(/(assets/[w.-]+.(?:js|css))"/g, '$1?v=' + version + '"'));
+
 console.log(
   `Version publique construite dans ${path.relative(racine, sortie) || sortie} : ` +
     `${instantane.evenements.length} événement(s), ${instantane.dossiers.length} dossier(s).`

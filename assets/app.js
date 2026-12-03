@@ -47,7 +47,7 @@
     return new Promise((resolve, reject) => {
       if (window.VEILLE_DONNEES) return resolve(window.VEILLE_DONNEES);
       const script = document.createElement('script');
-      script.src = 'data/data.js';
+      script.src = 'data/data.js' + (location.protocol === 'file:' ? '' : '?t=' + Math.floor(Date.now() / 60000));
       script.onload = () => (window.VEILLE_DONNEES ? resolve(window.VEILLE_DONNEES) : reject(new Error('data.js est vide')));
       script.onerror = () => reject(new Error('data/data.js est introuvable'));
       document.head.appendChild(script);
