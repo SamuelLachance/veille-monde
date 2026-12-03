@@ -7,11 +7,16 @@ on:
       secondes:
         description: Durée du relevé continu
         default: '2400'
+      essai_alerte:
+        description: Envoyer une alerte d'essai
+        type: boolean
+        default: false
   push:
     branches: [main]
     paths: ['data/flux/**', 'lib/flux.js', 'outils/collecter.js', '.github/workflows/releve.yml']
 permissions:
   contents: write
+  issues: write # alertes
   actions: write # pour lancer le relevé suivant
 concurrency:
   group: releve
@@ -38,6 +43,8 @@ jobs:
       - name: Relever en continu
         env:
           JETON: ${{ github.token }}
+          GH_TOKEN: ${{ github.token }}
+          ESSAI: ${{ inputs.essai_alerte && '--essai' || '' }}
           DUREE: ${{ inputs.secondes || '2400' }}
         run: |
           set -uo pipefail
@@ -45,6 +52,8 @@ jobs:
           while [ $SECONDS -lt $fin ]; do
             debut=$SECONDS
             if node outils/collecter.js --minutes 4; then
+              node outils/alerter.js data/flux/etat $ESSAI || echo "::warning::Alerte non envoyée"
+              ESSAI=''
               tmp=$(mktemp -d); cp data/flux/etat/etat.json data/flux/etat/signaux.json "$tmp"/
               ( set -e; cd "$tmp"; git init -q -b flux; git add .
                 git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "État du collecteur"
