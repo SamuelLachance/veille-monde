@@ -8,7 +8,8 @@
    "region": null,
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-grc-toutes-nouvelles-en",
@@ -18,7 +19,8 @@
    "region": null,
    "type": "atom",
    "url": "https://rcmp.ca/en/feed-flux/news-nouvelles",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-grc-police-federale-est",
@@ -188,7 +190,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=canadaborderservicesagency,canadiansecurityintelligenceservice,communicationssecurity,departmentnationaldefense,publicsafetycanada,departmentoftransport,departmentjustice,foreigninfluencetransparencycommissioner,canadiannuclearsafetycommission,canadiancoastguard&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-asfc",
@@ -198,7 +201,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=canadaborderservicesagency&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-securite-publique",
@@ -208,7 +212,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=publicsafetycanada&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-defense-nationale",
@@ -218,7 +223,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=departmentnationaldefense&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-transports-canada",
@@ -228,7 +234,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=departmentoftransport&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-cst-nouvelles",
@@ -238,7 +245,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=communicationssecurity&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-commissaire-influence-etrangere",
@@ -248,7 +256,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=foreigninfluencetransparencycommissioner&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-surete-nucleaire",
@@ -258,7 +267,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=canadiannuclearsafetycommission&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-garde-cotiere",
@@ -268,7 +278,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=canadiancoastguard&sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-cybercentre-alertes",
@@ -2000,7 +2011,8 @@
    "type": "rss",
    "url": "https://www.ic3.gov/PSA/RSS",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-ic3-csa",
@@ -2011,7 +2023,8 @@
    "type": "rss",
    "url": "https://www.ic3.gov/CSA/RSS",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-cisa-avis",
@@ -2022,7 +2035,8 @@
    "type": "rss",
    "url": "https://www.cisa.gov/cybersecurity-advisories/all.xml",
    "texteComplet": true,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-cisa-avis-conjoints",
@@ -2033,7 +2047,8 @@
    "type": "rss",
    "url": "https://www.cisa.gov/cybersecurity-advisories/cybersecurity-advisories.xml",
    "texteComplet": true,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-cisa-nouvelles",
@@ -2044,7 +2059,8 @@
    "type": "rss",
    "url": "https://www.cisa.gov/news.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-ice-une",
@@ -2131,7 +2147,8 @@
    "region": null,
    "type": "atom",
    "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?sort=publishedDate&orderBy=desc&pick=100&format=atom",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 5
   },
   {
    "id": "ca-gazette-1",
@@ -2410,7 +2427,8 @@
    "type": "rss",
    "url": "https://www.whitehouse.gov/news/feed/",
    "texteComplet": true,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-maison-blanche-actes",
@@ -2421,7 +2439,8 @@
    "type": "rss",
    "url": "https://www.whitehouse.gov/presidential-actions/feed/",
    "texteComplet": true,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-maison-blanche-declarations",
@@ -2432,7 +2451,8 @@
    "type": "rss",
    "url": "https://www.whitehouse.gov/briefings-statements/feed/",
    "texteComplet": true,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-maison-blanche-fiches",
@@ -2443,7 +2463,8 @@
    "type": "rss",
    "url": "https://www.whitehouse.gov/fact-sheets/feed/",
    "texteComplet": true,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-chambre-renseignement",
@@ -2795,7 +2816,8 @@
    "type": "rss",
    "url": "https://www.federalregister.gov/api/v1/documents.rss?conditions%5Bagencies%5D%5B%5D=foreign-assets-control-office&conditions%5Bagencies%5D%5B%5D=investment-security-office",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-cisa-alertes",
@@ -2806,7 +2828,8 @@
    "type": "rss",
    "url": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
    "texteComplet": true,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-cisa-ics",
@@ -2817,7 +2840,8 @@
    "type": "rss",
    "url": "https://www.cisa.gov/cybersecurity-advisories/ics-advisories.xml",
    "texteComplet": true,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 5
   },
   {
    "id": "us-fbi-nationaux",
@@ -3656,7 +3680,7 @@
    "type": "json",
    "url": "https://www.justice.gov/api/v1/press_releases.json?sort=date&direction=DESC&pagesize=50",
    "texteComplet": true,
-   "minutes": 20,
+   "minutes": 5,
    "champs": {
     "liste": "results",
     "titre": "title",
@@ -3665,6 +3689,884 @@
     "texte": "body",
     "agence": "component"
    }
+  },
+  {
+   "id": "ca-affaires-mondiales",
+   "nom": "Affaires mondiales Canada (sanctions, ingérence, déclarations)",
+   "famille": "police",
+   "pays": "canada",
+   "region": null,
+   "type": "atom",
+   "url": "https://api.io.canada.ca/io-server/gc/news/fr/v2?dept=departmentofforeignaffairstradeanddevelopment&sort=publishedDate&orderBy=desc&pick=50&format=atom",
+   "texteComplet": false,
+   "minutes": 5
+  },
+  {
+   "id": "ca-cour-federale-decisions",
+   "nom": "Cour fédérale du Canada, décisions récentes",
+   "famille": "police",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://decisions.fct-cf.gc.ca/fc-cf/decisions/en/rss.do",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-ccetp",
+   "nom": "Commission civile d'examen et de traitement des plaintes relatives à la GRC (CCETP/CRCC)",
+   "famille": "police",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.crcc-ccetp.gc.ca/en/rss.xml",
+   "texteComplet": true
+  },
+  {
+   "id": "eu-europol",
+   "nom": "Europol, actualités (union européenne, utile pour la France)",
+   "famille": "police",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.europol.europa.eu/cms/api/rss/news",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-cour-federale",
+   "nom": "Cour fédérale du Canada : décisions",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://decisions.fct-cf.gc.ca/fc-cf/decisions/fr/rss.do",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-csc",
+   "nom": "Cour suprême du Canada : décisions",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://decisions.scc-csc.ca/scc-csc/scc-csc/fr/rss.do",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-cacm",
+   "nom": "Cour d'appel de la cour martiale du Canada : décisions",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://decisions.cmac-cacm.ca/cmac-cacm/cmac-cacm/fr/rss.do",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-tcce-decisions",
+   "nom": "Tribunal canadien du commerce extérieur : décisions sur les marchés publics",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://decisions.citt-tcce.gc.ca/citt-tcce/p/fr/rss.do",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-tcce-nouvelles",
+   "nom": "Tribunal canadien du commerce extérieur : nouvelles",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.citt-tcce.gc.ca/fr/rss.xml",
+   "texteComplet": true
+  },
+  {
+   "id": "ca-crtespf",
+   "nom": "Commission des relations de travail et de l'emploi dans le secteur public fédéral : décisions",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://decisions.fpslreb-crtespf.gc.ca/fpslreb-crtespf/d/fr/rss.do",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-cci",
+   "nom": "Cour canadienne de l'impôt : décisions",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://decision.tcc-cci.gc.ca/tcc-cci/decisions/fr/rss.do",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-ccetp-2",
+   "nom": "Commission civile d'examen et de traitement des plaintes relatives à la GRC",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.crcc-ccetp.gc.ca/fr/rss.xml",
+   "texteComplet": true
+  },
+  {
+   "id": "ca-transports",
+   "nom": "Transports Canada : pages nouvelles et mises à jour",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://tc.canada.ca/fr/rss.xml",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-cnl",
+   "nom": "Laboratoires Nucléaires Canadiens (Chalk River)",
+   "famille": "agence",
+   "pays": "canada",
+   "region": "ON",
+   "type": "rss",
+   "url": "https://www.cnl.ca/feed/",
+   "texteComplet": true
+  },
+  {
+   "id": "ca-eacl",
+   "nom": "Énergie atomique du Canada limitée",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.aecl.ca/feed/",
+   "texteComplet": true
+  },
+  {
+   "id": "ca-sadc",
+   "nom": "Société d'assurance-dépôts du Canada",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.sadc.ca/feed/",
+   "texteComplet": true
+  },
+  {
+   "id": "ca-qc-amf",
+   "nom": "Autorité des marchés financiers (Québec) : actualités",
+   "famille": "agence",
+   "pays": "canada",
+   "region": "QC",
+   "type": "rss",
+   "url": "https://lautorite.qc.ca/grand-public/salle-de-presse/actualites/rss.xml",
+   "texteComplet": true
+  },
+  {
+   "id": "ca-mb-vg",
+   "nom": "Vérificateur général du Manitoba",
+   "famille": "agence",
+   "pays": "canada",
+   "region": "MB",
+   "type": "rss",
+   "url": "https://www.oag.mb.ca/blog-feed.xml",
+   "texteComplet": false
+  },
+  {
+   "id": "ca-ab-elections",
+   "nom": "Elections Alberta",
+   "famille": "agence",
+   "pays": "canada",
+   "region": "AB",
+   "type": "rss",
+   "url": "https://www.elections.ab.ca/feed/",
+   "texteComplet": true
+  },
+  {
+   "id": "ca-ab-oipc",
+   "nom": "Commissariat à l'information et à la vie privée de l'Alberta",
+   "famille": "agence",
+   "pays": "canada",
+   "region": "AB",
+   "type": "rss",
+   "url": "https://oipc.ab.ca/feed/",
+   "texteComplet": true
+  },
+  {
+   "id": "fr-art",
+   "nom": "Autorité de régulation des transports : avis et décisions",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.autorite-transports.fr/feed/",
+   "texteComplet": false
+  },
+  {
+   "id": "fr-aria",
+   "nom": "ARIA (BARPI) : accidents industriels",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.aria.developpement-durable.gouv.fr/feed/",
+   "texteComplet": false
+  },
+  {
+   "id": "fr-shom",
+   "nom": "Service hydrographique et océanographique de la Marine",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.shom.fr/rss.xml",
+   "texteComplet": false
+  },
+  {
+   "id": "fr-cnccfp",
+   "nom": "Commission nationale des comptes de campagne et des financements politiques",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://cnccfp.fr/feed/",
+   "texteComplet": false
+  },
+  {
+   "id": "fr-dge-rss",
+   "nom": "Direction générale des Entreprises : flux complet du site",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.entreprises.gouv.fr/rss.xml",
+   "texteComplet": false
+  },
+  {
+   "id": "us-govinfo-govpub",
+   "nom": "GovInfo : publications de toutes les agences fédérales",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/govpub.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-govinfo-nyed",
+   "nom": "GovInfo : tribunal fédéral de l'Est de New York",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "NY",
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/uscourts-nyed.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-govinfo-mad",
+   "nom": "GovInfo : tribunal fédéral du Massachusetts",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "MA",
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/uscourts-mad.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-govinfo-mdd",
+   "nom": "GovInfo : tribunal fédéral du Maryland (NSA, Fort Meade)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "MD",
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/uscourts-mdd.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-govinfo-cand",
+   "nom": "GovInfo : tribunal fédéral du Nord de la Californie (Silicon Valley)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "CA",
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/uscourts-cand.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-govinfo-njd",
+   "nom": "GovInfo : tribunal fédéral du New Jersey",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "NJ",
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/uscourts-njd.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-govinfo-txsd",
+   "nom": "GovInfo : tribunal fédéral du Sud du Texas",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "TX",
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/uscourts-txsd.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-govinfo-cit",
+   "nom": "GovInfo : tribunal du commerce international des États-Unis",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/uscourts-cit.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-govinfo-ca3",
+   "nom": "GovInfo : cour d'appel du 3e circuit",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.govinfo.gov/rss/uscourts-ca3.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-fbi-discours",
+   "nom": "FBI : discours et témoignages devant le Congrès (menaces mondiales)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.fbi.gov/news/speeches-and-testimony/RSS",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-fbi-articles",
+   "nom": "FBI : articles de fond",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.fbi.gov/news/stories/RSS",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-isoo",
+   "nom": "ISOO (Archives nationales) : règles sur les documents secrets",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://isoo-overview.blogs.archives.gov/feed/",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-inl",
+   "nom": "Idaho National Laboratory (nucléaire, réseaux industriels)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "ID",
+   "type": "rss",
+   "url": "https://inl.gov/feed/",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-sandia",
+   "nom": "Sandia National Laboratories : communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "NM",
+   "type": "rss",
+   "url": "https://newsreleases.sandia.gov/feed/",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-af",
+   "nom": "Armée de l'air américaine : nouvelles",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.af.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1&max=10",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ussf",
+   "nom": "Force spatiale américaine : nouvelles",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.spaceforce.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1060&max=10",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-navy",
+   "nom": "Marine américaine : nouvelles",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.navy.mil/DesktopModules/ArticleCS/RSS.ashx?ContentType=1&Site=1067&max=10",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-dvids-tout",
+   "nom": "DVIDS : nouvelles de toutes les unités militaires américaines",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/news",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-africom",
+   "nom": "AFRICOM (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/1015",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-southcom",
+   "nom": "SOUTHCOM (via DVIDS) : dont frappes en mer",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/327",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-stratcom",
+   "nom": "STRATCOM, forces nucléaires (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/1433",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-transcom",
+   "nom": "TRANSCOM, transport militaire (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/1777",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-dtra",
+   "nom": "DTRA, menaces nucléaires, chimiques et biologiques (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/2306",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-mda",
+   "nom": "MDA, défense antimissile (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/549",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-disa",
+   "nom": "DISA, réseaux du Pentagone (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/2087",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-dc3",
+   "nom": "DC3, centre de cybercriminalité du Pentagone (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/8062",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-arcyber",
+   "nom": "Commandement cyber de l'armée de terre (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/1236",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-afosi",
+   "nom": "AFOSI, enquêtes et contre-espionnage de l'armée de l'air (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/6549",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ncis",
+   "nom": "NCIS, enquêtes de la marine (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/2935",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ngb",
+   "nom": "Garde nationale (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/265",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-afgsc",
+   "nom": "Air Force Global Strike Command, bombardiers et missiles nucléaires (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/1281",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-dla",
+   "nom": "DLA, logistique de la défense (via DVIDS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.dvidshub.net/rss/unit/824",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-darpa",
+   "nom": "DARPA, recherche militaire avancée",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.darpa.mil/rss.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ice",
+   "nom": "ICE et HSI, enquêtes de sécurité intérieure : communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.ice.gov/rss/news/356",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-uscis",
+   "nom": "USCIS, immigration : communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.uscis.gov/news/rss-feed/59144",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-fletc",
+   "nom": "FLETC, formation des agents fédéraux",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.fletc.gov/rss.xml",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-fed",
+   "nom": "Réserve fédérale : tous les communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-occ",
+   "nom": "OCC, contrôle des banques nationales",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://occ.gov/rss/occ_news.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ustr",
+   "nom": "USTR, représentant au commerce",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://ustr.gov/rss.xml",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ustda",
+   "nom": "USTDA, commerce et développement",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://ustda.gov/feed/",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ntia",
+   "nom": "NTIA, télécoms et spectre",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.ntia.gov/rss.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-bsee",
+   "nom": "BSEE, sécurité des plateformes pétrolières en mer",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.bsee.gov/rss.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-stb",
+   "nom": "STB, transport ferroviaire",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.stb.gov/feed/",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-cdc",
+   "nom": "CDC, santé publique : communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://tools.cdc.gov/api/v2/resources/media/132608.rss",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-fda",
+   "nom": "FDA, médicaments et aliments : communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-noaa",
+   "nom": "NOAA, océans et atmosphère",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.noaa.gov/rss.xml",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-nsf",
+   "nom": "NSF, science (dont sécurité de la recherche)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.nsf.gov/rss/rss_www_news.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-nasa",
+   "nom": "NASA : nouvelles",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.nasa.gov/feed/",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ca-gouverneur",
+   "nom": "Californie : gouverneur",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "CA",
+   "type": "rss",
+   "url": "https://www.gov.ca.gov/feed/",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ca-oes",
+   "nom": "Californie : services d'urgence et centre cyber de l'État",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "CA",
+   "type": "rss",
+   "url": "https://www.news.caloes.ca.gov/feed/",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ca-auditeur",
+   "nom": "Californie : auditeur de l'État",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "CA",
+   "type": "rss",
+   "url": "https://www.auditor.ca.gov/feed/",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-wa-gouverneur",
+   "nom": "État de Washington : gouverneur",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "WA",
+   "type": "rss",
+   "url": "https://governor.wa.gov/rss.xml",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-nd-gouverneur",
+   "nom": "Dakota du Nord : gouverneur",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "ND",
+   "type": "rss",
+   "url": "https://www.governor.nd.gov/rss.xml",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ak-gouverneur",
+   "nom": "Alaska : gouverneur",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "AK",
+   "type": "rss",
+   "url": "https://gov.alaska.gov/feed/",
+   "texteComplet": true,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-hi-gouverneur",
+   "nom": "Hawaï : gouverneur",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "HI",
+   "type": "rss",
+   "url": "https://governor.hawaii.gov/feed/",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ga-gouverneur",
+   "nom": "Géorgie : gouverneur",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "GA",
+   "type": "rss",
+   "url": "https://gov.georgia.gov/rss.xml",
+   "texteComplet": false,
+   "ordreDate": "mj"
+  },
+  {
+   "id": "us-ut-gouverneur",
+   "nom": "Utah : gouverneur",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": "UT",
+   "type": "rss",
+   "url": "https://governor.utah.gov/feed/",
+   "texteComplet": true,
+   "ordreDate": "mj"
   }
  ]
 }

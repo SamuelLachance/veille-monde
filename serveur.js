@@ -46,7 +46,7 @@ const CSP = [
   "script-src 'self' https://unpkg.com",
   "style-src 'self' 'unsafe-inline' https://unpkg.com",
   "img-src 'self' data: https://tile.openstreetmap.org https://unpkg.com",
-  "connect-src 'self' https://samuellachance.github.io",
+  "connect-src 'self' https://raw.githubusercontent.com",
   "object-src 'none'",
   "base-uri 'none'",
   "frame-ancestors 'none'"

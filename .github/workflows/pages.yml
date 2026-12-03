@@ -1,11 +1,8 @@
-name: Relever et publier Veille Monde
+name: Publier Veille Monde
 
 on:
   push:
     branches: [main]
-  schedule:
-    # Toutes les 20 minutes. GitHub peut retarder ou sauter un passage quand il est chargé.
-    - cron: '4,24,44 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -20,17 +17,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
-      contents: write # uniquement pour pousser l'état du collecteur sur la branche « flux »
-    outputs:
-      collecte: ${{ steps.collecte.outcome }}
+      contents: read
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with:
           node-version: 22
-      - name: Outil de lecture des PDF
-        continue-on-error: true
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
       - name: Reprendre l'état du collecteur
         run: |
           set -euo pipefail
@@ -44,23 +36,6 @@ jobs:
             # 2 = la branche n'existe pas encore; tout autre code est une vraie panne.
             [ "$code" = 2 ] || exit "$code"
           fi
-      - name: Relever les publications officielles
-        id: collecte
-        continue-on-error: true
-        run: node outils/collecter.js
-      - name: Garder l'état du collecteur
-        if: steps.collecte.outcome == 'success'
-        env:
-          JETON: ${{ github.token }}
-        run: |
-          set -euo pipefail
-          tmp=$(mktemp -d)
-          cp data/flux/etat/etat.json data/flux/etat/signaux.json "$tmp"/
-          cd "$tmp"
-          git init -q -b flux
-          git add etat.json signaux.json
-          git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "État du collecteur"
-          git push -q --force "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}.git" flux
       - name: Valider le registre
         run: node outils/valider.js
       - name: Construire la version publique
@@ -90,8 +65,3 @@ jobs:
       - id: essai2
         if: steps.essai1.outcome == 'failure'
         uses: actions/deploy-pages@v4
-      - name: Signaler une panne du collecteur
-        if: needs.relever.outputs.collecte == 'failure'
-        run: |
-          echo "::error::Le relevé des sources a échoué; le site est publié avec le relevé précédent."
-          exit 1

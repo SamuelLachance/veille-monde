@@ -6,8 +6,9 @@
   const { h } = V;
 
   const VUES = [
-    { id: 'tableau', nom: 'Tableau de bord' },
+    { id: 'publier', nom: 'À publier' },
     { id: 'direct', nom: 'En direct' },
+    { id: 'tableau', nom: 'Tableau de bord' },
     { id: 'chronologie', nom: 'Chronologie' },
     { id: 'registre', nom: 'Registre' },
     { id: 'carte', nom: 'Carte' },
@@ -18,7 +19,7 @@
     { id: 'synthese', nom: 'Synthèse' },
     { id: 'methode', nom: 'Méthode' }
   ];
-  const VUES_SANS_FILTRES = new Set(['direct', 'pistes', 'synthese', 'methode']);
+  const VUES_SANS_FILTRES = new Set(['publier', 'direct', 'pistes', 'synthese', 'methode']);
   const PAR_PAGE = 50;
   const PAR_LOT = 60;
   const MOIS_MAX = 36;
@@ -29,7 +30,7 @@
     parId: new Map(),
     filtres: null,
     periodeParDefaut: 'tout',
-    vue: 'tableau',
+    vue: 'publier',
     ouvert: null,
     tri: { cle: 'date', sens: -1 },
     page: 1,
@@ -528,7 +529,7 @@
   function appliquerHash() {
     const brut = location.hash.replace(/^#\/?/, '');
     const [chemin, requete = ''] = brut.split('?');
-    etat.vue = VUES.some((v) => v.id === chemin) ? chemin : 'tableau';
+    etat.vue = VUES.some((v) => v.id === chemin) ? chemin : 'publier';
     const p = new URLSearchParams(requete);
     const f = filtresParDefaut();
     for (const [cle, court] of Object.entries(CLES_HASH)) {
@@ -653,7 +654,7 @@
     V.traces = [];
     V.infobulle.cacher();
     V.vider(main);
-    const rendu = etat.rendus[etat.vue] || etat.rendus.tableau;
+    const rendu = etat.rendus[etat.vue] || etat.rendus.publier;
     main.appendChild(h('div', { class: 'cadre' }, paysSansFiche() ? videPays() : rendu(liste)));
     document.title = `${VUES.find((v) => v.id === etat.vue).nom} — ${etat.d.meta.titre || 'Veille Monde'}`;
     if (V.synchroniserTiroir) V.synchroniserTiroir();

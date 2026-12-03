@@ -4,15 +4,15 @@
   const V = window.Veille;
   const h = V.h;
   const etat = V.etat;
-  const ADRESSE_PUBLIQUE = 'https://samuellachance.github.io/veille-monde/data/flux.json';
-  const RELANCE_MS = 5 * 60000;
+  const ADRESSE_PUBLIQUE = 'https://raw.githubusercontent.com/SamuelLachance/veille-monde/flux/signaux.json';
+  const RELANCE_MS = 2 * 60000;
   const LOT = 40;
   const D = (etat.direct = { donnees: null, erreur: null, theme: '', niveau: '', famille: '', q: '', limite: LOT, charge: 0 });
   let enCours = null;
 
   function charger() {
     if (enCours) return enCours;
-    const adresses = etat.public ? ['data/flux.json', ADRESSE_PUBLIQUE] : [ADRESSE_PUBLIQUE];
+    const adresses = etat.public ? [ADRESSE_PUBLIQUE, 'data/flux.json'] : [ADRESSE_PUBLIQUE];
     enCours = (async () => {
       let derniere = null;
       for (const a of adresses) {
@@ -32,6 +32,7 @@
     })().finally(() => {
       D.charge = Date.now();
       enCours = null;
+      if (V.surDirect) V.surDirect(D.donnees);
       if (etat.vue === 'direct') V.rendre();
     });
     return enCours;
@@ -160,9 +161,11 @@
   }
 
   etat.rendus.direct = rendreDirect;
+  V.chargerDirect = charger;
+  V.ilYa = ilYa;
   // La page reste ouverte : on relit le direct toutes les cinq minutes quand elle est visible.
   setInterval(() => {
-    if (etat.vue === 'direct' && !document.hidden) charger();
+    charger();
   }, RELANCE_MS);
   document.addEventListener('visibilitychange', () => {
     if (!document.hidden && etat.vue === 'direct' && Date.now() - D.charge > RELANCE_MS) charger();

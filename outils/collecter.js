@@ -197,7 +197,7 @@ async function principal() {
   const dues = [...actives.values()].filter((s) => {
     if (seule) return s.id === seule;
     const e = eSource(s.id);
-    const minutes = (s.minutes || 30) * Math.min(8, 1 + (e.echecs || 0));
+    const minutes = (s.minutes || 15) * Math.min(8, 1 + (e.echecs || 0));
     return !e.essai || Date.now() - Date.parse(e.essai) > (minutes - 5) * 60000;
   });
   const enAttente = new Map(etat.attente.map((x) => [x.id, x]));

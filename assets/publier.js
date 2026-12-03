@@ -1,0 +1,156 @@
+/* Veille Monde — accueil « À publier » : choisir, retoucher et publier les tweets du jour. */
+(function () {
+  'use strict';
+  const V = window.Veille;
+  const h = V.h;
+  const etat = V.etat;
+  const M = V.memoire.lire('publication', { suivi: {}, objectif: 3, vuSignaux: null });
+  M.suivi = M.suivi || {};
+  const P = { onglet: 'choix', limite: 12, q: '' };
+  const garder = () => V.memoire.ecrire('publication', M);
+  const jour = (d) => V.jourLocal((d || new Date()).toISOString());
+
+  // X compte tout lien pour 23 caractères.
+  const compter = (t) => [...t.replace(/https?:\/\/\S+/g, 'x'.repeat(23))].length;
+
+  function brouillonSignal(s) {
+    const debut = `${s.service.replace(/\s*\(.*$/, '').slice(0, 70)} : « `;
+    const place = 280 - compter(debut) - 2 - 2 - 23;
+    const titre = [...s.titre];
+    return `${debut}${titre.length > place ? titre.slice(0, place - 1).join('') + '…' : s.titre} »\n\n${s.lien}`;
+  }
+
+  function candidats() {
+    const l = [];
+    const sujets = new Set();
+    for (const s of (etat.direct.donnees && etat.direct.donnees.signaux) || []) {
+      if (s.registre) continue;
+      const cle = V.simplifier(s.titre).slice(0, 80);
+      if (sujets.has(cle)) continue;
+      sujets.add(cle);
+      const heures = Math.max(0, (Date.now() - Date.parse(s.date)) / 36e5);
+      if (heures > 21 * 24) continue;
+      const frais = heures < 24 ? 45 : heures < 72 ? 30 : heures < 168 ? 15 : 3;
+      l.push({ cle: 's:' + s.id, type: 'signal', x: s, pays: s.pays, theme: s.themes[0] || '', date: s.date, titre: s.titre, texte: brouillonSignal(s), points: frais + Math.min(30, s.note * 2) + (s.texteLu ? 5 : 0), pourquoi: [heures < 24 ? 'moins de 24 h' : `paru ${V.ilYa(s.date)}`, s.niveau === 'prioritaire' ? 'sujet prioritaire' : 'à examiner', s.texteLu ? 'texte complet lu par le programme' : 'texte complet non lu'] });
+    }
+    for (const e of etat.d.evenements) {
+      if (!e.tweet) continue;
+      const j = Math.max(0, (Date.now() - Date.parse(e.date)) / 864e5);
+      const frais = j < 3 ? 40 : j < 14 ? 28 : j < 45 ? 18 : j < 120 ? 9 : 2;
+      const solide = { elevee: 14, moyenne: 8, faible: 0 }[e.fiabilite] || 4;
+      l.push({ cle: 'e:' + e.id, type: 'fiche', x: e, pays: e.veille, theme: e.categorie, date: e.date, titre: e.titre, texte: e.tweet, points: frais + solide + e.suspicion * 4 + (e.anomalies.length > 2 ? 4 : 0) - (e.statut === 'non-verifie' ? 12 : 0), pourquoi: [V.dateCourte(e.date), `sources : ${V.nom('fiabilites', e.fiabilite).toLowerCase()}`, `suspicion ${e.suspicion}/5`] });
+    }
+    for (const c of l) {
+      const m = M.suivi[c.cle];
+      if (m && m.texte) c.texte = m.texte;
+      c.etat = (m && m.etat) || '';
+      c.quand = m && m.quand;
+    }
+    return l.sort((a, b) => b.points - a.points);
+  }
+
+  /* Sélection du jour : les meilleurs, sans répéter le même pays et thème. */
+  function selection(libres, n) {
+    const pris = [];
+    const vus = new Map();
+    const paires = new Set();
+    for (const c of libres) {
+      const k = c.pays + c.theme;
+      if (paires.has(k) || (vus.get(c.pays) || 0) >= Math.ceil(n / 2)) continue;
+      paires.add(k);
+      vus.set(c.pays, (vus.get(c.pays) || 0) + 1);
+      pris.push(c);
+      if (pris.length === n) return pris;
+    }
+    for (const c of libres) if (pris.length < n && !pris.includes(c)) pris.push(c);
+    return pris;
+  }
+
+  function marquer(c, valeur) {
+    const avant = M.suivi[c.cle];
+    M.suivi[c.cle] = { ...(avant || {}), etat: valeur, quand: new Date().toISOString(), titre: c.titre };
+    garder();
+    V.rendre();
+    V.avis({ publie: 'Marqué comme publié.', garde: 'Gardé pour plus tard.', ecarte: 'Écarté.', '': 'Remis dans la liste.' }[valeur]);
+  }
+
+  function carte(c, rang) {
+    const zone = h('textarea', { class: 'pub-texte', rows: 6, 'aria-label': 'Texte du tweet', value: c.texte, 'data-cle': 'pub-' + c.cle });
+    const compte = h('span', { class: 'pub-compte', 'aria-live': 'off' });
+    const bPublier = h('button', { class: 'bouton principal', type: 'button' }, 'Ouvrir dans X');
+    const maj = () => {
+      const n = compter(zone.value);
+      compte.textContent = `${n} / 280`;
+      compte.classList.toggle('trop', n > 280);
+      bPublier.disabled = n > 280 || !zone.value.trim();
+    };
+    zone.addEventListener('input', () => {
+      c.texte = zone.value;
+      M.suivi[c.cle] = { ...(M.suivi[c.cle] || {}), texte: zone.value };
+      garder();
+      maj();
+    });
+    bPublier.addEventListener('click', () => window.open('https://x.com/intent/post?text=' + encodeURIComponent(zone.value), '_blank', 'noopener'));
+    maj();
+    const lien = c.type === 'signal' ? V.urlSure(c.x.lien) : c.x.sources[0] && V.urlSure(c.x.sources[0].url);
+    return h(
+      'article',
+      { class: 'pub-carte' },
+      h('div', { class: 'pub-haut' }, rang ? h('span', { class: 'pub-rang' }, String(rang)) : null, h('span', { class: 'pub-type ' + c.type }, c.type === 'signal' ? 'Nouveau rapport' : 'Fiche vérifiée'), h('span', { class: 'direct-meta' }, V.nomPays(c.pays))),
+      h('h3', { class: 'direct-titre' }, c.titre),
+      h('p', { class: 'direct-pourquoi' }, c.pourquoi.join(' · ')),
+      c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique, sans théorie : lisez la source avant de publier.') : null,
+      zone,
+      h('div', { class: 'pub-actions' }, compte, bPublier,
+        h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
+        c.etat === 'publie' ? null : h('button', { class: 'bouton', type: 'button', onclick: () => marquer(c, 'publie') }, 'C’est publié'),
+        c.etat ? h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, '') }, 'Remettre') : [h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, 'garde') }, 'Plus tard'), h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, 'ecarte') }, 'Écarter')]),
+      h('p', { class: 'pub-liens' }, lien ? h('a', { href: lien, target: '_blank', rel: 'noopener noreferrer' }, 'Lire la source') : null, c.type === 'fiche' ? [' · ', h('button', { class: 'bouton discret', type: 'button', onclick: () => V.ouvrirEvenement(c.x.id) }, 'Voir la fiche')] : null)
+    );
+  }
+
+  function rendrePublier() {
+    const d = etat.direct.donnees;
+    if (!d && !etat.direct.erreur) V.chargerDirect();
+    const pays = etat.filtres.veille || '';
+    const tous = candidats().filter((c) => !pays || c.pays === pays);
+    const libres = tous.filter((c) => !c.etat);
+    const aujourdhui = jour();
+    const faits = Object.values(M.suivi).filter((m) => m.etat === 'publie' && m.quand && V.jourLocal(m.quand) === aujourdhui).length;
+    const mots = V.simplifier(P.q).split(/\s+/).filter(Boolean);
+    const chercher = (l) => l.filter((c) => mots.every((m) => V.simplifier(c.titre + ' ' + c.texte).includes(m)));
+    const choix = selection(libres, M.objectif);
+    const listes = { choix, rapports: chercher(libres.filter((c) => c.type === 'signal').sort((a, b) => (a.date < b.date ? 1 : -1))), fiches: chercher(libres.filter((c) => c.type === 'fiche')), garde: tous.filter((c) => c.etat === 'garde'), publie: tous.filter((c) => c.etat === 'publie').sort((a, b) => (a.quand < b.quand ? 1 : -1)), ecarte: tous.filter((c) => c.etat === 'ecarte') };
+    const noms = { choix: 'Choix du jour', rapports: 'Nouveaux rapports', fiches: 'Fiches vérifiées', garde: 'Plus tard', publie: 'Publiés', ecarte: 'Écartés' };
+    const liste = listes[P.onglet];
+    const vieux = d && Date.now() - Date.parse(d.genere) > 36e5;
+    const notif = 'Notification' in window && Notification.permission !== 'granted';
+    return [
+      h('div', { class: 'pub-tete' },
+        h('div', null, h('h2', null, faits >= M.objectif ? 'Objectif du jour atteint' : 'Quoi publier aujourd’hui?'), h('p', null, `${faits} publié${faits > 1 ? 's' : ''} sur ${M.objectif}`, ' · ', h('span', { class: vieux || etat.direct.erreur ? 'pub-alerte' : '' }, d ? `dernier relevé ${V.ilYa(d.genere)}` : etat.direct.erreur ? 'relevé indisponible' : 'chargement des rapports…'), d ? ` · ${listes.rapports.length} nouveaux rapports` : '')),
+        h('div', { class: 'pub-reglages' }, V.selectPays('pub-pays'), h('label', null, 'Par jour ', h('select', { class: 'bouton', value: String(M.objectif), 'data-cle': 'pub-objectif', onchange: (ev) => { M.objectif = Number(ev.target.value); garder(); V.rendre(); } }, [1, 2, 3, 5, 8].map((n) => h('option', { value: String(n) }, String(n))))), notif ? h('button', { class: 'bouton', type: 'button', onclick: () => Notification.requestPermission().then(() => V.rendre()) }, 'M’avertir des rapports prioritaires') : null)),
+      h('div', { class: 'pub-onglets', role: 'group', 'aria-label': 'Listes' }, Object.keys(noms).map((k) => h('button', { class: 'bouton' + (P.onglet === k ? ' actif' : ''), type: 'button', 'aria-pressed': String(P.onglet === k), 'data-cle': 'pub-onglet-' + k, onclick: () => { P.onglet = k; P.limite = 12; V.rendre(); } }, k === 'choix' ? noms[k] : `${noms[k]} (${listes[k].length})`))),
+      P.onglet === 'rapports' || P.onglet === 'fiches' ? h('input', { class: 'pub-recherche', type: 'search', placeholder: 'Chercher un sujet…', 'aria-label': 'Chercher un sujet', value: P.q, 'data-cle': 'pub-q', oninput: V.delai((ev) => { P.q = ev.target.value; V.rendre(); }, 250) }) : null,
+      liste.length ? h('div', { class: 'pub-grille' }, liste.slice(0, P.limite).map((c, i) => carte(c, P.onglet === 'choix' ? i + 1 : 0))) : V.vide('Rien ici pour l’instant.'),
+      liste.length > P.limite ? h('p', { style: { textAlign: 'center' } }, h('button', { class: 'bouton', type: 'button', 'data-cle': 'pub-plus', onclick: () => { P.limite += 12; V.rendre(); } }, 'Afficher la suite')) : null,
+      h('p', { class: 'direct-note' }, 'Votre suivi reste dans ce navigateur. « Ouvrir dans X » prépare le message : rien ne part sans vous.')
+    ];
+  }
+
+  V.surDirect = function (d) {
+    if (!d) return;
+    const prio = d.signaux.filter((s) => s.niveau === 'prioritaire' && Date.now() - Date.parse(s.date) < 48 * 36e5);
+    const avant = M.vuSignaux;
+    const neufs = avant ? prio.filter((s) => !avant.includes(s.id)) : [];
+    M.vuSignaux = [...new Set([...(avant || []), ...prio.map((s) => s.id)])].slice(-500);
+    garder();
+    if (neufs.length && 'Notification' in window && Notification.permission === 'granted') {
+      try { new Notification(neufs.length === 1 ? 'Rapport prioritaire' : `${neufs.length} rapports prioritaires`, { body: neufs[0].titre }); } catch { /* non pris en charge */ }
+    }
+    if (etat.vue !== 'publier') return;
+    // On ne remplace jamais un texte en cours d'écriture.
+    const a = document.activeElement;
+    if (!(a && (a.tagName === 'TEXTAREA' || a.tagName === 'INPUT'))) V.rendre();
+  };
+  etat.rendus.publier = rendrePublier;
+})();

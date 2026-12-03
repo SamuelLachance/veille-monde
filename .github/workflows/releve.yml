@@ -1,0 +1,49 @@
+name: Relever les sources
+on:
+  schedule:
+    - cron: '3,13,23,33,43,53 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['data/flux/**', 'lib/flux.js', 'outils/collecter.js', '.github/workflows/releve.yml']
+permissions:
+  contents: write
+concurrency:
+  group: releve
+  cancel-in-progress: false
+jobs:
+  relever:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Lecture des PDF
+        continue-on-error: true
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Reprendre l'état
+        run: |
+          set -euo pipefail
+          mkdir -p data/flux/etat
+          git fetch -q --depth 1 origin flux
+          git show FETCH_HEAD:etat.json > data/flux/etat/etat.json
+          git show FETCH_HEAD:signaux.json > data/flux/etat/signaux.json
+      - name: Relever en continu
+        env:
+          JETON: ${{ github.token }}
+        run: |
+          set -uo pipefail
+          fin=$((SECONDS + 2400)); echecs=0
+          while [ $SECONDS -lt $fin ]; do
+            debut=$SECONDS
+            if node outils/collecter.js --minutes 4; then
+              tmp=$(mktemp -d); cp data/flux/etat/etat.json data/flux/etat/signaux.json "$tmp"/
+              ( set -e; cd "$tmp"; git init -q -b flux; git add .
+                git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "État du collecteur"
+                git push -q --force "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}.git" flux ) && echecs=0 || echecs=$((echecs+1))
+            else echecs=$((echecs+1)); fi
+            [ $echecs -ge 3 ] && { echo "::error::Trois relevés ratés de suite"; exit 1; }
+            pause=$((300 - (SECONDS - debut))); [ $pause -gt 0 ] && sleep $pause
+          done
