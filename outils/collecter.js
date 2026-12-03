@@ -187,7 +187,7 @@ async function principal() {
   const etat = lire(path.join(dossierEtat, 'etat.json'), { sources: {}, vus: {}, attente: [], parJour: {} });
   const base = lire(path.join(dossierEtat, 'signaux.json'), { signaux: [] });
   // Anciens signaux retenus sur de simples mots du texte, avant le resserrement des règles.
-  base.signaux = base.signaux.filter((s) => s.regles === 2 || s.raisons.some((r) => r.ou === 'titre' && r.points > 0));
+  base.signaux = base.signaux.filter((s) => !s.lien.includes('//example.')).filter((s) => s.regles === 2 || s.raisons.some((r) => r.ou === 'titre' && r.points > 0));
   const signaux = new Map(base.signaux.map((s) => [s.id, s]));
   const actives = new Map(config.sources.filter((s) => s.actif !== false).map((s) => [s.id, s]));
 

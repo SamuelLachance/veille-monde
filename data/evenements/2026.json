@@ -36926,6 +36926,131 @@
       "maj": "2026-12-03T18:56:21.399Z"
     },
     {
+      "id": "2026-11-18-toulon-drone-pilote-interpelle",
+      "date": "2026-11-18",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Toulon : un drone repéré par la Marine dans la zone interdite, son pilote interpellé",
+      "resume": "Le 18 novembre 2026, peu avant midi, la Marine nationale a détecté un drone dans la zone d'interdiction de vol de Toulon. Guidée par la Marine, la police nationale a interpellé le pilote, l'a entendu et a saisi le matériel. L'affaire survient cinq semaines après des survols de sites militaires par des drones non identifiés.",
+      "details": "Chronologie. Selon la préfecture maritime de la Méditerranée, citée par France 3, le drone a été détecté en vol à Toulon dans la zone interdite. La Marine a prévenu et guidé la police, qui est intervenue aussitôt. Le pilote a été entendu et son matériel saisi. France 3 a publié l'information le 21 novembre.\n\nRègles. Un arrêté du 20 septembre 2017 a créé la zone réglementée LF-P 62. Elle couvre toute l'agglomération toulonnaise, dont La Seyne-sur-Mer et Saint-Mandrier-sur-Mer. Les peines peuvent comprendre la confiscation du drone.\n\nContexte. Entre le 5 et le 16 octobre, pendant l'exercice Typhon, des drones non identifiés ont survolé la base navale de Toulon, un site de la Direction générale de l'armement et le 54e régiment d'artillerie à Hyères. Plusieurs vols ont eu lieu de nuit entre le 9 et le 13 octobre. Selon France 3, aucun appareil n'a été récupéré et le parquet militaire de Marseille a ouvert une enquête. La Marine assure qu'aucune infrastructure sensible n'a été mise en danger. Zone Armée rappelle que la base abrite le porte-avions Charles de Gaulle et des sous-marins d'attaque.\n\nInconnus. France 3 ne donne ni l'identité du pilote, ni son motif, ni le modèle du drone. Aucun lien entre ce vol et ceux d'octobre n'est établi dans les sources lues. Aucune accusation d'espionnage n'est mentionnée. Le pilote est présumé innocent.",
+      "tweet": "Toulon : la Marine repère un drone en zone interdite, la police interpelle le pilote. Aucun lien établi avec octobre.\n\nThéorie : auteur inconnu pour octobre. La Marine fait arrêter un vol de midi, pas ceux de la nuit.",
+      "veille": "france",
+      "territoire": "interieur",
+      "lieu": "Toulon (Var)",
+      "province": "PAC",
+      "pays": "France",
+      "lat": 43.12,
+      "lon": 5.93,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Base navale de Toulon (secteur)"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le vol a lieu de jour et le pilote est vite trouvé, au contraire des survols nocturnes d'octobre.",
+        "Le motif et l'identité du pilote ne sont pas publiés.",
+        "L'incident se produit près d'un port militaire déjà survolé en octobre."
+      ],
+      "hypotheses": [
+        "Un amateur ignorait que toute l'agglomération est interdite de vol.",
+        "Une surveillance renforcée depuis octobre repère des vols qui passaient inaperçus.",
+        "Le pilote observait le port militaire; rien ne l'établit."
+      ],
+      "dossier": "fr-drones-toulon",
+      "tags": [
+        "drone",
+        "Toulon",
+        "Marine nationale",
+        "zone interdite"
+      ],
+      "sources": [
+        {
+          "titre": "Un drone détecté par la Marine nationale au-dessus de Toulon : son pilote a été interpellé par la police",
+          "media": "France 3 Provence-Alpes-Côte d'Azur",
+          "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/un-drone-detecte-par-la-marine-nationale-au-dessus-de-toulon-son-pilote-a-ete-interpelle-par-la-police-3453510.html",
+          "date": "2026-11-21"
+        },
+        {
+          "titre": "Enquête ouverte en France après des incursions de drones près de la base navale de Toulon",
+          "media": "Zone Armée",
+          "url": "https://www.zonearmee.com/enquete-ouverte-en-france-apres-des-incursions-de-drones-pres-de-la-base-navale-de-toulon/",
+          "date": "2026-11-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.729Z",
+      "maj": "2026-12-03T19:13:15.729Z"
+    },
+    {
+      "id": "2026-11-19-usda-paiements-agricoles-intrusion",
+      "date": "2026-11-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Des pirates accèdent à un système de paiement des agriculteurs du ministère américain de l'Agriculture",
+      "resume": "Le ministère américain de l'Agriculture a prévenu ses employés le 19 novembre 2026 que des pirates avaient accédé à un système de paiement des agriculteurs, selon des sources de NBC News. Des services de prêts et de paiements étaient perturbés depuis le 16 novembre. Un sous-secrétaire affirme qu'aucune donnée n'a été perdue.",
+      "details": "Chronologie. Les perturbations ont commencé le 16 novembre. Elles ont touché des logiciels de prêt de la Farm Service Agency et le système de paiement ProTracts. Le 19 novembre, le site Nextgov/FCW a rapporté l'incident et les employés ont été prévenus de l'accès non autorisé. NBC News a publié ses informations le lendemain. Le 24 novembre, certains services seulement étaient revenus.\n\nMesures. Selon des courriels internes obtenus par Nextgov/FCW, le ministère a fait changer les mots de passe de ses bases de données. Les applications ont dû redémarrer, ce qui a causé plusieurs jours de coupures. Elles gênent les agriculteurs avant la date limite d'inscription du 11 décembre à certains programmes d'aide.\n\nCe que disent les responsables. Le sous-secrétaire Richard Fordyce affirme que les protections ont empêché toute perte de données, y compris personnelles. D'anciens responsables craignent que l'accès ouvre la voie à d'autres données sensibles du ministère, qui gère aussi la sécurité alimentaire. Rien ne confirme que les pirates les ont atteintes. Le président Trump a parlé le 20 novembre de pannes séparées, pas d'une attaque coordonnée.\n\nContexte. Le 19 novembre, le GAO, l'organisme de contrôle du Congrès, a conclu que le ministère et la FDA n'avaient pas pleinement rempli cinq de 16 exigences de cybersécurité.\n\nInconnus. Les auteurs, leur méthode et l'étendue réelle de l'accès ne sont pas publics. Aucun État n'est accusé. Aucune poursuite n'est mentionnée.",
+      "tweet": "USDA : des pirates ont accédé à un système de paiement agricole, selon NBC. Aucune perte de données, dit un sous-secrétaire.\n\nThéorie : auteur inconnu. Le ministère rassure avant d'avoir publié le bilan de l'intrusion.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Washington (ministère de l'Agriculture)",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.888,
+      "lon": -77.03,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Ministère de l'Agriculture",
+        "Agriculteurs américains"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le ministère dit qu'aucune donnée n'est perdue, mais n'avait pas publié de bilan complet le 24 novembre.",
+        "Les mots de passe de toutes les bases ont été changés, alors qu'un seul système est désigné publiquement.",
+        "Un rapport de contrôle critique la cybersécurité du secteur le jour même de l'alerte."
+      ],
+      "hypotheses": [
+        "Des criminels voulaient détourner des paiements.",
+        "Le changement général des mots de passe est une simple précaution.",
+        "Un État cherchait des données sur l'alimentation américaine; rien ne l'établit."
+      ],
+      "dossier": null,
+      "tags": [
+        "USDA",
+        "agriculture",
+        "paiements",
+        "GAO"
+      ],
+      "sources": [
+        {
+          "titre": "Hackers disrupt USDA systems in attack on federal agency",
+          "media": "Yahoo News",
+          "url": "https://www.yahoo.com/news/us/articles/hackers-disrupt-usda-systems-attack-214000470.html",
+          "date": null
+        },
+        {
+          "titre": "Agriculture Department breached by hackers, sources say",
+          "media": "NBC News",
+          "url": "https://www.nbcnews.com/politics/national-security/agriculture-department-breached-hackers-sources-say-rcna610497",
+          "date": "2026-11-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.731Z",
+      "maj": "2026-12-03T19:13:15.731Z"
+    },
+    {
       "id": "2026-11-20-us-chambre-modeles-ia-chinois-apl",
       "date": "2026-11-20",
       "date_precision": "jour",
@@ -36990,6 +37115,70 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:01:57.034Z",
       "maj": "2026-12-03T19:01:57.034Z"
+    },
+    {
+      "id": "2026-11-21-fbi-ncic-piratage-apparent",
+      "date": "2026-11-21",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le FBI enquête sur un piratage apparent du NCIC, sa base nationale de dossiers policiers",
+      "resume": "Le FBI enquête sur un piratage apparent du National Crime Information Center (NCIC), a dit une source à l'Associated Press le 21 novembre 2026. Cette base sert aux policiers de tout le pays. Le FBI a refusé de commenter et le président Trump a dit que ce n'était pas bon. Les auteurs ne sont pas connus.",
+      "details": "Ce qui est rapporté. CNN a révélé l'enquête. Une personne au courant, qui n'était pas autorisée à parler, l'a confirmée à l'Associated Press le samedi 21 novembre. Le FBI a refusé de commenter ce jour-là. Interrogé par Fox News, Donald Trump a répondu qu'il venait d'en entendre parler et que ce n'était pas bon.\n\nLa cible. Le NCIC est une base de données du FBI ouverte aux polices locales, des États et fédérales. Elle contient des dossiers sur les fugitifs, les personnes disparues, les antécédents criminels et les biens volés. Ces usages expliquent le risque : une fiche volée ou modifiée peut toucher une enquête ou un contrôle de police. Aucune source lue n'affirme que c'est arrivé.\n\nContexte. Le pays avait connu plusieurs pannes informatiques. Le gouvernement les attribue à des travaux de mise à niveau et de correction. L'AP précise qu'aucun lien immédiat n'apparaît avec l'incident du FBI. En septembre, le groupe ShinyHunters a affirmé avoir pris des données sur des employés et des candidats du FBI. En mars, le FBI a dit enquêter sur des activités suspectes dans un système interne lié à la surveillance et aux enquêtes. BleepingComputer rapporte l'arrestation de plusieurs membres présumés de ShinyHunters après l'affaire du site d'emplois. Ces personnes sont présumées innocentes.\n\nInconnus. Les auteurs, la porte d'entrée et la date de l'intrusion ne sont pas connus. On ignore si des données ont été prises. Aucun État n'est accusé.",
+      "tweet": "AP : le FBI enquête sur un piratage apparent du NCIC, sa base nationale de dossiers policiers. Il refuse de commenter.\n\nThéorie : auteur inconnu. Le FBI se tait alors que les polices du pays s'appuient sur cette base.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (FBI)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "FBI",
+        "Polices américaines",
+        "Personnes fichées"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "C'est le troisième incident informatique du FBI cité par l'AP pour 2026.",
+        "L'affaire est connue par des fuites, pas par une annonce du FBI.",
+        "Elle arrive pendant une série de pannes que le gouvernement dit sans lien avec une attaque."
+      ],
+      "hypotheses": [
+        "Des criminels voulaient consulter ou revendre des dossiers policiers.",
+        "Un compte de police volé a donné accès à la base.",
+        "Un service étranger cherchait à savoir qui est recherché; rien ne l'établit."
+      ],
+      "dossier": null,
+      "tags": [
+        "FBI",
+        "NCIC",
+        "ShinyHunters",
+        "police"
+      ],
+      "sources": [
+        {
+          "titre": "FBI investigating apparent hack of its key national criminal justice database, AP source says",
+          "media": "Associated Press (reprise ClickOnDetroit)",
+          "url": "https://www.clickondetroit.com/news/politics/2026/11/21/fbi-investigating-apparent-hack-of-a-key-criminal-justice-information-database-ap-source-says/",
+          "date": "2026-11-21"
+        },
+        {
+          "titre": "Hackers reportedly breached CIA intelligence analysis system",
+          "media": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
+          "date": "2026-11-25"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.731Z",
+      "maj": "2026-12-03T19:13:15.731Z"
     },
     {
       "id": "2026-11-21-serveurs-artex-organisations-canadiennes",
@@ -37389,6 +37578,136 @@
       "maj": "2026-12-03T19:01:57.034Z"
     },
     {
+      "id": "2026-11-24-zyuzev-peine-portee-a-douze-ans",
+      "date": "2026-11-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Russie : la peine du professeur russo-canadien Nikolaï Zyuzev passe de sept à douze ans en appel",
+      "resume": "Le 24 novembre 2026, une cour d'appel russe a porté de sept à douze ans la peine de prison de Nikolaï Zyuzev, 70 ans, condamné pour haute trahison. C'est la peine que demandait l'accusation, selon OVD-Info. Il a la citoyenneté russe et canadienne; Memorial le considère comme un prisonnier politique.",
+      "details": "Chronologie. Selon OVD-Info, Nikolaï Zyuzev s'est installé au Canada après le début de l'invasion de l'Ukraine, mais revenait dans son village de la république des Komis. Il a été détenu lors d'un de ces séjours, à l'été 2025. Il était d'abord accusé de coopération confidentielle avec un État ou une organisation étrangère. L'accusation est ensuite devenue haute trahison. Le 10 septembre 2026, selon Memorial, il a été condamné à sept ans de colonie à régime sévère. Le 24 novembre, la deuxième cour d'appel de juridiction générale a ajouté cinq ans.\n\nCe que dit l'accusation. Le FSB affirme qu'il a participé à un projet de formation à l'étranger de chefs de mouvements nationaux, de diffusion de textes « extrémistes » et de collecte d'informations pour des institutions européennes. Il aurait reçu plus de deux millions d'euros de 12 organisations étrangères. L'agence d'État TASS a diffusé une vidéo où il parle de son dossier.\n\nCe que dit M. Zyuzev. Dans une lettre écrite en détention avant l'appel, il se moque des douze ans demandés. À son âge, dit-il, il serait plus honnête de demander la prison à vie. Dans un texte publié par Maclean's en 2023, il racontait avoir fui la Russie pour le Canada.\n\nInconnus. Les sources lues ne rapportent ni réaction d'Ottawa, ni visite consulaire, ni nouveau recours. Les preuves présentées au tribunal n'y figurent pas.",
+      "tweet": "Russie : le professeur russo-canadien Zyuzev, 70 ans, voit sa peine passer de 7 à 12 ans en appel (OVD-Info).\n\nThéorie : Moscou punit un critique de la guerre et garde un Canadien comme monnaie d'échange.",
+      "veille": "canada",
+      "territoire": "etranger",
+      "lieu": "Russie (deuxième cour d'appel de juridiction générale)",
+      "province": null,
+      "pays": "Russie",
+      "lat": null,
+      "lon": null,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Russie",
+        "FSB"
+      ],
+      "cibles": [
+        "Nikolaï Zyuzev",
+        "Universitaires critiques du Kremlin"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "La peine a augmenté de cinq ans en appel, exactement jusqu'au niveau demandé par l'accusation.",
+        "L'accusation initiale de coopération confidentielle est devenue haute trahison.",
+        "Un média d'État a diffusé une vidéo de l'accusé parlant de son propre dossier."
+      ],
+      "hypotheses": [
+        "La Russie réprime les défenseurs des peuples autochtones et les critiques de la guerre.",
+        "La cour a simplement suivi l'accusation, qui jugeait la première peine trop légère.",
+        "Moscou veut un détenu utile pour un futur échange; aucune source lue ne l'établit."
+      ],
+      "dossier": "zyuzev-trahison-russie",
+      "tags": [
+        "Russie",
+        "FSB",
+        "haute trahison",
+        "Canadien détenu",
+        "Memorial"
+      ],
+      "sources": [
+        {
+          "titre": "The sentence of 70-year-old philosopher Nikolai Zyuzyev in the treason case has been increased to 12 years",
+          "media": "OVD-Info",
+          "url": "https://ovd.info/en/express-news/2026/11/25/sentence-70-year-old-philosopher-nikolai-zyuzyev-treason-case-has-been",
+          "date": "2026-11-25"
+        },
+        {
+          "titre": "Philosopher and sociologist from Komi sentenced to seven years",
+          "media": "Memorial",
+          "url": "https://memopzk.org/en/news/philosopher-and-sociologist-from-komi-sentenced-to-seven-years-over-project-to-develop-opposition-media-and-protect-indigenous-peoples/",
+          "date": null
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.728Z",
+      "maj": "2026-12-03T19:13:15.728Z"
+    },
+    {
+      "id": "2026-11-25-cia-odni-nga-intrusion-artex",
+      "date": "2026-11-25",
+      "date_precision": "mois",
+      "date_fin": null,
+      "titre": "La CIA et deux autres agences américaines touchées par une intrusion menée avec ARTEX, selon la presse",
+      "resume": "Des inconnus ont pénétré un système de la CIA qui analyse des sources ouvertes, selon une source citée par le New York Times. L'outil d'attaque ARTEX, assisté par IA, aurait servi. Le bureau du directeur du renseignement national et l'agence de renseignement géospatial seraient aussi touchés. La source affirme qu'aucune donnée classifiée n'est en cause.",
+      "details": "Ce qui est rapporté. Le New York Times a révélé l'affaire; BleepingComputer l'a reprise vers le 25 novembre 2026. La date de l'intrusion n'est pas donnée, d'où la précision au mois. La cible est un système d'analyse de sources ouvertes, c'est-à-dire d'informations publiques. Selon la source anonyme, le piratage n'a touché ni les réseaux classifiés ni des informations classifiées, et aucun autre système n'est menacé à ce moment.\n\nAgences citées. Outre la CIA, la source mentionne le bureau du directeur du renseignement national (ODNI) et l'agence nationale de renseignement géospatial (NGA). La CIA et l'ODNI n'avaient pas répondu à BleepingComputer. Reuters, reprise par Military Times le 27 novembre, parle d'une intrusion touchant au moins deux agences d'espionnage, parmi au moins six autres incidents fédéraux récents.\n\nAutre incident. Quelques heures après cette révélation, l'agence FinCEN, du Trésor, a annoncé enquêter sur un accès non autorisé à une partie limitée de ses systèmes. Elle a coupé certains services. BleepingComputer dit avoir appris qu'aucun signe ne montre une atteinte aux bases sur les propriétaires réels d'entreprises. Aucun lien avec l'affaire de la CIA n'est établi dans les sources lues.\n\nInconnus. Les auteurs, leur but, la date d'entrée et les données consultées ne sont pas publics. L'emploi d'ARTEX repose sur une source anonyme. Aucun État n'est accusé et aucune poursuite n'est mentionnée pour cette affaire.",
+      "tweet": "Presse : des inconnus ont piraté un système de la CIA avec l'outil ARTEX. Rien de classifié, dit une source.\n\nThéorie : auteur inconnu. La CIA laisse une source anonyme rassurer le public à sa place.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (CIA, ODNI, NGA)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "CIA",
+        "ODNI",
+        "NGA"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Une même attaque aurait touché trois organismes du renseignement.",
+        "Les propos rassurants viennent d'une source anonyme, sans confirmation officielle dans les sources lues.",
+        "FinCEN annonce un autre incident quelques heures plus tard."
+      ],
+      "hypotheses": [
+        "Des criminels ou des curieux ont exploité un système peu protégé, relié à des données publiques.",
+        "Un outil automatique a trouvé la même faille chez plusieurs agences.",
+        "Un État a visé les méthodes d'analyse du renseignement américain; rien ne l'établit."
+      ],
+      "dossier": null,
+      "tags": [
+        "CIA",
+        "ODNI",
+        "NGA",
+        "ARTEX",
+        "FinCEN"
+      ],
+      "sources": [
+        {
+          "titre": "Hackers reportedly breached CIA intelligence analysis system",
+          "media": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/hackers-reportedly-breached-cia-intelligence-analysis-system/",
+          "date": "2026-11-25"
+        },
+        {
+          "titre": "Hackers breach US Air Force flagship Cloud One computing platform",
+          "media": "Reuters (reprise Military Times)",
+          "url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+          "date": "2026-11-27"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.730Z",
+      "maj": "2026-12-03T19:13:15.730Z"
+    },
+    {
       "id": "2026-11-25-nebraska-poursuite-tcl-televiseurs",
       "date": "2026-11-25",
       "date_precision": "jour",
@@ -37452,6 +37771,273 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:01:57.033Z",
       "maj": "2026-12-03T19:01:57.033Z"
+    },
+    {
+      "id": "2026-11-25-stagiaire-otan-surveillance-electronique",
+      "date": "2026-11-25",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Stagiaire canadienne de l'OTAN : la justice belge ordonne une détention sous surveillance électronique",
+      "resume": "La chambre du conseil de Mons a ordonné que la stagiaire canadienne soupçonnée d'espionnage au quartier général de l'OTAN reste détenue sous surveillance électronique plutôt qu'en prison. Le parquet fédéral belge dit étudier un appel. Une revue de presse qui cite Reuters date la nouvelle du 25 novembre 2026.",
+      "details": "Chronologie. Selon le parquet fédéral belge, des perquisitions ont eu lieu le 23 juillet 2026 au domicile de la stagiaire et à son lieu de travail, le SHAPE, à Mons. Les services de sécurité de l'OTAN avaient signalé des faits au renseignement militaire belge. Le parquet a annoncé le 25 juillet l'arrestation d'une ressortissante canadienne d'origine chinoise. Elle est soupçonnée d'espionnage pour un pays tiers et de participation à une organisation criminelle.\n\nDécision. Selon l'article repris par Le Canada Français, la chambre du conseil de Mons a rendu un mercredi une décision de détention sous surveillance électronique. La personne reste donc détenue, mais hors de prison. Le parquet dit examiner s'il fera appel.\n\nAttribution. Le parquet n'a pas nommé le pays tiers dans les annonces lues. La revue The French Spy, qui cite Reuters, parle d'un soupçon d'espionnage au profit de la Chine. Une source fédérale canadienne anonyme a donné un nom à la presse, mais le parquet ne l'a pas publié; cette fiche ne le reprend donc pas. Selon cette source, la personne a déjà travaillé pour des organismes fédéraux canadiens.\n\nInconnus. Les informations visées, les preuves et l'issue d'un appel ne figurent pas dans les sources lues. La suspecte est présumée innocente.",
+      "tweet": "Stagiaire canadienne de l'OTAN soupçonnée d'espionnage : détention sous surveillance électronique, dit le parquet belge.\n\nThéorie : le parquet belge tait le pays visé pour ménager ses relations avec lui.",
+      "veille": "canada",
+      "territoire": "etranger",
+      "lieu": "Mons (Belgique)",
+      "province": null,
+      "pays": "Belgique",
+      "lat": 50.45,
+      "lon": 3.95,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Pays tiers non nommé par le parquet",
+        "Chine (selon la presse)"
+      ],
+      "cibles": [
+        "OTAN",
+        "SHAPE"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "La détention est allégée alors que le parquet envisage un appel.",
+        "Le pays tiers n'est pas nommé dans les annonces du parquet lues.",
+        "Une source fédérale dit que la personne a déjà travaillé pour des organismes canadiens."
+      ],
+      "hypotheses": [
+        "Le juge estime que le risque de fuite ou d'entrave à l'enquête a diminué.",
+        "Les preuves connues du tribunal sont moins lourdes que les soupçons publics.",
+        "Un service étranger a recruté ou placé la stagiaire; ce point n'est pas jugé."
+      ],
+      "dossier": "stagiaire-otan-belgique",
+      "tags": [
+        "OTAN",
+        "SHAPE",
+        "Belgique",
+        "espionnage",
+        "Canadienne détenue"
+      ],
+      "sources": [
+        {
+          "titre": "La surveillance électronique ordonnée pour une suspecte d'espionnage en Belgique",
+          "media": "Le Canada Français",
+          "url": "https://canadafrancais.com/nouvelles-nationales/la-surveillance-electronique-ordonnee-pour-une-suspecte-despionnage-en-belgique",
+          "date": null
+        },
+        {
+          "titre": "The french spy, semaine 48, 2026",
+          "media": "The French Spy",
+          "url": "https://thefrenchspy.substack.com/p/the-french-spy-semaine-48-2026",
+          "date": "2026-11-29"
+        },
+        {
+          "titre": "Une stagiaire canadienne de l'OTAN, soupçonnée d'espionnage, arrêtée en Belgique",
+          "media": "Le Devoir",
+          "url": "https://www.ledevoir.com/actualites/997358/stagiaire-canadienne-otan-soupconnee-espionnage-arretee-belgique",
+          "date": null
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.728Z",
+      "maj": "2026-12-03T19:13:15.728Z"
+    },
+    {
+      "id": "2026-11-26-cyberattaque-afp-forum",
+      "date": "2026-11-26",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "L'AFP coupe sa plateforme AFP Forum après une cyberattaque",
+      "resume": "L'Agence France-Presse a été visée par une cyberattaque le 26 novembre 2026, à partir de 1 h 30, heure de Paris. Elle a mis hors ligne AFP Forum, où ses clients prennent dépêches, photos et vidéos. La direction dit ne rien savoir de l'identité des auteurs. Aucun vol de données n'est confirmé dans les sources lues.",
+      "details": "Chronologie. Selon un message interne de la direction, l'attaque a commencé dans la nuit du 25 au 26 novembre. Elle visait AFP Forum. Dès la détection de l'intrusion, les équipes sont intervenues et ont coupé le service par précaution. La plateforme était encore fermée le jeudi soir, selon Cyberattaque.org. Aucune date de retour n'a été annoncée.\n\nEffets. Les clients ont reçu des solutions de rechange. Le Monde Informatique souligne que cette coupure ne permet pas de conclure à un arrêt général de la production de l'agence. L'AFP compte 1 840 journalistes dans 210 bureaux. Elle produit en moyenne 2 300 dépêches et 3 000 photos par jour.\n\nEnquête. Des experts extérieurs aident l'agence. La direction a déclaré : « À ce stade, nous ne disposons d'aucun élément sur l'identité des auteurs de cette attaque ». La méthode d'intrusion n'est pas publique. L'AFP n'a confirmé ni vol de données, ni rançongiciel, ni atteinte à d'autres systèmes.\n\nContexte. Le 26 novembre, le chef de la cybersécurité française, Vincent Strubel, a parlé sur France Inter d'un niveau de menace sans précédent. L'AFP avait déjà subi une cyberattaque fin septembre 2024; aucun lien n'est établi avec celle-ci. Al Jazeera rappelle aussi que la France accuse l'Iran d'une autre attaque, contre les frigos de supermarchés, ce que Téhéran rejette. Rien dans les sources lues ne relie les deux affaires.\n\nInconnus. Les auteurs, leur but et l'ampleur de l'intrusion ne sont pas connus. Aucune revendication n'est confirmée.",
+      "tweet": "L'AFP coupe AFP Forum après une cyberattaque dans la nuit du 25 au 26 novembre. Auteurs inconnus.\n\nThéorie : auteur inconnu. L'agence, déjà frappée en 2024, ne dit pas par où les intrus sont entrés.",
+      "veille": "france",
+      "territoire": "cyber",
+      "lieu": "Paris (AFP)",
+      "province": "IDF",
+      "pays": "France",
+      "lat": 48.869,
+      "lon": 2.341,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Agence France-Presse",
+        "Médias clients"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "La cible est un canal qui sert des contenus à des médias de nombreux pays.",
+        "C'est la deuxième cyberattaque connue contre les outils de diffusion de l'AFP en un peu plus de deux ans.",
+        "Une cible très visible est frappée, mais aucune revendication n'est confirmée."
+      ],
+      "hypotheses": [
+        "Des criminels cherchaient une rançon ou des données à vendre.",
+        "Une faille courante a été exploitée lors d'un balayage automatique.",
+        "Un acteur voulait perturber ou falsifier l'information; rien ne l'établit."
+      ],
+      "dossier": null,
+      "tags": [
+        "AFP",
+        "médias",
+        "cyberattaque",
+        "ANSSI"
+      ],
+      "sources": [
+        {
+          "titre": "Cyberattaque contre l'AFP : la plateforme AFP Forum mise hors ligne",
+          "media": "Le Monde Informatique",
+          "url": "https://www.lemondeinformatique.fr/cybersecurite-conformite/cyberattaque-contre-l-afp-la-plateforme-afp-forum-mise-hors-ligne",
+          "date": null
+        },
+        {
+          "titre": "Global news agency AFP reports cyberattack, shuts down content platform",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/27/global-news-agency-afp-reports-cyberattack-shuts-down-content-platform",
+          "date": "2026-11-27"
+        },
+        {
+          "titre": "L'AFP frappée par une cyberattaque : son portail d'information mis hors service",
+          "media": "Cyberattaque.org",
+          "url": "https://www.cyberattaque.org/cyberattaque-afp-agence-france-presse/",
+          "date": null
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.729Z",
+      "maj": "2026-12-03T19:13:15.729Z"
+    },
+    {
+      "id": "2026-11-27-fbi-dossiers-drones-wright-patterson",
+      "date": "2026-11-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Drones de Wright-Patterson : les dossiers du FBI montrent trois enquêtes fermées sans pilote identifié",
+      "resume": "Le FBI a rendu publiques sept pages sur les drones signalés en décembre 2024 à la base de Wright-Patterson, en Ohio. Les trois enquêtes sont fermées sans pilote identifié, rapporte DroneXL le 27 novembre 2026. Un garde décrit quatre drones en losange et deux radios qui ne fonctionnaient plus.",
+      "details": "Publication. Le FBI a remis les pages le 13 novembre 2026. Le site The Black Vault les avait obtenues grâce à la loi d'accès à l'information. Elles viennent du service d'enquête de l'armée de l'air (AFOSI) et couvrent trois nuits, entre le 11 et le 17 décembre 2024.\n\nTémoignages. Un garde dit avoir vu le 13 décembre, à environ 24 mètres, quatre drones en losange. Sous son projecteur, leurs lumières se sont éteintes et ils sont partis ensemble. Sa radio et celle de son collègue ne pouvaient plus émettre; elles ont repris après le départ des drones. L'espace aérien a été fermé à 22 h 30. Le 16 décembre, des patrouilles, un pompier et des agents de l'AFOSI signalent des drones. La tour de contrôle dit n'avoir vu ni avion ni drone.\n\nLimites du dossier. Les pages ne contiennent ni test des radios ni analyse des fréquences. Un autre garde s'était trompé, selon les enquêteurs. Une vidéo de 16 secondes montre des lumières qui ressemblent à celles d'un avion. The Black Vault signale que des données de la FAA comptaient de 7 à 17 cibles radar le 16 décembre; les rapports n'en parlent pas.\n\nEnquête. Les enquêteurs ont vérifié des véhicules garés près de la base et interrogé un propriétaire. Le dossier ne relie personne aux vols. L'AFOSI avait d'abord répondu n'avoir aucun document, puis a dit en janvier 2026 les avoir transmis au FBI.\n\nInconnus. L'origine des objets et la cause des pannes de radio ne sont pas établies. Aucun État n'est désigné.",
+      "tweet": "FBI : trois enquêtes sur les drones de Wright-Patterson fermées sans pilote identifié. Un garde décrit deux radios muettes.\n\nThéorie : auteur inconnu. L'armée de l'air a classé l'affaire sans test publié des radios.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Base aérienne de Wright-Patterson (Ohio)",
+      "province": "OH",
+      "pays": "États-Unis",
+      "lat": 39.826,
+      "lon": -84.048,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Base de Wright-Patterson",
+        "Renseignement de l'armée de l'air"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Deux radios tombent en panne en même temps et reprennent après le départ des drones, selon un garde.",
+        "Les pages publiées ne mentionnent pas les cibles radar que The Black Vault attribue à la FAA.",
+        "L'AFOSI a d'abord répondu n'avoir aucun document."
+      ],
+      "hypotheses": [
+        "Des avions, des étoiles et des drones de loisir ont été pris pour un essaim, en pleine vague de signalements.",
+        "Des amateurs ont survolé la base sans être retrouvés.",
+        "Un service étranger a testé les défenses de la base; le dossier ne l'établit pas."
+      ],
+      "dossier": null,
+      "tags": [
+        "drones",
+        "Wright-Patterson",
+        "FBI",
+        "AFOSI",
+        "accès à l'information"
+      ],
+      "sources": [
+        {
+          "titre": "FBI Files On Wright-Patterson Drones: Cases Closed, Nobody Identified",
+          "media": "DroneXL",
+          "url": "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/",
+          "date": "2026-11-27"
+        },
+        {
+          "titre": "FBI files reveal alarming new details of 2024 drone swarms that Trump blew off",
+          "media": "MassLive (reprise Yahoo News)",
+          "url": "https://www.yahoo.com/news/us/articles/fbi-files-reveal-alarming-details-221334092.html",
+          "date": null
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.731Z",
+      "maj": "2026-12-03T19:13:15.731Z"
+    },
+    {
+      "id": "2026-11-27-us-air-force-cloud-one-intrusion",
+      "date": "2026-11-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Des pirates ont pénétré Cloud One, la grande plateforme infonuagique de l'armée de l'air américaine",
+      "resume": "Des pirates ont pénétré Cloud One, la plateforme infonuagique de l'armée de l'air américaine, selon trois sources citées par Reuters le 27 novembre 2026. L'intrusion a été découverte pendant une mise à niveau. Reuters n'a pu établir ni l'identité des pirates ni un vol de données. L'armée de l'air refuse de commenter l'état de ses systèmes.",
+      "details": "Découverte. Selon deux sources de Reuters, l'intrusion a été trouvée environ dans le mois précédant l'article, lors de travaux de mise à niveau. Une source dit que les pirates ont utilisé une faille de logiciel pour atteindre le plan de contrôle. Elle le compare à une télécommande universelle. En théorie, cet accès permettrait de voir l'état d'avions militaires ou le mouvement de pièces. On ignore si les pirates l'ont fait.\n\nLa plateforme. Lancée en 2017, Cloud One réunit les services de Microsoft, Amazon, Oracle et Alphabet. Elle sert la paie, le personnel et la logistique. Elle porte aussi un système qui rassemble des données de radars de défense aérienne en Amérique du Nord. Un autre système suit des bombes et des missiles dans plus de 200 sites.\n\nEffets. Le transfert d'applications administratives vers Cloud One est suspendu. Des mises à jour sont bloquées et certains utilisateurs ont perdu leurs droits d'administrateur, selon les sources. L'une d'elles dit que le Cyber Command évalue les dégâts.\n\nRéponse. L'armée de l'air dit ne pas commenter la sécurité, les failles ou l'état de réseaux précis et prendre sans cesse des mesures pour les protéger. Leidos, qui a remplacé SAIC en 2025 comme fournisseur principal, renvoie à l'armée de l'air. SAIC n'a pas répondu.\n\nInconnus. Les auteurs et l'étendue de l'intrusion restent inconnus. La faille exacte n'est pas identifiée. Les faits reposent sur des sources anonymes. Aucun État n'est accusé.",
+      "tweet": "Reuters : des pirates ont pénétré Cloud One, plateforme de l'armée de l'air américaine. Auteurs et vol inconnus.\n\nThéorie : auteur inconnu. L'armée de l'air se tait pour masquer l'ampleur des dégâts.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (Cloud One, armée de l'air)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Armée de l'air américaine",
+        "Données logistiques et de défense aérienne"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "L'intrusion n'a été vue que lors d'une mise à niveau, sans date d'entrée connue.",
+        "Les pirates auraient atteint le plan de contrôle, un point d'accès très puissant.",
+        "Les correctifs sont bloqués au moment où de nouvelles failles graves sont publiées."
+      ],
+      "hypotheses": [
+        "Un groupe criminel a profité d'une faille connue.",
+        "Un État cherchait des données sur les avions et les stocks; rien ne l'établit.",
+        "Une mauvaise configuration laissée lors d'un changement de fournisseur a facilité l'accès."
+      ],
+      "dossier": null,
+      "tags": [
+        "Cloud One",
+        "armée de l'air",
+        "Cyber Command",
+        "infonuagique"
+      ],
+      "sources": [
+        {
+          "titre": "Hackers breach US Air Force flagship Cloud One computing platform",
+          "media": "Reuters (reprise Military Times)",
+          "url": "https://www.militarytimes.com/news/your-military/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform/",
+          "date": "2026-11-27"
+        },
+        {
+          "titre": "Reuters: Hackers breach US Air Force's cloud computing platform",
+          "media": "Silicon Republic",
+          "url": "https://www.siliconrepublic.com/enterprise/hackers-breach-us-air-force-flagship-cloud-computing-platform",
+          "date": "2026-11-27"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.731Z",
+      "maj": "2026-12-03T19:13:15.731Z"
     },
     {
       "id": "2026-11-29-drone-naval-cgri-mines-ormuz",
@@ -37522,6 +38108,70 @@
       "maj": "2026-12-03T19:01:57.033Z"
     },
     {
+      "id": "2026-11-29-toronto-evenement-masar-badil-84-arrestations",
+      "date": "2026-11-29",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Toronto : 84 arrestations lors d'un événement que la police attribue au groupe Masar Badil",
+      "resume": "Le 29 novembre 2026, la police de Toronto a fermé un événement du centre-ville qu'elle attribue à Masar Badil, inscrit six jours plus tôt sur la liste canadienne des entités terroristes. Elle dit avoir arrêté 84 personnes, les avoir identifiées, puis relâchées. Aucune accusation n'avait été déposée le lundi 30 novembre en après-midi.",
+      "details": "Chronologie. Le 23 novembre, Ottawa a inscrit Masar Badil comme autre nom de Samidoun. Sécurité publique Canada dit avoir des preuves que les deux groupes forment une même entité. Le dimanche 29 novembre vers 14 h 15, la police est intervenue près des rues Bay et Elm. L'équipe de sécurité nationale dirigée par la GRC et la section antiterroriste de la police provinciale l'appuyaient.\n\nCe que dit la police. Elle a d'abord parlé d'environ 70 personnes à une conférence ou une réunion privée. Elle a ensuite donné le chiffre de 84 arrestations. Toutes les personnes ont été identifiées, puis relâchées. Selon la police, l'exploitant de la salle ne connaissait pas l'identité du groupe locataire et a permis la fermeture en vertu de la loi ontarienne sur l'entrée sans autorisation. La police veut demander des accusations si les preuves le permettent.\n\nRéactions. Le ministre de la Sécurité publique, Gary Anandasangaree, y voit la preuve que les lois antiterroristes canadiennes sont appliquées. Un haut responsable de la GRC, Bryan Larkin, a averti un comité de la Chambre de ne pas attendre d'accusations immédiates. Jessica Davis, ancienne analyste du SCRS, a dit qu'il se pourrait qu'aucune accusation ne suive et que l'opération serve surtout à envoyer un signal.\n\nInconnus. Les sources lues ne donnent ni l'identité des participants, ni leur lien réel avec Masar Badil, ni de lien avec un État étranger. Toutes les personnes arrêtées sont présumées innocentes.",
+      "tweet": "Toronto : 84 arrestations à un événement attribué par la police à Masar Badil. Tous relâchés, aucune accusation lundi.\n\nThéorie : la police cherchait des noms. Elle a identifié une salle entière avant d'avoir de quoi accuser.",
+      "veille": "canada",
+      "territoire": "interieur",
+      "lieu": "Toronto (rues Bay et Elm)",
+      "province": "ON",
+      "pays": "Canada",
+      "lat": 43.657,
+      "lon": -79.385,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Masar Badil (selon la police)"
+      ],
+      "cibles": [
+        "Participants à l'événement",
+        "Réseau Samidoun"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "La police parle d'environ 70 personnes, puis de 84 arrestations.",
+        "Toutes les personnes ont été relâchées et aucune accusation n'était déposée le lendemain.",
+        "L'opération survient six jours après l'inscription du groupe sur la liste."
+      ],
+      "hypotheses": [
+        "L'opération servait à identifier les participants et à recueillir des renseignements pour une enquête en cours.",
+        "Des participants ignoraient qui organisait la réunion.",
+        "Les autorités voulaient montrer que la nouvelle inscription serait appliquée."
+      ],
+      "dossier": null,
+      "tags": [
+        "Masar Badil",
+        "Samidoun",
+        "GRC",
+        "Toronto",
+        "antiterrorisme"
+      ],
+      "sources": [
+        {
+          "titre": "84 arrested as police, security units shut down Toronto event allegedly run by group on federal terrorist list",
+          "media": "CBC",
+          "url": "https://www.cbc.ca/news/canada/toronto/toronto-police-terrorism-masar-badil-9.7441226",
+          "date": "2026-11-29"
+        },
+        {
+          "titre": "Police shut down event in downtown Toronto allegedly organized by recently listed terrorist entity, arrests made",
+          "media": "CP24",
+          "url": "https://www.cp24.com/local/toronto/2026/11/29/police-shut-down-event-in-downtown-toronto-allegedly-organized-by-recently-listed-terrorist-entity-arrests-made/",
+          "date": "2026-11-29"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.728Z",
+      "maj": "2026-12-03T19:13:15.728Z"
+    },
+    {
       "id": "2026-11-30-ohio-state-liens-chine-subventions-nasa",
       "date": "2026-11-30",
       "date_precision": "jour",
@@ -37588,6 +38238,75 @@
       "maj": "2026-12-03T19:01:57.033Z"
     },
     {
+      "id": "2026-12-01-cyberattaque-bred-fuite-donnees",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "La BRED Banque Populaire confirme une cyberattaque et une fuite de données",
+      "resume": "La BRED Banque Populaire dit avoir subi le 1er décembre 2026 une attaque informatique qui a causé une fuite de données. Elle a suspendu son site, son application et certaines opérations. Elle ne dit ni quelles données sont sorties ni combien de clients sont touchés. Elle n'a trouvé à ce stade aucune fraude liée à l'incident.",
+      "details": "Chronologie. Le 1er décembre, des clients ont signalé qu'ils ne pouvaient plus ouvrir leur compte ni faire d'opérations. Dans un communiqué daté du 2 décembre, la banque a reconnu une attaque informatique « ayant engendré une fuite de données », selon Cyberattaque.org. Elle dit avoir lancé ses mesures de sécurité dès la détection.\n\nEffets. La BRED a suspendu temporairement son portail en ligne, son application mobile et certaines transactions. Elle explique vouloir empêcher des mouvements frauduleux. Cyberattaque.org, qui dit avoir consulté une copie du communiqué, note que la banque ne précise pas quelles transactions sont bloquées et ne donne aucun calendrier précis de retour complet. Un numéro d'assistance est ouvert. Les clients identifiés comme touchés doivent être contactés dans les jours suivants.\n\nLa cible. La BRED fait partie du groupe BPCE. Selon Cyberattaque.org, elle compte 1,7 million de clients et environ 7 300 employés. Elle est présente en Île-de-France, en Normandie et outre-mer.\n\nContexte. Le Journal du Geek cite d'autres banques visées, dont le Crédit Mutuel Arkéa et Delubac. Au début de novembre, une attaque contre Arkéa a entraîné le vol d'environ 118 millions d'euros. Aucun lien n'est établi entre ces affaires dans les sources lues.\n\nInconnus. Les auteurs, la méthode, la nature des données et le nombre de clients touchés ne sont pas connus. Aucune attribution à un État n'est faite. Les sources lues ne mentionnent pas de poursuite.",
+      "tweet": "La BRED confirme une cyberattaque et une fuite de données. Aucune fraude trouvée à ce stade, dit-elle.\n\nThéorie : auteur inconnu. La banque tait le nombre de clients touchés et la nature des données.",
+      "veille": "france",
+      "territoire": "cyber",
+      "lieu": "Île-de-France (BRED Banque Populaire)",
+      "province": "IDF",
+      "pays": "France",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "BRED Banque Populaire",
+        "Clients de la banque"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "La banque confirme une fuite, mais ne précise ni les données ni le nombre de clients.",
+        "L'attaque suit d'un mois environ celle du Crédit Mutuel Arkéa.",
+        "La banque bloque des opérations alors qu'elle ne signale aucune fraude."
+      ],
+      "hypotheses": [
+        "Des criminels cherchaient de l'argent ou des données à revendre.",
+        "La suspension est une simple précaution, comme le dit la banque.",
+        "Un même groupe vise plusieurs banques françaises; aucun lien n'est établi."
+      ],
+      "dossier": null,
+      "tags": [
+        "BRED",
+        "BPCE",
+        "banque",
+        "fuite de données"
+      ],
+      "sources": [
+        {
+          "titre": "La BRED Banque Populaire à son tour victime d'une cyberattaque, êtes-vous concernés ?",
+          "media": "Journal du Geek",
+          "url": "https://www.journaldugeek.com/2026/12/03/la-bred-banque-populaire-a-son-tour-victime-dune-cyberattaque-etes-vous-concernes/",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Cyberattaque : la BRED Banque Populaire confirme une fuite de données",
+          "media": "Cyberattaque.org",
+          "url": "https://www.cyberattaque.org/cyberattaque-la-bred-banque-populaire-confirme-une-fuite-de-donnees/",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "À retenir ce soir",
+          "media": "Imaz Press Réunion",
+          "url": "https://imazpress.com/toute-l-actu/-retenir-ce-soir-395",
+          "date": null
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.729Z",
+      "maj": "2026-12-03T19:13:15.729Z"
+    },
+    {
       "id": "2026-12-01-di-jin-inculpation-agent-chine",
       "date": "2026-12-01",
       "date_precision": "jour",
@@ -37652,6 +38371,82 @@
       "maj": "2026-12-03T19:01:57.031Z"
     },
     {
+      "id": "2026-12-01-nexcol-affaires-mondiales-125000-documents",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Affaires mondiales : 125 000 documents touchés dans le piratage du système d'exportation NEXCOL",
+      "resume": "Affaires mondiales Canada a indiqué que le piratage du système NEXCOL, qui gère les licences d'exportation, touche environ 4 600 personnes et organisations et 125 000 documents. Le ministère dit avoir découvert l'intrusion le 25 novembre 2026 et prévenu toutes les personnes touchées. Ottawa attribue l'activité à des auteurs malveillants qui semblent utiliser des outils d'intelligence artificielle, sans les nommer.",
+      "details": "Chronologie. Selon la ministre Anita Anand, Affaires mondiales a appris le 25 novembre que NEXCOL avait été piraté. L'intrusion a été trouvée après la détection d'une activité non autorisée dans les réseaux fédéraux. Le système a été mis hors ligne, puis rétabli le 28 novembre. Le 30 novembre, la ministre a rendu l'affaire publique et demandé de prévenir les utilisateurs. Le 1er décembre, elle a donné les chiffres : environ 125 000 documents et 4 600 personnes ou organisations. La page officielle porte la date du 2 décembre.\n\nContenu visé. Les exportateurs utilisent NEXCOL pour demander des licences. Le portail garde les documents déposés et les licences accordées. Selon un professeur cité par CBC, un dossier de licence peut montrer qui fabrique de la technologie militaire canadienne, ce qui est exporté et vers où. CBC écrit que des fichiers ont été volés. La page officielle parle de documents touchés et de renseignements qui « pourraient avoir été compromis ».\n\nAutres systèmes. Le premier ministre Mark Carney a confirmé que certaines données avaient été compromises. Le ministre de la Défense, David McGuinty, a dit que quelques ministères étaient touchés, dont la Défense. CBC rapporte qu'il a aussi confirmé l'atteinte au site de recrutement militaire, mis hors ligne.\n\nInconnus. Les auteurs, leur pays, la durée de l'intrusion et le contenu exact des documents ne sont pas publics. Une ancienne analyste en sécurité nationale juge possible l'emploi de l'outil ARTEX, ce que rien ne confirme. Aucune accusation n'est mentionnée dans les sources lues.",
+      "tweet": "Ottawa : 125 000 documents d'exportation touchés dans le piratage de NEXCOL, 4 600 personnes et organisations prévenues.\n\nThéorie : auteur inconnu. Ottawa a attendu cinq jours avant d'en parler au public.",
+      "veille": "canada",
+      "territoire": "cyber",
+      "lieu": "Ottawa (Affaires mondiales Canada)",
+      "province": "ON",
+      "pays": "Canada",
+      "lat": 45.42,
+      "lon": -75.69,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Affaires mondiales Canada",
+        "Exportateurs canadiens",
+        "Industrie de défense"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le système visé contient des dossiers sur l'exportation de matériel militaire, une cible utile pour un service de renseignement.",
+        "Le portail est revenu en ligne le 28 novembre, deux jours avant l'annonce publique.",
+        "Le gouvernement cite l'usage de l'IA, mais ne publie aucun indice technique sur les auteurs dans les sources lues."
+      ],
+      "hypotheses": [
+        "Des criminels ont pris les documents pour les revendre ou faire chanter les entreprises.",
+        "Un balayage automatique a trouvé une faille par hasard, sans viser NEXCOL en particulier.",
+        "Un État a visé les secrets d'exportation du Canada; aucune autorité ne l'affirme."
+      ],
+      "dossier": "ia-offensive-2026",
+      "tags": [
+        "NEXCOL",
+        "Affaires mondiales Canada",
+        "exportation",
+        "intelligence artificielle"
+      ],
+      "sources": [
+        {
+          "titre": "Mise à jour sur l'atteinte à la cybersécurité à Affaires mondiales Canada",
+          "media": "Affaires mondiales Canada",
+          "url": "https://canada.ca/fr/affaires-mondiales/nouvelles/2026/12/mise-a-jour-sur-latteinte-a-la-cybersecurite-a-affaires-mondiales-canada.html",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "More than 125,000 files compromised in Global Affairs cyberattack: Anand",
+          "media": "CTV News (reprise BNN Bloomberg)",
+          "url": "https://www.bnnbloomberg.ca/business/politics/2026/12/01/more-than-125000-files-compromised-in-global-affairs-cyberattack-anand/",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "At least 125,000 files stolen from Global Affairs Canada system in cyberattack",
+          "media": "CBC",
+          "url": "https://cbc.ca/news/canada/livestory/cyberattack-canadian-federal-government-black-october-ai-assisted-9.7442930",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Canada says AI-driven attack breached its export permit system",
+          "media": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/canada-says-ai-driven-attack-breached-its-export-permit-system",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.726Z",
+      "maj": "2026-12-03T19:13:15.726Z"
+    },
+    {
       "id": "2026-12-01-sanctions-programme-missiles-russe",
       "date": "2026-12-01",
       "date_precision": "jour",
@@ -37712,6 +38507,78 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:01:57.034Z",
       "maj": "2026-12-03T19:01:57.034Z"
+    },
+    {
+      "id": "2026-12-02-drone-invalides-deux-russes-expulses",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Paris : deux Russes expulsés après un vol de drone au-dessus des Invalides, siège du SGDSN et de l'ANSSI",
+      "resume": "Deux ressortissants russes ont été interpellés puis expulsés de France après avoir fait voler un drone au-dessus des Invalides, à Paris. La Tribune l'a révélé et une source l'a confirmé à l'AFP le 2 décembre 2026. Le site abrite le SGDSN et l'ANSSI, chargés de la sécurité nationale et de la cyberdéfense. Leur motif reste inconnu.",
+      "details": "Chronologie. Selon ICI, le vol a eu lieu la semaine précédant la révélation du 2 décembre. La Tribune ne donne pas de date, rapporte l'AFP. Un dispositif de la Préfecture de police installé sur place a vite repéré le drone, qui a été confisqué. Les deux opérateurs ont été interpellés dans un jardin. Ils ont reçu une amende, puis ont été expulsés; ICI précise qu'ils l'ont été vers la Russie.\n\nCe que disent les personnes. Les deux hommes portaient des papiers au même nom de famille. Selon ICI, ils ont déclaré ne pas savoir que le vol était interdit. Les sources lues ne publient pas leur nom.\n\nCe que disent les autorités. L'AFP rapporte que l'enquête a été confiée à la police. Le parquet de Paris a dit à France Télévisions « procéder à des vérifications ». Le ministère des Armées affirme qu'il n'y a « pas eu d'impact opérationnel pour les armées ». Les investigations doivent dire s'il s'agit d'espionnage ou d'une simple ignorance des règles.\n\nContexte. L'AFP rappelle d'autres survols de sites sensibles en France, dont la base de l'Île Longue fin 2025, et les accusations européennes contre des opérations clandestines russes.\n\nInconnus. Les images prises, l'identité des deux hommes et leurs liens éventuels avec un service russe ne sont pas publics. Aucune inculpation n'est mentionnée. Rien n'établit un acte d'espionnage.",
+      "tweet": "Paris : deux Russes expulsés après un vol de drone sur les Invalides, qui abritent SGDSN et ANSSI. Motif inconnu.\n\nThéorie : auteur inconnu. L'État a expulsé les deux pilotes alors que le parquet vérifiait encore.",
+      "veille": "france",
+      "territoire": "interieur",
+      "lieu": "Hôtel des Invalides, Paris",
+      "province": "IDF",
+      "pays": "France",
+      "lat": 48.856,
+      "lon": 2.3126,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "SGDSN",
+        "ANSSI",
+        "Hôtel des Invalides"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Les deux hommes étaient déjà expulsés quand le parquet disait procéder à des vérifications.",
+        "Leurs papiers portent le même nom de famille, sans explication publique.",
+        "Le drone survolait le siège des services chargés de la sécurité nationale et de la cyberdéfense."
+      ],
+      "hypotheses": [
+        "Des touristes d'une même famille ont filmé un monument sans connaître la règle.",
+        "Le vol servait à observer un site de sécurité nationale ou à tester sa détection.",
+        "L'expulsion visait à clore vite un cas mineur sans procès."
+      ],
+      "dossier": null,
+      "tags": [
+        "drone",
+        "Invalides",
+        "SGDSN",
+        "ANSSI",
+        "Russie",
+        "expulsion"
+      ],
+      "sources": [
+        {
+          "titre": "Paris : deux ressortissants russes expulsés après avoir piloté un drone au-dessus de l'Hôtel des Invalides",
+          "media": "ICI (Radio France)",
+          "url": "https://www.ici.fr/infos/societe/paris-deux-ressortissants-russes-expulses-apres-avoir-pilote-un-drone-au-dessus-de-l-hotel-des-invalides-2372385",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Paris : deux ressortissants russes interpellés et expulsés pour avoir fait voler un drone au-dessus des Invalides",
+          "media": "CNews (avec AFP)",
+          "url": "https://www.cnews.fr/faits-divers/2026-12-02/paris-deux-ressortissants-russes-interpelles-et-expulses-pour-avoir-fait",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Drone aux Invalides : deux Russes interpellés puis expulsés de France",
+          "media": "L'essentiel (AFP)",
+          "url": "https://www.lessentiel.lu/fr/story/securite-deux-russes-arretes-pour-avoir-fait-voler-un-drone-a-paris-103677729",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:13:15.728Z",
+      "maj": "2026-12-03T19:13:15.728Z"
     }
   ]
 }
