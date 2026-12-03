@@ -170,12 +170,10 @@ ${u}`;
   function carte(c, rang) {
     const zone = h('textarea', { class: 'pub-texte', rows: 6, 'aria-label': 'Texte du tweet', value: c.texte, 'data-cle': 'pub-' + c.cle });
     const compte = h('span', { class: 'pub-compte', 'aria-live': 'off' });
-    const bPublier = h('button', { class: 'bouton principal', type: 'button' }, 'Publier avec l’image');
+    const bPublier = h('button', { class: 'bouton principal', type: 'button' }, (c.type === 'fiche' && c.x.image ? 'Publier avec la photo' : 'Publier'));
     const photo = c.type === 'fiche' ? c.x.image : null;
-    const media = c.type === 'fiche' ? (c.x.sources[0] || {}).media : c.x.service;
-    const blocAuto = photo ? null : V.blocCarte(() => zone.value, media, V.nomPays(c.pays));
     const maj = () => {
-      bPublier.textContent = 'Publier avec l’image';
+      bPublier.textContent = (c.type === 'fiche' && c.x.image ? 'Publier avec la photo' : 'Publier');
       const n = compter(zone.value);
       compte.textContent = `${n} / 280`;
       compte.classList.toggle('trop', n > 280);
@@ -185,10 +183,9 @@ ${u}`;
       c.texte = zone.value;
       M.suivi[c.cle] = { ...(M.suivi[c.cle] || {}), texte: zone.value, base: c.base };
       garder();
-      if (blocAuto) blocAuto.refaire();
       maj();
     });
-    bPublier.addEventListener('click', () => V.publierAvecPhoto(zone.value, photo, photo ? null : V.carteImage(zone.value, media, V.nomPays(c.pays))));
+    bPublier.addEventListener('click', () => V.publierAvecPhoto(zone.value, photo));
     maj();
     const lien = c.type === 'signal' ? V.urlSure(c.x.lien) : c.x.sources[0] && V.urlSure(c.x.sources[0].url);
     return h(
@@ -199,8 +196,7 @@ ${u}`;
       h('p', { class: 'direct-pourquoi' }, c.pourquoi.join(' · ')),
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
       c.type === 'fiche' ? V.blocImage(c.x) : null,
-      h('p', { class: 'direct-note' }, 'L’image est choisie toute seule. Sur PC : la photo est copiée, faites Ctrl+V dans X. Sur téléphone : choisissez X dans le menu de partage.'),
-      blocAuto,
+      photo ? h('p', { class: 'direct-note' }, 'Sur PC : la photo est copiée, faites Ctrl+V dans X. Sur téléphone : choisissez X dans le menu de partage.') : null,
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
         h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
