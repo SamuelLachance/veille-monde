@@ -1610,6 +1610,11 @@
       "id": "reponse-officielle",
       "nom": "Réponse officielle et contexte",
       "description": "Rapports, lois, expulsions, sanctions et autres mesures qui éclairent le reste du registre."
+    },
+    {
+      "id": "guerre",
+      "nom": "Guerre et conflits armés",
+      "description": "Offensives, frappes, cessez-le-feu, crimes de guerre, armes et aide militaire."
     }
   ],
   "statuts": [

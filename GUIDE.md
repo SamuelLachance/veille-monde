@@ -106,6 +106,13 @@ un texte qui garde des marques certaines. Il complète la réécriture par le sk
 Dans un tweet, tout sigle prend son article : « le FBI », « la GRC », « l’ONU ». Un nom de groupe ou
 de média peut prendre un mot devant : « le groupe HAYI », « le réseau CTV ». `outils/humanizer.js` refuse le reste.
 
+## Guerre
+
+La guerre est un sujet du registre (catégorie `guerre`) : offensives, frappes marquantes, cessez-le-feu,
+crimes de guerre, armes, aide militaire, mobilisation, prisonniers, coups d'État. Une fiche par tournant ou
+par frappe marquante, pas une par jour. Les deux versions, les bilans attribués (« selon… »), aucune
+généralisation sur un peuple, aucun détail sanglant gratuit. Sujet du tweet : GUERRE.
+
 ## Tenir le registre à jour
 
 ### À la main

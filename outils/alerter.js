@@ -21,7 +21,7 @@ const etat = JSON.parse(fs.readFileSync(fEtat, 'utf8'));
 const signaux = JSON.parse(fs.readFileSync(path.join(dossier, 'signaux.json'), 'utf8')).signaux;
 const premier = !Array.isArray(etat.alertes);
 const deja = new Set(etat.alertes || []);
-const limite = new Date(Date.now() - 7 * 864e5).toISOString();
+const limite = new Date(Date.now() - 36 * 36e5).toISOString();
 const prio = signaux.filter((s) => s.niveau === 'prioritaire');
 const neufs = premier ? [] : prio.filter((s) => !deja.has(s.id) && !s.registre && s.date >= limite);
 

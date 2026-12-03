@@ -287,6 +287,11 @@ async function principal() {
     }
     // Pays en guerre : sans mot fort dans le titre, ce serait le bilan quotidien des frappes.
     if (['ukraine', 'russie'].includes(s.pays) && ['examiner', 'prioritaire'].includes(res.niveau) && !res.raisons.some((y) => y.ou === 'titre' && y.points >= 6)) res.niveau = 'ecarte';
+    // sansUrgence : une frappe de plus, sans autre sujet, ne fait pas sonner le téléphone.
+    const grave = /cease|cessez|truce|peace agreement|accord de paix|declar|nuclea|invasion|martial|mobili|огня|вогню/;
+    if (res.niveau === 'prioritaire' && res.themes.length && res.themes.every((y) => ['guerre', 'militaire', 'sabotage'].includes(y)) && res.themes.includes('guerre') && !res.raisons.some((y) => y.ou === 'titre' && grave.test(y.mot))) res.niveau = 'examiner';
+    // Un média ou une ONG raconte le monde entier : à lire, mais sans faire sonner le téléphone.
+    if (s.media && res.niveau === 'prioritaire') res.niveau = 'examiner';
     compte.examines++;
     e.examines++;
     if (res.niveau === 'jamais') compte.proteges++;

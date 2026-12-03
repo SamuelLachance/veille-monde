@@ -50,7 +50,7 @@
   const nombre = (n) => Number(n || 0).toLocaleString('fr-CA');
   const nomDe = (liste, id) => ((liste || []).find((x) => x.id === id) || { nom: id }).nom;
 
-  const CATEGORIE = { espionnage: 'espionnage', ingerence: 'ingerence-politique', cyber: 'cyber', sabotage: 'sabotage-infrastructure', terrorisme: 'violence-ciblee', militaire: 'militaire-arctique', sanctions: 'reponse-officielle', detention: 'canadiens-etranger', controle: 'reponse-officielle' };
+  const CATEGORIE = { guerre: 'guerre', espionnage: 'espionnage', ingerence: 'ingerence-politique', cyber: 'cyber', sabotage: 'sabotage-infrastructure', terrorisme: 'violence-ciblee', militaire: 'militaire-arctique', sanctions: 'reponse-officielle', detention: 'canadiens-etranger', controle: 'reponse-officielle' };
   const ACTEUR = { russie: 'Russie', ukraine: 'Ukraine', chine: 'Chine', iran: 'Iran', 'coree-nord': 'Corée du Nord', inde: 'Inde' };
   let cache = { source: null, liste: [] };
 
