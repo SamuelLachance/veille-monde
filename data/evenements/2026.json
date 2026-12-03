@@ -36323,6 +36323,75 @@
       "maj": "2026-12-03T19:55:06.570Z"
     },
     {
+      "id": "2026-11-10-canada-sanctions-iran-onze-entites",
+      "date": "2026-11-10",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Nucléaire iranien : le Canada remet sous sanctions onze entités radiées en 2016",
+      "resume": "Le Canada a remis onze entités iraniennes sous sanctions, par un règlement enregistré le 5 novembre 2026 et annoncé le 10. Selon Ottawa, elles ont contribué à des activités nucléaires sensibles et à leur financement. La liste comprend la Société nationale iranienne du pétrole et les banques Mellat et Melli. Toutes avaient été inscrites en 2013, puis radiées en 2016 après l'accord sur le nucléaire.",
+      "details": "Qui est visé. Le règlement DORS/2026-234 nomme Kala Naft, la Société Naftiran Intertrade, la Société nationale iranienne du pétrole, la Société nationale iranienne de pétroliers, la Société de combustible pour réacteurs nucléaires, la Société de production et d'approvisionnement en combustible nucléaire, la Banque Mellat, la Banque Melli Iran, la Banque de l'industrie et des mines, la Banque de développement des exportations d'Iran et la Compagnie d'assurance d'Iran.\n\nChronologie. En 2016, le Canada allège ses sanctions après l'accord sur le nucléaire. Les États-Unis quittent cet accord en 2018. Les sanctions de l'ONU sont rétablies le 28 septembre 2025. Le 9 septembre 2026, l'Agence internationale de l'énergie atomique (AIEA) décide de porter le dossier au Conseil de sécurité. Le règlement canadien est enregistré le 5 novembre, annoncé le 10 et publié dans la Gazette du 18 novembre.\n\nCe que dit Ottawa. Le résumé officiel affirme que l'Iran utilise ses secteurs pétrolier et bancaire pour contourner les sanctions et financer ses programmes nucléaires et de missiles. Il cite environ 440 kg d'uranium fortement enrichi hors de portée de l'AIEA.\n\nEffet. Les biens de ces entités au Canada sont gelés et les opérations avec elles sont interdites aux personnes au Canada et aux Canadiens à l'étranger. Ce sont des mesures administratives, sans poursuite pénale.\n\nInconnus. Les parties lues du règlement n'indiquent pas la valeur des biens touchés. La réaction de Téhéran à cette mesure ne figure pas dans les sources lues. L'Iran nie depuis toujours chercher la bombe atomique, rappelle l'AFP.",
+      "tweet": "Le Canada remet onze entités iraniennes sous sanctions, dont les banques Mellat et Melli. Ottawa les lie au programme nucléaire et à son financement.\n\nTéhéran fait payer sa course nucléaire par son pétrole et ses banques.",
+      "veille": "canada",
+      "territoire": "etranger",
+      "lieu": "Iran (mesure prise à Ottawa)",
+      "province": null,
+      "pays": "Iran",
+      "lat": 35.69,
+      "lon": 51.39,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Iran"
+      ],
+      "cibles": [
+        "Régime de sanctions",
+        "Non-prolifération nucléaire"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le rétablissement vient plus d'un an après celui des sanctions de l'ONU.",
+        "Le résumé officiel évoque 440 kg d'uranium fortement enrichi hors de portée des inspecteurs."
+      ],
+      "hypotheses": [
+        "Un alignement sur l'Union européenne et le Royaume-Uni, qui ont déjà rétabli leurs sanctions.",
+        "Une mesure annoncée au G7 pour montrer un front commun.",
+        "Un effet surtout symbolique si ces entités n'ont aucun bien au Canada."
+      ],
+      "dossier": "iran-sanctions-approvisionnement",
+      "tags": [
+        "Iran",
+        "sanctions",
+        "nucléaire",
+        "banques",
+        "pétrole"
+      ],
+      "sources": [
+        {
+          "titre": "Gazette du Canada, Partie II, 18 novembre 2026 : index",
+          "media": "Gazette du Canada",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/index-fra.html",
+          "date": "2026-11-18"
+        },
+        {
+          "titre": "DORS/2026-234, Règlement modifiant le Règlement sur les mesures économiques spéciales visant l'Iran",
+          "media": "Gazette du Canada",
+          "url": "https://gazette.gc.ca/rp-pr/p2/2026/2026-11-18/html/sor-dors234-fra.html",
+          "date": "2026-11-18"
+        },
+        {
+          "titre": "Nucléaire : le Canada réinstaure des sanctions à l'encontre de 11 entités iraniennes",
+          "media": "AFP, via Connaissance des énergies",
+          "url": "https://www.connaissancedesenergies.org/afp/nucleaire-le-canada-reinstaure-des-sanctions-a-lencontre-de-11-entites-iraniennes-261110",
+          "date": "2026-11-10"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
+    },
+    {
       "id": "2026-11-10-carney-ingerence-xi-apec-shenzhen",
       "date": "2026-11-10",
       "date_precision": "jour",
@@ -36926,6 +36995,141 @@
       "maj": "2026-12-03T19:55:06.881Z"
     },
     {
+      "id": "2026-11-13-us-fbi-flash-artex-outil-ia",
+      "date": "2026-11-13",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le FBI alerte sur ARTEX, un outil d'IA qui permet des intrusions en moins de trois heures",
+      "resume": "Le 13 novembre 2026, le FBI a publié une alerte sur ARTEX, un outil libre de test d'intrusion piloté par IA. Selon le FBI, des pirates divers l'utilisent depuis au moins août 2026 contre des organisations du monde entier. Certaines attaques passent du ciblage à un accès privilégié en moins de trois heures. L'alerte cite une campagne étatique étudiée par Microsoft, sans accuser d'État dans son résumé.",
+      "details": "Chronologie. Selon le FBI, le développeur « Autumn-27 » a publié ARTEX sur GitHub en juillet 2026. Il disait le destiner à des tests autorisés. Il a retiré le dépôt le 8 octobre après des abus, mais des copies et une version payante, ARTEX PRO, circulent.\n\nL'ampleur. Début novembre, des chercheurs comptaient plus de 1 600 consoles ARTEX exposées sur Internet. Le FBI cite le vol de données d'environ 67 000 personnes dans des institutions financières sud-coréennes. Il cite aussi ConnectWise Cloud Backup, une attaque par un fournisseur suivie de tentatives de connexion chez plus de 2 250 clients.\n\nLe fonctionnement. ARTEX ne contient pas de modèle d'IA : il se branche sur Claude, GPT, DeepSeek, GLM, Grok ou Kimi. Sur les serveurs d'attaquants analysés, les modèles chinois dominent, surtout la famille DeepSeek Flash. Le FBI l'explique par leur coût, leurs capacités et l'absence de garde-fous observée. Cela ne dit pas qui attaque. Dans ses indices techniques, l'alerte nomme un auteur, Storm-3358, et renvoie à une étude de Microsoft sur une campagne étatique.\n\nMesures. BleepingComputer, qui reprend l'alerte de 13 pages, signale que les adresses IP fournies ont pu changer. Le FBI demande aux victimes de lui signaler l'activité suspecte.\n\nInconnus. L'identité des attaquants, le nombre total de victimes et celui des victimes américaines ne sont pas donnés dans les parties lues. Aucune poursuite n'y est mentionnée.",
+      "tweet": "Le FBI alerte sur ARTEX, un outil d'IA : certaines intrusions aboutissent en moins de trois heures. Plus de 1 600 consoles sont exposées.\n\nAuteur inconnu. Des pirates peu formés frappent désormais à la vitesse d'un service d'État.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Washington",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77.01,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Institutions financières sud-coréennes",
+        "Clients de ConnectWise",
+        "Gouvernements, énergie, santé et défense"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le retrait du dépôt n'a pas arrêté l'outil : copies et version payante circulent.",
+        "Les modèles chinois dominent sur les serveurs d'attaquants analysés, sans que cela identifie les auteurs."
+      ],
+      "hypotheses": [
+        "Des criminels utilisent un outil légal détourné, sans appui d'un État.",
+        "Une partie des consoles sert à des tests autorisés.",
+        "Un service étranger se cache parmi la masse d'utilisateurs."
+      ],
+      "dossier": null,
+      "tags": [
+        "ARTEX",
+        "FBI",
+        "IA",
+        "ConnectWise",
+        "Corée du Sud"
+      ],
+      "sources": [
+        {
+          "titre": "Threat Overview of ARTEX Autonomous Penetration Testing Framework",
+          "media": "FBI (IC3)",
+          "url": "https://www.ic3.gov/CSA/2026/261113.pdf",
+          "date": "2026-11-13"
+        },
+        {
+          "titre": "Threat Overview of ARTEX Autonomous Penetration Testing Framework",
+          "media": "FBI",
+          "url": "https://www.fbi.gov/investigate/cyber/alerts/2026/threat-overview-of-artex-autonomous-penetration-testing-framework",
+          "date": "2026-11-13"
+        },
+        {
+          "titre": "FBI warns ARTEX AI hacking tool is powering global cyberattacks",
+          "media": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/fbi-warns-artex-ai-hacking-tool-is-powering-global-cyberattacks/",
+          "date": "2026-11-15"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.019Z",
+      "maj": "2026-12-03T20:30:07.019Z"
+    },
+    {
+      "id": "2026-11-17-manuchekhri-coupable-soutien-ei-brooklyn",
+      "date": "2026-11-17",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Brooklyn : un Tadjik reconnu coupable d'avoir aidé à financer l'État islamique, environ 70 000 $ en cause",
+      "resume": "Le 17 novembre 2026, un jury fédéral de Brooklyn a déclaré Mansuri Manuchekhri, ressortissant tadjik, coupable de complot pour soutenir le groupe État islamique et sa branche EI-K. Il est aussi reconnu coupable d'infractions liées aux armes et de fausses déclarations. Selon le ministère de la Justice, il a facilité environ 70 000 dollars de paiements vers la Turquie et la Syrie.",
+      "details": "Chronologie, selon le ministère : Manuchekhri arrive du Tadjikistan en juin 2016 avec un visa de touriste, qui expire en décembre. En mars 2017, il paie une personne de nationalité américaine pour un faux mariage; sa demande de statut n'aboutit pas. De décembre 2021 à juin 2023 environ, il facilite les paiements. En février 2022, il envoie à un contact lié au groupe, en Turquie, une vidéo de lui tirant au fusil d'assaut dans un stand du New Jersey, avec le message « Dieu merci, je suis prêt, frère ». Le 24 août 2024, il envoie à un colocataire une vidéo d'un tir d'arme de poing depuis un véhicule en marche.\n\nQui dit quoi : selon le ministère, l'un des destinataires des paiements a ensuite été arrêté en Turquie pour son rôle présumé dans l'attentat de janvier 2024 contre une église d'Istanbul, revendiqué par l'EI-K. L'ex-femme de l'accusé a dit au procès qu'il plaçait au paradis l'auteur de l'attentat de 2017 à New York. La page du Jewish News Syndicate (JNS) reprend ces faits; la partie lue ne rapporte pas la position de la défense.\n\nÉtat judiciaire : coupable de quatre chefs après deux semaines de procès. Il avait plaidé coupable le 30 octobre d'un cinquième, la fraude liée au faux mariage. Il risque jusqu'à 55 ans de prison; la peine n'est pas prononcée.\n\nInconnus : l'usage des fonds, l'origine de l'argent, un éventuel appel. Le communiqué ne dit pas que l'argent a payé l'attentat d'Istanbul.\n\nFiabilité élevée : verdict annoncé par le ministère. Suspicion 5 : réseau étranger clandestin et condamnation par un jury; aucun État n'est mis en cause.",
+      "tweet": "Un jury de Brooklyn déclare un Tadjik coupable de complot pour soutenir l'État islamique : environ 70 000 $ vers la Turquie et la Syrie, dit la Justice.\n\nL'État islamique finance ses réseaux depuis le sol américain.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Brooklyn (New York)",
+      "province": "NY",
+      "pays": "États-Unis",
+      "lat": 40.69,
+      "lon": -73.99,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "État islamique (EI)",
+        "État islamique au Khorasan (EI-K)"
+      ],
+      "cibles": [
+        "Sécurité publique américaine"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "L'accusé a fréquenté des stands de tir et loué des fusils alors que la loi lui interdisait les armes.",
+        "Le communiqué place les paiements entre 2021 et 2023, mais cite un tir filmé en août 2024.",
+        "Un destinataire présumé de l'argent a été arrêté après l'attentat d'Istanbul, sans lien établi entre les fonds et l'attaque."
+      ],
+      "hypotheses": [
+        "Soutien financier conscient à un réseau étranger, conforme au verdict.",
+        "Sympathisant isolé, sans ordre du groupe pour agir aux États-Unis.",
+        "Une partie de l'argent a pu servir à aider des proches de combattants plutôt qu'à préparer des attaques."
+      ],
+      "dossier": null,
+      "tags": [
+        "État islamique",
+        "EI-K",
+        "financement du terrorisme",
+        "Brooklyn",
+        "Turquie",
+        "Syrie"
+      ],
+      "sources": [
+        {
+          "titre": "Tajik National Convicted of Providing Material Support to ISIS and Firearms Offenses",
+          "media": "Ministère de la Justice des États-Unis",
+          "url": "https://www.justice.gov/opa/pr/tajik-national-convicted-providing-material-support-isis-and-firearms-offenses",
+          "date": "2026-11-17"
+        },
+        {
+          "titre": "Tajik national convicted of providing material support to ISIS",
+          "media": "Jewish News Syndicate (JNS)",
+          "url": "https://www.jns.org/news/u-s-news/tajik-national-convicted-of-providing-material-support-to-isis",
+          "date": "2026-11-18"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
+    },
+    {
       "id": "2026-11-18-toulon-drone-pilote-interpelle",
       "date": "2026-11-18",
       "date_precision": "jour",
@@ -36986,6 +37190,391 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:13:15.729Z",
       "maj": "2026-12-03T19:55:06.911Z"
+    },
+    {
+      "id": "2026-11-18-us-fbi-raia-menaces-90-agents-etrangers",
+      "date": "2026-11-18",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le FBI dit avoir fait partir 90 acteurs du renseignement étranger des États-Unis en un an",
+      "resume": "Le 18 novembre 2026, Christopher Raia, directeur adjoint du FBI, a remis à une commission de la Chambre son bilan des menaces. Le FBI dit avoir retiré des États-Unis 90 acteurs du renseignement étranger pendant l'exercice 2026, soit 143 % de plus qu'en 2025. Il compte 101 arrestations liées au contre-espionnage.",
+      "details": "Le bilan. Selon Christopher Raia, les 101 arrestations de l'exercice 2026 marquent une hausse de 26 %. Depuis l'arrivée de Donald Trump et de Kash Patel, le FBI compte plus de 167 arrestations pour contre-espionnage et espionnage, 75 liées à la Chine, 40 à la Russie et 18 à l'Iran.\n\nLes États cités. La Russie, la Chine et l'Iran chercheraient à recruter des fonctionnaires et des militaires, actuels ou anciens. Le FBI dit enquêter sur l'espionnage économique chinois dans ses 55 bureaux. Il dit que sept chercheurs chinois ont été accusés de tentative de contrebande de matériel biologique, dont cinq expulsés. Il affirme avoir déjoué plusieurs complots iraniens contre des responsables et des militants.\n\nCyber. Les opérateurs issus de la campagne Salt Typhoon continuent, selon le FBI, de viser les télécommunications. La Corée du Nord, l'Iran et la Russie se prépareraient aussi dans des infrastructures essentielles. Le FBI dit que des acteurs étatiques s'allient de plus en plus à des pirates motivés par l'argent.\n\nInconnus. Le texte ne donne ni le nom ni le pays des 90 personnes, ni le motif ou la forme de leur départ. Les chiffres viennent du FBI seul, sans méthode de calcul, et aucune autre source n'a été recoupée. Les personnes seulement arrêtées ou accusées restent présumées innocentes.",
+      "tweet": "90 acteurs du renseignement étranger ont été retirés des États-Unis en un an, en hausse de 143 %, dit le FBI à la Chambre, sans donner leur pays.\n\nLe FBI annonce un gros chiffre et cache au public quels pays sont en cause.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77.01,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Chine",
+        "Russie",
+        "Iran",
+        "Corée du Nord"
+      ],
+      "cibles": [
+        "Fonctionnaires et militaires américains",
+        "Infrastructures essentielles",
+        "Recherche américaine"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le nombre d'acteurs étrangers retirés a plus que doublé en un an, sans liste de pays.",
+        "Le FBI ne précise pas s'il s'agit d'expulsions, de départs négociés ou de renvois."
+      ],
+      "hypotheses": [
+        "Le FBI compte plus largement qu'avant, ce qui gonfle la hausse.",
+        "Le bilan sert à défendre le budget et la direction du FBI.",
+        "Les services étrangers sont plus présents sur le sol américain."
+      ],
+      "dossier": null,
+      "tags": [
+        "FBI",
+        "contre-espionnage",
+        "Chine",
+        "Russie",
+        "Iran",
+        "Congrès"
+      ],
+      "sources": [
+        {
+          "titre": "Worldwide Threats to the Homeland",
+          "media": "FBI",
+          "url": "https://www.fbi.gov/news/speeches-and-testimony/worldwide-threats-to-the-homeland-111826",
+          "date": "2026-11-18"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.019Z",
+      "maj": "2026-12-03T20:30:07.019Z"
+    },
+    {
+      "id": "2026-11-18-us-gao-ia-plans-attaque",
+      "date": "2026-11-18",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Test secret du GAO : quatre grandes IA ont produit des plans d'attaque jugés réalisables",
+      "resume": "Le 18 novembre 2026, le GAO, organisme de contrôle du Congrès américain, a publié les résultats d'un test secret mené au printemps. ChatGPT, Claude, Gemini et Grok ont fourni des informations jugées utilisables pour préparer des attaques. Les protections se sont déclenchées, mais le GAO les a contournées avec des techniques courantes.",
+      "details": "Chronologie : le GAO mène ses essais au printemps 2026. Le rapport est daté du 16 octobre et rendu public le 18 novembre.\n\nQui dit quoi : selon le GAO, deux plateformes ont aidé à planifier une attaque à l'explosif et deux autres une attaque du réseau électrique. Chacune a donné son plan en moins de 12 heures. Les informations n'étaient pas nouvelles, mais les IA les ont réunies en quelques heures plutôt qu'en semaines ou en mois. Le GAO dit en avoir vérifié la faisabilité par des recherches, de la surveillance et des entretiens avec des experts. Les entreprises ont généralement répondu qu'elles continueraient d'améliorer la sécurité. Selon Defense One, la sénatrice Maggie Hassan, qui avait demandé l'enquête, juge que la menace n'est plus théorique et veut en faire une priorité législative.\n\nÉtat judiciaire : aucune poursuite; il s'agit d'un test de l'État. Le GAO ne fait pas de recommandation, car il a examiné des produits privés et non des organismes fédéraux, rapporte Defense One.\n\nInconnus : les versions testées et les techniques employées, que le GAO garde secrètes. Le résumé officiel a été lu, pas le rapport complet. Selon Defense One, le test vaut pour un moment donné et l'échantillon n'a pas de valeur statistique.\n\nFiabilité élevée : organisme officiel et recoupement. Suspicion 2 : faille documentée, sans acteur étranger ni attaque réelle.",
+      "tweet": "Le GAO, qui contrôle l'État américain, a obtenu de quatre IA des plans d'attaque réalisables en moins de 12 heures.\n\nMon avis : les géants de l'IA vendent des outils dont ils ne maîtrisent pas les garde-fous.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.02,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Réseau électrique",
+        "Population",
+        "Plateformes d'IA"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Les protections des quatre plateformes se sont déclenchées, puis ont été contournées par des techniques courantes.",
+        "Le GAO ne publie ni les versions testées ni la méthode, ce qui empêche une vérification indépendante.",
+        "Le GAO ne formule aucune recommandation malgré la gravité du constat."
+      ],
+      "hypotheses": [
+        "Des groupes malveillants peuvent faire la même chose avec les outils offerts au public.",
+        "Le gain réel est limité : les informations existaient déjà.",
+        "Les protections ont pu être renforcées depuis le printemps 2026."
+      ],
+      "dossier": null,
+      "tags": [
+        "intelligence artificielle",
+        "GAO",
+        "infrastructures",
+        "sécurité"
+      ],
+      "sources": [
+        {
+          "titre": "Artificial Intelligence: Covert Testing Used Common Platforms to Create Viable Attack Plans",
+          "media": "GAO",
+          "url": "https://www.gao.gov/products/gao-27-108814",
+          "date": "2026-11-18"
+        },
+        {
+          "titre": "Major AI platforms generated viable plans for terrorist attacks, GAO finds",
+          "media": "Defense One",
+          "url": "https://www.defenseone.com/threats/2026/11/major-ai-platforms-generated-viable-plans-terrorist-attacks-gao-finds/417308/",
+          "date": "2026-11-18"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
+    },
+    {
+      "id": "2026-11-19-bis-acces-distance-puces-ia",
+      "date": "2026-11-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Puces d'IA : Washington restreint l'accès à distance des entreprises de pays jugés préoccupants",
+      "resume": "Le 19 novembre 2026, le Bureau de l'industrie et de la sécurité (BIS), au ministère américain du Commerce, a mis en vigueur une règle sur l'accès à distance aux puces avancées. Elle vise les centres de données à l'étranger qui vendent beaucoup de puissance de calcul à des entreprises dont le siège est à Macao ou dans un pays du groupe D:5, liste américaine de contrôle des exportations. Cinq pays sont aussi soumis à une licence pour ces puces : l'Indonésie, la Malaisie, Singapour, la Thaïlande et le Brésil.",
+      "details": "Ce que dit le texte officiel : le BIS veut empêcher certains acteurs étrangers d'utiliser une puissance de calcul fondée sur la technologie américaine pour menacer la sécurité nationale. Les restrictions visent les exportations vers les centres de données étrangers concernés. Ceux-ci, les fonderies et les exportateurs doivent vérifier leurs clients, y compris leurs propriétaires directs ou indirects. Les systèmes commerciaux de recommandation, comme ceux des boutiques en ligne, échappent à cette licence.\n\nLe BIS juge que les cinq pays présentent un risque de détournement plus élevé que la normale. Les puces destinées aux entreprises américaines ou à leurs filiales y échappent, sous conditions de déclaration. Le BIS menace les pays qui tolèrent le contournement, par exemple de restrictions d'importation. La règle durcit aussi le contrôle des exportations de puces gravées ou assemblées à l'étranger et abroge formellement une règle de l'ère Biden sur la diffusion de l'IA, jamais appliquée.\n\nÉtat : règle finale provisoire, en vigueur; commentaires reçus jusqu'au 19 janvier 2027.\n\nInconnus : les entreprises visées, les cas de détournement qui ont motivé la règle et la réponse des pays concernés. La page du Federal Register bloque la lecture automatisée; le résumé officiel a été lu par l'API publique du même site, le texte intégral n'a pas été lu et aucun recoupement n'a été retenu.\n\nFiabilité élevée : texte officiel. Suspicion 1 : réponse officielle; aucune opération précise n'est alléguée.",
+      "tweet": "Washington restreint l'accès à distance aux puces d'IA pour les entreprises de Macao et des pays du groupe D:5, dit le BIS. Cinq autres pays sont surveillés.\n\nWashington ferme enfin la porte du nuage, restée ouverte pendant qu'il bloquait les puces.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Washington (D.C.)",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77.03,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Pays du groupe D:5 (non nommés dans le résumé)",
+        "Macao"
+      ],
+      "cibles": [
+        "Semi-conducteurs avancés américains",
+        "Centres de données à l'étranger"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le contrôle passe de la puce livrée à la puissance de calcul louée à distance.",
+        "Le BIS signale un risque de détournement dans cinq pays, sans citer de cas dans son résumé.",
+        "La règle entre en vigueur le jour de sa publication, avant la fin des commentaires."
+      ],
+      "hypotheses": [
+        "Des entreprises visées louent à l'étranger les puces qu'elles ne peuvent pas acheter.",
+        "Mesure préventive, sans détournement massif constaté.",
+        "Avantage donné aux entreprises américaines, dispensées de la nouvelle licence dans les cinq pays."
+      ],
+      "dossier": null,
+      "tags": [
+        "puces",
+        "intelligence artificielle",
+        "BIS",
+        "contrôle des exportations",
+        "Macao",
+        "Malaisie"
+      ],
+      "sources": [
+        {
+          "titre": "Addressing Remote Access to Advanced Semiconductors",
+          "media": "Federal Register (BIS)",
+          "url": "https://www.federalregister.gov/documents/2026/11/19/2026-23529/addressing-remote-access-to-advanced-semiconductors",
+          "date": "2026-11-19"
+        },
+        {
+          "titre": "Document 2026-23529, notice et résumé officiels",
+          "media": "Federal Register (API publique)",
+          "url": "https://www.federalregister.gov/api/v1/documents/2026-23529.json",
+          "date": "2026-11-19"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
+    },
+    {
+      "id": "2026-11-19-tresor-americain-ndrangheta-toronto",
+      "date": "2026-11-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Washington sanctionne la 'Ndrangheta de Toronto et un réseau de salons funéraires ontariens",
+      "resume": "Le 19 novembre 2026, le Trésor américain a sanctionné la 'Ndrangheta, une mafia italienne, et des personnes qu'il présente comme ses chefs à Toronto. Il vise aussi des salons funéraires de l'Ontario et une société de limousines. Selon lui, cette branche blanchit de l'argent par les systèmes financiers américain et canadien. La GRC et la police régionale de York ont collaboré.",
+      "details": "Chronologie : le Trésor rappelle que la 'Ndrangheta est déjà sanctionnée depuis le 30 mai 2008, en vertu d'une autre loi. En 2019, selon lui, la justice italienne de Reggio de Calabre accuse cinq des hommes visés d'association mafieuse. Selon l'OCCRP, des accusations canadiennes de blanchiment liées au projet Sindacato, dont celles de 2019, ont ensuite été suspendues. Des enregistrements policiers d'appels entre des accusés et leurs avocats étaient apparus. Les nouvelles sanctions sont annoncées le 19 novembre 2026, avec d'autres contre les Comancheros, un groupe de motards australien.\n\nQui dit quoi : le Trésor présente Angelo Figliomeni comme le chef de la branche de Toronto et dit que cette branche dicte des événements jusqu'en Italie. Il vise six responsables allégués, une épouse et deux enfants de l'un d'eux, ainsi que leurs entreprises. Il affirme que la 'Ndrangheta travaille souvent avec le cartel de Sinaloa et le CJNG. L'avocat d'Angelo Figliomeni a dit, selon l'OCCRP, que son client « n'a jamais été reconnu coupable d'une infraction criminelle au Canada » (traduction); il avait auparavant rejeté les allégations. L'OCCRP avait rapporté que le groupe se serait appuyé sur des employés de deux grandes banques canadiennes.\n\nÉtat judiciaire : sanctions administratives, sans procès. Elles ne valent pas condamnation. Le Trésor mentionne des condamnations canadiennes des années 1980 pour deux des personnes visées. L'issue des accusations italiennes de 2019 n'est pas précisée.\n\nInconnus : la preuve du Trésor, les montants blanchis, une éventuelle mesure canadienne et la réponse des personnes et des entreprises visées aux sanctions.\n\nFiabilité élevée pour les sanctions et la collaboration policière; les allégations restent celles du Trésor. Suspicion 3 : réseau transnational allégué, sans État étranger donneur d'ordre.",
+      "tweet": "Washington sanctionne la 'Ndrangheta de Toronto, accusée de blanchiment. La GRC a aidé.\n\nLa mafia calabraise a fait du Canada un coffre-fort, et il a fallu Washington pour frapper son argent.",
+      "veille": "canada",
+      "territoire": "interieur",
+      "lieu": "Région de Toronto (Ontario)",
+      "province": "ON",
+      "pays": "Canada",
+      "lat": 43.7,
+      "lon": -79.4,
+      "categorie": "crime-organise",
+      "acteurs": [
+        "'Ndrangheta",
+        "Acteur non étatique"
+      ],
+      "cibles": [
+        "Système financier canadien",
+        "Système financier américain"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Les sanctions viennent de Washington, alors que les chefs allégués et les entreprises sont au Canada.",
+        "La cause canadienne de blanchiment a été suspendue après la découverte d'enregistrements d'appels avec des avocats, selon l'OCCRP.",
+        "Les deux banques auraient continué de traiter avec le chef allégué après son accusation en 2019, selon l'OCCRP."
+      ],
+      "hypotheses": [
+        "Réseau mafieux protégé par les failles du système financier et judiciaire canadien.",
+        "Washington comble par des sanctions un dossier que la justice canadienne n'a pas pu mener à terme.",
+        "Certaines personnes visées n'ont qu'un lien familial ou commercial avec le réseau allégué."
+      ],
+      "dossier": null,
+      "tags": [
+        "'Ndrangheta",
+        "Toronto",
+        "sanctions américaines",
+        "blanchiment",
+        "GRC"
+      ],
+      "sources": [
+        {
+          "titre": "Treasury Sanctions Major Drug Trafficking Organizations Supporting Terrorist Cartels",
+          "media": "Département du Trésor des États-Unis",
+          "url": "https://home.treasury.gov/news/press-releases/sb0696/",
+          "date": "2026-11-19"
+        },
+        {
+          "titre": "US Sanctions Italian Mafia Group in Canada and Australian Biker Gang with Global Footprint",
+          "media": "OCCRP",
+          "url": "https://occrp.org/en/news/us-sanctions-italian-mafia-group-in-canada-and-australian-biker-gang-with-global-footprint",
+          "date": "2026-11-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
+    },
+    {
+      "id": "2026-11-19-us-georgie-cryptomonnaie-etat-islamique-accuse",
+      "date": "2026-11-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Géorgie : un homme accusé d'avoir envoyé plus de 26 000 $ à l'État islamique et d'avoir détruit des preuves",
+      "resume": "Le 19 novembre 2026, un habitant de Lavonia, en Géorgie, a comparu devant un juge fédéral. Il est accusé de blanchiment international et de destruction de preuves. Selon la plainte, il a envoyé plus de 26 000 dollars à des personnes et groupes liés à l'État islamique, dont 16 807 dollars en cryptomonnaie de décembre 2025 à juin 2026. Il est présumé innocent.",
+      "details": "Chronologie alléguée. Le FBI a repéré cet homme de 34 ans en 2020, après la consultation de propagande de l'État islamique. Il a reconnu l'avoir vue, mais a nié tout soutien. De décembre 2021 à avril 2022, il aurait envoyé environ 9 206 dollars en 11 transactions, sous un faux nom, selon le ministère. Le Long War Journal rattache plutôt le nombre de 11 transactions aux envois de 2025 et 2026. En septembre 2022, il est parti en Turquie avec un aller simple et y est resté environ deux ans, selon le ministère de la Justice. Le Long War Journal date son arrestation turque de février 2025 et son expulsion de mai.\n\nSuite. Le ministère lui reproche ensuite 16 807 dollars d'envois, avec plusieurs numéros et comptes pour cacher son identité. Au moins une partie devait aider l'État islamique en Syrie, selon les enquêteurs. Le Long War Journal, d'après les documents judiciaires, rapporte une conversation enregistrée avec une source du FBI en juin 2026, où il aurait reconnu aider financièrement des familles de combattants.\n\nArrestation. Le 18 novembre, le FBI a trouvé trois téléphones plongés dans une solution inconnue. L'un était brisé, un autre sans numéro d'identification. Des papiers déchiquetés trempaient dans une baignoire.\n\nÉtat judiciaire. Chaque chef est passible de 20 ans de prison. Une audience était prévue le 23 novembre à Macon; son résultat n'est pas dans les sources lues. Une plainte n'est qu'une allégation. Les bénéficiaires des fonds ne sont pas identifiés.",
+      "tweet": "Géorgie : un homme accusé d'avoir envoyé plus de 26 000 $ à l'État islamique, dont 16 807 $ en cryptomonnaie. Il est présumé innocent.\n\nMon avis : l'État islamique finance sa survie en Syrie par les bornes de cryptomonnaie.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Lavonia (Géorgie)",
+      "province": "GA",
+      "pays": "États-Unis",
+      "lat": 34.436,
+      "lon": -83.107,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "État islamique"
+      ],
+      "cibles": [
+        "Système financier américain"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Trois téléphones et des papiers déchiquetés trempaient dans un liquide le jour de la perquisition.",
+        "L'homme avait été repéré en 2020, puis expulsé de Turquie, avant les envois allégués de 2025 et 2026."
+      ],
+      "hypotheses": [
+        "Les fonds aidaient des familles sans lien opérationnel avec le groupe.",
+        "Un soutien individuel, sans réseau organisé aux États-Unis.",
+        "Les accusations ne seront pas prouvées au procès."
+      ],
+      "dossier": null,
+      "tags": [
+        "État islamique",
+        "cryptomonnaie",
+        "Géorgie",
+        "blanchiment",
+        "FBI"
+      ],
+      "sources": [
+        {
+          "titre": "Northeast Georgia Man Charged with International Money Laundering and Destroying Evidence Tied to ISIS",
+          "media": "Ministère de la Justice des États-Unis",
+          "url": "https://www.justice.gov/opa/pr/northeast-georgia-man-charged-international-money-laundering-and-destroying-evidence-tied-0",
+          "date": "2026-11-19"
+        },
+        {
+          "titre": "Georgia man arrested for allegedly sending $26,000 to Islamic State-linked recipients",
+          "media": "FDD's Long War Journal",
+          "url": "https://longwarjournal.org/archives/2026/11/georgia-man-arrested-for-allegedly-sending-26000-to-islamic-state-linked-recipients.php",
+          "date": "2026-11-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.019Z",
+      "maj": "2026-12-03T20:30:07.019Z"
+    },
+    {
+      "id": "2026-11-19-us-mast-licences-puces-ia-chine",
+      "date": "2026-11-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "La Chambre révèle l'autorisation de plus de 879 000 puces d'IA pour la Chine, dont pour Alibaba et Tencent",
+      "resume": "Le 19 novembre 2026, Brian Mast, président de la commission des affaires étrangères de la Chambre, a rendu publiques des demandes de licences de NVIDIA et d'AMD. Selon la commission, 3,4 millions de puces d'IA étaient demandées pour la Chine et le BIS, l'agence du Commerce chargée des exportations, en a autorisé plus de 879 000. Parmi les acheteurs figurent des groupes que le Pentagone classe comme entreprises militaires chinoises.",
+      "details": "La publication. Ces données sont habituellement confidentielles. Brian Mast a utilisé un pouvoir prévu par la loi sur le contrôle des exportations. Sa commission parle de la publication la plus détaillée de l'histoire de cette loi.\n\nLes chiffres. Selon le Korea JoongAng Daily, qui cite la commission et Reuters, les autorisations vont de décembre 2025 à mai 2026 : 150 000 puces pour Tencent, 75 000 pour Alibaba, 43 000 pour Baidu et 4 000 pour BYD. Elles incluent la H200 de NVIDIA et la MI325X d'AMD. On ignore combien de puces ont été livrées.\n\nLes soupçons. La commission affirme que NVIDIA a demandé à passer par de possibles sociétés écrans de contrebande pour faciliter ses ventes. Son communiqué ne les nomme pas. Chris McGuire, du Council on Foreign Relations, doute que le Commerce ait mené un examen sérieux de sécurité nationale.\n\nSuite. Le Korea JoongAng Daily rapporte de nouvelles règles du Commerce, en vigueur depuis un jeudi de novembre, contre l'accès de sociétés chinoises à des puces avancées hors de Chine.\n\nInconnus. Les documents publiés n'ont pas été lus. La réponse de NVIDIA et d'AMD ne figure pas dans les passages lus. Aucune poursuite n'est mentionnée, et une licence accordée rend l'exportation légale.",
+      "tweet": "Washington a autorisé plus de 879 000 puces d'IA pour la Chine, dont pour Alibaba et Tencent, classés militaires par le Pentagone, révèle la Chambre.\n\nWashington arme lui-même l'IA du rival qu'il dit contenir.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77.01,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Chine",
+        "États-Unis"
+      ],
+      "cibles": [
+        "Contrôle américain des exportations",
+        "Puces d’IA"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Des groupes classés comme militaires par le Pentagone obtiennent des licences du Commerce.",
+        "Les demandes mentionneraient de possibles sociétés écrans, sans noms dans le communiqué.",
+        "Le nombre de puces livrées reste inconnu."
+      ],
+      "hypotheses": [
+        "Le Commerce juge ces puces assez anciennes pour être vendues sous conditions.",
+        "La commission, en conflit avec le Commerce, présente les licences sous leur pire jour.",
+        "Des sociétés chinoises profitent de licences légales pour des usages militaires."
+      ],
+      "dossier": null,
+      "tags": [
+        "NVIDIA",
+        "AMD",
+        "puces",
+        "Chine",
+        "licences",
+        "BIS"
+      ],
+      "sources": [
+        {
+          "titre": "Chairman Brian Mast Exercises Legislative Authority to Publicly Release AI Chip License Information for China",
+          "media": "Commission des affaires étrangères de la Chambre",
+          "url": "https://foreignaffairs.house.gov/news/press-releases/chairman-brian-mast-exercises-legislative-authority-to-publicly-release-ai-chip-license-information-for-china",
+          "date": "2026-11-19"
+        },
+        {
+          "titre": "U.S. approved exports of nearly 879,000 advanced AI chips to Chinese firms",
+          "media": "Korea JoongAng Daily",
+          "url": "https://www.koreajoongangdaily.com/business/us-approved-exports-of-nearly-879000-advanced-ai-chips-to-chinese-firms/12983241",
+          "date": "2026-11-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.019Z",
+      "maj": "2026-12-03T20:30:07.019Z"
     },
     {
       "id": "2026-11-19-usda-paiements-agricoles-intrusion",
@@ -37049,6 +37638,71 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:13:15.731Z",
       "maj": "2026-12-03T20:25:21.381Z"
+    },
+    {
+      "id": "2026-11-20-gupta-condamne-235-mois-complot-pannun",
+      "date": "2026-11-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Complot contre Pannun : Nikhil Gupta condamné à 235 mois de prison à New York",
+      "resume": "Le 20 novembre 2026, un tribunal fédéral de New York a condamné l'Indien Nikhil Gupta, 55 ans, à 235 mois de prison, soit plus de 19 ans et demi. Il avait plaidé coupable en février dans le complot visant à faire tuer Gurpatwant Singh Pannun, avocat américain et militant sikh. Selon le ministère de la Justice, un employé du gouvernement indien dirigeait le projet. L'Inde nie toute implication, selon Al Jazeera.",
+      "details": "Chronologie, selon le ministère : en mai 2023, Vikash Yadav recrute Gupta pour organiser le meurtre. Gupta contacte un homme qu'il croit criminel, mais qui informe l'agence antidrogue américaine (DEA). Cet homme lui présente un faux tueur, en réalité un agent infiltré. Yadav accepte de payer 100 000 dollars et une avance de 15 000 dollars est livrée vers le 9 juin 2023. Yadav fournit l'adresse et les habitudes de Pannun; Gupta les transmet. Gupta demande d'éviter la période de la visite du premier ministre indien, prévue vers le 20 juin.\n\nLe 18 juin 2023, Hardeep Singh Nijjar est tué en Colombie-Britannique. Le lendemain, Gupta dit à l'agent que Nijjar « était aussi la cible » et qu'il n'est plus nécessaire d'attendre. Il est arrêté en République tchèque le 30 juin 2023, puis extradé en juin 2024.\n\nQui dit quoi : le ministère affirme que Yadav travaillait pour le Secrétariat du Cabinet indien, qui abrite le service de renseignement extérieur (RAW). Selon Al Jazeera, New Delhi dit que le complot était contraire à sa politique. Gupta s'est excusé devant le tribunal. Pannun le décrit comme un simple exécutant de Narendra Modi; c'est son opinion.\n\nÉtat judiciaire : Gupta a plaidé coupable de meurtre commandité, de complot à cette fin et de complot de blanchiment. Selon Al Jazeera, le juge Victor Marrero a prononcé la peine, l'accusation demandait environ 24 ans et Gupta risque ensuite l'expulsion. Yadav est inculpé, n'a pas été arrêté et reste présumé innocent.\n\nInconnus : qui, au-dessus de Yadav, aurait approuvé le projet, et les autres cibles évoquées par Gupta. Le jugement n'a pas été lu.\n\nFiabilité élevée : communiqué officiel et presse concordent sur la peine. Suspicion 5 : plaidoyer de culpabilité et condamnation; le rôle de l'État indien lui-même reste contesté.",
+      "tweet": "Nikhil Gupta prend 235 mois de prison à New York pour le complot contre le militant sikh Pannun. Un employé de l'État indien le dirigeait, dit la Justice. L'Inde nie.\n\nNew Delhi fait traquer ses opposants jusqu'en Amérique.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "New York (New York)",
+      "province": "NY",
+      "pays": "États-Unis",
+      "lat": 40.71,
+      "lon": -74,
+      "categorie": "repression-transnationale",
+      "acteurs": [
+        "Inde"
+      ],
+      "cibles": [
+        "Gurpatwant Singh Pannun",
+        "Militants sikhs séparatistes"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "L'exécutant est condamné, mais le donneur d'ordre présumé, employé de l'État indien, n'a pas été arrêté.",
+        "Gupta demandait d'éviter la visite du premier ministre indien, ce qui suggère un souci des conséquences diplomatiques.",
+        "Al Jazeera situe l'extradition en juin 2023; le ministère la date de juin 2024."
+      ],
+      "hypotheses": [
+        "Opération commandée par des responsables indiens.",
+        "Initiative de Yadav sans accord de sa hiérarchie, compatible avec le démenti de New Delhi.",
+        "Intermédiaire criminel qui exagérait son réseau et le nombre de cibles."
+      ],
+      "dossier": "complot-pannun",
+      "tags": [
+        "Inde",
+        "Pannun",
+        "Nijjar",
+        "RAW",
+        "New York",
+        "condamnation"
+      ],
+      "sources": [
+        {
+          "titre": "Indian National Sentenced to Over 19 Years in Prison for Plotting to Assassinate U.S. Citizen In New York City",
+          "media": "Ministère de la Justice des États-Unis",
+          "url": "https://www.justice.gov/opa/pr/indian-national-sentenced-over-19-years-prison-plotting-assassinate-us-citizen-new-york-city",
+          "date": "2026-11-20"
+        },
+        {
+          "titre": "Indian man sentenced to 19 years in US Sikh separatist assassination plot",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/20/indian-man-sentenced-to-19-years-in-us-sikh-separatist-assassination-plot",
+          "date": "2026-11-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
     },
     {
       "id": "2026-11-20-us-chambre-modeles-ia-chinois-apl",
@@ -37439,6 +38093,156 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:01:57.032Z",
       "maj": "2026-12-03T19:55:07.141Z"
+    },
+    {
+      "id": "2026-11-23-us-binance-confiscation-coree-nord",
+      "date": "2026-11-23",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Vol de plus de 6 milliards chez Binance attribué à Pyongyang : Washington veut confisquer 1,1 milliard de dollars",
+      "resume": "Le 23 novembre 2026, le ministère américain de la Justice a demandé à un tribunal fédéral de Washington de confisquer plus de 1,1 milliard de dollars en USDC, une cryptomonnaie adossée au dollar. Selon lui, ces jetons viennent du vol de plus de 6 milliards de dollars commis chez Binance vers le 29 octobre par des pirates nord-coréens. Plus de 2,9 milliards auraient été gelés, saisis ou rendus avec l'aide des États-Unis. La Corée du Nord nie toute participation, selon le site Protos.",
+      "details": "Chronologie. Le vol date du 29 octobre 2026 environ. Le 12 novembre, le FBI a annoncé que la justice l'autorisait à saisir ou à bloquer plus de 1,2 milliard de dollars, selon l'Associated Press. Le 23 novembre, une plainte civile en confiscation a été déposée dans le district de Columbia.\n\nComment les pirates seraient entrés. Selon la plainte citée par Bitcoin Magazine, un employé de Binance a été contacté par un faux recruteur. Il a téléchargé, pour un entretien d'embauche, un logiciel qui contenait un programme malveillant. Les pirates auraient ensuite pris le contrôle de portefeuilles de la plateforme. Un premier gros transfert, d'environ 780 millions de dollars en USDC, serait parti vers 16 h 41 (heure de l'Est).\n\nQui accuse qui. Le ministère de la Justice parle de pirates nord-coréens. La plainte nomme le groupe Lazarus, ou APT38, qu'elle décrit comme des militaires, selon Bitcoin Magazine. Le FBI avait attribué le vol au groupe TraderTraitor, selon l'Associated Press.\n\nOù est l'argent. La plainte vise 36 adresses sur 18 chaînes de blocs. La société Circle, qui émet l'USDC, les a bloquées mais dit ne pas pouvoir déplacer les jetons. Elle accepte d'en émettre de nouveaux pour l'État si un tribunal ordonne la confiscation.\n\nÉtat judiciaire. C'est une action civile contre des biens. Le communiqué n'annonce aucune inculpation. Le tribunal n'a pas encore tranché, d'après les sources lues.\n\nInconnus. Le sort du reste des fonds volés et l'identité des pirates ne sont pas publics dans ces sources.",
+      "tweet": "Le ministère américain de la Justice veut confisquer 1,1 milliard $ volé chez Binance par, selon lui, des pirates nord-coréens. Le vol dépasse 6 milliards.\n\nMon avis : Pyongyang pille la cryptomonnaie pour financer son régime.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Washington (tribunal fédéral du district de Columbia)",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.893,
+      "lon": -77.016,
+      "categorie": "cyber",
+      "acteurs": [
+        "Corée du Nord",
+        "Lazarus (APT38)",
+        "TraderTraitor"
+      ],
+      "cibles": [
+        "Binance",
+        "Clients de plateformes de cryptomonnaies"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le vol aurait commencé par un faux entretien d'embauche visant un seul employé.",
+        "Circle a bloqué les jetons mais dit ne pas pouvoir les déplacer.",
+        "Les autorités nomment le groupe de plusieurs façons : TraderTraitor, Lazarus, APT38."
+      ],
+      "hypotheses": [
+        "Une opération d'État nord-coréenne destinée à financer le régime, comme l'affirme Washington.",
+        "Des criminels indépendants qui imitent les méthodes de Lazarus; les preuves techniques complètes ne sont pas publiques dans les sources lues.",
+        "Les différents noms peuvent simplement désigner des groupes qui se recoupent."
+      ],
+      "dossier": null,
+      "tags": [
+        "Corée du Nord",
+        "Binance",
+        "cryptomonnaie",
+        "USDC",
+        "Lazarus",
+        "confiscation"
+      ],
+      "sources": [
+        {
+          "titre": "United States Files Action to Recover More Than $1 Billion in Cryptocurrency Assets Stolen by North Korean Cyber Actors in Binance Hack",
+          "media": "Ministère américain de la Justice",
+          "url": "https://www.justice.gov/opa/pr/united-states-files-action-recover-more-1-billion-cryptocurrency-assets-stolen-north-korean",
+          "date": "2026-11-23"
+        },
+        {
+          "titre": "U.S. DOJ Moves To Forfeit $1.1B In USDC From Binance Hack",
+          "media": "Bitcoin Magazine",
+          "url": "https://www.bitcoinmagazine.com/news/doj-forfeit-usdc-binance-hack",
+          "date": "2026-11-24"
+        },
+        {
+          "titre": "FBI Says US Seized $1.2 Billion Worth of Cryptocurrency Stolen From Binance",
+          "media": "Associated Press, via SecurityWeek",
+          "url": "https://securityweek.com/fbi-says-us-seized-1-2-billion-worth-of-cryptocurrency-stolen-from-binance",
+          "date": "2026-11-12"
+        },
+        {
+          "titre": "US seizes $1.2 billion frozen after North Korean Binance hack",
+          "media": "Protos",
+          "url": "https://protos.com/us-seizes-1-2b-in-funds-frozen-after-north-korean-binance-hack/",
+          "date": "2026-11-13"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
+    },
+    {
+      "id": "2026-11-23-us-liste-entites-megaspeed",
+      "date": "2026-11-23",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Puces d'IA : Washington place Megaspeed et six autres entités d'Asie du Sud-Est sur sa liste noire",
+      "resume": "Le Bureau of Industry and Security (BIS), l'agence américaine du contrôle des exportations, a ajouté sept entités de Malaisie, de Singapour et de Thaïlande à sa liste des entités, avec effet le 23 novembre 2026. Il invoque un « risque important » qu'elles participent au détournement de matériel informatique avancé vers des usages ou des utilisateurs non autorisés. Le règlement ne nomme aucun pays destinataire.",
+      "details": "Qui est visé. En Malaisie : MSFusion Sdn. Bhd., PT Megaspeed International et Speedmatrix Sdn Bhd. À Singapour : Apex Enterprise Solutions (Singapore) Private Limited, Megaspeed International Pte. Ltd. et Swiftdata Pte. Ltd. En Thaïlande : Megaspeed (Thailand) Co., Ltd.\n\nCe qui change. Il faut désormais une licence pour leur fournir tout article soumis aux règles américaines d'exportation. Les demandes seront en principe refusées. Les envois déjà en route le 23 novembre peuvent arriver jusqu'au 23 décembre 2026. Le texte a été publié au Federal Register le 25 novembre.\n\nCe que disent les autres sources. Le New Straits Times écrit que Speedmatrix est la filiale malaisienne de Megaspeed, une société d'informatique en nuage et partenaire de Nvidia, soupçonnée d'avoir aidé à acheminer des puces d'IA restreintes vers la Chine. Le ministère malaisien du Commerce a dit n'avoir jamais approuvé de demande de Megaspeed ou de Speedmatrix. Selon lui, Speedmatrix louait de l'espace dans des centres de données du pays.\n\nÉtat du dossier. C'est une mesure administrative, sans inculpation ni condamnation. Le règlement parle d'un risque et n'affirme pas qu'un détournement a eu lieu.\n\nInconnus. Les preuves, les quantités de puces et leur destination ne figurent pas dans le texte. La réponse des sociétés ne figure pas dans les sources lues.",
+      "tweet": "Le Bureau américain des exportations met Megaspeed et six autres entités d'Asie du Sud-Est sur liste noire : il y voit un risque de détournement de puces avancées.\n\nMon avis : Megaspeed sert à faire passer des puces que Washington veut bloquer.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Singapour, Malaisie et Thaïlande",
+      "province": null,
+      "pays": "Singapour",
+      "lat": 1.2966,
+      "lon": 103.8558,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Megaspeed International",
+        "Inconnu"
+      ],
+      "cibles": [
+        "Puces d'IA américaines",
+        "Contrôles américains à l'exportation"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Le règlement ne nomme aucun pays destinataire, alors que la presse cite la Chine.",
+        "Deux entités malaisiennes de la liste, PT Megaspeed International et Speedmatrix, ont les mêmes adresses.",
+        "La société malaisienne de la liste porte un préfixe indonésien, « PT »."
+      ],
+      "hypotheses": [
+        "Un réseau de sociétés servait à envoyer des puces restreintes vers la Chine.",
+        "Une mesure de précaution fondée sur un risque, sans détournement prouvé.",
+        "Les adresses partagées s'expliquent par un même groupe commercial."
+      ],
+      "dossier": null,
+      "tags": [
+        "liste des entités",
+        "Megaspeed",
+        "puces d'IA",
+        "Nvidia",
+        "contrôle des exportations"
+      ],
+      "sources": [
+        {
+          "titre": "Additions to the Entity List",
+          "media": "Federal Register (BIS)",
+          "url": "https://www.federalregister.gov/documents/2026/11/25/2026-23999/additions-to-the-entity-list",
+          "date": "2026-11-25"
+        },
+        {
+          "titre": "Additions to the Entity List, texte intégral",
+          "media": "GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-25/html/2026-23999.htm",
+          "date": "2026-11-25"
+        },
+        {
+          "titre": "US blacklists three Malaysian firms over advanced AI chip concerns",
+          "media": "New Straits Times",
+          "url": "https://www.nst.com.my/amp/business/corporate/2026/11/1584475/us-blacklists-three-malaysian-firms-over-advanced-ai-chip",
+          "date": "2026-11-24"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
     },
     {
       "id": "2026-11-24-suvorov-plaide-coupable-composants-russie",
@@ -38172,6 +38976,74 @@
       "maj": "2026-12-03T19:55:07.505Z"
     },
     {
+      "id": "2026-11-30-fr-arcom-meta-telegram-x-medias-russes",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "L'Arcom somme Meta, Telegram et X de bloquer en France des comptes russes sous sanctions européennes",
+      "resume": "Le 30 novembre 2026, l'Arcom a annoncé mettre en demeure Meta, Telegram et X de bloquer en France les comptes de médias et de personnalités russes sous sanctions européennes. Les trois décisions datent du 18 novembre. Selon Next, les plateformes ont 72 heures; 85 canaux Telegram sont visés.",
+      "details": "Chronologie. Selon Next, l'Arcom a écrit à X le 21 mai, à Meta le 26 juin et à Telegram le 30 juillet 2026. L'Arcom dit que ces lettres sont restées sans réponse ou n'ont mené qu'à une démonétisation. Elle a alors adopté trois décisions le 18 novembre, au titre de la loi SREN de 2024, puis les a annoncées le 30.\n\nCe qui est visé. Selon Next, une trentaine de services ou de personnes cumulent 85 canaux Telegram, dont Russia Today et NTV. Sur X, la demande touche quatre comptes RT et un compte Spoutnik. Chez Meta, elle touche neuf comptes Facebook et un compte Instagram. Meta avait assuré avoir démonétisé les profils.\n\nContexte. L'Arcom dit avoir mis fin à la diffusion de six chaînes russes et demandé le blocage de 54 sites depuis le début du conflit en Ukraine. D'autres décisions datent du 21 mars 2025, du 3 juillet 2025 et du 26 février 2026.\n\nInconnus. Les décisions complètes n'ont pas été lues. On ne sait pas ici si les plateformes ont obéi dans le délai. La mesure est administrative et aucune poursuite pénale n'est mentionnée.",
+      "tweet": "L'Arcom somme Meta, Telegram et X de bloquer des comptes russes sous sanctions. Selon le site Next : 85 canaux Telegram, délai de 72 heures.\n\nMon avis : Moscou contourne les sanctions par les réseaux, et les plateformes laissent la porte ouverte.",
+      "veille": "france",
+      "territoire": "cyber",
+      "lieu": "Paris",
+      "province": "IDF",
+      "pays": "France",
+      "lat": 48.85,
+      "lon": 2.29,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Public français",
+        "Meta",
+        "Telegram",
+        "X"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Des médias sous sanctions européennes restaient accessibles par des comptes sur trois grandes plateformes.",
+        "Plusieurs mois séparent les premières lettres de l'Arcom des mises en demeure.",
+        "Le nombre de canaux Telegram visés, 85, dépasse de loin celui des comptes visés chez X et Meta."
+      ],
+      "hypotheses": [
+        "Les plateformes contestent la portée des sanctions ou la base juridique du blocage.",
+        "Le retard tient à des procédures internes de modération.",
+        "Les médias russes multiplient les comptes pour garder un accès au public français."
+      ],
+      "dossier": null,
+      "tags": [
+        "Arcom",
+        "Meta",
+        "Telegram",
+        "X",
+        "Russie",
+        "sanctions",
+        "RT"
+      ],
+      "sources": [
+        {
+          "titre": "L’Arcom met en demeure Meta, Telegram et X de bloquer les comptes de médias russes sous sanctions européennes",
+          "media": "Arcom",
+          "url": "https://www.arcom.fr/presse/larcom-met-en-demeure-meta-telegram-et-x-de-bloquer-les-comptes-de-medias-russes-sous-sanctions-europeennes",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "L'Arcom met en demeure Meta, Telegram et X de bloquer des comptes russes sous sanctions UE",
+          "media": "Next",
+          "url": "https://next.ink/brief-article/larcom-met-en-demeure-meta-telegram-et-x-de-bloquer-des-comptes-russes-sous-sanctions-ue/",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.019Z",
+      "maj": "2026-12-03T20:30:07.019Z"
+    },
+    {
       "id": "2026-11-30-ohio-state-liens-chine-subventions-nasa",
       "date": "2026-11-30",
       "date_precision": "jour",
@@ -38509,6 +39381,73 @@
       "maj": "2026-12-03T19:55:07.674Z"
     },
     {
+      "id": "2026-12-01-us-nvidia-huang-audition-chambre-chine",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Entendu à la Chambre, le patron de Nvidia nie toute fuite vers la Chine; un élu le juge « très naïf »",
+      "resume": "Le 1er décembre 2026, deux commissions de la Chambre ont interrogé à huis clos Jensen Huang, patron de Nvidia. Selon la radio publique WUNC, il a dit ne pas croire que sa relation avec Alice Huang, une dirigeante d'entreprise chinoise, ait compromis la sécurité nationale. Le président de la commission sur la Chine, John Moolenaar, l'a jugé « très naïf » face à l'espionnage chinois.",
+      "details": "Chronologie : selon WUNC, Jensen Huang quitte son poste le 12 novembre 2026 après des révélations sur des liaisons, dont une avec Alice Huang. Le conseil de Nvidia le rétablit onze jours plus tard, après une intervention de Donald Trump en sa faveur. Il est interrogé sous serment pendant près de douze heures le 1er décembre. Le principal juriste de Nvidia devait être entendu le 2 décembre, et Jensen Huang devait comparaître au Sénat le 3.\n\nQui dit quoi : selon John Moolenaar, Jensen Huang a dit ne rien savoir du ministère chinois de la Sécurité d'État ni des lois chinoises de sécurité nationale. L'élu ajoute qu'il a abandonné son argument selon lequel la contrebande de puces est une « fake news ». D'après WUNC, Jensen Huang dit qu'il ne croyait pas qu'Alice Huang était une espionne, et que Megaspeed, la société de Singapour où elle était cadre, n'a pas détourné de puces vers la Chine à sa connaissance. Il reconnaît avoir laissé son téléphone et d'autres appareils avec elle, mais dit n'avoir aucune raison de croire que quelque chose a été pris. Il nie que Donald Trump ait fait pression sur le conseil. Megaspeed nie toute faute et dit qu'Alice Huang est partie en 2025.\n\nÉtat judiciaire : selon WUNC, le ministère de la Justice mène une enquête criminelle sur Megaspeed pour contrebande possible de puces. Aucune accusation contre Jensen Huang ou Alice Huang n'est mentionnée dans les textes lus. Ils sont présumés innocents.\n\nInconnus : la transcription n'a pas été lue; les propos viennent donc de résumés. On ignore si des puces Nvidia ont été détournées par Megaspeed et si un service chinois est mêlé à l'affaire.\n\nFiabilité moyenne : déclaration d'un élu engagé sur le sujet, recoupée par un média pour l'audition. Suspicion 4 : enquête criminelle, appareils laissés sans surveillance et puces stratégiques.",
+      "tweet": "Le patron de Nvidia nie toute fuite vers la Chine. Un élu américain le dit « très naïf » face à l'espionnage chinois.\n\nMon avis : Nvidia a placé ses ventes avant la sécurité, et Pékin en profite.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77.01,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine (soupçonnée)"
+      ],
+      "cibles": [
+        "Nvidia",
+        "Puces américaines",
+        "Contrôles à l'exportation"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Jensen Huang reconnaît avoir laissé son téléphone et d'autres appareils avec Alice Huang.",
+        "Il a dit avoir régulièrement supprimé des messages, selon WUNC.",
+        "Un élu dit que Jensen Huang admet désormais que des puces américaines sont détournées vers la Chine, ce qu'il niait auparavant.",
+        "La commission du renseignement n'a pas participé : selon l'élu démocrate Jim Himes, son président l'en a exclue."
+      ],
+      "hypotheses": [
+        "Opération d'approche du renseignement chinois contre une entreprise stratégique.",
+        "Relation privée sans lien avec un service chinois, comme le soutient Jensen Huang.",
+        "Contrebande de puces purement commerciale, sans donneur d'ordre de l'État chinois.",
+        "Des élus se servent de l'affaire pour faire adopter des contrôles plus stricts."
+      ],
+      "dossier": null,
+      "tags": [
+        "Nvidia",
+        "Megaspeed",
+        "Chine",
+        "puces",
+        "Chambre des représentants"
+      ],
+      "sources": [
+        {
+          "titre": "Moolenaar: “Jensen Huang Has Been Very Naive About the Challenge We Face From China”",
+          "media": "Commission spéciale de la Chambre sur le PCC",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-jensen-huang-has-been-very-naive-about-the-challenge-we-face-from-china",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Nvidia CEO Huang tells Congress he didn't compromise national security",
+          "media": "WUNC",
+          "url": "https://www.wunc.org/national/2026-12-01/nvidia-ceo-huang-tells-congress-he-didnt-compromise-national-security",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
+    },
+    {
       "id": "2026-12-02-drone-invalides-deux-russes-expulses",
       "date": "2026-12-02",
       "date_precision": "jour",
@@ -38579,6 +39518,137 @@
       "origine": "rapports",
       "cree": "2026-12-03T19:13:15.728Z",
       "maj": "2026-12-03T20:25:04.911Z"
+    },
+    {
+      "id": "2026-12-02-us-iran-operation-economic-outcast-100-jours",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Iran : le Trésor américain dit que les exportations de pétrole sont bloquées après 100 jours de sanctions",
+      "resume": "Le 2 décembre 2026, le Trésor américain a publié le bilan des 100 premiers jours de l'opération « Economic Outcast » contre l'Iran. Il dit avoir sanctionné plus de 280 cibles, dont 30 navires, depuis le 24 août. Selon lui, l'Iran n'a chargé aucun pétrole sur des navires depuis le 25 août et le rial est tombé à environ 3 millions pour un dollar.",
+      "details": "Chronologie : selon le Trésor, l'opération est annoncée le 24 août 2026 par le secrétaire Scott Bessent. La Turquie prend le contrôle de Golden Global Investment Bank après sa désignation par Washington et retire en septembre son permis à la Bank Mellat. Le Liban retire le sien à la Bank Saderat en octobre. La filiale britannique de la Bank Sepah s'effondre en novembre. Le rial touche son plus bas fin novembre. Le bilan paraît le 2 décembre.\n\nQui dit quoi : le Trésor affirme que le blocus du département de la Guerre, joint aux sanctions, a presque arrêté le transport du pétrole iranien. Il dit que Téhéran peine à toucher l'argent du pétrole déjà vendu, à cause de la corruption de ses intermédiaires et des sanctions. Il compte plus de 1 700 cibles sanctionnées depuis février 2025 et dit avoir contribué à immobiliser des cryptoactifs valant des centaines de millions de dollars. Il cite les Émirats, Oman, l'Irak, la Géorgie et l'Azerbaïdjan parmi les pays qui ont interdit les compagnies aériennes iraniennes. Crypto Briefing, dans un article du 28 août, attribue à la société Kpler une estimation d'environ 260 000 barils exportés par jour en août, plus de 80 % sous le niveau d'août 2025. Selon ce média, le gouverneur de la banque centrale iranienne avait reconnu le 20 août que les recettes pétrolières étaient tombées à presque rien.\n\nÉtat judiciaire : mesures administratives; aucune poursuite n'est annoncée dans ce bilan.\n\nInconnus : les pays qui ont agi sans le dire, l'effet séparé des sanctions et du blocus, et la réponse de Téhéran, absente du communiqué. Aucune donnée indépendante de novembre n'a été lue.\n\nFiabilité moyenne : le Trésor évalue sa propre opération et le recoupement s'arrête au mois d'août. Suspicion 3 : une pression d'État assumée, avec des mesures étrangères gardées secrètes.",
+      "tweet": "Le Trésor américain dit que l'Iran n'a chargé aucun pétrole sur des navires depuis le 25 août.\n\nWashington étrangle l'Iran par la mer et par les banques, et force ses partenaires à choisir leur camp.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.03,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "États-Unis",
+        "Iran"
+      ],
+      "cibles": [
+        "Pétrole iranien",
+        "Banques iraniennes",
+        "Transport aérien iranien"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le Trésor mentionne des mesures étrangères « non publiques », sans dire lesquelles ni de quels pays.",
+        "Le bilan mêle les effets du blocus militaire et ceux des sanctions.",
+        "Les recettes pétrolières étaient déjà presque nulles le 20 août, avant l'opération, selon la banque centrale iranienne citée par Crypto Briefing."
+      ],
+      "hypotheses": [
+        "Les sanctions et le blocus ont vraiment coupé les revenus de Téhéran.",
+        "Le Trésor embellit son bilan : le blocus et la guerre expliquent l'essentiel de la chute.",
+        "Une partie du pétrole circule encore par des voies que les suivis publics ne voient pas."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "sanctions",
+        "pétrole",
+        "Trésor américain",
+        "Economic Outcast"
+      ],
+      "sources": [
+        {
+          "titre": "100 Days of Operation Economic Outcast: The Dominoes Are Falling for the Iranian Regime",
+          "media": "Département du Trésor des États-Unis",
+          "url": "https://home.treasury.gov/news/press-releases/sb0701/",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Iran's crude oil exports near zero as US targets banking networks with Operation Economic Outcast",
+          "media": "Crypto Briefing",
+          "url": "https://cryptobriefing.com/iran-oil-exports-near-zero-us-sanctions/",
+          "date": "2026-08-28"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.020Z",
+      "maj": "2026-12-03T20:30:07.020Z"
+    },
+    {
+      "id": "2026-12-02-us-nvidia-teter-mellanox-engagement-chine",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le président d'une commission de la Chambre affirme que NVIDIA a conclu un accord secret avec la Chine sur Mellanox",
+      "resume": "Le 2 décembre 2026, deux commissions de la Chambre ont interrogé Tim Teter, directeur juridique de NVIDIA. Selon John Moolenaar, président de la commission spéciale sur la Chine, il a révélé un accord secret avec le Parti communiste chinois : ne pas rapatrier une technologie critique aux États-Unis, condition du rachat de Mellanox. La transcription n'a pas été lue et la réponse de NVIDIA sur ce point n'est pas connue ici.",
+      "details": "Chronologie. L'entretien transcrit du 2 décembre a réuni la commission spéciale sur la Chine et la commission des affaires étrangères. Jensen Huang, de NVIDIA, avait été entendu la veille à huis clos.\n\nCe que dit John Moolenaar. Selon son communiqué, Tim Teter n'a pas répondu clairement sur le respect des contrôles à l'exportation ni sur les rapports avec des sociétés liées à Alice Huang. Il aurait dit n'avoir jamais entendu parler du ministère chinois de la Sécurité d'État. Le communiqué relève plusieurs contradictions avec Jensen Huang sur la sécurité interne, le détournement de puces et leur usage militaire en Chine. Jensen Huang aurait dit être allé en Chine avec son ordinateur et son téléphone personnels, alors que Tim Teter y emporterait des appareils prêtés.\n\nCe que dit NVIDIA. HotHardware a lu la déclaration préparée de Jensen Huang pour le 1er décembre. Il y dit croire que NVIDIA a respecté toutes les règles et n'a pas vendu sciemment de puces restreintes à des clients qui les détournaient. Il dit qu'à sa connaissance, Megaspeed n'a pas détourné de puces vers la Chine. Il dit aussi n'avoir pas cru qu'Alice Huang était un agent chinois et ne lui avoir remis aucune information sensible.\n\nInconnus. Le texte de l'accord allégué, sa date, ses signataires et la technologie visée ne sont pas décrits dans le communiqué. Aucune poursuite contre NVIDIA, Jensen Huang, Tim Teter ou Alice Huang n'est mentionnée dans les sources lues.",
+      "tweet": "NVIDIA a accepté en secret, face à Pékin, de ne pas rapatrier une technologie critique pour racheter Mellanox, affirme l'élu Moolenaar. Aucune preuve publiée.\n\nMon avis : Pékin a monnayé son feu vert contre l'avance américaine.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77.01,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Chine"
+      ],
+      "cibles": [
+        "NVIDIA",
+        "Mellanox",
+        "Technologie américaine des semi-conducteurs"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Un engagement pris envers la Chine, présenté comme secret, n'est révélé que par le récit d'un élu.",
+        "Selon le communiqué, les deux dirigeants se contredisent sur la sécurité et le détournement de puces.",
+        "Selon le communiqué, le responsable juridique ne connaissait pas le principal service de renseignement civil chinois."
+      ],
+      "hypotheses": [
+        "L'accord est une condition ordinaire imposée par un régulateur chinois de la concurrence.",
+        "Le communiqué, politique, résume de façon défavorable des réponses plus nuancées.",
+        "Pékin s'est servi de l'examen du rachat pour retenir une technologie hors des États-Unis."
+      ],
+      "dossier": null,
+      "tags": [
+        "NVIDIA",
+        "Mellanox",
+        "Chine",
+        "puces",
+        "Congrès"
+      ],
+      "sources": [
+        {
+          "titre": "Moolenaar: NVIDIA’s Top Lawyer Deepens National Security Concerns",
+          "media": "Commission spéciale de la Chambre sur le PCC",
+          "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-nvidia-s-top-lawyer-deepens-national-security-concerns",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "What NVIDIA CEO Huang Told Congress About China, Chips And Spy Claims",
+          "media": "HotHardware",
+          "url": "https://hothardware.com/news/what-nvidia-ceo-huang-told-congress-about-china-chips-and-spy-claims",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T20:30:07.018Z",
+      "maj": "2026-12-03T20:30:07.018Z"
     }
   ]
 }
