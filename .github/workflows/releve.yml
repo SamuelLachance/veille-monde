@@ -19,7 +19,7 @@ concurrency:
 jobs:
   relever:
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 75
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -58,7 +58,9 @@ jobs:
           if [ $echecs -gt 0 ]; then exit 1; fi
       # L'horaire de GitHub saute des passages : chaque relevé réussi lance le suivant. Pour tout arrêter : désactiver ce flux de travail.
       - name: Lancer le relevé suivant
-        if: success()
+        if: ${{ !cancelled() }}
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run releve.yml -R "$GITHUB_REPOSITORY" --ref main
+        run: |
+          if [ "${{ job.status }}" != success ]; then sleep 120; fi
+          for i in 1 2 3; do gh workflow run releve.yml -R "$GITHUB_REPOSITORY" --ref main && exit 0; sleep 30; done; exit 1
