@@ -121,20 +121,21 @@ ${u}`;
     c.getContext('2d').drawImage(bitmap, 0, 0);
     return new Promise((ok, ko) => c.toBlob((b) => (b ? ok(b) : ko(new Error('conversion'))), 'image/png'));
   };
-  V.publierAvecPhoto = async function (texte, image) {
+  V.publierAvecPhoto = async function (texte, image, blob) {
     const lienX = 'https://x.com/intent/post?text=' + encodeURIComponent(texte);
-    if (!image) return void window.open(lienX, '_blank', 'noopener');
+    if (!image && !blob) return void window.open(lienX, '_blank', 'noopener');
+    const png = () => (blob ? Promise.resolve(blob) : V.imagePng(image.url));
     const mobile = /Android|iPhone|iPad/i.test(navigator.userAgent);
     try {
       if (mobile && navigator.canShare) {
-        const f = new File([await V.imagePng(image.url)], 'veille.png', { type: 'image/png' });
+        const f = new File([await png()], 'veille.png', { type: 'image/png' });
         if (navigator.canShare({ files: [f] })) {
           await navigator.clipboard.writeText(texte).catch(() => {});
           await navigator.share({ files: [f], text: texte });
           return;
         }
       }
-      await navigator.clipboard.write([new ClipboardItem({ 'image/png': V.imagePng(image.url) })]);
+      await navigator.clipboard.write([new ClipboardItem({ 'image/png': png() })]);
       V.avis('Photo copiée : dans X, faites Ctrl+V.');
       window.open(lienX, '_blank', 'noopener');
     } catch (err) {
@@ -169,8 +170,12 @@ ${u}`;
   function carte(c, rang) {
     const zone = h('textarea', { class: 'pub-texte', rows: 6, 'aria-label': 'Texte du tweet', value: c.texte, 'data-cle': 'pub-' + c.cle });
     const compte = h('span', { class: 'pub-compte', 'aria-live': 'off' });
-    const bPublier = h('button', { class: 'bouton principal', type: 'button' }, c.type === 'fiche' && c.x.image ? 'Publier avec la photo' : 'Ouvrir dans X');
+    const bPublier = h('button', { class: 'bouton principal', type: 'button' }, 'Publier avec l’image');
+    const photo = c.type === 'fiche' ? c.x.image : null;
+    const media = c.type === 'fiche' ? (c.x.sources[0] || {}).media : c.x.service;
+    const blocAuto = photo ? null : V.blocCarte(() => zone.value, media, V.nomPays(c.pays));
     const maj = () => {
+      bPublier.textContent = 'Publier avec l’image';
       const n = compter(zone.value);
       compte.textContent = `${n} / 280`;
       compte.classList.toggle('trop', n > 280);
@@ -180,9 +185,10 @@ ${u}`;
       c.texte = zone.value;
       M.suivi[c.cle] = { ...(M.suivi[c.cle] || {}), texte: zone.value, base: c.base };
       garder();
+      if (blocAuto) blocAuto.refaire();
       maj();
     });
-    bPublier.addEventListener('click', () => V.publierAvecPhoto(zone.value, c.type === 'fiche' ? c.x.image : null));
+    bPublier.addEventListener('click', () => V.publierAvecPhoto(zone.value, photo, photo ? null : V.carteImage(zone.value, media, V.nomPays(c.pays))));
     maj();
     const lien = c.type === 'signal' ? V.urlSure(c.x.lien) : c.x.sources[0] && V.urlSure(c.x.sources[0].url);
     return h(
@@ -193,7 +199,8 @@ ${u}`;
       h('p', { class: 'direct-pourquoi' }, c.pourquoi.join(' · ')),
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
       c.type === 'fiche' ? V.blocImage(c.x) : null,
-      c.type === 'fiche' ? h('p', { class: 'direct-note' }, c.x.image ? 'Sur PC : la photo est copiée, faites Ctrl+V dans X. Sur téléphone : choisissez X dans le menu de partage.' : 'Pas encore d’image pour ce sujet.') : null,
+      h('p', { class: 'direct-note' }, 'L’image est choisie toute seule. Sur PC : la photo est copiée, faites Ctrl+V dans X. Sur téléphone : choisissez X dans le menu de partage.'),
+      blocAuto,
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
         h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),

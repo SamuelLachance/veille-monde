@@ -1693,3 +1693,5 @@ button.puce:hover {
 .pub-reponse { border: 1px dashed rgba(128,128,128,.6); border-radius: 8px; padding: 10px; font-size: 13px; }
 .pub-reponse p { white-space: pre-line; overflow-wrap: anywhere; margin: 6px 0; color: var(--encre-2); }
 .pub-adresse { flex: 1 1 170px; min-width: 0; padding: 8px; font: inherit; }
+
+.pub-actions a.bouton { text-decoration: none; }
