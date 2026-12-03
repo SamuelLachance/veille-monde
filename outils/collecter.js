@@ -27,6 +27,8 @@ const option = (nom, defaut) => {
 };
 const dossierEtat = path.resolve(option('etat', path.join(racine, 'data', 'flux', 'etat')));
 const seule = option('source', null);
+// Relevé depuis ce PC : seulement les sites qui refusent les serveurs de GitHub.
+const hotes = option('hotes', null) ? new RegExp(option('hotes', null)) : null;
 const MAX_PAGES = Number(option('max-pages', 800));
 const DEPUIS = option('depuis', '2026-11-13');
 const LIMITE_MS = Number(option('minutes', 12)) * 60000;
@@ -191,7 +193,7 @@ async function principal() {
   // Anciens signaux retenus sur de simples mots du texte, avant le resserrement des règles.
   base.signaux = base.signaux.filter((s) => !s.lien.includes('//example.')).filter((s) => s.regles === 2 || s.raisons.some((r) => r.ou === 'titre' && r.points > 0));
   const signaux = new Map(base.signaux.map((s) => [s.id, s]));
-  const actives = new Map(config.sources.filter((s) => s.actif !== false).map((s) => [s.id, s]));
+  const actives = new Map(config.sources.filter((s) => s.actif !== false && (!hotes || hotes.test(new URL(s.url).host))).map((s) => [s.id, s]));
 
   const jour = maintenant.slice(0, 10);
   const compte = (etat.parJour[jour] = etat.parJour[jour] || { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 });

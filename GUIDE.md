@@ -96,11 +96,12 @@ un texte qui garde des marques certaines. Il complète la réécriture par le sk
 
 - **Les faits rapportés** (`resume`, `details`) : registre professionnel. Chiffres, dates,
   noms, citations, négations et attributions (« selon… ») restent identiques. Rien n'est ajouté.
-- **Tweet** (`tweet`, 250 caractères au plus; le site ajoute le lien de la source) : les faits
-  exacts et attribués, puis la théorie, sans étiquette, en fin de tweet : affirmative et forte, à l'indicatif, sans conditionnel.
-  Elle accuse un État, un service, une institution, une entreprise ou un groupe appuyé par la fiche.
-  Elle ne vise jamais un particulier ni une communauté. Sans indice : « Auteur inconnu. » « Mon avis : » la précède
-  si le statut est accusations, démenti ou non vérifié, ou si elle vise une entreprise.
+- **Tweet** (`tweet`, 250 caractères au plus; le site ajoute le lien) : trois blocs. 1. L'accroche :
+  le danger ou le geste concret en mots simples, sans sigle ni organisme, compris sans ouvrir le lien.
+  2. La preuve : qui, quoi, le chiffre frappant, l'attribution. 3. Une phrase finale affirmative et forte
+  contre un État, une institution ou un groupe, jamais un particulier ni une communauté. « Mon avis : »
+  la précède si le statut est accusations, dementi ou non-verifie ou si elle vise une entreprise.
+  L'accroche ne dit rien que la fiche ne dit. Sans coupable établi, on le dit.
 
 Dans un tweet, tout sigle prend son article : « le FBI », « la GRC », « l’ONU ». Un nom de groupe ou
 de média peut prendre un mot devant : « le groupe HAYI », « le réseau CTV ». `outils/humanizer.js` refuse le reste.
