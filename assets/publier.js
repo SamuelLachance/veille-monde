@@ -15,7 +15,7 @@
 
   function brouillonSignal(s) {
     const debut = `${s.service.replace(/\s*\(.*$/, '').slice(0, 70)} : « `;
-    const place = 280 - compter(debut) - 2 - 2 - 23;
+    const place = 280 - compter(debut) - 2;
     const titre = [...s.titre];
     return `${debut}${titre.length > place ? titre.slice(0, place - 1).join('') + '…' : s.titre} »\n\n${s.lien}`;
   }
@@ -54,7 +54,9 @@ ${u}`;
       const m = M.suivi[c.cle];
       if (m && m.texte && m.base === c.texte) c.texte = m.texte;
       c.base = c.type === 'fiche' ? c.x.tweet : c.texte;
-      c.texte = V.tweetAvecSource(c.texte, sourceDe(c));
+      // Le lien va dans la réponse : on l'enlève des textes retouchés avant ce changement.
+      const lienSource = sourceDe(c);
+      if (lienSource) c.texte = c.texte.split(lienSource).join('').trimEnd();
       c.etat = (m && m.etat) || '';
       c.quand = m && m.quand;
     }
@@ -86,6 +88,30 @@ ${u}`;
     V.avis({ publie: 'Marqué comme publié.', garde: 'Gardé pour plus tard.', ecarte: 'Écarté.', '': 'Remis dans la liste.' }[valeur]);
   }
 
+  /* Réponse à mettre sous le tweet : la source, et le crédit de la photo. */
+  V.texteReponse = function (url, image) {
+    const u = V.urlSure(url);
+    return [u ? `Source : ${u}` : '', image ? `Photo : ${image.credit || 'Wikimedia Commons'} (${image.licence}) ${image.page}` : ''].filter(Boolean).join('
+
+');
+  };
+  V.blocReponse = function (url, image) {
+    const texte = V.texteReponse(url, image);
+    if (!texte) return null;
+    const adresse = h('input', { type: 'url', class: 'pub-adresse', placeholder: 'Collez ici le lien de votre tweet', 'aria-label': 'Lien de votre tweet publié' });
+    return h('div', { class: 'pub-reponse' },
+      h('strong', null, 'Réponse à mettre sous le tweet'),
+      h('p', null, texte),
+      h('div', { class: 'pub-actions' },
+        h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(texte); V.avis('Réponse copiée.'); } catch { V.avis('Copie impossible : sélectionnez le texte.', true); } } }, 'Copier la réponse'),
+        adresse,
+        h('button', { class: 'bouton', type: 'button', onclick() {
+          const m = /^https:[/][/](?:www[.])?(?:x|twitter)[.]com[/][^/]+[/]status[/]([0-9]+)/.exec(adresse.value.trim());
+          if (!m) return V.avis('Collez le lien de votre tweet, par exemple https://x.com/…/status/123.', true);
+          window.open('https://x.com/intent/post?in_reply_to=' + m[1] + '&text=' + encodeURIComponent(texte), '_blank', 'noopener');
+        } }, 'Répondre dans X')));
+  };
+
   V.blocImage = function (e) {
     const i = e && e.image;
     if (!i) return null;
@@ -113,7 +139,7 @@ ${u}`;
     const compte = h('span', { class: 'pub-compte', 'aria-live': 'off' });
     const bPublier = h('button', { class: 'bouton principal', type: 'button' }, 'Ouvrir dans X');
     const maj = () => {
-      const n = compter(V.tweetAvecSource(zone.value, sourceDe(c)));
+      const n = compter(zone.value);
       compte.textContent = `${n} / 280`;
       compte.classList.toggle('trop', n > 280);
       bPublier.disabled = n > 280 || !zone.value.trim();
@@ -124,7 +150,7 @@ ${u}`;
       garder();
       maj();
     });
-    bPublier.addEventListener('click', () => window.open('https://x.com/intent/post?text=' + encodeURIComponent(V.tweetAvecSource(zone.value, sourceDe(c))), '_blank', 'noopener'));
+    bPublier.addEventListener('click', () => window.open('https://x.com/intent/post?text=' + encodeURIComponent(zone.value), '_blank', 'noopener'));
     maj();
     const lien = c.type === 'signal' ? V.urlSure(c.x.lien) : c.x.sources[0] && V.urlSure(c.x.sources[0].url);
     return h(
@@ -135,12 +161,13 @@ ${u}`;
       h('p', { class: 'direct-pourquoi' }, c.pourquoi.join(' · ')),
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
       c.type === 'fiche' ? V.blocImage(c.x) : null,
-      c.type === 'fiche' ? h('p', { class: 'direct-note' }, c.x.image ? 'Deux choix : ajoutez cette image, ou publiez sans image pour laisser X afficher la photo de l’article.' : 'Publiez sans image : X affiche en général la photo de l’article.') : null,
+      c.type === 'fiche' ? h('p', { class: 'direct-note' }, c.x.image ? 'Enregistrez l’image et ajoutez-la au tweet. Le lien va dans la réponse.' : 'Pas encore d’image pour ce sujet.') : null,
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
-        h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(V.tweetAvecSource(zone.value, sourceDe(c))); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
+        h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
         c.etat === 'publie' ? null : h('button', { class: 'bouton', type: 'button', onclick: () => marquer(c, 'publie') }, 'C’est publié'),
         c.etat ? h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, '') }, 'Remettre') : [h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, 'garde') }, 'Plus tard'), h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, 'ecarte') }, 'Écarter')]),
+      V.blocReponse(sourceDe(c), c.type === 'fiche' ? c.x.image : null),
       h('p', { class: 'pub-liens' }, lien ? h('a', { href: lien, target: '_blank', rel: 'noopener noreferrer' }, 'Lire la source') : null, c.type === 'fiche' ? [' · ', h('button', { class: 'bouton discret', type: 'button', onclick: () => V.ouvrirEvenement(c.x.id) }, 'Voir la fiche')] : null)
     );
   }

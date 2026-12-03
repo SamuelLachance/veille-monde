@@ -148,19 +148,20 @@
             null,
             h('h3', null, 'Tweet prêt à publier'),
             V.blocImage(e),
-            h('p', { style: { whiteSpace: 'pre-line', overflowWrap: 'anywhere' } }, V.tweetAvecSource(e.tweet, (e.sources[0] || {}).url)),
+            h('p', { style: { whiteSpace: 'pre-line', overflowWrap: 'anywhere' } }, e.tweet),
             h('button', {
               class: 'bouton',
               type: 'button',
               async onclick() {
                 try {
-                  await navigator.clipboard.writeText(V.tweetAvecSource(e.tweet, (e.sources[0] || {}).url));
+                  await navigator.clipboard.writeText(e.tweet);
                   V.avis('Tweet copié.');
                 } catch {
                   V.avis('Copie impossible : sélectionnez le texte à la main.', true);
                 }
               }
             }, 'Copier le tweet'),
+            V.blocReponse((e.sources[0] || {}).url, e.image),
             h('p', { class: 'note-analyse' }, 'La dernière partie est une interprétation, pas un fait établi.')
           )
         : null,

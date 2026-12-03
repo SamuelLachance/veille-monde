@@ -96,7 +96,7 @@ un texte qui garde des marques certaines. Il complète la réécriture par le sk
 
 - **Les faits rapportés** (`resume`, `details`) : registre professionnel. Chiffres, dates,
   noms, citations, négations et attributions (« selon… ») restent identiques. Rien n'est ajouté.
-- **Tweet** (`tweet`, 250 caractères au plus; le site ajoute le lien) : trois blocs. 1. L'accroche :
+- **Tweet** (`tweet`, 250 caractères au plus; le lien va dans une réponse sous le tweet) : trois blocs. 1. L'accroche :
   le danger ou le geste concret en mots simples, sans sigle ni organisme, compris sans ouvrir le lien.
   2. La preuve : qui, quoi, le chiffre frappant, l'attribution. 3. Une phrase finale affirmative et forte
   contre un État, une institution ou un groupe, jamais un particulier ni une communauté. « Mon avis : »
