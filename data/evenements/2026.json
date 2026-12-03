@@ -28508,6 +28508,82 @@
       "maj": "2026-12-03T18:56:18.633Z"
     },
     {
+      "id": "2026-09-18-us-loi-graham-sanctions-russie-iran",
+      "date": "2026-09-18",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Washington promulgue la loi Graham : sanctions et droits de douane contre la Russie et ses acheteurs d'énergie",
+      "resume": "La loi publique 119-111, approuvée le 18 septembre 2026, impose des sanctions contre la Russie et prolonge jusqu'en 2031 la loi de 1996 sur les sanctions visant l'Iran. Elle prévoit des droits de douane allant jusqu'à 500 % sur les produits russes et jusqu'à 100 % sur ceux de certains pays qui achètent du pétrole ou du gaz russes ou facilitent le contournement des sanctions. Le président peut accorder des dérogations.",
+      "details": "La Chambre a adopté un premier texte le 27 avril, le Sénat l'a adopté modifié le 7 août et la Chambre a accepté ces changements le 16 septembre, selon l'historique législatif. Le cabinet Baker McKenzie donne les votes : 86 contre 11 au Sénat et 262 contre 159 à la Chambre.\n\nSelon le texte, le président doit relever les droits de douane dans les 30 jours. La loi fixe un plafond mais aucun plancher. Les pays tiers visés sont ceux qui figurent parmi les cinq plus gros importateurs d'énergie russe et poursuivent leurs achats, ainsi que les cinq principaux pays qui facilitent le contournement des sanctions pétrolières. Une exception existe pour certains importateurs de gaz qui réduisent leurs achats.\n\nLe président peut déroger aux sanctions et aux droits s'il certifie au Congrès que l'intérêt national l'exige. Une levée des mesures suppose notamment un accord de paix accepté par l'Ukraine; elle attend 30 jours, le temps d'un examen du Congrès. Sauf le volet iranien, ces dispositions expirent cinq ans après la promulgation.\n\nUn projet de loi déposé à la Chambre le 30 novembre, H.R. 11168, fixerait un plancher de 25 % aux droits visant les pays tiers. Les sources lues ne disent pas quels taux ont été appliqués après l'échéance d'octobre.",
+      "tweet": "La loi américaine 119-111 permet jusqu'à 500 % de droits sur les produits russes, sans plancher et avec dérogations.\n\nThéorie : Washington affiche la fermeté contre Moscou et garde la porte ouverte aux exemptions.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Russie",
+        "Iran"
+      ],
+      "cibles": [
+        "Gouvernement et banques russes",
+        "Pays acheteurs d'énergie russe",
+        "Secteur pétrolier iranien"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le texte impose une hausse des droits sans fixer de taux minimal.",
+        "Un projet de loi propose un plancher dix semaines après la promulgation."
+      ],
+      "hypotheses": [
+        "Souplesse voulue pour négocier avec Moscou et les pays acheteurs.",
+        "Compromis législatif ordinaire entre le Congrès et la présidence."
+      ],
+      "dossier": null,
+      "tags": [
+        "sanctions",
+        "Russie",
+        "Iran",
+        "droits de douane",
+        "Congrès"
+      ],
+      "sources": [
+        {
+          "titre": "Public Law 119-111 - Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+          "media": "GovInfo",
+          "url": "https://www.govinfo.gov/app/details/PLAW-119publ111",
+          "date": "2026-09-18"
+        },
+        {
+          "titre": "Public Law 119-111 (texte intégral)",
+          "media": "GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ111/html/PLAW-119publ111.htm",
+          "date": "2026-09-18"
+        },
+        {
+          "titre": "H.R. 11168 - Strengthening Sanctions on Russia Act (texte)",
+          "media": "GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11168ih/html/BILLS-119hr11168ih.htm",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "US President Signs Russia and Iran Sanctions Bill with New Tariff Powers",
+          "media": "Baker McKenzie",
+          "url": "https://sanctionsnews.bakermckenzie.com/us-president-signs-russia-and-iran-sanctions-bill-with-new-tariff-powers/",
+          "date": null
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.034Z",
+      "maj": "2026-12-03T19:01:57.034Z"
+    },
+    {
       "id": "2026-09-20-belleville-synagogue-fusillade-ex-militaire",
       "date": "2026-09-20",
       "date_precision": "jour",
@@ -31940,6 +32016,80 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.876Z",
       "maj": "2026-12-03T18:56:19.846Z"
+    },
+    {
+      "id": "2026-10-16-decret-14436-suspension-sanctions-russie",
+      "date": "2026-10-16",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Trump suspend l'essentiel des sanctions et tarifs contre la Russie prévus par une loi signée un mois plus tôt",
+      "resume": "Le 16 octobre 2026, Donald Trump a signé le décret 14436, qui applique la loi Lindsey O. Graham de 2026 sur les sanctions contre la Russie et l'Iran. Le décret fixe des hausses de tarifs, puis les suspend, avec la plupart des sanctions énumérées dans la loi. Le président avait signé cette loi le 18 septembre. Selon Al Jazeera, des élus des deux partis et le président ukrainien ont critiqué la décision.",
+      "details": "Chronologie. Selon le texte du décret, Trump a signé la loi le 18 septembre 2026. Selon Al Jazeera, elle avait été adoptée au Sénat par 86 voix contre 11, et Trump a accepté le 9 octobre d'acheter du diesel russe pour faire baisser les prix du carburant. Le décret date du 16 octobre. Il a été déposé au Federal Register le 20 et publié le 21.\n\nCe que fixe le décret. Il prévoit un tarif supplémentaire de 500 % sur les produits russes. Il prévoit 100 % sur ceux des cinq plus grands importateurs de pétrole brut et de gaz russes qui en achètent sciemment à partir du 18 octobre 2026, et 100 % sur ceux des cinq pays qui facilitent le plus le contournement des sanctions pétrolières russes.\n\nCe qu'il suspend. L'article 4 lève tous les tarifs prévus aux articles 112 et 113 de la loi ou par le décret. Il lève aussi les sanctions et restrictions des articles 102(a), 102(d), 102(e), 103 à 111 et 117. La suspension dure jusqu'à ce que le président, ou le secrétaire d'État après consultation, juge qu'il faut agir autrement. Les sanctions prises par décrets antérieurs contre la Russie ne sont pas touchées.\n\nQui dit quoi. Trump affirme avoir certifié au Congrès que la suspension sert l'intérêt national et lui avoir remis un rapport explicatif. Selon Al Jazeera, le sénateur républicain Thom Tillis a jugé la décision plus qu'irresponsable et accusé le gouvernement de céder à Poutine. La sénatrice démocrate Elizabeth Warren a demandé à ses collègues de l'annuler. Volodymyr Zelensky a dit que des gains financiers pour Poutine encourageraient d'autres attaques.\n\nInconnus. Le rapport remis au Congrès n'a pas été lu. Le décret n'explique pas en quoi la suspension sert l'intérêt national. Aucune source lue n'établit un lien entre l'accord sur le diesel et la suspension, ni une intervention de Moscou. Fiabilité élevée : texte officiel et un média concordants. Suspicion 2 : décision inhabituelle, sans preuve d'ingérence.",
+      "tweet": "Trump suspend la plupart des sanctions d'une loi sur la Russie signée un mois plus tôt, une semaine après un accord sur le diesel russe.\n\nThéorie : La Maison-Blanche échange la pression sur Moscou contre du carburant.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington, Maison-Blanche",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Régime américain de sanctions contre la Russie",
+        "Pouvoir du Congrès en matière de sanctions"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le même décret fixe les tarifs et les suspend.",
+        "La suspension arrive 28 jours après la signature de la loi et n'a pas de date de fin.",
+        "Le décret invoque l'intérêt national sans donner de motif; l'explication se trouve dans un rapport que nous n'avons pas lu.",
+        "Selon Al Jazeera, un accord d'achat de diesel russe date du 9 octobre, une semaine plus tôt."
+      ],
+      "hypotheses": [
+        "Le président garde les sanctions en réserve pour négocier avec Moscou.",
+        "Il craint une hausse des prix du carburant ou un conflit commercial avec les acheteurs de pétrole russe.",
+        "Il conteste que le Congrès lui dicte sa politique étrangère, et use d'une dérogation prévue par la loi.",
+        "La Russie a obtenu la suspension par une pression ou un échange; aucune source lue ne le prouve."
+      ],
+      "dossier": null,
+      "tags": [
+        "sanctions",
+        "Russie",
+        "Iran",
+        "décret 14436",
+        "loi Graham",
+        "tarifs",
+        "Congrès"
+      ],
+      "sources": [
+        {
+          "titre": "DCPD-202600719 - Executive Order 14436-Implementing the Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+          "media": "GovInfo",
+          "url": "https://www.govinfo.gov/app/details/DCPD-202600719",
+          "date": "2026-10-16"
+        },
+        {
+          "titre": "Executive Order 14436 (texte intégral)",
+          "media": "GovInfo",
+          "url": "https://www.govinfo.gov/content/pkg/DCPD-202600719/html/DCPD-202600719.htm",
+          "date": "2026-10-16"
+        },
+        {
+          "titre": "Trump faces bipartisan backlash over Russia sanctions waiver",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/17/trump-faces-bipartisan-backlash-over-russia-sanctions-waiver",
+          "date": "2026-10-17"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.033Z",
+      "maj": "2026-12-03T19:01:57.033Z"
     },
     {
       "id": "2026-10-16-fr-big-partenariat-nickel-ue",
@@ -36774,6 +36924,794 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T21:38:50.827Z",
       "maj": "2026-12-03T18:56:21.399Z"
+    },
+    {
+      "id": "2026-11-20-us-chambre-modeles-ia-chinois-apl",
+      "date": "2026-11-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Un rapport de la Chambre relie l'armée chinoise à des modèles d'IA utilisés par des entreprises américaines",
+      "resume": "Le 20 novembre 2026, deux présidents de commission de la Chambre des représentants ont publié un rapport sur les modèles d'IA chinois utilisés par des entreprises américaines. Selon eux, du personnel lié à l'unité de cyberespionnage de l'armée chinoise s'est rendu plusieurs fois au siège de Zhipu, à Pékin, la dernière fois en août 2026. Ils disent aussi que l'armée chinoise intègre DeepSeek et Qwen, d'Alibaba, à des systèmes militaires.",
+      "details": "Chronologie : l'enquête a commencé en avril 2026 par des lettres à Anysphere (éditeur de Cursor) et à Airbnb. Une lettre à DoorDash a suivi en juillet. Le rapport est signé par John Moolenaar, de la commission sur la Chine, et Andrew Garbarino, de la commission de la Sécurité intérieure.\n\nCe que dit le rapport, selon le communiqué : le 1er bureau de la Force du cyberespace de l'armée chinoise serait en contact avec Zhipu. Un achat militaire de juillet 2026, pour un centre d'entraînement cyber, exigeait DeepSeek afin d'appuyer des « attaques intelligentes ». Un autre projet de 2026 demandait des modèles de DeepSeek, Alibaba, Moonshot et MiniMax sur un réseau coupé d'Internet. Des développeurs chinois auraient aussi copié les capacités de modèles américains au moyen de faux comptes et de réseaux relais.\n\nUsage aux États-Unis : selon The Record, Airbnb, DoorDash et Anysphere emploient ces modèles pour l'aide aux clients, le code et l'inventaire. Les trois n'ont pas répondu tout de suite au média. Le communiqué indique qu'Anysphere et Airbnb ont échangé avec les commissions.\n\nSuites : le rapport de 50 pages fait 12 recommandations. Il demande notamment d'exclure ces modèles des contrats fédéraux et des fonctions sensibles des infrastructures critiques. Ce sont des conclusions parlementaires. Aucune accusation n'est annoncée.\n\nInconnus : les pages lues ne donnent ni l'objet des visites chez Zhipu ni la réponse des entreprises chinoises. Elles ne signalent aucun vol de données par ces modèles chez les trois entreprises américaines. Le rapport intégral n'a pas été lu pour cette fiche.",
+      "tweet": "Deux élus américains disent que des cyberespions de l'armée chinoise ont visité Zhipu et que l'armée intègre DeepSeek.\n\nThéorie : Pékin vend son IA à bas prix pour rendre les entreprises américaines dépendantes et arme ses pirates avec.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Washington",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77.01,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine (Force du cyberespace de l'armée)"
+      ],
+      "cibles": [
+        "Entreprises américaines (Airbnb, DoorDash, Anysphere)",
+        "Développeurs américains d'IA"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Les commissions disent que du personnel lié à une unité de cyberespionnage s'est rendu plusieurs fois chez Zhipu, sans en donner la raison dans le communiqué.",
+        "Selon le rapport, les mêmes familles de modèles servent dans l'armée chinoise et dans de grandes entreprises américaines.",
+        "Le rapport juge cet usage répandu mais difficile à suivre."
+      ],
+      "hypotheses": [
+        "Les modèles chinois se répandent surtout parce qu'ils sont bon marché et efficaces.",
+        "Les visites chez Zhipu relèvent d'achats ou de démonstrations ordinaires.",
+        "L'armée chinoise utilise des modèles publics sans contrôler leurs éditeurs.",
+        "Le rapport, signé par deux élus républicains, sert aussi à défendre l'industrie américaine de l'IA."
+      ],
+      "dossier": null,
+      "tags": [
+        "IA",
+        "modèles ouverts",
+        "Zhipu",
+        "DeepSeek",
+        "armée chinoise",
+        "Congrès"
+      ],
+      "sources": [
+        {
+          "titre": "Joint Investigation Report: China is Trying to Get U.S. Companies Addicted to Chinese AI Models",
+          "media": "Commission spéciale de la Chambre sur le PCC",
+          "url": "http://chinaselectcommittee.house.gov/media/reports/joint-investigation-report-china-is-trying-to-get-us-companies-addicted-to-chinese-ai-models",
+          "date": "2026-11-20"
+        },
+        {
+          "titre": "US companies' use of Chinese open weight AI draws rebuke from House chairmen",
+          "media": "The Record",
+          "url": "https://therecord.media/chinese-open-weight-AI-use-by-US-companies-house-investigation",
+          "date": "2026-11-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.034Z",
+      "maj": "2026-12-03T19:01:57.034Z"
+    },
+    {
+      "id": "2026-11-21-serveurs-artex-organisations-canadiennes",
+      "date": "2026-11-21",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Centre pour la cybersécurité : des serveurs ARTEX ciblent des organisations canadiennes depuis des mois",
+      "resume": "Dans un bulletin dont la page porte la date du 21 novembre 2026, le Centre canadien pour la cybersécurité dit connaître des activités de cybermenace qui ciblent des organisations canadiennes à partir de serveurs exécutant ARTEX, un outil d'attaque assisté par IA. Ces activités durent depuis plusieurs mois et touchent plusieurs secteurs. Le Centre ne les attribue à aucun auteur précis et souligne qu'un ciblage ne prouve pas une compromission.",
+      "details": "Selon le Centre, parmi les infrastructures d'outils offensifs assistés par IA qu'il a identifiées dans le monde, environ 46 % étaient associées à ARTEX, 28 % à CyberStrikeAI et 14 % à PentAGI. Le développeur d'ARTEX en a restreint la diffusion le 8 octobre 2026; l'outil avait alors été copié plus de 12 000 fois.\n\nLe bulletin rappelle que, selon Microsoft, Storm-0940, un auteur de la République populaire de Chine, a utilisé ARTEX contre des centaines d'organisations. Il précise que d'autres activités liées à ARTEX restent non attribuées. Il juge que les auteurs chinois sont presque certainement la plus grande menace constante de cyberespionnage pour le Canada, tout en séparant ces activités de celles décrites dans le bulletin.\n\nLes humains choisissent encore les cibles et supervisent l'opération. Le Centre recommande notamment l'authentification multifacteur résistante à l'hameçonnage, l'application immédiate des correctifs et la conservation des journaux. Il dit aviser toute organisation canadienne dont il apprend qu'elle est ciblée.\n\nLe 30 novembre, selon l'AFP, Ottawa a annoncé une cyberattaque assistée par IA contre ses réseaux, sans identifier les auteurs; le portail des licences d'exportation militaire a été touché. Rien dans les sources lues n'établit que les serveurs ARTEX visant des organisations canadiennes y ont servi. Le nombre de cibles, leur identité et d'éventuelles compromissions restent inconnus. Aucune poursuite n'est mentionnée.",
+      "tweet": "Le Centre pour la cybersécurité : des serveurs ARTEX ciblent des organisations canadiennes depuis des mois, sans attribution.\n\nThéorie : auteur inconnu. Le Centre connaît les cibles et tait leur nombre.",
+      "veille": "canada",
+      "territoire": "cyber",
+      "lieu": "Canada (national)",
+      "province": null,
+      "pays": "Canada",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Organisations canadiennes de plusieurs secteurs",
+        "Systèmes connectés à Internet"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Le ciblage dure depuis plusieurs mois, mais ni le nombre ni l'identité des cibles ne sont publiés.",
+        "Le bulletin évoque Storm-0940 et la Chine dans la même section que le ciblage canadien, sans attribuer ce dernier.",
+        "Ottawa annonce une cyberattaque assistée par IA contre ses propres réseaux neuf jours après la date de la page."
+      ],
+      "hypotheses": [
+        "Balayage opportuniste par des criminels, l'outil ayant été copié plus de 12 000 fois.",
+        "Essais de sécurité ou recherches menés sans autorisation claire.",
+        "Reconnaissance par un acteur étatique, hypothèse que le Centre ne confirme pas."
+      ],
+      "dossier": "ia-offensive-2026",
+      "tags": [
+        "ARTEX",
+        "CyberStrikeAI",
+        "PentAGI",
+        "intelligence artificielle",
+        "Centre pour la cybersécurité"
+      ],
+      "sources": [
+        {
+          "titre": "Les auteurs de cybermenace recourent de plus en plus aux outils automatisés et assistés par l’IA pour perpétrer des cyberattaques",
+          "media": "Centre canadien pour la cybersécurité",
+          "url": "https://cyber.gc.ca/fr/nouvelles-evenements/auteurs-cybermenace-recourent-plus-plus-outils-automatises-assistes-lia-perpetrer-cyberattaques",
+          "date": "2026-11-21"
+        },
+        {
+          "titre": "Le gouvernement canadien ciblé par une cyberattaque menée avec l'aide de l'IA",
+          "media": "AFP (reprise DH)",
+          "url": "https://www.dhnet.be/dernieres-depeches/2026/12/01/le-gouvernement-canadien-cible-par-une-cyberattaque-menee-avec-laide-de-lia-TKHWJYKSTNEBHJQ6IMHU7MYKE4/",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.034Z",
+      "maj": "2026-12-03T19:01:57.034Z"
+    },
+    {
+      "id": "2026-11-23-canada-masar-badil-alias-samidoun",
+      "date": "2026-11-23",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ottawa inscrit Masar Badil sur la liste des entités terroristes comme autre nom de Samidoun",
+      "resume": "Le 23 novembre 2026, le gouvernement canadien a ajouté Masar Badil à sa liste des entités terroristes, comme autre nom de Samidoun, inscrit depuis octobre 2024. Selon Sécurité publique Canada, des éléments de preuve montrent que les deux groupes ne font qu'un. L'annonce est venue quelques jours avant une conférence de Masar Badil prévue à Toronto les 28 et 29 novembre, selon le média JNS.",
+      "details": "Ce que dit Ottawa : Masar Badil, aussi appelé Mouvement de la voie révolutionnaire alternative palestinienne, agirait comme une branche de Samidoun. Les deux auraient les mêmes dirigeants et des plateformes communes de collecte de fonds. Ils auraient organisé des événements ensemble depuis octobre 2024. Le ministère leur attribue des liens étroits avec le Front populaire de libération de la Palestine (FPLP), inscrit au Canada, aux États-Unis et dans l'Union européenne. Les États-Unis ont aussi désigné Masar Badil.\n\nEffets : les banques doivent geler les biens du groupe. Utiliser sciemment ces biens, ou en fournir au groupe, est un crime. La liste compte 89 entités.\n\nRéactions : l'ambassade d'Israël, B'nai Brith Canada et l'ONG NGO Monitor ont approuvé la décision, rapporte JNS. Le Centre consultatif des relations juives et israéliennes (CIJA) appelle Masar Badil une façade de groupes terroristes et de la République islamique d'Iran. Le communiqué fédéral ne mentionne pas l'Iran.\n\nSituation juridique : il s'agit d'une décision du gouvernement, et le communiqué n'annonce aucune accusation. JNS précise que l'association fédérale de Samidoun a été dissoute le 27 mars pour non-respect de ses obligations de déclaration.\n\nInconnus : les preuves ne sont pas publiées dans le communiqué. Les sources lues ne donnent ni la réponse de Masar Badil ni la suite donnée à la conférence.",
+      "tweet": "Ottawa inscrit Masar Badil comme autre nom de Samidoun, entité terroriste depuis 2024, avant sa conférence à Toronto.\n\nThéorie : Samidoun a continué sous un second nom, et Ottawa a mis deux ans à fermer cette porte.",
+      "veille": "canada",
+      "territoire": "interieur",
+      "lieu": "Ottawa",
+      "province": "ON",
+      "pays": "Canada",
+      "lat": 45.42,
+      "lon": -75.7,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Samidoun / Masar Badil",
+        "FPLP (liens allégués par Ottawa)"
+      ],
+      "cibles": [
+        "Sécurité publique au Canada",
+        "Lutte contre le financement du terrorisme"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Samidoun est inscrit depuis octobre 2024, mais son autre nom allégué ne l'est que deux ans plus tard.",
+        "L'annonce précède de cinq jours une conférence prévue à Toronto.",
+        "Le CIJA évoque l'Iran, alors que le communiqué fédéral n'en parle pas.",
+        "Selon JNS, l'association fédérale de Samidoun n'a été dissoute qu'en mars 2026, pour un motif administratif."
+      ],
+      "hypotheses": [
+        "Ottawa a simplement complété la liste après avoir réuni assez de preuves.",
+        "La conférence de Toronto et les demandes de groupes juifs ont accéléré la décision.",
+        "Les deux groupes coopèrent sans être une seule organisation, ce que la preuve publique ne permet pas de trancher."
+      ],
+      "dossier": null,
+      "tags": [
+        "Samidoun",
+        "Masar Badil",
+        "FPLP",
+        "liste des entités terroristes",
+        "Toronto"
+      ],
+      "sources": [
+        {
+          "titre": "Le gouvernement du Canada ajoute Samidoun alias Masar Badil à la liste des entités terroristes",
+          "media": "Sécurité publique Canada",
+          "url": "https://www.canada.ca/fr/securite-publique-canada/nouvelles/2026/11/le-gouvernement-du-canada-ajoute-samidoun-alias-masar-badil-a-la-liste-des-entites-terroristes.html",
+          "date": "2026-11-23"
+        },
+        {
+          "titre": "Canada adds Masar Badil as alias of listed terrorist group Samidoun",
+          "media": "JNS",
+          "url": "https://www.jns.org/news/world/canada-adds-masar-badil-as-alias-of-listed-terrorist-group-samidoun",
+          "date": "2026-11-23"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.034Z",
+      "maj": "2026-12-03T19:01:57.034Z"
+    },
+    {
+      "id": "2026-11-23-houston-propagande-etat-islamique-15-ans",
+      "date": "2026-11-23",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Houston : 15 ans de prison pour avoir caché son rôle dans la propagande de l'État islamique",
+      "resume": "Le 23 novembre 2026, le ministère de la Justice et le FBI ont annoncé qu'un homme de 30 ans, de Houston, a été condamné à 15 ans de prison, puis à une liberté surveillée à vie. Il avait plaidé coupable le 24 juillet d'avoir dissimulé un soutien matériel à une organisation terroriste étrangère et menti au FBI. Selon le ministère, il créait de la propagande pour le groupe État islamique.",
+      "details": "Chronologie. Selon l'agence JNS, l'homme, Anas Said, a été inculpé en octobre 2024; le juge David Hittner a prononcé la peine. Le plaidoyer date du 24 juillet.\n\nFaits admis. Selon le ministère, il a utilisé plusieurs comptes pour publier ou diffuser de la propagande du groupe, dont des pièces qu'il avait créées. Sur Telegram, d'autres partisans commentaient ses créations. Il a parlé d'envoyer une vidéo à l'institution Sarh al-Khilafah, qui a accepté de la publier. Il savait que ce média travaillait pour l'État islamique et en coordination avec lui. Il avait retiré son nom de la vidéo avant publication. Il a aussi menti au sujet d'une arme qu'il possédait et dont il avait parlé en ligne en 2023, et admis avoir dit espérer tuer des « infidèles » avec une arme.\n\nAutres éléments. À l'audience, le tribunal a entendu que certaines créations promettaient de nouvelles attaques. Selon JNS, un document de détention de novembre 2024 dit qu'il avait reconnu devant le FBI s'être renseigné sur des synagogues de Houston et sur le consulat d'Israël, et avoir envisagé de viser des militaires. La condamnation porte sur la dissimulation et le mensonge, pas sur un attentat.\n\nÉtat judiciaire : condamné et détenu. Les sources lues ne mentionnent pas d'appel. Inconnus : qui dirige Sarh al-Khilafah, où se trouvent ses responsables, quelle audience ont eue les vidéos. Fiabilité élevée : communiqué officiel recoupé par un média. Suspicion 4 : lien admis avec un média d'une organisation terroriste étrangère, sans indice d'État.",
+      "tweet": "Un homme de Houston reçoit 15 ans pour avoir caché son rôle dans la propagande de l'État islamique, selon la Justice américaine.\n\nThéorie : L'État islamique sous-traite sa propagande à des partisans isolés en Occident.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Houston (Texas)",
+      "province": "TX",
+      "pays": "États-Unis",
+      "lat": 29.76,
+      "lon": -95.37,
+      "categorie": "desinformation",
+      "acteurs": [
+        "État islamique",
+        "Sarh al-Khilafah"
+      ],
+      "cibles": [
+        "Public des réseaux sociaux",
+        "Synagogues de Houston et consulat d'Israël (renseignements pris, selon JNS)"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Un média lié au groupe a accepté de publier la vidéo d'un partisan installé au Texas : le contact était direct.",
+        "Selon JNS, il avait évoqué des cibles devant le FBI, mais la condamnation annoncée ne vise pas de projet d'attentat.",
+        "Il a retiré son nom de la vidéo avant sa publication."
+      ],
+      "hypotheses": [
+        "Un partisan isolé a proposé de lui-même ses vidéos, sans être recruté.",
+        "Le média recrute et encadre des créateurs en Occident.",
+        "Les cibles évoquées relevaient de propos sans préparation concrète, ce qui expliquerait les chefs retenus."
+      ],
+      "dossier": null,
+      "tags": [
+        "État islamique",
+        "propagande",
+        "Houston",
+        "Telegram",
+        "Sarh al-Khilafah",
+        "FBI"
+      ],
+      "sources": [
+        {
+          "titre": "ISIS Supporter Sentenced to 15 Years in Prison for Concealing His Role in Creating and Disseminating Terrorist Propaganda via Social Media",
+          "media": "FBI",
+          "url": "https://www.fbi.gov/news/press-releases/isis-supporter-sentenced-to-15-years-in-prison-for-concealing-his-role-in-creating-and-disseminating-terrorist-propaganda-via-social-media",
+          "date": "2026-11-23"
+        },
+        {
+          "titre": "Houston man raised in Lebanon gets 15 years for helping produce ISIS propaganda",
+          "media": "JNS",
+          "url": "https://www.jns.org/news/u-s-news/houston-man-raised-in-lebanon-gets-15-years-for-helping-produce-isis-propaganda",
+          "date": "2026-11-23"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.034Z",
+      "maj": "2026-12-03T19:01:57.034Z"
+    },
+    {
+      "id": "2026-11-23-jian-zhao-plaidoyer-coupable-chine",
+      "date": "2026-11-23",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Un sergent américain plaide coupable d'avoir comploté pour livrer des informations de défense à des acheteurs en Chine",
+      "resume": "Le 23 novembre 2026, le sergent Jian Zhao, en service actif à la base Lewis-McChord (État de Washington), a plaidé coupable à une accusation de complot, selon le ministère américain de la Justice. Le complot visait à recueillir et à transmettre des informations de défense nationale à des personnes liées à la Chine. La peine doit être prononcée le 1er mars 2027.",
+      "details": "Chronologie : selon le ministère, Zhao s'est engagé en 2017 et était sergent chargé de l'approvisionnement d'une batterie. Il avait une habilitation de sécurité. Le complot court d'environ novembre 2021 à mars 2025. Zhao est arrêté le 6 mars 2025 chez lui, à Lacey. Les agents y trouvent environ 30 000 $ en argent comptant, des appareils électroniques et plusieurs disques durs de l'armée.\n\nFaits décrits par le ministère : Zhao a fourni des extraits de manuels techniques du lance-roquettes HIMARS. Il a mis en vente des ordinateurs militaires et des disques durs du gouvernement. Il a photographié des documents sur les opérations, les réseaux de communication, les missiles et les exercices. Il a vendu du matériel qu'il disait sensible, secret ou très secret, contre des milliers de dollars. Stars and Stripes ajoute, selon le ministère, des informations sur la préparation américaine à un conflit avec la Chine.\n\nComplices : Ruoyu Duan, ancien soldat établi en Oregon, avait recruté Zhao et d'autres militaires, selon le ministère. Il a déjà plaidé coupable. Stars and Stripes situe ce plaidoyer en septembre et la peine au 10 décembre. Le journal indique que Duan a admis avoir mis en contact Zhao et un capitaine avec des acheteurs chinois. Selon lui, Zhao est le deuxième de trois coaccusés à plaider coupable; le troisième reste présumé innocent.\n\nÉtat judiciaire : Zhao risque au plus 10 ans de prison, une amende de 250 000 $ et trois ans de liberté surveillée. Il renonce à 17 500 $ de gains et aux quelque 30 000 $ saisis. Selon The Oregonian, cité par Stars and Stripes, le parquet demandera le bas de la fourchette des peines.\n\nInconnus : l'identité des acheteurs, le service chinois éventuel derrière eux et les dommages réels. Le FBI parle du « gouvernement chinois »; le reste du communiqué parle de personnes liées à la Chine.\n\nFiabilité élevée : plaidoyer officiel, recoupé. Suspicion 5 : aveu judiciaire d'un complot au profit d'acheteurs en Chine.",
+      "tweet": "Un sergent américain plaide coupable de complot pour livrer des données de défense à des acheteurs en Chine.\n\nThéorie : Pékin achète les secrets de l'armée américaine au rabais, et l'armée a mis plus de trois ans à l'arrêter.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Base Lewis-McChord (Washington); tribunal fédéral de Portland (Oregon)",
+      "province": "WA",
+      "pays": "États-Unis",
+      "lat": 47.11,
+      "lon": -122.55,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine"
+      ],
+      "cibles": [
+        "Armée de terre américaine",
+        "Système HIMARS"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le complot a duré plus de trois ans, alors que Zhao sortait du matériel et photographiait des documents à son poste.",
+        "Le FBI nomme le gouvernement chinois, mais le communiqué n'identifie ni acheteur ni service.",
+        "Les montants diffèrent : 15 000 $ de paiements selon Stars and Stripes, 17 500 $ confisqués comme produit de l'infraction."
+      ],
+      "hypotheses": [
+        "Achat de secrets militaires par le renseignement chinois au moyen d'intermédiaires.",
+        "Courtiers privés en Chine qui revendent ensuite les documents.",
+        "Combine motivée par l'argent, dans laquelle les vendeurs ont gonflé la valeur de documents peu sensibles."
+      ],
+      "dossier": null,
+      "tags": [
+        "Chine",
+        "armée américaine",
+        "HIMARS",
+        "menace interne",
+        "Lewis-McChord"
+      ],
+      "sources": [
+        {
+          "titre": "Active-Duty U.S. Army Sergeant Pleads Guilty in Conspiracy to Gather and Transfer National Defense Information",
+          "media": "Ministère de la Justice des États-Unis",
+          "url": "https://www.justice.gov/opa/pr/active-duty-us-army-sergeant-pleads-guilty-conspiracy-gather-and-transfer-national-defense",
+          "date": "2026-11-24"
+        },
+        {
+          "titre": "Army sergeant pleads guilty to conspiring to sell U.S. military secrets to China",
+          "media": "Stars and Stripes",
+          "url": "https://www.stripes.com/branches/army/2026-11-24/army-sergeant-guilty-secrets-china-23563043.html",
+          "date": "2026-11-24"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.032Z",
+      "maj": "2026-12-03T19:01:57.032Z"
+    },
+    {
+      "id": "2026-11-24-suvorov-plaide-coupable-composants-russie",
+      "date": "2026-11-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Un Russe extradé de Suède plaide coupable d'avoir fourni à la Russie des composants américains via Hong Kong",
+      "resume": "Le 24 novembre 2026, Alexander Suvorov, 52 ans, ressortissant russe qui vivait en Suède, a plaidé coupable aux États-Unis de complot en vue de violer la loi sur le contrôle des exportations (ECRA). Selon le ministère de la Justice, il a admis avoir dirigé, de mars 2022 à avril 2023 environ, un réseau qui exportait illégalement vers la Russie des composants électroniques américains. Le prononcé de la peine est prévu le 29 mars 2027.",
+      "details": "Chronologie. Selon FingerLakes1, qui cite le ministère de la Justice, Suvorov a été extradé de Suède vers Albany, dans l'État de New York, le 15 octobre 2026. Une plainte pénale retenait trois chefs de complot : blanchiment international, contrebande à l'exportation et violation de l'ECRA. Le 24 novembre, il a plaidé coupable du complot lié à l'ECRA.\n\nFaits admis. Selon le ministère, le réseau cherchait à obtenir par fraude des composants à double usage, civil et militaire, auprès d'entreprises américaines. Suvorov tenait surtout des sociétés écrans à Hong Kong, dont GS Group Limited. Elles commandaient les pièces, cachaient les clients russes, puis réexpédiaient les pièces en Russie. Suvorov et ses sociétés ont envoyé plusieurs virements, pour plus de 70 000 $ au total, aux entreprises américaines. Certains composants peuvent servir à des communications militaires, à des radars et à des systèmes de localisation de précision.\n\nÉtat judiciaire. Plaidoyer de culpabilité sur un chef; la peine maximale est de 20 ans de prison, 1 million de dollars d'amende et trois ans de liberté surveillée. Un juge fixera la peine. Le FBI et le département du Commerce enquêtent. Le communiqué ne dit pas ce que deviennent les deux autres chefs.\n\nInconnus. Les clients russes, les autres membres du réseau et les entreprises américaines ne sont pas nommés dans les sources lues. Le communiqué n'attribue pas le réseau à un service de l'État russe. Fiabilité élevée : communiqué officiel sur un plaidoyer, extradition recoupée. Suspicion 5 : réseau clandestin reconnu par un plaidoyer de culpabilité; le rôle de l'État russe n'est pas établi.",
+      "tweet": "Un Russe extradé de Suède admet avoir dirigé un réseau qui livrait des composants américains à la Russie, via Hong Kong, selon la Justice américaine.\n\nThéorie : L'industrie militaire russe se fournit chez l'ennemi.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Albany (district nord de New York); sociétés écrans à Hong Kong",
+      "province": "NY",
+      "pays": "États-Unis",
+      "lat": 42.65,
+      "lon": -73.75,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Réseau d'approvisionnement au profit de clients en Russie",
+        "GS Group Limited (Hong Kong)"
+      ],
+      "cibles": [
+        "Entreprises américaines d'électronique",
+        "Contrôle américain des exportations"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "La plainte retenait trois chefs; le plaidoyer annoncé n'en vise qu'un, et le sort des deux autres n'est pas précisé.",
+        "Le plaidoyer arrive moins de six semaines après l'extradition.",
+        "Les clients russes ne sont pas nommés, alors que certains composants ont un usage militaire.",
+        "Les virements cités, un peu plus de 70 000 $, sont modestes pour un réseau actif environ un an."
+      ],
+      "hypotheses": [
+        "Le réseau servait l'industrie militaire russe, sous la direction de l'État ou non.",
+        "C'était une affaire commerciale privée, attirée par les marges créées par les sanctions.",
+        "Une partie des composants était destinée à des clients civils.",
+        "Le plaidoyer rapide s'explique par une entente courante avec le parquet."
+      ],
+      "dossier": null,
+      "tags": [
+        "Russie",
+        "ECRA",
+        "double usage",
+        "Hong Kong",
+        "Suède",
+        "extradition",
+        "contournement de sanctions"
+      ],
+      "sources": [
+        {
+          "titre": "Russian National Pleads Guilty to Evading Economic Sanctions on Russia",
+          "media": "Ministère de la Justice des États-Unis",
+          "url": "https://www.justice.gov/opa/pr/russian-national-pleads-guilty-evading-economic-sanctions-russia",
+          "date": "2026-11-24"
+        },
+        {
+          "titre": "Russian national extradited to Albany in sanctions evasion case",
+          "media": "FingerLakes1",
+          "url": "https://www.fingerlakes1.com/2026/10/18/russian-national-extradited-to-albany-in-sanctions-evasion-case/",
+          "date": "2026-10-18"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.033Z",
+      "maj": "2026-12-03T19:01:57.033Z"
+    },
+    {
+      "id": "2026-11-24-us-huawei-coupable-secrets-iran",
+      "date": "2026-11-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Huawei reconnu coupable à New York de complot pour vol de secrets, fraude et violation des sanctions sur l'Iran",
+      "resume": "Le 24 novembre 2026, un jury fédéral de Brooklyn a déclaré Huawei et trois filiales coupables de fraude bancaire, de violation des sanctions visant l'Iran, de complot pour vol de secrets commerciaux et de complot de blanchiment, selon le ministère américain de la Justice. Huawei a été condamné sur 10 des 12 chefs, mais acquitté de complot de racket et de complot d'entrave à la justice, rapporte l'Associated Press. L'entreprise fera appel. La peine sera fixée le 14 septembre 2027.",
+      "details": "Chronologie : les accusations ont été annoncées au début de 2019, puis élargies. Le procès s'est ouvert en septembre 2026, selon l'Associated Press (AP). Le ministère parle d'un procès de trois mois.\n\nIran : selon le ministère, Huawei y travaillait sous le nom de Skycom, une filiale qu'il présentait comme un simple partenaire. Il a fourni des services pour le réseau Internet et les réseaux mobiles. Il a aussi aidé le régime et Zaeim, décrit comme une composante du renseignement iranien, à surveiller et à censurer les internautes. Des témoins ont parlé de caméras ayant servi à surveiller des manifestations. Huawei aurait menti aux banques sur ces activités pour accéder à des milliards de dollars.\n\nSecrets commerciaux : le ministère cite le robot de test « Tappy » de T-Mobile, dont un employé de Huawei a sorti une pièce dans son sac à dos, le code des routeurs de Cisco et des informations de Quintel et de CNEX. Chez CNEX, un chercheur universitaire engagé par Huawei n'aurait pas dit pour qui il travaillait.\n\nDéfense : Brian Heberlig, avocat de Huawei, voit dans les deux acquittements un « rejet profond » du récit du gouvernement. Selon la défense, les enquêteurs ont tiré un faux complot de fautes isolées de quelques employés. Huawei dit qu'aucun tribunal ne l'avait jugé responsable d'un vol délibéré de propriété intellectuelle. Des responsables chinois ont parlé d'« intimidation économique », rapporte l'AP.\n\nÉtat judiciaire : aucune personne n'était jugée. Un juge fixera la peine, qui peut comprendre des amendes, des confiscations et des remboursements. Le montant et l'issue de l'appel sont inconnus.",
+      "tweet": "Huawei est coupable de 10 chefs sur 12 à Brooklyn : complot pour voler des secrets, fraude, sanctions sur l'Iran. Il fera appel.\n\nThéorie : Huawei a vendu à Téhéran des outils de surveillance et menti aux banques pour payer sa croissance.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Tribunal fédéral de Brooklyn, New York",
+      "province": "NY",
+      "pays": "États-Unis",
+      "lat": 40.696,
+      "lon": -73.99,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine (Huawei)",
+        "Iran (bénéficiaire, selon la justice américaine)"
+      ],
+      "cibles": [
+        "Entreprises technologiques américaines (T-Mobile, Cisco, Quintel, CNEX)",
+        "Banques américaines",
+        "Régime de sanctions américain"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le communiqué du ministère ne mentionne pas les deux acquittements, dont celui du chef le plus grave selon l'AP.",
+        "Le FBI relie l'affaire à la menace du gouvernement chinois, mais le communiqué ne dit pas que Pékin a ordonné les vols.",
+        "Selon le ministère, un chercheur universitaire a servi d'intermédiaire caché auprès de CNEX.",
+        "Aucune personne n'était jugée, alors que les procureurs ont attribué une part des faits à des dirigeants."
+      ],
+      "hypotheses": [
+        "Des employés ont agi pour l'avantage commercial de Huawei, sans ordre de l'État chinois.",
+        "Des fautes isolées ont été réunies en un grand complot, comme le soutient la défense.",
+        "L'appel annule une partie des condamnations."
+      ],
+      "dossier": null,
+      "tags": [
+        "Huawei",
+        "secrets commerciaux",
+        "sanctions",
+        "Iran",
+        "Skycom",
+        "procès"
+      ],
+      "sources": [
+        {
+          "titre": "Chinese Tech Giant Huawei and Subsidiaries Convicted of Sanctions Violations, Fraud, Conspiracy to Steal Trade Secrets, and Money Laundering",
+          "media": "Ministère américain de la Justice",
+          "url": "https://www.justice.gov/opa/pr/chinese-tech-giant-huawei-and-subsidiaries-convicted-sanctions-violations-fraud-conspiracy",
+          "date": "2026-11-24"
+        },
+        {
+          "titre": "Chinese tech giant Huawei is guilty of conspiracy to steal trade secrets, U.S. jury finds",
+          "media": "Associated Press (reprise CP24)",
+          "url": "https://www.cp24.com/news/money/2026/11/24/chinese-tech-giant-huawei-is-guilty-of-conspiracy-to-steal-trade-secrets-us-jury-finds/",
+          "date": "2026-11-24"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.034Z",
+      "maj": "2026-12-03T19:01:57.034Z"
+    },
+    {
+      "id": "2026-11-25-nebraska-poursuite-tcl-televiseurs",
+      "date": "2026-11-25",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le Nebraska poursuit TCL, accusée d'espionner les foyers par ses téléviseurs et d'être contrôlée par Pékin",
+      "resume": "Le 25 novembre 2026, le procureur général du Nebraska, Mike Hilgers, a poursuivi TTE Technology Inc. (TCL North America). Selon lui, les téléviseurs TCL enregistrent ce que regardent les clients sans consentement réel, et l'entreprise revend ces données. Il affirme aussi que TCL est une entreprise d'État chinoise, soumise au Parti communiste. Aucun transfert de ces données à Pékin n'est rapporté.",
+      "details": "Ce que dit le procureur : les téléviseurs utilisent la reconnaissance automatique de contenu (ACR), qui capterait des données audio et visuelles toutes les 500 millisecondes. L'ACR viserait tout ce qui s'affiche : câble, consoles, lecteurs, ordinateurs branchés. Hors connexion, l'appareil garderait les données et les enverrait au retour d'Internet. Elles seraient vendues à des courtiers et à des annonceurs, et pourraient servir à déduire la religion, les opinions politiques ou la santé. Des dizaines de milliers de résidents seraient touchés; KOLN écrit « des milliers ».\n\nLien avec la Chine : selon le procureur, la loi chinoise oblige TCL à remettre ses données au Parti communiste si celui-ci les demande pour le renseignement ou la sécurité nationale. Le communiqué n'affirme pas qu'une telle demande a eu lieu.\n\nÉtat judiciaire : poursuite civile, fondée sur la loi de protection des consommateurs et la loi sur les pratiques commerciales trompeuses. L'État demande des pénalités civiles et l'arrêt des pratiques. Aucun jugement n'est rapporté. Le communiqué rappelle une action semblable contre TP-Link et d'autres contre des fabricants et distributeurs d'équipement de surveillance.\n\nInconnus : la réponse de TCL, absente des deux textes lus, le lieu de stockage des données et le contrôle réel de l'État chinois sur la filiale américaine. La plainte elle-même n'a pas été lue.\n\nFiabilité moyenne : l'article de KOLN reprend l'annonce du procureur sans preuve indépendante. Suspicion 3 : le lien de contrôle est allégué, sans opération de renseignement décrite.",
+      "tweet": "Le Nebraska poursuit TCL, accusée d'enregistrer sans consentement réel ce que regardent ses clients.\n\nThéorie : TCL vend des télés bon marché pour récolter des données que Pékin peut réclamer.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Nebraska",
+      "province": "NE",
+      "pays": "États-Unis",
+      "lat": 40.81,
+      "lon": -96.7,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "TCL",
+        "Chine"
+      ],
+      "cibles": [
+        "Consommateurs du Nebraska",
+        "Données personnelles"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le communiqué met en avant le risque chinois, mais la poursuite repose sur la protection des consommateurs.",
+        "Les données iraient à des courtiers et à des annonceurs; aucun envoi à l'État chinois n'est décrit.",
+        "Selon le communiqué, couper Internet ne protège pas, car les données seraient envoyées plus tard."
+      ],
+      "hypotheses": [
+        "Collecte commerciale ordinaire, pour la publicité ciblée.",
+        "Collecte commerciale que l'État chinois pourrait exploiter par la loi.",
+        "Accent politique mis sur la Chine pour renforcer un dossier de consommation."
+      ],
+      "dossier": null,
+      "tags": [
+        "TCL",
+        "téléviseurs",
+        "ACR",
+        "données personnelles",
+        "Chine"
+      ],
+      "sources": [
+        {
+          "titre": "Attorney General Hilgers Files Suit Against TCL For Illegally Spying on Nebraskans",
+          "media": "Procureur général du Nebraska",
+          "url": "https://ago.nebraska.gov/news/attorney-general-hilgers-files-suit-against-tcl-illegally-spying-nebraskans",
+          "date": "2026-11-25"
+        },
+        {
+          "titre": "Nebraska attorney general sues company behind TCL over smart TV data collection",
+          "media": "KOLN / WOWT",
+          "url": "https://www.wowt.com/2026/11/25/nebraska-attorney-general-sues-company-behind-tcl-over-smart-tv-data-collection/",
+          "date": "2026-11-25"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.033Z",
+      "maj": "2026-12-03T19:01:57.033Z"
+    },
+    {
+      "id": "2026-11-29-drone-naval-cgri-mines-ormuz",
+      "date": "2026-11-29",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ormuz : l'armée américaine dit avoir détruit un drone naval iranien qui tentait de poser des mines",
+      "resume": "Le 29 novembre 2026, le commandement central américain (CENTCOM) a annoncé avoir frappé un drone naval iranien qui tentait de poser des mines dans le détroit d'Ormuz. Selon lui, les Gardiens de la révolution l'ont lancé, et un avion américain l'a détruit avant toute pose de mine. L'Iran affirme de son côté, selon Stars and Stripes, qu'un pétrolier a heurté une mine ce dimanche-là et a explosé.",
+      "details": "Version américaine. Selon le CENTCOM, les forces américaines ont vu les Gardiens de la révolution lancer le drone. Un appareil militaire a tiré une munition de précision, qui l'a détruit avant qu'une mine soit posée. Le CENTCOM rappelle qu'en août il avait frappé, sur l'île de Larak, deux lanceurs chargés de roquettes porteuses de mines, une semaine après avoir fini de déminer les routes maritimes internationales du détroit. Il dit que plus de 4 000 navires commerciaux ont franchi le détroit sous protection américaine ces derniers mois et que les principales routes restent sans mines.\n\nVersion iranienne. Selon Stars and Stripes, l'Iran dit que des pétroliers qui violent ses restrictions heurtent des mines. Il affirme qu'un pétrolier a explosé après en avoir heurté une le dimanche. Le site des Gardiens de la révolution dit que deux autres en avaient heurté la semaine précédente. L'article ne signale pas de confirmation indépendante de ces explosions.\n\nContexte. Toujours selon Stars and Stripes, l'organisme britannique UKMTO a recensé au moins 28 attaques contre des navires dans le détroit ou à proximité en novembre, après 30 en octobre. Les États-Unis maintiennent un blocus maritime de l'Iran. Le président Massoud Pezeshkian dit vouloir négocier sans céder à l'agression.\n\nÉtat judiciaire : sans objet. Inconnus : le lieu exact de la frappe, le type de drone et le nombre de mines à bord; l'état des pétroliers cités par l'Iran. Le communiqué lu ne montre aucune preuve de la présence de mines. Fiabilité moyenne : une source officielle, partie au conflit, reprise par un journal. Suspicion 4 : action d'un État alléguée par une autorité.",
+      "tweet": "Le CENTCOM dit avoir détruit un drone iranien qui allait miner Ormuz. L'Iran affirme qu'un pétrolier y a sauté sur une mine le même dimanche.\n\nThéorie : Les Gardiens de la révolution minent le détroit pour imposer leurs règles aux navires.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Détroit d'Ormuz",
+      "province": null,
+      "pays": "Iran (détroit d'Ormuz)",
+      "lat": 26.57,
+      "lon": 56.25,
+      "categorie": "militaire-arctique",
+      "acteurs": [
+        "Iran",
+        "Gardiens de la révolution islamique (CGRI)"
+      ],
+      "cibles": [
+        "Navigation commerciale dans le détroit d'Ormuz",
+        "Forces américaines chargées de protéger la navigation"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le CENTCOM dit les routes principales sans mines, alors que l'Iran affirme que trois pétroliers en ont heurté une en une semaine environ.",
+        "Le communiqué n'indique ni le lieu exact, ni le modèle du drone, ni le nombre de mines.",
+        "Aucune mine n'a été posée, selon le CENTCOM : l'intention du drone repose donc sur son affirmation."
+      ],
+      "hypotheses": [
+        "L'Iran tentait de miner de nouveau le détroit, comme le dit le CENTCOM.",
+        "Le drone avait une autre mission, comme la surveillance ou une attaque directe.",
+        "Les pétroliers cités par l'Iran ont heurté des mines anciennes, ou hors des routes principales.",
+        "Chaque camp présente les faits à son avantage pendant un conflit; l'Iran peut exagérer pour dissuader les navires."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "CGRI",
+        "Ormuz",
+        "mines navales",
+        "drone naval",
+        "CENTCOM",
+        "pétroliers"
+      ],
+      "sources": [
+        {
+          "titre": "U.S. Forces Destroy IRGC Sea Drone to Disrupt Mine-Laying Attempt in Strait of Hormuz",
+          "media": "CENTCOM (via DVIDS)",
+          "url": "https://www.dvidshub.net/news/580363/us-forces-destroy-irgc-sea-drone-disrupt-mine-laying-attempt-strait-hormuz",
+          "date": "2026-11-29"
+        },
+        {
+          "titre": "US destroys Iranian drone laying mines in Hormuz",
+          "media": "Stars and Stripes",
+          "url": "https://www.stripes.com/theaters/middle_east/2026-11-29/us-destroys-iranian-drone-laying-mines-hormuz-23617665.html",
+          "date": "2026-11-29"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.033Z",
+      "maj": "2026-12-03T19:01:57.033Z"
+    },
+    {
+      "id": "2026-11-30-ohio-state-liens-chine-subventions-nasa",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Liens chinois non déclarés : l'inspecteur de la NASA met en avant l'accord de 2,1 M$ avec l'Université d'État de l'Ohio",
+      "resume": "Le 30 novembre 2026, l'inspecteur général de la NASA a cité dans son bilan semestriel un accord de 2,1 millions de dollars avec une université de l'Ohio, au titre de la lutte contre l'influence étrangère. Le ministère de la Justice l'identifie : l'Université d'État de l'Ohio (OSU), visée par des allégations civiles de liens chinois non déclarés. L'accord ne vaut pas reconnaissance de responsabilité.",
+      "details": "Chronologie : selon le ministère, l'accord porte sur des subventions de la NASA et de la National Science Foundation (NSF) reçues de novembre 2012 à août 2023. Depuis 2011, la loi interdit d'utiliser les subventions en cause pour collaborer avec la Chine, ses universités ou ses entreprises. Depuis 2014, des rapports annuels remis à OSU mentionnaient des liens avec des universités chinoises et des organismes d'État. En 2019, OSU apprend qu'un chercheur principal participe à un programme « Mille talents ». Selon le ministère, elle ne prévient pas la NASA ou la NSF avant 2023. L'accord tombe dans la période du bilan, du 1er avril au 30 septembre 2026. Le bilan est publié le 30 novembre.\n\nQui dit quoi : le ministère affirme que d'autres employés travaillant sur ces subventions avaient des liens avec la Chine ou en recevaient des fonds. L'inspecteur général de la NASA parle d'un employé qui n'a pas déclaré ses liens; le ministère reproche plutôt à OSU de ne pas les avoir signalés.\n\nÉtat judiciaire : allégations civiles réglées. Le ministère précise qu'aucune responsabilité n'a été établie.\n\nInconnus : la recherche concernée, un éventuel transfert de technologie et la position d'OSU, absente des deux textes. Le bilan complet et l'accord n'ont pas été lus.\n\nFiabilité élevée : deux sources officielles. Suspicion 3 : liens étrangers allégués par les autorités et programme de recrutement d'État, sans espionnage allégué.",
+      "tweet": "Ohio State paie 2,1 M$, accusée d'avoir tu des liens chinois dans des demandes de fonds, dit la Justice américaine. Aucune faute établie.\n\nThéorie : Pékin recrute dans les labos américains pour prendre leur savoir.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Columbus (Ohio)",
+      "province": "OH",
+      "pays": "États-Unis",
+      "lat": 40,
+      "lon": -83.02,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine"
+      ],
+      "cibles": [
+        "NASA",
+        "National Science Foundation",
+        "Recherche universitaire américaine"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Selon le ministère, OSU recevait depuis 2014 des rapports mentionnant ces liens, sans les transmettre.",
+        "Quatre ans séparent la découverte de 2019 et le signalement de 2023.",
+        "L'inspecteur vise l'omission d'un employé; le ministère vise celle de l'université et plusieurs employés."
+      ],
+      "hypotheses": [
+        "Recrutement de chercheurs par un programme d'État chinois pour accéder à des technologies.",
+        "Négligence administrative dans la déclaration des liens étrangers.",
+        "Collaboration scientifique ouverte, sans transfert sensible, mais contraire aux règles de financement."
+      ],
+      "dossier": null,
+      "tags": [
+        "NASA",
+        "NSF",
+        "Ohio State",
+        "Mille talents",
+        "Chine",
+        "recherche"
+      ],
+      "sources": [
+        {
+          "titre": "NASA Inspector General’s Semiannual Report Details Mission Oversight and Millions in Monetary Impact",
+          "media": "Inspecteur général de la NASA",
+          "url": "https://oig.nasa.gov/news/nasa-inspector-generals-semiannual-report-details-mission-oversight-and-millions-in-monetary-impact/",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "Ohio State University Agrees to $2.1M Settlement to Resolve Allegations that it Failed to Disclose Employees' Ties to the People's Republic of China",
+          "media": "Ministère de la Justice des États-Unis",
+          "url": "https://www.justice.gov/opa/pr/ohio-state-university-agrees-21m-settlement-resolve-allegations-it-failed-disclose-employees",
+          "date": null
+        }
+      ],
+      "suivi": "clos",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.033Z",
+      "maj": "2026-12-03T19:01:57.033Z"
+    },
+    {
+      "id": "2026-12-01-di-jin-inculpation-agent-chine",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Une femme d'affaires chinoise inculpée à Detroit, accusée d'avoir agi comme agente de Pékin sans se déclarer",
+      "resume": "Le 1er décembre 2026, un grand jury fédéral a inculpé Di Jin, citoyenne chinoise, selon le ministère américain de la Justice. Elle est accusée d'avoir agi comme agente étrangère non déclarée et d'avoir fait de fausses déclarations à des agents fédéraux. Selon l'accusation, elle a rencontré des fonctionnaires américains, en poste ou anciens, pour recueillir des informations à la demande du renseignement chinois. Elle est présumée innocente.",
+      "details": "Chronologie : selon WDIV, qui cite la plainte du FBI, Di Jin a reçu un visa étudiant en 2012. Elle serait ensuite entrée aux États-Unis au moins sept fois entre 2013 et 2026. Le 8 septembre 2026, elle arrive à l'aéroport de Detroit depuis Shanghai et dit vouloir rendre visite à un ami de 81 ans à Washington. Les douaniers trouvent la carte professionnelle de cet ami, un fonctionnaire américain peut-être retraité. La plainte est déposée le 11 septembre. Le 15 septembre, la justice ordonne sa détention jusqu'au procès. L'inculpation suit le 1er décembre.\n\nQui dit quoi : le ministère affirme qu'elle a agi pour le gouvernement chinois d'environ 2022 à septembre 2026, sous la couverture d'un centre de réflexion de Pékin. Selon le FBI, cité par WDIV, elle a fini par admettre un travail de renseignement pour des responsables chinois. Elle aurait dit que des officiers du bureau de Tianjin du ministère de la Sécurité d'État l'avaient approchée dès 2012, et que des officiers de Shanghai lui avaient été présentés en février 2024. Elle aurait rapporté à ces derniers ses échanges de 2024 et de juin 2025 avec des contacts gouvernementaux. Elle nie que le voyage de septembre 2026 ait été demandé par eux; le FBI juge ce démenti incompatible avec ses propos antérieurs. Le fonctionnaire de 81 ans aurait dit aux agents qu'il la croyait peut-être « informatrice » de Pékin.\n\nÉtat judiciaire : inculpation, sans verdict. Le communiqué rappelle la présomption d'innocence et ne mentionne aucun plaidoyer.\n\nInconnus : le nom des fonctionnaires rencontrés, la nature exacte des informations transmises, la réponse de la défense et celle de Pékin. L'acte d'accusation n'a pas été lu.\n\nFiabilité élevée pour l'existence des accusations. Suspicion 4 : accusations criminelles et implication chinoise alléguée par les autorités.",
+      "tweet": "Washington inculpe une femme d'affaires chinoise, présumée innocente, accusée d'avoir agi pour Pékin.\n\nThéorie : Le renseignement chinois cultive d'anciens responsables américains derrière un faux centre de réflexion.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Detroit (Michigan)",
+      "province": "MI",
+      "pays": "États-Unis",
+      "lat": 42.21,
+      "lon": -83.35,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine"
+      ],
+      "cibles": [
+        "Fonctionnaires américains, en poste ou anciens",
+        "Politique américaine envers la Chine"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "La période varie : d'environ 2022 à septembre 2026 dans le communiqué, de juillet 2024 au 8 septembre 2026 au moins dans la plainte citée par WDIV.",
+        "Le premier contact allégué avec le renseignement chinois remonte à 2012, dix ans avant la période visée par l'inculpation.",
+        "Selon la plainte, un contact lui a écrit en juillet 2024 qu'elle était suivie et rendait compte au renseignement chinois; elle est pourtant revenue en 2025 et en 2026."
+      ],
+      "hypotheses": [
+        "Collecte d'informations dirigée par le renseignement chinois, comme l'allègue l'accusation.",
+        "Intermédiaire d'affaires qui exagère ses relations et transmet surtout des informations ouvertes.",
+        "Aveux mal compris ou peu fiables : le FBI décrit des réponses désordonnées."
+      ],
+      "dossier": null,
+      "tags": [
+        "Chine",
+        "agent étranger",
+        "MSS",
+        "Detroit",
+        "contre-espionnage"
+      ],
+      "sources": [
+        {
+          "titre": "Chinese ‘Businesswoman’ Indicted on Charges of Acting as a Foreign Agent and Making False Statements to Federal Agencies",
+          "media": "Ministère de la Justice des États-Unis",
+          "url": "https://www.justice.gov/opa/pr/chinese-businesswoman-indicted-charges-acting-foreign-agent-and-making-false-statements",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "She came to Michigan to gather intelligence for China, feds say; now businesswoman is in custody",
+          "media": "WDIV ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/news/local/2026/09/17/she-came-to-michigan-to-gather-intelligence-for-china-feds-say-now-businesswoman-is-in-custody/",
+          "date": "2026-09-17"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.031Z",
+      "maj": "2026-12-03T19:01:57.031Z"
+    },
+    {
+      "id": "2026-12-01-sanctions-programme-missiles-russe",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le Canada sanctionne 41 entités et une personne liées au programme de missiles russe",
+      "resume": "Le 1er décembre 2026 à Bruxelles, en marge de la réunion des ministres des Affaires étrangères de l'OTAN, Anita Anand a annoncé des sanctions contre 41 entités et une personne. Selon Affaires mondiales Canada, elles participent au développement et à la production de missiles pour la Russie. Le communiqué ne nomme pas ces cibles dans son texte.",
+      "details": "Les sanctions sont prises en vertu du Règlement sur les mesures économiques spéciales visant la Russie. Elles touchent notamment des organisations qui fournissent des travaux de recherche, des matériaux et des composants techniques.\n\nAffaires mondiales dit avoir sanctionné 104 personnes et entités au cours du dernier mois, dans la défense, les chaînes d'approvisionnement en missiles balistiques, les activités cybernétiques, le transport maritime illicite et la finance. Ce total correspond aux 62 cibles annoncées le 9 novembre et aux 42 du 1er décembre. Depuis 2014, le Canada compte plus de 3 600 personnes et entités sanctionnées, et plus de 700 navires.\n\nLe communiqué rappelle aussi les 40 millions de dollars annoncés le 9 novembre pour réparer l'enceinte de confinement de Tchernobyl, endommagée selon Ottawa par une frappe de drone russe le 14 février 2025. Kyiv Independent reprend les chiffres sans nommer de cible. La liste réglementaire n'a pas été consultée; l'identité et le pays des cibles restent donc inconnus ici. Il s'agit de mesures administratives, pas de poursuites pénales.",
+      "tweet": "Le Canada sanctionne 41 entités et une personne liées aux missiles russes, selon Affaires mondiales.\n\nThéorie : Moscou reconstitue ses filières de missiles plus vite qu'Ottawa ne les bloque.",
+      "veille": "canada",
+      "territoire": "etranger",
+      "lieu": "Bruxelles (réunion des ministres de l'OTAN)",
+      "province": null,
+      "pays": "Canada",
+      "lat": 50.85,
+      "lon": 4.35,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Industrie russe des missiles",
+        "Fournisseurs de recherche, de matériaux et de composants"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le texte du communiqué ne nomme aucune des 42 cibles.",
+        "Deux séries de sanctions visent la filière des missiles russe en moins d'un mois."
+      ],
+      "hypotheses": [
+        "Mesure coordonnée avec la réunion de l'OTAN.",
+        "Suite prévue des inscriptions de novembre, à mesure que de nouveaux fournisseurs sont identifiés.",
+        "Effet surtout symbolique si les cibles n'ont aucun actif au Canada."
+      ],
+      "dossier": "sanctions-russie-2026",
+      "tags": [
+        "sanctions",
+        "missiles",
+        "Russie",
+        "OTAN"
+      ],
+      "sources": [
+        {
+          "titre": "La ministre Anand annonce de nouvelles sanctions visant le programme de missiles russe",
+          "media": "Affaires mondiales Canada",
+          "url": "https://www.canada.ca/fr/affaires-mondiales/nouvelles/2026/11/la-ministre-anand-annonce-de-nouvelles-sanctions-visant-le-programme-de-missiles-russe.html",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Canada unveils new sanctions targeting Russia's missile program",
+          "media": "Kyiv Independent",
+          "url": "https://kyivindependent.com/canada-unveils-new-sanctions-targeting-russias-missile-program/",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "rapports",
+      "cree": "2026-12-03T19:01:57.034Z",
+      "maj": "2026-12-03T19:01:57.034Z"
     }
   ]
 }

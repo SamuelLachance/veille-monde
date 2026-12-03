@@ -479,7 +479,7 @@
         'span',
         null,
         h('strong', null, V.nombre(liste.length)),
-        (etat.vue === 'direct' ? ' rapports et fiches' : ` événement${liste.length > 1 ? 's' : ''} sur ${V.nombre(V.evenementsPays().length)} au registre`)
+        (etat.vue === 'direct' && etat.genreDirect ? ' rapports à analyser' : ` événement${liste.length > 1 ? 's' : ''} sur ${V.nombre(V.evenementsPays().length)} au registre`)
       )
     );
     actifs.forEach((a) => c.resume.appendChild(a));
@@ -1167,7 +1167,7 @@
       'div',
       null,
       titreVue('En direct', direct, [
-        ...[['', 'Tout'], ['rapports', 'Nouveaux rapports'], ['fiches', 'Fiches vérifiées']].map(([v, n]) => h('button', { class: 'bouton' + ((etat.genreDirect || '') === v ? ' actif' : ''), type: 'button', 'aria-pressed': String((etat.genreDirect || '') === v), 'data-cle': 'genre-' + v, onclick() { etat.genreDirect = v; etat.chrono = null; rendre(); } }, n)),
+        ...[['', 'Fiches complètes'], ['rapports', 'Rapports à analyser']].map(([v, n]) => h('button', { class: 'bouton' + ((etat.genreDirect || '') === v ? ' actif' : ''), type: 'button', 'aria-pressed': String((etat.genreDirect || '') === v), 'data-cle': 'genre-' + v, onclick() { etat.genreDirect = v; etat.chrono = null; rendre(); } }, n)),
         h(
           'button',
           {

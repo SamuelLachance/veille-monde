@@ -32,8 +32,9 @@ ${u}`;
   function candidats() {
     const l = [];
     const sujets = new Set();
+    const connus = new Set(etat.d.evenements.flatMap((e) => e.sources.map((x) => x.url)));
     for (const s of (etat.direct.donnees && etat.direct.donnees.signaux) || []) {
-      if (s.registre || s.dateConnue === false) continue;
+      if (s.registre || connus.has(s.lien) || s.dateConnue === false) continue;
       const cle = V.simplifier(s.titre).slice(0, 80);
       if (sujets.has(cle)) continue;
       sujets.add(cle);
@@ -130,9 +131,9 @@ ${u}`;
     const faits = Object.values(M.suivi).filter((m) => m.etat === 'publie' && m.quand && V.jourLocal(m.quand) === aujourdhui).length;
     const mots = V.simplifier(P.q).split(/\s+/).filter(Boolean);
     const chercher = (l) => l.filter((c) => mots.every((m) => V.simplifier(c.titre + ' ' + c.texte).includes(m)));
-    const choix = selection(libres.filter((c) => c.type === 'fiche' || c.x.niveau === 'prioritaire'), M.objectif);
+    const choix = selection(libres.filter((c) => c.type === 'fiche'), M.objectif);
     const listes = { choix, rapports: chercher(libres.filter((c) => c.type === 'signal').sort((a, b) => (a.date < b.date ? 1 : -1))), fiches: chercher(libres.filter((c) => c.type === 'fiche')), garde: tous.filter((c) => c.etat === 'garde'), publie: tous.filter((c) => c.etat === 'publie').sort((a, b) => (a.quand < b.quand ? 1 : -1)), ecarte: tous.filter((c) => c.etat === 'ecarte') };
-    const noms = { choix: 'Choix du jour', rapports: 'Nouveaux rapports', fiches: 'Fiches vérifiées', garde: 'Plus tard', publie: 'Publiés', ecarte: 'Écartés' };
+    const noms = { choix: 'Choix du jour', rapports: 'Rapports à analyser', fiches: 'Fiches vérifiées', garde: 'Plus tard', publie: 'Publiés', ecarte: 'Écartés' };
     const liste = listes[P.onglet];
     const vieux = d && Date.now() - Date.parse(d.genere) > 36e5;
     const notif = 'Notification' in window && Notification.permission !== 'granted';

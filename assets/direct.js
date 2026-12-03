@@ -57,10 +57,10 @@
   /* Chaque rapport prend la forme d'une fiche : mêmes filtres, même liste, même tiroir que la chronologie. */
   V.evenementsDirect = function () {
     const g = etat.genreDirect || '';
-    if (g === 'fiches') return etat.d.evenements;
+    if (g !== 'rapports') return etat.d.evenements;
     // Un rapport déjà devenu une fiche n'apparaît qu'une fois.
-    const r = rapports().filter((e) => !e.signal.registre);
-    return g === 'rapports' ? r : [...r, ...etat.d.evenements];
+    const connus = new Set(etat.d.evenements.flatMap((e) => e.sources.map((s) => s.url)));
+    return rapports().filter((e) => !e.signal.registre && !connus.has(e.signal.lien));
   };
 
   function rapports() {
