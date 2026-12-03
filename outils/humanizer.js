@@ -54,6 +54,12 @@ if (require.main === module) {
     n++;
     for (const p of exports.controler(e)) { k++; console.log(`${e.id} — ${p}`); }
   }
+  // Une même photo ne sert jamais à deux fiches.
+  const photos = new Map();
+  for (const x of fichiers) for (const e of JSON.parse(fs.readFileSync(x, 'utf8')).evenements) {
+    if (!e.image) continue;
+    if (photos.has(e.image.page)) { k++; console.log(`${e.id} — photo déjà utilisée par ${photos.get(e.image.page)}`); } else photos.set(e.image.page, e.id);
+  }
   console.log(`Humanizer-FR : ${n} fiche(s), ${k} marque(s).`);
   process.exit(k ? 1 : 0);
 }

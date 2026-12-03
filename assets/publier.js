@@ -145,6 +145,18 @@ ${u}`;
     }
   };
 
+  /* L'aperçu reste chez le média; il ne se charge que si l'utilisateur le demande. */
+  V.blocApercu = function (a) {
+    if (!a || !V.urlSure(a.url)) return null;
+    const boite = h('div', { class: 'pub-image' });
+    boite.appendChild(h('button', { class: 'bouton', type: 'button', onclick() {
+      V.vider(boite);
+      boite.appendChild(h('a', { href: a.url, target: '_blank', rel: 'noopener noreferrer' }, h('img', { src: a.url, alt: 'Aperçu de l’article de ' + a.media, referrerpolicy: 'no-referrer' })));
+      boite.appendChild(h('figcaption', null, 'Image de ' + a.media + '. Cliquez pour l’ouvrir : à vous de juger si votre usage est équitable, en nommant la source.'));
+    } }, 'Voir l’image de l’article'));
+    return boite;
+  };
+
   V.blocImage = function (e) {
     const i = e && e.image;
     if (!i) return null;
@@ -197,6 +209,7 @@ ${u}`;
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
       c.type === 'fiche' ? V.blocImage(c.x) : null,
       photo ? h('p', { class: 'direct-note' }, 'Sur PC : la photo est copiée, faites Ctrl+V dans X. Sur téléphone : choisissez X dans le menu de partage.') : null,
+      c.type === 'fiche' ? V.blocApercu(c.x.apercu) : null,
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
         h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),

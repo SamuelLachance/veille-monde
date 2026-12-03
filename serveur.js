@@ -45,7 +45,7 @@ const CSP = [
   "default-src 'self'",
   "script-src 'self' https://unpkg.com",
   "style-src 'self' 'unsafe-inline' https://unpkg.com",
-  "img-src 'self' data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://tile.openstreetmap.org https://unpkg.com",
+  "img-src 'self' https: data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://tile.openstreetmap.org https://unpkg.com",
   "connect-src 'self' https://raw.githubusercontent.com https://upload.wikimedia.org https://thumb.wikimedia.org",
   "object-src 'none'",
   "base-uri 'none'",
