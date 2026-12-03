@@ -9,7 +9,7 @@
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles",
    "texteComplet": false,
-   "minutes": 5
+   "minutes": 10
   },
   {
    "id": "ca-grc-toutes-nouvelles-en",
@@ -20,7 +20,7 @@
    "type": "atom",
    "url": "https://rcmp.ca/en/feed-flux/news-nouvelles",
    "texteComplet": false,
-   "minutes": 5
+   "minutes": 180
   },
   {
    "id": "ca-grc-police-federale-est",
@@ -30,7 +30,8 @@
    "region": null,
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/region/eastern",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-police-federale-centre",
@@ -40,7 +41,8 @@
    "region": null,
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/region/central",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-police-federale-nord-ouest",
@@ -50,7 +52,8 @@
    "region": null,
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/region/northwest",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-police-federale-pacifique",
@@ -60,7 +63,8 @@
    "region": null,
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/region/pacific",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-siege-national",
@@ -70,7 +74,8 @@
    "region": null,
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/hq",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-alberta",
@@ -80,7 +85,8 @@
    "region": "AB",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/k",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-colombie-britannique",
@@ -90,7 +96,8 @@
    "region": "BC",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/e",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-manitoba",
@@ -100,7 +107,8 @@
    "region": "MB",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/d",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-nouveau-brunswick",
@@ -110,7 +118,8 @@
    "region": "NB",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/j",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-terre-neuve-labrador",
@@ -120,7 +129,8 @@
    "region": "NL",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/b",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-territoires-nord-ouest",
@@ -130,7 +140,8 @@
    "region": "NT",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/g",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-nouvelle-ecosse",
@@ -140,7 +151,8 @@
    "region": "NS",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/h",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-nunavut",
@@ -150,7 +162,8 @@
    "region": "NU",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/v",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-ile-prince-edouard",
@@ -160,7 +173,8 @@
    "region": "PE",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/l",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-saskatchewan",
@@ -170,7 +184,8 @@
    "region": "SK",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/f",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-grc-yukon",
@@ -180,7 +195,8 @@
    "region": "YT",
    "type": "atom",
    "url": "https://grc.ca/fr/feed-flux/news-nouvelles/division/m",
-   "texteComplet": false
+   "texteComplet": false,
+   "minutes": 180
   },
   {
    "id": "ca-gc-securite-groupe",
@@ -1362,7 +1378,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/news/press-releases/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-tous-bureaux",
@@ -1373,7 +1390,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/feeds/fbi-in-the-news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-albany",
@@ -1384,7 +1402,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/albany/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-albuquerque",
@@ -1395,7 +1414,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/albuquerque/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-anchorage",
@@ -1406,7 +1426,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/anchorage/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-atlanta",
@@ -1417,7 +1438,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/atlanta/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-baltimore",
@@ -1428,7 +1450,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/baltimore/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-billings",
@@ -1439,7 +1462,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/billings/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-birmingham",
@@ -1450,7 +1474,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/birmingham/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-boston",
@@ -1461,7 +1486,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/boston/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-buffalo",
@@ -1472,7 +1498,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/buffalo/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-charlotte",
@@ -1483,7 +1510,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/charlotte/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-chicago",
@@ -1494,7 +1522,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/chicago/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-cincinnati",
@@ -1505,7 +1534,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/cincinnati/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-cleveland",
@@ -1516,7 +1546,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/cleveland/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-columbia",
@@ -1527,7 +1558,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/columbia/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-dallas",
@@ -1538,7 +1570,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/dallas/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-denver",
@@ -1549,7 +1582,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/denver/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-detroit",
@@ -1560,7 +1594,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/detroit/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-el-paso",
@@ -1571,7 +1606,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/feeds/el-paso-news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-honolulu",
@@ -1582,7 +1618,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/honolulu/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-houston",
@@ -1593,7 +1630,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/houston/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-indianapolis",
@@ -1604,7 +1642,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/indianapolis/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-jackson",
@@ -1615,7 +1654,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/jackson/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-jacksonville",
@@ -1626,7 +1666,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/jacksonville/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-kansas-city",
@@ -1637,7 +1678,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/kansascity/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-knoxville",
@@ -1648,7 +1690,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/knoxville/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-las-vegas",
@@ -1659,7 +1702,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/lasvegas/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-little-rock",
@@ -1670,7 +1714,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/littlerock/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-los-angeles",
@@ -1681,7 +1726,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/losangeles/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-louisville",
@@ -1692,7 +1738,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/louisville/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-miami",
@@ -1703,7 +1750,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/miami/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-milwaukee",
@@ -1714,7 +1762,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/milwaukee/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-minneapolis",
@@ -1725,7 +1774,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/minneapolis/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-mobile",
@@ -1736,7 +1786,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/mobile/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-nashville",
@@ -1747,7 +1798,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/nashville/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-newark",
@@ -1758,7 +1810,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/newark/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-new-haven",
@@ -1769,7 +1822,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/newhaven/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-new-orleans",
@@ -1780,7 +1834,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/neworleans/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-new-york",
@@ -1791,7 +1846,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/newyork/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-norfolk",
@@ -1802,7 +1858,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/feeds/norfolk-news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-oklahoma-city",
@@ -1813,7 +1870,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/oklahomacity/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-omaha",
@@ -1824,7 +1882,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/omaha/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-philadelphia",
@@ -1835,7 +1894,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/philadelphia/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-phoenix",
@@ -1846,7 +1906,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/phoenix/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-pittsburgh",
@@ -1857,7 +1918,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/pittsburgh/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-portland",
@@ -1868,7 +1930,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/portland/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-richmond",
@@ -1879,7 +1942,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/richmond/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-sacramento",
@@ -1890,7 +1954,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/sacramento/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-salt-lake-city",
@@ -1901,7 +1966,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/saltlakecity/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-san-antonio",
@@ -1912,7 +1978,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/sanantonio/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-san-diego",
@@ -1923,7 +1990,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/sandiego/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-san-francisco",
@@ -1934,7 +2002,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/sanfrancisco/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-san-juan",
@@ -1945,7 +2014,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/sanjuan/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-seattle",
@@ -1956,7 +2026,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/seattle/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-springfield",
@@ -1967,7 +2038,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/springfield/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-st-louis",
@@ -1978,7 +2050,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/stlouis/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-tampa",
@@ -1989,7 +2062,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/tampa/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-washington",
@@ -2000,7 +2074,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/contact-us/field-offices/washingtondc/news/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-ic3-psa",
@@ -2852,7 +2927,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/feeds/national-press-releases/rss.xml",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 30
   },
   {
    "id": "us-fbi-vault",
@@ -2863,7 +2939,8 @@
    "type": "rss",
    "url": "https://vault.fbi.gov/recently-added/RSS",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-war-communiques",
@@ -2907,7 +2984,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/72",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-indopacom",
@@ -2918,7 +2996,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/784",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-norad",
@@ -2929,7 +3008,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/455",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-northcom",
@@ -2940,7 +3020,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/6087",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-socom",
@@ -2951,7 +3032,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/1470",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-cybercom",
@@ -2962,7 +3044,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/3412",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-dcsa",
@@ -2973,7 +3056,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/2414",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-dia",
@@ -2984,7 +3068,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/2338",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-nro",
@@ -2995,7 +3080,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/6018",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-spacecom",
@@ -3006,7 +3092,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/6299",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dvids-uscg",
@@ -3017,7 +3104,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/296",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-sec",
@@ -4049,7 +4137,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/news/speeches-and-testimony/RSS",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-fbi-articles",
@@ -4060,7 +4149,8 @@
    "type": "rss",
    "url": "https://www.fbi.gov/news/stories/RSS",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 240
   },
   {
    "id": "us-isoo",
@@ -4137,7 +4227,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/news",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 30
   },
   {
    "id": "us-africom",
@@ -4148,7 +4239,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/1015",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-southcom",
@@ -4159,7 +4251,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/327",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-stratcom",
@@ -4170,7 +4263,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/1433",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-transcom",
@@ -4181,7 +4275,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/1777",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dtra",
@@ -4192,7 +4287,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/2306",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-mda",
@@ -4203,7 +4299,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/549",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-disa",
@@ -4214,7 +4311,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/2087",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dc3",
@@ -4225,7 +4323,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/8062",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-arcyber",
@@ -4236,7 +4335,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/1236",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-afosi",
@@ -4247,7 +4347,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/6549",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-ncis",
@@ -4258,7 +4359,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/2935",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-ngb",
@@ -4269,7 +4371,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/265",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-afgsc",
@@ -4280,7 +4383,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/1281",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-dla",
@@ -4291,7 +4395,8 @@
    "type": "rss",
    "url": "https://www.dvidshub.net/rss/unit/824",
    "texteComplet": false,
-   "ordreDate": "mj"
+   "ordreDate": "mj",
+   "minutes": 360
   },
   {
    "id": "us-darpa",

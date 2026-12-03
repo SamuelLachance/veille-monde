@@ -63,7 +63,9 @@ const files = new Map();
 function parSite(hote, travail) {
   const avant = files.get(hote) || Promise.resolve();
   const suite = avant.then(travail, travail);
-  files.set(hote, suite.then(() => attendre(700), () => attendre(700)));
+  // Les sites qui nous ont déjà freinés ont droit à une pause plus longue.
+  const pause = /rcmp|grc.ca|fbi.gov|dvidshub/.test(hote) ? 4000 : 1000;
+  files.set(hote, suite.then(() => attendre(pause), () => attendre(pause)));
   return suite;
 }
 

@@ -1,0 +1,22 @@
+name: Gardien du relevé
+# Redémarre la chaîne si un relevé s'arrête sans avoir lancé le suivant.
+on:
+  workflow_run:
+    workflows: ['Relever les sources', 'Publier Veille Monde']
+    types: [completed]
+  schedule:
+    - cron: '17,47 * * * *'
+permissions:
+  actions: write
+concurrency:
+  group: gardien
+jobs:
+  garder:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          sleep 60
+          n=$(gh run list -R "$GITHUB_REPOSITORY" --workflow releve.yml --limit 20 --json status --jq '[.[]|select(.status!="completed")]|length')
+          if [ "$n" = 0 ]; then gh workflow run releve.yml -R "$GITHUB_REPOSITORY" --ref main; else echo "Relevé actif : $n"; fi
