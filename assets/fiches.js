@@ -142,6 +142,28 @@
 
       h('section', null, h('h3', null, 'Les faits rapportés'), paragraphes(e.resume), paragraphes(e.details)),
 
+      e.tweet
+        ? h(
+            'section',
+            null,
+            h('h3', null, 'Tweet prêt à publier'),
+            h('p', { style: { whiteSpace: 'pre-line' } }, e.tweet),
+            h('button', {
+              class: 'bouton',
+              type: 'button',
+              async onclick() {
+                try {
+                  await navigator.clipboard.writeText(e.tweet);
+                  V.avis('Tweet copié.');
+                } catch {
+                  V.avis('Copie impossible : sélectionnez le texte à la main.', true);
+                }
+              }
+            }, 'Copier le tweet'),
+            h('p', { class: 'note-analyse' }, `${e.tweet.length} / 280 caractères. La théorie est une hypothèse, pas un fait établi.`)
+          )
+        : null,
+
       e.anomalies.length
         ? h(
             'section',

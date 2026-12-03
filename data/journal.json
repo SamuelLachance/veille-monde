@@ -100,6 +100,16 @@
       "date": "2026-12-03T15:50:14.927Z",
       "type": "import",
       "message": "Importation en lot : 22 ajouté(s), 0 mis à jour, 0 ignoré(s), 0 erreur(s)"
+    },
+    {
+      "date": "2026-12-03T16:38:48.165Z",
+      "type": "correction",
+      "message": "6 fiche(s) : acteurs coupés à 80 caractères restaurés"
+    },
+    {
+      "date": "2026-12-03T17:02:42.939Z",
+      "type": "correction",
+      "message": "549 fiches : écriture revue (Humanizer-FR) et tweets ajoutés"
     }
   ]
 }

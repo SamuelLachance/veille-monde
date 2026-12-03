@@ -32,6 +32,9 @@ fs.writeFileSync(
     JSON.stringify(instantane) +
     ';\n'
 );
+// Signaux du collecteur (« En direct »), s'ils sont disponibles.
+const signaux = path.resolve(process.env.VM_FLUX || path.join(racine, 'data', 'flux', 'etat'), 'signaux.json');
+if (fs.existsSync(signaux)) fs.copyFileSync(signaux, path.join(sortie, 'data', 'flux.json'));
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
 console.log(

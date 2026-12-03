@@ -7,6 +7,7 @@
 
   const VUES = [
     { id: 'tableau', nom: 'Tableau de bord' },
+    { id: 'direct', nom: 'En direct' },
     { id: 'chronologie', nom: 'Chronologie' },
     { id: 'registre', nom: 'Registre' },
     { id: 'carte', nom: 'Carte' },
@@ -17,7 +18,7 @@
     { id: 'synthese', nom: 'Synthèse' },
     { id: 'methode', nom: 'Méthode' }
   ];
-  const VUES_SANS_FILTRES = new Set(['pistes', 'synthese', 'methode']);
+  const VUES_SANS_FILTRES = new Set(['direct', 'pistes', 'synthese', 'methode']);
   const PAR_PAGE = 50;
   const PAR_LOT = 60;
   const MOIS_MAX = 36;

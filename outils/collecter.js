@@ -1,0 +1,347 @@
+#!/usr/bin/env node
+'use strict';
+/*
+ * Collecteur des publications officielles (police, agences publiques, rapports).
+ *
+ *   node outils/collecter.js                      relève tous les flux dus
+ *   node outils/collecter.js --etat dossier       dossier de l'état (défaut : data/flux/etat)
+ *   node outils/collecter.js --source id          une seule source, même si elle n'est pas due
+ *   node outils/collecter.js --max-pages 250      plafond de pages ouvertes par passage
+ *   node outils/collecter.js --depuis 2026-11-13  ignore ce qui est plus ancien (1er passage)
+ *
+ * Ce programme ne publie aucune fiche : il produit des SIGNAUX, notés et expliqués, qu'une
+ * personne (ou Claude, à sa demande) relit avant d'en faire une fiche. Une publication
+ * écartée ne laisse qu'une empreinte : ni titre, ni nom, ni lien n'en sont conservés.
+ */
+
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
+const { execFile } = require('child_process');
+const flux = require('../lib/flux');
+
+const racine = path.join(__dirname, '..');
+const option = (nom, defaut) => {
+  const i = process.argv.indexOf('--' + nom);
+  return i >= 0 && process.argv[i + 1] ? process.argv[i + 1] : defaut;
+};
+const dossierEtat = path.resolve(option('etat', path.join(racine, 'data', 'flux', 'etat')));
+const seule = option('source', null);
+const MAX_PAGES = Number(option('max-pages', 250));
+const DEPUIS = option('depuis', '2026-11-13');
+const LIMITE_MS = Number(option('minutes', 12)) * 60000;
+const AGENT = 'VeilleMonde-collecteur/1.0';
+const GARDE_JOURS = 120;
+const GARDE_VUS_JOURS = 400;
+const ESSAIS_PAGE = 4;
+const debut = Date.now();
+const maintenant = new Date().toISOString();
+
+const lire = (f, defaut) => {
+  try {
+    return JSON.parse(fs.readFileSync(f, 'utf8'));
+  } catch (err) {
+    if (err.code === 'ENOENT') return defaut;
+    throw new Error(`${f} illisible : ${err.message}`);
+  }
+};
+function ecrire(f, v, compact) {
+  fs.mkdirSync(path.dirname(f), { recursive: true });
+  const tmp = f + '.tmp-' + process.pid;
+  fs.writeFileSync(tmp, JSON.stringify(v, null, compact ? 0 : 1) + '\n');
+  fs.renameSync(tmp, f);
+}
+const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
+const jours = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10);
+
+/* ---------- réseau : poli, borné, jamais de contournement ---------- */
+
+const robots = new Map();
+const files = new Map();
+
+/** Une requête à la fois par site, avec une pause entre deux. */
+function parSite(hote, travail) {
+  const avant = files.get(hote) || Promise.resolve();
+  const suite = avant.then(travail, travail);
+  files.set(hote, suite.then(() => attendre(700), () => attendre(700)));
+  return suite;
+}
+
+async function obtenir(url, { entetes = {}, max = 8e6, delai = 25000 } = {}) {
+  const controle = new AbortController();
+  const minuterie = setTimeout(() => controle.abort(), delai);
+  try {
+    const r = await fetch(url, { headers: { 'user-agent': AGENT, accept: '*/*', ...entetes }, redirect: 'follow', signal: controle.signal });
+    if (r.status === 304) return { statut: 304 };
+    if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { statut: r.status });
+    const morceaux = [];
+    let taille = 0;
+    for await (const m of r.body) {
+      taille += m.length;
+      if (taille > max) throw new Error('réponse trop volumineuse');
+      morceaux.push(m);
+    }
+    const brut = Buffer.concat(morceaux);
+    const type = r.headers.get('content-type') || '';
+    const jeu = /charset=["']?([\w-]+)/i.exec(type) || /^<\?xml[^>]*encoding=["']([\w-]+)/i.exec(brut.subarray(0, 200).toString('latin1'));
+    let texte = '';
+    try {
+      texte = new TextDecoder(jeu ? jeu[1] : 'utf-8').decode(brut);
+    } catch {
+      texte = brut.toString('utf8');
+    }
+    return { statut: r.status, texte, brut, type, etag: r.headers.get('etag'), modifie: r.headers.get('last-modified'), url: r.url };
+  } catch (err) {
+    if (err.name === 'AbortError') throw new Error('délai dépassé');
+    if (err.cause && err.cause.code) throw new Error(err.cause.code);
+    throw err;
+  } finally {
+    clearTimeout(minuterie);
+  }
+}
+
+/** Règles robots.txt du site pour tous les robots (ou pour nous), préfixes et « * » compris. */
+function reglesRobots(texte) {
+  const groupes = [];
+  let courant = null;
+  let dernierAgent = false;
+  for (const ligne of String(texte).split(/\r?\n/)) {
+    const m = /^\s*(user-agent|disallow|allow)\s*:\s*([^#]*)/i.exec(ligne);
+    if (!m) continue;
+    const cle = m[1].toLowerCase();
+    const v = m[2].trim();
+    if (cle === 'user-agent') {
+      if (!dernierAgent) groupes.push((courant = { agents: [], regles: [] }));
+      courant.agents.push(v.toLowerCase());
+      dernierAgent = true;
+    } else {
+      dernierAgent = false;
+      if (courant && v) courant.regles.push({ permis: cle === 'allow', v });
+    }
+  }
+  const g = groupes.filter((x) => x.agents.some((a) => a !== '*' && AGENT.toLowerCase().includes(a)));
+  return (g.length ? g : groupes.filter((x) => x.agents.includes('*'))).flatMap((x) => x.regles);
+}
+
+async function autorise(url) {
+  const u = new URL(url);
+  if (!robots.has(u.origin)) {
+    robots.set(
+      u.origin,
+      parSite(u.host, () => obtenir(u.origin + '/robots.txt', { max: 5e5, delai: 12000 })).then(
+        (r) => (/<html/i.test(r.texte.slice(0, 500)) ? [] : reglesRobots(r.texte)),
+        () => []
+      )
+    );
+  }
+  const regles = await robots.get(u.origin);
+  const cible = u.pathname + u.search;
+  let choix = null;
+  for (const r of regles) {
+    const re = new RegExp('^' + r.v.replace(/[.+?^{}()|[\]\\]/g, '\\$&').replace(/\*/g, '.*').replace(/\\?\$$/, '$'));
+    if (re.test(cible) && (!choix || r.v.length > choix.v.length || (r.v.length === choix.v.length && r.permis))) choix = r;
+  }
+  return !choix || choix.permis;
+}
+
+function pdfEnTexte(brut) {
+  const f = path.join(os.tmpdir(), `vm-${process.pid}-${Math.random().toString(36).slice(2)}.pdf`);
+  fs.writeFileSync(f, brut);
+  return new Promise((resolve, reject) => {
+    execFile('pdftotext', ['-l', '80', '-enc', 'UTF-8', f, '-'], { maxBuffer: 2e7, timeout: 60000 }, (err, sortie) => {
+      fs.rmSync(f, { force: true });
+      if (err) reject(new Error('PDF non lu'));
+      else resolve(sortie.replace(/\s+/g, ' ').slice(0, 200000));
+    });
+  });
+}
+
+async function lirePage(url) {
+  if (!(await autorise(url))) throw Object.assign(new Error('robots.txt interdit cette page'), { definitif: true });
+  const r = await parSite(new URL(url).host, () => obtenir(url, { max: 2e7, delai: 30000 }));
+  if (/application\/pdf/i.test(r.type) || r.brut.subarray(0, 5).toString('latin1') === '%PDF-') return pdfEnTexte(r.brut);
+  if (!/html|text|xml/i.test(r.type || 'html')) throw Object.assign(new Error('format non lu'), { definitif: true });
+  const corps = flux.corpsDePage(r.texte);
+  if (corps.length < 200) throw Object.assign(new Error('page presque vide (contenu chargé par script ou bloqué)'), { definitif: true });
+  return corps;
+}
+
+/* ---------- passage ---------- */
+
+async function enParallele(liste, n, travail) {
+  let i = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(n, liste.length) }, async () => {
+      while (i < liste.length) {
+        const x = liste[i++];
+        await travail(x);
+      }
+    })
+  );
+}
+
+async function principal() {
+  const config = lire(path.join(racine, 'data', 'flux', 'sources.json'));
+  if (!config) throw new Error('data/flux/sources.json absent');
+  const regles = flux.compilerRegles(lire(path.join(racine, 'data', 'flux', 'regles.json')));
+  const etat = lire(path.join(dossierEtat, 'etat.json'), { sources: {}, vus: {}, attente: [], parJour: {} });
+  const base = lire(path.join(dossierEtat, 'signaux.json'), { signaux: [] });
+  const signaux = new Map(base.signaux.map((s) => [s.id, s]));
+  const actives = new Map(config.sources.filter((s) => s.actif !== false).map((s) => [s.id, s]));
+
+  const jour = maintenant.slice(0, 10);
+  const compte = (etat.parJour[jour] = etat.parJour[jour] || { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 });
+  const eSource = (id) => (etat.sources[id] = etat.sources[id] || { examines: 0, retenus: 0, echecs: 0, n: 0, df: {} });
+
+  // 1. Relevé des flux dus.
+  const dues = [...actives.values()].filter((s) => {
+    if (seule) return s.id === seule;
+    const e = eSource(s.id);
+    const minutes = (s.minutes || 30) * Math.min(8, 1 + (e.echecs || 0));
+    return !e.essai || Date.now() - Date.parse(e.essai) > (minutes - 5) * 60000;
+  });
+  const enAttente = new Map(etat.attente.map((x) => [x.id, x]));
+  let nouveaux = 0;
+  await enParallele(dues, 10, async (s) => {
+    const e = eSource(s.id);
+    e.essai = new Date().toISOString();
+    try {
+      if (!(await autorise(s.url))) throw new Error('robots.txt interdit ce flux');
+      const entetes = {};
+      if (e.etag) entetes['if-none-match'] = e.etag;
+      if (e.modifie) entetes['if-modified-since'] = e.modifie;
+      const r = await parSite(new URL(s.url).host, () => obtenir(s.url, { entetes, max: 2.5e7, delai: 40000 }));
+      e.succes = e.essai;
+      e.echecs = 0;
+      delete e.erreur;
+      if (r.statut === 304) return;
+      const elements = flux.lireFlux(r.texte, s);
+      if (!elements.length) throw new Error('aucun élément lisible dans le flux');
+      e.etag = r.etag || undefined;
+      e.modifie = r.modifie || undefined;
+      e.elements = elements.length;
+      e.dernier = elements.map((x) => x.date).filter((d) => d && d <= maintenant).sort().pop() || e.dernier;
+      for (const x of elements) {
+        const id = flux.empreinte(x.lien);
+        if (etat.vus[id]) {
+          etat.vus[id] = jour;
+          continue;
+        }
+        etat.vus[id] = jour;
+        if (x.date && x.date.slice(0, 10) < DEPUIS) continue;
+        // Une date future (faute de frappe, échéance) ne doit pas rester en tête de liste.
+        const date = x.date && Date.parse(x.date) < Date.now() + 36e5 * 26 ? x.date : null;
+        nouveaux++;
+        enAttente.set(id, { id, source: s.id, titre: x.titre.slice(0, 400), lien: x.lien, date, resume: x.resume.slice(0, 6000), texte: x.texte.slice(0, 60000), agence: x.agence, vu: e.essai, essais: 0 });
+      }
+    } catch (err) {
+      e.echecs = (e.echecs || 0) + 1;
+      e.erreur = String(err.message).slice(0, 160);
+    }
+  });
+
+  // 2. Examen de chaque publication, texte complet compris.
+  let pages = 0;
+  const reste = [];
+  const ordre = [...enAttente.values()].sort((a, b) => (a.essais - b.essais) || ((b.date || b.vu) < (a.date || a.vu) ? -1 : 1));
+  await enParallele(ordre, 10, async (x) => {
+    const s = actives.get(x.source);
+    if (!s) return;
+    const e = eSource(s.id);
+    const police = s.famille !== 'agence';
+    const element = { ...x, poids: s.poids || 0, viePrivee: police };
+    const ignorer = (mot) => e.n >= 15 && (e.df[mot] || 0) / e.n > 0.4;
+    let res = flux.noter(element, regles, { ignorer });
+    let lu = Boolean(s.texteComplet && x.texte.length + x.resume.length > 400) || x.texte.length > 1500;
+    let motif = null;
+    if (res.niveau !== 'jamais' && !lu) {
+      if (pages >= MAX_PAGES || Date.now() - debut > LIMITE_MS) {
+        reste.push(x);
+        return;
+      }
+      pages++;
+      try {
+        element.page = await lirePage(x.lien);
+        lu = true;
+        res = flux.noter(element, regles, { ignorer });
+      } catch (err) {
+        x.essais++;
+        motif = String(err.message).slice(0, 120);
+        if (!err.definitif && x.essais < ESSAIS_PAGE) {
+          x.motif = motif;
+          reste.push(x);
+          return;
+        }
+      }
+    }
+    if (lu) {
+      compte.textesLus++;
+      e.n++;
+      for (const m of res.mots || []) e.df[m] = (e.df[m] || 0) + 1;
+    }
+    compte.examines++;
+    e.examines++;
+    if (res.niveau === 'jamais') compte.proteges++;
+    else if (res.niveau === 'ecarte') compte.ecartes++;
+    else {
+      compte.retenus++;
+      e.retenus++;
+      signaux.set(x.id, {
+        id: x.id, source: s.id, service: s.nom, famille: s.famille || 'police', pays: s.pays, region: s.region || null,
+        titre: x.titre, lien: x.lien, agence: x.agence || undefined, date: x.date || x.vu, dateConnue: Boolean(x.date), vu: x.vu,
+        note: res.note, niveau: res.niveau, themes: res.themes, etats: res.etats.map((y) => y.id), raisons: res.raisons,
+        texteLu: lu, motifNonLu: lu ? undefined : motif || undefined
+      });
+    }
+  });
+  etat.attente = reste.slice(0, 6000);
+
+  // 3. Recoupement avec le registre, ménage, écriture.
+  const duRegistre = new Map();
+  const dossierEv = path.join(racine, 'data', 'evenements');
+  for (const f of fs.readdirSync(dossierEv).filter((n) => /^\d{4}\.json$/.test(n))) {
+    const j = lire(path.join(dossierEv, f));
+    for (const ev of j.evenements || j) for (const so of ev.sources || []) duRegistre.set(flux.lienAbsolu(so.url, 'https://x.invalid'), ev.id);
+  }
+  const garde = jours(GARDE_JOURS);
+  const liste = [...signaux.values()].filter((x) => x.date.slice(0, 10) >= garde && actives.has(x.source));
+  for (const x of liste) {
+    const ev = duRegistre.get(x.lien);
+    if (ev) x.registre = ev;
+    else delete x.registre;
+  }
+  liste.sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : b.note - a.note));
+  const vieux = jours(GARDE_VUS_JOURS);
+  for (const [k, v] of Object.entries(etat.vus)) if (v < vieux) delete etat.vus[k];
+  for (const k of Object.keys(etat.parJour).sort().slice(0, -60)) delete etat.parJour[k];
+  for (const k of Object.keys(etat.sources)) if (!actives.has(k)) delete etat.sources[k];
+
+  const sante = [...actives.values()].map((s) => {
+    const e = eSource(s.id);
+    return { id: s.id, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', succes: e.succes || null, erreur: e.erreur || null, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
+  });
+  const depuis7 = jours(7);
+  const somme = { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 };
+  for (const [k, v] of Object.entries(etat.parJour)) if (k > depuis7) for (const c of Object.keys(somme)) somme[c] += v[c] || 0;
+  ecrire(path.join(dossierEtat, 'etat.json'), etat, true);
+  ecrire(path.join(dossierEtat, 'signaux.json'), {
+    genere: maintenant, seuils: regles.seuils, depuis: DEPUIS,
+    themes: regles.themes.map((t) => ({ id: t.id, nom: t.nom })), etats: regles.etats.map((x) => ({ id: x.id, nom: x.nom })),
+    sept: somme, enAttente: etat.attente.length, sources: sante, signaux: liste
+  }, true);
+
+  const ko = sante.filter((s) => s.erreur);
+  console.log(`${dues.length} flux relevés, ${nouveaux} nouveautés, ${pages} pages ouvertes, ${liste.length} signaux (${liste.filter((x) => x.niveau === 'prioritaire').length} prioritaires), ${etat.attente.length} en attente, ${ko.length} flux en erreur, ${Math.round((Date.now() - debut) / 1000)} s.`);
+  for (const s of ko) console.log(`  erreur ${s.id} : ${s.erreur}`);
+  // Panne générale (réseau, réglage) : le passage doit échouer bruyamment, pas publier du vide.
+  if (dues.length >= 5 && dues.every((s) => eSource(s.id).erreur)) process.exitCode = 2;
+}
+
+if (require.main === module) {
+  principal().catch((err) => {
+    console.error(err.stack || err.message);
+    process.exit(1);
+  });
+}
+
+module.exports = { reglesRobots };

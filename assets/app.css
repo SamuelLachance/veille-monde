@@ -1651,3 +1651,15 @@ button.puce:hover {
     display: none !important;
   }
 }
+
+/* ---------- En direct ---------- */
+.direct-tete p { margin: 0 0 8px; }
+.direct-tete p:last-child { margin-bottom: 0; }
+.direct-note { font-size: 13px; color: var(--encre-2); }
+.direct-alerte { font-size: 13px; font-weight: 600; color: var(--encre); border-left: 3px solid currentColor; padding-left: 8px; }
+.direct-meta, .direct-pourquoi { font-size: 13px; color: var(--encre-2); }
+.direct-pourquoi { margin: 4px 0 0; overflow-wrap: anywhere; }
+.direct-titre { margin: 6px 0 2px; font-size: 16px; line-height: 1.35; overflow-wrap: anywhere; }
+.direct-niveau { font-size: 12px; font-weight: 700; padding: 2px 8px; border: 1px solid currentColor; border-radius: 999px; white-space: nowrap; }
+.direct-niveau.prioritaire { background: var(--encre); color: var(--surface); border-color: var(--encre); }
+.direct-sources { overflow-x: auto; margin-top: 10px; }

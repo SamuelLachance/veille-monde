@@ -86,6 +86,18 @@ consultation seulement).
 git add -A && git commit -m "Mise à jour locale" && git pull --rebase && git push
 ```
 
+## Écriture : faits et tweet
+
+Le skill Humanizer-FR (nommé « malherbe ») est dans `../Humanizer-FR/SKILL.md`. Toute fiche, nouvelle ou revue, passe par lui
+après la relecture des sources et avant l'importation.
+
+- **Les faits rapportés** (`resume`, `details`) : registre professionnel. Chiffres, dates,
+  noms, citations, négations et attributions (« selon… ») restent identiques. Rien n'est ajouté.
+- **Tweet** (`tweet`, 280 caractères au plus) : les faits en une ou deux phrases courtes, puis
+  « Théorie : » et l'auteur réel le plus probable, nommé clairement. L'auteur est un État, un service ou
+  un groupe soutenu par les sources de la fiche. Une personne non condamnée n'est jamais
+  présentée comme coupable. Sans indice suffisant : « Théorie : auteur inconnu » et pourquoi.
+
 ## Tenir le registre à jour
 
 ### À la main
