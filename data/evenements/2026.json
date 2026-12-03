@@ -132,6 +132,69 @@
       "maj": "2026-12-03T19:54:48.477Z"
     },
     {
+      "id": "2026-01-01-liban-enlevement-officier-retraite-mossad",
+      "date": "2026-01-01",
+      "date_precision": "mois",
+      "date_fin": null,
+      "titre": "Liban : quatre personnes inculpées pour l'enlèvement présumé d'un officier retraité au profit du Mossad",
+      "resume": "En janvier 2026, la justice libanaise a inculpé quatre personnes, dont trois en fuite, selon un responsable judiciaire cité par l'AFP. Elles sont accusées d'avoir travaillé pour le Mossad et enlevé Ahmad Shukr, officier retraité de la Sûreté générale, disparu en décembre 2025. Aucune réponse israélienne ne figure dans les articles lus.",
+      "details": "Chronologie. Ahmad Shukr a disparu en décembre 2025 dans la Bekaa, près de Zahlé, où il aurait été attiré. Son frère Hassan, tué en 1988 dans un combat entre forces israéliennes et combattants locaux, est soupçonné d'avoir participé à la capture de Ron Arad, navigateur israélien disparu au Liban en 1986.\n\nCe que dit la justice libanaise. Un Libanais est arrêté et inculpé. Trois autres personnes sont inculpées mais en fuite : une Libanaise, un Franco-Libanais et un Syro-Suédois. Les quatre sont accusés d'avoir communiqué avec le Mossad et travaillé pour lui contre de l'argent, puis d'avoir enlevé l'officier. Le responsable cité par l'AFP parle sous anonymat.\n\nCe que disent les enquêteurs à Asharq Al-Awsat. Une source judiciaire décrit des appels inhabituels, au Liban et vers l'étranger, avant la disparition. Une caméra aurait filmé une voiture au lieu du rendez-vous, revue la nuit même sur la route de l'aéroport de Beyrouth. Un Suédois soupçonné aurait quitté le pays quelques heures après.\n\nCe que dit la famille. Un autre frère refuse tout rapprochement avec Fouad Shukr, chef du Hezbollah tué par Israël en 2024. Il dit que le retraité restait chez lui et jouait aux cartes.\n\nInconnus. Le sort d'Ahmad Shukr n'est pas établi. La date exacte des inculpations n'apparaît pas dans la page lue, qui situe l'enlèvement au mois précédent. Les quatre personnes sont présumées innocentes.",
+      "tweet": "🇱🇧🇮🇱👁️ ESPIONNAGE | Le Liban accuse quatre personnes d'avoir ENLEVÉ un officier retraité pour le Mossad.\n\nTrois sont en fuite, dit une source judiciaire à l'AFP.\n\n➡️ Mon avis : le Mossad cherche toujours son pilote perdu en 1986.",
+      "image": null,
+      "veille": "liban",
+      "territoire": "interieur",
+      "lieu": "Zahlé",
+      "province": "BEK",
+      "pays": "Liban",
+      "lat": 33.85,
+      "lon": 35.9,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Israël (Mossad), selon la justice libanaise"
+      ],
+      "cibles": [
+        "Officier retraité de la Sûreté générale"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Un suspect aurait quitté le Liban quelques heures après la disparition.",
+        "L'officier est à la retraite et son lien avec l'affaire Arad passe par un frère mort en 1988.",
+        "Trois des quatre inculpés sont hors d'atteinte, ce qui empêche de vérifier le récit."
+      ],
+      "hypotheses": [
+        "Le Mossad a monté l'enlèvement pour obtenir des renseignements sur Ron Arad.",
+        "Un mobile financier ou un règlement de comptes est habillé en affaire d'espionnage.",
+        "Les enquêteurs ont vu juste sur l'enlèvement, mais pas sur le commanditaire."
+      ],
+      "dossier": null,
+      "tags": [
+        "Mossad",
+        "Ron Arad",
+        "enlèvement",
+        "Bekaa"
+      ],
+      "sources": [
+        {
+          "titre": "Lebanon charges 4 alleged Mossad agents accused of kidnapping official with ties to capture of Ron Arad",
+          "media": "The Times of Israel (AFP)",
+          "url": "https://www.timesofisrael.com/liveblog_entry/lebanon-charges-4-alleged-mossad-agents-accused-of-kidnapping-official-with-ties-to-capture-of-ron-arad/",
+          "date": "2026-01-01"
+        },
+        {
+          "titre": "New Evidence Bolsters Theory of Mossad Role in Abduction of Retired Lebanese Officer",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5224858",
+          "date": "2025-12-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.470Z",
+      "maj": "2026-12-03T22:09:11.470Z"
+    },
+    {
       "id": "2026-01-02-pakistan-perpetuite-contumace-commentateur-canada",
       "date": "2026-01-02",
       "date_precision": "jour",
@@ -3047,7 +3110,7 @@
       "titre": "Pologne : le rapport sur la cyberattaque des énergies divise les experts entre deux groupes liés à la Russie",
       "resume": "En janvier 2026, deux rapports ont décrit l'attaque destructrice du 29 décembre 2025 contre plus de 30 parcs éoliens et solaires et une centrale de chaleur polonaise. CERT Polska la rapproche de Static Tundra. L'entreprise ESET l'attribue à Sandworm avec une confiance moyenne. L'électricité et le chauffage n'ont pas été coupés.",
       "details": "Chronologie. Les attaques ont eu lieu le 29 décembre 2025, par temps froid. Elles visaient plus de 30 parcs éoliens et solaires, une entreprise et une centrale qui chauffe près d'un demi-million de clients. ESET a publié son attribution le 23 janvier 2026. Le rapport de CERT Polska date du 30 janvier, selon la presse.\n\nCe que dit CERT Polska. Le but était purement destructeur. L'organisme compare l'action à un incendie criminel. Les pirates ont endommagé des contrôleurs et effacé des fichiers. Les parcs ont perdu le contact avec le gestionnaire du réseau, mais ont continué à produire. À la centrale, une longue infiltration et un vol d'informations avaient précédé l'attaque. Un logiciel de protection a bloqué l'effacement des données. L'infrastructure utilisée ressemble beaucoup à celle du groupe connu sous le nom de Static Tundra ou Berserk Bear. Ce serait sa première action destructrice décrite publiquement.\n\nCe que dit ESET. L'entreprise relie le logiciel effaceur, DynoWiper, à Sandworm, un groupe aligné sur la Russie. Elle parle d'une confiance moyenne, à cause de méthodes semblables. Elle note que l'attaque tombe dix ans après la panne provoquée en Ukraine en 2015.\n\nL'autre version. Les deux textes lus ne donnent aucune réponse russe. Le Kremlin nie en général mener une campagne de sabotage en Europe, rappelle AP dans une autre affaire.\n\nInconnus. Les deux attributions diffèrent. L'auteur exact et son service ne sont pas établis. Aucune inculpation n'est mentionnée.",
-      "tweet": "🇵🇱🇷🇺 CYBERATTAQUE | En plein froid, des pirates ont voulu DÉTRUIRE les données d'une centrale chauffant près de 500 000 clients en Pologne.\n\nEffacement bloqué ; deux groupes suspectés.\n\n➡️ Le chauffage est devenu une cible.",
+      "tweet": "🇵🇱🇷🇺👁️ CYBERATTAQUE | En plein froid, des pirates ont voulu DÉTRUIRE les données d'une centrale chauffant près de 500 000 clients en Pologne.\n\nEffacement bloqué ; deux groupes suspectés.\n\n➡️ Le chauffage est devenu une cible.",
       "image": null,
       "veille": "pologne",
       "territoire": "cyber",
@@ -3103,7 +3166,7 @@
       "suivi": "a-surveiller",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.487Z",
-      "maj": "2026-12-03T22:08:21.487Z"
+      "maj": "2026-12-03T22:09:11.684Z"
     },
     {
       "id": "2026-02-01-fr-hydras-danbau-vietnam-municipales",
@@ -3715,7 +3778,7 @@
       "titre": "La Norvège révèle que Salt Typhoon, groupe attribué à la Chine, a compromis des équipements réseau du pays",
       "resume": "Le 6 février 2026, la police de sécurité norvégienne, le PST, a révélé que le groupe Salt Typhoon avait exploité des équipements réseau vulnérables en Norvège. Les organisations touchées ne sont pas nommées. Aucune réponse chinoise n'apparaît dans les sources lues.",
       "details": "Chronologie. La révélation figure dans l'évaluation annuelle des menaces du PST, publiée le 6 février 2026. Les articles lus ne précisent pas la date des intrusions.\n\nCe que dit le PST. Le groupe a exploité des équipements réseau vulnérables. Le service décrit la menace chinoise comme importante et dit qu'elle passe surtout par le cyberespace. Il affirme que les services chinois ont renforcé leurs moyens en Norvège, par des opérations informatiques et par des sources humaines. Selon lui, la Chine se sert aussi de projets de recherche communs pour son armée. Sa directrice, Beate Gangås, parle de la situation de sécurité la plus grave depuis la Seconde Guerre mondiale. Le PST maintient cependant que la Russie est la principale menace pour le pays.\n\nCe qu'est Salt Typhoon. Les États-Unis et leurs alliés donnent ce nom à une campagne d'espionnage qu'ils attribuent à la Chine. Elle vise surtout les télécommunications. Des responsables américains disent qu'elle a permis d'intercepter des échanges de politiciens pendant la campagne de 2024. Plus d'une douzaine de pays ont accusé trois entreprises chinoises de l'avoir aidée.\n\nL'autre version. Les deux articles lus ne contiennent aucune réponse de la Chine. L'ambassade de Norvège aux États-Unis n'a pas répondu tout de suite à TechCrunch.\n\nInconnus. Le nombre et le nom des victimes, les données prises et la durée de l'accès ne sont pas donnés. Les preuves techniques non plus.",
-      "tweet": "🇳🇴🇨🇳 CYBERATTAQUE | Les pirates de Salt Typhoon, attribués à Pékin, ont PERCÉ des équipements réseau en Norvège, affirme le PST.\n\nVictimes non nommées (The Record).\n\n➡️ Taire les victimes laisse le public dans le noir.",
+      "tweet": "🇳🇴🇨🇳👁️ CYBERATTAQUE | Les pirates de Salt Typhoon, attribués à Pékin, ont PERCÉ des équipements réseau en Norvège, affirme le PST.\n\nVictimes non nommées (The Record).\n\n➡️ Taire les victimes laisse le public dans le noir.",
       "image": null,
       "veille": "norvege",
       "territoire": "cyber",
@@ -3769,7 +3832,7 @@
       "suivi": "a-surveiller",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:11.719Z"
     },
     {
       "id": "2026-02-06-ps-enquete-zamzam-milice",
@@ -6251,7 +6314,7 @@
       "titre": "Le Danemark cite la Russie, mais aussi les États-Unis et la Chine, parmi les risques d'ingérence avant ses élections",
       "resume": "Le 27 février 2026, le renseignement danois a averti d'un risque d'ingérence avant les élections du 24 mars. La Russie est citée comme première menace. Les États-Unis et la Chine figurent aussi parmi les sources possibles, sur fond de tensions au Groenland. Ce texte annonce un risque, sans établir d'ingérence.",
       "details": "Chronologie. La première ministre Mette Frederiksen a convoqué des élections anticipées à la fin de février 2026. L'avertissement a été publié le vendredi 27 février, en vue du vote du 24 mars. En décembre, le renseignement militaire avait déjà cité les États-Unis comme risque possible pour la sécurité, une première.\n\nCe que dit l'évaluation. Selon les médias qui citent Bloomberg, il est hautement probable que Moscou voie le Danemark comme une cible prioritaire, à cause de son aide à l'Ukraine. L'attention américaine portée au royaume crée de nouvelles lignes de conflit. La Russie et la Chine peuvent s'en servir pour exercer une influence. Une ingérence liée aux États-Unis pourrait venir d'acteurs très divers, dont certains sans lien officiel avec le gouvernement américain. Les moyens cités sont la désinformation, des cyberattaques limitées et des campagnes touchant des candidats.\n\nLe contexte. Donald Trump avait renouvelé en janvier ses revendications sur le Groenland. Copenhague et Washington menaient des discussions pour calmer la situation.\n\nL'autre version. Les articles lus ne donnent aucune réponse de Washington, de Moscou ou de Pékin à cette évaluation.\n\nInconnus. Le texte danois n'a pas été lu directement. Les trois articles sont secondaires et deux s'appuient sur Bloomberg. Aucun ne dit si une ingérence a été observée pendant la campagne, ni qui serait en cause. Une menace évaluée n'est pas un fait accompli. La position sur la carte est celle de la capitale.",
-      "tweet": "🇩🇰🇺🇸 INGÉRENCE | Avant ses élections, le Danemark a cité un ALLIÉ, les États-Unis, parmi les risques d'ingérence.\n\nLa Russie reste la première menace (Bloomberg). Aucun fait établi.\n\n➡️ Convoiter le Groenland abîme la confiance.",
+      "tweet": "🇩🇰🇺🇸👁️ INGÉRENCE | Avant ses élections, le Danemark a cité un ALLIÉ, les États-Unis, parmi les risques d'ingérence.\n\nLa Russie reste la première menace (Bloomberg). Aucun fait établi.\n\n➡️ Convoiter le Groenland abîme la confiance.",
       "image": null,
       "veille": "danemark",
       "territoire": "interieur",
@@ -6313,7 +6376,7 @@
       "suivi": "clos",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:11.753Z"
     },
     {
       "id": "2026-02-27-fr-viginum-storm1516-faux-sites-locaux",
@@ -6713,6 +6776,70 @@
       "maj": "2026-12-03T19:54:51.260Z"
     },
     {
+      "id": "2026-03-01-qatar-camaro-dragon-plugx",
+      "date": "2026-03-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Qatar : des pirates liés à la Chine piègent des cibles avec de fausses nouvelles de guerre, selon Check Point",
+      "resume": "Check Point Research a repéré, dès le 1er mars 2026, des campagnes d'espionnage informatique contre des entités au Qatar. De prétendues photos d'une frappe à Bahreïn installaient le logiciel espion PlugX; la société relie cette piste à Camaro Dragon, groupe associé à la Chine. Aucune victime confirmée ni réponse de Pékin ne figure dans les textes lus.",
+      "details": "Chronologie. La guerre régionale s'ouvre le 28 février. Dès le lendemain, Check Point voit circuler une archive présentée comme des photos des dégâts d'un missile iranien près de la base américaine de Bahreïn. Un second appât, « Strike at Gulf oil and gas facilities.zip », sert dans une campagne distincte.\n\nComment ça marche. Le premier fichier contacte un serveur piraté, puis détourne un programme légitime de Baidu pour lancer PlugX. Ce logiciel permet de voler des fichiers, de capturer l'écran, d'enregistrer les touches et de commander l'appareil à distance. Le second se fait passer pour le gouvernement israélien avec du contenu de mauvaise qualité produit par IA. Il détourne une pièce du lecteur d'écran NVDA.\n\nCe que dit Check Point. La clé de configuration et une clé datée, 20260301@@@, ressemblent à celles de campagnes déjà attribuées à Camaro Dragon. Le même procédé avait visé des cibles militaires turques à la fin de décembre. Pour la seconde campagne, le Qatar n'est que la cible présumée.\n\nLimites. Hackread reprend l'analyse de Check Point : ce n'est pas une enquête indépendante. Check Point est une entreprise israélienne de sécurité informatique, dans une région en guerre.\n\nInconnus. Les organisations visées ne sont pas nommées et rien n'établit qu'elles ont été infiltrées. Les textes lus ne contiennent ni réaction de la Chine ni confirmation du Qatar.",
+      "tweet": "🇶🇦🇨🇳👁️ CYBERATTAQUE | De FAUSSES photos de guerre cachaient un logiciel espion visant le Qatar, dès le lendemain du début du conflit.\n\nCheck Point accuse un groupe lié à la Chine. Aucune victime connue.\n\n➡️ La guerre sert d'hameçon.",
+      "image": null,
+      "veille": "qatar",
+      "territoire": "cyber",
+      "lieu": "Qatar",
+      "province": null,
+      "pays": "Qatar",
+      "lat": 25.3,
+      "lon": 51.2,
+      "categorie": "cyber",
+      "acteurs": [
+        "Camaro Dragon (lié à la Chine, selon Check Point)"
+      ],
+      "cibles": [
+        "Entités au Qatar",
+        "Secteur du pétrole et du gaz"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "L'appât est prêt un jour après le début de la guerre.",
+        "La clé de déchiffrement porte la date du jour, signe d'un outil préparé en vitesse.",
+        "Un groupe lié à la Chine vise un fournisseur d'énergie en pleine crise."
+      ],
+      "hypotheses": [
+        "Pékin veut connaître l'effet de la guerre sur le gaz et les bases américaines.",
+        "Un autre groupe réutilise PlugX, outil partagé par plusieurs équipes.",
+        "Une campagne ordinaire a simplement changé de sujet d'appât."
+      ],
+      "dossier": null,
+      "tags": [
+        "PlugX",
+        "Camaro Dragon",
+        "Chine",
+        "hameçonnage"
+      ],
+      "sources": [
+        {
+          "titre": "China-Nexus Activity Against Qatar Observed Amid Expanding Regional Tensions",
+          "media": "Check Point Research",
+          "url": "https://blog.checkpoint.com/research/china-nexus-activity-against-qatar-observed-amid-expanding-regional-tensions/",
+          "date": "2026-03-01"
+        },
+        {
+          "titre": "China-Linked Hackers Hit Qatar with Backdoor Disguised as War News",
+          "media": "Hackread",
+          "url": "https://hackread.com/china-hackers-qatar-backdoor-fake-war-news/",
+          "date": "2026-03-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
+    },
+    {
       "id": "2026-03-02-bulletin-cybermenace-iran",
       "date": "2026-03-02",
       "date_precision": "jour",
@@ -7067,6 +7194,81 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.866Z",
       "maj": "2026-12-03T20:25:03.792Z"
+    },
+    {
+      "id": "2026-03-03-qatar-cellules-gardiens-revolution",
+      "date": "2026-03-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Qatar : dix suspects arrêtés dans deux cellules attribuées aux Gardiens de la révolution; Téhéran dément",
+      "resume": "Le 3 mars 2026, le Qatar a annoncé l'arrestation de dix personnes accusées d'agir pour les Gardiens de la révolution iraniens. Sept auraient espionné des sites vitaux et militaires, trois préparaient des sabotages et avaient appris à utiliser des drones, selon Doha, qui parle d'aveux. Un porte-parole iranien nie les accusations.",
+      "details": "Chronologie. L'annonce vient quelques jours après le début des frappes américaines et israéliennes contre l'Iran, le 28 février, et des tirs iraniens vers le Golfe. En avril, une émission d'Al Jazeera donne des détails et les deux versions.\n\nCe que dit Doha. La Sûreté de l'État affirme avoir saisi des coordonnées d'installations sensibles et du matériel de communication. Les suspects auraient reconnu leurs liens avec les Gardiens. Un résident asiatique, recruté en Irak en 2024 selon le porte-parole Majed al-Ansari, aurait formé les cellules. La première devait mener des sabotages si une guerre éclatait, avec des explosifs et des drones introduits par la mer. La seconde recevait de l'argent et des appareils pour photographier des sites. L'enquête aurait commencé en 2024.\n\nCe que dit Téhéran. Le porte-parole Esmaïl Baghaï juge les affirmations difficiles à confirmer, évoque les bonnes relations avec Doha et nie les accusations contre l'Iran. Majed al-Ansari répond que les services n'ont peut-être pas informé son homologue.\n\nLecture d'experts. Mahjoob Zweiri, de l'Université du Qatar, s'étonne que cela touche le Qatar, médiateur entre Téhéran et Washington.\n\nInconnus. Les identités, les preuves complètes et les conditions des aveux ne sont pas publiques dans les textes lus. Al Jazeera est financée par le Qatar. Aucun procès n'est décrit; les suspects sont présumés innocents.",
+      "tweet": "🇶🇦🇮🇷👁️ ESPIONNAGE | Le Qatar arrête dix AGENTS présumés de l'Iran : sept espions et trois saboteurs formés aux drones.\n\nIls ont avoué, dit Doha. L'Iran dément.\n\n➡️ Mon avis : Téhéran espionnait son propre médiateur.",
+      "image": null,
+      "veille": "qatar",
+      "territoire": "interieur",
+      "lieu": "Doha",
+      "province": "DOH",
+      "pays": "Qatar",
+      "lat": 25.29,
+      "lon": 51.53,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Iran (Gardiens de la révolution), selon le Qatar"
+      ],
+      "cibles": [
+        "Sites militaires et vitaux du Qatar"
+      ],
+      "statut": "dementi",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'enquête aurait commencé en 2024, mais l'annonce arrive en pleine guerre.",
+        "La cible est l'un des rares médiateurs proches de Téhéran dans le Golfe.",
+        "Les aveux ne sont connus que par l'État qui les a recueillis."
+      ],
+      "hypotheses": [
+        "Les Gardiens avaient placé des cellules dormantes en cas de guerre.",
+        "Doha a publié au bon moment un dossier ancien pour répondre aux tirs iraniens.",
+        "Certains suspects filmaient des sites sans lien avec un service étranger."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "Gardiens de la révolution",
+        "sabotage",
+        "drones"
+      ],
+      "sources": [
+        {
+          "titre": "Qatar State Security announces the apprehension of two cells affiliated with the Iranian Revolutionary Guard",
+          "media": "The Peninsula",
+          "url": "https://thepeninsulaqatar.com/article/04/03/2026/qatar-state-security-announces-the-arrest-of-two-cells-affiliated-with-the-iranian-revolutionary-guard",
+          "date": "2026-03-04"
+        },
+        {
+          "titre": "Qatar announces arrest of Iran's IRGC sleeper cells",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/3/3/qatar-announces-arrest-of-iranian-irgc-sleeper-cells",
+          "date": "2026-03-03"
+        },
+        {
+          "titre": "Détails de l'arrestation de deux cellules des Gardiens de la révolution au Qatar (en arabe)",
+          "media": "Al Jazeera Net",
+          "url": "https://www.aljazeera.net/news/2026/4/11/%d8%b4%d8%a7%d9%87%d8%af-%d8%aa%d9%81%d8%a7%d8%b5%d9%8a%d9%84-%d8%b6%d8%a8%d8%b7-%d8%ae%d9%84%d9%8a%d8%aa%d9%8a%d9%86-%d8%aa%d8%a7%d8%a8%d8%b9%d8%aa%d9%8a%d9%86-%d9%84%d9%84%d8%ad%d8%b1%d8%b3",
+          "date": "2026-04-11"
+        },
+        {
+          "titre": "A long and troubled trail: Qatar's IRGC cell arrests strain Iran relations",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/3/5/a-long-and-troubled-trail-qatars-irgc-cell-arrests-strain-iran-relations",
+          "date": "2026-03-05"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
     },
     {
       "id": "2026-03-03-ru-arctic-metagaz-mediterranee",
@@ -7533,6 +7735,77 @@
       "maj": "2026-12-03T20:25:21.173Z"
     },
     {
+      "id": "2026-03-06-liban-nabi-chit-commando-ron-arad",
+      "date": "2026-03-06",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Liban : un commando israélien fouille une tombe à Nabi Chit; l'armée libanaise l'accuse d'avoir porté ses uniformes",
+      "resume": "Dans la nuit du 6 au 7 mars 2026, un commando israélien héliporté a cherché à Nabi Chit les restes de Ron Arad, disparu en 1986, sans les trouver, selon l'armée israélienne. Le chef de l'armée libanaise affirme que la force portait des uniformes libanais et utilisait des ambulances aux signes d'un organisme du Hezbollah. Le ministère libanais de la Santé compte au moins 41 morts dans le secteur.",
+      "details": "Chronologie. Le soir du 6 mars, l'armée libanaise repère quatre hélicoptères israéliens près de la frontière syrienne. Deux déposent une force qui gagne Nabi Chit. Un habitant, cité par l'Associated Press sous anonymat, dit que les soldats ont ouvert une tombe dans un cimetière avant de repartir. Les frappes durent jusque vers 3 heures, selon l'armée libanaise.\n\nCe que dit Israël. L'armée parle d'une « occasion opérationnelle » née d'un ordre d'évacuation et de renseignements. Elle n'a rien trouvé sur Ron Arad, mais dit pouvoir écarter une piste. Elle ne déclare aucun blessé, dit que personne n'a tiré sur ses soldats et précise que quiconque s'approchait a été touché.\n\nCe que dit le Liban. Le général Rodolphe Haykal accuse la force d'avoir porté des uniformes de l'armée libanaise et utilisé des ambulances portant les signes du Comité islamique de la santé, lié au Hezbollah. Trois soldats libanais sont morts. Le bilan du ministère de la Santé est passé de 16 à au moins 41 morts, à Nabi Chit et aux environs.\n\nCe que dit le Hezbollah. Le groupe affirme avoir ouvert le feu près du cimetière et compte une quarantaine de frappes destinées à couvrir le retrait. Israël contredit ce récit du combat.\n\nInconnus. Aucune image indépendante des uniformes ou des ambulances n'est décrite dans les articles lus, ni réponse israélienne sur ce point. La part des morts due au raid lui-même n'est pas établie.",
+      "tweet": "🇱🇧🇮🇱👁️ SÉCURITÉ | Un commando israélien a creusé une TOMBE au Liban pour chercher un pilote disparu en 1986, dit un témoin. Rien trouvé.\n\nIl portait des uniformes libanais, accuse l'armée du Liban.\n\nBilan libanais : au moins 41 morts.",
+      "image": null,
+      "veille": "liban",
+      "territoire": "interieur",
+      "lieu": "Nabi Chit",
+      "province": "BEK",
+      "pays": "Liban",
+      "lat": 33.87,
+      "lon": 36.11,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Israël (armée)"
+      ],
+      "cibles": [
+        "Cimetière de Nabi Chit",
+        "Armée libanaise",
+        "Habitants"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le chef de l'armée libanaise décrit un camouflage en uniformes libanais et en ambulances, sans preuve publiée.",
+        "Israël dit n'avoir essuyé aucun tir, alors que le Hezbollah et l'armée libanaise parlent d'affrontements.",
+        "Une force entière est engagée pour des restes vieux de quarante ans, en pleine guerre."
+      ],
+      "hypotheses": [
+        "Israël a saisi l'occasion de la guerre pour vérifier un renseignement sur Ron Arad.",
+        "L'accusation sur les uniformes vient de témoignages confus, de nuit.",
+        "La recherche de la dépouille servait aussi à recueillir d'autres renseignements."
+      ],
+      "dossier": null,
+      "tags": [
+        "Nabi Chit",
+        "Ron Arad",
+        "commando",
+        "uniformes"
+      ],
+      "sources": [
+        {
+          "titre": "Dozens killed in Lebanon as Israel searches for signs of navigator missing for 40 years",
+          "media": "Associated Press (KSAT)",
+          "url": "https://www.ksat.com/news/world/2026/03/07/dozens-killed-in-lebanon-as-israel-searches-for-signs-of-navigator-missing-for-40-years/",
+          "date": "2026-03-07"
+        },
+        {
+          "titre": "Israeli army conducted unsuccessful night commando operation in Nabi Sheet",
+          "media": "L'Orient Today",
+          "url": "https://today.lorientlejour.com/article/1497931/israeli-army-conducts-nighttime-commando-operation-in-nabi-sheet-bekaa-what-to-know.html",
+          "date": "2026-03-07"
+        },
+        {
+          "titre": "IDF says Ron Arad's body not found during rare airborne raid in east Lebanon",
+          "media": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/idf-says-ron-arads-body-not-found-during-rare-airborne-raid-in-east-lebanon/",
+          "date": "2026-03-07"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.471Z",
+      "maj": "2026-12-03T22:09:11.471Z"
+    },
+    {
       "id": "2026-03-06-synagogues-vaughan-toronto-fusillades",
       "date": "2026-03-06",
       "date_precision": "jour",
@@ -7644,7 +7917,7 @@
       "titre": "Oslo : une bombe explose à l'ambassade des États-Unis, la police examine l'hypothèse d'une commande étatique",
       "resume": "Le 8 mars 2026, un engin artisanal a explosé à l'entrée consulaire de l'ambassade des États-Unis à Oslo, sans faire de blessé. Trois frères et leur mère ont été placés en détention. La police n'exclut pas une commande d'un État. L'Iran nie toute implication.",
       "details": "Chronologie. L'explosion s'est produite tôt le dimanche 8 mars. La police a vite écarté une grenade et parlé d'un engin artisanal puissant. Le 11 mars, trois frères dans la vingtaine, citoyens norvégiens inconnus de la police, ont été arrêtés. Le 13 mars, un tribunal a placé les trois frères et leur mère en détention pour quatre semaines au plus.\n\nCe que dit la police. Les trois hommes sont mis en cause pour attentat terroriste à la bombe. L'un aurait posé l'engin, les deux autres l'auraient aidé. La police étudie trois pistes : une commande d'un acteur étatique, des réseaux criminels ou une action de leur propre initiative. Elle dit n'en privilégier aucune. Le FBI et le PST participent.\n\nLa défense. Un des hommes a reconnu avoir posé un engin. Les trois autres suspects nient, selon leurs avocats cités par Reuters.\n\nLa piste iranienne. Une vidéo mise en ligne sur la page Google Maps de l'ambassade, vers l'heure de l'explosion, semblait montrer l'ancien guide suprême iranien. Elle a été retirée et une enquête distincte est ouverte. Le PST avait averti en février que l'Iran pouvait utiliser des réseaux criminels. L'ambassadeur d'Iran, Alireza Jahangiri, nie et juge inacceptable que son pays soit montré du doigt.\n\nInconnus. Aucun lien avec un État n'est établi dans les sources lues. Elles s'arrêtent à mars et ne donnent ni le motif, ni l'issue judiciaire. Les suspects sont présumés innocents.",
-      "tweet": "🇳🇴🇺🇸 TERRORISME | Une BOMBE a explosé à l'ambassade américaine d'Oslo ; la police examine, entre autres, une commande d'État.\n\nTrois frères et leur mère détenus. L'Iran nie (Al Jazeera).\n\n➡️ Mon avis : il faut trouver s'il y a un donneur d'ordre.",
+      "tweet": "🇳🇴🇺🇸👁️ TERRORISME | Une BOMBE a explosé à l'ambassade américaine d'Oslo ; la police examine, entre autres, une commande d'État.\n\nTrois frères et leur mère détenus. L'Iran nie (Al Jazeera).\n\n➡️ Mon avis : il faut trouver s'il y a un donneur d'ordre.",
       "image": null,
       "veille": "norvege",
       "territoire": "interieur",
@@ -7703,7 +7976,7 @@
       "suivi": "en-cours",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:11.789Z"
     },
     {
       "id": "2026-03-09-critiques-inuit-investissements-chinois-arctique",
@@ -7944,6 +8217,70 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.503Z",
       "maj": "2026-12-03T20:25:21.224Z"
+    },
+    {
+      "id": "2026-03-09-qatar-313-arrestations-videos",
+      "date": "2026-03-09",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Qatar : 313 personnes arrêtées pour avoir filmé ou commenté les attaques iraniennes",
+      "resume": "Le 9 mars 2026, le ministère qatari de l'Intérieur a annoncé l'arrestation de 313 personnes de diverses nationalités. Il leur reproche d'avoir filmé et diffusé des vidéos non autorisées, ainsi que des rumeurs et des informations trompeuses. Ni exemples de contenus faux ni version des personnes arrêtées ne figurent dans les textes lus.",
+      "details": "Chronologie. Pendant les premiers jours d'attaques iraniennes contre les pays du Golfe, des vidéos de missiles et de dégâts circulent en ligne. Le 9 mars, Doha annonce 313 arrestations faites par le service chargé des crimes économiques et informatiques.\n\nCe que dit le ministère. Les personnes auraient filmé et diffusé des images non autorisées, publié des informations trompeuses et des rumeurs, et cherché à inquiéter le public. Des mesures judiciaires et administratives ont été prises. Le ministère demande de ne rien filmer ni publier et de s'en tenir aux sources officielles. Il promet d'agir sans hésiter contre les autres.\n\nAilleurs dans le Golfe. Selon Dawn, Bahreïn a arrêté quatre personnes pour des vidéos et de fausses nouvelles. Le Koweït en a arrêté trois pour une vidéo moqueuse. Aux Émirats, le procureur général a interdit de filmer ou de diffuser des lieux touchés. Malgré ces avertissements, les images ont continué de circuler.\n\nCe que l'annonce mélange. Elle place dans la même liste l'image réelle d'un événement et la fausse rumeur. Le partage entre les deux groupes n'est pas donné.\n\nInconnus. Le nombre de personnes poursuivies, leurs nationalités, les peines et les libérations ne sont pas connus ici. Aucun avocat, aucune famille et aucune organisation de défense des droits n'est cité. Les personnes arrêtées sont présumées innocentes, et aucun lien avec un service étranger n'est avancé.",
+      "tweet": "🇶🇦👁️ RÉPRESSION | Le Qatar a arrêté 313 PERSONNES pour des vidéos et des « rumeurs » pendant les attaques iraniennes.\n\nImages réelles et fausses nouvelles sont mises dans le même sac par le ministère.\n\n➡️ Filmer un missile ne l'a jamais lancé.",
+      "image": null,
+      "veille": "qatar",
+      "territoire": "interieur",
+      "lieu": "Doha",
+      "province": "DOH",
+      "pays": "Qatar",
+      "lat": 25.29,
+      "lon": 51.53,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Qatar (ministère de l'Intérieur)"
+      ],
+      "cibles": [
+        "Résidents de diverses nationalités",
+        "Liberté d'informer"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "313 arrestations sont annoncées quelques jours seulement après les premiers tirs.",
+        "Les images réelles et les fausses rumeurs sont traitées ensemble.",
+        "Aucun exemple de mensonge n'est donné au public."
+      ],
+      "hypotheses": [
+        "Doha veut empêcher l'ennemi de régler ses tirs grâce aux vidéos.",
+        "Le pouvoir protège son image de lieu sûr.",
+        "La plupart des personnes ont été vite relâchées après un simple avertissement."
+      ],
+      "dossier": null,
+      "tags": [
+        "vidéos",
+        "censure",
+        "Iran",
+        "Golfe"
+      ],
+      "sources": [
+        {
+          "titre": "Interior Ministry announces arrest of 313 persons for filming and circulating misleading information",
+          "media": "Gulf Times",
+          "url": "https://www.gulf-times.com/article/722126/qatar/interior-ministry-announces-arrest-of-313-persons-for-filming-and-circulating-misleading-information",
+          "date": "2026-03-09"
+        },
+        {
+          "titre": "Qatar arrests 313 people for sharing footage, 'misleading information' amid attacks by Iran",
+          "media": "Dawn",
+          "url": "https://www.dawn.com/news/1980165",
+          "date": "2026-03-09"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
     },
     {
       "id": "2026-03-09-sante-domicile-ontario-rancongiciel-rancon",
@@ -9122,6 +9459,87 @@
       "maj": "2026-12-03T20:25:03.920Z"
     },
     {
+      "id": "2026-03-14-emirats-arrestations-videos-attaques",
+      "date": "2026-03-14",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Émirats : touristes et résidents arrêtés pour des images des attaques iraniennes",
+      "resume": "Le 14 mars 2026, la police d'Abou Dhabi a annoncé 45 arrestations pour avoir filmé des lieux d'attaques ou diffusé des informations trompeuses. L'organisme Detained in Dubai parlait alors de 21 personnes accusées, dont un touriste britannique de 60 ans. L'État dit vouloir éviter la panique; l'organisme dénonce des lois trop dures.",
+      "details": "Chronologie. Au début de mars, le procureur général interdit de filmer ou de partager des images des dégâts causés par des missiles. Le 14 mars, la police d'Abou Dhabi annonce 45 arrestations de personnes de diverses nationalités. Le 20 mars, un titre de l'AFP repris par CTV parle de plus de 100 arrestations dans l'émirat.\n\nCe que disent les autorités. La police reproche aux personnes d'avoir filmé des lieux et diffusé des informations trompeuses qui pouvaient agiter l'opinion. Le procureur affirme que ces images peuvent semer la panique et donner une fausse idée du pays.\n\nCe que dit Detained in Dubai. Sa dirigeante, Radha Stirling, cite un Britannique poursuivi même s'il avait effacé sa vidéo sur demande, une employée de maison philippine arrêtée pour une photo et un marin vietnamien arrêté à Fujaïrah pour une vidéo tournée hors du pays. Elle dit qu'un influenceur a seulement dû effacer et corriger la sienne. Elle a estimé ensuite entre 50 et 70 le nombre de Britanniques détenus.\n\nCe que dit Londres. Le Foreign Office évoque un « petit nombre » de personnes; selon The Independent, cinq recevaient une aide consulaire. Les Britanniques ne sont pas tenus de signaler leur détention.\n\nInconnus. Le total national et les condamnations ne sont pas établis. Les récits individuels viennent de l'organisme. Les personnes sont présumées innocentes, et les textes lus ne leur prêtent aucun lien avec un service étranger.",
+      "tweet": "🇦🇪👁️ RÉPRESSION | Aux Émirats, filmer un missile peut mener en PRISON : 45 arrestations annoncées d'un coup à Abou Dhabi.\n\nUn touriste de 60 ans a effacé sa vidéo, mais reste accusé, dit une ONG.\n\n➡️ L'État protège d'abord sa carte postale.",
+      "image": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Abou Dhabi",
+      "province": "ABU",
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Émirats arabes unis (police et parquet)"
+      ],
+      "cibles": [
+        "Touristes, résidents et influenceurs"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Un homme est poursuivi après avoir effacé sa vidéo, selon une ONG.",
+        "Un influenceur suivi aurait seulement dû corriger la sienne.",
+        "Londres aide cinq personnes, l'ONG estime 50 à 70 Britanniques détenus."
+      ],
+      "hypotheses": [
+        "Les images pouvaient aider l'Iran à corriger ses tirs.",
+        "Les Émirats protègent leur réputation touristique et financière.",
+        "L'ONG compte des personnes brièvement retenues, d'où l'écart de chiffres."
+      ],
+      "dossier": null,
+      "tags": [
+        "vidéos",
+        "censure",
+        "Dubaï",
+        "Abou Dhabi"
+      ],
+      "sources": [
+        {
+          "titre": "Tourists, expats and influencers detained in UAE over digital content showing Iran war impacts, activist says",
+          "media": "CBS News",
+          "url": "https://www.cbsnews.com/news/iran-war-uae-tourists-expats-influencers-detained-social-media-posts/",
+          "date": "2026-03-01"
+        },
+        {
+          "titre": "Abu Dhabi arrests 45 for spreading misinformation, filming attack sites amid Iran strikes",
+          "media": "The Express Tribune",
+          "url": "https://tribune.com.pk/story/2597566/abu-dhabi-arrests-45-for-spreading-misinformation-filming-attack-sites-amid-iran-strikes",
+          "date": "2026-03-01"
+        },
+        {
+          "titre": "Up to 70 Britons detained in UAE over Iran attack footage, campaign group warns",
+          "media": "The Independent (AOL)",
+          "url": "https://www.aol.com/articles/70-britons-detained-uae-over-154755303.html",
+          "date": "2026-01-01"
+        },
+        {
+          "titre": "British tourist in Dubai among 21 people charged in the UAE for sharing missile footage",
+          "media": "The Journal",
+          "url": "https://www.thejournal.ie/21-people-have-been-charged-in-the-uae-for-sharing-missile-footage-6982482-Mar2026/",
+          "date": "2026-03-01"
+        },
+        {
+          "titre": "Abu Dhabi police arrest over 100 for filming, posting 'misleading' info during war",
+          "media": "CTV News (AFP)",
+          "url": "https://www.ctvnews.ca/world/mideast-conflict/article/abu-dhabi-police-arrest-over-100-for-filming-posting-misleading-info-during-war/",
+          "date": "2026-03-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.473Z",
+      "maj": "2026-12-03T22:09:11.473Z"
+    },
+    {
       "id": "2026-03-16-fr-condamnation-martin-ryan-bakou",
       "date": "2026-03-16",
       "date_precision": "jour",
@@ -9508,6 +9926,75 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.874Z",
       "maj": "2026-12-03T20:25:03.942Z"
+    },
+    {
+      "id": "2026-03-18-qatar-expulsion-attaches-iran",
+      "date": "2026-03-18",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Qatar : les attachés militaire et de sécurité iraniens expulsés en 24 heures, deux semaines après l'affaire des cellules",
+      "resume": "Le 18 mars 2026, le Qatar a déclaré indésirables les attachés militaire et de sécurité de l'ambassade d'Iran et leurs équipes, avec 24 heures pour partir. Le ministère invoque les attaques répétées de l'Iran. La décision suit un tir sur le site gazier de Ras Laffan et, deux semaines plus tôt, l'annonce d'arrestations attribuées aux Gardiens de la révolution.",
+      "details": "Chronologie. Le 3 mars, Doha annonce dix arrestations dans deux cellules attribuées aux Gardiens de la révolution. Le 18 mars, après une attaque de missiles contre le site gazier de Ras Laffan, le ministère des Affaires étrangères déclare indésirables l'attaché militaire, l'attaché de sécurité et le personnel de leurs bureaux.\n\nCe que dit Doha. Le ministère dénonce des attaques répétées contre la souveraineté du Qatar, contraires au droit international, à la résolution 2817 du Conseil de sécurité et au bon voisinage. Il annonce d'autres mesures si l'Iran poursuit dans cette voie.\n\nLa version iranienne. Les articles lus ne citent pas de réponse à l'expulsion. Début mars, Téhéran soutenait que ses tirs ne visaient pas le Qatar; le premier ministre qatari a rejeté cet argument devant le ministre iranien Abbas Araghtchi, en renvoyant aux faits constatés sur place.\n\nContexte. L'Iran riposte depuis le 28 février aux frappes d'Israël et des États-Unis en visant aussi des pays du Golfe qui accueillent des bases américaines. Trois jours après Doha, l'Arabie saoudite expulse à son tour l'attaché militaire iranien et quatre autres employés.\n\nInconnus. Le Qatar n'a publié ni nom ni nombre total de personnes expulsées dans les textes lus. Il ne lie pas officiellement ces attachés aux cellules de mars : ce rapprochement relève de l'analyse. L'ambassadeur d'Iran n'est pas visé par la mesure décrite.",
+      "tweet": "🇶🇦🇮🇷👁️ SÉCURITÉ | Le Qatar donne 24 HEURES aux attachés militaire et de sécurité de l'Iran pour partir.\n\nRaison : les attaques répétées de Téhéran, dit Doha. Un site gazier venait d'être touché.\n\n➡️ Le médiateur a claqué la porte.",
+      "image": null,
+      "veille": "qatar",
+      "territoire": "interieur",
+      "lieu": "Doha",
+      "province": "DOH",
+      "pays": "Qatar",
+      "lat": 25.29,
+      "lon": 51.53,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Iran"
+      ],
+      "cibles": [
+        "Ambassade d'Iran à Doha"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "L'expulsion frappe les postes militaires et de sécurité, pas l'ambassadeur.",
+        "Elle suit de deux semaines l'affaire des cellules, sans que Doha fasse le lien.",
+        "Riyad prend presque la même mesure trois jours plus tard."
+      ],
+      "hypotheses": [
+        "Le geste répond d'abord aux tirs contre Ras Laffan.",
+        "Les attachés étaient soupçonnés d'aider les cellules arrêtées, sans annonce publique.",
+        "Les pays du Golfe ont coordonné une pression graduée sur Téhéran."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "expulsion",
+        "attachés",
+        "Ras Laffan"
+      ],
+      "sources": [
+        {
+          "titre": "Qatar declares Iranian military, security attaches 'persona non grata'",
+          "media": "Anadolu",
+          "url": "https://www.aa.com.tr/en/middle-east/qatar-declares-iranian-military-security-attaches-persona-non-grata-/3870653",
+          "date": "2026-03-18"
+        },
+        {
+          "titre": "A long and troubled trail: Qatar's IRGC cell arrests strain Iran relations",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/features/2026/3/5/a-long-and-troubled-trail-qatars-irgc-cell-arrests-strain-iran-relations",
+          "date": "2026-03-05"
+        },
+        {
+          "titre": "Saudi Arabia expels Iran military attache, four embassy staff",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/3/21/saudi-arabia-expels-iran-military-attache-and-four-team-members",
+          "date": "2026-03-21"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
     },
     {
       "id": "2026-03-18-smith-habilitation-scrs-ingerence",
@@ -9937,6 +10424,70 @@
       "maj": "2026-12-03T19:54:52.676Z"
     },
     {
+      "id": "2026-03-20-emirats-reseau-hezbollah-iran-facade",
+      "date": "2026-03-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Émirats : un réseau attribué au Hezbollah et à l'Iran démantelé derrière une façade commerciale; le Hezbollah dément",
+      "resume": "Le 20 mars 2026, la Sûreté de l'État des Émirats a annoncé le démantèlement d'un réseau qu'elle dit financé et dirigé par le Hezbollah et l'Iran, et l'arrestation de ses membres. Il aurait utilisé une fausse activité commerciale et menacé la stabilité financière du pays. Le Hezbollah nie toute présence aux Émirats.",
+      "details": "Chronologie. L'annonce du 20 mars, diffusée par l'agence officielle WAM, tombe alors que l'Iran tire sur les Émirats depuis la fin de février. La même semaine, le Koweït a annoncé l'arrestation de 26 personnes dans deux cellules présumées liées au Hezbollah. Un mois plus tard, un autre groupe est arrêté aux Émirats.\n\nCe que disent les Émirats. La Sûreté de l'État accuse le réseau de blanchiment, de financement du terrorisme et de menace contre la sécurité nationale. Il aurait agi sous une « couverture commerciale fictive », cherché à pénétrer l'économie et exécuté des plans extérieurs. Al Jazeera parlera ensuite d'au moins cinq arrestations.\n\nCe que dit le Hezbollah. Le groupe rejette des « accusations fabriquées ». Il assure n'avoir aucune présence aux Émirats ni dans aucun autre pays, sous une couverture commerciale ou autre.\n\nCe que dit le Liban. Le président Joseph Aoun appelle son homologue émirati. Il condamne l'implication d'éléments du Hezbollah dans des projets de sabotage que les Émirats disent avoir déjoués, selon la présidence libanaise.\n\nLimites. Le communiqué officiel n'a pas pu être ouvert; il est connu par la presse, dont un média israélien. Les textes lus ne montrent ni pièce comptable ni nom de société.\n\nInconnus. Le nombre exact de suspects, leurs nationalités, les montants et la date d'un procès manquent. L'Iran ne répond pas dans l'article lu. Les personnes arrêtées sont présumées innocentes.",
+      "tweet": "🇦🇪🇮🇷👁️ TERRORISME | Une fausse ENTREPRISE aurait servi un réseau du Hezbollah et de l'Iran, accusent les Émirats.\n\nLe Hezbollah dénonce des « accusations fabriquées ».\n\n➡️ Mon avis : Téhéran fait la guerre avec des factures.",
+      "image": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Émirats arabes unis",
+      "province": null,
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "crime-organise",
+      "acteurs": [
+        "Hezbollah, selon les Émirats",
+        "Iran, selon les Émirats"
+      ],
+      "cibles": [
+        "Système financier émirati"
+      ],
+      "statut": "dementi",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'accusation porte sur l'économie, mais le président libanais parle de sabotage.",
+        "Aucune société, aucun montant n'est publié dans les textes lus.",
+        "Le Koweït et les Émirats annoncent des affaires semblables la même semaine."
+      ],
+      "hypotheses": [
+        "Le Hezbollah disposait d'un réseau financier clandestin dans le Golfe.",
+        "Des transferts privés sont présentés comme un complot à cause de la guerre.",
+        "Les pays du Golfe coordonnent leurs annonces pour isoler l'Iran et ses alliés."
+      ],
+      "dossier": null,
+      "tags": [
+        "Hezbollah",
+        "Iran",
+        "blanchiment",
+        "Golfe"
+      ],
+      "sources": [
+        {
+          "titre": "UAE says it dismantled terrorist network funded by Iran and Hezbollah",
+          "media": "The Times of Israel",
+          "url": "https://timesofisrael.com/uae-says-it-dismantled-terrorist-network-funded-by-iran-and-hezbollah/",
+          "date": "2026-03-20"
+        },
+        {
+          "titre": "UAE reports dismantling of Iran-linked 'terror' cell",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/20/uae-reports-dismantling-of-iran-linked-terror-cell",
+          "date": "2026-04-20"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
+    },
+    {
       "id": "2026-03-20-fbi-cisa-hameconnage-signal-services-russes",
       "date": "2026-03-20",
       "date_precision": "jour",
@@ -10350,6 +10901,75 @@
       "origine": "recherche",
       "cree": "2026-12-03T15:50:14.893Z",
       "maj": "2026-12-03T19:54:52.874Z"
+    },
+    {
+      "id": "2026-03-21-arabie-expulsion-attache-militaire-iran",
+      "date": "2026-03-21",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Arabie saoudite : l'attaché militaire iranien et quatre autres employés de l'ambassade expulsés en 24 heures",
+      "resume": "Le 21 mars 2026, Riyad a déclaré indésirables l'attaché militaire iranien, son adjoint et trois autres membres de l'ambassade, avec 24 heures pour partir. Le ministère saoudien invoque les attaques répétées de l'Iran contre son territoire. Aucune réponse iranienne à l'expulsion ne figure dans les textes lus.",
+      "details": "Chronologie. Depuis la fin de février, l'Arabie saoudite dit avoir intercepté la plupart de centaines de missiles et de drones iraniens. L'ambassade américaine à Riyad est touchée par deux drones au début de mars. Le 9 mars, Riyad prévient que la suite des attaques aura un effet profond sur les relations. Le 19 mars, un drone tombe sur une raffinerie près de Yanbu et gêne les chargements de pétrole. Le 21, l'expulsion tombe.\n\nCe que dit Riyad. Le ministère accuse l'Iran de viser la souveraineté du royaume, des infrastructures civiles, des missions diplomatiques et des intérêts économiques. Il dénonce une violation de l'accord de Pékin et de la résolution 2817 du Conseil de sécurité. Il invoque le droit de se défendre prévu par l'article 51 de la Charte des Nations unies. Le ministre Fayçal ben Farhane dit que la confiance est « brisée ».\n\nLa version iranienne. L'Iran dit viser des intérêts américains dans la région. Les articles consultés ne citent pas sa réaction à cette mesure.\n\nContexte. Trois jours plus tôt, le Qatar a expulsé les attachés militaire et de sécurité iraniens. L'Arabie saoudite et l'Iran avaient renoué par l'entremise de la Chine trois ans auparavant.\n\nInconnus. Riyad n'accuse pas publiquement les cinq personnes d'espionnage, et leurs noms ne figurent pas dans les textes lus. L'ambassadeur n'est pas visé : en mai, Reuters écrit que Riyad gardait un contact régulier avec lui.",
+      "tweet": "🇸🇦🇮🇷👁️ SÉCURITÉ | L'Arabie saoudite donne 24 HEURES à l'attaché militaire de l'Iran et à quatre collègues pour partir.\n\nRiyad dénonce des attaques répétées contre son sol.\n\n➡️ La paix signée à Pékin a duré trois ans.",
+      "image": null,
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Riyad",
+      "province": "RIY",
+      "pays": "Arabie saoudite",
+      "lat": 24.71,
+      "lon": 46.68,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Iran"
+      ],
+      "cibles": [
+        "Ambassade d'Iran à Riyad"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Les militaires sont chassés, mais l'ambassadeur reste.",
+        "Riyad se réserve le droit de se défendre, peu avant les frappes secrètes rapportées ensuite par Reuters.",
+        "Doha et Riyad agissent à trois jours d'écart."
+      ],
+      "hypotheses": [
+        "La mesure répond aux attaques contre le pétrole et les villes.",
+        "Riyad coupait un canal militaire avant d'agir en secret.",
+        "Des employés étaient soupçonnés de renseignement, sans accusation publique."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "expulsion",
+        "attaché militaire",
+        "Yanbu"
+      ],
+      "sources": [
+        {
+          "titre": "Saudi Arabia expels Iran military attache, four embassy staff",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/3/21/saudi-arabia-expels-iran-military-attache-and-four-team-members",
+          "date": "2026-03-21"
+        },
+        {
+          "titre": "Saudi Arabia expels Iranian military staff, condemns 'blatant' attacks",
+          "media": "Arab News",
+          "url": "https://www.arabnews.pk/node/2637190",
+          "date": "2026-03-21"
+        },
+        {
+          "titre": "Saudi Arabia launched covert attacks on Iran as regional war widened, sources say",
+          "media": "Reuters (Al-Monitor)",
+          "url": "https://www.al-monitor.com/originals/2026/05/saudi-arabia-launched-covert-attacks-iran-regional-war-widened-sources-say",
+          "date": "2026-05-12"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
     },
     {
       "id": "2026-03-23-citizen-lab-tsunami-repression-numerique",
@@ -11153,7 +11773,7 @@
       "titre": "Finlande : des drones ukrainiens égarés s'écrasent près de Kouvola, la Supo dénonce de fausses affirmations russes",
       "resume": "Deux drones se sont écrasés près de Kouvola à la fin de mars 2026. L'Ukraine s'est excusée et accuse le brouillage russe. La Supo, le renseignement finlandais, affirme que des médias russes ont faussement dit que la Finlande laissait partir des drones de son territoire.",
       "details": "Chronologie. Deux drones sont tombés au nord et à l'est de Kouvola. Euronews situe les faits le dimanche 29 mars, European Pravda le 28 mars. Un avion F/A-18 a été envoyé pour identifier des objets lents et bas. Un troisième drone a été trouvé le 31 mars sur la glace d'un lac près de la frontière russe. Des drones sont aussi tombés en Estonie, en Lettonie et en Lituanie.\n\nCe que dit l'Ukraine. Son ministère des Affaires étrangères affirme qu'aucun drone n'était dirigé vers la Finlande. Le brouillage électronique russe est la cause la plus probable, selon lui. Kiev s'est excusé. L'Ukraine attaquait alors des ports russes du golfe de Finlande.\n\nCe que dit Helsinki. Le ministère de la Défense a parlé d'une violation présumée du territoire. Le premier ministre Petteri Orpo a jugé l'origine ukrainienne probable.\n\nCe que dit la Supo. Des médias russes ont soutenu, contre les faits, que la Finlande permettait des lancements depuis son sol. Selon elle, Moscou cherche à présenter la Finlande comme un pays hostile. La Russie voudrait aussi détourner l'attention de son public de ses échecs de défense. La Supo estime cependant que la Finlande n'est pas la première cible du sabotage russe.\n\nL'autre version. Les articles lus ne donnent ni les textes russes visés, ni une réponse de Moscou à la Supo. Ils ne donnent pas non plus de réponse russe sur le brouillage.\n\nInconnus. Le rôle exact du brouillage n'est pas prouvé ici.",
-      "tweet": "🇫🇮🇺🇦 DRONES | Des drones ukrainiens s'écrasent en Finlande ; Kiev S'EXCUSE et accuse le brouillage russe.\n\nMoscou en fait de la propagande, dit la Supo (Yle). Cause non prouvée.\n\n➡️ Une guerre déborde vite chez les voisins.",
+      "tweet": "🇫🇮🇺🇦👁️ DRONES | Des drones ukrainiens s'écrasent en Finlande ; Kiev S'EXCUSE et accuse le brouillage russe.\n\nMoscou en fait de la propagande, dit la Supo (Yle). Cause non prouvée.\n\n➡️ Une guerre déborde vite chez les voisins.",
       "image": null,
       "veille": "finlande",
       "territoire": "mixte",
@@ -11208,7 +11828,7 @@
       "suivi": "clos",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.487Z",
-      "maj": "2026-12-03T22:08:21.487Z"
+      "maj": "2026-12-03T22:09:11.825Z"
     },
     {
       "id": "2026-03-29-shen-yun-alertes-bombe-toronto-vancouver",
@@ -13067,7 +13687,7 @@
       "titre": "La Suède révèle une cyberattaque ratée contre une centrale de chauffage et l'attribue à un groupe lié aux services russes",
       "resume": "Le 15 avril 2026, le ministre suédois de la Défense civile, Carl-Oskar Bohlin, a révélé une cyberattaque ratée contre une centrale de chauffage de l'ouest du pays en 2025. Il l'attribue à un groupe prorusse lié aux services de sécurité et de renseignement russes. La Russie n'a pas répondu à TechCrunch.",
       "details": "Chronologie. L'attaque date de 2025. TechCrunch la situe au début de l'année. Elle n'a été révélée que le 15 avril 2026, lors d'une conférence de presse. Selon l'agence AP, c'était la première mention publique de l'affaire par la Suède.\n\nCe que dit Stockholm. Le ministre affirme que l'attaque visait une centrale de chauffage de l'ouest du pays et qu'elle a échoué. Un mécanisme de protection intégré l'a bloquée, selon ses propos repris par TechCrunch. Il n'a pas nommé l'installation. Pour lui, des groupes qui se contentaient de saturer des sites tentent désormais des attaques destructrices en Europe. Il a comparé l'affaire aux attaques de décembre 2025 contre des installations d'énergie en Pologne. Il parle d'un comportement plus risqué et imprudent de la Russie.\n\nCe que dit Moscou. Un porte-parole du gouvernement russe n'a pas répondu à TechCrunch. AP rappelle que le Kremlin a déjà nié mener une campagne de sabotage en Europe. Aucune réponse russe précise sur cette centrale n'apparaît dans les sources lues.\n\nInconnus. Le nom du groupe, les preuves techniques, la méthode d'entrée et le nombre de clients de la centrale ne sont pas donnés. Le lien avec les services russes repose donc sur la parole du gouvernement. Les sources lues ne signalent ni inculpation ni coupure de chauffage. La raison du silence de plusieurs mois n'est pas expliquée. La position sur la carte est approximative, car le lieu exact est inconnu.",
-      "tweet": "🇸🇪🇷🇺 CYBERATTAQUE | Des pirates liés aux services russes ont voulu SABOTER une centrale de chauffage suédoise, affirme Stockholm.\n\nLa protection a tenu. Moscou n'a pas répondu (TechCrunch).\n\n➡️ Viser le chauffage, c'est viser des familles.",
+      "tweet": "🇸🇪🇷🇺👁️ CYBERATTAQUE | Des pirates liés aux services russes ont voulu SABOTER une centrale de chauffage suédoise, affirme Stockholm.\n\nLa protection a tenu. Moscou n'a pas répondu (TechCrunch).\n\n➡️ Viser le chauffage, c'est viser des familles.",
       "image": null,
       "veille": "suede",
       "territoire": "cyber",
@@ -13121,7 +13741,7 @@
       "suivi": "a-surveiller",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.485Z",
-      "maj": "2026-12-03T22:08:21.485Z"
+      "maj": "2026-12-03T22:09:11.855Z"
     },
     {
       "id": "2026-04-16-fin-nanook-nunalivut-2026",
@@ -13544,6 +14164,70 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T21:38:50.828Z",
       "maj": "2026-12-03T19:54:54.223Z"
+    },
+    {
+      "id": "2026-04-20-emirats-27-arrestations-cellule-iran",
+      "date": "2026-04-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Émirats : 27 personnes arrêtées, accusées de préparer sabotages et recrutement pour un courant lié à l'Iran",
+      "resume": "Le 20 avril 2026, les Émirats ont annoncé l'arrestation de 27 personnes accusées de former une organisation secrète liée à la doctrine iranienne du guide suprême. La Sûreté de l'État évoque des projets de terrorisme et de sabotage, des collectes d'argent et du recrutement. Les textes lus ne citent ni défense, ni réponse iranienne.",
+      "details": "Chronologie. La Sûreté de l'État publie le 20 avril un communiqué, les noms et les photos des 27 personnes, ainsi qu'une vidéo des objets saisis. Cette annonce suit d'un mois celle d'un réseau attribué au Hezbollah et à l'Iran.\n\nCe que disent les autorités. Le groupe est accusé d'avoir créé et dirigé une organisation secrète, prêté allégeance à l'étranger et nui à l'unité nationale. Il aurait collecté et envoyé de l'argent à des « entités étrangères suspectes », tenu des réunions aux Émirats et ailleurs, et voulu recruter de jeunes Émiratis. Le communiqué lui reproche aussi d'inciter à contester la politique étrangère et de donner une mauvaise image du pays.\n\nLes objets montrés. Selon Khaleej Times, la vidéo présente un appareil ressemblant à un drone, des composants électroniques, des fils et une télécommande. Elle montre aussi des livres religieux et idéologiques. Le journal décrit la vidéo officielle, sans dire l'avoir vérifiée lui-même.\n\nCe qui pose question. Les accusations vont de la préparation de sabotages à l'expression d'opinions. Aucune cible, aucune date ni aucun mode opératoire d'attentat n'est donné dans les textes lus.\n\nContexte. Le Qatar, le Koweït et Bahreïn ont annoncé des affaires semblables depuis le début de la guerre avec l'Iran.\n\nInconnus. Les preuves complètes et le calendrier judiciaire ne figurent pas dans les textes lus. Les 27 personnes sont présumées innocentes et leurs noms ne sont pas repris ici.",
+      "tweet": "🇦🇪🇮🇷👁️ TERRORISME | Les Émirats arrêtent 27 PERSONNES accusées de préparer des sabotages, au nom d'une doctrine iranienne.\n\nMontrés : un objet semblable à un drone, des fils et des livres.\n\n➡️ Mon avis : l'État mêle complot et opinion.",
+      "image": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Émirats arabes unis",
+      "province": null,
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Mouvance liée à l'Iran, selon les Émirats"
+      ],
+      "cibles": [
+        "Sécurité intérieure des Émirats",
+        "Jeunes Émiratis"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Les noms et les visages sont publiés sans jugement connu.",
+        "Les saisies montrées mêlent de l'électronique et de simples livres.",
+        "Aucune cible précise de sabotage n'est citée dans les textes lus."
+      ],
+      "hypotheses": [
+        "Un réseau clandestin préparait des actions pour l'Iran.",
+        "Des religieux ou des opposants sont traités comme des saboteurs en temps de guerre.",
+        "Quelques suspects dangereux sont réunis avec des proches qui ignoraient tout."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "cellule",
+        "Sûreté de l'État",
+        "drone"
+      ],
+      "sources": [
+        {
+          "titre": "UAE reports dismantling of Iran-linked 'terror' cell",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/20/uae-reports-dismantling-of-iran-linked-terror-cell",
+          "date": "2026-04-20"
+        },
+        {
+          "titre": "UAE, Gulf states foil multiple terror plots in recent weeks: Iran links, key details",
+          "media": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/uae/uae-gulf-states-foil-multiple-terror-plots-in-recent-weeks-iran-links-key-details",
+          "date": "2026-04-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
     },
     {
       "id": "2026-04-20-it-squadra-fiore-del-deo-dossiers",
@@ -16199,7 +16883,7 @@
       "titre": "Norvège : une ressortissante chinoise arrêtée à Andøya dans l'affaire d'un récepteur satellite de 22 tonnes",
       "resume": "Le 7 mai 2026, la police de sécurité norvégienne, le PST, a arrêté une Chinoise soupçonnée de complicité de tentative d'espionnage grave. Une société enregistrée en Norvège aurait servi de façade à un acteur de l'État chinois pour installer un récepteur satellite de 22 tonnes. La suspecte nie être coupable.",
       "details": "Chronologie. L'arrestation a eu lieu le 7 mai, jour de perquisitions à Andøya et dans le sud du pays. L'île accueille une base de lancement spatial et une base aérienne. Une détention de quatre semaines a suivi, à partir du 8 mai. Elle a été prolongée de quatre semaines, selon High North News du 8 juin.\n\nCe que dit le PST. Il soupçonne une société norvégienne de servir de façade à un acteur étatique chinois. Le récepteur devait, selon lui, capter des données de satellites en orbite polaire qui pourraient nuire à la Norvège. L'appareil de 22 tonnes a été saisi dans un conteneur au port d'Oslo. Trois personnes et une société sont mises en cause. Le PST dit avoir agi parce qu'il croyait la femme en route vers un pays sans accord d'extradition.\n\nLes autres versions. L'avocate de la suspecte dit qu'elle ne reconnaît aucune culpabilité. Un homme de Singapour, que la police juge central selon la presse, dit avoir été trompé et poussé à acheter une maison à Andøya. Il affirme que le matériel a été expédié de Chine à son insu, au nom de sa société. Andøya Space dit n'avoir aucun lien avec la suspecte. Les trois articles lus ne citent pas de réponse de Pékin.\n\nInconnus. Les données visées et l'organisme chinois allégué ne sont pas nommés. Un Chinois a aussi été arrêté le 15 mai dans une affaire à Bodø, sans lien confirmé. Les sources lues s'arrêtent au 8 juin et ne disent rien d'un procès.",
-      "tweet": "🇳🇴🇨🇳 ESPIONNAGE | Un récepteur satellite de 22 TONNES saisi à Oslo : une Chinoise est accusée de complicité d'espionnage sur une île spatiale.\n\nElle nie (High North News).\n\n➡️ Mon avis : Pékin doit dire à qui il servait.",
+      "tweet": "🇳🇴🇨🇳👁️ ESPIONNAGE | Un récepteur satellite de 22 TONNES saisi à Oslo : une Chinoise est accusée de complicité d'espionnage sur une île spatiale.\n\nElle nie (High North News).\n\n➡️ Mon avis : Pékin doit dire à qui il servait.",
       "image": null,
       "veille": "norvege",
       "territoire": "interieur",
@@ -16261,7 +16945,7 @@
       "suivi": "en-cours",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:11.889Z"
     },
     {
       "id": "2026-05-07-ru-universite-bauman-departement-4-gru",
@@ -16667,6 +17351,69 @@
       "maj": "2026-12-03T19:54:55.461Z"
     },
     {
+      "id": "2026-05-11-emirats-frappe-secrete-raffinerie-lavan",
+      "date": "2026-05-11",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Émirats : le Wall Street Journal rapporte une frappe secrète contre une raffinerie iranienne, jamais reconnue",
+      "resume": "Le 11 mai 2026, le Wall Street Journal a rapporté que les Émirats avaient frappé en secret, au début d'avril, une raffinerie de l'île iranienne de Lavan. Les Émirats n'ont pas reconnu l'opération, selon Middle East Eye. L'AFP n'a pas pu la vérifier; l'Iran avait signalé le 8 avril une attaque contre Lavan, puis tiré sur les Émirats et le Koweït.",
+      "details": "Chronologie. Le 8 avril, la radiotélévision iranienne IRIB dit que les installations de Lavan ont subi une « attaque lâche » à 10 heures. Elle annonce des attaques de missiles et de drones contre les Émirats et le Koweït, quelques heures plus tard. Abou Dhabi compte 17 missiles et 35 drones ce jour-là, peu après l'entrée en vigueur du cessez-le-feu. Le 11 mai, le Wall Street Journal attribue la frappe aux Émirats.\n\nCe que dit le journal. Des personnes au courant décrivent une frappe émiratie sur la raffinerie. Elle aurait causé un grand incendie et mis hors service une grande partie du site pour des mois. Washington aurait discrètement bien accueilli cette participation. Le journal ne donne ni date ni heure précises.\n\nCe que disent les autres. L'AFP n'a pas pu vérifier l'information. Middle East Eye, souvent critique d'Abou Dhabi, rappelle que des images d'un chasseur non identifié au-dessus de l'Iran circulaient dès mars.\n\nCe que disent les États. Les Émirats n'ont pas reconnu l'opération. L'Iran a parlé d'une attaque ennemie; IRIB ne nomme pas les Émirats comme auteurs dans l'extrait cité.\n\nInconnus. Les avions utilisés, les dégâts exacts et l'autorité qui a donné l'ordre ne sont pas confirmés. Le moment précis par rapport au cessez-le-feu reste à établir. D'autres articles parlent de dizaines de frappes; ils n'ont pas servi à cette fiche.",
+      "tweet": "🇦🇪🇮🇷👁️ SABOTAGE | Les Émirats auraient bombardé EN SECRET une raffinerie iranienne, rapporte le Wall Street Journal.\n\nC'était autour du cessez-le-feu. L'AFP n'a pu vérifier.\n\n➡️ Une guerre non déclarée reste une guerre.",
+      "image": null,
+      "veille": "emirats",
+      "territoire": "etranger",
+      "lieu": "Île de Lavan (Iran)",
+      "province": null,
+      "pays": "Iran",
+      "lat": 26.8,
+      "lon": 53.36,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Émirats arabes unis, selon le Wall Street Journal"
+      ],
+      "cibles": [
+        "Raffinerie de l'île de Lavan"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "La frappe aurait eu lieu autour de l'annonce d'un cessez-le-feu.",
+        "L'Iran a tiré sur les Émirats sans qu'ils reconnaissent une attaque.",
+        "Washington aurait approuvé en silence, pendant qu'il annonçait la trêve."
+      ],
+      "hypotheses": [
+        "Les Émirats ont voulu faire payer à l'Iran ses tirs.",
+        "Un autre pays a frappé Lavan et des sources ont désigné Abou Dhabi.",
+        "Les sources américaines veulent montrer une coalition plus large."
+      ],
+      "dossier": null,
+      "tags": [
+        "Lavan",
+        "frappe secrète",
+        "raffinerie",
+        "Iran"
+      ],
+      "sources": [
+        {
+          "titre": "UAE attacked Iran last month, WSJ reports",
+          "media": "L'Orient Today (AFP)",
+          "url": "https://today.lorientlejour.com/article/1506542/uae-attacked-iran-last-month-wsj-reports.html",
+          "date": "2026-05-12"
+        },
+        {
+          "titre": "UAE secretly joined Israeli-US strikes on Iran: Report",
+          "media": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/uae-secretly-joined-israeli-us-strikes-iran-report",
+          "date": "2026-05-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.473Z",
+      "maj": "2026-12-03T22:09:11.473Z"
+    },
+    {
       "id": "2026-05-11-fr-gleizes-visite-consulaire",
       "date": "2026-05-11",
       "date_precision": "jour",
@@ -16741,7 +17488,7 @@
       "titre": "Suède : deux hommes soupçonnés d'avoir fourni des produits industriels à l'industrie militaire russe",
       "resume": "Le 11 mai 2026, le service de sécurité suédois, la Säpo, a annoncé que deux hommes étaient soupçonnés d'infraction grave aux sanctions. Des produits industriels auraient eu pour utilisateur final l'industrie militaire russe. SVT indique ensuite que la détention de l'un d'eux a été levée.",
       "details": "Chronologie. Les deux hommes ont été arrêtés séparément au début de mai 2026. L'un a la quarantaine et est turc, selon TV4 ; SVT situe son arrestation dans la région de Stockholm. L'autre, dans la trentaine, est suédois et dirige plusieurs sociétés de mécanique de l'ouest du pays. Les faits présumés vont du 10 juin 2025 au 5 mai 2026.\n\nCe que dit la Säpo. Elle a mené plusieurs perquisitions. Son responsable adjoint des opérations parle de produits avancés, sous sanctions ou utiles à l'industrie de guerre russe. Il décrit des montages typiques avec plusieurs étapes et intermédiaires pour cacher les participants. À TV4, il n'a pas voulu dire si des produits étaient arrivés en Russie. À SVT, il a parlé d'équipements « parvenus » à la Russie de différentes façons.\n\nRôle de l'État russe. Il est inconnu à ce stade. La Säpo affirme, en général, que les services russes participent à de tels achats.\n\nLa suite. Le procureur avait jusqu'au 5 juin pour inculper. SVT a ajouté à son article que la détention de « l'homme » avait été levée à la mi-mai. Le contexte désigne le chef d'entreprise, sans certitude complète.\n\nInconnus. Les sources lues ne disent pas s'il y a eu inculpation, procès ou abandon. Les produits exacts, les intermédiaires et le client final ne sont pas publics. Aucune réponse russe n'est rapportée. Les deux hommes sont présumés innocents.",
-      "tweet": "🇸🇪🇷🇺 SANCTIONS | Deux hommes sont SOUPÇONNÉS d'avoir fourni des produits industriels suédois à l'armement russe.\n\nL'un a vu sa détention levée (SVT). Rôle de Moscou inconnu.\n\n➡️ Mon avis : les sanctions ont des trous.",
+      "tweet": "🇸🇪🇷🇺👁️ SANCTIONS | Deux hommes sont SOUPÇONNÉS d'avoir fourni des produits industriels suédois à l'armement russe.\n\nL'un a vu sa détention levée (SVT). Rôle de Moscou inconnu.\n\n➡️ Mon avis : les sanctions ont des trous.",
       "image": null,
       "veille": "suede",
       "territoire": "interieur",
@@ -16802,7 +17549,77 @@
       "suivi": "a-surveiller",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:11.925Z"
+    },
+    {
+      "id": "2026-05-12-arabie-frappes-secretes-iran",
+      "date": "2026-05-12",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Arabie saoudite : Reuters révèle des frappes secrètes contre l'Iran et des milices en Irak; Riyad ne confirme pas",
+      "resume": "Le 12 mai 2026, Reuters a rapporté que l'aviation saoudienne avait mené vers la fin de mars de nombreuses frappes non annoncées en Iran, selon deux responsables occidentaux et deux iraniens. Le lendemain, l'agence a décrit des frappes contre des milices en Irak. Un haut responsable saoudien n'a pas répondu directement sur l'existence des attaques en Iran.",
+      "details": "Chronologie. L'Iran tire sur les pays du Golfe après le début, le 28 février, des frappes américaines et israéliennes. Selon des responsables occidentaux, l'aviation saoudienne riposte en Iran vers la fin de mars. Le 12 mai, Reuters révèle ces opérations. Le 13, l'agence rapporte aussi des frappes saoudiennes contre des milices près de la frontière nord du royaume, dont certaines autour du cessez-le-feu du 7 avril.\n\nCe que disent les sources. Pour les frappes en Iran, Reuters cite deux responsables occidentaux et deux responsables iraniens. L'un des Occidentaux parle de ripostes coup pour coup. Ce seraient les premières actions militaires directes connues du royaume sur le sol iranien. Pour l'Irak, l'agence cite trois responsables irakiens, un occidental et deux personnes informées. Des tirs seraient aussi partis du Koweït.\n\nCe que disent les États. Un responsable du ministère saoudien des Affaires étrangères ne dit pas si ces frappes ont eu lieu. Le ministère iranien n'a pas répondu. Riyad gardait un contact régulier avec Téhéran, notamment par l'ambassadeur iranien à Riyad.\n\nLimites. Reuters n'a pas pu confirmer les cibles. Iran International, média d'opposition iranien, résume l'article de Reuters sur l'Irak : ce n'est pas une confirmation indépendante.\n\nInconnus. Le bilan humain, les cibles en Iran, la réaction militaire de Téhéran et le rôle américain ne sont pas établis dans les textes lus. En juillet, Riyad a annoncé publiquement d'autres frappes en Irak.",
+      "tweet": "🇸🇦🇮🇷👁️ SÉCURITÉ | L'Arabie saoudite a bombardé l'Iran EN SECRET, rapporte Reuters, qui cite quatre responsables occidentaux et iraniens.\n\nRiyad ne confirme pas. Les cibles restent inconnues.\n\n➡️ Le royaume parlait de calme et frappait dans le noir.",
+      "image": null,
+      "veille": "arabie-saoudite",
+      "territoire": "etranger",
+      "lieu": "Iran",
+      "province": null,
+      "pays": "Iran",
+      "lat": 32,
+      "lon": 53,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Arabie saoudite (armée de l'air), selon Reuters"
+      ],
+      "cibles": [
+        "Iran",
+        "Milices liées à l'Iran en Irak"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Des frappes dans un pays voisin restent inconnues du public pendant plus d'un mois.",
+        "Deux responsables iraniens confirment, alors que Téhéran se tait officiellement.",
+        "Riyad aurait bombardé l'Iran en gardant son ambassadeur comme interlocuteur."
+      ],
+      "hypotheses": [
+        "Les deux pays ont gardé le silence pour limiter l'escalade.",
+        "Des sources ont grossi quelques ripostes pour montrer la fermeté saoudienne.",
+        "Des frappes américaines ou émiraties ont été attribuées à Riyad."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "frappes secrètes",
+        "Reuters",
+        "Irak"
+      ],
+      "sources": [
+        {
+          "titre": "Saudi Arabia launched covert attacks on Iran as regional war widened, sources say",
+          "media": "Reuters (Al-Monitor)",
+          "url": "https://www.al-monitor.com/originals/2026/05/saudi-arabia-launched-covert-attacks-iran-regional-war-widened-sources-say",
+          "date": "2026-05-12"
+        },
+        {
+          "titre": "Saudi, Kuwaiti strikes hit Iran-linked militias in Iraq during war",
+          "media": "Iran International",
+          "url": "https://www.iranintl.com/en/202605133723",
+          "date": "2026-05-13"
+        },
+        {
+          "titre": "Saudi Arabia launches strikes on Iran-backed militia targets in Iraq",
+          "media": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/663321/saudi-arabia/saudi-arabia-launches-strikes-on-iran-backed-militia-targets-in-iraq",
+          "date": "2026-07-29"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
     },
     {
       "id": "2026-05-12-pspp-craint-espionnage-federal-parti-quebecois",
@@ -17271,6 +18088,70 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T21:38:50.830Z",
       "maj": "2026-12-03T17:02:31.101Z"
+    },
+    {
+      "id": "2026-05-17-emirats-drone-centrale-barakah",
+      "date": "2026-05-17",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Émirats : un drone non revendiqué provoque un incendie près de la centrale nucléaire de Barakah",
+      "resume": "Le 17 mai 2026, un drone a frappé un générateur près de la centrale nucléaire de Barakah et provoqué un incendie, sans blessé ni fuite radioactive. Deux autres drones ont été interceptés. Le 19 mai, les Émirats ont affirmé que les trois venaient d'Irak, sans nommer d'auteur dans cette déclaration; l'Irak a condamné les attaques.",
+      "details": "Chronologie. Le 17 mai, trois drones visent le secteur de Barakah, dans l'émirat d'Abou Dhabi. Deux sont interceptés. Le troisième touche un générateur électrique et allume un incendie. Le 18, les Émirats disent enquêter sur une attaque terroriste; le drone serait entré par la frontière ouest. Le 19, le ministère de la Défense désigne l'Irak comme point de départ.\n\nCe que disent les Émirats. Le suivi technique aurait confirmé que les trois drones venaient du territoire irakien. Le ministère affirme avoir aussi intercepté, en 48 heures, six drones de même origine qui visaient des lieux civils et vitaux. L'attaque n'a causé ni blessé ni fuite radioactive, selon la presse.\n\nCe que dit l'Irak. Le porte-parole Bassem al-Awadi condamne fermement les attaques contre les Émirats et appelle à coopérer, sans commenter le point de départ. À propos d'autres drones signalés par Riyad, Bagdad disait n'avoir rien détecté au départ de son sol.\n\nPistes. Euronews rappelle que des milices soutenues par l'Iran ont souvent visé des pays du Golfe. L'attaque n'est pas revendiquée. Les groupes pro-iraniens d'Irak n'avaient rien revendiqué depuis la trêve.\n\nInconnus. Le modèle des drones, le trajet et la cible exacte n'ont pas été publiés dans les textes lus. Rien n'y prouve un ordre de Téhéran. Le choix d'un générateur peut être voulu ou résulter d'un tir imprécis.",
+      "tweet": "🇦🇪🇮🇶👁️ DRONES | Un drone met le feu tout près de la seule centrale NUCLÉAIRE des Émirats.\n\nIl venait d'Irak, dit Abou Dhabi. Ni fuite, ni blessé, ni revendication.\n\n➡️ Même sans signature, frapper près de l'atome est un message.",
+      "image": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Centrale de Barakah",
+      "province": "ABU",
+      "pays": "Émirats arabes unis",
+      "lat": 23.96,
+      "lon": 52.26,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Inconnu",
+        "Auteurs partis d'Irak, selon les Émirats"
+      ],
+      "cibles": [
+        "Centrale nucléaire de Barakah"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Une attaque contre un site nucléaire n'est pas revendiquée.",
+        "Bagdad condamne l'attaque sans dire si elle est partie de son sol.",
+        "L'attaque survient après une trêve, sans coupable nommé."
+      ],
+      "hypotheses": [
+        "Une milice irakienne proche de l'Iran a envoyé un avertissement.",
+        "Les drones visaient autre chose et ont dévié vers la centrale.",
+        "Un acteur a profité de la guerre pour brouiller l'attribution."
+      ],
+      "dossier": null,
+      "tags": [
+        "Barakah",
+        "nucléaire",
+        "drones",
+        "Irak"
+      ],
+      "sources": [
+        {
+          "titre": "UAE says mystery drones targeting nuclear plant came from Iraq",
+          "media": "Euronews",
+          "url": "https://www.euronews.com/2026/05/19/uae-says-mystery-drones-targeting-nuclear-plant-came-from-iraq",
+          "date": "2026-05-19"
+        },
+        {
+          "titre": "UAE Says Drones Targeting Nuclear Plant Came from Iraq",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/gulf/5275020-uae-says-drones-targeting-nuclear-plant-came-iraq",
+          "date": "2026-05-19"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.473Z",
+      "maj": "2026-12-03T22:09:11.473Z"
     },
     {
       "id": "2026-05-18-flottille-sumud-douze-canadiens-detenus",
@@ -22824,6 +23705,70 @@
       "maj": "2026-12-03T22:08:21.125Z"
     },
     {
+      "id": "2026-06-30-arabie-ingenieurs-colombiens-disparus",
+      "date": "2026-06-30",
+      "date_precision": "mois",
+      "date_fin": null,
+      "titre": "Arabie saoudite : trois ingénieurs colombiens pris au Yémen, tenus au secret pour une « sécurité nationale » sans détail",
+      "resume": "Trois ingénieurs colombiens, détenus à Aden puis transférés en Arabie saoudite au début de 2026, ont été tenus au secret. À la fin de juin, Riyad a indiqué à Bogota qu'ils étaient à la prison d'Abha, selon l'ONG ALQST. Riyad parle seulement d'une enquête de sécurité nationale; aucune accusation précise n'est publique dans les textes lus.",
+      "details": "Chronologie. Selon ALQST, les trois hommes arrivent à Sanaa le 22 avril 2025 pour installer des antennes satellites civiles, au service d'une société américaine. Le travail fini en juillet, des frappes israéliennes sur l'aéroport de Sanaa bloquent leur départ. Ils partent vers Aden, sur le conseil de l'ambassade colombienne à Abou Dhabi et de l'Organisation internationale pour les migrations. Ils y sont arrêtés.\n\nLe transfert. Le 4 janvier 2026, la Croix-Rouge les visite à Aden et prévient leurs familles. Un dernier appel a lieu le 25 janvier. Entre cette date et le 5 février, quand des forces soutenues par Riyad reprennent la ville, ils sont transférés en Arabie saoudite.\n\nCe que dit ALQST. Les hommes auraient signé sous la contrainte des aveux en arabe, sans avocat ni interprète. L'ONG, critique du pouvoir saoudien, parle de disparition forcée et a saisi un groupe de travail de l'ONU.\n\nCe que dit Riyad. Les autorités disent qu'ils sont détenus dans une enquête de sécurité nationale et que la Colombie sera informée à la fin du dossier, selon ALQST.\n\nLa suite. El País, de Cali, rapporte un appel d'environ cinq minutes à leurs familles, après huit mois de silence. Ce journal situe leur arrestation en Arabie saoudite en janvier, ce qui diffère du récit d'ALQST.\n\nInconnus. Ni preuve, ni accusation, ni date de procès n'est publique dans les textes lus. Les trois hommes sont présumés innocents, et leur version n'est connue que par leurs proches et l'ONG.",
+      "tweet": "🇸🇦🇨🇴👁️ RÉPRESSION | Trois ingénieurs colombiens posaient des antennes au Yémen. Ils ont DISPARU des mois en Arabie saoudite, dénonce l'ONG ALQST.\n\nRiyad invoque la sécurité nationale, sans détail.\n\n➡️ Le secret ne remplace pas une accusation.",
+      "image": null,
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Abha",
+      "province": "SUD",
+      "pays": "Arabie saoudite",
+      "lat": 18.22,
+      "lon": 42.5,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Arabie saoudite",
+        "Forces de sécurité d'Aden"
+      ],
+      "cibles": [
+        "Trois ingénieurs colombiens"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Des civils passent d'une prison yéménite à une prison saoudienne sans procédure connue.",
+        "Ils suivaient un itinéraire conseillé par une ambassade et une agence internationale.",
+        "Riyad n'a donné leur lieu de détention que plusieurs mois plus tard."
+      ],
+      "hypotheses": [
+        "Leurs antennes à Sanaa les ont rendus suspects d'aider les Houthis.",
+        "Riyad les garde pour leurs renseignements sur le Yémen.",
+        "Un dossier hérité d'Aden s'est perdu dans une procédure lente."
+      ],
+      "dossier": null,
+      "tags": [
+        "Colombie",
+        "Yémen",
+        "Abha",
+        "disparition forcée"
+      ],
+      "sources": [
+        {
+          "titre": "Colombian engineers detained in Yemen and held incommunicado in Saudi Arabia",
+          "media": "ALQST",
+          "url": "https://www.alqst.org/en/post/colombian-engineers-detained-in-yemen-and-held-incommunicado-in-saudi-arabia",
+          "date": "2026-01-01"
+        },
+        {
+          "titre": "Ingenieros colombianos detenidos en Arabia Saudita lograron hablar con sus familias",
+          "media": "El País (Cali)",
+          "url": "https://www.elpais.com.co/mundo/ingenieros-colombianos-detenidos-en-arabia-saudita-lograron-hablar-con-sus-familias-esto-es-lo-que-se-sabe-1553.html",
+          "date": "2026-01-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
+    },
+    {
       "id": "2026-06-30-chine-droit-antidumping-amidon-pois",
       "date": "2026-06-30",
       "date_precision": "jour",
@@ -24736,6 +25681,69 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.510Z",
       "maj": "2026-12-03T19:54:58.920Z"
+    },
+    {
+      "id": "2026-07-14-liban-agent-israel-aeroport-hezbollah",
+      "date": "2026-07-14",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Liban : un proche du Hezbollah arrêté à l'aéroport, accusé d'avoir guidé des assassinats ciblés israéliens",
+      "resume": "Un responsable judiciaire libanais a annoncé à l'AFP, le 14 juillet 2026, l'arrestation à l'aéroport de Beyrouth d'un homme proche de commandants du Hezbollah. Il l'accuse d'avoir donné à Israël des renseignements ayant mené à la mort de responsables du groupe. L'homme est présumé innocent; aucune réponse israélienne n'est citée.",
+      "details": "Chronologie. L'arrestation a eu lieu la semaine précédant le 14 juillet, alors que l'homme s'apprêtait à partir pour l'Irak. Le service de renseignement des Forces de sécurité intérieure a mené l'enquête préliminaire. Le dossier est ensuite passé à la justice militaire, qui doit le juger.\n\nCe que disent les sources judiciaires. L'homme, du sud du Liban, est marié à une Irakienne. Il serait allé d'Irak en Turquie rencontrer des officiers et des agents liés au Mossad, pour leur remettre des renseignements recueillis à Beyrouth. Le responsable cité par l'AFP le dit « très proche » de commandants et parle de quatre hauts chefs de la sécurité tués grâce à lui. Il n'en donne ni les noms ni les dates.\n\nCe qui varie. Asharq Al-Awsat cite une source qui situe ces assassinats en 2024. Le journal écrit qu'ils comprendraient Fouad Shukr et Ibrahim Aqil. L'AFP mentionne Hassan Nasrallah parmi les chefs tués, mais ne dit pas que ce dossier le concerne.\n\nContexte. Le Liban et Israël sont officiellement en guerre. Plus de 30 personnes avaient été arrêtées, selon une source judiciaire citée par l'AFP en octobre 2025, sur des soupçons semblables. Des condamnations ont atteint 25 ans de prison.\n\nInconnus. Toutes les accusations viennent de sources anonymes. Ni l'acte d'accusation, ni la version de la défense, ni une réaction du Hezbollah ne figurent dans les articles lus.",
+      "tweet": "🇱🇧🇮🇱👁️ ESPIONNAGE | Un proche du Hezbollah est accusé d'avoir aidé Israël à TUER quatre chefs du groupe.\n\nArrêté à l'aéroport de Beyrouth, dit une source judiciaire anonyme.\n\n➡️ Mon avis : le secret du Hezbollah a pris l'avion.",
+      "image": null,
+      "veille": "liban",
+      "territoire": "interieur",
+      "lieu": "Aéroport de Beyrouth",
+      "province": "BEY",
+      "pays": "Liban",
+      "lat": 33.82,
+      "lon": 35.49,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Israël (Mossad), selon la justice libanaise"
+      ],
+      "cibles": [
+        "Hezbollah"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Un homme présenté comme proche des chefs aurait échappé au contre-espionnage du groupe.",
+        "Le trajet allégué passe par deux pays tiers, l'Irak et la Turquie.",
+        "Un responsable tait les noms des victimes, une autre source en avance deux."
+      ],
+      "hypotheses": [
+        "Le Mossad avait recruté une source très bien placée.",
+        "Le rôle d'un intermédiaire mineur est grossi par les enquêteurs.",
+        "Une fuite électronique a permis les frappes, et un suspect humain en porte la responsabilité."
+      ],
+      "dossier": null,
+      "tags": [
+        "Mossad",
+        "Hezbollah",
+        "aéroport",
+        "assassinats ciblés"
+      ],
+      "sources": [
+        {
+          "titre": "Lebanon detains man close to Hezbollah for allegedly spying for Israel: Judicial official",
+          "media": "L'Orient Today (AFP)",
+          "url": "https://today.lorientlejour.com/article/1541333/lebanon-detains-man-close-to-hezbollah-for-allegedly-spying-for-israel-judicial-official.html",
+          "date": "2026-07-14"
+        },
+        {
+          "titre": "Lebanon Arrests 'Israeli Agent' Whose Intel Led to Assassination of Top Hezbollah Officials",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5296028",
+          "date": "2026-07-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.471Z",
+      "maj": "2026-12-03T22:09:11.471Z"
     },
     {
       "id": "2026-07-14-westjet-lettre-conformite-cpvp",
@@ -26855,6 +27863,71 @@
       "maj": "2026-12-03T19:54:59.959Z"
     },
     {
+      "id": "2026-07-30-arabie-houthis-depuis-irak",
+      "date": "2026-07-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Arabie saoudite : les Houthis auraient attaqué le pétrole saoudien depuis l'Irak, sous la supervision de l'Iran",
+      "resume": "Le 30 juillet 2026, Reuters a rapporté, selon deux responsables de la région, que des Houthis yéménites avaient attaqué l'Arabie saoudite depuis l'Irak avec des groupes irakiens, sous la supervision des Gardiens de la révolution. Riyad accuse officiellement des milices en Irak. Les Houthis disent avoir mené les attaques; Téhéran n'a pas répondu.",
+      "details": "Chronologie. Les 27 et 28 juillet, l'Arabie saoudite dit avoir intercepté des drones visant ses installations pétrolières dans la Province de l'Est et la région de Riyad. Le 29, elle frappe avec les États-Unis des sites en Irak. Le 30, Reuters publie une version différente de la version officielle.\n\nCe que dit Riyad. Le porte-parole du ministère de la Défense accuse des milices soutenues par l'Iran d'avoir lancé les drones d'Irak. Il invoque la légitime défense prévue par l'article 51 de la Charte des Nations unies. Le ministère dit ne pas vouloir d'escalade. L'extrait lu de son communiqué ne désigne pas les Houthis.\n\nCe que disent les sources de Reuters. Selon elles, une partie des attaques a été menée conjointement par des Houthis et des groupes irakiens. Des médias proches de l'Iran ont pleuré, après les frappes du 29, des membres des Gardiens, des combattants irakiens et au moins un Houthi.\n\nL'autre version. Les Houthis disent répondre à des attaques saoudiennes au Yémen et vouloir briser un siège. Riyad nie tout siège et cite l'arrivée de dizaines de navires dans leurs ports. L'Irak dit enquêter. Les gouvernements saoudien, iranien et irakien, ainsi que les Houthis, n'ont pas répondu à Reuters.\n\nInconnus. Les sources sont anonymes. Riyad parle de drones interceptés, tandis que Reuters évoque des frappes sur des sites pétroliers : les dégâts ne sont pas clairs dans les textes lus.",
+      "tweet": "🇸🇦🇮🇷👁️ DRONES | Des Houthis yéménites ont attaqué l'Arabie saoudite depuis l'IRAK, sous supervision iranienne, disent deux responsables à Reuters.\n\nRiyad accuse des milices. L'Iran se tait.\n\n➡️ Téhéran change l'adresse de l'expéditeur.",
+      "image": null,
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Province de l'Est",
+      "province": "EST",
+      "pays": "Arabie saoudite",
+      "lat": 26.4,
+      "lon": 49.9,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Houthis, selon Reuters",
+        "Milices irakiennes",
+        "Iran (Gardiens de la révolution), selon Reuters"
+      ],
+      "cibles": [
+        "Installations pétrolières saoudiennes"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le récit officiel saoudien lu ne nomme pas les Houthis, qui revendiquent pourtant.",
+        "Un combattant houthi figurerait parmi les morts pleurés après les frappes en Irak.",
+        "Riyad dit avoir intercepté les drones, alors que Reuters parle de frappes sur des sites."
+      ],
+      "hypotheses": [
+        "L'Iran répartit l'attaque entre alliés pour brouiller son origine.",
+        "Les Houthis revendiquent une attaque menée surtout par des groupes irakiens.",
+        "Les sources régionales cherchent à justifier les frappes en Irak."
+      ],
+      "dossier": null,
+      "tags": [
+        "Houthis",
+        "Irak",
+        "drones",
+        "pétrole"
+      ],
+      "sources": [
+        {
+          "titre": "Exclusive: Yemen's Houthis are attacking Saudi Arabia from Iraq, sources say",
+          "media": "Reuters (Al-Monitor)",
+          "url": "https://al-monitor.com/originals/2026/07/exclusive-yemens-houthis-are-attacking-saudi-arabia-iraq-sources-say",
+          "date": "2026-07-30"
+        },
+        {
+          "titre": "Saudi Arabia launches strikes on Iran-backed militia targets in Iraq",
+          "media": "Saudi Gazette",
+          "url": "https://saudigazette.com.sa/article/663321/saudi-arabia/saudi-arabia-launches-strikes-on-iran-backed-militia-targets-in-iraq",
+          "date": "2026-07-29"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
+    },
+    {
       "id": "2026-07-30-crtc-pannes-site-noname-ddos",
       "date": "2026-07-30",
       "date_precision": "jour",
@@ -27737,7 +28810,7 @@
       "titre": "Suède : le cargo Caffa, accusé d'avoir transporté des céréales de Crimée, doit être remis à l'Ukraine, selon Kiev",
       "resume": "Selon Kiev, la Cour suprême suédoise a confirmé la saisie du cargo Caffa et sa remise à l'Ukraine. Le ministre Andrii Sybiha l'a annoncé le 4 août 2026. L'Ukraine accuse le navire d'avoir transporté environ 3 000 tonnes d'orge depuis Sébastopol. Les poursuites contre le capitaine russe ont été abandonnées.",
       "details": "Chronologie. La police suédoise est montée à bord du Caffa le 7 mars 2026. Le petit cargo allait de Casablanca à Saint-Pétersbourg. Il se disait immatriculé en Guinée, mais les autorités le soupçonnaient d'être sans pavillon valable. Le capitaine russe a été mis en cause pour usage de faux documents et infractions à la sécurité maritime. Le 22 avril, les autorités ont annoncé sa libération.\n\nCe que dit le parquet suédois. Les documents guinéens sont bien des faux, selon lui. Mais il ne peut pas réfuter le capitaine, qui dit l'avoir ignoré. Les charges ont donc été abandonnées.\n\nCe que dit l'Ukraine. Ses procureurs ont demandé la saisie. Ils affirment que le navire a chargé environ 3 000 tonnes d'orge à Sébastopol, en Crimée occupée, pour la Syrie. Selon The Maritime Executive, la Cour suprême a refusé d'examiner l'appel, ce qui rend la remise définitive. La revue y voit une première : un tribunal étranger donne raison à Kiev sur la saisie d'un tel bien.\n\nL'autre version. L'ambassade de Russie avait indiqué que 10 des 11 marins étaient russes. Aucune réaction russe à la décision finale n'apparaît dans les sources lues.\n\nInconnus. La décision est connue ici par l'Ukraine et par la presse, sans le texte de la Cour. Le propriétaire réel n'est pas nommé. Les sources ne disent pas ce que Kiev fera du navire, encore amarré à Trelleborg en août.",
-      "tweet": "🇸🇪🇺🇦 SANCTIONS | La Suède doit REMETTRE à l'Ukraine un cargo accusé d'avoir pris 3 000 tonnes d'orge en Crimée occupée, dit Kiev.\n\nSes papiers étaient faux ; le capitaine est libre (Moscow Times).\n\n➡️ Un faux pavillon peut coûter un navire.",
+      "tweet": "🇸🇪🇺🇦👁️ SANCTIONS | La Suède doit REMETTRE à l'Ukraine un cargo accusé d'avoir pris 3 000 tonnes d'orge en Crimée occupée, dit Kiev.\n\nSes papiers étaient faux ; le capitaine est libre (Moscow Times).\n\n➡️ Un faux pavillon peut coûter un navire.",
       "image": null,
       "veille": "suede",
       "territoire": "interieur",
@@ -27792,7 +28865,7 @@
       "suivi": "a-surveiller",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:11.962Z"
     },
     {
       "id": "2026-08-05-asfc-guide-bishnoi-permis-etudes",
@@ -30463,7 +31536,7 @@
       "titre": "Norvège : un groupe prorusse revendique la plus grosse attaque subie par les services numériques publics",
       "resume": "Le 26 août 2026, le groupe prorusse Server Killers a revendiqué une attaque de trois jours contre les services numériques publics norvégiens. L'agence Digdir parle de la plus grosse attaque jamais subie par ses solutions. Elle dit avoir gardé les services actifs presque tout le temps.",
       "details": "Chronologie. Le 23 août, la Norvège et l'Ukraine ont renouvelé leur coopération de sécurité. Le premier ministre Jonas Gahr Støre, en visite à Kiev, a annoncé 85 milliards de couronnes d'aide. Selon l'agence Digdir, l'attaque a commencé le lundi 24 août et durait encore le mercredi 26. Le groupe l'a revendiquée ce jour-là sur Telegram.\n\nCe que dit l'agence. Son porte-parole, Are Kvistad, parle de la plus grosse attaque jamais connue contre ses solutions. C'est une attaque par saturation : les pirates envoient un trafic massif pour bloquer un service. La connexion unique qui ouvre plusieurs services publics était visée. L'agence dit être restée en service presque tout le temps. Les articles lus ne signalent aucun vol de données.\n\nCe que dit le groupe. Server Killers affirme avoir déclaré une cyberguerre à la Norvège après l'accord avec l'Ukraine. Des responsables norvégiens n'avaient pas commenté cette revendication à la parution. Selon des médias norvégiens, le groupe a été lié, directement ou non, à d'autres attaques en Norvège et en Europe.\n\nInconnus. La revendication n'est pas confirmée par les autorités dans les sources. Aucun lien avec l'État russe n'est établi ici, et aucune réponse de Moscou n'est donnée. La taille du trafic, le nombre d'usagers touchés et le coût sont inconnus. Les deux médias lus reprennent la même dépêche d'AP, donc le recoupement est limité.",
-      "tweet": "🇳🇴🇺🇦 CYBERATTAQUE | Après l'aide d'Oslo à Kiev, des pirates prorusses REVENDIQUENT trois jours d'attaque contre les services publics norvégiens.\n\nL'agence visée dit avoir tenu (AP). Auteur non confirmé.\n\n➡️ L'intimidation a échoué.",
+      "tweet": "🇳🇴🇺🇦👁️ CYBERATTAQUE | Après l'aide d'Oslo à Kiev, des pirates prorusses REVENDIQUENT trois jours d'attaque contre les services publics norvégiens.\n\nL'agence visée dit avoir tenu (AP). Auteur non confirmé.\n\n➡️ L'intimidation a échoué.",
       "image": null,
       "veille": "norvege",
       "territoire": "cyber",
@@ -30516,7 +31589,7 @@
       "suivi": "a-surveiller",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:12.002Z"
     },
     {
       "id": "2026-08-26-omidi-rapport-asfc",
@@ -31304,7 +32377,7 @@
       "titre": "Le Danemark dit avoir découvert des préparatifs russes de sabotage contre son industrie de défense",
       "resume": "Le 2 septembre 2026, le service danois PET a affirmé avoir découvert des plans russes de sabotage contre des entreprises de défense liées à l'Ukraine. L'incendie criminel est cité. Le 29 octobre, une mise en garde a été relayée auprès des étrangers. Aucune réponse russe précise n'est citée.",
       "details": "Chronologie. Emil Græsholm, chef du contre-espionnage au PET, a parlé au journal Berlingske le 2 septembre. Le 29 octobre, le service danois de l'immigration a relayé un avertissement du PET sur le recrutement.\n\nCe que dit le PET. Les plans viseraient surtout des entreprises de défense liées à l'aide militaire à l'Ukraine, dont des fabricants ukrainiens installés au Danemark. Le but principal serait d'arrêter des livraisons précises. L'autre but serait de faire peur pour réduire le soutien à Kiev. Emil Græsholm dit que le choix des cibles et les préparatifs sont assez concrets pour justifier une annonce publique, ce que le service fait rarement. Il cite l'incendie criminel parmi les moyens. Les entreprises sont invitées à renforcer leur sécurité.\n\nLe recrutement. Selon le PET, la Russie cherche à recruter des Danois ordinaires, souvent sans qu'ils sachent pour qui ils travaillent. Une tâche peut être de prendre des photos ou des vidéos d'un site. L'avertissement d'octobre dit que des Ukrainiens peuvent aussi être approchés. Le PET a préparé un document en ukrainien.\n\nL'autre version. Les articles lus ne donnent pas de réponse russe sur ces plans. Moscou nie régulièrement les accusations d'attaques hybrides dans la région, rappelle Reuters dans une autre affaire.\n\nInconnus. Le PET n'a nommé ni les entreprises, ni les suspects, ni le service russe dans ces articles. Les sources sur les plans reprennent toutes l'entretien de Berlingske. Aucun attentat réalisé n'y est décrit.",
-      "tweet": "🇩🇰🇷🇺 SABOTAGE | Des plans russes CONCRETS visent l'industrie de défense danoise, affirme le renseignement, qui cite l'incendie criminel.\n\nCibles non nommées (Berlingske).\n\n➡️ Moscou veut couper l'aide à Kiev par la peur.",
+      "tweet": "🇩🇰🇷🇺👁️ SABOTAGE | Des plans russes CONCRETS visent l'industrie de défense danoise, affirme le renseignement, qui cite l'incendie criminel.\n\nCibles non nommées (Berlingske).\n\n➡️ Moscou veut couper l'aide à Kiev par la peur.",
       "image": null,
       "veille": "danemark",
       "territoire": "interieur",
@@ -31364,7 +32437,7 @@
       "suivi": "a-surveiller",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:12.034Z"
     },
     {
       "id": "2026-09-02-fr-temaru-declaration-souverainete-big",
@@ -31493,6 +32566,77 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.882Z",
       "maj": "2026-12-03T19:55:02.024Z"
+    },
+    {
+      "id": "2026-09-02-liban-reseau-ex-officiers-syriens",
+      "date": "2026-09-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Liban : un ex-colonel syrien et quatre complices présumés arrêtés pour un complot contre la Syrie; le Hezbollah dément",
+      "resume": "Le 2 septembre 2026, un responsable judiciaire libanais a annoncé à l'AFP l'arrestation de deux Libanais et de trois Syriens, dont un ancien colonel du renseignement. Ils sont accusés d'avoir préparé des attaques contre les forces du nouveau pouvoir syrien, après un entraînement par des combattants du Hezbollah. Le Hezbollah nie tout lien.",
+      "details": "Chronologie. Les arrestations sont rendues publiques le 2 septembre. Les suspects sont interrogés sous l'autorité du procureur près la Cour de cassation, qui fait élargir l'enquête. Des fusils automatiques, des grenades, des fusils de précision et des explosifs ont été saisis, selon le responsable judiciaire.\n\nCe que disent les sources libanaises. Le chef présumé serait un ancien général syrien proche de Bachar al-Assad, installé à Moscou. Asharq Al-Awsat décrit des combattants amenés de Syrie par la frontière nord, passés par la banlieue sud de Beyrouth, puis conduits dans un camp de la région de Baalbek-Hermel. Les détenus auraient dit se préparer à une attaque syrienne contre la Bekaa. Les enquêteurs soupçonnent des assassinats et des opérations sur la côte syrienne.\n\nCe que disent les sources syriennes. Selon The National, une division chargée des restes de l'ancien régime a recueilli des renseignements électroniques, puis les a transmis à Beyrouth.\n\nCe que dit le Hezbollah. Son bureau des médias assure n'avoir aucun lien, « direct ou indirect », avec une telle cellule et accuse des médias de s'appuyer sur des sources anonymes pour nuire à son image.\n\nInconnus. Une source de sécurité libanaise dit au National qu'il n'est pas clair si les suspects ont été formés au Liban, ni si quelqu'un les soutenait. Aucune version de Moscou n'est citée. Les cinq sont présumés innocents.",
+      "tweet": "🇱🇧🇸🇾👁️ TERRORISME | Le Liban arrête un ex-COLONEL du renseignement d'Assad, accusé de préparer des attaques en Syrie.\n\nLe chef présumé vit à Moscou. Le Hezbollah dément tout lien.\n\n➡️ Mon avis : les réseaux d'Assad ont survécu à Assad.",
+      "image": null,
+      "veille": "liban",
+      "territoire": "interieur",
+      "lieu": "Baalbek-Hermel",
+      "province": "BEK",
+      "pays": "Liban",
+      "lat": 34.2,
+      "lon": 36.3,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Anciens officiers du régime Assad",
+        "Hezbollah, selon des sources libanaises"
+      ],
+      "cibles": [
+        "Forces du nouveau pouvoir syrien",
+        "Sécurité du Liban"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le chef présumé dirigerait le réseau depuis Moscou.",
+        "Des sources libanaises se contredisent sur l'entraînement par le Hezbollah.",
+        "Deux pays longtemps brouillés ont mené une opération de renseignement commune."
+      ],
+      "hypotheses": [
+        "D'anciens officiers préparent une insurrection sur la côte syrienne.",
+        "Le groupe se préparait à défendre la Bekaa, comme le disent les détenus.",
+        "Damas a orienté le dossier pour rapprocher les deux services et viser le Hezbollah."
+      ],
+      "dossier": null,
+      "tags": [
+        "Syrie",
+        "Hezbollah",
+        "Assad",
+        "Moscou"
+      ],
+      "sources": [
+        {
+          "titre": "Lebanon arrests former Syrian colonel, accomplices over alleged plot against Syrian forces",
+          "media": "L'Orient Today (AFP)",
+          "url": "https://today.lorientlejour.com/article/1546395/lebanon-arrests-former-syrian-colonel-accomplices-over-alleged-plot-against-syrian-forces.html",
+          "date": "2026-09-02"
+        },
+        {
+          "titre": "Lebanon Dismantles Security Network Linked to Hezbollah, Assad Remnants",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/arab-world/5314127-lebanon-dismantles-security-network-linked-hezbollah-assad-remnants",
+          "date": "2026-09-01"
+        },
+        {
+          "titre": "From phone taps to arrests: the intelligence trail behind a Lebanon-Syria security operation",
+          "media": "The National",
+          "url": "https://thenationalnews.com/news/mena/2026/09/04/from-phone-taps-to-arrests-the-intelligence-trail-behind-a-lebanon-syria-security-operation/",
+          "date": "2026-09-04"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.471Z",
+      "maj": "2026-12-03T22:09:11.471Z"
     },
     {
       "id": "2026-09-02-rapport-meo-ecosysteme-numerique-influence-americaine",
@@ -34846,6 +35990,70 @@
       "maj": "2026-12-03T19:55:03.486Z"
     },
     {
+      "id": "2026-10-05-liban-explosifs-dahr-el-baidar-hezbollah",
+      "date": "2026-10-05",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Liban : près de 800 kg d'explosifs et de matériel saisis à un barrage; un député du Hezbollah en revendique la propriété",
+      "resume": "Le 5 octobre 2026, la police libanaise a arrêté une fourgonnette chargée de centaines de kilos d'explosifs à Dahr el-Baidar, entre la Bekaa et Beyrouth. Le 15 octobre, le député Hassan Fadlallah a déclaré qu'ils appartenaient au Hezbollah et devaient servir contre Israël. Des adversaires du groupe craignent un usage interne, que l'enquête n'a pas établi.",
+      "details": "Chronologie. Le 5 octobre, des policiers fouillent une Dodge Caravan trop lourdement chargée. Deux hommes sont arrêtés, puis remis à la police militaire avec la cargaison. Le 12 octobre, le premier ministre Nawaf Salam promet de poursuivre les responsables. Le 13, le ministre de l'Intérieur annonce que l'enquête est élargie. Le 15, Hassan Fadlallah reconnaît que le véhicule et son contenu appartiennent à son parti.\n\nCe que dit le Hezbollah. Selon le député, le groupe a prévenu tout de suite les services et demandé la libération des deux hommes et la restitution des explosifs. Il affirme qu'ils visaient l'occupation israélienne dans le sud et avertit les autorités des conséquences d'une escalade.\n\nCe que dit le gouvernement. Nawaf Salam parle d'une opération criminelle et rappelle que du C-4 a servi dans des assassinats politiques. Le Hezbollah n'a jamais reconnu d'assassinat de ce type. Aucun lien avec un projet d'attentat n'est établi, précise Al Jazeera.\n\nCe qui varie. Le poids atteint environ 780 kg selon plusieurs médias. Un journal libanais détaille 281 kg de PETN, 206 kg de C-4 et 305 kg de billes de métal. Un site affirme que les détenus ont avoué être du Hezbollah, un autre qu'ils l'ont nié.\n\nInconnus. Aucun inventaire officiel ne tranche, et l'usage prévu n'est pas établi de façon indépendante. Le Long War Journal, lié à un centre américain hostile au Hezbollah, note que rien ne montre une opération planifiée de la police.",
+      "tweet": "🇱🇧👁️ SÉCURITÉ | La police libanaise fouille une fourgonnette trop lourde : environ 780 KILOS d'explosifs et de matériel, selon des médias.\n\nC'est à nous, dit un député du Hezbollah, et c'est contre Israël.\n\n➡️ Un parti réclame son arsenal à l'État.",
+      "image": null,
+      "veille": "liban",
+      "territoire": "interieur",
+      "lieu": "Dahr el-Baidar",
+      "province": "MON",
+      "pays": "Liban",
+      "lat": 33.81,
+      "lon": 35.77,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Hezbollah"
+      ],
+      "cibles": [
+        "Sécurité du Liban",
+        "Israël, selon le Hezbollah"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Un parti réclame publiquement des explosifs saisis par l'État qui interdit ses activités militaires.",
+        "La cargaison roulait vers Beyrouth, alors que le Hezbollah parle du front sud.",
+        "Une saisie aussi grosse tient à un contrôle fortuit, selon les récits disponibles."
+      ],
+      "hypotheses": [
+        "Le Hezbollah reconstitue des stocks pour combattre Israël, comme il le dit.",
+        "La cargaison devait servir à des attaques au Liban, ce que redoutent ses adversaires.",
+        "Un renseignement étranger a orienté le contrôle, présenté ensuite comme un hasard."
+      ],
+      "dossier": null,
+      "tags": [
+        "Hezbollah",
+        "explosifs",
+        "C-4",
+        "Dahr el-Baidar"
+      ],
+      "sources": [
+        {
+          "titre": "Division in Lebanon over Hezbollah's confiscated explosives",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/10/16/division-in-lebanon-over-hezbollahs-confiscated-explosives",
+          "date": "2026-10-16"
+        },
+        {
+          "titre": "Lebanese security forces seize explosives shipment reportedly bound for Hezbollah in Beirut",
+          "media": "FDD's Long War Journal",
+          "url": "https://www.longwarjournal.org/archives/2026/10/lebanese-security-forces-seize-explosives-shipment-reportedly-bound-for-hezbollah-in-beirut.php",
+          "date": "2026-10-13"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
+    },
+    {
       "id": "2026-10-05-secu-filtrage-securite-lacunes",
       "date": "2026-10-05",
       "date_precision": "jour",
@@ -35193,7 +36401,7 @@
       "titre": "Suède : la cour d'appel confirme la condamnation d'un ex-consultant de l'armée pour tentative d'espionnage au profit de Moscou",
       "resume": "Le 6 octobre 2026, la cour d'appel Svea a confirmé la condamnation d'un ancien consultant informatique de l'armée suédoise pour tentative d'espionnage. Jugé atteint d'un grave trouble psychique, il est placé en soins psychiatriques judiciaires. Une enquête distincte pour complot de meurtre se poursuit.",
       "details": "Chronologie. L'homme de 34 ans, originaire du Södermanland selon SVT, a travaillé par une société de conseil à la sécurité informatique de l'armée. Kyiv Post, citant SVT, situe ces missions entre 2018 et 2022. Le parquet dit qu'il s'est rendu à Moscou en novembre 2025. Il est privé de liberté depuis le 4 janvier 2026 et a été inculpé le 10 juin. Le tribunal de Stockholm l'a condamné le 29 juillet.\n\nCe que disent les autorités. Selon le parquet, il a voulu remettre des informations très protégées à des représentants des services russes, dont le FSB et le GRU. Il aurait demandé en échange une protection contre les autorités suédoises et la nationalité russe. L'enquête a commencé quand un membre de la sécurité du FRA, l'agence d'écoutes suédoise, a dit être suivi. La condamnation couvre aussi deux faits de harcèlement.\n\nCe que dit l'accusé. Il a nié après son arrestation, selon Kyiv Post. Selon SVT, il affirme avoir proposé ces informations pour être protégé. Il dit avoir été surveillé sans cesse par le FRA et soumis à une « opération de torture secrète » par signaux électriques. Aucune source lue ne confirme ces affirmations.\n\nInconnus. Une grande partie du dossier est secrète. Les sources ne disent pas si des informations ont été remises. Elles ne citent aucune réaction de Moscou. La victime visée par le complot de meurtre présumé, qui aurait eu lieu à Moscou, n'est pas connue. Cette affaire n'est pas jugée.",
-      "tweet": "🇸🇪🇷🇺 ESPIONNAGE | Un ex-informaticien de l'armée suédoise a proposé des SECRETS à Moscou contre un passeport russe.\n\nCondamné en appel à des soins psychiatriques (Säpo).\n\n➡️ Les accès donnés aux consultants sont une faille.",
+      "tweet": "🇸🇪🇷🇺👁️ ESPIONNAGE | Un ex-informaticien de l'armée suédoise a proposé des SECRETS à Moscou contre un passeport russe.\n\nCondamné en appel à des soins psychiatriques (Säpo).\n\n➡️ Les accès donnés aux consultants sont une faille.",
       "image": null,
       "veille": "suede",
       "territoire": "interieur",
@@ -35260,7 +36468,7 @@
       "suivi": "en-cours",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.484Z",
-      "maj": "2026-12-03T22:08:21.484Z"
+      "maj": "2026-12-03T22:09:12.065Z"
     },
     {
       "id": "2026-10-06-tumbler-ridge-suspect-americain-complot",
@@ -37414,6 +38622,75 @@
       "maj": "2026-12-03T19:55:04.585Z"
     },
     {
+      "id": "2026-10-17-arabie-cinq-executions-mineur-onu",
+      "date": "2026-10-17",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Arabie saoudite : cinq hommes exécutés pour terrorisme, dont un pour des faits remontant à son enfance, selon l'ONU",
+      "resume": "Le 17 octobre 2026, l'Arabie saoudite a annoncé l'exécution de cinq hommes condamnés pour terrorisme dans la Province de l'Est. Des experts de l'ONU disent que l'un d'eux l'a été pour des faits remontant à ses 14 ou 15 ans, après des aveux obtenus sous la torture, selon des rapports. Riyad parle d'attaques contre des policiers et avait jugé de tels griefs infondés.",
+      "details": "Chronologie. L'homme est arrêté en 2017 et condamné à mort en 2022 par le tribunal pénal spécialisé, selon Human Rights Watch. La Cour suprême confirme les cinq peines, puis un ordre royal autorise l'exécution. Le ministère de l'Intérieur annonce leur mort le 17 octobre.\n\nCe que dit Riyad. Les cinq auraient rejoint une organisation terroriste étrangère, tiré sur des agents avec l'intention de tuer, détenu des armes et financé des attaques. Le ministère dit protéger la sécurité et la justice. Le gouvernement avait répondu à un groupe de travail de l'ONU que les griefs étaient sans fondement et que ses procédures étaient conformes aux droits humains.\n\nCe que disent les experts de l'ONU. Les charges contre cet homme comprenaient des manifestations et des cortèges funèbres. Des rapports parlent de torture, d'environ trois mois d'isolement et de trois ans sans avocat. Sa famille n'aurait pas été prévenue et le corps n'aurait pas été rendu. Ils comptent quatre exécutions pour des faits d'enfance en un peu plus d'un an, malgré un décret royal de 2020.\n\nCe que disent les défenseurs des droits. Human Rights Watch cite un grief : s'être lié d'amitié avec des détenus et des personnes recherchées. Deux autres hommes risquent l'exécution.\n\nInconnus. Les textes lus ne nomment pas l'organisation étrangère et ne reproduisent pas le jugement. Ils ne décrivent aucune preuve d'un lien avec un État étranger.",
+      "tweet": "🇸🇦👁️ RÉPRESSION | L'Arabie saoudite exécute cinq hommes, dont un pour des faits reprochés à 14 ou 15 ANS, disent des experts de l'ONU.\n\nRiyad parle de terrorisme et nie les griefs.\n\n➡️ Le décret de 2020 sur les mineurs n'a protégé personne ici.",
+      "image": null,
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Province de l'Est",
+      "province": "EST",
+      "pays": "Arabie saoudite",
+      "lat": 26.55,
+      "lon": 50,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Arabie saoudite"
+      ],
+      "cibles": [
+        "Condamnés de la Province de l'Est"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Un décret de 2020 devait mettre fin à de telles peines.",
+        "Parmi les griefs cités figure le fait d'avoir des amis recherchés.",
+        "La famille n'aurait été ni prévenue ni autorisée à récupérer le corps."
+      ],
+      "hypotheses": [
+        "Riyad réprime une contestation ancienne sous l'étiquette du terrorisme.",
+        "Le tribunal a jugé de vraies attaques armées, comme l'affirme le ministère.",
+        "Le contexte de guerre avec l'Iran a accéléré des exécutions déjà décidées."
+      ],
+      "dossier": null,
+      "tags": [
+        "exécution",
+        "Province de l'Est",
+        "ONU",
+        "mineurs"
+      ],
+      "sources": [
+        {
+          "titre": "Saudi Arabia executes five over terrorism-related offences",
+          "media": "The National",
+          "url": "https://www.thenationalnews.com/news/gulf/2026/10/18/saudi-arabia-executes-five-over-terrorism-related-offences/",
+          "date": "2026-10-18"
+        },
+        {
+          "titre": "UN Experts Condemn Saudi Execution and Demand Urgent Reprieve for Two Men at Risk",
+          "media": "Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/other/3997117-un-experts-condemn-saudi-execution-and-demand-urgent-reprieve-for-two-men-at-risk",
+          "date": "2026-10-01"
+        },
+        {
+          "titre": "Saudi Arabia executes man over crimes allegedly committed as a child",
+          "media": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/saudi-arabia-executes-man-over-crimes-allegedly-committed-child",
+          "date": "2026-10-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T22:09:11.472Z",
+      "maj": "2026-12-03T22:09:11.472Z"
+    },
+    {
       "id": "2026-10-17-bfc-wainwright-incendie-exercice-tir-reel",
       "date": "2026-10-17",
       "date_precision": "jour",
@@ -37625,7 +38902,7 @@
       "titre": "Danemark : deux Ukrainiens accusés d'avoir photographié l'entreprise antidrone MyDefence pour un service russe",
       "resume": "Le 19 octobre 2026, la police danoise a arrêté deux Ukrainiens de 18 et 21 ans à Nørresundby. Ils sont accusés d'avoir photographié l'entreprise antidrone MyDefence pour un service russe. Les deux hommes nient. Le tribunal n'a pas ordonné leur détention provisoire, mais a permis trois jours de garde de plus.",
       "details": "Chronologie. Les deux hommes ont été arrêtés le lundi 19 octobre dans le nord du Jutland. Le lendemain, ils ont comparu à huis clos devant le tribunal d'Aalborg, avec un interprète. Ils sont mis en cause selon l'article 108 du code pénal, qui vise l'espionnage.\n\nCe que dit l'accusation. Ils auraient photographié les locaux avec un ou plusieurs complices inconnus, puis envoyé les images par Telegram. Les procureurs ont dit croire à l'intervention d'un service russe, sans le nommer. La police enquête avec le renseignement et dit traiter l'affaire avec le plus grand sérieux. Le ministre de la Justice, Nicolai Wammen, a conseillé au public de refuser 5 000 couronnes pour photographier l'industrie de défense.\n\nCe que disent la défense et le tribunal. L'avocat du plus âgé affirme que les deux hommes nient, travaillent au Danemark et y vivent depuis moins d'un an. Il ne peut pas révéler leurs déclarations, car l'audience était fermée. Le tribunal n'a pas trouvé de motif de détention provisoire. Il a accordé trois jours supplémentaires à la police.\n\nL'entreprise. MyDefence fabrique des systèmes contre les drones et fournit l'Ukraine. Elle n'a pas commenté. Son patron avait dit en 2025 avoir subi une cyberattaque russe.\n\nInconnus. Les sources lues ne disent pas ce qui s'est passé après ces trois jours. Elles ne donnent ni l'identité d'un donneur d'ordre, ni une réponse russe. Les deux hommes sont présumés innocents.",
-      "tweet": "🇩🇰🇷🇺 ESPIONNAGE | Deux jeunes sont ACCUSÉS d'avoir photographié un fabricant antidrone danois pour un service russe.\n\nIls nient ; pas de détention provisoire (Brussels Signal).\n\n➡️ Mon avis : Moscou cherche des amateurs jetables.",
+      "tweet": "🇩🇰🇷🇺👁️ ESPIONNAGE | Deux jeunes sont ACCUSÉS d'avoir photographié un fabricant antidrone danois pour un service russe.\n\nIls nient ; pas de détention provisoire (Brussels Signal).\n\n➡️ Mon avis : Moscou cherche des amateurs jetables.",
       "image": null,
       "veille": "danemark",
       "territoire": "interieur",
@@ -37678,7 +38955,7 @@
       "suivi": "en-cours",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.486Z",
-      "maj": "2026-12-03T22:08:21.486Z"
+      "maj": "2026-12-03T22:09:12.100Z"
     },
     {
       "id": "2026-10-19-referendum-alberta-resultat",
@@ -41357,7 +42634,7 @@
       "titre": "Finlande : le capitaine et le maître d'équipage du Fitburg condamnés pour les câbles sous-marins endommagés",
       "resume": "Le 5 novembre 2026, le tribunal d'Helsinki a condamné le capitaine russe et le maître d'équipage azerbaïdjanais du cargo Fitburg à de la prison. Leur ancre a endommagé deux câbles de télécommunication. Les deux hommes nient et le jugement peut être contesté. Aucun ordre de Moscou n'est établi.",
       "details": "Chronologie. Le Fitburg allait de Saint-Pétersbourg à Haïfa. Le 31 décembre 2025, les autorités finlandaises l'ont saisi après les dommages. Il a été libéré le 12 janvier 2026. Le tribunal a rendu son jugement le 5 novembre.\n\nCe que dit le tribunal. Le capitaine reçoit trois ans et demi de prison, le maître d'équipage deux ans et dix mois. Selon la radiotélévision Yle, la chaîne d'ancre a traîné sur environ 130 kilomètres pendant plusieurs heures. Elle a endommagé deux câbles et menacé sept autres câbles ainsi qu'un gazoduc. Le tribunal estime que les deux hommes savaient forcément que l'ancre était descendue. Il s'est jugé compétent, car l'acte était volontaire et ses effets touchaient la Finlande. Les deux hommes doivent payer ensemble environ 1,9 million d'euros. Le capitaine doit 85 000 euros de plus.\n\nL'autre version. Les deux hommes nient et avaient demandé le rejet des accusations. L'avocat du capitaine a annoncé un appel, selon Reuters cité par Kyiv Post. Le Kremlin nie être derrière les dommages aux câbles de la Baltique.\n\nPoints notés. Selon Yle cité par Kyiv Post, les peines dépassent les deux ans et demi demandés. Le navire transportait de l'acier russe sous sanctions. Une inspection de l'agence finlandaise des transports n'a trouvé aucun défaut grave à bord.\n\nInconnus. Les sources lues ne donnent pas le motif. Le jugement porte sur deux marins et ne prouve pas une commande d'État. Le rôle de l'armateur n'est pas expliqué.",
-      "tweet": "🇫🇮🇷🇺 SABOTAGE | Une ancre traînée sur 130 km : le capitaine russe du Fitburg est CONDAMNÉ pour deux câbles endommagés.\n\nIl nie ; aucun ordre d'État établi (Yle).\n\n➡️ Un navire marchand suffit à abîmer des réseaux.",
+      "tweet": "🇫🇮🇷🇺👁️ SABOTAGE | Une ancre traînée sur 130 km : le capitaine russe du Fitburg est CONDAMNÉ pour deux câbles endommagés.\n\nIl nie ; aucun ordre d'État établi (Yle).\n\n➡️ Un navire marchand suffit à abîmer des réseaux.",
       "image": null,
       "veille": "finlande",
       "territoire": "mixte",
@@ -41417,7 +42694,7 @@
       "suivi": "en-cours",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.487Z",
-      "maj": "2026-12-03T22:08:21.487Z"
+      "maj": "2026-12-03T22:09:12.129Z"
     },
     {
       "id": "2026-11-05-pl-six-detenus-munitions-kaliningrad",
@@ -41427,7 +42704,7 @@
       "titre": "Pologne : six personnes arrêtées, soupçonnées d'espionnage et de livraison de pièces de munitions à la Russie",
       "resume": "Le 5 novembre 2026, la Pologne a annoncé l'arrestation de cinq Polonais et d'une Russe. Le groupe est soupçonné d'avoir fourni des pièces de munitions à la Russie par des véhicules à compartiments cachés. Quatre personnes sont en détention pour espionnage. Aucune réponse russe ou de la défense n'est citée.",
       "details": "Chronologie. Selon l'enquête, le réseau a fonctionné de juin 2023 à décembre 2025. Les agents ont fouillé 21 lieux entre le 21 octobre et le 2 novembre 2026, en Varmie-Mazurie, en Poméranie et en Grande-Pologne. L'annonce est venue le 5 novembre.\n\nCe que disent les autorités. L'ABW, le service de sécurité intérieure, parle de cinq Polonais de 25 à 52 ans et d'une ressortissante russe de 37 ans. Le groupe achetait des pièces, les faisait récupérer puis passer vers Kaliningrad. Il aurait agi en Pologne, en Lituanie et en Russie. Les véhicules avaient des compartiments cachés et passaient souvent la frontière. Les pièces comprenaient des douilles et des projectiles. Leur valeur dépasse 2 millions de zlotys, soit environ 455 000 euros. Une partie a été interceptée par les gardes polonais. Le ministre Tomasz Siemoniak dit que près de 100 personnes sont mises en cause depuis 2024 dans des dossiers d'espionnage et de sabotage.\n\nÉtat judiciaire. Quatre suspects sont en détention pour trois mois, dont la ressortissante russe. Deux ont des mesures moins strictes. Tous sont présumés innocents.\n\nL'autre version. Les articles lus ne donnent ni les réponses des suspects ou de leurs avocats, ni une réaction russe.\n\nInconnus. Le service russe n'est pas nommé. Le partage entre commerce illégal et espionnage n'est pas expliqué. Les deux articles viennent de la même annonce officielle polonaise.",
-      "tweet": "🇵🇱🇷🇺 ESPIONNAGE | Des pièces de MUNITIONS cachées dans des véhicules vers Kaliningrad : six personnes arrêtées, annonce Varsovie.\n\nPlus de 2 millions de zlotys (Euronews).\n\n➡️ Mon avis : l'armée russe se sert en Europe.",
+      "tweet": "🇵🇱🇷🇺👁️ ESPIONNAGE | Des pièces de MUNITIONS cachées dans des véhicules vers Kaliningrad : six personnes arrêtées, annonce Varsovie.\n\nPlus de 2 millions de zlotys (Euronews).\n\n➡️ Mon avis : l'armée russe se sert en Europe.",
       "image": null,
       "veille": "pologne",
       "territoire": "interieur",
@@ -41481,7 +42758,7 @@
       "suivi": "en-cours",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.487Z",
-      "maj": "2026-12-03T22:08:21.487Z"
+      "maj": "2026-12-03T22:09:12.166Z"
     },
     {
       "id": "2026-11-06-fi-proces-supo-ex-directeur",
@@ -42610,7 +43887,7 @@
       "titre": "Pologne : deux hommes accusés d'incendies sous fausses plaques ukrainiennes pour le compte de services russes",
       "resume": "Le 10 novembre 2026, la Pologne a annoncé l'arrestation de deux Ukrainiens de 24 et 25 ans. Ils sont accusés d'espionnage et de sabotage pour des services russes. Ils auraient brûlé des véhicules portant des plaques semblables à celles de l'armée ukrainienne. Aucune réponse de la défense ou de Moscou n'est citée.",
       "details": "Chronologie. L'ABW, le service de sécurité intérieure, a arrêté les deux hommes le 3 novembre à Mińsk Mazowiecki, près de Varsovie. Des supports de données et des stupéfiants ont été saisis. L'annonce est venue le 10 novembre. Un tribunal a ordonné trois mois de détention.\n\nCe que disent les autorités. Les deux hommes auraient été payés, entre autres en cryptomonnaie, pour repérer et photographier des infrastructures et des sites militaires. Ils auraient aussi mis le feu à plusieurs véhicules. Avant cela, ils auraient posé des plaques semblables à celles de l'armée ukrainienne. Le parquet national y voit une volonté d'attiser l'hostilité envers les Ukrainiens. Selon l'ABW, les suspects cherchaient à diriger les soupçons vers l'Ukraine.\n\nCe qu'ils risquent. L'espionnage est puni d'au moins cinq ans de prison. Le sabotage pour un service étranger est puni de dix ans à la perpétuité. Ils sont présumés innocents.\n\nContexte. Selon Notes from Poland, l'ABW a ouvert 48 enquêtes d'espionnage en 2025, plus du double de l'année précédente. Un procès pour des incendies attribués à la Russie s'est ouvert en octobre à Varsovie.\n\nL'autre version. Les articles lus ne donnent ni la position des suspects ou de leurs avocats, ni une réponse russe. Tout vient de l'ABW, du parquet et du ministre.\n\nInconnus. Le service russe, le recruteur, les lieux des incendies et le montant payé ne sont pas donnés. Aucun blessé n'est mentionné. L'affaire vise deux personnes et ne dit rien d'une communauté.",
-      "tweet": "🇵🇱🇷🇺 SABOTAGE | Des véhicules brûlés sous de FAUSSES plaques ukrainiennes : deux hommes sont accusés d'avoir agi pour Moscou.\n\nBut : attiser l'hostilité, dit le parquet (Notes from Poland).\n\n➡️ Mon avis : Moscou divise deux alliés.",
+      "tweet": "🇵🇱🇷🇺👁️ SABOTAGE | Des véhicules brûlés sous de FAUSSES plaques ukrainiennes : deux hommes sont accusés d'avoir agi pour Moscou.\n\nBut : attiser l'hostilité, dit le parquet (Notes from Poland).\n\n➡️ Mon avis : Moscou divise deux alliés.",
       "image": null,
       "veille": "pologne",
       "territoire": "interieur",
@@ -42664,7 +43941,7 @@
       "suivi": "en-cours",
       "origine": "recherche",
       "cree": "2026-12-03T22:08:21.487Z",
-      "maj": "2026-12-03T22:08:21.487Z"
+      "maj": "2026-12-03T22:09:12.199Z"
     },
     {
       "id": "2026-11-11-algerie-tipaza-reseau-telecom-espionnage",
