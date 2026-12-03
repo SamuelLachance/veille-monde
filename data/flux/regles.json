@@ -39,7 +39,20 @@
     "secret defense",
     "secret de la defense nationale",
     "unregistered agent",
-    "fara"
+    "fara",
+    "шпион*",
+    "шпигун*",
+    "госизмен*",
+    "государственн* измен*",
+    "держзрад*",
+    "державн* зрад*",
+    "агент* фсб",
+    "агент* гру",
+    "агентур*",
+    "вербов*",
+    "завербув*",
+    "коллаборац*",
+    "колаборац*"
    ],
    "moyen": [
     "controlled technolog*",
@@ -57,7 +70,12 @@
     "microchip*",
     "semiconductor*",
     "semi conducteurs",
-    "itar"
+    "itar",
+    "разведк*",
+    "розвідк*",
+    "контрразведк*",
+    "контррозвідк*",
+    "гостайн*"
    ]
   },
   {
@@ -81,7 +99,11 @@
     "repression transnationale",
     "covert influence",
     "covert police station*",
-    "poste* de police chinois*"
+    "poste* de police chinois*",
+    "дезинформац*",
+    "дезінформац*",
+    "иностранн* агент*",
+    "нежелательн* организац*"
    ],
    "moyen": [
     "disinformation",
@@ -98,7 +120,12 @@
     "dissident*",
     "opposant*",
     "influence etrangere",
-    "foreign influence"
+    "foreign influence",
+    "пропаганд*",
+    "псо",
+    "іпсо",
+    "вмешательств*",
+    "втручан*"
    ]
   },
   {
@@ -132,7 +159,9 @@
     "north korean it worker*",
     "remote it worker*",
     "critical infrastructure … compromise*",
-    "cyber actors"
+    "cyber actors",
+    "кибератак*",
+    "кібератак*"
    ],
    "moyen": [
     "cyberattack*",
@@ -161,7 +190,10 @@
     "industrial control system*",
     "systemes industriels",
     "scada",
-    "cryptocurrency … laundering"
+    "cryptocurrency … laundering",
+    "хакер*",
+    "кибер*",
+    "кібер*"
    ]
   },
   {
@@ -189,7 +221,10 @@
     "survol* de drone*",
     "drone* non autorise*",
     "drone incursion*",
-    "uas incursion*"
+    "uas incursion*",
+    "диверси*",
+    "диверсій*",
+    "саботаж*"
    ],
    "moyen": [
     "critical infrastructure",
@@ -228,7 +263,19 @@
     "port security",
     "brouillage",
     "gps jamming",
-    "jamming"
+    "jamming",
+    "подрыв*",
+    "підрив*",
+    "теракт*",
+    "взрыв*",
+    "вибух*",
+    "поджог*",
+    "підпал*",
+    "беспилотник*",
+    "безпілотник*",
+    "дрон*",
+    "аэс",
+    "аес"
    ]
   },
   {
@@ -256,7 +303,11 @@
     "weapons of mass destruction",
     "ricin*",
     "ideologically motivated violent extremis*",
-    "extremisme violent a caractere ideologique"
+    "extremisme violent a caractere ideologique",
+    "терроризм*",
+    "тероризм*",
+    "покушени*",
+    "замах на вбивств*"
    ],
    "moyen": [
     "terroris*",
@@ -279,7 +330,11 @@
     "menaces … elu*",
     "death threat*",
     "menaces de mort",
-    "assassinat"
+    "assassinat",
+    "террорист*",
+    "терорист*",
+    "экстремист*",
+    "екстреміст*"
    ]
   },
   {
@@ -348,7 +403,9 @@
     "counter proliferation",
     "contre proliferation",
     "proliferation financing",
-    "entity list"
+    "entity list",
+    "обход санкц*",
+    "обхід санкц*"
    ],
    "moyen": [
     "sanction*",
@@ -364,7 +421,9 @@
     "investment canada act",
     "loi sur investissement canada",
     "investissements etrangers",
-    "foreign investment*"
+    "foreign investment*",
+    "санкци*",
+    "санкці*"
    ]
   },
   {
@@ -383,7 +442,10 @@
     "otage* d etat",
     "hostage diplomacy",
     "convocation de l ambassadeur",
-    "ambassadeur … convoque"
+    "ambassadeur … convoque",
+    "обмен пленн*",
+    "обмін полонен*",
+    "персона нон грата"
    ],
    "moyen": [
     "hostage*",
@@ -397,7 +459,11 @@
     "consulate",
     "consulat",
     "extradit*",
-    "extradition"
+    "extradition",
+    "политзаключенн*",
+    "політв язн*",
+    "депортац*",
+    "заложник*"
    ]
   },
   {
@@ -453,7 +519,30 @@
     "gru",
     "svr",
     "moscow",
-    "moscou"
+    "moscou",
+    "росси*",
+    "росі*",
+    "рф",
+    "фсб",
+    "гру"
+   ]
+  },
+  {
+   "id": "ukraine",
+   "nom": "Ukraine",
+   "motifs": [
+    "ukraine",
+    "ukrainian",
+    "ukrainians",
+    "ukrainien",
+    "ukrainienne",
+    "ukrainiens",
+    "kyiv",
+    "kiev",
+    "украин*",
+    "україн*",
+    "сбу",
+    "гур"
    ]
   },
   {
@@ -644,6 +733,31 @@
   "human traffick*",
   "traite des etres humains",
   "victim identified",
-  "victime identifiee"
+  "victime identifiee",
+  "несовершеннолетн*",
+  "неповнолітн*",
+  "изнасил*",
+  "зґвалт*",
+  "сексуальн*",
+  "порнограф*",
+  "суицид*",
+  "самоубийств*",
+  "самогубств*",
+  "дети",
+  "детей",
+  "детям",
+  "детский",
+  "детская",
+  "детского",
+  "ребенок",
+  "ребенка",
+  "ребенку",
+  "дитина",
+  "дитини",
+  "дитину",
+  "діти",
+  "дітей",
+  "малолетн*",
+  "малолітн*"
  ]
 }

@@ -86,6 +86,28 @@ ${u}`;
     V.avis({ publie: 'Marqué comme publié.', garde: 'Gardé pour plus tard.', ecarte: 'Écarté.', '': 'Remis dans la liste.' }[valeur]);
   }
 
+  V.blocImage = function (e) {
+    const i = e && e.image;
+    if (!i) return null;
+    const credit = 'Photo d’illustration : ' + (i.credit || 'Wikimedia Commons') + ' (' + i.licence + ')';
+    return h('figure', { class: 'pub-image' },
+      h('img', { src: i.url, alt: i.alt, loading: 'lazy', referrerpolicy: 'no-referrer' }),
+      h('figcaption', null, h('a', { href: i.page, target: '_blank', rel: 'noopener noreferrer' }, credit)),
+      h('button', { class: 'bouton', type: 'button', async onclick() {
+        try {
+          const r = await fetch(i.url, { referrerPolicy: 'no-referrer' });
+          if (!r.ok) throw new Error(String(r.status));
+          const a = h('a', { href: URL.createObjectURL(await r.blob()), download: e.id + (i.url.toLowerCase().endsWith('png') ? '.png' : '.jpg') });
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 5000);
+          await navigator.clipboard.writeText(credit).catch(() => {});
+          V.avis('Image enregistrée; crédit copié.');
+        } catch {
+          window.open(i.url, '_blank', 'noopener');
+        }
+      } }, 'Enregistrer l’image'));
+  };
+
   function carte(c, rang) {
     const zone = h('textarea', { class: 'pub-texte', rows: 6, 'aria-label': 'Texte du tweet', value: c.texte, 'data-cle': 'pub-' + c.cle });
     const compte = h('span', { class: 'pub-compte', 'aria-live': 'off' });
@@ -112,6 +134,8 @@ ${u}`;
       h('h3', { class: 'direct-titre' }, c.titre),
       h('p', { class: 'direct-pourquoi' }, c.pourquoi.join(' · ')),
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
+      c.type === 'fiche' ? V.blocImage(c.x) : null,
+      c.type === 'fiche' ? h('p', { class: 'direct-note' }, c.x.image ? 'Deux choix : ajoutez cette image, ou publiez sans image pour laisser X afficher la photo de l’article.' : 'Publiez sans image : X affiche en général la photo de l’article.') : null,
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
         h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(V.tweetAvecSource(zone.value, sourceDe(c))); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),

@@ -1685,3 +1685,7 @@ button.puce:hover {
 .pub-liens { font-size: 14px; }
 
 .vues-tableau { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
+
+.pub-image { margin: 0; }
+.pub-image img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; object-position: center 20%; border-radius: 8px; display: block; background: var(--surface-2); }
+.pub-image figcaption { font-size: 12px; color: var(--encre-2); margin: 4px 0 6px; overflow-wrap: anywhere; }

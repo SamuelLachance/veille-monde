@@ -5826,6 +5826,237 @@
    "url": "https://www.ag.gov.nl.ca/media/",
    "texteComplet": false,
    "minutes": 30
+  },
+  {
+   "id": "ua-gur",
+   "nom": "GUR - renseignement militaire (anglais)",
+   "famille": "police",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://gur.gov.ua/en/content/news-review.html",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-police-nationale",
+   "nom": "Police nationale d'Ukraine",
+   "famille": "police",
+   "pays": "ukraine",
+   "region": null,
+   "type": "rss",
+   "url": "https://npu.gov.ua/api/rss",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-procureur-general",
+   "nom": "Procureur général d'Ukraine (anglais)",
+   "famille": "police",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://gp.gov.ua/en/categories/news",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-nabu",
+   "nom": "NABU - Bureau national anticorruption (anglais)",
+   "famille": "police",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://nabu.gov.ua/en/news/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-presidence",
+   "nom": "Présidence de l'Ukraine (anglais)",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.president.gov.ua/en/rss/news/all.rss",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-gouvernement",
+   "nom": "Gouvernement de l'Ukraine (anglais)",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.kmu.gov.ua/en",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-defense",
+   "nom": "Ministère de la Défense d'Ukraine (anglais)",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://mod.gov.ua/en",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-nsdc",
+   "nom": "NSDC - Conseil de sécurité nationale et de défense",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.rnbo.gov.ua/ua/rss.xml",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-centre-desinformation",
+   "nom": "Centre contre la désinformation - rapports",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://cpd.gov.ua/reports/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-parlement",
+   "nom": "Parlement d'Ukraine - Rada (anglais)",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.rada.gov.ua/en/news/News/top_news/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-ukrinform-fr",
+   "nom": "Ukrinform (français)",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.ukrinform.fr/rss/block-lastnews",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ua-ukrinform-en",
+   "nom": "Ukrinform (anglais)",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.ukrinform.net/rss/block-lastnews",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-procureur-general-en",
+   "nom": "Procureur général de Russie (anglais) (source d'État russe)",
+   "famille": "police",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://epp.genproc.gov.ru/en/gprf/mass-media/news/main/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-procureur-general",
+   "nom": "Procureur général de Russie (russe) (source d'État russe)",
+   "famille": "police",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://epp.genproc.gov.ru/ru/gprf/mass-media/news/main/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-mae",
+   "nom": "Ministère des Affaires étrangères de Russie (anglais) (source d'État russe)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://mid.ru/en/foreign_policy/news/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-banque-centrale-communiques",
+   "nom": "Banque centrale de Russie - communiqués (source d'État russe)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.cbr.ru/rss/RssPress",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-banque-centrale-nouvelles",
+   "nom": "Banque centrale de Russie - nouvelles (source d'État russe)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.cbr.ru/rss/eventrss",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-ovd-info",
+   "nom": "OVD-Info (ONG) (anglais)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://ovd.info/en/express-news",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-memorial",
+   "nom": "Memorial (ONG) (anglais)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://memorialcenter.org/en/news/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-mediazona-en",
+   "nom": "Mediazona (média indépendant) (anglais)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://en.zona.media/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "ru-mediazona",
+   "nom": "Mediazona (média indépendant) (russe)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "rss",
+   "url": "https://zona.media/rss",
+   "texteComplet": false,
+   "minutes": 30
   }
  ]
 }

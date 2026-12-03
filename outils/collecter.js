@@ -285,6 +285,8 @@ async function principal() {
       e.n++;
       for (const m of res.mots || []) e.df[m] = (e.df[m] || 0) + 1;
     }
+    // Pays en guerre : sans mot fort dans le titre, ce serait le bilan quotidien des frappes.
+    if (['ukraine', 'russie'].includes(s.pays) && ['examiner', 'prioritaire'].includes(res.niveau) && !res.raisons.some((y) => y.ou === 'titre' && y.points >= 6)) res.niveau = 'ecarte';
     compte.examines++;
     e.examines++;
     if (res.niveau === 'jamais') compte.proteges++;

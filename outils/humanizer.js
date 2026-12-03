@@ -30,10 +30,12 @@ const SIGLES = 'CBC|CTV|FBI|CIA|NSA|CISA|DOJ|USDA|NASA|GRC|SCRS|CST|ASFC|CRTC|OS
 const RE_SIGLE = new RegExp('(?:^|[.:!?]\\s+|\\n|(?:^|\\s)(?:selon|par|avec|contre|pour|et|de|à|dit|rapporte|révèle|cite|poursuit)\\s+)(' + SIGLES + ')(?![\\w-])');
 exports.controler = (e) => {
   const d = [];
-  const s = RE_SIGLE.exec(sansCitations(e.tweet));
+  const s = RE_SIGLE.exec(sansCitations(e.tweet).replace(/\([^)]*\)/g, ''));
   if (s) d.push('tweet : sigle sans article (« ' + s[0].trim() + ' ») : écrire « le », « la » ou « l’ »');
   for (const champ of ['resume', 'details', 'tweet', 'anomalies', 'hypotheses']) {
-    for (const t of [].concat(e[champ] || [])) {
+    for (const t0 of [].concat(e[champ] || [])) {
+      // Dans un tweet, l'en-tête « drapeaux + œil » et la flèche finale font partie du style.
+      const t = champ === 'tweet' ? String(t0).replace(/\u{1F441}\uFE0F?|\u27A1\uFE0F?/gu, '') : t0;
       for (const [nom, re] of REGLES) {
         const m = re.exec(sansCitations(t));
         if (m) d.push(`${champ} : ${nom} (« ${m[0]} »)`);

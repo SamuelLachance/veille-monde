@@ -51,7 +51,7 @@
   const nomDe = (liste, id) => ((liste || []).find((x) => x.id === id) || { nom: id }).nom;
 
   const CATEGORIE = { espionnage: 'espionnage', ingerence: 'ingerence-politique', cyber: 'cyber', sabotage: 'sabotage-infrastructure', terrorisme: 'violence-ciblee', militaire: 'militaire-arctique', sanctions: 'reponse-officielle', detention: 'canadiens-etranger', controle: 'reponse-officielle' };
-  const ACTEUR = { russie: 'Russie', chine: 'Chine', iran: 'Iran', 'coree-nord': 'Corée du Nord', inde: 'Inde' };
+  const ACTEUR = { russie: 'Russie', ukraine: 'Ukraine', chine: 'Chine', iran: 'Iran', 'coree-nord': 'Corée du Nord', inde: 'Inde' };
   let cache = { source: null, liste: [] };
 
   /* Chaque rapport prend la forme d'une fiche : mêmes filtres, même liste, même tiroir que la chronologie. */

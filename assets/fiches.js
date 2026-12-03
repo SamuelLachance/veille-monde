@@ -147,6 +147,7 @@
             'section',
             null,
             h('h3', null, 'Tweet prêt à publier'),
+            V.blocImage(e),
             h('p', { style: { whiteSpace: 'pre-line', overflowWrap: 'anywhere' } }, V.tweetAvecSource(e.tweet, (e.sources[0] || {}).url)),
             h('button', {
               class: 'bouton',

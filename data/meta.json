@@ -383,6 +383,1166 @@
         -98.6
       ],
       "zoom": 4
+    },
+    {
+      "id": "ukraine",
+      "nom": "Ukraine",
+      "article": "en Ukraine",
+      "regions": [
+        {
+          "code": "KV",
+          "nom": "Kyiv (ville)"
+        },
+        {
+          "code": "KY",
+          "nom": "Oblast de Kyiv"
+        },
+        {
+          "code": "VI",
+          "nom": "Vinnytsia"
+        },
+        {
+          "code": "VO",
+          "nom": "Volhynie"
+        },
+        {
+          "code": "DP",
+          "nom": "Dnipropetrovsk"
+        },
+        {
+          "code": "DO",
+          "nom": "Donetsk"
+        },
+        {
+          "code": "JY",
+          "nom": "Jytomyr"
+        },
+        {
+          "code": "ZK",
+          "nom": "Transcarpatie"
+        },
+        {
+          "code": "ZP",
+          "nom": "Zaporijjia"
+        },
+        {
+          "code": "IF",
+          "nom": "Ivano-Frankivsk"
+        },
+        {
+          "code": "KD",
+          "nom": "Kirovohrad"
+        },
+        {
+          "code": "LU",
+          "nom": "Louhansk"
+        },
+        {
+          "code": "LV",
+          "nom": "Lviv"
+        },
+        {
+          "code": "MK",
+          "nom": "Mykolaïv"
+        },
+        {
+          "code": "OD",
+          "nom": "Odessa"
+        },
+        {
+          "code": "PL",
+          "nom": "Poltava"
+        },
+        {
+          "code": "RV",
+          "nom": "Rivne"
+        },
+        {
+          "code": "SU",
+          "nom": "Soumy"
+        },
+        {
+          "code": "TE",
+          "nom": "Ternopil"
+        },
+        {
+          "code": "KH",
+          "nom": "Kharkiv"
+        },
+        {
+          "code": "KS",
+          "nom": "Kherson"
+        },
+        {
+          "code": "KM",
+          "nom": "Khmelnytskyï"
+        },
+        {
+          "code": "CK",
+          "nom": "Tcherkassy"
+        },
+        {
+          "code": "CV",
+          "nom": "Tchernivtsi"
+        },
+        {
+          "code": "CH",
+          "nom": "Tchernihiv"
+        },
+        {
+          "code": "CR",
+          "nom": "Crimée (occupée par la Russie)"
+        },
+        {
+          "code": "SE",
+          "nom": "Sébastopol (occupée par la Russie)"
+        }
+      ],
+      "centre": [
+        48.6,
+        31.2
+      ],
+      "zoom": 5
+    },
+    {
+      "id": "russie",
+      "nom": "Russie",
+      "article": "en Russie",
+      "regions": [
+        {
+          "code": "MOW",
+          "nom": "Moscou"
+        },
+        {
+          "code": "MOS",
+          "nom": "Oblast de Moscou"
+        },
+        {
+          "code": "SPE",
+          "nom": "Saint-Pétersbourg"
+        },
+        {
+          "code": "LEN",
+          "nom": "Oblast de Léningrad"
+        },
+        {
+          "code": "KGD",
+          "nom": "Kaliningrad"
+        },
+        {
+          "code": "MUR",
+          "nom": "Mourmansk"
+        },
+        {
+          "code": "ARK",
+          "nom": "Arkhangelsk"
+        },
+        {
+          "code": "KR",
+          "nom": "Carélie"
+        },
+        {
+          "code": "PSK",
+          "nom": "Pskov"
+        },
+        {
+          "code": "NGR",
+          "nom": "Novgorod"
+        },
+        {
+          "code": "BRY",
+          "nom": "Briansk"
+        },
+        {
+          "code": "KRS",
+          "nom": "Koursk"
+        },
+        {
+          "code": "BEL",
+          "nom": "Belgorod"
+        },
+        {
+          "code": "VOR",
+          "nom": "Voronej"
+        },
+        {
+          "code": "ROS",
+          "nom": "Rostov"
+        },
+        {
+          "code": "KDA",
+          "nom": "Krasnodar"
+        },
+        {
+          "code": "STA",
+          "nom": "Stavropol"
+        },
+        {
+          "code": "DA",
+          "nom": "Daghestan"
+        },
+        {
+          "code": "CE",
+          "nom": "Tchétchénie"
+        },
+        {
+          "code": "VGG",
+          "nom": "Volgograd"
+        },
+        {
+          "code": "SAR",
+          "nom": "Saratov"
+        },
+        {
+          "code": "SAM",
+          "nom": "Samara"
+        },
+        {
+          "code": "TA",
+          "nom": "Tatarstan"
+        },
+        {
+          "code": "BA",
+          "nom": "Bachkirie"
+        },
+        {
+          "code": "NIZ",
+          "nom": "Nijni Novgorod"
+        },
+        {
+          "code": "TUL",
+          "nom": "Toula"
+        },
+        {
+          "code": "TVE",
+          "nom": "Tver"
+        },
+        {
+          "code": "SMO",
+          "nom": "Smolensk"
+        },
+        {
+          "code": "RYA",
+          "nom": "Riazan"
+        },
+        {
+          "code": "KLU",
+          "nom": "Kalouga"
+        },
+        {
+          "code": "PER",
+          "nom": "Perm"
+        },
+        {
+          "code": "SVE",
+          "nom": "Sverdlovsk"
+        },
+        {
+          "code": "CHE",
+          "nom": "Tcheliabinsk"
+        },
+        {
+          "code": "TYU",
+          "nom": "Tioumen"
+        },
+        {
+          "code": "KHM",
+          "nom": "Khantys-Mansis"
+        },
+        {
+          "code": "YAN",
+          "nom": "Iamalo-Nénétsie"
+        },
+        {
+          "code": "OMS",
+          "nom": "Omsk"
+        },
+        {
+          "code": "NVS",
+          "nom": "Novossibirsk"
+        },
+        {
+          "code": "KEM",
+          "nom": "Kemerovo"
+        },
+        {
+          "code": "KYA",
+          "nom": "Krasnoïarsk"
+        },
+        {
+          "code": "IRK",
+          "nom": "Irkoutsk"
+        },
+        {
+          "code": "BU",
+          "nom": "Bouriatie"
+        },
+        {
+          "code": "ZAB",
+          "nom": "Transbaïkalie"
+        },
+        {
+          "code": "SA",
+          "nom": "Iakoutie"
+        },
+        {
+          "code": "AMU",
+          "nom": "Amour"
+        },
+        {
+          "code": "KHA",
+          "nom": "Khabarovsk"
+        },
+        {
+          "code": "PRI",
+          "nom": "Primorié"
+        },
+        {
+          "code": "SAK",
+          "nom": "Sakhaline"
+        },
+        {
+          "code": "KAM",
+          "nom": "Kamtchatka"
+        },
+        {
+          "code": "MAG",
+          "nom": "Magadan"
+        },
+        {
+          "code": "CHU",
+          "nom": "Tchoukotka"
+        }
+      ],
+      "centre": [
+        61,
+        95
+      ],
+      "zoom": 3
+    },
+    {
+      "id": "royaume-uni",
+      "nom": "Royaume-Uni",
+      "article": "au Royaume-Uni",
+      "regions": [
+        {
+          "code": "ENG",
+          "nom": "Angleterre"
+        },
+        {
+          "code": "LND",
+          "nom": "Londres"
+        },
+        {
+          "code": "SCT",
+          "nom": "Écosse"
+        },
+        {
+          "code": "WLS",
+          "nom": "Pays de Galles"
+        },
+        {
+          "code": "NIR",
+          "nom": "Irlande du Nord"
+        }
+      ],
+      "centre": [
+        54.5,
+        -3
+      ],
+      "zoom": 5
+    },
+    {
+      "id": "allemagne",
+      "nom": "Allemagne",
+      "article": "en Allemagne",
+      "regions": [
+        {
+          "code": "BW",
+          "nom": "Bade-Wurtemberg"
+        },
+        {
+          "code": "BY",
+          "nom": "Bavière"
+        },
+        {
+          "code": "BE",
+          "nom": "Berlin"
+        },
+        {
+          "code": "BB",
+          "nom": "Brandebourg"
+        },
+        {
+          "code": "HB",
+          "nom": "Brême"
+        },
+        {
+          "code": "HH",
+          "nom": "Hambourg"
+        },
+        {
+          "code": "HE",
+          "nom": "Hesse"
+        },
+        {
+          "code": "MV",
+          "nom": "Mecklembourg-Poméranie"
+        },
+        {
+          "code": "NI",
+          "nom": "Basse-Saxe"
+        },
+        {
+          "code": "NW",
+          "nom": "Rhénanie-du-Nord-Westphalie"
+        },
+        {
+          "code": "RP",
+          "nom": "Rhénanie-Palatinat"
+        },
+        {
+          "code": "SL",
+          "nom": "Sarre"
+        },
+        {
+          "code": "SN",
+          "nom": "Saxe"
+        },
+        {
+          "code": "ST",
+          "nom": "Saxe-Anhalt"
+        },
+        {
+          "code": "SH",
+          "nom": "Schleswig-Holstein"
+        },
+        {
+          "code": "TH",
+          "nom": "Thuringe"
+        }
+      ],
+      "centre": [
+        51.2,
+        10.4
+      ],
+      "zoom": 5
+    },
+    {
+      "id": "italie",
+      "nom": "Italie",
+      "article": "en Italie",
+      "regions": [
+        {
+          "code": "ABR",
+          "nom": "Abruzzes"
+        },
+        {
+          "code": "BAS",
+          "nom": "Basilicate"
+        },
+        {
+          "code": "CAL",
+          "nom": "Calabre"
+        },
+        {
+          "code": "CAM",
+          "nom": "Campanie"
+        },
+        {
+          "code": "EMR",
+          "nom": "Émilie-Romagne"
+        },
+        {
+          "code": "FVG",
+          "nom": "Frioul"
+        },
+        {
+          "code": "LAZ",
+          "nom": "Latium"
+        },
+        {
+          "code": "LIG",
+          "nom": "Ligurie"
+        },
+        {
+          "code": "LOM",
+          "nom": "Lombardie"
+        },
+        {
+          "code": "MAR",
+          "nom": "Marches"
+        },
+        {
+          "code": "MOL",
+          "nom": "Molise"
+        },
+        {
+          "code": "PIE",
+          "nom": "Piémont"
+        },
+        {
+          "code": "PUG",
+          "nom": "Pouilles"
+        },
+        {
+          "code": "SAR",
+          "nom": "Sardaigne"
+        },
+        {
+          "code": "SIC",
+          "nom": "Sicile"
+        },
+        {
+          "code": "TOS",
+          "nom": "Toscane"
+        },
+        {
+          "code": "TAA",
+          "nom": "Trentin-Haut-Adige"
+        },
+        {
+          "code": "UMB",
+          "nom": "Ombrie"
+        },
+        {
+          "code": "VDA",
+          "nom": "Vallée d’Aoste"
+        },
+        {
+          "code": "VEN",
+          "nom": "Vénétie"
+        }
+      ],
+      "centre": [
+        42.5,
+        12.5
+      ],
+      "zoom": 5
+    },
+    {
+      "id": "algerie",
+      "nom": "Algérie",
+      "article": "en Algérie",
+      "regions": [
+        {
+          "code": "ALG",
+          "nom": "Alger"
+        },
+        {
+          "code": "ORA",
+          "nom": "Oran"
+        },
+        {
+          "code": "CON",
+          "nom": "Constantine"
+        },
+        {
+          "code": "ANN",
+          "nom": "Annaba"
+        },
+        {
+          "code": "KAB",
+          "nom": "Kabylie"
+        },
+        {
+          "code": "SUD",
+          "nom": "Sud"
+        }
+      ],
+      "centre": [
+        28,
+        2.6
+      ],
+      "zoom": 4
+    },
+    {
+      "id": "maroc",
+      "nom": "Maroc",
+      "article": "au Maroc",
+      "regions": [
+        {
+          "code": "CAS",
+          "nom": "Casablanca-Settat"
+        },
+        {
+          "code": "RAB",
+          "nom": "Rabat-Salé-Kénitra"
+        },
+        {
+          "code": "TAN",
+          "nom": "Tanger-Tétouan"
+        },
+        {
+          "code": "FES",
+          "nom": "Fès-Meknès"
+        },
+        {
+          "code": "MAR",
+          "nom": "Marrakech-Safi"
+        },
+        {
+          "code": "ORI",
+          "nom": "Oriental"
+        },
+        {
+          "code": "SOU",
+          "nom": "Souss-Massa"
+        },
+        {
+          "code": "AUT",
+          "nom": "Autre région"
+        },
+        {
+          "code": "SAH",
+          "nom": "Sahara occidental (territoire disputé)"
+        }
+      ],
+      "centre": [
+        31.8,
+        -7
+      ],
+      "zoom": 5
+    },
+    {
+      "id": "tunisie",
+      "nom": "Tunisie",
+      "article": "en Tunisie",
+      "regions": [
+        {
+          "code": "TUN",
+          "nom": "Tunis"
+        },
+        {
+          "code": "SFA",
+          "nom": "Sfax"
+        },
+        {
+          "code": "SOU",
+          "nom": "Sousse"
+        },
+        {
+          "code": "BIZ",
+          "nom": "Bizerte"
+        },
+        {
+          "code": "KAS",
+          "nom": "Kasserine"
+        },
+        {
+          "code": "SUD",
+          "nom": "Sud"
+        },
+        {
+          "code": "AUT",
+          "nom": "Autre région"
+        }
+      ],
+      "centre": [
+        34,
+        9.5
+      ],
+      "zoom": 6
+    },
+    {
+      "id": "turquie",
+      "nom": "Turquie",
+      "article": "en Turquie",
+      "regions": [
+        {
+          "code": "IST",
+          "nom": "Istanbul"
+        },
+        {
+          "code": "ANK",
+          "nom": "Ankara"
+        },
+        {
+          "code": "IZM",
+          "nom": "Izmir"
+        },
+        {
+          "code": "ADA",
+          "nom": "Adana"
+        },
+        {
+          "code": "ANT",
+          "nom": "Antalya"
+        },
+        {
+          "code": "DIY",
+          "nom": "Diyarbakır"
+        },
+        {
+          "code": "SUE",
+          "nom": "Sud-Est"
+        },
+        {
+          "code": "AUT",
+          "nom": "Autre région"
+        }
+      ],
+      "centre": [
+        39,
+        35
+      ],
+      "zoom": 5
+    },
+    {
+      "id": "palestine",
+      "nom": "Palestine",
+      "article": "en Palestine",
+      "regions": [
+        {
+          "code": "GAZ",
+          "nom": "Gaza"
+        },
+        {
+          "code": "CIS",
+          "nom": "Cisjordanie"
+        },
+        {
+          "code": "JEE",
+          "nom": "Jérusalem-Est"
+        }
+      ],
+      "centre": [
+        31.9,
+        35
+      ],
+      "zoom": 7
+    },
+    {
+      "id": "israel",
+      "nom": "Israël",
+      "article": "en Israël",
+      "regions": [
+        {
+          "code": "JER",
+          "nom": "Jérusalem"
+        },
+        {
+          "code": "TLV",
+          "nom": "Tel-Aviv"
+        },
+        {
+          "code": "HAI",
+          "nom": "Haïfa"
+        },
+        {
+          "code": "NOR",
+          "nom": "Nord"
+        },
+        {
+          "code": "CEN",
+          "nom": "Centre"
+        },
+        {
+          "code": "SUD",
+          "nom": "Sud"
+        },
+        {
+          "code": "GOL",
+          "nom": "Golan (occupé par Israël)"
+        }
+      ],
+      "centre": [
+        31.4,
+        35
+      ],
+      "zoom": 7
+    },
+    {
+      "id": "liban",
+      "nom": "Liban",
+      "article": "au Liban",
+      "regions": [
+        {
+          "code": "BEY",
+          "nom": "Beyrouth"
+        },
+        {
+          "code": "MON",
+          "nom": "Mont-Liban"
+        },
+        {
+          "code": "NOR",
+          "nom": "Nord"
+        },
+        {
+          "code": "SUD",
+          "nom": "Sud"
+        },
+        {
+          "code": "BEK",
+          "nom": "Bekaa"
+        },
+        {
+          "code": "NAB",
+          "nom": "Nabatieh"
+        }
+      ],
+      "centre": [
+        33.9,
+        35.8
+      ],
+      "zoom": 7
+    },
+    {
+      "id": "qatar",
+      "nom": "Qatar",
+      "article": "au Qatar",
+      "regions": [
+        {
+          "code": "DOH",
+          "nom": "Doha"
+        },
+        {
+          "code": "RAY",
+          "nom": "Al Rayyan"
+        },
+        {
+          "code": "KHO",
+          "nom": "Al Khor"
+        },
+        {
+          "code": "AUT",
+          "nom": "Autre région"
+        }
+      ],
+      "centre": [
+        25.3,
+        51.2
+      ],
+      "zoom": 7
+    },
+    {
+      "id": "arabie-saoudite",
+      "nom": "Arabie saoudite",
+      "article": "en Arabie saoudite",
+      "regions": [
+        {
+          "code": "RIY",
+          "nom": "Riyad"
+        },
+        {
+          "code": "MAK",
+          "nom": "La Mecque"
+        },
+        {
+          "code": "MED",
+          "nom": "Médine"
+        },
+        {
+          "code": "EST",
+          "nom": "Province de l’Est"
+        },
+        {
+          "code": "NEO",
+          "nom": "Tabouk"
+        },
+        {
+          "code": "SUD",
+          "nom": "Sud"
+        },
+        {
+          "code": "AUT",
+          "nom": "Autre région"
+        }
+      ],
+      "centre": [
+        24,
+        45
+      ],
+      "zoom": 4
+    },
+    {
+      "id": "emirats",
+      "nom": "Émirats arabes unis",
+      "article": "aux Émirats arabes unis",
+      "regions": [
+        {
+          "code": "ABU",
+          "nom": "Abou Dhabi"
+        },
+        {
+          "code": "DUB",
+          "nom": "Dubaï"
+        },
+        {
+          "code": "SHA",
+          "nom": "Charjah"
+        },
+        {
+          "code": "AJM",
+          "nom": "Ajman"
+        },
+        {
+          "code": "RAK",
+          "nom": "Ras el Khaïmah"
+        },
+        {
+          "code": "FUJ",
+          "nom": "Fujaïrah"
+        },
+        {
+          "code": "UAQ",
+          "nom": "Oumm al Qaïwaïn"
+        }
+      ],
+      "centre": [
+        24.2,
+        54.4
+      ],
+      "zoom": 6
+    },
+    {
+      "id": "suede",
+      "nom": "Suède",
+      "article": "en Suède",
+      "regions": [
+        {
+          "code": "STO",
+          "nom": "Stockholm"
+        },
+        {
+          "code": "GOT",
+          "nom": "Gotland"
+        },
+        {
+          "code": "VGO",
+          "nom": "Västra Götaland"
+        },
+        {
+          "code": "SKA",
+          "nom": "Scanie"
+        },
+        {
+          "code": "NOR",
+          "nom": "Norrbotten"
+        },
+        {
+          "code": "UPP",
+          "nom": "Uppsala"
+        },
+        {
+          "code": "AUT",
+          "nom": "Autre région"
+        }
+      ],
+      "centre": [
+        62,
+        16
+      ],
+      "zoom": 4
+    },
+    {
+      "id": "norvege",
+      "nom": "Norvège",
+      "article": "en Norvège",
+      "regions": [
+        {
+          "code": "OSL",
+          "nom": "Oslo"
+        },
+        {
+          "code": "FIN",
+          "nom": "Finnmark"
+        },
+        {
+          "code": "TRO",
+          "nom": "Troms"
+        },
+        {
+          "code": "NOR",
+          "nom": "Nordland"
+        },
+        {
+          "code": "VES",
+          "nom": "Vestland"
+        },
+        {
+          "code": "ROG",
+          "nom": "Rogaland"
+        },
+        {
+          "code": "TRD",
+          "nom": "Trøndelag"
+        },
+        {
+          "code": "SVA",
+          "nom": "Svalbard"
+        },
+        {
+          "code": "AUT",
+          "nom": "Autre région"
+        }
+      ],
+      "centre": [
+        65,
+        14
+      ],
+      "zoom": 4
+    },
+    {
+      "id": "danemark",
+      "nom": "Danemark",
+      "article": "au Danemark",
+      "regions": [
+        {
+          "code": "HOV",
+          "nom": "Capitale"
+        },
+        {
+          "code": "SJA",
+          "nom": "Seeland"
+        },
+        {
+          "code": "SYD",
+          "nom": "Danemark du Sud"
+        },
+        {
+          "code": "MID",
+          "nom": "Jutland central"
+        },
+        {
+          "code": "NOR",
+          "nom": "Jutland du Nord"
+        },
+        {
+          "code": "BOR",
+          "nom": "Bornholm"
+        },
+        {
+          "code": "GRO",
+          "nom": "Groenland"
+        },
+        {
+          "code": "FER",
+          "nom": "Îles Féroé"
+        }
+      ],
+      "centre": [
+        56,
+        10
+      ],
+      "zoom": 6
+    },
+    {
+      "id": "finlande",
+      "nom": "Finlande",
+      "article": "en Finlande",
+      "regions": [
+        {
+          "code": "UUS",
+          "nom": "Uusimaa"
+        },
+        {
+          "code": "LAP",
+          "nom": "Laponie"
+        },
+        {
+          "code": "KYM",
+          "nom": "Vallée de la Kymi"
+        },
+        {
+          "code": "CAR",
+          "nom": "Carélie"
+        },
+        {
+          "code": "SUO",
+          "nom": "Finlande-Propre"
+        },
+        {
+          "code": "ALA",
+          "nom": "Åland"
+        },
+        {
+          "code": "AUT",
+          "nom": "Autre région"
+        }
+      ],
+      "centre": [
+        64,
+        26
+      ],
+      "zoom": 4
+    },
+    {
+      "id": "pologne",
+      "nom": "Pologne",
+      "article": "en Pologne",
+      "regions": [
+        {
+          "code": "MZ",
+          "nom": "Mazovie"
+        },
+        {
+          "code": "PM",
+          "nom": "Poméranie"
+        },
+        {
+          "code": "ZP",
+          "nom": "Poméranie-Occidentale"
+        },
+        {
+          "code": "WN",
+          "nom": "Varmie-Mazurie"
+        },
+        {
+          "code": "PD",
+          "nom": "Podlachie"
+        },
+        {
+          "code": "LU",
+          "nom": "Lublin"
+        },
+        {
+          "code": "PK",
+          "nom": "Basses-Carpates"
+        },
+        {
+          "code": "MA",
+          "nom": "Petite-Pologne"
+        },
+        {
+          "code": "SL",
+          "nom": "Silésie"
+        },
+        {
+          "code": "DS",
+          "nom": "Basse-Silésie"
+        },
+        {
+          "code": "WP",
+          "nom": "Grande-Pologne"
+        },
+        {
+          "code": "LD",
+          "nom": "Łódź"
+        },
+        {
+          "code": "KP",
+          "nom": "Cujavie-Poméranie"
+        },
+        {
+          "code": "LB",
+          "nom": "Lubusz"
+        },
+        {
+          "code": "OP",
+          "nom": "Opole"
+        },
+        {
+          "code": "SK",
+          "nom": "Sainte-Croix"
+        }
+      ],
+      "centre": [
+        52,
+        19.3
+      ],
+      "zoom": 5
     }
   ],
   "categories": [
