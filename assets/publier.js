@@ -121,6 +121,34 @@ ${u}`;
     c.getContext('2d').drawImage(bitmap, 0, 0);
     return new Promise((ok, ko) => c.toBlob((b) => (b ? ok(b) : ko(new Error('conversion'))), 'image/png'));
   };
+  /* Avec l'extension du dossier extension-x, l'image est jointe au brouillon dans X. Sinon : copie et Ctrl+V. */
+  V.integrerDansX = async function (texte, blob) {
+    if (document.documentElement.dataset.veilleExtension !== '1') return V.publierAvecPhoto(texte, null, blob);
+    const donnees = await new Promise((ok, ko) => {
+      const l = new FileReader();
+      l.onload = () => ok(l.result);
+      l.onerror = ko;
+      l.readAsDataURL(blob);
+    });
+    const recu = await new Promise((ok) => {
+      const fin = (r) => { window.removeEventListener('message', ecoute); ok(r); };
+      const ecoute = (m) => { if (m.source === window && m.data && 'veilleRecu' in m.data) fin(m.data.veilleRecu); };
+      window.addEventListener('message', ecoute);
+      setTimeout(() => fin(false), 2500);
+      window.postMessage({ veilleImage: donnees }, location.origin);
+    });
+    if (!recu) return V.publierAvecPhoto(texte, null, blob);
+    window.open('https://x.com/intent/post?text=' + encodeURIComponent(texte), '_blank', 'noopener');
+  };
+
+  V.publierOuJoindre = async function (texte, photo) {
+    if (photo && document.documentElement.dataset.veilleExtension === '1') {
+      const blob = await V.imagePng(photo.url).catch(() => null);
+      if (blob) return V.integrerDansX(texte, blob);
+    }
+    return V.publierAvecPhoto(texte, photo);
+  };
+
   V.publierAvecPhoto = async function (texte, image, blob) {
     const lienX = 'https://x.com/intent/post?text=' + encodeURIComponent(texte);
     if (!image && !blob) return void window.open(lienX, '_blank', 'noopener');
@@ -164,31 +192,23 @@ ${u}`;
       let blob = null;
       const etat = h('p', { class: 'direct-note' });
       const integrer = h('button', { class: 'bouton principal', type: 'button', disabled: true, onclick() {
-        V.publierAvecPhoto(texte(), null, blob);
+        V.integrerDansX(texte(), blob);
       } }, 'Intégrer cette image au tweet');
-      const enregistrer = h('button', { class: 'bouton', type: 'button', disabled: true, onclick() {
-        const u = URL.createObjectURL(blob);
-        const l = h('a', { href: u, download: 'veille.png' });
-        document.body.appendChild(l);
-        l.click();
-        l.remove();
-        setTimeout(() => URL.revokeObjectURL(u), 5000);
-      } }, 'Enregistrer l’image');
       /* L'image n'est préparée qu'après l'accord : le clic suivant copie et ouvre X sans attente. */
       accord.addEventListener('change', async () => {
-        integrer.disabled = enregistrer.disabled = true;
+        integrer.disabled = true;
         if (!accord.checked) return;
         etat.textContent = 'Préparation de l’image…';
         try {
           if (!blob) blob = await V.imagePng(a.url).catch(() => V.imagePng('https://images.weserv.nl/?w=1600&we&output=png&url=' + encodeURIComponent(a.url)));
           etat.textContent = 'Image prête.';
-          integrer.disabled = enregistrer.disabled = !accord.checked;
+          integrer.disabled = !accord.checked;
         } catch {
           etat.textContent = 'Ce média refuse la copie automatique : clic droit sur l’image, « Copier l’image », puis Ctrl+V dans X.';
         }
       });
       boite.appendChild(h('label', { class: 'case' }, accord, 'J’ai lu à qui appartient l’image et je décide de l’utiliser.'));
-      boite.appendChild(h('div', { class: 'pub-actions' }, integrer, enregistrer, h('a', { class: 'bouton', href: a.page, target: '_blank', rel: 'noopener noreferrer' }, 'Vérifier dans l’article')));
+      boite.appendChild(h('div', { class: 'pub-actions' }, integrer, h('a', { class: 'bouton', href: a.page, target: '_blank', rel: 'noopener noreferrer' }, 'Vérifier dans l’article')));
       boite.appendChild(etat);
       boite.appendChild(h('p', { class: 'direct-note' }, 'Crédit à mettre dans la réponse : Image : ' + (connu ? a.droits + ', via ' : '') + a.media));
     } }, 'Image de l’article : voir et ses droits'));
@@ -235,7 +255,7 @@ ${u}`;
       garder();
       maj();
     });
-    bPublier.addEventListener('click', () => V.publierAvecPhoto(zone.value, photo));
+    bPublier.addEventListener('click', () => V.publierOuJoindre(zone.value, photo));
     maj();
     const lien = c.type === 'signal' ? V.urlSure(c.x.lien) : c.x.sources[0] && V.urlSure(c.x.sources[0].url);
     return h(
