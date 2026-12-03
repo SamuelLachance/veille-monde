@@ -994,6 +994,18 @@
       "veille": "canada"
     },
     {
+      "id": "usa-qtfy-qscan-chine",
+      "titre": "Groupe QTFY et plateformes QScan et QTRouter, présentés comme liés à la Chine",
+      "resume": "Le 26 août 2026, le FBI, la NSA et le Cyber National Mission Force ont attribué à un groupe présenté comme lié à la Chine, QTFY, des intrusions et tentatives d'intrusion visant des réseaux américains depuis 2018, dont une tentative contre la NASA en 2019 et des intrusions contre des laboratoires et les NIH en 2024. Le même jour, le DOJ a saisi les domaines de QScan et de QTRouter, outils de ce groupe selon l'avis, et les attribue à la firme chinoise Nanjing Xinjiuwei Network Technology Company. Aucune inculpation n'est annoncée; les liens avec l'État chinois reposent sur des allégations.",
+      "questions": [
+        "Une inculpation suivra-t-elle la saisie, et qui en serait visé?",
+        "Quel est le lien exact entre la firme Nanjing Xinjiuwei et les services chinois, que le DOJ présente comme une allégation?"
+      ],
+      "veille": "etats-unis",
+      "etat": "actif",
+      "maj": "2026-12-03T15:25:17.708Z"
+    },
+    {
       "id": "haiti-sanctions-gangs",
       "titre": "Haïti, sanctions et élections",
       "resume": "Ottawa s'est inquiété en octobre de candidatures aux élections haïtiennes de personnes visées par des sanctions internationales, dont certaines liées aux gangs.",
@@ -1003,6 +1015,18 @@
       "etat": "actif",
       "maj": "2026-11-15T22:23:29.425Z",
       "veille": "canada"
+    },
+    {
+      "id": "usa-hameconnage-signal-russie",
+      "titre": "Hameçonnage attribué aux services russes contre les comptes Signal de responsables américains",
+      "resume": "Le 20 mars 2026, le FBI et la CISA ont publié l'alerte I-032026-PSA : selon ce bulletin, des cyber-acteurs associés aux services de renseignement russes visent les comptes Signal de fonctionnaires, de militaires, de personnalités politiques et de journalistes américains, et ont accédé sans autorisation à plusieurs milliers de comptes dans le monde. La mise à jour du 26 juin 2026 (I-062626-PSA) décrit des groupes liés aux services russes, dont des officiers du FSB, qui se font passer pour du support technique afin d'obtenir codes de vérification, codes PIN puis clés de récupération de sauvegarde. Ce sont des alertes d'agences, non des inculpations; aucune poursuite ni identification de personne n'est mentionnée dans les extraits consultés.",
+      "questions": [
+        "Combien de comptes américains ont-ils réellement été compromis, les avis ne donnant qu'un ordre de grandeur mondial?",
+        "Les responsables visés ont-ils été avertis individuellement, et quelles protections ont été mises en place?"
+      ],
+      "veille": "etats-unis",
+      "etat": "actif",
+      "maj": "2026-12-03T15:25:17.708Z"
     },
     {
       "id": "fr-terrorisme-etat",

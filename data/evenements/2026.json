@@ -281,6 +281,75 @@
       "maj": "2026-11-15T21:38:51.228Z"
     },
     {
+      "id": "2026-01-07-usa-saisie-petrolier-marinera-atlantique",
+      "date": "2026-01-07",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Les États-Unis saisissent le pétrolier Marinera (ex-Bella 1) dans l'Atlantique Nord",
+      "resume": "Le 7 janvier 2026, des forces américaines ont saisi le pétrolier Marinera, ancien Bella 1, dans l'Atlantique Nord, entre l'Islande et le Royaume-Uni, selon le commandement européen des États-Unis (EUCOM). Le navire était sous sanctions américaines depuis 2024; l'EUCOM invoque un mandat d'un tribunal fédéral, et la Maison-Blanche le dit apatride après l'usage d'un faux pavillon. Moscou dénonce une violation du droit maritime international.",
+      "details": "Le navire figurait sur la liste américaine des sanctions depuis juin 2024 selon NBC News, depuis juillet 2024 selon RFE/RL. Après une tentative d'abordage infructueuse par les garde-côtes près des eaux vénézuéliennes, en décembre 2025, il a fui le blocus américain des pétroliers sanctionnés liés au Venezuela, puis changé de nom et de pavillon (RFE/RL, NBC News). Selon le ministère russe des Transports, il avait obtenu fin décembre une autorisation provisoire de naviguer sous pavillon russe (NBC News).\n\nLa saisie intervient après deux autres saisies de pétroliers sanctionnés au large du Venezuela, en décembre (NBC News, RFE/RL), et quelques jours après la capture de Nicolás Maduro (RFE/RL). Selon NBC News, le commandement Sud des États-Unis a annoncé la saisie du pétrolier Sophia dans la mer des Caraïbes; la secrétaire à la Sécurité intérieure Kristi Noem décrit deux abordages survenus à quelques heures d'intervalle.\n\nSelon NBC News, les garde-côtes américains, avec le cutter USCGC Munro, ont suivi le navire. Le ministère britannique de la Défense affirme avoir apporté un soutien opérationnel préparé à l'avance et une surveillance aérienne. RFE/RL indique que des forces navales américaines ont abordé le navire, sans préciser le rôle exact des garde-côtes.\n\nAllégations attribuées : des responsables américains accusent le navire de transporter une cargaison illicite pour une entreprise appartenant au Hezbollah (RFE/RL); le ministère britannique de la Défense affirme que le navire était lié au terrorisme international et au crime, dont le Hezbollah (NBC News). Ces accusations ne sont pas démontrées dans les sources lues.\n\nRéactions : la porte-parole de la Maison-Blanche, Karoline Leavitt, affirme que l'équipage pourra être poursuivi en vertu du droit fédéral américain (RFE/RL, NBC News). Le ministère russe des Affaires étrangères a adressé une protestation diplomatique formelle et demande un traitement humain de l'équipage (RFE/RL, NBC News). Des parlementaires russes parlent de piraterie ou de violation du droit de la mer; Moscou invoque la convention des Nations unies de 1982.\n\nCe qui reste inconnu : la position exacte du navire au moment de la saisie (NBC News ne la donne pas), le tribunal fédéral qui a émis le mandat (aucune source ne le nomme), et le sort de l'équipage.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Atlantique Nord, entre l'Islande et le Royaume-Uni (selon l'EUCOM)",
+      "province": null,
+      "pays": "Océan Atlantique Nord",
+      "lat": null,
+      "lon": null,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "États-Unis (US Coast Guard, EUCOM, Maison-Blanche)",
+        "Royaume-Uni (soutien opérationnel, selon son ministère de la Défense)"
+      ],
+      "cibles": [
+        "Pétrolier Marinera (ex-Bella 1) et son équipage",
+        "Flotte fantôme de pétroliers sanctionnés"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le pavillon est contesté : Washington parle de navire apatride après l'usage d'un faux pavillon, Moscou affirme qu'une autorisation provisoire de pavillon russe avait été accordée fin décembre.",
+        "La base juridique reste vague dans les sources lues : un mandat de tribunal fédéral selon l'EUCOM, un ordre de saisie judiciaire selon la Maison-Blanche; aucune ne nomme le tribunal ni l'ordre.",
+        "Moscou invoque la liberté de navigation en haute mer (convention de 1982); les sources lues ne rapportent pas de réponse juridique détaillée de Washington à cet argument.",
+        "Une escorte russe (sous-marin ou autres moyens navals) est rapportée par des médias sans source nommée; RFE/RL ne la confirme pas et NBC News ne signale aucune présence navale russe près du navire.",
+        "Les dates de mise sous sanctions diffèrent selon les sources (juin 2024 pour NBC News, juillet 2024 pour RFE/RL)."
+      ],
+      "hypotheses": [
+        "Application ordinaire de sanctions contre un navire de la flotte fantôme, dans le cadre du blocus annoncé par Washington contre les pétroliers sanctionnés liés au Venezuela.",
+        "Un changement de nom et de pavillon peut viser à échapper aux contrôles; le flou sur le pavillon ne prouve pas à lui seul une opération clandestine.",
+        "Les accusations de lien avec le Hezbollah viennent des autorités américaines et britanniques; elles peuvent accompagner la saisie sans être démontrées dans les sources lues.",
+        "La contestation russe relève autant de la communication politique que du droit maritime."
+      ],
+      "dossier": null,
+      "tags": [
+        "Marinera",
+        "Bella 1",
+        "flotte fantôme",
+        "sanctions",
+        "Venezuela",
+        "Russie",
+        "Royaume-Uni"
+      ],
+      "sources": [
+        {
+          "titre": "Saisie du pétrolier Marinera (ex-Bella 1) par les forces américaines, dans l'Atlantique Nord (article de Ray Furlong)",
+          "media": "RFE/RL",
+          "url": "https://www.rferl.org/a/us-forces-russian-tanker-marinera-atlantic-ocean-oil/33642224.html",
+          "date": "2026-01-07"
+        },
+        {
+          "titre": "Les États-Unis saisissent un pétrolier battant pavillon russe, lié au Venezuela, après une poursuite de plusieurs semaines",
+          "media": "NBC News",
+          "url": "https://www.nbcnews.com/world/rcna252738",
+          "date": "2026-01-07"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
+    },
+    {
       "id": "2026-01-08-fr-vinatier-echange-kasatkin",
       "date": "2026-01-08",
       "date_precision": "jour",
@@ -420,6 +489,65 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.864Z",
       "maj": "2026-11-15T09:08:42.132Z"
+    },
+    {
+      "id": "2026-01-12-us-navy-wei-espionnage-chine",
+      "date": "2026-01-12",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Un ex-marin de l'US Navy condamné à 200 mois de prison pour espionnage au profit de la Chine",
+      "resume": "Selon le communiqué du ministère américain de la Justice daté du 12 janvier 2026, un jury fédéral a reconnu coupable Jinchao Wei, 25 ans, ancien marin de l'US Navy, de six chefs d'accusation, dont complot en vue d'espionnage et espionnage, et il a été condamné à 200 mois de prison (16 ans et 8 mois). Le communiqué affirme qu'il avait transmis à un officier du renseignement chinois, qui l'avait recruté en ligne en 2022, des photos et positions concernant le navire d'assaut USS Essex et des milliers de pages de documents techniques de la Marine. Il avait été arrêté en août 2023 à la base navale de San Diego.",
+      "details": "Chronologie selon le communiqué du ministère de la Justice (communiqué n° 26-19), qui expose les éléments présentés au procès :\n\n- 14 février 2022 : un officier du renseignement chinois prend contact avec Wei via les réseaux sociaux. Il se présente comme un passionné de marine travaillant pour la China Shipbuilding Industry Corporation.\n- De mars 2022 à août 2023 : à la demande de cet officier, Wei envoie des photos et vidéos du USS Essex, la position de navires de la Marine et la description des armements défensifs de l'Essex. Il signale aussi des problèmes techniques sur son bâtiment.\n- Il transmet des milliers de pages d'informations techniques et opérationnelles sur des navires de combat de surface, extraites de systèmes informatiques restreints de la Marine. Il vend au moins 30 manuels techniques et d'exploitation (environ 60 au total), ainsi que des dizaines de photos et documents; plusieurs manuels portaient des avertissements de contrôle des exportations. Il reçoit plus de 12 000 dollars sur 18 mois.\n- Un camarade lui conseille de rompre ce contact. Selon le communiqué, Wei poursuit au contraire les échanges sur une autre messagerie chiffrée.\n- Août 2023 : arrestation à la base navale de San Diego. Selon le communiqué, lors de son interrogatoire, il reconnaît avoir transmis des milliers de pages de documents soumis au contrôle des exportations et qualifie ses actes d'« espionage ».\n- Verdict : le jury le déclare coupable de six chefs (complot en vue d'espionnage, espionnage, exportation illégale de données techniques de défense, complot en vue d'exporter ces données, notamment). Il est acquitté d'un chef de fraude à la naturalisation. Le communiqué souligne que l'espionnage au sens de l'article 794 du code pénal fédéral américain n'avait jamais été poursuivi dans ce district.\n- Peine : 200 mois d'emprisonnement.\n\nEnquête et poursuites : le FBI et le Naval Criminal Investigative Service (NCIS) ont enquêté; l'affaire a été poursuivie par le bureau du procureur fédéral pour le district sud de la Californie. Le Département d'État, la TSA et Homeland Security Investigations ont apporté leur aide. Grade : Petty Officer, fonction de machinist's mate, affecté au USS Essex (port d'attache : base navale de San Diego, flotte du Pacifique).\n\nPrécisions : le communiqué ne nomme ni le tribunal ni la ville où le verdict et la peine ont été prononcés; San Diego est le lieu de l'arrestation et de l'affectation. Le communiqué ne mentionne pas de plaidoyer de culpabilité. L'éventuel appel n'a pas été vérifié, et l'identité de l'officier chinois n'est pas publiée.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Base navale de San Diego, Californie (arrestation et affectation); poursuites dans le district sud de la Californie",
+      "province": "CA",
+      "pays": "États-Unis",
+      "lat": 32.6841,
+      "lon": -117.1297,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine"
+      ],
+      "cibles": [
+        "US Navy",
+        "USS Essex",
+        "Informations techniques de défense américaines sur les navires de combat de surface"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le communiqué ne nomme ni le tribunal ni la ville de la condamnation, et l'officier du renseignement chinois n'est pas identifié.",
+        "Le communiqué ne dit pas si d'autres membres de l'équipage ou d'autres personnes ont été contactés par la même voie.",
+        "Le camarade qui lui a conseillé de rompre le contact n'a pas, selon le communiqué, empêché la poursuite des échanges."
+      ],
+      "hypotheses": [
+        "Motivation surtout financière (plus de 12 000 dollars sur 18 mois) plutôt qu'un engagement envers l'État chinois; la qualification pénale retenue ne change pas.",
+        "Affaire individuelle, sans réseau au sein de la Marine : le communiqué ne décrit aucun autre marin impliqué.",
+        "Le communiqué émane du ministère public et présente les faits retenus au procès; la version de la défense ne figure pas dans la source consultée."
+      ],
+      "dossier": null,
+      "tags": [
+        "espionnage",
+        "US Navy",
+        "USS Essex",
+        "Chine",
+        "contrôle des exportations",
+        "condamnation"
+      ],
+      "sources": [
+        {
+          "titre": "Former U.S. Navy Sailor Sentenced to 200 Months for Spying for China",
+          "media": "U.S. Department of Justice (communiqué n° 26-19)",
+          "url": "https://www.justice.gov/opa/pr/former-us-navy-sailor-sentenced-200-months-spying-china",
+          "date": "2026-01-12"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
     },
     {
       "id": "2026-01-13-rapport-grc-bishnoi-inde",
@@ -5845,6 +5973,67 @@
       "maj": "2026-11-15T09:08:42.136Z"
     },
     {
+      "id": "2026-03-06-asif-merchant-complot-iran",
+      "date": "2026-03-06",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Asif Merchant, présenté comme agent des Gardiens de la révolution, reconnu coupable de meurtre à gages et de tentative de terrorisme aux États-Unis",
+      "resume": "Selon le ministère américain de la Justice (communiqué daté du 6 mars 2026), un jury fédéral a reconnu coupable Asif Merchant de meurtre à gages et de tentative d'acte de terrorisme dépassant les frontières nationales, dans une affaire portée par le bureau du district Est de New York. Le DOJ présente l'accusé comme un agent formé et dirigé par les Gardiens de la révolution iraniens (IRGC), chargé de recruter des complices pour tuer l'un de trois responsables ou politiciens américains non nommés. Selon le communiqué, le plan a été déjoué après que l'accusé s'est confié à un informateur; son arrestation date du 12 juillet 2024. La version consultée ne mentionne pas de peine prononcée, et l'Iran ne réagit pas dans le communiqué.",
+      "details": "Chronologie selon le DOJ, qui reprend le récit de l'accusation et les éléments présentés au procès : formation au Pakistan vers la fin 2022 ou le début 2023, notamment en contre-surveillance; envoi aux États-Unis en 2023 pour repérer des recrues potentielles de l'IRGC; nouvelle mission en 2024, avec une arrivée aux États-Unis en avril, pour recruter des complices chargés de voler des documents, d'organiser une manifestation et de tuer l'un de trois responsables. Début juin 2024, l'accusé expose son projet à un informateur qui prévient les autorités; à la mi-juin, il rencontre de faux tueurs, en réalité des agents infiltrés; le 21 juin, 5 000 dollars d'avance leur sont versés. Il est arrêté le 12 juillet 2024, juste avant un départ prévu du pays.\n\nSelon le communiqué, l'accusé se rendait régulièrement en Iran pour rencontrer son correspondant de l'IRGC (« handler »), à qui il transmettait des comptes rendus sur les mesures de sécurité lors de rassemblements politiques. Il a déclaré au procès savoir que l'IRGC est une organisation terroriste désignée. Ces éléments viennent de l'accusation, et le correspondant n'est pas nommé.\n\nDéclarations attribuées aux responsables du DOJ et du FBI : la procureure générale Pamela Bondi affirme que l'accusé est arrivé aux États-Unis en espérant tuer le président Trump; le procureur adjoint John A. Eisenberg cite de son côté « le président Trump » parmi les responsables du gouvernement américain dont l'assassinat était visé. Le communiqué ne précise pas si Trump fait partie des trois responsables évoqués ailleurs, qui ne sont pas nommés. Le directeur du FBI Kash Patel présente l'affaire comme un nouvel effort iranien pour nuire à des citoyens américains. Le procureur adjoint à la Sécurité nationale John A. Eisenberg affirme que le complot a touché au cœur de la démocratie américaine, et le procureur fédéral du district Est de New York accuse le régime iranien d'avoir envoyé l'accusé.\n\nIran : le communiqué ne reproduit ni réaction ni démenti de Téhéran, et le ministère iranien du Renseignement n'y est pas mentionné. Aucune déclaration de la défense n'y figure.\n\nDate et niveaux : le communiqué, daté du vendredi 6 mars 2026, dit que le jury a reconnu coupable l'accusé « aujourd'hui »; la date du verdict est donc le 6 mars 2026 selon le DOJ. Le statut « confirmé » (condamnation et attribution officielle, selon l'échelle de la Méthode) et la suspicion de niveau 5 (opération étrangère « confirmée » : attribution officielle, condamnation) sont retenus parce que le verdict de culpabilité et l'attribution à l'IRGC sont tous deux rapportés par le DOJ; la fiabilité « élevée » tient à ce que la source est un communiqué officiel. Le récit d'ensemble reste celui de l'accusation, et l'attribution à l'IRGC reste celle du DOJ : il faut suivre la sentence, non prononcée dans la version consultée, et d'éventuels recours.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Procès devant un jury fédéral, dossier porté par le bureau du procureur du district Est de New York; complot visant des cibles aux États-Unis",
+      "province": "NY",
+      "pays": "États-Unis",
+      "lat": 40.7128,
+      "lon": -74.006,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Gardiens de la révolution iraniens (IRGC), selon le DOJ",
+        "Asif Merchant (reconnu coupable par le jury, selon le DOJ)"
+      ],
+      "cibles": [
+        "Trois responsables ou politiciens américains non nommés",
+        "Rassemblements politiques (mesures de sécurité surveillées)"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le communiqué ne nomme ni les trois responsables visés ni le correspondant iranien, et ne détaille pas les preuves de l'implication de l'IRGC au-delà de l'accusation.",
+        "La procureure générale évoque le président Trump comme cible, et le procureur adjoint Eisenberg le cite parmi les responsables visés, alors que le communiqué parle par ailleurs de trois responsables non identifiés : le périmètre exact de la cible reste flou.",
+        "Le complot a été déjoué par un informateur et des agents infiltrés : les « tueurs » étaient des agents, si bien que la menace dépend du dispositif policier.",
+        "Le ministère iranien du Renseignement n'est pas mentionné et l'Iran ne réagit pas dans le communiqué : l'attribution repose entièrement sur l'accusation américaine."
+      ],
+      "hypotheses": [
+        "Opération planifiée par l'IRGC par l'intermédiaire d'un agent et de complices, conforme au récit du DOJ (attribution à l'IRGC comprise).",
+        "Commande criminelle rémunérée : un individu accepte des fonds et un contrat en se présentant comme agent d'un service iranien, sans ordre détaillé de l'État.",
+        "Menace réelle mais peu avancée, dont l'ampleur a été accrue par le dispositif d'enquête (agents infiltrés, avance de fonds versée)."
+      ],
+      "dossier": null,
+      "tags": [
+        "Asif Merchant",
+        "IRGC",
+        "Iran",
+        "meurtre à gages",
+        "terrorisme",
+        "New York",
+        "DOJ"
+      ],
+      "sources": [
+        {
+          "titre": "Iranian Intelligence Agent Convicted of Terrorism and Murder-for-Hire in Connection with Foiled Plot",
+          "media": "U.S. Department of Justice (Office of Public Affairs)",
+          "url": "https://www.justice.gov/opa/pr/iranian-intelligence-agent-convicted-terrorism-and-murder-hire-connection-foiled-plot",
+          "date": "2026-03-06"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.680Z",
+      "maj": "2026-12-03T15:25:17.680Z"
+    },
+    {
       "id": "2026-03-06-fr-storm1516-bournazel-municipales",
       "date": "2026-03-06",
       "date_precision": "jour",
@@ -6064,6 +6253,66 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T22:08:23.036Z",
       "maj": "2026-11-15T22:08:23.126Z"
+    },
+    {
+      "id": "2026-03-09-drones-base-aerienne-barksdale",
+      "date": "2026-03-09",
+      "date_precision": "jour",
+      "date_fin": "2026-03-15",
+      "titre": "Incursions répétées de drones au-dessus de la base aérienne de Barksdale (Louisiane)",
+      "resume": "Selon ABC News (article publié le 20 mars 2026), la base aérienne de Barksdale, en Louisiane, qui abrite des bombardiers B-52 et joue un rôle clé dans la défense nucléaire, a subi des survols répétés de drones du 9 au 15 mars 2026. Le 9 mars, la base a été placée en confinement sur place après un signalement de drone, levé le jour même. Selon un document interne confidentiel daté du 15 mars et consulté par le média, les vols se sont produits par vagues de 12 à 15 appareils. L'article n'identifie pas les opérateurs.",
+      "details": "Chronologie selon l'article : le 9 mars 2026, un signalement fait état d'un système aérien non habité au-dessus de l'installation, et la base est confinée sur place jusqu'à la levée de l'alerte le jour même. Les vols se répètent jusqu'au 15 mars, pendant environ quatre heures par jour; aucune activité n'est détectée les 13 et 14 mars.\n\nLe document interne décrit des vagues de 12 à 15 drones au-dessus de zones sensibles, et indique que ces vols exigent la fermeture de la ligne de vol. Il relève des signaux de caractère non commercial, des liaisons de contrôle longue portée et une résistance au brouillage; selon lui, les appareils semblent construits sur mesure et supposeraient des connaissances avancées en opérations de signal. L'article rapporte aussi, entre guillemets, que les opérateurs pourraient tester les réactions de sécurité; cette formule semble tirée du document, sans que l'article le dise explicitement.\n\nLe capitaine Hunter Rininger, du 2nd Bomb Wing, affirme que la base travaille étroitement avec les agences fédérales et locales, et qualifie le survol d'une base militaire d'infraction pénale fédérale. La police de l'État de Louisiane assiste l'enquête et refuse de commenter; la FAA a renvoyé ABC News vers l'armée. Seule la FAA, agence fédérale, est citée, pour avoir renvoyé ABC News vers l'armée; l'article ne précise pas quelles agences fédérales enquêtent.\n\nL'article ne mentionne ni État étranger ni sabotage, et n'en écarte aucun. Restent inconnus : l'identité et les motivations des opérateurs, le nombre exact d'appareils, une éventuelle reprise des vols après le 15 mars, les suites de l'enquête et la récupération de drones. Aucune mise à jour datée d'avril 2026 n'a été trouvée dans la source consultée.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Base aérienne de Barksdale, Louisiane",
+      "province": "LA",
+      "pays": "États-Unis",
+      "lat": 32.5,
+      "lon": -93.66,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Base aérienne de Barksdale (2nd Bomb Wing, bombardiers B-52)"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Survols répétés pendant une semaine, environ quatre heures par jour, en vagues de 12 à 15 appareils selon le document interne.",
+        "Signaux de caractère non commercial, liaisons de contrôle longue portée et résistance au brouillage selon le document interne : un matériel plus sophistiqué que les drones grand public.",
+        "Confinement sur place et fermeture de la ligne de vol : la base a réagi comme à une menace réelle pour sa sécurité.",
+        "Cible à forte valeur : une base de bombardiers B-52 qui, selon l'article, joue un rôle critique dans le commandement et le contrôle des capacités nucléaires de défense de l'armée de l'air. Selon Mick Mulroy, ancien secrétaire adjoint à la Défense et contributeur d'ABC News, les vols semblaient délibérés (opinion, non un constat).",
+        "Aucun opérateur identifié ni explication officielle publique dans la source consultée."
+      ],
+      "hypotheses": [
+        "Vols de loisir ou commerciaux mal encadrés : explication banale à garder en tête, mais le document interne relève des signaux de caractère non commercial.",
+        "Tests des défenses de la base par des opérateurs non identifiés : hypothèse rapportée par l'article entre guillemets, probablement issue du document interne (l'article ne le dit pas explicitement).",
+        "Acteur étatique étranger : possible, mais l'article n'apporte aucun indice direct et ne l'évoque pas explicitement.",
+        "Acteur non étatique (criminel, militant, groupe de surveillance) : non évoqué par la source, à garder ouvert."
+      ],
+      "dossier": null,
+      "tags": [
+        "drones",
+        "base-aerienne",
+        "defense-nucleaire",
+        "louisiane",
+        "confinement",
+        "etats-unis"
+      ],
+      "sources": [
+        {
+          "titre": "'Multiple waves' of unauthorized drones recently spotted over strategic US Air Force base",
+          "media": "ABC News",
+          "url": "https://abcnews.com/International/story?id=131245527",
+          "date": "2026-03-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
     },
     {
       "id": "2026-03-09-fr-rokh-solis-campagne-anti-lfi",
@@ -7762,6 +8011,134 @@
       "maj": "2026-11-15T21:53:19.602Z"
     },
     {
+      "id": "2026-03-19-us-serveurs-ia-chine-inculpes",
+      "date": "2026-03-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Trois inculpés à Manhattan pour complot de détournement de serveurs d'IA américains vers la Chine",
+      "resume": "Selon le ministère américain de la Justice (communiqué du 19 mars 2026), trois personnes sont poursuivies pour avoir comploté afin de détourner vers la Chine des serveurs haute performance pour l'IA et le cloud, assemblés aux États-Unis, sans licence d'exportation. L'acte d'accusation, rendu public devant le tribunal fédéral de Manhattan, retient des chefs de complot de violation de l'Export Control Reform Act, de contrebande et de fraude envers les États-Unis. Selon le DOJ, les prévenus sont présumés innocents et l'un d'eux est en fuite.",
+      "details": "Selon le communiqué, l'entreprise intermédiaire « Company-1 », en Asie du Sud-Est, aurait acheté environ 2,5 milliards de dollars de serveurs au fabricant américain (coté en bourse, non nommé dans le texte) en 2024 et 2025. Entre fin avril et mi-mai 2025, au moins environ 510 millions de dollars de serveurs auraient été détournés vers la Chine, via des courtiers tiers et une société de transport et logistique qui a reconditionné les serveurs dans des cartons non marqués. Selon le FBI (cité dans le communiqué), des centaines de serveurs dotés de capacités d'IA avancées ont été détournés vers des clients chinois. Selon le DOJ, les prévenus auraient fait préparer des milliers de serveurs factices, sans fonction, présentés lors d'un audit d'août 2025 et d'une inspection du Département du Commerce. Les trois prévenus, selon le DOJ : Yih-Shyan « Wally » Liaw, cofondateur, administrateur et vice-président senior du développement commercial du fabricant, arrêté le 19 mars 2026; Ting-Wei « Willy » Sun, courtier présenté comme intermédiaire, arrêté le même jour, qui doit comparaître dans le district nord de Californie; Ruei-Tsang « Steven » Chang, directeur général du bureau taïwanais du fabricant, que le DOJ dit en fuite. Pour chaque prévenu, les chefs retenus sont un complot de violation de l'ECRA (peine maximale indicative de 20 ans), un complot de contrebande (5 ans) et un complot de fraude envers les États-Unis (5 ans); la sentence relèverait d'un juge. Enquête menée par le FBI, le Bureau of Industry and Security du Département du Commerce et la section contre-espionnage et contrôle des exportations de la Division de la sécurité nationale. Le communiqué ne mentionne ni plaidoyer, ni procès, ni date d'audience. Il précise que le fabricant n'a jamais détenu de licence pour ces transferts. Source lue : le communiqué du DOJ; l'acte d'accusation lui-même n'a pas été consulté.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "États-Unis (fabricant non nommé; procédure au tribunal fédéral de Manhattan)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Yih-Shyan « Wally » Liaw (inculpé, présumé innocent, selon le DOJ)",
+        "Ting-Wei « Willy » Sun (inculpé, courtier, présumé innocent, selon le DOJ)",
+        "Ruei-Tsang « Steven » Chang (inculpé, en fuite selon le DOJ)",
+        "Entreprise intermédiaire d'Asie du Sud-Est, non nommée (« Company-1 »)",
+        "Clients finaux en Chine, non identifiés"
+      ],
+      "cibles": [
+        "Contrôles d'exportation américains",
+        "Secteur américain des serveurs d'IA et du cloud"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Les serveurs factices présentés à un audit et à une inspection officiels indiquent une dissimulation délibérée, selon le DOJ, et non une simple erreur de contrôle.",
+        "Une chaîne d'intermédiaires (entreprise en Asie du Sud-Est, courtiers, transitaire, « pass-through company » selon le FBI) masque la destination finale et la clientèle réelle en Chine.",
+        "Le communiqué ne nomme ni le fabricant, ni le modèle de serveur, ni Nvidia : il parle de GPU et de puces accélératrices d'IA avancées, sans plus de précision.",
+        "Aucun lien avec un État chinois n'est allégué dans le communiqué, et les clients finaux en Chine ne sont pas identifiés.",
+        "Niveau 4 (accusations criminelles déposées) et non 5 : pas de verdict et pas d'attribution à un État. Fiabilité élevée : communiqué officiel du DOJ renvoyant à un acte d'accusation."
+      ],
+      "hypotheses": [
+        "Commerce illicite motivé par le profit : une forte demande de matériel d'IA en Chine a poussé des intermédiaires à contourner les licences, sans commanditaire étatique.",
+        "Achat à des fins commerciales ou de recherche par des entreprises chinoises, sans lien avec l'appareil d'État.",
+        "Le communiqué ne décrit pas la part de chacun dans le complot; la responsabilité du fabricant lui-même reste à établir."
+      ],
+      "dossier": null,
+      "tags": [
+        "IA",
+        "serveurs",
+        "contrôle des exportations",
+        "Chine",
+        "contournement",
+        "DOJ",
+        "FBI"
+      ],
+      "sources": [
+        {
+          "titre": "Three Charged with Conspiring to Unlawfully Divert Cutting Edge U.S. Artificial Intelligence Technology to China",
+          "media": "U.S. Department of Justice (Office of Public Affairs)",
+          "url": "https://justice.gov/opa/pr/three-charged-conspiring-unlawfully-divert-cutting-edge-us-artificial-intelligence",
+          "date": "2026-03-19"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
+      "id": "2026-03-20-fbi-cisa-hameconnage-signal-services-russes",
+      "date": "2026-03-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "FBI et CISA (I-032026-PSA) : hameçonnage des comptes Signal attribué aux services russes",
+      "resume": "Le 20 mars 2026, le FBI et la CISA ont publié conjointement le bulletin I-032026-PSA, hébergé sur le site de l'IC3. Selon ce bulletin, des cyber-acteurs associés aux services de renseignement russes ciblent des comptes de messagerie commerciale, en particulier Signal, de personnes jugées de grande valeur pour le renseignement, dont des fonctionnaires américains actuels et anciens, des militaires, des personnalités politiques et des journalistes. Le bulletin fait état d'un accès non autorisé à plusieurs milliers de comptes à l'échelle mondiale.",
+      "details": "Le document est une alerte officielle, non une inculpation ni une sanction : il ne nomme ni unité, ni individu, ne précise pas de niveau de confiance dans l'attribution et ne mentionne aucune mesure judiciaire ou de sanction. Il décrit deux schémas : dans le premier, l'attaquant usurpe un contact de la victime et envoie un lien ou un code QR malveillant, ce qui relie son appareil au compte; dans le second, il obtient le code PIN et le code 2FA, ce qui fait perdre l'accès au titulaire. Une fois le compte compromis, il peut lire les messages et les contacts, envoyer des messages et lancer de nouvelles campagnes d'hameçonnage. Selon le bulletin, le chiffrement n'est pas compromis : l'hameçonnage contourne la protection en donnant accès au compte lui-même. Les messages d'exemple imitent un support Signal. Le bulletin recommande de ne jamais partager un code PIN ou 2FA, de vérifier toute demande par un autre canal, de contrôler la liste des participants des groupes et de signaler les faits à l'IC3 ou au bureau local du FBI. Il ne contient aucun indicateur technique vérifiable (domaines, empreintes); une seule adresse IP figure dans un message d'exemple, présentée comme illustrative. WhatsApp n'est pas nommé dans le bulletin.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (campagne à portée mondiale)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Fonctionnaires américains actuels et anciens",
+        "Militaires",
+        "Personnalités politiques",
+        "Journalistes",
+        "Utilisateurs de Signal"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "L'attribution vise des cyber-acteurs associés aux services de renseignement russes, sans unité nommée ni niveau de confiance indiqué, et sans preuve publique détaillée.",
+        "Aucune victime américaine précise n'est nommée et le nombre de personnes réellement visées reste inconnu; seul un ordre de grandeur, « plusieurs milliers » de comptes accédés à l'échelle mondiale, est donné.",
+        "La fiche canadienne du 12 mars 2026 (2026-03-12-centre-cyber-acteurs-russes-signal-whatsapp) associe la même famille de campagne à Signal et à WhatsApp; le bulletin américain ne nomme que Signal, et indique seulement que des méthodes semblables peuvent viser d'autres messageries de ce type, sans les nommer.",
+        "Aucune mesure de sanction, d'inculpation ni de suite judiciaire n'est annoncée à cette date.",
+        "Le bulletin ne fournit pas d'indicateurs techniques vérifiables, ce qui limite tout recoupement avec d'autres signalements à partir de ce seul document."
+      ],
+      "hypotheses": [
+        "Avis de prévention routinier : le FBI et la CISA diffusent ce type d'alerte pour un hameçonnage de masse, et l'attribution aux services russes reste un jugement de renseignement non détaillé.",
+        "Campagne réelle des services russes, mais dirigée surtout vers un petit nombre de personnes exposées, ce qui expliquerait le peu de détails publics.",
+        "Méthodes analogues employées par des criminels ou d'autres acteurs : l'attribution à la Russie ne serait alors pas démontrée publiquement."
+      ],
+      "dossier": "usa-hameconnage-signal-russie",
+      "tags": [
+        "Russie",
+        "hameçonnage",
+        "messageries chiffrées",
+        "Signal",
+        "FBI",
+        "CISA"
+      ],
+      "sources": [
+        {
+          "titre": "Russian Intelligence Services Target Commercial Messaging Application Accounts (I-032026-PSA)",
+          "media": "FBI et CISA, via l'IC3",
+          "url": "https://www.ic3.gov/psa/2026/psa260320",
+          "date": "2026-03-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
       "id": "2026-03-20-ghamari-complot-allegue-mois",
       "date": "2026-03-20",
       "date_precision": "jour",
@@ -8363,6 +8740,66 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.874Z",
       "maj": "2026-11-15T09:08:42.137Z"
+    },
+    {
+      "id": "2026-03-27-handala-courriels-patel-fbi",
+      "date": "2026-03-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Handala, lié au MOIS iranien selon des procureurs américains, publie des courriels présentés comme ceux de Kash Patel",
+      "resume": "Le 27 mars 2026, selon TechCrunch, le groupe Handala affirme avoir piraté le compte Gmail personnel du directeur du FBI, Kash Patel, et publie des photos ainsi qu'un lien vers un fichier présenté comme issu de ce compte. TechCrunch dit avoir confirmé, à partir des en-têtes et de signatures cryptographiques, que certains courriels proviennent de ce compte. Selon le FBI, les informations sont historiques et ne contiennent aucune information gouvernementale; l'article rapporte que des procureurs américains accusent formellement le ministère iranien du Renseignement (MOIS) de diriger le groupe.",
+      "details": "Chronologie. Selon TechCrunch, Handala a annoncé l'intrusion le vendredi 27 mars 2026 et publié plusieurs photos d'un Kash Patel visiblement plus jeune, avec un lien vers un cache de fichiers qui semble provenir de son compte Gmail personnel. Des courriels envoyés depuis ce compte ont des signatures cryptographiques concordantes; des messages envoyés en 2014 de son ancienne adresse du ministère de la Justice vers ce compte paraissent aussi authentiques au même journal. Les fichiers remonteraient jusqu'à environ 2019. Selon TechCrunch, Reuters avait rapporté le premier cette fuite et cité un responsable du ministère de la Justice confirmant l'intrusion; le ministère n'a pas immédiatement répondu à TechCrunch.\n\nRéactions. Un porte-parole du FBI dit connaître des acteurs malveillants qui visent le compte personnel du directeur et avoir pris des mesures pour réduire les risques. Le FBI offre jusqu'à 10 millions de dollars pour des renseignements sur les pirates. M. Patel n'a pas répondu dans l'immédiat, et les pirates n'ont pas répondu aux demandes de TechCrunch.\n\nContexte rapporté. Selon l'article, Handala a intensifié ses attaques depuis le début de la guerre opposant les États-Unis et Israël à l'Iran en février 2026, dont une attaque destructrice revendiquée contre l'entreprise de technologie médicale Stryker. Après la saisie de plusieurs sites du groupe par le FBI, ceux-ci seraient réapparus sur de nouveaux domaines. L'article ne précise pas, dans les éléments lus, si l'accusation des procureurs américains a été déposée devant un tribunal.\n\nInconnu. Le mode d'intrusion, l'ensemble des fichiers publiés et la preuve publique reliant cette opération précise au MOIS ne figurent pas dans les éléments lus.\n\nÉvaluation. Suspicion 4 (allégation officielle) : l'implication iranienne est alléguée par des procureurs américains, sans preuve publique complète lue. Fiabilité moyenne : un seul média lu directement (TechCrunch), qui cite Reuters et une déclaration du FBI.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (national)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Iran",
+        "Handala"
+      ],
+      "cibles": [
+        "Kash Patel, directeur du FBI (compte Gmail personnel)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Données présentées comme anciennes (jusqu'à environ 2019) et, selon le FBI, sans information gouvernementale : la portée réelle de l'intrusion reste à mesurer.",
+        "TechCrunch ne confirme l'origine que de certains courriels; aucune authentification publique de l'ensemble du contenu n'est lue.",
+        "Le lien entre cette intrusion précise et le MOIS repose sur l'accusation des procureurs américains, dont la nature exacte n'est pas précisée dans les éléments lus.",
+        "La publication de photos personnelles et d'un lien de fichiers pourrait viser autant l'effet psychologique ou l'humiliation que la collecte de renseignements."
+      ],
+      "hypotheses": [
+        "Opération iranienne de collecte et d'intimidation confiée à un groupe de pirates, avec des données anciennes servant surtout à la pression.",
+        "Opération de propagande dans le contexte de la guerre contre l'Iran, avec une valeur de renseignement limitée selon les dates des fichiers.",
+        "Compromission ordinaire d'un compte personnel (mot de passe réutilisé, hameçonnage, fuite antérieure) exploitée ensuite par un groupe présenté comme iranien.",
+        "Fichiers réels mais assemblés, retouchés ou choisis pour l'effet, malgré les éléments d'authenticité relevés par TechCrunch."
+      ],
+      "dossier": null,
+      "tags": [
+        "Handala",
+        "MOIS",
+        "Kash Patel",
+        "FBI",
+        "courriels",
+        "Gmail"
+      ],
+      "sources": [
+        {
+          "titre": "Iranian hackers claim breach of FBI director Kash Patel's personal email account",
+          "media": "TechCrunch",
+          "url": "https://techcrunch.com/2026/03/27/iranian-hackers-claim-breach-of-fbi-director-kash-patels-personal-email-account",
+          "date": "2026-03-27"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
     },
     {
       "id": "2026-03-28-fr-attentat-dejoue-bank-of-america",
@@ -9295,6 +9732,134 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.501Z",
       "maj": "2026-11-16T11:45:07.044Z"
+    },
+    {
+      "id": "2026-04-07-us-automates-iran-avis-aa26-097a",
+      "date": "2026-04-07",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Avis multi-agences américain : automates industriels d'infrastructures visés par des acteurs affiliés à l'Iran",
+      "resume": "Dans un avis de cybersécurité publié le 7 avril 2026 (révisé le 22 juillet 2026), le FBI, la CISA, la NSA, l'EPA, le DOE, le Cyber Command (CNMF) et le Département du Trésor indiquent que des acteurs APT « affiliés à l'Iran » exploitent des automates programmables (PLC) dans des infrastructures critiques des États-Unis. Selon cet avis, dans quelques cas, l'activité a causé une perturbation opérationnelle et des pertes financières, sans que l'avis rattache ces cas à un secteur précis; les secteurs visés incluent l'eau et les eaux usées, l'énergie et les administrations locales. L'avis ne chiffre ni les pertes ni le nombre de victimes. Il décrit l'exploitation comme toujours en cours.",
+      "details": "Chronologie. Avis AA26-097A publié le 7 avril 2026; brève de TechTarget le 10 avril 2026; révision le 22 juillet 2026, qui ajoute des consignes pour repérer des modifications malveillantes dans les modules de code réutilisables des programmes Rockwell et élargit la liste des fournisseurs visés.\n\nModes opératoires décrits par l'avis : modification ou suppression de la logique des programmes d'automates (y compris des instructions Add-On), altération des données affichées sur les IHM et les systèmes SCADA, désactivation de logiques critiques d'arrêt et d'alarme, exfiltration de fichiers de projet, et accès par des ports exposés sur Internet. Dans un cas rapporté, les acteurs ont utilisé le logiciel SSH Dropbear sur des modems de victimes, sans que le nombre de modems soit précisé. Les logiciels de configuration (Studio 5000, EcoStruxure Control Expert, TIA Portal) auraient été utilisés depuis une infrastructure tierce louée. Matériels cités : Rockwell/Allen-Bradley (CompactLogix, Micro850), Schneider Electric (Modicon M340) et Siemens (S7-1200).\n\nAttribution. L'avis parle d'acteurs APT « affiliés à l'Iran » et estime qu'un groupe cherche à provoquer des effets perturbateurs. Il ne nomme pas le groupe responsable de l'activité de 2026. Il rapproche ce mode opératoire d'une activité « similaire » signalée par le passé, attribuée à CyberAv3ngers (campagne commencée en novembre 2023, groupe que l'avis relie au IRGC Cyber Electronic Command), sans dire qu'il s'agit du même groupe, et juge l'escalade récente probablement liée aux hostilités entre l'Iran, les États-Unis et Israël. TechTarget reprend ces éléments sans ajouter de nom de groupe ni de victime.\n\nCe qui reste inconnu : aucune installation, ville ni État n'est nommé; le nombre de victimes et les pertes ne sont pas chiffrés; le début de l'activité est daté « au moins » de mars 2026, alors que des adresses IP associées remontent à janvier 2025.\n\nNiveau de suspicion 4 (allégation officielle) : l'implication iranienne est alléguée par des organismes fédéraux, sans accusation publique ni preuve publique complète. Fiabilité élevée : il s'agit d'un document officiel multi-agences; la brève de TechTarget n'en est qu'un résumé et n'apporte pas d'information indépendante.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (national)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Acteurs APT affiliés à l'Iran (non nommés pour 2026, selon l'avis)"
+      ],
+      "cibles": [
+        "Réseaux d'eau et d'eaux usées",
+        "Énergie",
+        "Administrations locales et services municipaux",
+        "Exploitants d'automates industriels (Rockwell, Schneider Electric, Siemens)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "L'attribution à l'Iran repose sur une « affiliation » dont l'avis ne précise ni la nature ni les preuves publiques; aucun groupe ni individu n'est nommé pour 2026.",
+        "Les perturbations sont signalées sans chiffres ni lieux, ce qui empêche tout recoupement avec des incidents déclarés par les exploitants eux-mêmes.",
+        "Des adresses IP liées à l'activité remontent à janvier 2025, soit plus tôt que le début de mars 2026 retenu pour les victimes identifiées : la période réelle pourrait être plus longue.",
+        "L'activité coïncide avec le conflit entre l'Iran, les États-Unis et Israël, ce qui peut orienter l'attribution sans la prouver."
+      ],
+      "hypotheses": [
+        "Acteurs affiliés à l'Iran, peu coordonnés ou opportunistes, qui balaient des automates exposés sur Internet, avec des effets réels mais limités.",
+        "Opérations de représailles ou de prépositionnement liées au conflit, comme le suggère l'avis, menées par des groupes proches de l'État iranien.",
+        "Une partie des perturbations peut avoir une autre cause (panne, erreur de configuration, modification interne sans intention malveillante) que l'avis ne sépare pas au cas par cas."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "automates programmables",
+        "infrastructures critiques",
+        "eau",
+        "énergie",
+        "avis officiel",
+        "CISA",
+        "SCADA"
+      ],
+      "sources": [
+        {
+          "titre": "Avis de cybersécurité AA26-097A : acteurs affiliés à l'Iran exploitant des automates programmables d'infrastructures américaines",
+          "media": "CISA (cisa.gov)",
+          "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa26-097a",
+          "date": "2026-04-07"
+        },
+        {
+          "titre": "News brief : Iranian cyberattacks target US water, energy",
+          "media": "TechTarget",
+          "url": "https://www.techtarget.com/cybersecurity/news/366641657/News-brief-Iranian-cyberattacks-target-US-water-energy",
+          "date": "2026-04-10"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
+    },
+    {
+      "id": "2026-04-07-us-gru-routeurs-dns-masquerade",
+      "date": "2026-04-07",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le DOJ et le FBI perturbent un réseau de routeurs que le DOJ attribue au GRU russe (opération Masquerade)",
+      "resume": "Le 7 avril 2026, le ministère américain de la Justice (DOJ) a annoncé une perturbation autorisée par un tribunal d'un réseau qui détournait le trafic DNS de routeurs TP-Link. Selon le DOJ, ce réseau est contrôlé par l'unité militaire 26165 du GRU russe. Selon le bureau du FBI de Boston, les routeurs touchés appartenaient à des Américains dans plus de 23 États. Le communiqué n'annonce aucune inculpation et ne nomme aucun suspect.",
+      "details": "Selon le communiqué du DOJ (n° 26-324), des acteurs liés au GRU ont exploité des failles connues pour obtenir les identifiants de routeurs TP-Link, au plus tard à partir de 2024, puis ont modifié leurs réglages DNS pour rediriger le trafic vers des résolveurs qu'ils contrôlaient. Un filtre automatique choisissait les requêtes à intercepter; pour certaines cibles, de faux enregistrements DNS imitaient des services légitimes, dont Outlook Web Access, ce qui permettait des attaques d'interposition et la collecte de mots de passe non chiffrés, de jetons d'authentification et de courriels sur les appareils des mêmes réseaux. Le DOJ dit que les cibles visées comprenaient des militaires, des fonctionnaires et des acteurs d'infrastructures critiques.\n\nL'opération, baptisée Masquerade et menée par le FBI de Boston, a été autorisée par un tribunal du district est de la Pennsylvanie; les documents judiciaires ont été rendus publics. Le FBI a envoyé des commandes aux routeurs américains compromis pour retirer les résolveurs DNS du GRU, afin que les routeurs reprennent ceux de leur fournisseur d'accès, et pour bloquer la méthode d'accès initiale. Selon le DOJ, la mesure a été testée sur le micrologiciel et le matériel concernés, sans altérer le fonctionnement normal des routeurs ni collecter de contenus légitimes; les utilisateurs peuvent annuler les changements par une réinitialisation d'usine ou dans l'interface de gestion du routeur. Les fournisseurs d'accès aident à prévenir les utilisateurs concernés.\n\nDes entreprises privées (Black Lotus Labs de Lumen, Microsoft Threat Intelligence) et le MIT Lincoln Laboratory ont contribué selon le communiqué. Le DOJ parle de milliers de routeurs TP-Link dans le monde; le chiffre de plus de 23 États est une citation du FBI, non un décompte publié. Inconnu à ce stade : l'identité des acteurs individuels, le nombre exact de routeurs américains touchés et le nombre de victimes.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Plusieurs États américains (routeurs domestiques et de petits bureaux)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Russie (GRU, unité militaire 26165, selon le DOJ)"
+      ],
+      "cibles": [
+        "Propriétaires de routeurs domestiques et de petits bureaux aux États-Unis",
+        "Militaires, fonctionnaires et infrastructures critiques (cibles visées selon le DOJ)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le communiqué attribue le réseau à une unité militaire russe, mais ne nomme aucun suspect et n'annonce aucune inculpation : l'attribution repose sur l'affirmation du DOJ et de ses partenaires techniques.",
+        "Une intervention à distance qui modifie les réglages de routeurs appartenant à des particuliers et à des entreprises, même autorisée par un tribunal, soulève la question du consentement des propriétaires; le DOJ affirme que la mesure n'a pas altéré le fonctionnement normal des routeurs.",
+        "Le chiffre de plus de 23 États est une citation du FBI, pas un décompte publié."
+      ],
+      "hypotheses": [
+        "Attribution au GRU fondée sur des indices techniques et judiciaires, présentée par le DOJ comme une attribution d'enquête, sans que chaque intrusion soit documentée séparément dans le communiqué.",
+        "Annonce destinée autant à informer le public et les propriétaires de routeurs qu'à signaler une opération étatique; la mention du GRU donne à une perturbation technique de routine une portée politique."
+      ],
+      "dossier": null,
+      "tags": [
+        "GRU",
+        "Russie",
+        "APT28",
+        "routeurs",
+        "DNS",
+        "Masquerade",
+        "FBI",
+        "DOJ"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué n° 26-324 du DOJ : perturbation autorisée par un tribunal d'un réseau de détournement DNS contrôlé par le GRU",
+          "media": "U.S. Department of Justice",
+          "url": "https://www.justice.gov/opa/pr/justice-department-conducts-court-authorized-disruption-dns-hijacking-network-controlled",
+          "date": "2026-04-07"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
     },
     {
       "id": "2026-04-10-canadien-tue-liban-drone-israelien",
@@ -12876,6 +13441,63 @@
       "maj": "2026-11-15T21:53:19.600Z"
     },
     {
+      "id": "2026-05-13-us-poste-police-chinois-chinatown-verdict",
+      "date": "2026-05-13",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Un résident du Bronx déclaré coupable à Brooklyn d'avoir exploité un poste de police chinois à Chinatown",
+      "resume": "Selon le ministère américain de la Justice (communiqué daté du 13 mai 2026), un jury fédéral réuni au tribunal de Brooklyn a déclaré coupable Lu Jianwang, dit « Harry Lu », résident du Bronx, d'avoir agi comme agent non déclaré du gouvernement de la République populaire de Chine et d'avoir entravé la justice. Le DOJ affirme que le poste, installé à Chinatown (Manhattan), fonctionnait sous la direction du ministère chinois de la Sécurité publique. Le verdict n'est pas encore suivi d'une peine, et il reste susceptible d'appel.",
+      "details": "Chronologie, selon le communiqué du DOJ, sauf mention contraire.\n\nLes faits remontent à janvier 2022 : l'accusé aurait reçu ses instructions d'un responsable du ministère chinois de la Sécurité publique (MPS). Le poste était installé au 107 East Broadway, immeuble de bureaux de Chinatown à Manhattan. Selon le DOJ, il faisait partie d'une initiative mondiale du MPS visant à ouvrir des postes de police à l'étranger; le DOJ le présente comme le premier de ce type connu aux États-Unis. Le FBI l'a perquisitionné en octobre 2022, sur autorisation judiciaire, et y a retrouvé une bannière bleue portant la mention « Fuzhou Police Overseas Service Station, New York, USA ».\n\nLe procès, d'une semaine, s'est tenu devant la juge fédérale Nina R. Morrison, au tribunal fédéral de Brooklyn. Le jury a retenu deux chefs : agent illégal du gouvernement de la République populaire de Chine (agent non déclaré) et entrave à la justice, pour destruction de preuves. Le DOJ indique que des messages WeChat échangés avec le responsable du MPS avaient été supprimés, constat fait par les agents lors de l'examen des téléphones saisis. Le communiqué, daté du 13 mai 2026, décrit le verdict comme rendu « aujourd'hui ».\n\nLe coaccusé Chen Jinping a plaidé coupable en décembre 2024 de complot visant à agir comme agent de la RPC; sa condamnation est en attente. L'accusé encourt jusqu'à 30 ans de prison; le communiqué ne donne pas de date de peine. Le communiqué ne contient ni réaction de la défense ni information sur un éventuel appel.\n\nFiabilité élevée : communiqué officiel du DOJ et verdict judiciaire. Suspicion 5 (niveau Confirmé de l'échelle du registre) : une condamnation pour agence non déclarée au profit d'un État étranger; le verdict n'est pas définitif. Le rattachement au MPS et la surveillance de dissidents sont présentés par le ministère de la Justice, et non par un tiers indépendant.\n\nSource non ouverte : l'article du Washington Times du 14 mai 2026, point de départ de la piste, n'a pas pu être consulté (erreur 403). La fiche repose sur le communiqué du DOJ, lu directement.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Chinatown, Manhattan (verdict au tribunal fédéral de Brooklyn)",
+      "province": "NY",
+      "pays": "États-Unis",
+      "lat": 40.714,
+      "lon": -73.997,
+      "categorie": "repression-transnationale",
+      "acteurs": [
+        "Chine",
+        "Ministère chinois de la Sécurité publique (MPS)"
+      ],
+      "cibles": [
+        "Dissidents chinois à New York (selon le DOJ)"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le rattachement au ministère chinois de la Sécurité publique est présenté comme établi par le DOJ; le communiqué ne reprend ni la position de Pékin ni celle de la défense.",
+        "Des messages WeChat avec le responsable du MPS auraient été supprimés, constat fait lors de l'examen des téléphones saisis; le communiqué retient l'entrave pour destruction de preuves sans préciser si ces messages en sont le fondement.",
+        "Contraste avec le Canada : selon The Bureau (fiche 2026-05-21-grc-refuse-publier-protocole-chine), la GRC dit ne pas pouvoir attribuer la répression transnationale à des entités précises."
+      ],
+      "hypotheses": [
+        "Relais de service pour ressortissants : une lecture plus modeste ferait de ce local un point d'aide administrative ou associative. Le jury n'a retenu ni espionnage ni surveillance de dissidents comme chef distinct; seuls le défaut de déclaration d'agent et l'entrave l'ont été.",
+        "Appel ou révision : la procédure n'est pas close, et un appel pourrait modifier la qualification retenue."
+      ],
+      "dossier": null,
+      "tags": [
+        "poste-de-police",
+        "repression-transnationale",
+        "agent-non-declare",
+        "entrave-justice",
+        "ministere-securite-publique",
+        "new-york"
+      ],
+      "sources": [
+        {
+          "titre": "Bronx Man Convicted of Operating Police Station for the Chinese Government in New York City and Obstruction of Justice",
+          "media": "U.S. Department of Justice (communiqué n° 26-530)",
+          "url": "https://www.justice.gov/opa/pr/bronx-man-convicted-operating-police-station-chinese-government-new-york-city-and",
+          "date": "2026-05-13"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
+    },
+    {
       "id": "2026-05-15-al-saadi-plainte-americaine",
       "date": "2026-05-15",
       "date_precision": "jour",
@@ -15081,6 +15703,75 @@
       "maj": "2026-11-16T11:45:07.042Z"
     },
     {
+      "id": "2026-06-04-pauken-agent-chine",
+      "date": "2026-06-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Thomas Pauken II plaide coupable d'avoir agi comme agent de la Chine, puis est condamné à deux ans de prison",
+      "resume": "Le 4 juin 2026, Thomas Weir Pauken II, citoyen américain ayant vécu et travaillé en Chine, a plaidé coupable d'avoir agi comme agent d'un gouvernement étranger aux États-Unis, selon le ministère de la Justice (DOJ). Selon le DOJ, il travaillait depuis 2019 au moins, et jusqu'en février 2026, sous la direction de personnes qu'il savait liées à la Chine, et il a perçu au moins 100 000 $ de l'une d'elles. Le 1er septembre 2026, il a été condamné à deux ans de prison et trois ans de liberté surveillée sans voyage à l'étranger, selon un communiqué du DOJ publié le jour même.",
+      "details": "Chronologie selon le DOJ : en 2017, Pauken rencontre une personne désignée par le pseudonyme « Cathy », qui lui confie des missions, dont des rencontres avec des sources potentielles, et lui fournit un ordinateur et un téléphone. Les rapports des sources vont à « Cathy » et, selon le DOJ, au ministère chinois de la Sécurité d'État (MSS). « Cathy » paie aussi plusieurs de ses voyages aux États-Unis entre 2019 et 2025. Le DOJ indique également qu'il vendait des rapports à un groupe de Wuhan qui cherchait des technologies et des informations du ministère de la Justice, et qu'on lui a demandé de trouver un expert en espionnage informatique.\n\nSelon le FBI, cité dans le communiqué du DOJ, il a tenté d'infiltrer des milieux politiques américains sur instruction du MSS et a recueilli des renseignements sur ses cibles américaines. Le DOJ ne publie pas l'identité de « Cathy ».\n\nÉtat judiciaire : plaidoyer de culpabilité le 4 juin 2026; condamnation le 1er septembre 2026 (deux ans de prison, trois ans de liberté surveillée). Selon CBS News (avec l'AP), son avocat affirme qu'il n'a fourni aucune information classifiée, ce que le gouvernement aurait reconnu devant le tribunal.\n\nSelon CBS News (avec l'AP), il avait été journaliste pour des médias d'État chinois, dont CCTV, et il était en dernier lieu éditeur de l'agence Xinhua. Ce poste n'apparaît pas dans les communiqués du DOJ.\n\nLe signalement de départ mentionnait un article du Boston Globe du 2 septembre 2026. Cet article n'a pas été retrouvé ni consulté : la fiche ne s'appuie que sur les sources listées.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Virginie (procédure fédérale au district est de Virginie); activités menées en Chine et lors de séjours aux États-Unis",
+      "province": "VA",
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Ministère chinois de la Sécurité d'État (MSS), selon le DOJ et le FBI",
+        "Contact « Cathy » (pseudonyme dans le communiqué du DOJ)"
+      ],
+      "cibles": [
+        "Renseignements du gouvernement fédéral américain",
+        "Milieux politiques américains"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le poste d'éditeur chez Xinhua n'est rapporté que par CBS News (avec l'AP), pas par les communiqués du DOJ.",
+        "Le DOJ ne dit pas si des informations classifiées ont été transmises. La défense affirme que non; CBS indique qu'il lui était aussi demandé de recruter des personnes susceptibles d'en fournir.",
+        "Le lien avec le MSS repose sur l'attribution du DOJ et du FBI; les éléments de preuve détaillés ne sont pas publiés dans les communiqués consultés."
+      ],
+      "hypotheses": [
+        "Travail de consultance ou de rapports d'analyse vendus à des clients étrangers, sans connaissance du rattachement étatique de ces clients. Le plaidoyer de culpabilité rend cette lecture peu probable.",
+        "Collecte d'informations peu sensibles (contacts, analyses politiques); la qualification retenue d'agent d'un gouvernement étranger ne suppose pas le vol de secrets d'État."
+      ],
+      "dossier": null,
+      "tags": [
+        "agent-etranger",
+        "Chine",
+        "MSS",
+        "journalisme",
+        "Xinhua"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué du DOJ : plaidoyer de culpabilité pour avoir agi comme agent d'un gouvernement étranger",
+          "media": "U.S. Department of Justice, Office of Public Affairs",
+          "url": "https://www.justice.gov/opa/pr/american-citizen-pleads-guilty-working-agent-peoples-republic-china",
+          "date": "2026-06-04"
+        },
+        {
+          "titre": "Communiqué du DOJ : condamnation à deux ans de prison",
+          "media": "U.S. Department of Justice, Office of Public Affairs",
+          "url": "https://www.justice.gov/opa/pr/american-citizen-who-worked-agent-prc-sentenced-two-years-prison",
+          "date": "2026-09-01"
+        },
+        {
+          "titre": "Journaliste américain condamné à deux ans pour avoir agi comme agent de la Chine (article en anglais)",
+          "media": "CBS News (avec The Associated Press)",
+          "url": "https://www.cbsnews.com/news/thomas-pauken-ii-us-journalist-two-year-sentence-agent-china-doj-says/",
+          "date": "2026-09-03"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
+    },
+    {
       "id": "2026-06-05-wang-hydro-quebec-verdict-reporte",
       "date": "2026-06-05",
       "date_precision": "jour",
@@ -17085,6 +17776,71 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.882Z",
       "maj": "2026-11-15T09:08:42.139Z"
+    },
+    {
+      "id": "2026-06-26-fbi-cisa-cles-sauvegarde-messageries-russie",
+      "date": "2026-06-26",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "FBI et CISA mettent à jour leur alerte : services russes visant les clés de sauvegarde de messageries",
+      "resume": "Le 26 juin 2026, le FBI et la CISA ont publié une mise à jour (I-062626-PSA) de leur alerte du 20 mars 2026 sur des services de renseignement russes qui ciblent les messageries. Selon cet avis, plusieurs groupes de cyberacteurs liés aux services russes, dont des officiers du FSB et des acteurs agissant pour les services militaires, se font passer pour du support technique afin d'obtenir codes de vérification, codes PIN, puis la clé de récupération de sauvegarde. L'avis parle d'applications de messagerie commerciales; les messages-leurres qu'il reproduit portent la marque Signal.",
+      "details": "Chronologie : l'avis du 20 mars 2026 (I-032026-PSA) est la version initiale; celui du 26 juin 2026 le met à jour et renvoie à lui pour le détail des méthodes d'accès non autorisé aux comptes. Son contenu n'a pas été consulté dans cette fiche. Aucune poursuite, accusation ni identification de personne n'est mentionnée dans les extraits consultés.\n\nMode opératoire décrit par l'avis : les acteurs se présentent comme des comptes de support automatisés et demandent d'abord le code de vérification et le NIP, puis incitent la victime à activer une sauvegarde et à transmettre la clé de récupération. Selon l'avis, cette clé permet de lire l'historique et les messages privés et de groupe, et de prendre le contrôle du compte. Une clé transmise reste valable pour un nouveau compte créé avec le même numéro de téléphone. Parade recommandée : générer une nouvelle clé de sauvegarde dans les paramètres; l'ancienne ne sert plus aux sauvegardes suivantes, mais cela ne protège pas d'une sauvegarde déjà téléchargée par un tiers.\n\nRecommandations officielles : ne jamais donner un code de vérification, car un support légitime n'en demande pas dans l'application; se méfier des courriels qui ne proviennent pas des adresses officielles de l'entreprise; signaler à l'IC3, au bureau local du FBI ou à la CISA.\n\nNiveau et fiabilité : suspicion 4 parce que l'implication étrangère est alléguée par les autorités, sans preuve publique consultée. Fiabilité élevée parce que la source est un avis officiel du FBI et de la CISA; c'est l'attribution et le détail des faits qui restent des allégations.\n\nInconnus : nombre de victimes, ampleur et durée de la campagne, éléments techniques publics à l'appui de l'attribution, et organisme qui emploie les noms de suivi UNC5792 et UNC4221 (l'avis ne le précise pas).\n\nLimite de cette fiche : la page a été lue par extraction automatique (synthèse, citations limitées), et non dans son texte intégral; à recouper avec l'original.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Cyberespace (comptes individuels; cibles aux États-Unis et à l'étranger)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Responsables gouvernementaux actuels et anciens (États-Unis et international)",
+        "Militaires",
+        "Personnalités politiques",
+        "Journalistes",
+        "Responsables en Ukraine",
+        "Utilisateurs de messageries (comptes individuels)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le texte principal de l'avis ne nomme pas Signal; le lien avec cette application repose sur les exemples de messages-leurres reproduits.",
+        "Un des messages-leurres reproduits affirme, selon sa propre formulation, que les attaques ont été menées par des pirates d'Iran et de pays post-soviétiques (enquête conjointe avec le gouvernement américain et des partenaires européens); cette mention n'est pas reprise dans le texte principal de l'avis. Elle ne contredit pas strictement l'attribution à la Russie (la Russie fait partie des pays post-soviétiques), mais elle brouille cette attribution, et l'avis ne la commente pas.",
+        "L'attribution repose sur l'affirmation des autorités et sur des noms de suivi (UNC5792, UNC4221) dont l'éditeur n'est pas précisé; aucun élément technique public n'a été consulté."
+      ],
+      "hypotheses": [
+        "Campagne réelle attribuée à des services russes par les autorités américaines, dans la continuité de l'alerte de mars 2026.",
+        "Escroquerie ordinaire d'usurpation de support, reprenant des modes opératoires connus, sans lien d'État établi publiquement; l'attribution resterait alors à démontrer.",
+        "Attribution difficile à établir depuis l'extérieur, les leurres pouvant désigner d'autres origines; campagne transnationale touchant d'autres pays, comme le décrit la fiche canadienne du 12 mars 2026 du registre."
+      ],
+      "dossier": "usa-hameconnage-signal-russie",
+      "tags": [
+        "Russie",
+        "FSB",
+        "hameçonnage",
+        "messageries chiffrées",
+        "Signal",
+        "FBI",
+        "CISA",
+        "UNC5792",
+        "UNC4221"
+      ],
+      "sources": [
+        {
+          "titre": "Russian Intelligence Services Continue to Target Commercial Messaging Applications",
+          "media": "FBI et CISA (IC3, PSA I-062626-PSA)",
+          "url": "https://www.ic3.gov/psa/2026/psa260626",
+          "date": "2026-06-26"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
     },
     {
       "id": "2026-06-26-venezuela-ambassade-aucun-plan-canadiens-inscrits",
@@ -20417,6 +21173,67 @@
       "maj": "2026-11-15T21:53:19.600Z"
     },
     {
+      "id": "2026-07-26-minnesota-eaux-intrusions-iran",
+      "date": "2026-07-26",
+      "date_precision": "jour",
+      "date_fin": "2026-07-27",
+      "titre": "Selon des responsables américains, plus de 30 réseaux d'eau municipaux du Minnesota visés; soupçon visant l'Iran",
+      "resume": "Selon un article du Washington Post publié le 31 juillet 2026 et repris par The Philadelphia Inquirer, des intrusions ont visé des réseaux d'eau et d'assainissement municipaux au Minnesota les dimanche 26 et lundi 27 juillet. Des responsables cités par l'article évoquent plus de 30 réseaux touchés dans cet État; d'autres États, dont certains de l'Est, auraient aussi été atteints, sans nombre précis. Selon des responsables américains non identifiés, l'Iran serait probablement à l'origine de la campagne, sans conclusion définitive; le New York Times rapporte que des enquêteurs fédéraux et d'État le soupçonnent.",
+      "details": "Chronologie selon l'article. Braham, au Minnesota, a découvert l'intrusion tôt le lundi 27 juillet; la commune a restauré une sauvegarde et redémarré son usine en environ 90 minutes, les résidents étant alimentés depuis le château d'eau. À Plymouth, les commandes d'eau et d'égouts ont été mises hors service puis rétablies; selon le directeur des travaux publics de la ville, l'approvisionnement en eau n'a pas été touché. Des automates reliés au réseau cellulaire, qui suivent niveaux, pressions, pompes et alarmes, ont été perturbés. Selon l'agence informatique de l'État, aucune demande active n'est faite aux Minnésotains de modifier leur consommation d'eau potable.\n\nContexte cité par l'article. Le conflit militaire entre les États-Unis et l'Iran a commencé le 28 février 2026, et des intrusions dans des réseaux d'eau et d'énergie ont été relevées peu après, selon l'analyste Joe Slowik (Dataminr). Selon Kurt Gaudette (Dragos), un schéma se dessine : des attaques en mars et au Minnesota visent de petits services publics dont les automates exposés sur internet utilisent des mots de passe par défaut. En mars, le groupe Handala, présenté comme un front hacktiviste, a perturbé pendant deux à trois semaines le fabricant d'équipements médicaux Stryker. Selon l'article, le ministère américain de la Justice affirme que Handala est dirigé par le ministère iranien du Renseignement (MOIS). En avril et en juillet, deux avis de la CISA ont lié le Corps des gardiens de la révolution islamique (IRGC) à l'exploitation d'automates programmables (PLC). Un nouvel avis de la CISA, publié un jeudi (l'article ne donne pas sa date; le 30 juillet est déduit), signale une forte hausse des attaques contre les PLC des réseaux d'eau et d'eaux usées et recommande de déconnecter d'internet les automates exposés et de changer les mots de passe par défaut. L'article ne cite pas le texte de cet avis et n'y rapporte aucune attribution.\n\nAttribution. Aucune attribution officielle n'est rapportée pour la campagne du Minnesota. Selon plusieurs responsables américains non identifiés, les agences de renseignement jugent que l'Iran en est probablement responsable, sans conclusion définitive. Le New York Times rapporte que des enquêteurs fédéraux et d'État le soupçonnent. Le FBI enquête, sans attribution rapportée. L'analyste Joe Slowik (Dataminr) attribue les événements du Minnesota et d'autres États au Cyber Electronic Command de l'IRGC, sans que l'article indique qu'il dispose de sources gouvernementales. Alex Orleans (Sublime Security) y voit une opération de nature psychologique, visant l'opinion américaine et la direction iranienne. Kurt Gaudette (Dragos) décrit le mode de ciblage sans nommer d'auteur. Minnesota IT Services signale la chronologie (dimanche et lundi) et travaille, avec les municipalités touchées, avec les autorités de l'État et les autorités fédérales, sans attribution rapportée.\n\nEn 2023, le groupe CyberAv3ngers, lié à l'IRGC selon l'article, avait visé des automates Unitronics à Aliquippa, en Pennsylvanie; l'article ne rattache pas cet épisode à la campagne actuelle.\n\nCe qui reste inconnu : si l'Iran est effectivement responsable et si le FBI est parvenu à une conclusion; la liste complète des réseaux et des collectivités touchés au Minnesota; le nombre et l'identité des autres États; la méthode d'intrusion au Minnesota, que l'article ne décrit pas.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Minnesota (Braham, Plymouth et autres communes); d'autres États non précisés",
+      "province": "MN",
+      "pays": "États-Unis",
+      "lat": 46.3,
+      "lon": -94.3,
+      "categorie": "cyber",
+      "acteurs": [
+        "Iran (soupçonné)",
+        "IRGC (selon un analyste privé)"
+      ],
+      "cibles": [
+        "Services d'eau et d'assainissement municipaux du Minnesota",
+        "Petites collectivités dont les automates sont exposés sur internet",
+        "Autres États, non précisés"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Aucune attribution officielle publique pour cette campagne : les conclusions rapportées sont anonymes ou viennent de la presse, et le FBI n'en tire pas de conclusion publique selon l'article.",
+        "Les attaques visent des automates exposés sur internet, un mode opératoire opportuniste qui peut aussi servir un acteur sans lien avec l'Iran ou des groupes hacktivistes.",
+        "Le chiffre de plus de 30 réseaux est attribué à « plusieurs responsables américains » non nommés; le nombre d'autres États n'est pas donné, de sorte que l'ampleur réelle reste à établir.",
+        "Les avis de la CISA d'avril et de juillet liaient déjà l'IRGC à ce type d'intrusion : le lien avec la campagne du Minnesota est plausible mais n'est pas démontré."
+      ],
+      "hypotheses": [
+        "Opération iranienne de perturbation dans le contexte du conflit américano-iranien, à visée psychologique selon l'analyste Alex Orleans.",
+        "Balayage opportuniste d'automates mal protégés par un ou plusieurs auteurs, sans commanditaire étatique établi.",
+        "Intrusions distinctes ayant visé des cibles semblables sans coordination : des cibles similaires ne prouvent pas une même campagne."
+      ],
+      "dossier": null,
+      "tags": [
+        "Minnesota",
+        "eau potable",
+        "automates (PLC)",
+        "IRGC",
+        "CISA",
+        "conflit États-Unis-Iran"
+      ],
+      "sources": [
+        {
+          "titre": "Cyberattaque soupçonnée de l'Iran contre des réseaux d'eau du Minnesota (titre descriptif, article en anglais)",
+          "media": "The Philadelphia Inquirer (texte du Washington Post)",
+          "url": "https://www.inquirer.com/news/nation-world/iran-cyberattack-minnesota-water-systems-fbi-20260731.html",
+          "date": "2026-07-31"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
       "id": "2026-07-27-consulat-americain-seconde-fusillade",
       "date": "2026-07-27",
       "date_precision": "jour",
@@ -23262,6 +24079,70 @@
       "maj": "2026-11-16T11:45:07.044Z"
     },
     {
+      "id": "2026-08-18-us-huit-iraniens-inculpes-piratage-universites",
+      "date": "2026-08-18",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Huit Iraniens inculpés pour des piratages présumés visant le gouvernement fédéral et des universités américaines",
+      "resume": "Le 18 août 2026, le ministère américain de la Justice a annoncé l'inculpation de huit Iraniens, dans un acte d'accusation modificatif, pour une campagne de piratage présumée s'étendant sur plusieurs années, selon une dépêche de CNN reprise par CP24. Selon les procureurs, les pirates agissaient souvent pour le compte des Gardiens de la révolution islamique (CGRI); le FBI affirme que l'opération est appuyée par le CGRI. Selon la dépêche, dix-sept personnes sont au total inculpées dans ce dossier élargi.",
+      "details": "Source lue : dépêche de CNN (Sean Lyngaas), publiée le 18 août 2026 et reprise par CP24. La dépêche ne nomme aucun des huit accusés et ne précise ni le tribunal ni les chefs d'accusation.\n\nSelon la dépêche, l'un des accusés aurait contribué à un projet de site web pour le guide suprême iranien; un autre aurait mené des attaques informatiques pour l'armée iranienne visant des systèmes militaires, des logiciels nucléaires et des infrastructures israéliennes.\n\nCibles alléguées dans l'acte d'accusation, telles que décrites par la dépêche : cinq agences fédérales et d'États, dont le Département du Travail et la FERC (Federal Energy Regulatory Commission), ainsi que les Nations unies; des comptes de courriel gouvernementaux et privés; environ 8 000 comptes de professeurs aux États-Unis, en Europe et ailleurs; la propriété intellectuelle d'universités américaines, dont le coût d'acquisition et d'accès est évalué à 3,4 milliards de dollars; onze entreprises technologiques et deux sous-traitants de la défense, non nommés. Une partie des données volées aurait été vendue à des Iraniens pouvant utiliser les bibliothèques en ligne des universités américaines.\n\nSelon la dépêche, les procureurs décrivent un écosystème de pirates à gages sur lequel les services de renseignement iraniens s'appuieraient. Le FBI, dans une déclaration, affirme que l'opération est appuyée par le CGRI.\n\nLa dépêche indique que dix-sept personnes sont inculpées au total dans ce dossier élargi et que neuf autres l'avaient été en 2018; elle ne précise pas le lien exact entre ces deux chiffres.\n\nAucune réponse de l'Iran n'est rapportée : CNN a demandé un commentaire à la mission iranienne auprès des Nations unies, sans réponse publiée. Les personnes inculpées sont présumées innocentes; aucun verdict n'est mentionné.\n\nFiabilité moyenne : une seule source lue (dépêche reprise par un média). Le texte de l'acte d'accusation et le communiqué du ministère de la Justice n'ont pas été consultés.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (aucun État précis dans la dépêche)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "CGRI (Gardiens de la révolution islamique), selon le ministère de la Justice et ",
+        "Huit ressortissants iraniens inculpés (non nommés)"
+      ],
+      "cibles": [
+        "Agences gouvernementales américaines, dont le Département du Travail et la FERC",
+        "Universités américaines (propriété intellectuelle)",
+        "Environ 8 000 comptes de courriel de professeurs",
+        "Une onzaine d'entreprises technologiques et deux sous-traitants de la défense (non nommés)",
+        "Nations unies (citées comme victime)"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le lien avec le CGRI repose sur les déclarations des procureurs et du FBI; la dépêche ne cite aucune pièce qui l'établisse directement.",
+        "Aucun accusé n'est nommé et ni le tribunal ni les chefs d'accusation ne sont indiqués : la vérification à partir de cette seule dépêche reste limitée.",
+        "La dépêche indique dix-sept inculpés dans le dossier élargi et neuf inculpations en 2018, sans préciser si ces neuf personnes font partie des dix-sept : le décompte reste à vérifier.",
+        "Aucune réponse de Téhéran n'est rapportée."
+      ],
+      "hypotheses": [
+        "Campagne de cyberespionnage menée par des pirates à gages dont le lien de commandement avec le CGRI est plus lâche que ce que présentent les autorités américaines.",
+        "Opération menée sur ordre du CGRI, comme l'allèguent les procureurs; à vérifier dans l'acte d'accusation et les communiqués du ministère de la Justice.",
+        "Procédure judiciaire ordinaire contre des individus dont la responsabilité n'est pas encore établie, dans un dossier ancien (2018) élargi par un acte modificatif."
+      ],
+      "dossier": null,
+      "tags": [
+        "piratage",
+        "CGRI",
+        "Iran",
+        "universités",
+        "FBI",
+        "ministère de la Justice",
+        "acte d'accusation"
+      ],
+      "sources": [
+        {
+          "titre": "Justice Department charges eight Iranians for allegedly hacking U.S. government and colleges",
+          "media": "CP24 (dépêche de CNN, Sean Lyngaas)",
+          "url": "https://cp24.com/news/world/2026/08/18/justice-department-charges-eight-iranians-for-allegedly-hacking-us-government-and-colleges",
+          "date": "2026-08-18"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.680Z",
+      "maj": "2026-12-03T15:25:17.680Z"
+    },
+    {
       "id": "2026-08-19-cipher-acteurs-russes-debat-albertain",
       "date": "2026-08-19",
       "date_precision": "jour",
@@ -23992,6 +24873,151 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.882Z",
       "maj": "2026-11-15T21:53:19.601Z"
+    },
+    {
+      "id": "2026-08-26-qscan-qtrouter-saisie-doj",
+      "date": "2026-08-26",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le DOJ saisit QScan et QTRouter, liées à une firme chinoise; selon Washington, NASA et le Sénat étaient visés",
+      "resume": "Selon Al Jazeera, citant le ministère américain de la Justice (DOJ), les autorités ont perturbé le 26 août 2026 une opération de piratage liée à la Chine en saisissant les domaines de deux plateformes, QScan et QTRouter. Selon l'affidavit cité, ces outils infectaient des appareils connectés (objets connectés, ou IoT, selon le DOJ) et relayaient des attaques pour en masquer l'origine; l'activité du groupe remonterait à 2018 au moins, selon un avis du FBI et de la NSA cité par le DOJ. Le DOJ attribue leur exploitation à Nanjing Xinjiuwei Network Technology Company, une entreprise chinoise; la NASA, la Réserve fédérale et le Sénat américain figurent parmi les organismes listés comme visés.",
+      "details": "Le FBI (sa division cyber et son bureau de San Diego) et des procureurs fédéraux de Californie ont mené l'enquête. Selon l'affidavit, QScan repérait et infectait des milliers d'appareils connectés, et QTRouter reliait ces appareils en un réseau de relais, de sorte que les attaques pouvaient paraître venir de l'étranger, voire d'un appareil proche de la victime. La saisie coupe l'accès aux plateformes, mais l'article précise que cela ne signifie pas la fin de toutes les activités du groupe.\n\nLe DOJ attribue l'exploitation des plateformes à Nanjing Xinjiuwei Network Technology Company. Selon le DOJ, qui cite des documents judiciaires, ses clients payants incluraient le ministère chinois de la Sécurité d'État et l'Armée populaire de libération; il s'agit d'allégations. Ni la firme ni l'ambassade de Chine à Washington n'ont répondu aux demandes de commentaires.\n\nCibles listées par l'article : le DOJ, la NASA, la Réserve fédérale et le Sénat américain; le communiqué du DOJ cite aussi le Département de l'Énergie, le HHS et les NIH. Une tentative d'accès aux réseaux de la NASA en août 2019 a échoué. Selon des documents judiciaires, des intrusions réussies ont été menées en septembre 2024 contre des réseaux de trois laboratoires du Département de l'Énergie, des NIH, du HHS et d'un fabricant américain de dispositifs de sécurité. Quatre entreprises non nommées, aux États-Unis et en Corée du Sud, figurent aussi parmi les cibles.\n\nAucune accusation ni inculpation n'est mentionnée, ni dans l'article ni dans le communiqué du DOJ. Aucun suspect n'est nommé; l'article cite le procureur général Todd Blanche.\n\nInconnu : le nombre exact d'appareils touchés (« des milliers » seulement), le numéro de dossier de l'affidavit (le communiqué indique seulement le district sud de Californie), et l'ampleur réelle des intrusions visant le Sénat et la Réserve fédérale. Les épisodes de 2019 (NASA) et de 2024 (laboratoires, NIH, HHS) ne figurent pas dans le communiqué du DOJ et ne reposent que sur l'article. La fiche repose sur l'article et sur le communiqué du DOJ, lus en ligne; l'affidavit n'a pas été lu directement.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (action fédérale)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Nanjing Xinjiuwei Network Technology Company (firme chinoise, selon le DOJ)",
+        "Chine (acteur étatique présumé, selon les allégations du DOJ)"
+      ],
+      "cibles": [
+        "NASA (tentative d'accès en août 2019, échouée selon l'article)",
+        "Réserve fédérale et Sénat américain (listés comme visés; intrusion non confirmée)",
+        "Département de la Justice (listé comme visé)",
+        "Trois laboratoires du Département de l'Énergie, NIH, HHS et un fabricant américain de dispositifs de sécurité (intrusions réussies en septembre 2024, selon des documents judiciaires)",
+        "Quatre entreprises non nommées, aux États-Unis et en Corée du Sud",
+        "Infrastructures critiques et réseaux sensibles, aux États-Unis et ailleurs"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le titre de l'article dit que la NASA, le Sénat et des agences ont été « attaqués »; le corps du texte ne décrit qu'une tentative échouée contre la NASA et ne confirme aucune intrusion dans le Sénat ou la Réserve fédérale.",
+        "Aucune accusation ni inculpation n'est mentionnée : l'attribution repose sur un affidavit et sur les déclarations des autorités.",
+        "Le lien avec le ministère de la Sécurité d'État et l'Armée populaire de libération repose sur les allégations du DOJ (documents judiciaires), et la firme n'a pas répondu.",
+        "Ni la firme ni l'ambassade de Chine n'ont répondu, et aucune réponse officielle de Pékin n'est rapportée.",
+        "L'article ne précise ni le tribunal ni le numéro de dossier de l'affidavit (le communiqué du DOJ indique le district sud de Californie, sans numéro), ce qui rend la vérification directe difficile."
+      ],
+      "hypotheses": [
+        "Campagne réelle de cyberespionnage liée à un acteur étatique chinois, qui recourt à des firmes privées comme prestataires.",
+        "Attribution plus large que les preuves publiques : une firme commerciale qui vend des services à plusieurs clients, sans que chacun soit démontré.",
+        "Annonce à portée politique dans un contexte de tensions sino-américaines, avec une attribution qui ne peut pas être vérifiée publiquement.",
+        "Saisie de domaines qui ne vise qu'une partie de l'infrastructure, l'article indiquant que les activités du groupe peuvent se poursuivre."
+      ],
+      "dossier": "usa-qtfy-qscan-chine",
+      "tags": [
+        "Chine",
+        "cyberespionnage",
+        "DOJ",
+        "FBI",
+        "NASA",
+        "saisie de domaines",
+        "objets connectés"
+      ],
+      "sources": [
+        {
+          "titre": "US says Chinese-linked hackers attacked NASA, Senate, and gov't agencies",
+          "media": "Al Jazeera (avec Reuters)",
+          "url": "https://www.aljazeera.com/news/2026/8/26/us-says-chinese-linked-hackers-attacked-nasa-senate-and-govt-agencies",
+          "date": "2026-08-26"
+        },
+        {
+          "titre": "Justice Department and FBI seize platforms operated and used by China state-sponsored hackers",
+          "media": "U.S. Department of Justice (communiqué)",
+          "url": "https://www.justice.gov/opa/pr/justice-department-and-fbi-seize-platforms-operated-and-used-china-state-sponsored-hackers",
+          "date": "2026-08-26"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
+      "id": "2026-08-26-qtfy-avis-fbi-nsa-cnmf-chine",
+      "date": "2026-08-26",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Avis FBI, NSA et CNMF : selon l'avis, le groupe QTFY, présenté comme lié à la Chine, a visé des réseaux américains",
+      "resume": "Le 26 août 2026, le FBI, la NSA et le Cyber National Mission Force (CNMF) ont publié un avis de cybersécurité conjoint attribuant à un groupe présenté comme « China-linked », QTFY, des intrusions et des tentatives d'intrusion contre des réseaux américains. Selon l'avis, le groupe exploite des plateformes de balayage et de proxy reposant sur des appareils IoT compromis, et il a visé des entrepreneurs de la défense, des télécommunications, des administrations et l'enseignement supérieur. Parmi les organismes cités figurent la NASA (2019) et les National Institutes of Health (2024).",
+      "details": "Selon l'avis (identifiant JCSA-20260826-01, version initiale du 26 août 2026, corrigée le 2 septembre 2026 pour les tableaux d'activités commerciales et les tableaux 4 et 7), le FBI, la NSA et le CNMF avertissent les organisations américaines d'une activité en cours du groupe QTFY, actif depuis 2018 selon le texte. L'avis indique que QTFY, aussi désigné « QT » ou « QTCYBER », échange logiciels malveillants et exploits au sein de réseaux de pirates indépendants, et qu'il développe des outils de marque : QScan (balayage et exploitation à grande échelle), QTRouter (réseau d'obfuscation sur routeurs modifiés) et des plateformes de botnets d'objets IoT.\n\nChronologie citée par l'avis : en mai 2018, balayage de vulnérabilités du département de l'Énergie; en juillet 2019, balayage d'un système électoral américain; en août 2019, exploitation de la faille Pulse Secure (CVE-2019-11510) contre le département de la Justice, la Réserve fédérale et la NASA. En septembre 2024, des failles zero-day d'Ivanti Cloud Services Appliance ont été exploitées contre trois laboratoires du département de l'Énergie, les « National Institute of Health » (écrit ainsi dans le texte), la Health Resources and Services Administration et un fabricant américain d'appareils de sécurité; le passage ne précise pas l'ampleur des accès. L'avis décrit aussi l'exploitation d'une faille Check Point (CVE-2024-24919) ayant permis d'exfiltrer des données de plus de 300 organisations américaines et étrangères, dont des entrepreneurs de défense, des institutions financières et des universités (date non précisée dans le texte, placée vers 2024), puis, dans la partie récente de la chronologie, une exploitation contre un gouvernement d'État américain, un district d'eau étant également visé.\n\nAttribution : l'avis qualifie le groupe de « China-linked ». Il affirme que des utilisateurs de QTRouter, dont du personnel de QTFY et du personnel gouvernemental chinois, ont été identifiés à partir de chaînes d'agent utilisateur liées à des adresses IP en Chine (Jiangsu, Qingdao, Jilin et Sichuan; Qingdao est une ville, non une province). Il décrit aussi des relations commerciales entre des entreprises chinoises et des unités du ministère de la Sécurité d'État (MSS). Ces affirmations proviennent de l'avis et n'ont pas été vérifiées de façon indépendante.\n\nFiabilité : la source est un document officiel, d'où un niveau élevé pour le texte lui-même; les attributions, les victimes et les dates restent cependant des allégations des agences, sans accusation ni verdict.\n\nInconnu dans le texte consulté : la réaction de la Chine, toute procédure judiciaire (aucune saisie, aucun mandat et aucun tribunal n'y sont mentionnés), toute identité de personne physique, et l'état réel de chaque victime citée.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Cyberespace : réseaux de plusieurs organismes américains (aucun lieu précis)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "QTFY (groupe présenté comme lié à la Chine, selon l'avis)",
+        "Personnel du gouvernement chinois (selon l'avis)"
+      ],
+      "cibles": [
+        "Entrepreneurs de la défense",
+        "Télécommunications",
+        "Administrations fédérales, étatiques et locales",
+        "Laboratoires du département de l'Énergie",
+        "National Institutes of Health",
+        "Health Resources and Services Administration",
+        "NASA (2019)",
+        "Institutions financières",
+        "Universités",
+        "Services d'eau"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "L'avis n'annonce ni saisie, ni mandat, ni inculpation, ni procédure judiciaire. Une telle opération, si elle existe, devrait être documentée par une source distincte (communiqué du ministère de la Justice, dossier de tribunal).",
+        "L'avis a été corrigé le 2 septembre 2026 (tableaux d'activités commerciales, tableaux 4 et 7); l'écart entre la version initiale et la version corrigée n'a pas été examiné.",
+        "Le lien avec l'État repose sur l'origine géographique d'agents utilisateurs et sur des relations commerciales entre entreprises et unités du MSS : c'est un lien indirect, et l'avis décrit lui-même un écosystème de pirates indépendants et de sous-traitance.",
+        "L'avis relie les zero-days Ivanti de septembre 2024 à des événements d'attaque-défense (« HW/HVV ») contre des infrastructures critiques chinoises, auxquels QTFY participe, selon l'avis, côté offensif. La relation de cause à effet n'est pas démontrée."
+      ],
+      "hypotheses": [
+        "Pirates indépendants ou sous-traitants travaillant pour plusieurs clients : l'avis décrit des réseaux de pirates freelance et des marchés de sous-traitance, où l'État n'est pas forcément le donneur d'ordre.",
+        "Attribution fondée sur des indices techniques partiels : proxies commerciaux, appareils IoT compromis et infrastructures réutilisées rendent l'attribution incertaine, même pour des organismes officiels.",
+        "Avis de sensibilisation regroupant des observations échelonnées (2018 à 2026) pour alerter les défenseurs, sans que chaque élément constitue une nouvelle intrusion."
+      ],
+      "dossier": "usa-qtfy-qscan-chine",
+      "tags": [
+        "QTFY",
+        "Chine",
+        "FBI",
+        "NSA",
+        "CNMF",
+        "botnet",
+        "Ivanti",
+        "infrastructures critiques",
+        "NIH",
+        "NASA"
+      ],
+      "sources": [
+        {
+          "titre": "China-Linked Hacking Group QTFY Targets Military and Critical Infrastructure with Malicious Distributed Systems (JCSA-20260826-01)",
+          "media": "FBI, NSA et Cyber National Mission Force (avis conjoint, TLP:CLEAR)",
+          "url": "https://www.ic3.gov/CSA/2026/260826.pdf",
+          "date": "2026-08-26"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
     },
     {
       "id": "2026-08-27-decret-lake-america-lac-ontario",
@@ -25059,6 +26085,72 @@
       "maj": "2026-11-15T21:53:19.598Z"
     },
     {
+      "id": "2026-09-10-us-russie-repetition-sabotage-cables-arctique",
+      "date": "2026-09-10",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Selon des responsables occidentaux, une répétition russe de sabotage de câbles en Arctique aurait été déjouée avec les États-Unis",
+      "resume": "Selon un scoop de Reuters repris le 11 septembre 2026 par The Irish Times, le Royaume-Uni, la Norvège et les États-Unis ont suivi et confronté en mer des navires et submersibles russes lors d'un exercice simulant la mise hors service de câbles sous-marins, dans les eaux arctiques au large du Svalbard, au printemps 2026. Selon deux responsables occidentaux anonymes, l'opération a été déjouée et aucun câble n'a été endommagé. Le volet américain n'avait pas été publié auparavant : Londres et Oslo avaient seulement annoncé en avril avoir détecté une opération clandestine russe dans les eaux arctiques.",
+      "details": "Chronologie. Selon l'article, Londres et Oslo ont annoncé en avril 2026 avoir détecté une opération clandestine russe dans les eaux arctiques; le ministère britannique de la Défense renvoie à ses communications du 9 avril. Le scoop de septembre ajoute trois éléments non publiés jusque-là : le dispositif, présenté comme capable de désactiver des câbles sous-marins; la localisation, près du Svalbard; et la participation des États-Unis.\n\nQui a dit quoi. Deux responsables occidentaux, sous couvert d'anonymat, décrivent l'opération. Le ministre norvégien de la Défense, Tore Sandvik, a dit publiquement que la Russie avait été montrée qu'elle ne pouvait pas opérer en secret. La Maison-Blanche n'a pas commenté et la CIA a refusé de commenter. Le ministère russe de la Défense n'a pas répondu à la demande de commentaire; selon l'article, le Kremlin nie systématiquement mener des opérations de sabotage dans les pays de l'OTAN. Les responsables occidentaux disent avoir aussi fait part de leurs constats à Moscou, pour dissuader l'emploi de cette technologie.\n\nAttributions (non vérifiées ici). Selon l'article, deux responsables attribuent l'opération à la direction russe de guerre sous-marine (« undersea warfare directorate »), sans la relier explicitement à la GUGI (Direction principale de recherche en eaux profondes), que les États-Unis et le Royaume-Uni ont sanctionnée; la GUGI apparaît dans l'article pour les activités clandestines annoncées par le Royaume-Uni le 9 avril. Euronews identifie la GUGI pour cette opération. Les bâtiments seraient basés à Olenya Guba, selon une légende photo renvoyant à des documents du ministère britannique de la Défense. L'exercice simulait un déploiement dans un conflit avec l'OTAN; les navires russes auraient été empêchés de terminer l'exercice avant de quitter la zone.\n\nDate retenue. L'article ne donne pas de jour pour l'opération (« ce printemps »). La date retenue est celle de la révélation du volet américain : la révélation Reuters est datée du 10 septembre 2026 dans l'article Euronews qui la cite, et The Irish Times l'a reprise le 11 septembre. La date de l'opération elle-même reste à confirmer.\n\nCe qui reste inconnu : la date précise de l'opération; le fonctionnement du dispositif, que les responsables n'ont pas expliqué; la part exacte des États-Unis; le nombre et l'identité des bâtiments.\n\nSuspicion 3 (indices crédibles, sans confirmation) : une opération clandestine russe est affirmée par Londres et Oslo, mais le volet sabotage, le dispositif et le rôle américain ne reposent que sur des responsables anonymes; aucun dommage n'a été constaté. Fiabilité moyenne : un seul fil de presse (Reuters, repris par The Irish Times) et des sources anonymes, avec une déclaration officielle norvégienne sur le fond.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Eaux arctiques au large du Svalbard",
+      "province": null,
+      "pays": "Norvège",
+      "lat": 78,
+      "lon": 15,
+      "categorie": "militaire-arctique",
+      "acteurs": [
+        "Russie",
+        "Direction russe de guerre sous-marine (GUGI selon certains médias)"
+      ],
+      "cibles": [
+        "Câbles sous-marins",
+        "Infrastructures sous-marines des pays de l'OTAN"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le volet américain ne repose que sur des responsables anonymes; ni la Maison-Blanche ni la CIA ne confirment publiquement.",
+        "L'opération a été décrite comme un exercice ayant été interrompu sans dommage : l'intention de sabotage repose sur l'interprétation des services occidentaux, pas sur un incident constaté.",
+        "Environ cinq mois séparent l'opération (printemps) de sa révélation (septembre); l'article n'explique pas ce délai.",
+        "Le dispositif présenté comme capable de désactiver des câbles n'est pas décrit publiquement et ne peut pas être vérifié à partir de la source."
+      ],
+      "hypotheses": [
+        "Message de dissuasion : la révélation vise Moscou, les responsables disant avoir transmis leurs constats à Moscou, ce qui peut expliquer le choix de diffuser ces détails.",
+        "Exercice de recherche en eaux profondes ou d'entraînement russe ordinaire, requalifié après coup comme répétition de sabotage par les services occidentaux.",
+        "Recadrage d'un dossier déjà public en avril 2026 : le volet nouveau repose sur une source unique et anonyme, sans document public."
+      ],
+      "dossier": null,
+      "tags": [
+        "cables-sous-marins",
+        "arctique",
+        "svalbard",
+        "russie",
+        "otan",
+        "sabotage"
+      ],
+      "sources": [
+        {
+          "titre": "NATO allies say they foiled Russian subsea cable sabotage plot",
+          "media": "The Irish Times (texte Reuters)",
+          "url": "https://www.irishtimes.com/world/europe/2026/09/11/nato-allies-say-they-foiled-russian-subsea-cable-sabotage-plot/",
+          "date": "2026-09-11"
+        },
+        {
+          "titre": "NATO allies successfully thwart Russian undersea cable sabotage operation",
+          "media": "Euronews",
+          "url": "https://www.euronews.com/2026/09/10/nato-allies-successfully-thwart-russian-undersea-cable-sabotage-operation",
+          "date": "2026-09-10"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
+    },
+    {
       "id": "2026-09-11-asfc-panne-bornes-toronto-montreal",
       "date": "2026-09-11",
       "date_precision": "jour",
@@ -25477,6 +26569,81 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.886Z",
       "maj": "2026-11-15T21:53:19.602Z"
+    },
+    {
+      "id": "2026-09-15-usa-acte-accusation-reseau-russe-dissident",
+      "date": "2026-09-15",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "États-Unis : cinq inculpés, réseau de renseignement russe présumé, complot de meurtre allégué contre un dissident",
+      "resume": "Selon le ministère américain de la Justice, un acte d'accusation rendu public le 15 septembre 2026 par le district sud de New York accuse cinq personnes, dont Yuri et Kirill Khrameev, d'avoir travaillé pour un réseau lié aux services de renseignement russes. Le réseau aurait cherché à faire tuer un dissident russe, présumé vivre dans la région de Washington selon Al Jazeera, qui cite le procureur général, et à faire organiser des attaques contre des infrastructures dans des pays européens alignés, ou perçus comme alignés, sur l'Ukraine. Selon le communiqué, les cinq personnes sont inculpées et toujours en liberté; ce sont des allégations, sans procès ni verdict. Moscou rejette systématiquement ces accusations, selon Al Jazeera.",
+      "details": "Chronologie selon le communiqué du ministère de la Justice, complété par Al Jazeera (qui reprend Reuters). Toutes les informations sont des allégations de l'acte d'accusation.\n\n- 2025 : complot distinct visant une personne installée en Lituanie, décrite comme critique de la Russie. Kirill Khrameev aurait recruté un citoyen américain pour photographier l'adresse de la cible, contre 200 dollars; Yuri Khrameev aurait proposé environ 25 000 dollars pour la tuer. Le citoyen américain a refusé.\n- Novembre 2025 : selon l'acte, Oemis Romagoza Durruthy aurait obtenu des images du logement du dissident visé aux États-Unis; la cible n'est pas nommée.\n- Été 2026 (« cet été », selon le communiqué) : le réseau aurait recruté un résident des États-Unis. Suarez lui aurait promis 1 000 à 1 500 dollars pour surveiller le dissident; Suarez et Castro lui auraient offert 40 000 dollars pour « éliminer » la cible. Le résident aurait transmis photos et vidéos, puis n'aurait pas voulu commettre le meurtre de sa propre main; Suarez et Castro auraient alors demandé s'il connaissait « quelqu'un qui peut faire le travail » (traduction de l'anglais).\n- Après le refus du citoyen américain, Yuri Khrameev lui aurait proposé un « travail plus simple » : mettre le feu à un entrepôt, ou lancer une bouteille d'essence sur une sous-station électrique. Le communiqué indique aussi que le réseau a commandé des attaques contre des infrastructures civiles et militaires dans des pays européens alignés, ou perçus comme alignés, sur l'Ukraine. Il attribue à Oemis Romagoza Durruthy la coordination d'une attaque à Prague (vers juin 2024) et d'une autre en Lituanie (vers septembre 2024); leur exécution n'est pas détaillée dans les extraits lus.\n\nChefs d'accusation : compte 1, complot de financement du terrorisme, contre les cinq (peine maximale de 20 ans); compte 2, complot de meurtre à gages, contre Yuri Khrameev, Suarez et Castro (peine maximale de 10 ans). Selon le communiqué, aucun des cinq n'est arrêté; Yuri et Kirill Khrameev sont indiqués comme « de Russie ». La nationalité de Kirill n'est pas précisée par Al Jazeera.\n\nServices : le communiqué ne mentionne ni le GRU ni le SVR. Kirill Khrameev est présenté comme officier du FSB; Yuri Khrameev se présente comme colonel des services de renseignement russes. Le titre du communiqué parle d'un réseau de « Russian Intelligence Services »; Al Jazeera ne nomme aucun service.\n\nDéclarations : le procureur général Todd Blanche et le directeur du FBI Kash Patel présentent l'affaire comme un complot visant un dissident sur le sol américain. John A. Eisenberg (sécurité nationale) affirme que les accusés auraient agi à la demande du Kremlin. Le ministère rappelle qu'un acte d'accusation n'est qu'une allégation. L'ambassade de Russie n'a pas réagi selon Al Jazeera.\n\nReste inconnu : l'identité du dissident (non nommé), le lieu exact (présumé région de Washington), l'exécution éventuelle des sabotages, et l'acte complet, qui n'a pas pu être consulté en entier.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Région de Washington, D.C. (lieu présumé de la cible, selon Al Jazeera qui cite le procureur général); acte rendu public à New York",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Russie",
+        "Réseau lié aux services de renseignement russes (« Russian Intelligence Services",
+        "Yuri Khrameev, présenté comme ancien colonel du renseignement russe (inculpé, pr",
+        "Kirill Khrameev, présenté comme officier du FSB (inculpé, présumé innocent)",
+        "Oemis Romagoza Durruthy (inculpé, présumé innocent)",
+        "Yaidel Delgado Suarez (inculpé, présumé innocent)",
+        "Angel Eduardo Castro (inculpé, présumé innocent)"
+      ],
+      "cibles": [
+        "Un dissident russe installé aux États-Unis (« Victim-1 », non nommé)",
+        "Une personne en Lituanie, décrite comme critique de la Russie (« Victim-2 », non nommée)",
+        "Infrastructures civiles et militaires de pays européens alignés, ou perçus comme alignés, sur l'Ukraine (selon le communiqué)"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le communiqué ne nomme ni le GRU ni le SVR; le FSB n'apparaît que pour Kirill Khrameev. L'identité exacte du service reste à vérifier dans l'acte complet.",
+        "Le complot passe par des intermédiaires (un résident américain, un citoyen américain, des ressortissants cubains et vénézuélien) plutôt que par des agents russes identifiés.",
+        "Les deux personnes sollicitées pour tuer ont refusé, et aucune exécution n'est décrite : les projets sont restés au stade de la sollicitation.",
+        "Le montant de 40 000 dollars et le lieu présumé du dissident ne sont rapportés que comme allégations; la cible n'est pas nommée.",
+        "Les attaques de Prague (juin 2024) et de Lituanie (septembre 2024), attribuées par le communiqué à Oemis Romagoza Durruthy, ne sont pas décrites dans les extraits lus, et Al Jazeera n'en fait pas mention.",
+        "Aucune arrestation : les cinq personnes sont hors d'atteinte, ce qui limite la vérification publique des preuves."
+      ],
+      "hypotheses": [
+        "Échanges de messages et offres d'argent sans intention ou capacité réelle d'exécution.",
+        "Dossier monté ou amplifié dans un contexte de tensions entre les États-Unis et la Russie; la valeur de l'accusation dépend des preuves versées à l'acte.",
+        "Opération russe réelle mais peu efficace, menée par des intermédiaires sans compétences particulières et qui ont échoué à recruter des tueurs."
+      ],
+      "dossier": null,
+      "tags": [
+        "États-Unis",
+        "Russie",
+        "meurtre à gages",
+        "dissident",
+        "acte d'accusation",
+        "renseignement russe",
+        "SDNY"
+      ],
+      "sources": [
+        {
+          "titre": "Members of Russian Intelligence Services Network Charged with Conspiring to Finance Terrorism and Commit Murder for Hire in the United States",
+          "media": "U.S. Department of Justice (communiqué, district sud de New York)",
+          "url": "https://justice.gov/opa/pr/members-russian-intelligence-services-network-charged-conspiring-finance-terrorism-and",
+          "date": "2026-09-15"
+        },
+        {
+          "titre": "US charges five people over alleged Russian plots",
+          "media": "Al Jazeera (avec Reuters)",
+          "url": "https://aljazeera.com/news/2026/9/16/us-charges-five-people-over-alleged-russian-assassination-plots",
+          "date": "2026-09-16"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.679Z",
+      "maj": "2026-12-03T15:25:17.679Z"
     },
     {
       "id": "2026-09-16-fr-niger-officiers-renseignement-expulses",
@@ -26699,6 +27866,71 @@
       "maj": "2026-11-15T21:53:19.602Z"
     },
     {
+      "id": "2026-10-01-greg-lui-serveurs-chine-controle-exportation",
+      "date": "2026-10-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Greg Lui, accusé d'avoir exporté plus de 300 M$ de serveurs soumis à contrôle vers la Chine (San Gabriel)",
+      "resume": "Selon le département de la Justice (DOJ) des États-Unis, dans un communiqué du 1er octobre 2026, Greg Lui, 38 ans, propriétaire d'Earthmade Computer Inc. et domicilié à San Gabriel (Californie), a été arrêté après une mise en accusation fédérale datée du 29 septembre. Il est accusé de complot de violation de la réglementation américaine sur le contrôle des exportations, de contrebande sortante et de complot de blanchiment d'argent. Selon le DOJ, des serveurs à GPU de fabrication américaine, soumis à licence, auraient été envoyés en Chine via la Malaisie et Singapour, sans les licences du département du Commerce; M. Lui est présumé innocent.",
+      "details": "Tout ce qui suit provient du communiqué du DOJ (texte lu via un résumé de la page; le texte intégral de l'acte d'accusation n'a pas été consulté). Le titre parle de plus de 300 M$ de serveurs; le communiqué lu ne détaille pas ce total, seulement certains envois et paiements.\n\n2023 à 2024 : selon le DOJ, M. Lui et des coconspirateurs auraient acheté des serveurs haut de gamme à GPU de fabrication américaine par l'entremise d'Earthmade et les auraient envoyés en Chine sans les licences du département du Commerce, en passant par la Malaisie et Singapour, où ces exportations ne demandaient pas de licence. Des transitaires auraient géré les envois.\n\nJanvier 2024 : selon le DOJ, 27 serveurs pour environ 7,6 M$ auraient été expédiés de Los Angeles vers Kuala Lumpur. En mars 2024, un coconspirateur aurait dit à un fonctionnaire malaisien que ces serveurs avaient été réexpédiés vers un acheteur en Chine.\n\nJanvier à octobre 2024 : selon le DOJ, Earthmade aurait reçu plus de 176 M$ de deux entreprises d'expédition établies en Malaisie.\n\nSelon le DOJ, M. Lui et des coconspirateurs auraient fourni à des fabricants américains de faux documents désignant à tort les utilisateurs finaux et les destinations. Selon le DOJ, M. Lui aurait su que les véritables utilisateurs se trouvaient en Chine.\n\n29 septembre 2026 : acte d'accusation fédéral à trois chefs (complot de violation de la réglementation d'exportation, contrebande sortante, complot de blanchiment). Selon le DOJ, les peines maximales sont de 20 ans pour le complot et le blanchiment, et de 10 ans pour la contrebande.\n\n1er octobre 2026 : arrestation, comparution initiale prévue l'après-midi. Le communiqué rappelle qu'un acte d'accusation n'est qu'une allégation et que les accusés sont présumés innocents jusqu'à preuve du contraire. Le bureau du procureur fédéral du district centre de la Californie et la division de la sécurité nationale du DOJ instruisent l'affaire; un procureur de ce même district traite aussi la confiscation des biens saisis.\n\nAgences citées : Bureau de l'industrie et de la sécurité du département du Commerce, Defense Criminal Investigative Service, FBI.\n\nFiabilité élevée : communiqué officiel du DOJ décrivant un acte d'accusation fédéral déposé. Statut « accusations » : rien n'est prouvé avant un verdict.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "San Gabriel (Californie); entreprise à City of Industry; expéditions depuis Los Angeles",
+      "province": "CA",
+      "pays": "États-Unis",
+      "lat": 34.1,
+      "lon": -118.1,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Greg Lui (Earthmade Computer Inc.), accusé",
+        "Coconspirateurs non identifiés",
+        "Acheteurs non identifiés en Chine, selon l'accusation",
+        "Gouvernement chinois, allégué dans une citation du FBI (communiqué)"
+      ],
+      "cibles": [
+        "Régime américain de contrôle des exportations (département du Commerce)",
+        "Sécurité nationale et politique étrangère des États-Unis"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Suspicion 4 : des accusations criminelles fédérales sont déposées, et une citation du FBI allègue une vente au gouvernement chinois; mais les acheteurs en Chine ne sont pas nommés et l'implication de l'État reste une allégation.",
+        "Le mécanisme décrit (transit par la Malaisie et Singapour, où aucune licence n'était requise, puis réexpédition vers la Chine) est présenté comme le moyen de contourner les contrôles américains.",
+        "De faux documents désignant les utilisateurs finaux auraient été fournis aux fabricants : c'est l'élément qui distinguerait une dissimulation présumée d'une simple erreur de conformité, mais il reste une allégation.",
+        "Le total de plus de 300 M$ (titre du communiqué) n'est pas détaillé dans le texte lu; seuls un bon de commande de 27 serveurs pour environ 7,6 M$ et des paiements de plus de 176 M$ sont chiffrés.",
+        "Le communiqué ne nomme aucune entité militaire ni aucun service de renseignement chinois; il contient seulement l'allégation d'une citation du FBI (vente de centaines de millions de dollars au gouvernement chinois), qui reste à établir et ne détaille pas le lien avec ces envois de serveurs."
+      ],
+      "hypotheses": [
+        "Erreurs de conformité d'une entreprise technologique, qui se serait fiée à des intermédiaires sans savoir où iraient les serveurs (explication banale; le communiqué allègue au contraire une connaissance des véritables utilisateurs, et l'accusation reste à prouver devant un tribunal).",
+        "Commerce de serveurs d'intelligence artificielle soumis à des règles d'exportation complexes, sans intention d'aider un État étranger.",
+        "Contournement pour le compte d'un client commercial chinois, sans lien avec l'appareil de l'État chinois; le communiqué allègue pourtant une vente au gouvernement chinois (citation du FBI), à vérifier."
+      ],
+      "dossier": null,
+      "tags": [
+        "contrôles à l'exportation",
+        "serveurs",
+        "GPU",
+        "Chine",
+        "Malaisie",
+        "transbordement",
+        "blanchiment",
+        "Californie"
+      ],
+      "sources": [
+        {
+          "titre": "California Man Arrested for Smuggling More Than $300 Million in Export-Controlled Computer Servers to China",
+          "media": "U.S. Department of Justice (communiqué)",
+          "url": "https://www.justice.gov/opa/pr/california-man-arrested-smuggling-more-300-million-export-controlled-computer-servers-china",
+          "date": "2026-10-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
       "id": "2026-10-01-projet-e-pursuance-cinq-accuses-extorsion",
       "date": "2026-10-01",
       "date_precision": "jour",
@@ -27176,6 +28408,64 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.886Z",
       "maj": "2026-11-15T21:53:19.602Z"
+    },
+    {
+      "id": "2026-10-05-wanying-zhang-agent-non-enregistre-chine",
+      "date": "2026-10-05",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Wanying Zhang arrêtée à Los Angeles, accusée d'agir pour la Chine sans déclaration",
+      "resume": "Selon l'Associated Press, reprise par OPB, Wanying « Heather » Zhang, 34 ans, a été arrêtée à l'aéroport international de Los Angeles alors qu'elle quittait les États-Unis pour un vol vers la Chine. Bill Essayli, qui a annoncé l'affaire sur les réseaux sociaux, l'accuse d'avoir agi pour la Chine comme agente non enregistrée. Selon le FBI, elle aurait surveillé pour le compte de Pékin des proches du président taïwanais Lai Ching-te, dont son fils; le bureau présidentiel taïwanais confirme que des proches du président ont été visés, sans dire si le fils l'a été.",
+      "details": "Chronologie : l'article est daté du 5 octobre 2026 et provient d'une dépêche datée de Bangkok. Il ne donne ni la date ni le jour de l'arrestation : la date retenue est donc celle de la révélation. Elle devait comparaître lundi devant le tribunal fédéral de Los Angeles; l'article ne dit pas si c'est le jour même. Ce qui est allégué : elle aurait pris des photos et des vidéos de ses cibles et transmis à des responsables chinois des informations sur des plaques d'immatriculation. Qui a dit quoi : les accusations ont été annoncées par Bill Essayli sur les réseaux sociaux; l'article ne cite aucune déclaration écrite du FBI. Le bureau présidentiel taïwanais a qualifié l'affaire de cas classique de répression transnationale. La porte-parole Karen Kuo a condamné les faits; l'article ne précise pas son organisme de rattachement. L'ambassade de Chine n'a pas répondu dans l'immédiat, et le ministère des Affaires étrangères à Pékin était fermé pour congés. Lieu : l'article ne mentionne aucun lieu dans l'État de Washington. État judiciaire : accusation annoncée, sans mise en accusation formelle mentionnée; la personne n'a pas été jugée et bénéficie de la présomption d'innocence. Inconnus : nationalité, avocat, motif, lien précis avec un service chinois, et si le fils du président a été directement visé.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Aéroport international de Los Angeles, Californie",
+      "province": "CA",
+      "pays": "États-Unis",
+      "lat": 33.94,
+      "lon": -118.41,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine (selon le FBI)"
+      ],
+      "cibles": [
+        "Famille du président taïwanais Lai Ching-te, dont son fils (selon le FBI)"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Aucune date d'arrestation n'est donnée : on ne sait pas combien de temps s'est écoulé entre l'arrestation et l'annonce publique.",
+        "Le lien avec l'État chinois repose sur l'allégation du FBI; l'article ne décrit ni commanditaire, ni contact, ni rémunération identifiés.",
+        "Le FBI désigne le fils du président comme cible, mais Taipei confirme seulement que des proches ont été visés.",
+        "La version de Pékin est absente : l'ambassade de Chine n'a pas répondu dans l'immédiat."
+      ],
+      "hypotheses": [
+        "Activité de renseignement pour le compte de la Chine, telle que présentée par les autorités, dont l'ampleur reste à établir.",
+        "Intermédiaire privé ayant accepté des tâches de surveillance rémunérées, sans instruction d'un service de l'État identifié.",
+        "Affaire à motif personnel ou commercial, à requalifier si les pièces du dossier ne montrent pas de lien avec un État."
+      ],
+      "dossier": null,
+      "tags": [
+        "Taïwan",
+        "agent non enregistré",
+        "surveillance",
+        "Los Angeles",
+        "FBI",
+        "Lai Ching-te"
+      ],
+      "sources": [
+        {
+          "titre": "FBI arrests a woman accused of spying on Taiwan leader's family for China",
+          "media": "OPB (article de l'Associated Press)",
+          "url": "https://www.opb.org/article/2026/10/05/fbi-arrests-a-woman-accused-of-spying-on-taiwan-leader-s-family-for-china/",
+          "date": "2026-10-05"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
     },
     {
       "id": "2026-10-06-commissaire-influence-etrangere-alberta-prosperity-project",
@@ -27918,6 +29208,70 @@
       "maj": "2026-11-15T09:08:42.143Z"
     },
     {
+      "id": "2026-10-08-us-integrity-tech-avis-aa26-281a",
+      "date": "2026-10-08",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Avis AA26-281A : l'entreprise chinoise Integrity Technology Group, liée à l'État, facilite des intrusions aux États-Unis",
+      "resume": "Le 8 octobre 2026, le FBI, la CISA, la NSA et des agences partenaires (dont le Centre canadien pour la cybersécurité et le NCSC britannique) ont publié l'avis conjoint AA26-281A. Selon cet avis, Integrity Technology Group, entreprise chinoise à but lucratif ayant des liens avec le gouvernement chinois, crée ou acquiert des outils cyber, héberge de l'infrastructure et compromet des réseaux, ce qui permet à des acteurs liés à la Chine de viser notamment des infrastructures critiques américaines. Il s'agit d'une attribution faite par des autorités, non d'une accusation judiciaire.",
+      "details": "Contenu : l'avis est signé par le FBI, la CISA, la NSA, le NCSC du Royaume-Uni, l'ASD australienne, le Centre canadien pour la cybersécurité, les autorités japonaises (police nationale et Bureau national de cybersécurité), le NCSC néo-zélandais et le CNI espagnol. Selon son introduction, il s'appuie sur des preuves recueillies lors de plusieurs enquêtes du FBI liées à Integrity Technology Group. Le FBI attribue à cette entreprise le domaine dns.studiocloud.xyz, utilisé par un logiciel malveillant analysé pour communiquer.\n\nActivités décrites : balayage automatisé de vulnérabilités avec des outils libres, exploitation de failles connues, attaques par pulvérisation de mots de passe (outil eBurst) contre des comptes Microsoft Exchange, installation de clients VPN SoftEther pour se maintenir sur les machines, puis vol de courriels et d'identifiants au moyen de scripts.\n\nCibles selon l'avis : services et installations gouvernementaux, fabrication essentielle, santé et santé publique, technologies de l'information aux États-Unis; des services de police américains, des établissements d'enseignement et des organisations religieuses sont aussi visés, ainsi que des organisations en Asie du Sud-Est, en Afrique et en Amérique du Nord.\n\nAttribution : l'avis rapproche ces activités de campagnes connues publiquement sous les noms Flax Typhoon, Ethereal Panda et Red Juliett, dont les techniques sont jugées compatibles. Il précise que ces acteurs peuvent aussi agir sans lien avec Integrity Tech, et que les regroupements des éditeurs de cybersécurité ne correspondent pas toujours à ceux du gouvernement américain.\n\nPoints non retenus : l'avis décrit des botnets à grande échelle parmi les moyens des acteurs, mais il ne chiffre pas d'appareils infectés et ne mentionne aucune sanction contre l'entreprise. Date retenue : celle de l'avis (8 octobre 2026).\n\nLieu : l'avis ne désigne aucun État américain précis, d'où une province nulle. Fiabilité élevée : document officiel multi-agences, dont les passages clés ont été vérifiés dans le texte extrait du PDF; le degré de lien avec le gouvernement chinois reste une appréciation des autorités. Suspicion 4 : implication étrangère alléguée par des autorités officielles, sans accusation criminelle ni preuve publique complète, d'où le statut « allégué par les autorités ». Aucune personne physique n'est nommée dans les passages consultés.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Réseaux de victimes aux États-Unis et dans d'autres pays",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Acteurs liés au gouvernement chinois (selon l'avis)",
+        "Integrity Technology Group, entreprise chinoise (selon l'avis)"
+      ],
+      "cibles": [
+        "Services et installations gouvernementaux américains",
+        "Fabrication essentielle, santé et santé publique, technologies de l'information (États-Unis)",
+        "Services de police américains",
+        "Établissements d'enseignement et organisations religieuses",
+        "Organisations en Asie du Sud-Est, en Afrique et en Amérique du Nord"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "L'avis ne nomme aucune victime et ne chiffre pas le nombre d'organisations touchées dans les passages consultés.",
+        "Le lien entre une entreprise privée et le gouvernement chinois est décrit en termes généraux, sans détail public sur la nature de ce lien.",
+        "La liste des secteurs visés est très large (gouvernement, santé, fabrication, technologies de l'information, police, éducation, organisations religieuses), ce qui rend difficile d'identifier une cible unique."
+      ],
+      "hypotheses": [
+        "Avis préventif : les agences publient une attribution pour inciter les administrateurs à chercher des compromissions, sans que cela constitue une preuve judiciaire contre des personnes.",
+        "Activité réelle d'acteurs liés à la Chine, mais dont le lien exact avec Integrity Tech reste à établir : l'avis précise que ces acteurs peuvent agir sans lien avec cette entreprise.",
+        "Opportunisme : exploitation de failles connues et de mots de passe faibles sur des serveurs exposés, sans ciblage politique particulier."
+      ],
+      "dossier": null,
+      "tags": [
+        "Chine",
+        "Integrity Technology Group",
+        "AA26-281A",
+        "FBI",
+        "CISA",
+        "NSA",
+        "infrastructures critiques",
+        "Microsoft Exchange"
+      ],
+      "sources": [
+        {
+          "titre": "Chinese Government-linked Cyber Threat Actors Combine Automated and Hands-on Hacking Tools to Steal Sensitive Data (AA26-281A)",
+          "media": "FBI, CISA, NSA et partenaires (avis conjoint, PDF)",
+          "url": "https://www.ic3.gov/CSA/2026/261008.pdf",
+          "date": "2026-10-08"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
       "id": "2026-10-09-canadien-arrete-etats-unis-enquete-shinyhunters",
       "date": "2026-10-09",
       "date_precision": "jour",
@@ -28270,6 +29624,65 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.500Z",
       "maj": "2026-11-16T11:45:07.043Z"
+    },
+    {
+      "id": "2026-10-13-doj-faux-informaticiens-nord-coreens",
+      "date": "2026-10-13",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Actions coordonnées du DOJ contre les faux informaticiens nord-coréens : quatorze inculpés, deux arrestations, matériel saisi",
+      "resume": "Le 13 octobre 2026, le ministère américain de la Justice annonce des actions coordonnées contre des schémas de travailleurs informatiques nord-coréens sous fausse identité : quatorze personnes inculpées, dont deux arrêtées aux États-Unis, selon le DOJ. Selon le même communiqué, ces schémas auraient touché plus de 70 employeurs américains de 2019 à juillet 2025 et généré environ 3 millions de dollars de revenus, que le DOJ associe au financement du régime nord-coréen. Environ 187 appareils ont été saisis et plus de 40 résidences liées à de présumées « fermes d'ordinateurs portables » ont été perquisitionnées au Texas.",
+      "details": "Selon le communiqué n° 26-1171 de l'Office of Public Affairs du DOJ, publié le 13 octobre 2026, l'affaire relève aussi de la National Security Division et des divisions Cyber et Contre-espionnage du FBI.\n\nProcédure : un acte d'accusation en quatre chefs (fraude électronique, blanchiment d'argent, vol d'identité) vise les personnes inculpées, dans le district nord de l'Ohio (enquête du bureau du FBI de Cleveland) et le district nord du Texas (bureau du FBI de Dallas). Les perquisitions au Texas ont eu lieu du 21 au 25 septembre 2026. Le schéma présumé court de 2019 à juillet 2025.\n\nSur les quatorze inculpés, douze sont identifiés publiquement, dont dix présentés comme basés en Chine; deux restent sous scellés. Deux ressortissants américains sont arrêtés, l'un en Pennsylvanie, l'autre au Texas.\n\nLe DOJ attribue le financement au régime nord-coréen : il estime que les revenus ont été envoyés à des entités sanctionnées contrôlées par la Corée du Nord, au profit de programmes d'armement sanctionnés. Le communiqué cite un avis de 2022 mentionnant le ministère de la Défense nord-coréen et s'inscrit dans l'initiative « DPRK RevGen: Domestic Enabler ». L'entreprise de cybersécurité CrowdStrike nomme le groupe « Famous Chollima ». Le Département d'État offre des récompenses allant jusqu'à 5 millions de dollars.\n\nCe qui reste inconnu : l'identité des deux inculpés sous scellés, les villes précises des perquisitions, le détail des employeurs touchés, et la nature exacte du rôle attribué aux dix inculpés basés en Chine. Aucun verdict à ce jour; toutes les personnes citées sont présumées innocentes jusqu'à preuve du contraire.\n\nLe communiqué ne mentionne pas l'alerte conjointe internationale du 31 juillet 2026, consignée au registre (fiches 2026-07-31); il fait en revanche état d'un avis public (« public service announcement ») du FBI sur la même menace, qui comporte des conseils d'atténuation pour les entreprises américaines.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "États-Unis : districts fédéraux du nord de l'Ohio et du nord du Texas; victimes employeurs dans 17 États et le District de Columbia",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Corée du Nord (régime, selon le DOJ)",
+        "Dix inculpés basés en Chine (selon le DOJ)",
+        "Deux ressortissants américains arrêtés (selon le DOJ)"
+      ],
+      "cibles": [
+        "Plus de 70 employeurs américains recrutant des travailleurs informatiques à distance"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le communiqué donne environ 187 appareils saisis, alors que le FBI parle de « nearly 190 »: deux chiffres officiels différents.",
+        "Deux inculpés sur quatorze restent sous scellés, et les villes des perquisitions texanes ne sont pas précisées.",
+        "Le résumé du communiqué ne dit pas comment les dix inculpés basés en Chine sont liés au régime nord-coréen; le lien repose sur l'analyse du DOJ."
+      ],
+      "hypotheses": [
+        "Annonce coordonnée d'une enquête ouverte depuis plusieurs années (faits de 2019 à 2025), sans activité nouvelle précise.",
+        "Communication publique possiblement liée à l'alerte conjointe du 31 juillet 2026 (fiches 2026-07-31), sans lien opérationnel nouveau; le communiqué ne la cite pas.",
+        "Chiffres (70 employeurs, 3 millions de dollars, 187 appareils) estimés par les enquêteurs et susceptibles d'être révisés."
+      ],
+      "dossier": null,
+      "tags": [
+        "Corée du Nord",
+        "travailleurs TI",
+        "fausses identités",
+        "fermes d'ordinateurs portables",
+        "sanctions",
+        "DOJ"
+      ],
+      "sources": [
+        {
+          "titre": "Justice Department Announces Coordinated Actions to Combat North Korean Remote IT Worker Schemes Affecting More than 70 U.S. Companies",
+          "media": "U.S. Department of Justice, Office of Public Affairs",
+          "url": "https://justice.gov/opa/pr/justice-department-announces-coordinated-actions-combat-north-korean-remote-it-worker",
+          "date": "2026-10-13"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
     },
     {
       "id": "2026-10-13-yuan-asfc-renvoi-crimes-contre-humanite",
@@ -29720,6 +31133,70 @@
       "maj": "2026-11-15T21:38:51.231Z"
     },
     {
+      "id": "2026-10-21-russie-cible-democrates-soutiens-ukraine-mi-mandat",
+      "date": "2026-10-21",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Élus du renseignement au Congrès : la Russie cible démocrates et soutiens de l'Ukraine avant les élections de mi-mandat",
+      "resume": "Le 21 octobre 2026, les principaux démocrates des commissions du renseignement de la Chambre et du Sénat, le représentant Jim Himes et le sénateur Mark Warner, ont affirmé selon Nextgov/FCW que la Russie cible des candidats démocrates et des personnes des deux partis favorables à l'Ukraine avant les élections de mi-mandat. Selon eux, les méthodes décrites relèvent surtout de la désinformation, notamment de messages qui sèment le doute sur les institutions et sur le système de vote. Ils disent n'avoir constaté aucun signe d'une opération visant à manipuler les machines de vote ou les bulletins.",
+      "details": "Les élus s'appuient sur un rapport classifié reçu le mardi précédent, selon l'article; son contenu n'est pas public, et un briefing classifié était prévu la semaine suivante. Warner rappelle que le ciblage des démocrates par la Russie est ancien. Le lien de l'article pointe vers un rapport public de la firme Alethea, dont l'adresse mentionne « Operation Doppelgänger » et décrit un réseau d'influence russe visant notamment les élections de mi-mandat américaines; selon l'article, Warner cite par ailleurs des recherches extérieures sur du contenu trompeur visant des candidats démocrates. Himes affirme que le renseignement examiné indique un intérêt russe pour des personnes des deux partis ayant pris des positions fermes en faveur de l'Ukraine. Warner estime que les outils d'IA peuvent rendre ces opérations plus puissantes. Les élus évoquent aussi, sans opération ni cible précise, une influence chinoise plus ciblée sur des élections locales ou de petite taille (Warner), et des scénarios iraniens possibles, par les prix du pétrole ou la sécurité du détroit d'Ormuz (Himes). La Corée du Nord n'est abordée que brièvement et de façon peu définitive. Restent inconnus : le contenu du rapport classifié, les candidats visés au-delà du rapport public cité, et les opérations chinoises ou iraniennes, qui ne sont pas détaillées. Plusieurs évaluations prévues par la loi, à 120, 60 et 30 jours du scrutin, sont encore attendues, de même qu'une version publique de l'évaluation sur les menaces étrangères lors du scrutin de 2024.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Congrès des États-Unis (niveau national)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Candidats démocrates",
+        "Personnes des deux partis ayant pris position en faveur de l'Ukraine",
+        "Électorat américain (élections de mi-mandat)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le lien avec la Russie repose sur un renseignement classifié non public, et les propos rapportés ne citent aucune opération précise.",
+        "Selon l'article, une grande partie de ce qu'a examiné Himes ressemble à des schémas déjà connus des élections précédentes, ce qui affaiblit la nouveauté de la menace.",
+        "La déclaration arrive à quelques semaines d'élections de mi-mandat, dans un contexte partisan où le renseignement peut aussi servir de message politique.",
+        "Himes juge lui-même le rapport hétéroclite, et les autres acteurs (Chine, Iran, Corée du Nord) ne sont évoqués qu'en termes généraux.",
+        "Aucune ingérence visant le vote lui-même n'est signalée : l'alerte porte sur de la désinformation et des intentions, non sur un incident électoral."
+      ],
+      "hypotheses": [
+        "Mise en garde générale de routine avant une élection, sans nouvelle information opérationnelle.",
+        "Message politique des élus démocrates pendant la campagne de mi-mandat, qui met en avant la menace russe.",
+        "Campagnes de désinformation réelles mais déjà documentées publiquement, que le rapport classifié ne fait que mettre à jour.",
+        "Éléments classifiés plus précis, non rendus publics, qui pourraient justifier plus tard une attribution plus ferme.",
+        "Résumé journalistique d'une déclaration plus nuancée que le titre ne le laisse entendre."
+      ],
+      "dossier": null,
+      "tags": [
+        "élections de mi-mandat",
+        "désinformation",
+        "Russie",
+        "Ukraine",
+        "Congrès",
+        "renseignement",
+        "ingérence électorale"
+      ],
+      "sources": [
+        {
+          "titre": "Russia targets Democrats and Ukraine supporters ahead of midterms, top intel lawmakers say",
+          "media": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/cybersecurity/2026/10/russia-targets-democrats-and-ukraine-supporters-ahead-midterms-top-intel-lawmakers-say/416747/",
+          "date": "2026-10-21"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
+    },
+    {
       "id": "2026-10-21-yousefijam-expulsion-sanctions",
       "date": "2026-10-21",
       "date_precision": "jour",
@@ -30941,6 +32418,129 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T21:38:50.821Z",
       "maj": "2026-11-15T21:38:51.227Z"
+    },
+    {
+      "id": "2026-10-30-us-russe-espionnage-employes-silicon-valley",
+      "date": "2026-10-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ressortissant russe accusé d'avoir surveillé des employés d'une entreprise de défense de la Silicon Valley",
+      "resume": "Selon une dépêche de l'AP reprise par l'Atlanta Journal-Constitution, un grand jury du district nord de la Californie a inculpé Igor D'iu, ressortissant russe, de complot pour agir comme agent d'une puissance étrangère, de harcèlement interétatique (stalking) et de fraude liée à de faux documents. Il aurait été arrêté le 30 octobre 2026 et doit comparaître le 24 novembre. Selon les procureurs, il aurait été recruté par son gouvernement (le corps de la dépêche n'évoque que des contacts sur Telegram comme source du recrutement) pour surveiller des employés d'une entreprise technologique et de défense de la Silicon Valley, dont le nom ne figure pas dans l'acte d'accusation.",
+      "details": "Faits allégués, selon la dépêche (Eric Tucker, AP) : l'homme se serait installé dans un café proche du bureau nord-californien de l'entreprise, aurait identifié des employés et photographié les écrans de leurs ordinateurs portables. Il aurait aussi recueilli des adresses personnelles et d'autres renseignements, et suivi à l'occasion des employés en voiture. En septembre, un employé aurait été suivi sur près de 30 miles (environ 48 km) par un conducteur ayant grillé un feu rouge et effectué des virages interdits.\n\nMotif et attribution : selon l'affidavit du FBI, le motif allégué serait la livraison d'armes à l'Ukraine par l'entreprise. Les donneurs d'ordre ne sont pas identifiés; des contacts sur Telegram lui auraient dit travailler pour « la Mère patrie ». L'affidavit juge le schéma compatible avec une opération clandestine du renseignement russe, qui recourt souvent à des intermédiaires. Il s'agit de l'appréciation des enquêteurs, rapportée par la presse, et non d'une conclusion judiciaire.\n\nProcédure : l'acte d'accusation a été déposé par un grand jury. Le nom « Igor D'iu » est celui de l'acte; selon la dépêche, l'accusé est aussi soupçonné d'avoir utilisé de faux documents pour dissimuler son vrai nom, que la dépêche ne révèle pas.L'article indique que le ministère de la Justice a annoncé l'inculpation et en a décrit les allégations, sans citer de communiqué écrit. Aucune réaction de la défense n'est rapportée, et l'article ne dit pas s'il a un avocat. Présomption d'innocence : rien n'est établi tant qu'un tribunal ne s'est pas prononcé.\n\nDate : la page consultée indique une mise à jour du 18 novembre 2026; la date de publication d'origine n'apparaît pas. La date retenue est celle de l'arrestation rapportée.\n\nRestent inconnus : le nom de l'entreprise, l'identité des donneurs d'ordre, et la suite de la procédure après la comparution prévue. L'acte d'accusation et le communiqué du ministère n'ont pas été consultés directement; seule une source (dépêche AP reprise) a été lue.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Silicon Valley, Californie (district nord de la Californie)",
+      "province": "CA",
+      "pays": "États-Unis",
+      "lat": 37.4,
+      "lon": -122.1,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Russie (présumée)"
+      ],
+      "cibles": [
+        "Employés d'une entreprise de défense et de technologie de la Silicon Valley",
+        "Entreprise non nommée dans l'acte d'accusation"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'entreprise visée n'est pas nommée dans l'acte, ce qui empêche de recouper les faits de manière indépendante.",
+        "Le lien avec l'État russe repose sur les propos rapportés d'un contact Telegram et sur l'appréciation de l'affidavit; les donneurs d'ordre ne sont pas identifiés.",
+        "Le mobile allégué (livraisons d'armes à l'Ukraine) ne provient que de l'affidavit tel que rapporté par la presse."
+      ],
+      "hypotheses": [
+        "Opération de renseignement russe menée par un intermédiaire, comme le laisse entendre l'affidavit.",
+        "Activité d'un individu ou d'un réseau criminel rémunéré par un tiers, sans commanditaire étatique établi.",
+        "Différend privé ou intérêt personnel lié à l'entreprise, sans lien avec un État.",
+        "Dossier qui pourrait évoluer (preuves, qualification des charges, plaidoyer) avant tout jugement."
+      ],
+      "dossier": null,
+      "tags": [
+        "Russie",
+        "espionnage",
+        "surveillance",
+        "Silicon Valley",
+        "Californie",
+        "agent d'une puissance étrangère",
+        "Ukraine"
+      ],
+      "sources": [
+        {
+          "titre": "Russian national accused of spying on employees of Silicon Valley defense and technology company",
+          "media": "The Atlanta Journal-Constitution (dépêche AP, Eric Tucker)",
+          "url": "https://www.ajc.com/news/2026/11/russian-national-accused-of-spying-on-employees-of-silicon-valley-defense-and-technology-company/",
+          "date": "2026-11-18"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
+      "id": "2026-10-30-us-spamouflage-graphika-faux-electeurs-x",
+      "date": "2026-10-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Des comptes probablement liés à la Chine, selon Graphika, se font passer pour des électeurs américains sur X",
+      "resume": "Selon l'Associated Press (30 octobre 2026), qui reprend une publication de la firme new-yorkaise Graphika, des comptes sur X probablement liés à la Chine se présentent comme des électeurs américains à l'approche des élections de mi-mandat. Certains de ces comptes ont un historique dans le réseau Spamouflage, et quatre d'entre eux relaient désormais des personas alignés sur le mouvement MAGA. Un porte-parole de l'ambassade de Chine à Washington affirme que la Chine n'a jamais interféré et n'interférera jamais dans les élections américaines.",
+      "details": "Graphika, qui suit les réseaux en ligne, a publié un billet de blogue un vendredi, sans que l'AP en précise la date (l'article est daté du vendredi 30 octobre 2026). Selon le compte rendu de l'AP, l'activité se déroule sur X et rappelle les tactiques observées avant l'élection présidentielle américaine de 2024. Les comptes poussent des messages polarisants sur la politique américaine, les enjeux sociaux et le vote, et remettent en question l'intégrité du scrutin et la légitimité de la démocratie américaine.\n\nSelon Graphika, les comptes sont probablement liés à la Chine. Un compte semble avoir remplacé un compte de réseau supprimé; il a attaqué les dirigeants du Parti démocrate pendant l'arrêt du gouvernement fédéral en octobre 2025 et critiqué la politique d'immigration. Quatre comptes ayant un historique Spamouflage relaient des personas alignés sur le mouvement MAGA. Un compte de plus de 200 000 abonnés se présente comme un blogue culturel philippin, mais publie désormais des contenus pro-chinois et polarisants axés sur les États-Unis; Graphika ne peut dire s'il a été piraté ou s'il a été vendu ou a échappé au contrôle de son opérateur.\n\nUn chercheur de l'université Clemson, Darren Linvill, qui suit Spamouflage, juge que l'activité n'a aucune chance d'infléchir une véritable conversation politique, le réseau étant mauvais pour imiter de vrais Américains. Il estime que le réseau est surtout efficace pour faire taire l'information : ses comptes attaquent souvent des membres de la diaspora chinoise, ce qu'il rattache à un effort plus large de Pékin pour réduire au silence les opinions qu'il n'apprécie pas.\n\nL'ambassade de Chine nie toute ingérence. Ce qui reste inconnu : le nombre total de comptes et leur portée (l'article ne donne que l'audience du compte philippin), l'origine exacte du compte piraté ou revendu, et la réponse éventuelle des plateformes, ainsi qu'une réaction précise des autorités américaines à cette opération, que l'article ne mentionne pas. Il ne rapporte que des affirmations générales de responsables du renseignement, cités sans nom, selon lesquelles la Russie, la Chine et l'Iran mènent des opérations d'influence visant les électeurs américains.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Réseau social X (cyberespace), auprès de l'électorat américain",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Chine (présumée, selon Graphika)",
+        "Réseau Spamouflage (selon Graphika et Darren Linvill)"
+      ],
+      "cibles": [
+        "Électeurs américains",
+        "Scrutin de mi-mandat et légitimité des institutions américaines",
+        "Membres de la diaspora chinoise (harcèlement, selon Darren Linvill)"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "L'attribution à la Chine est formulée au conditionnel et repose sur une seule source, la firme Graphika; l'article ne cite aucune confirmation officielle de cette opération par les autorités américaines.",
+        "Le compte de plus de 200 000 abonnés déguisé en blogue culturel philippin suggère un détournement ou une revente, ce qui pose la question de l'auteur réel de ses messages.",
+        "Le recours à des comptes qui ont déjà un historique Spamouflage, plutôt qu'à des comptes neufs, reste à expliquer.",
+        "Le nombre de comptes et la portée réelle de l'opération ne sont pas mesurés dans l'article; l'impact ne peut donc pas être évalué à partir de celui-ci.",
+        "Le niveau de suspicion 3 s'appuie sur un historique Spamouflage documenté par une firme spécialisée, mais l'attribution reste hypothétique et ne repose que sur une source; la fiabilité est donc moyenne."
+      ],
+      "hypotheses": [
+        "Opération d'influence chinoise (Spamouflage) visant à miner la confiance dans le scrutin et les institutions américaines, comme le décrivent Graphika et les observateurs cités.",
+        "Activité marginale et de faible portée, sans effet notable sur le débat politique, selon le chercheur Darren Linvill, qui juge le réseau peu convaincant dans l'imitation d'Américains.",
+        "Comptes revendus ou piratés dont les messages n'émanent pas d'un acteur étatique, hypothèse que Graphika n'écarte pas pour le compte philippin."
+      ],
+      "dossier": null,
+      "tags": [
+        "Chine",
+        "Spamouflage",
+        "Graphika",
+        "X",
+        "élections de mi-mandat",
+        "faux comptes",
+        "personas MAGA"
+      ],
+      "sources": [
+        {
+          "titre": "Graphika finds China-linked Spamouflage accounts posing as US voters on X",
+          "media": "Associated Press, republié par ClickOnDetroit (WDIV)",
+          "url": "https://www.clickondetroit.com/news/politics/2026/10/30/graphika-finds-china-linked-spamouflage-accounts-posing-as-us-voters-on-x/",
+          "date": "2026-10-30"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
     },
     {
       "id": "2026-10-31-wainwright-chronologie-armee-contestee",
@@ -32508,6 +34108,73 @@
       "maj": "2026-11-15T22:23:29.268Z"
     },
     {
+      "id": "2026-11-10-al-saadi-inculpation-fairford",
+      "date": "2026-11-10",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Trois hommes inculpés aux États-Unis : les procureurs attribuent à l'Iran une campagne visant près de vingt cibles",
+      "resume": "Le 10 novembre 2026, le bureau du procureur des États-Unis pour le district sud de New York a annoncé des actes d'accusation modificatifs contre trois hommes : Mohammad Baqer Saad Dawood Al-Saadi, Mohsen Mohajeri et Mohammed Ali Al-Hassani, selon FOX6 News. Les autorités les accusent d'avoir soutenu une campagne visant près de vingt sites aux États-Unis et en Europe, en lien avec les Gardiens de la révolution iraniens et Kata'ib Hizballah. Les trois hommes sont présumés innocents; aucun plaidoyer ni verdict n'est rapporté.",
+      "details": "Selon FOX6 News, qui reprend l'annonce du parquet, ces actes modificatifs visent trois hommes. L'article ne mentionne pas la plainte américaine du 15 mai 2026 contre Al-Saadi (fiche 2026-05-15-al-saadi-plainte-americaine) : ce rapprochement vient de cette fiche, non de l'article. Al-Saadi, citoyen irakien et iranien selon l'article, aurait été arrêté à l'étranger et transféré aux États-Unis environ six mois avant l'annonce; il est détenu. Selon les procureurs, il aurait tenté d'utiliser ses appels de prison avec sa famille en Irak pour transmettre des messages codés à ses coaccusés. Une photo du ministère de la Justice, datée d'environ février 2024 et citée par l'article, le montre devant une batterie de mitrailleuses, à côté d'une liste de « cibles légitimes » expurgée.\n\nSelon les procureurs, Mohammed Ali Al-Hassani, ressortissant irakien, aurait payé des complices pour préparer l'attaque contre la base RAF Fairford, au Royaume-Uni, utilisée par l'US Air Force : camionnettes, carburant, recherche d'accélérateurs chimiques. L'article situe ces préparatifs avant la fin août, sans préciser l'année. Selon l'article, le 26 septembre (année non précisée), il aurait fait conduire trois camionnettes vers Fairford. Au moins deux d'entre elles auraient été arrêtées à des barrages, et les trois récupérées le lendemain par les autorités britanniques, ce qui aurait déjoué l'attaque. L'article ajoute que l'armée américaine a retiré ses bombardiers de Fairford et les a redéployés aux États-Unis.\n\nMohsen Mohajeri, citoyen iranien, est inculpé dans le même acte; l'article ne lui attribue pas de rôle précis.\n\nChefs selon l'article : les trois hommes font face à six chefs, dont soutien à une activité terroriste et complot pour faire exploser un lieu public. L'article indique qu'une peine de perpétuité peut être encourue, sans préciser pour quel chef. Al-Saadi fait face à deux chefs supplémentaires : tentative d'acte terroriste au-delà des frontières et tentative de destruction de biens par le feu ou des explosifs. Le directeur du FBI, Kash Patel, parle d'un acte d'accusation en huit chefs.\n\nAttribution : selon les autorités américaines, la campagne aurait été menée par le groupe écran Harakat Ashab al-Yamin al-Islamiya (HAYI), et les accusés auraient travaillé avec les Gardiens de la révolution islamique et Kata'ib Hizballah, deux organisations que les États-Unis désignent comme organisations terroristes étrangères. Selon les procureurs, la campagne visait des communautés juives en Europe et aux États-Unis.\n\nÉtat de la procédure : aucun plaidoyer ni verdict n'est rapporté, et l'article ne contient aucune réponse des défenseurs.\n\nRestent inconnus d'après l'article : le nombre exact d'attaques et de sites visés, et leur répartition entre les États-Unis et l'Europe (l'article indique que le groupe-écran aurait revendiqué environ 18 attaques « en Europe », dont sept aux États-Unis, sans clarifier cette formule), ainsi que les preuves produites. Fiabilité moyenne : une seule source a été lue, qui rapporte l'annonce du parquet; l'acte d'accusation et le communiqué du ministère de la Justice n'ont pas été consultés. Suspicion 4 : accusations criminelles déposées, sans verdict.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "District sud de New York (annonce du parquet); cibles aux États-Unis et en Europe, dont la base RAF Fairford (Royaume-Uni)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Iran",
+        "Kata'ib Hizballah",
+        "Harakat Ashab al-Yamin al-Islamiya (HAYI)"
+      ],
+      "cibles": [
+        "Base RAF Fairford (Royaume-Uni), exploitée par l'US Air Force",
+        "Communautés juives en Europe et aux États-Unis (selon les procureurs)",
+        "Près de vingt sites aux États-Unis et en Europe (répartition ambiguë dans l'article)"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'article ne mentionne aucune synagogue new-yorkaise. Cette cible figure dans la plainte de mai 2026 (fiche 2026-05-15-al-saadi-plainte-americaine), et cet article ne la confirme pas.",
+        "Les chiffres sont flous : l'article parle de près de vingt sites au total, mais la répartition donnée pour les attentats en Europe et aux États-Unis est ambiguë.",
+        "Le récit de Fairford est incohérent en apparence : au moins deux camionnettes sur trois arrêtées à des barrages, mais les trois récupérées le lendemain.",
+        "Les attributions à l'Iran, aux Gardiens de la révolution et à Kata'ib Hizballah reposent sur l'acte américain; l'article ne rapporte aucune attribution britannique ni canadienne.",
+        "Le Canada et l'affaire de Toronto ne sont pas mentionnés dans cet article, alors que la fiche de mai relie la plainte à des attaques au Canada."
+      ],
+      "hypotheses": [
+        "Campagne réelle pilotée par le réseau d'Al-Saadi via des mandataires, comme l'allèguent les procureurs (selon l'article).",
+        "Revendications gonflées : HAYI aurait revendiqué des attaques non vérifiées, ou commises par d'autres, pour se donner une image.",
+        "Projet réel contre Fairford, mais extension à près de vingt cibles relevant de la surenchère ou de la rhétorique de milice.",
+        "Propos de prison codés interprétés de façon extensive par les procureurs, sans lien opérationnel établi par les pièces publiques.",
+        "Exécutants recrutés à gages sur un marché criminel, sans commanditaire étatique démontré."
+      ],
+      "dossier": null,
+      "tags": [
+        "Kata'ib Hizballah",
+        "HAYI",
+        "CGRI",
+        "RAF Fairford",
+        "justice américaine",
+        "acte d'accusation",
+        "communautés juives",
+        "Iran"
+      ],
+      "sources": [
+        {
+          "titre": "3 charged in Iranian-backed 'campaign of terror' targeting nearly 20 sites in US, Europe",
+          "media": "FOX6 News Milwaukee",
+          "url": "https://www.fox6now.com/news/3-charged-iranian-backed-campaign-terror-targeting-nearly-20-sites-us-europe",
+          "date": "2026-11-10"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.681Z",
+      "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
       "id": "2026-11-10-amjad-reconnue-coupable-etat-islamique",
       "date": "2026-11-10",
       "date_precision": "jour",
@@ -32644,6 +34311,63 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T21:38:50.826Z",
       "maj": "2026-11-15T21:38:51.228Z"
+    },
+    {
+      "id": "2026-11-10-militaire-americain-espionnage-russie-royaume-uni",
+      "date": "2026-11-10",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Un militaire américain arrêté au Royaume-Uni pour soupçon d'espionnage lié à la Russie",
+      "resume": "Selon l'Associated Press (publiée le 10 novembre 2026), un militaire américain de 41 ans, affecté, selon des sources anonymes, au Corps de réaction rapide allié de l'OTAN (camp Imjin, près de Gloucester), a été arrêté au Royaume-Uni pour soupçon d'espionnage lié à la Russie. La police antiterroriste britannique indique avoir travaillé avec le FBI et l'armée américaine. Selon l'article, le suspect est soupçonné de violer deux dispositions de la loi britannique sur la sécurité nationale de 2023; les autorités n'ont pas fourni d'autres informations, et aucune inculpation ni audience n'est mentionnée.",
+      "details": "Chronologie : l'arrestation est rapportée pour un « mardi ». L'article étant daté du 10 novembre 2026, cette date est probable mais n'est pas écrite. Des perquisitions ont eu lieu à deux endroits du Gloucestershire; le suspect a été placé en détention dans un commissariat de Londres. Affectation : confirmée par des sources anonymes (un responsable américain, un responsable senior de l'OTAN, un responsable britannique), et non par un communiqué de l'OTAN. Grade : un responsable américain anonyme le décrit comme officier; le brigadier général Sean Stinchon, du Counterintelligence Command de l'armée américaine, ne le qualifie dans son communiqué que de militaire senior. Qui affirme quoi : la police antiterroriste de Londres affirme l'arrestation, la coopération avec le FBI et l'armée américaine, et le lien allégué avec la Russie; elle indique que l'affaire n'est pas liée à l'enquête distincte sur un complot présumé lié à l'Iran visant la base RAF Fairford. Le directeur du FBI, Kash Patel, a salué l'arrestation et affirmé que le FBI ne tolère aucune violation du serment envers les États-Unis. La réaction de la Russie et celle de l'OTAN ne sont pas citées. Présomption d'innocence : l'homme n'est pas nommé dans l'article et n'est formellement accusé d'aucune infraction. Inconnu à ce stade : les éléments de preuve, la date exacte de l'arrestation et la suite judiciaire.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Gloucestershire, Angleterre (Royaume-Uni)",
+      "province": null,
+      "pays": "Royaume-Uni",
+      "lat": 51.86,
+      "lon": -2.24,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Non précisées dans les sources (unité d'affectation du suspect : Corps de réaction rapide allié de l'OTAN)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le lien avec la Russie repose sur l'affirmation de la police et d'autres responsables; l'article ne donne aucun élément public à l'appui.",
+        "Le grade et l'unité viennent de sources anonymes, et le communiqué officiel de l'armée américaine ne précise pas le rang.",
+        "Aucune inculpation n'est annoncée, alors que des perquisitions et une détention ont déjà eu lieu; le calendrier judiciaire et l'autorité qui poursuivra ne sont pas précisés."
+      ],
+      "hypotheses": [
+        "Espionnage réel au profit de la Russie, dont la version des autorités se confirme au fil de l'enquête.",
+        "Soupçons réduits, requalifiés ou écartés sans inculpation publique : une arrestation n'est pas une accusation, et encore moins une preuve.",
+        "Manquement au secret ou infraction ordinaire, sans lien avec un État étranger, le lien russe restant à établir."
+      ],
+      "dossier": null,
+      "tags": [
+        "espionnage",
+        "Russie",
+        "OTAN",
+        "militaire américain",
+        "Royaume-Uni",
+        "contre-espionnage"
+      ],
+      "sources": [
+        {
+          "titre": "US soldier arrested in Britain on suspicion of espionage linked to Russia",
+          "media": "Associated Press (publié sur Alaska's News Source)",
+          "url": "https://www.alaskasnewssource.com/2026/11/10/us-soldier-arrested-britain-suspicion-espionage-linked-russia/",
+          "date": "2026-11-10"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:25:17.682Z",
+      "maj": "2026-12-03T15:25:17.682Z"
     },
     {
       "id": "2026-11-11-doppelganger-entrevues-personnes-liees-canada",
