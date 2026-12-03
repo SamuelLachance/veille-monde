@@ -15680,6 +15680,74 @@
       "maj": "2026-11-15T21:53:19.602Z"
     },
     {
+      "id": "2026-06-11-fr-blackcore-new-york-ecosse",
+      "date": "2026-06-11",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Selon Viginum, la société israélienne BlackCore est soupçonnée d'ingérences à New York et en Écosse",
+      "resume": "Lors d'une conférence de presse à Paris le 11 juin 2026, aux côtés du Premier ministre Sébastien Lecornu, le directeur de Viginum, Marc-Antoine Brillant, a déclaré que la société israélienne BlackCore est soupçonnée d'ingérence dans les municipales françaises de mars 2026, selon Reuters relayé par The Times of Israel et Middle East Eye. Il a ajouté que les méthodes de cette société semblent aussi avoir servi lors de l'élection municipale new-yorkaise de 2025, en Écosse, en Angola et au Togo, sans que les commanditaires soient identifiés. BlackCore n'a pas répondu aux demandes de commentaire et a retiré sa présence en ligne; l'ambassade d'Israël à Paris affirme qu'Israël n'a aucune intention d'interférer dans la vie politique française.",
+      "details": "Chronologie. 9 mars 2026 : la presse révèle la campagne Rokh Solis contre trois candidats LFI; Viginum la signale en mars et la lie à un acteur localisé en Israël (fiche 2026-03-09-fr-rokh-solis-campagne-anti-lfi). Mai 2026 : selon Reuters, relayé par The Times of Israel et Middle East Eye (« le mois dernier »), les autorités françaises soupçonnent BlackCore d'avoir mené cette campagne de dénigrement en ligne contre les candidats de Marseille, Toulouse et Roubaix. 11 juin 2026 : déclarations de Marc-Antoine Brillant (Viginum) lors de la conférence de presse où le rapport public de Viginum sur les municipales est présenté (voir 2026-06-11-fr-viginum-rapport-public-municipales). 12 juin 2026 : publication des deux articles lus.\n\nQui affirme quoi. Brillant (Viginum) : les analyses techniques ont conduit à BlackCore, dont les méthodes dépassent les municipales françaises; il cite l'Angola, le Togo, l'Écosse et New York. The Times of Israel, citant un rapport ultérieur de Viginum : des comptes liés à BlackCore ont visé John Swinney, Premier ministre écossais. Lecornu : le gouvernement a demandé des explications à Israël et son aide pour identifier les responsables. Middle East Eye mentionne aussi une enquête conjointe de Libération et Haaretz, selon laquelle des outils numériques de l'opération auraient été retrouvés sur un serveur lié à BlackCore et à deux sociétés de Tel Aviv; cette enquête n'a pas été consultée ici.\n\nÉtat judiciaire : aucune procédure judiciaire n'est mentionnée dans les deux articles lus. Aucune personne physique n'est nommée comme auteur.\n\nCe qui reste inconnu : l'identité des commanditaires, que Viginum n'a pas pu établir (Brillant laisse même ouverte leur existence); les éléments techniques pour New York, l'Écosse, l'Angola et le Togo, qui ne sont pas publiés dans les articles; le rôle exact de BlackCore, qu'aucun des deux articles ne vérifie.\n\nNiveau de suspicion 4 : implication alléguée par une autorité officielle, sans attribution confirmée; le niveau 4 vaut pour l'attribution à BlackCore telle que présentée par Viginum, mais les extensions hors de France sont beaucoup moins documentées. Fiabilité moyenne : la déclaration officielle est documentée, mais les deux articles reprennent la même dépêche Reuters et les éléments techniques ne sont pas publiés.",
+      "veille": "france",
+      "territoire": "mixte",
+      "lieu": "En ligne; cibles en France (municipales de mars 2026), à New York, en Écosse, en Angola et au Togo",
+      "province": null,
+      "pays": "France",
+      "lat": null,
+      "lon": null,
+      "categorie": "ingerence-politique",
+      "acteurs": [
+        "BlackCore, société d'influence localisée en Israël (auto-présentation, selon The"
+      ],
+      "cibles": [
+        "Trois candidats de La France insoumise aux municipales de mars 2026 (Marseille, Toulouse, Roubaix)",
+        "Élection municipale de New York de 2025 (cible non précisée)",
+        "Élections écossaises : John Swinney, Premier ministre écossais, visé par des comptes liés à BlackCore selon Viginum",
+        "Scrutins en Angola et au Togo (cibles non précisées)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le niveau de détail varie beaucoup selon les pays : la campagne française est décrite dans les articles avec des sites trompeurs et des comptes de réseaux sociaux (Middle East Eye), et plus en détail dans la fiche de mars (faux comptes, sites nommés), l'Écosse avec une cible nommée mais sans détail d'activité, et New York, l'Angola et le Togo sans cible précisée ni date.",
+        "Dans la fiche de mars, Viginum disait seulement que Rokh Solis pouvait présenter des caractéristiques communes avec BlackCore; en juin, la même société est présentée comme soupçonnée d'être à l'origine des opérations. L'attribution se renforce sans nouvelle preuve visible dans les articles lus.",
+        "BlackCore a retiré sa présence en ligne après les demandes de la presse et n'a pas répondu aux sollicitations : sa version des faits n'est pas disponible à ce stade.",
+        "Les deux articles lus reprennent la même dépêche Reuters : leur concordance ne vaut pas confirmation indépendante."
+      ],
+      "hypotheses": [
+        "Prestataire privé d'influence travaillant pour des clients non identifiés, étatiques ou privés, dont les campagnes seraient présentes dans plusieurs pays.",
+        "Attribution fondée sur des similitudes techniques : des méthodes proches peuvent être employées par plusieurs sociétés sans lien opérationnel, et les cas de New York, de l'Écosse, de l'Angola et du Togo relèveraient alors de l'inférence plutôt que de la preuve.",
+        "Campagne d'une société de communication au service d'un client politique français, sans État derrière elle, ce qui expliquerait les faits sans ingérence étrangère.",
+        "Opération sous fausse bannière cherchant à faire attribuer des campagnes à Israël, hypothèse déjà consignée dans la fiche de mars."
+      ],
+      "dossier": "fr-viginum-municipales-2026",
+      "tags": [
+        "Blackcore",
+        "Viginum",
+        "Rokh Solis",
+        "New York",
+        "Écosse",
+        "municipales 2026"
+      ],
+      "sources": [
+        {
+          "titre": "French official accuses Israeli firm of also meddling in elections in New York City, Scotland",
+          "media": "The Times of Israel (avec Reuters)",
+          "url": "https://www.timesofisrael.com/french-official-accuses-israeli-firm-of-also-meddling-in-elections-in-new-york-city-scotland/amp/",
+          "date": "2026-06-12"
+        },
+        {
+          "titre": "Israeli firm BlackCore meddled in US and Scottish elections, French watchdog says",
+          "media": "Middle East Eye (citant Reuters)",
+          "url": "https://www.middleeasteye.net/news/nyc-and-scotland-elections-also-targeted-israeli-firm-blackcore-french-watchdog-says",
+          "date": "2026-06-12"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T14:57:08.656Z",
+      "maj": "2026-12-03T14:57:08.656Z"
+    },
+    {
       "id": "2026-06-11-fr-provinciales-ncl-dispositif-anti-ingerences",
       "date": "2026-06-11",
       "date_precision": "jour",
@@ -27990,6 +28058,74 @@
       "maj": "2026-11-16T11:45:07.044Z"
     },
     {
+      "id": "2026-10-11-fr-gru-infiltration-manifestations",
+      "date": "2026-10-11",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Selon une enquête OSINT, le renseignement militaire russe aurait tenté d'infiltrer des manifestations en France",
+      "resume": "Selon une enquête OSINT du groupe InformNapalm, publiée le 11 novembre 2026 et reprise par UNITED24 Media et 24 Channel, le renseignement militaire russe (GRU) aurait cherché à infiltrer le mouvement de contestation en France et à favoriser des heurts avec la police. L'enquête s'appuie sur des courriels interceptés et sur des échanges avec un agent non identifié en France, qui ne sont pas authentifiés de façon indépendante dans les articles lus. Aucune réponse officielle française ou russe n'est mentionnée.",
+      "details": "Dates : les lettres publiées par l'enquête sont datées des 11 et 15 octobre 2026; les autres ne sont pas datées précisément. La date de cette fiche est celle de la plus ancienne lettre datée (11 octobre 2026); la date de révélation est le 11 novembre 2026 (publication de l'enquête, reprise le 11 ou le 12 novembre). Les journées nationales de manifestation citées sont les 17 et 24 octobre 2026.\n\nAllégations de l'enquête, attribuées à ses auteurs (InformNapalm, avec le groupe d'hacktivistes 256 Cyber Assault Division et le groupe d'analyse Ukrainian Militant) : un officier du GRU, désigné comme lieutenant-colonel et dont l'identité n'est pas reprise ici, aurait adressé à un agent non identifié en France des consignes destinées à être introduites discrètement dans les milieux de manifestants. Selon UNITED24, les réponses de cet agent accusent réception des consignes sans en décrire la mise en œuvre; 24 Channel affirme toutefois que ce réseau aurait commencé à diffuser ces messages, sans preuve détaillée dans les articles lus. Des faux profils, des modérateurs anonymes et des comptes de messagerie sur des domaines présumés contrôlés par les services russes auraient été utilisés. Des vidéos de heurts, parfois truquées ou sorties de leur contexte, auraient été relayées par des bots. Selon des analystes cités par 24 Channel, l'unité 54777 du GRU serait le principal centre des opérations psychologiques visant la France; UNITED24 précise que ce passage ne relie pas cette unité à l'officier ni à l'opération décrite.\n\nObjectifs allégués : radicaliser le mouvement, le pousser vers des actions plus confrontationnelles et empêcher tout compromis entre manifestants et pouvoirs publics. L'enquête avance aussi des chiffres (environ 3 400 interpellations sur les deux journées; environ 1 000 policiers et gendarmes blessés le 17 octobre), qui ne sont pas vérifiés ici.\n\nCe qui n'est pas établi : aucune authentification indépendante des courriels n'est décrite. L'enquête n'établit pas que des personnalités ou formations politiques françaises aient sciemment coopéré avec ces services; plusieurs sont citées dans les articles, aucune n'est nommée ici. Le ministre de l'Intérieur est cité sur les infiltrations violentes de manifestations, mais les articles ne relient pas ses déclarations à cette opération. Les articles ne mentionnent aucune réponse du gouvernement français, du Kremlin ou du GRU.",
+      "veille": "france",
+      "territoire": "mixte",
+      "lieu": "France (mouvement de contestation national)",
+      "province": null,
+      "pays": "France",
+      "lat": null,
+      "lon": null,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Mouvement de contestation en France (lycéens, étudiants, syndicats)",
+        "Forces de l'ordre",
+        "Négociations entre manifestants et pouvoirs publics"
+      ],
+      "statut": "non-verifie",
+      "fiabilite": "faible",
+      "suspicion": 2,
+      "anomalies": [
+        "Les courriels proviennent d'une enquête « CYBINT » menée par des hacktivistes; aucune authentification par un tiers indépendant n'est décrite dans les articles lus.",
+        "Les deux articles reprennent la même enquête; aucune seconde enquête indépendante n'a été lue. Les auteurs sont des groupes ukrainiens d'OSINT et d'hacktivistes (InformNapalm, 256 Cyber Assault Division, Ukrainian Militant), dont l'indépendance à l'égard du conflit n'est pas établie ici.",
+        "L'agent présumé en France n'est pas identifié; selon UNITED24, ses réponses accusent réception des consignes sans montrer leur mise en œuvre.",
+        "Le titre de l'article (« incite police clashes ») va plus loin que son corps, qui parle de pousser le mouvement vers des actions plus confrontationnelles.",
+        "Des vidéos de heurts seraient truquées selon l'enquête, sans vérification de ces images dans les articles lus.",
+        "Le ministre de l'Intérieur est cité sur de réelles infiltrations de casseurs, que les articles ne rattachent pas à l'opération décrite."
+      ],
+      "hypotheses": [
+        "Campagne réelle mais surévaluée ou mal attribuée : courriels non authentifiés, attribution fondée sur des domaines et des comptes dont la maîtrise par un service reste à prouver.",
+        "Opération d'influence russe réelle, dans la continuité d'autres opérations visant la France consignées dans le registre (Storm-1516 lors des municipales de 2026, par exemple).",
+        "Mouvement de contestation nourri par des causes internes (revendications de lycéens, d'étudiants et de syndicats, dont l'abolition de Parcoursup), dont la radicalisation tient surtout à dynamiques locales et les liens étrangers seraient marginaux.",
+        "Heurts attribués à des casseurs ou à des provocateurs locaux, sans lien avec un service étranger; des vidéos sorties de leur contexte circulent souvent sans opération organisée."
+      ],
+      "dossier": null,
+      "tags": [
+        "Russie",
+        "GRU",
+        "manifestations",
+        "OSINT",
+        "opération d'influence"
+      ],
+      "sources": [
+        {
+          "titre": "Russian Military Intelligence Sought to Infiltrate French Protests and Incite Police Clashes, Investigation Finds",
+          "media": "UNITED24 Media",
+          "url": "https://united24media.com/world/russian-military-intelligence-sought-to-infiltrate-french-protests-and-incite-police-clashes-investigation-finds-24308",
+          "date": "2026-11-12"
+        },
+        {
+          "titre": "Russian Intelligence Is Behind the Radicalization of Protests in France: An InformNapalm Investigation",
+          "media": "24 Channel (24tv.ua)",
+          "url": "https://24tv.ua/geopolitics/en/russians-may-have-instigated-protests-in-france-informnapalm-investigation_n3178436/amp",
+          "date": "2026-11-11"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T14:57:08.626Z",
+      "maj": "2026-12-03T14:57:08.626Z"
+    },
+    {
       "id": "2026-10-12-fr-df-peak-flotte-fantome-reunion",
       "date": "2026-10-12",
       "date_precision": "jour",
@@ -30600,6 +30736,88 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.886Z",
       "maj": "2026-11-15T09:08:42.143Z"
+    },
+    {
+      "id": "2026-10-30-fr-fact-check-kyiv-faux-reportages-candidats",
+      "date": "2026-10-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Présidentielle 2027 : faux reportages attribués à la Russie visant Attal, Philippe et Glucksmann (fact-check)",
+      "resume": "Selon un fact-check du Kyiv Independent publié le 30 octobre 2026, des réseaux attribués à la Russie (Matriochka et Storm-1516) diffusent de faux reportages imitant des médias français contre trois candidats que l'article présente comme pro-ukrainiens à la présidentielle d'avril 2027 : Gabriel Attal, Édouard Philippe et Raphaël Glucksmann. Citant NewsGuard, l'article compte 89 faux reportages Matriochka visant des candidats français à la mi-octobre. Viginum attribue à Storm-1516 les faux de l'été visant Édouard Philippe et Raphaël Glucksmann, selon le même article.",
+      "details": "Ce que le fact-check rapporte, source par source (aucune mise en cause réelle des trois candidats n'est alléguée : ce sont eux les cibles des faux) :\n\n- Glucksmann : un faux se présentant comme Blast accusait sa compagne d'avoir tenté de corrompre des médias (été 2026). Selon Meduza (7 août), le candidat affirme que le SGDSN l'a informé d'une opération de Storm-1516 le visant; le Kyiv Independent indique que Glucksmann a attribué ce faux au GRU. Un article de « VT Foreign Policy » du 29 août accusait Glucksmann d'avoir aidé à mettre en place des prisons de torture en Géorgie puis en Ukraine; la seule source citée est la Foundation to Battle Injustice, que le fact-check présente comme un front fondé par Prigojine et sanctionné par l'UE. Le statut exact de cette publication n'est pas précisé. Enfin, un faux se présentant comme Reporterre affirmait, le 10 octobre, que Glucksmann avait dépensé plus de 2 millions d'euros en jets privés; le Gnida Project l'a signalé.\n\n- Philippe : selon le Kyiv Independent, de faux reportages se présentant comme BFM TV affirment qu'il souffre de démence. Meduza rapporte qu'une source sécuritaire a dit à l'AFP, le 24 juillet, que des rumeurs sur sa santé relayées par Storm-1516 circulaient depuis une semaine. Voir la fiche du 12 août 2026 pour l'attribution à Matriochka retenue par Euronews.\n\n- Attal : de faux contenus affirment qu'il a hérité d'un empire de la drogue de son père, qu'il a soutenu les manifestations étudiantes ou, au contraire, accusé la Russie de les avoir orchestrées. Bot Blocker a identifié neuf fausses vidéos présentées comme des reportages de BFM, DW, France 24 et Le Monde. Meduza, qui rapporte que des chercheurs en ont identifié huit début août, indique que le père de M. Attal est mort en 2015 sans lien avec la drogue, et qualifie les autres allégations (maladie de Parkinson, citations sur les migrants) de dépourvues de fondement. The Insider, cité par Meduza, attribue l'opération contre Attal à Matriochka.\n\n- Bilan : NewsGuard (via Chine Labbe, citée par le fact-check) recense 89 faux reportages Matriochka visant des candidats français à la mi-octobre, et sept affirmations de Storm-1516 contre des candidats depuis l'été, dont trois imitant de vrais médias. Ces décomptes ne portent pas sur les mêmes dates ni le même périmètre.\n\n- Effet : Viginum juge les opérations peu visibles, ce qui rend leur effet réel sur les électeurs difficile à mesurer. Le fact-check avertit que ce constat ne garantit rien pour avril 2027.\n\nÉtat de l'enquête : selon Euronews (18 août), le parquet de Paris s'est saisi des soupçons d'ingérence russe visant Attal et Philippe, via sa section « protection des libertés fondamentales » (voir la fiche du 18 août 2026). Le fact-check du Kyiv Independent ne mentionne pas d'enquête judiciaire.\n\nJustification des cotations : suspicion 4, car l'attribution à la Russie émane d'autorités pour les opérations de l'été : Viginum selon le Kyiv Independent, et le SGDSN selon Glucksmann, rapporté par Meduza. Fiabilité moyenne : les contenus de l'été sont recoupés par Meduza, qui cite l'AFP et The Insider; les chiffres d'octobre et le faux Reporterre ne reposent que sur ce fact-check, qui ne décrit pas sa propre méthode de vérification en détail.",
+      "veille": "france",
+      "territoire": "cyber",
+      "lieu": "Réseaux sociaux et faux sites de médias français",
+      "province": null,
+      "pays": "France",
+      "lat": null,
+      "lon": null,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Gabriel Attal",
+        "Édouard Philippe",
+        "Raphaël Glucksmann",
+        "Présidentielle 2027",
+        "Médias français usurpés"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Attribution des faux visant Philippe non concordante : Storm-1516 selon Viginum et une source sécuritaire citée par l'AFP, Matriochka selon les chercheurs cités par Euronews dans la fiche du 12 août.",
+        "Le faux se présentant comme Reporterre (10 octobre) n'est relié à Storm-1516 que par la formule « la même opération », sans élément de preuve précisé pour ce lien dans l'article.",
+        "L'article fonde la désignation de la Russie sur la méthode et l'intention apparente que signalent des observateurs de la désinformation, sans décrire de preuve directe.",
+        "La publication « VT Foreign Policy » du 29 août n'est connue que par ses allégations, et sa seule source citée est une fondation présentée comme liée à Prigojine."
+      ],
+      "hypotheses": [
+        "Délégitimation du scrutin : faire paraître illégitime le résultat d'avril 2027, quel qu'il soit, selon Amelie Jaques-Apke (CEVIPOF), citée par le Kyiv Independent.",
+        "Affaiblissement de candidats pro-ukrainiens avant le scrutin d'avril 2027 : analyse propre au Kyiv Independent, sans preuve directe.",
+        "Effet réel limité : la faible visibilité relevée par Viginum laisse ouvert le risque d'amplification par les candidats, les médias ou les responsables politiques qui dénoncent les faux.",
+        "Explication banale : des faux de ce type peuvent aussi être produits par des acteurs non étatiques à visée commerciale ou militante; l'attribution à la Russie repose sur le ciblage et les méthodes."
+      ],
+      "dossier": "fr-presidentielle-2027-ingerences",
+      "tags": [
+        "Storm-1516",
+        "Matriochka",
+        "NewsGuard",
+        "Viginum",
+        "présidentielle 2027",
+        "faux reportages",
+        "fact-check"
+      ],
+      "sources": [
+        {
+          "titre": "Fact check: Inside Russia's campaign to undermine France's pro-Ukraine candidates",
+          "media": "Kyiv Independent",
+          "url": "https://kyivindependent.com/fact-check-inside-russias-campaign-to-undermine-frances-pro-ukraine-candidates/",
+          "date": "2026-10-30"
+        },
+        {
+          "titre": "How Russia is impersonating French news outlets in a bid to influence France's next presidential election",
+          "media": "Meduza",
+          "url": "https://meduza.io/en/feature/2026/08/07/how-russia-is-impersonating-french-news-outlets-in-a-bid-to-influence-france-s-next-presidential-election",
+          "date": "2026-08-07"
+        },
+        {
+          "titre": "Vidéos truquées et fausses accusations visent des candidats à la présidentielle française",
+          "media": "Euronews",
+          "url": "https://fr.euronews.com/2026/08/12/videos-truquees-et-fausses-accusations-visent-des-candidats-a-la-presidentielle-francaise-",
+          "date": "2026-08-12"
+        },
+        {
+          "titre": "Soupçons d'ingérence russe visant Attal et Philippe : le parquet de Paris ouvre une enquête",
+          "media": "Euronews",
+          "url": "https://fr.euronews.com/2026/08/18/soupcons-dingerence-russe-visant-attal-et-philippe-le-parquet-de-paris-ouvre-dune-enquete",
+          "date": "2026-08-18"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T14:57:08.678Z",
+      "maj": "2026-12-03T14:57:08.678Z"
     },
     {
       "id": "2026-10-30-haiti-declaration-candidats-sanctionnes",
