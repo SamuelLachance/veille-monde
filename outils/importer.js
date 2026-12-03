@@ -73,6 +73,14 @@ for (const fichier of fichiers) {
     continue;
   }
   const evenements = (Array.isArray(donnees) ? donnees : Array.isArray(donnees.evenements) ? donnees.evenements : []).map(avecVeille);
+  // Humanizer-FR : une fiche qui garde des marques d'écriture IA n'entre pas (sauf sauvegarde restaurée).
+  const aControler = Array.isArray(donnees) ? donnees : donnees.syntheses || donnees.perso ? [] : donnees.evenements || [];
+  const marques = aControler.flatMap((e) => require('./humanizer').controler(e || {}).map((p) => `${(e && e.id) || '(sans id)'} — ${p}`));
+  if (marques.length) {
+    console.error('Importation refusée par Humanizer-FR :');
+    for (const p of marques) console.error('  ' + p);
+    process.exit(1);
+  }
   const rapport = depot.importer(evenements, { origine, mode: remplacer ? 'remplacer' : 'ajouter' });
   console.log(
     `${path.basename(fichier)} : ${rapport.ajoutes.length} ajouté(s), ${rapport.mis_a_jour.length} mis à jour, ` +

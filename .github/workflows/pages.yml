@@ -38,6 +38,8 @@ jobs:
           fi
       - name: Valider le registre
         run: node outils/valider.js
+      - name: Contrôle Humanizer-FR
+        run: node outils/humanizer.js
       - name: Construire la version publique
         run: node outils/publier.js _site
       - uses: actions/upload-pages-artifact@v3

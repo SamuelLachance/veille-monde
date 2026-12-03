@@ -91,6 +91,9 @@ git add -A && git commit -m "Mise à jour locale" && git pull --rebase && git pu
 Le skill Humanizer-FR (nommé « malherbe ») est dans `../Humanizer-FR/SKILL.md`. Toute fiche, nouvelle ou revue, passe par lui
 après la relecture des sources et avant l'importation.
 
+Un contrôle automatique (`node outils/humanizer.js`) refuse à l'importation et à la publication
+un texte qui garde des marques certaines. Il complète la réécriture par le skill, sans la remplacer.
+
 - **Les faits rapportés** (`resume`, `details`) : registre professionnel. Chiffres, dates,
   noms, citations, négations et attributions (« selon… ») restent identiques. Rien n'est ajouté.
 - **Tweet** (`tweet`, 250 caractères au plus; le site ajoute le lien de la source) : les faits
