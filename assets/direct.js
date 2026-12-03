@@ -56,6 +56,14 @@
 
   /* Chaque rapport prend la forme d'une fiche : mêmes filtres, même liste, même tiroir que la chronologie. */
   V.evenementsDirect = function () {
+    const g = etat.genreDirect || '';
+    if (g === 'fiches') return etat.d.evenements;
+    // Un rapport déjà devenu une fiche n'apparaît qu'une fois.
+    const r = rapports().filter((e) => !e.signal.registre);
+    return g === 'rapports' ? r : [...r, ...etat.d.evenements];
+  };
+
+  function rapports() {
     const d = D.donnees;
     if (!d) return [];
     if (cache.source === d) return cache.liste;
@@ -69,7 +77,7 @@
     });
     cache = { source: d, liste };
     return liste;
-  };
+  }
 
   V.ficheSignal = function (e) {
     const s = e.signal;
@@ -86,12 +94,13 @@
 
   function rendreDirect(liste) {
     if (!enCours && (!D.donnees ? !D.erreur : Date.now() - D.charge > RELANCE_MS)) charger();
-    if (!D.donnees) return D.erreur ? V.vide('Le direct est indisponible.', `Détail : ${D.erreur}.`) : V.vide('Chargement du direct…');
     const d = D.donnees;
+    const etatReleve = d ? `Dernier relevé ${ilYa(d.genere)}${Date.now() - Date.parse(d.genere) > 36e5 ? ' (en retard)' : ''}.` : D.erreur ? `Nouveaux rapports indisponibles (${D.erreur}).` : 'Chargement des nouveaux rapports…';
+    const vue = V.rendreChronologie(liste, `${etatReleve} Les nouveaux rapports ne sont pas vérifiés. Cliquez pour le détail.`);
+    if (!d) return vue;
     const pannes = d.sources.filter((s) => s.erreur);
-    const retard = Date.now() - Date.parse(d.genere) > 36e5;
     return [
-      V.rendreChronologie(liste, `Dernier relevé ${ilYa(d.genere)}${retard ? ' (en retard)' : ''}. Rapports officiels repérés par un programme, non vérifiés. Cliquez pour le détail.`),
+      vue,
       h('details', { class: 'carte', style: { marginTop: '18px' } }, h('summary', null, `Sources : ${d.sources.length - pannes.length} lues sur ${d.sources.length} · ${nombre(d.enAttente)} publications en attente de lecture`), h('div', { class: 'direct-sources' }, h('table', { class: 'tableau' }, h('thead', null, h('tr', null, ['Source', 'Pays', 'Dernière lecture'].map((x) => h('th', { scope: 'col' }, x)))), h('tbody', null, d.sources.slice().sort((a, b) => (a.erreur ? 0 : 1) - (b.erreur ? 0 : 1) || a.nom.localeCompare(b.nom, 'fr')).map((s) => h('tr', null, h('td', null, s.nom, s.erreur ? h('div', { class: 'direct-alerte' }, `Panne : ${s.erreur}`) : null), h('td', null, V.nomPays(s.pays)), h('td', null, s.succes ? ilYa(s.succes) : 'jamais')))))))
     ];
   }

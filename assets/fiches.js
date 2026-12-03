@@ -104,7 +104,7 @@
         try {
           await V.annoter(e.id, { suivi: ev.target.checked });
           // Seules ces vues montrent les étoiles ou le compte des suivis : les autres gardent leur état.
-          if (etat.filtres.suivis || ['tableau', 'chronologie', 'registre'].includes(etat.vue)) V.rendre();
+          if (etat.filtres.suivis || ['tableau', 'direct', 'registre'].includes(etat.vue)) V.rendre();
         } catch (err) {
           V.avis(err.message, true);
         }
@@ -119,7 +119,7 @@
             onclick(ev) {
               ev.preventDefault();
               etat.ouvert = null;
-              V.definirFiltres({ ...V.filtresParDefaut(), veille: etat.filtres.veille, periode: 'tout', dossier: e.dossier }, 'chronologie');
+              V.definirFiltres({ ...V.filtresParDefaut(), veille: etat.filtres.veille, periode: 'tout', dossier: e.dossier }, 'direct');
             }
           },
           V.titreDossier(e.dossier)

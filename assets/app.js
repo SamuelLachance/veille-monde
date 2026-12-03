@@ -9,16 +9,18 @@
     { id: 'publier', nom: 'À publier' },
     { id: 'direct', nom: 'En direct' },
     { id: 'tableau', nom: 'Tableau de bord' },
-    { id: 'chronologie', nom: 'Chronologie' },
-    { id: 'registre', nom: 'Registre' },
+    { id: 'registre', nom: 'Registre', replie: true },
     { id: 'carte', nom: 'Carte' },
     { id: 'dossiers', nom: 'Dossiers' },
-    { id: 'acteurs', nom: 'Acteurs' },
-    { id: 'anomalies', nom: 'Anomalies' },
+    { id: 'acteurs', nom: 'Acteurs', replie: true },
+    { id: 'anomalies', nom: 'Anomalies', replie: true },
     { id: 'pistes', nom: 'Pistes' },
-    { id: 'synthese', nom: 'Synthèse' },
+    { id: 'synthese', nom: 'Synthèse', replie: true },
     { id: 'methode', nom: 'Méthode' }
   ];
+  // Vues rangées sous le tableau de bord : elles gardent leur adresse, sans onglet à elles.
+  const ONGLETS = VUES.filter((v) => !v.replie);
+  V.vuesRepliees = VUES.filter((v) => v.replie);
   const VUES_SANS_FILTRES = new Set(['publier', 'pistes', 'synthese', 'methode']);
   const PAR_PAGE = 50;
   const PAR_LOT = 60;
@@ -477,7 +479,7 @@
         'span',
         null,
         h('strong', null, V.nombre(liste.length)),
-        ` événement${liste.length > 1 ? 's' : ''} sur ${V.nombre(V.evenementsPays().length)} au registre`
+        (etat.vue === 'direct' ? ' rapports et fiches' : ` événement${liste.length > 1 ? 's' : ''} sur ${V.nombre(V.evenementsPays().length)} au registre`)
       )
     );
     actifs.forEach((a) => c.resume.appendChild(a));
@@ -529,7 +531,7 @@
   function appliquerHash() {
     const brut = location.hash.replace(/^#\/?/, '');
     const [chemin, requete = ''] = brut.split('?');
-    etat.vue = VUES.some((v) => v.id === chemin) ? chemin : 'publier';
+    etat.vue = chemin === 'chronologie' ? 'direct' : VUES.some((v) => v.id === chemin) ? chemin : 'publier';
     const p = new URLSearchParams(requete);
     const f = filtresParDefaut();
     for (const [cle, court] of Object.entries(CLES_HASH)) {
@@ -581,19 +583,19 @@
     const nav = document.getElementById('onglets');
     const comptes = { pistes: etat.d.pistes.filter((p) => p.etat === 'a-verifier' && V.duPays(p)).length };
     let cadre = nav.querySelector('.cadre');
-    if (!cadre || cadre.children.length !== VUES.length) {
+    if (!cadre || cadre.children.length !== ONGLETS.length) {
       cadre = h(
         'div',
         { class: 'cadre' },
-        VUES.map((v) => h('a', { 'data-cle': 'onglet-' + v.id }, v.nom))
+        ONGLETS.map((v) => h('a', { 'data-cle': 'onglet-' + v.id }, v.nom))
       );
       V.vider(nav).appendChild(cadre);
     }
     let actif = null;
-    VUES.forEach((v, i) => {
+    ONGLETS.forEach((v, i) => {
       const a = cadre.children[i];
       a.setAttribute('href', V.lien(v.id));
-      if (v.id === etat.vue) {
+      if (v.id === etat.vue || (v.id === 'tableau' && V.vuesRepliees.some((x) => x.id === etat.vue))) {
         a.setAttribute('aria-current', 'page');
         actif = a;
       } else a.removeAttribute('aria-current');
@@ -655,7 +657,9 @@
     V.infobulle.cacher();
     V.vider(main);
     const rendu = etat.rendus[etat.vue] || etat.rendus.publier;
-    main.appendChild(h('div', { class: 'cadre' }, paysSansFiche() ? videPays() : rendu(liste)));
+    const vuesDuTableau = etat.vue === 'tableau' || V.vuesRepliees.some((v) => v.id === etat.vue);
+    const autres = vuesDuTableau ? h('p', { class: 'vues-tableau' }, [{ id: 'tableau', nom: 'Vue d’ensemble' }, ...V.vuesRepliees].map((v) => h('a', { href: V.lien(v.id), class: 'bouton' + (v.id === etat.vue ? ' actif' : '') }, v.nom))) : null;
+    main.appendChild(h('div', { class: 'cadre' }, autres, paysSansFiche() ? videPays() : rendu(liste)));
     document.title = `${VUES.find((v) => v.id === etat.vue).nom} — ${etat.d.meta.titre || 'Veille Monde'}`;
     if (V.synchroniserTiroir) V.synchroniserTiroir();
     rendreFocus(cleFocus, zonesFocus, main);
@@ -809,6 +813,7 @@
           'div',
           { class: 'pied' },
           e.anomalies.length ? h('span', null, V.pluriel(e.anomalies.length, 'anomalie relevée', 'anomalies relevées')) : null,
+          s ? h('span', { class: 'pub-type signal' }, 'Nouveau rapport') : null,
           s ? h('span', null, `${e.service} · ${V.ilYa(s.date)}`) : h('span', null, V.pluriel(e.sources.length, 'source')),
           e.dossier ? h('span', null, `Dossier : ${V.titreDossier(e.dossier)}`) : null
         )
@@ -900,18 +905,18 @@
     const tuiles = h(
       'div',
       { class: 'grille kpi' },
-      V.tuile({ etiquette: 'Événements', valeur: V.nombre(total), detail: V.pluriel(nbSources, 'source citée', 'sources citées'), surClic: () => V.allerA('chronologie') }),
+      V.tuile({ etiquette: 'Événements', valeur: V.nombre(total), detail: V.pluriel(nbSources, 'source citée', 'sources citées'), surClic: () => V.allerA('direct') }),
       V.tuile({
         etiquette: 'Sur le territoire',
         valeur: V.nombre(parTerritoire.get('interieur') || 0),
         detail: etat.filtres.veille ? V.articlePays(etat.filtres.veille) : 'de chaque pays suivi',
-        surClic: () => V.definirFiltres({ territoire: 'interieur' }, 'chronologie')
+        surClic: () => V.definirFiltres({ territoire: 'interieur' }, 'direct')
       }),
       V.tuile({
         etiquette: "À l'étranger",
         valeur: V.nombre(parTerritoire.get('etranger') || 0),
         detail: 'ressortissants et intérêts à l’étranger',
-        surClic: () => V.definirFiltres({ territoire: 'etranger' }, 'chronologie')
+        surClic: () => V.definirFiltres({ territoire: 'etranger' }, 'direct')
       }),
       V.tuile({
         etiquette: 'Cyberespace',
@@ -920,19 +925,19 @@
         detail: parTerritoire.get('mixte')
           ? `+ ${V.pluriel(parTerritoire.get('mixte'), 'fiche mixte', 'fiches mixtes')}, non comptée${parTerritoire.get('mixte') > 1 ? 's' : ''}`
           : 'intrusions et influence en ligne',
-        surClic: () => V.definirFiltres({ territoire: 'cyber' }, 'chronologie')
+        surClic: () => V.definirFiltres({ territoire: 'cyber' }, 'direct')
       }),
       V.tuile({
         etiquette: 'Suspicion élevée',
         valeur: V.nombre(eleves.length),
         detail: 'niveaux 4 et 5',
-        surClic: () => V.definirFiltres({ smin: 4 }, 'chronologie')
+        surClic: () => V.definirFiltres({ smin: 4 }, 'direct')
       }),
       V.tuile({
         etiquette: 'Mes suivis',
         valeur: V.nombre(suivis.length),
         detail: suivis.length ? 'marqués d’une étoile' : 'cliquez ☆ pour suivre',
-        surClic: () => V.definirFiltres({ suivis: true }, 'chronologie')
+        surClic: () => V.definirFiltres({ suivis: true }, 'direct')
       })
     );
 
@@ -942,7 +947,7 @@
           'div',
           { class: 'avertissement nouveautes' },
           h('span', null, h('strong', null, V.pluriel(nouveautes, 'fiche ajoutée', 'fiches ajoutées')), ` depuis votre dernier pointage (${V.dateCourte(V.jourLocal(etat.vuJusqua))}).`),
-          h('button', { class: 'bouton', type: 'button', onclick: () => V.definirFiltres({ ...filtresParDefaut(), veille: etat.filtres.veille, periode: 'tout', nouveaux: true }, 'chronologie') }, 'Les voir'),
+          h('button', { class: 'bouton', type: 'button', onclick: () => V.definirFiltres({ ...filtresParDefaut(), veille: etat.filtres.veille, periode: 'tout', nouveaux: true }, 'direct') }, 'Les voir'),
           h('button', { class: 'bouton discret', type: 'button', onclick: V.marquerVu }, 'Tout marquer comme vu')
         )
       : null;
@@ -987,7 +992,7 @@
     const th = V.thermique({
       rangees,
       colonnes: colonnesMois,
-      surClic: (acteur, p) => V.definirFiltres({ acteur, ...filtrerMois(p) }, 'chronologie')
+      surClic: (acteur, p) => V.definirFiltres({ acteur, ...filtrerMois(p) }, 'direct')
     });
     const carteThermique = V.carteGraphique({
       titre: 'Activité par acteur présumé',
@@ -1058,10 +1063,10 @@
                   h(
                     'a',
                     {
-                      href: V.lien('chronologie'),
+                      href: V.lien('direct'),
                       onclick(ev) {
                         ev.preventDefault();
-                        V.definirFiltres({ dossier: id }, 'chronologie');
+                        V.definirFiltres({ dossier: id }, 'direct');
                       }
                     },
                     V.titreDossier(id)
@@ -1161,7 +1166,8 @@
     return h(
       'div',
       null,
-      titreVue(direct ? 'En direct' : 'Chronologie', direct || 'Chaque fiche sépare les faits rapportés de l’analyse. Cliquez pour le détail, les sources et vos notes.', [
+      titreVue('En direct', direct, [
+        ...[['', 'Tout'], ['rapports', 'Nouveaux rapports'], ['fiches', 'Fiches vérifiées']].map(([v, n]) => h('button', { class: 'bouton' + ((etat.genreDirect || '') === v ? ' actif' : ''), type: 'button', 'aria-pressed': String((etat.genreDirect || '') === v), 'data-cle': 'genre-' + v, onclick() { etat.genreDirect = v; etat.chrono = null; rendre(); } }, n)),
         h(
           'button',
           {
@@ -1177,7 +1183,7 @@
           etat.ordre === 'desc' ? 'Ordre : du plus récent' : 'Ordre : du plus ancien'
         )
       ]),
-      direct ? null : enteteDossier(),
+      enteteDossier(),
       zone
     );
   }
@@ -1322,7 +1328,6 @@
   }
 
   etat.rendus.tableau = rendreTableau;
-  etat.rendus.chronologie = rendreChronologie;
   etat.rendus.registre = rendreRegistre;
 
   /* ---------- Thème ---------- */

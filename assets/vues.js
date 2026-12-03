@@ -306,7 +306,7 @@
                   etat.serveur
                     ? h('button', { class: 'bouton discret', type: 'button', 'data-cle': 'dossier-modifier-' + f.id, onclick: () => V.ouvrirDossier(f.d || { id: f.id, titre: f.id }) }, 'Modifier')
                     : null,
-                  h('button', { class: 'bouton', type: 'button', 'data-cle': 'dossier-ouvrir-' + f.id, onclick: () => V.definirFiltres({ dossier: f.id }, 'chronologie') }, 'Ouvrir')
+                  h('button', { class: 'bouton', type: 'button', 'data-cle': 'dossier-ouvrir-' + f.id, onclick: () => V.definirFiltres({ dossier: f.id }, 'direct') }, 'Ouvrir')
                 )
               )
             )
@@ -409,7 +409,7 @@
                   'div',
                   { class: 'bas' },
                   h('span', { style: { flex: 1 } }),
-                  h('button', { class: 'bouton', type: 'button', onclick: () => V.definirFiltres({ acteur: nom }, 'chronologie') }, 'Voir les événements')
+                  h('button', { class: 'bouton', type: 'button', onclick: () => V.definirFiltres({ acteur: nom }, 'direct') }, 'Voir les événements')
                 )
               );
             })

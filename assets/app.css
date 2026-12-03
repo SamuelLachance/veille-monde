@@ -1683,3 +1683,5 @@ button.puce:hover {
 .pub-compte.trop, .pub-alerte { font-weight: 700; color: var(--encre); }
 .pub-alerte { font-size: 13px; }
 .pub-liens { font-size: 14px; }
+
+.vues-tableau { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 16px; }
