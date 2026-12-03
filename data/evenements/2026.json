@@ -1348,6 +1348,69 @@
       "maj": "2026-11-15T09:08:42.134Z"
     },
     {
+      "id": "2026-01-20-usa-saisie-petrolier-sagitta-caraibes",
+      "date": "2026-01-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Saisie du pétrolier sanctionné Sagitta par le SOUTHCOM, présenté comme flotte fantôme russe",
+      "resume": "Le 20 janvier 2026, le Commandement Sud des États-Unis (SOUTHCOM) annonce la saisie du pétrolier sanctionné Sagitta (OMI 9296822) dans les Caraïbes, selon l'article de gCaptain qui rapporte ce communiqué. L'opération est présentée comme menée par des forces militaires américaines en appui au Département de la Sécurité intérieure. Le Trésor américain, qui a désigné le navire pour contournement des sanctions sur le pétrole russe, le décrit comme faisant partie de la « flotte fantôme » russe; cette qualification repose surtout sur la position du gouvernement américain.",
+      "details": "Selon gCaptain, le SOUTHCOM présente l'opération comme une réponse au défi lancé à la quarantaine américaine des navires sanctionnés dans les Caraïbes. Le communiqué cite la Garde côtière, le DHS et le ministère de la Justice comme partenaires, et le navire est présenté comme le septième saisi dans cette campagne.\n\nLe pétrolier (construit en 2005 selon Equasis) est désigné par l'OFAC pour contournement des sanctions sur le pétrole russe; le Trésor affirme qu'il acheminait du brut russe au-dessus du plafond de prix de 60 dollars. Selon TankerTrackers, cité par gCaptain, le navire a opéré sous un alias depuis août 2025. Selon Equasis, son pavillon est inconnu depuis janvier 2024; il était auparavant panaméen.\n\nCe qui reste inconnu : la position précise de l'arraisonnement (les Caraïbes seulement, eaux internationales non précisées), l'unité militaire et le déroulement de l'abordage (décrit sans incident), le sort de l'équipage et la cargaison au moment de la saisie. gCaptain mentionne la Joint Task Force Southern Spear et l'USS Gerald R. Ford, mais pour la saisie du Veronica (15 janvier), non pour le Sagitta.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Mer des Caraïbes (position précise non donnée)",
+      "province": null,
+      "pays": "Mer des Caraïbes",
+      "lat": null,
+      "lon": null,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "États-Unis (Commandement Sud, forces militaires américaines en appui au Départem"
+      ],
+      "cibles": [
+        "Pétrolier Sagitta (OMI 9296822) et son équipage",
+        "Flotte fantôme de pétroliers sanctionnés"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Le pavillon est inconnu depuis janvier 2024 selon Equasis, après un pavillon panaméen.",
+        "Le propriétaire diverge : l'OFAC nomme Sunne Co Limited, tandis qu'Equasis indique une société basée à Hong Kong sous un autre nom; l'article n'explique pas cet écart.",
+        "La cargaison est contestée : la vidéo du SOUTHCOM semble montrer un navire sans cargaison, observation non confirmée par une autre source lue.",
+        "Le navire aurait opéré sous un alias depuis août 2025 (« zombie alias » selon TankerTrackers), ce qui complique son identification.",
+        "Le lien avec la Russie repose sur la désignation du Trésor américain et sur TankerTrackers; les citations du communiqué du SOUTHCOM rapportées par gCaptain ne mentionnent pas la Russie.",
+        "Les unités engagées ne sont pas nommées pour ce navire : la Joint Task Force Southern Spear et l'USS Gerald R. Ford sont rattachées à une autre saisie.",
+        "Le décompte est incohérent dans l'article : le titre et le chapeau présentent le Sagitta comme le septième navire saisi, un passage plus loin mentionne six navires saisis par les militaires et les garde-côtes; l'article ne concilie pas les deux chiffres."
+      ],
+      "hypotheses": [
+        "Application ordinaire de sanctions à un navire désigné, dans le cadre du blocus annoncé par Washington contre les pétroliers sanctionnés dans les Caraïbes.",
+        "Les incohérences d'identité (pavillon, propriétaire, alias) peuvent résulter d'un changement de nom ou de pavillon destiné à échapper aux contrôles, sans révéler une opération clandestine.",
+        "La vidéo sans cargaison peut montrer un navire déjà déchargé ou une prise de vue partielle; la cargaison au moment de la saisie n'est pas établie.",
+        "La qualification de flotte fantôme russe, portée par un Trésor engagé dans une campagne de sanctions, peut relever autant de la communication politique que d'une analyse indépendante."
+      ],
+      "dossier": "quarantaine-navires-sanctionnes-caraibes-2026",
+      "tags": [
+        "Sagitta",
+        "flotte fantôme",
+        "sanctions",
+        "Caraïbes",
+        "SOUTHCOM",
+        "Marinera"
+      ],
+      "sources": [
+        {
+          "titre": "U.S. forces seize sanctioned tanker Sagitta in Caribbean, marking seventh vessel captured",
+          "media": "gCaptain",
+          "url": "https://gcaptain.com/u-s-forces-seize-sanctioned-tanker-sagitta-in-caribbean-marking-seventh-vessel-captured",
+          "date": "2026-01-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
+    },
+    {
       "id": "2026-01-21-fr-circulaire-justice-ingerences",
       "date": "2026-01-21",
       "date_precision": "jour",
@@ -2786,6 +2849,64 @@
       "maj": "2026-11-16T11:45:07.044Z"
     },
     {
+      "id": "2026-02-01-us-kwok-pere-condamne-hong-kong",
+      "date": "2026-02-01",
+      "date_precision": "mois",
+      "date_fin": null,
+      "titre": "Condamnation à Hong Kong du père d'Anna Kwok, militante prodémocratie établie aux États-Unis",
+      "resume": "Selon une page de la Human Rights Foundation citant l'Associated Press, un tribunal de Hong Kong a condamné en février 2026 à huit mois de prison Kwok Yin-sang, père de la militante prodémocratie Anna Kwok, établie aux États-Unis. Il lui est reproché d'avoir tenté de traiter les avoirs financiers de sa fille, dans le cadre de l'article 23 de la loi de sécurité nationale de Hong Kong, selon la même source. Celle-ci décrit la peine comme largement perçue comme des représailles contre le militantisme de la fille à l'étranger.",
+      "details": "Chronologie : la condamnation est datée de février 2026 (mois seul, d'après la source). La page de la Human Rights Foundation (publiée le 24 juillet 2026 selon la source) renvoie à une dépêche de l'Associated Press signée Kanis Leung, intitulée « The Father of a US-based Hong Kong Activist is Convicted Under National Security Law ». Elle cite aussi la BBC (Koh Ewe, février 2026) pour indiquer que c'est la première mise en accusation d'un proche d'un militant au titre de l'article 23, loi qui élargit les infractions de la loi de sécurité nationale.\n\nAllégations et attributions : aucune personne n'est citée nommément comme auteur de la décision au-delà du tribunal. La qualification de représailles est celle de la source (perception largement partagée), non un constat judiciaire. Le père n'est pas présenté comme ayant exercé une activité politique propre dans ce qui est rapporté.\n\nInconnu à ce stade : le tribunal précis, le jour exact, la teneur détaillée des pièces, l'existence d'un appel, et la réaction officielle des autorités de Hong Kong ou de Pékin. L'article AP original n'a pas été ouvert directement; la fiche repose sur la page secondaire.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Hong Kong",
+      "province": null,
+      "pays": "Chine (Hong Kong)",
+      "lat": 22.3193,
+      "lon": 114.1694,
+      "categorie": "repression-transnationale",
+      "acteurs": [
+        "Autorités judiciaires de Hong Kong"
+      ],
+      "cibles": [
+        "Proches de militants établis à l'étranger",
+        "Diaspora et militants prodémocratie de Hong Kong"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "La condamnation vise le père pour des opérations sur les avoirs de sa fille, qui est établie hors de Hong Kong; le lien de causalité avec l'activisme de la fille n'est pas établi par un document judiciaire.",
+        "La qualification de représailles repose sur la perception rapportée par la source, non sur un constat officiel.",
+        "Une mise en accusation d'un proche sous l'article 23 est présentée par la source comme une première; le fait est donc inhabituel pour le cadre juridique de Hong Kong."
+      ],
+      "hypotheses": [
+        "Application d'une règle financière ou de sécurité nationale à une opération sur des avoirs, sans visée particulière contre la famille de la militante.",
+        "Poursuite de type judiciaire ordinaire, dont l'effet sur la militante à l'étranger serait indirect.",
+        "Mesure de pression délibérée contre la famille d'un militant établi aux États-Unis, dans la ligne d'une répression transnationale (hypothèse de l'analyse, non démontrée par la source)."
+      ],
+      "dossier": null,
+      "tags": [
+        "Hong Kong",
+        "répression transnationale",
+        "loi de sécurité nationale",
+        "article 23",
+        "diaspora",
+        "Anna Kwok"
+      ],
+      "sources": [
+        {
+          "titre": "Protecting US-Based Youth Activists and Diaspora Communities from China's Transnational Repression",
+          "media": "Human Rights Foundation (citant l'Associated Press)",
+          "url": "https://hrf.org/?p=22237",
+          "date": "2026-07-24"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.892Z",
+      "maj": "2026-12-03T15:50:14.892Z"
+    },
+    {
       "id": "2026-02-02-masjoody-disparition-burnaby",
       "date": "2026-02-02",
       "date_precision": "jour",
@@ -3475,6 +3596,73 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.502Z",
       "maj": "2026-11-16T11:45:07.044Z"
+    },
+    {
+      "id": "2026-02-11-ancien-sous-traitant-base-allemagne-chine",
+      "date": "2026-02-11",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ancien sous-traitant civil américain condamné en Allemagne pour avoir proposé des informations à la Chine",
+      "resume": "Selon LTO (article du 11 février 2026 reprenant le jugement), l'Oberlandesgericht de Coblence a condamné un Américain de 39 ans à deux ans et huit mois de privation de liberté pour s'être déclaré prêt à une activité de renseignement au profit de la Chine (§ 99 al. 1 n° 2 du code pénal allemand). Le tribunal retient qu'à l'été 2024 il avait contacté plusieurs services étatiques chinois et leur avait proposé des informations de l'armée américaine, avant d'être arrêté avant de passer à l'acte. Il avait travaillé comme prestataire civil sur une base militaire américaine en Allemagne à partir de 2020, licencié en 2023. Le jugement n'est pas définitif : l'accusé a renoncé à un recours, mais le parquet fédéral a laissé entrevoir un recours.",
+      "details": "Chronologie selon l'article de LTO, qui reprend le communiqué et les motifs du tribunal (avec dpa). Deux sources ont été lues : LTO et beck-aktuell. Elles concordent sur le jugement, la peine, l'âge et la nationalité, le lieu de travail (Wiesbaden et Mainz), les contacts de l'été 2024 et le caractère non définitif du jugement. Les années de service et le point sur le caractère non secret des données ne figurent que chez LTO.\n\n- Avant 2020 : ancien membre de la US Navy jusqu'en 2018, selon l'article.\n- 2020 à 2023 : prestataire civil (« ziviler Vertragspartner ») sur une base militaire américaine en Allemagne, que l'article situe à Wiesbaden et à Mainz; licencié en 2023.\n- Été 2024 : selon le tribunal, prise de contact avec plusieurs services étatiques chinois, auxquels il propose des informations de l'armée américaine, issues de systèmes informatiques.\n- Arrestation (date non précisée dans l'article) : intervenue avant qu'il ne passe à l'acte.\n- Accusation : parquet fédéral (Generalbundesanwalt), août 2025. Procès devant l'OLG de Coblence, Staatsschutzsenat, dossier 2 St 3 BJs 390/24.\n- 11 février 2026 : condamnation à deux ans et huit mois de privation de liberté, pour s'être déclaré prêt à une activité de renseignement au profit d'une puissance étrangère.\n- Suite : l'accusé a renoncé à un recours; le parquet fédéral a évoqué un recours, de sorte que le jugement n'est pas définitif. L'avocate de la défense a évoqué une possibilité de poursuites aux États-Unis.\n\nLe nom de l'accusé n'est pas publié dans l'article; il est désigné ici comme « un Américain de 39 ans ». La présomption d'innocence s'applique, le jugement n'étant pas définitif.\n\nDate : 11 février 2026, date du jugement, indiquée par les deux sources.\n\nCe qui reste inconnu : l'identité des services chinois, le contenu exact des informations proposées, le motif de l'accusé, et la suite judiciaire aux États-Unis.\n\nSuspicion 5 : la grille (onglet Méthode) classe au niveau 5 les opérations confirmées, notamment par une condamnation. Ici, la condamnation est prononcée en première instance sans être définitive, et la démarche décrite n'a pas abouti à une transmission : le niveau repose sur ce jugement et pourrait être révisé en appel.\n\nFiabilité élevée : le jugement et sa peine sont rapportés par deux médias juridiques; LTO cite le communiqué (« laut Pressemitteilung ») et les motifs du tribunal.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Coblence, Allemagne (tribunal); base militaire américaine en Allemagne (Wiesbaden et Mainz selon l'article)",
+      "province": null,
+      "pays": "Allemagne",
+      "lat": 50.3569,
+      "lon": 7.589,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine"
+      ],
+      "cibles": [
+        "Armée américaine",
+        "Informations militaires américaines proposées à des services chinois"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "L'article parle d'informations sensibles de l'armée américaine, mais le tribunal a relevé que les données proposées au départ, sur des systèmes informatiques, n'étaient pas particulièrement secrètes.",
+        "Aucune transmission de données n'est établie : l'accusé a été arrêté avant de passer à l'acte. La condamnation porte sur une offre de services, non sur une fuite.",
+        "L'article ne nomme pas les services chinois contactés ni ne précise le contenu exact de ce qui a été proposé.",
+        "L'article ne dit pas si l'employeur était un sous-traitant du ministère de la Défense américain : il est seulement décrit comme prestataire civil sur une base américaine.",
+        "Le jugement n'est pas définitif : un recours du parquet fédéral est évoqué."
+      ],
+      "hypotheses": [
+        "Affaire individuelle : l'article ne décrit aucun autre militaire ou employé impliqué, ni de réseau.",
+        "Motif non établi dans l'article : une démarche personnelle, financière ou autre sont compatibles avec les faits rapportés.",
+        "Proposition non suivie de transmission : la démarche peut relever d'une initiative isolée plutôt que d'une opération planifiée par les services chinois.",
+        "Le verdict et la peine peuvent être modifiés en appel."
+      ],
+      "dossier": null,
+      "tags": [
+        "espionnage",
+        "Chine",
+        "Allemagne",
+        "base militaire américaine",
+        "condamnation",
+        "non définitif"
+      ],
+      "sources": [
+        {
+          "titre": "OLG Koblenz zu Agententätigkeit für China: Ex-US-Militär wegen Spionage verurteilt",
+          "media": "LTO (Legal Tribune Online)",
+          "url": "https://www.lto.de/recht/nachrichten/n/olg-koblenz-2st3bjs39024-agententaetigkeit-usa-deutschland-china-spion-militaer",
+          "date": "2026-02-11"
+        },
+        {
+          "titre": "US-Amerikaner wegen Spionage in Koblenz verurteilt",
+          "media": "beck-aktuell",
+          "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/olg-koblenz-us-amerikaner-verurteilung-spionage-china-2026-02-11",
+          "date": "2026-02-11"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
     },
     {
       "id": "2026-02-13-canadiens-transferes-syrie-irak",
@@ -4637,6 +4825,78 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.887Z",
       "maj": "2026-11-15T21:53:19.602Z"
+    },
+    {
+      "id": "2026-02-24-usa-abordage-petrolier-bertha-ocean-indien",
+      "date": "2026-02-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Les forces américaines abordent le pétrolier sanctionné Bertha dans l'océan Indien",
+      "resume": "Selon le Commandement Sud des États-Unis (SOUTHCOM) et le Pentagone, des militaires américains ont abordé dans l'océan Indien le pétrolier Bertha, dans la nuit précédant l'annonce du 24 février 2026. Selon l'AP, le navire est sanctionné par le Trésor américain (OFAC) en lien avec l'Iran et battait pavillon allégué des îles Cook. Selon le SOUTHCOM, il avait défié la « quarantaine » des navires sanctionnés dans les Caraïbes décrétée par le président américain et tenté d'y échapper; le Pentagone n'a pas précisé s'il avait été formellement saisi.",
+      "details": "Chronologie. Selon l'AP, le navire a été suivi depuis la mer des Caraïbes avant d'être abordé dans l'océan Indien. L'annonce du SOUTHCOM, faite sur X, est accompagnée d'une vidéo du Pentagone montrant des hélicoptères s'approchant du navire (AP). Selon TankerTrackers.com, cité par l'AP, au moins seize pétroliers ont quitté les côtes vénézuéliennes après la capture de Nicolás Maduro en janvier 2026 (le chapeau de l'AP dit « plus d'une douzaine »); selon l'AP, une publication de TankerTrackers du 15 février indiquait que le Bertha était le seul de ces pétroliers encore à poursuivre. gCaptain, citant aussi TankerTrackers, le décrit comme le dernier pétrolier chargé parmi les seize navires ayant franchi le blocus américain le 3 janvier.\n\nIdentité. gCaptain identifie le navire comme le Bertha, numéro OMI 9292163 (selon TankerTrackers, cité par gCaptain), qui opérait sous le nom d'emprunt « EKTA » pour échapper à la détection (selon gCaptain). Il a été sanctionné par Washington en décembre 2024 pour transport de pétrole iranien depuis au moins 2022 (gCaptain). Sa société de gestion à l'époque, Shanghai Legendary Ship Management Company Limited, est décrite comme basée en Chine; gCaptain précise que l'article ne donne pas le siège de cette société. On ne sait pas si elle gère encore le navire.\n\nDéclarations. Le SOUTHCOM parle d'un droit de visite, d'interdiction maritime et d'abordage, et accuse le navire d'avoir défié la « quarantaine » des navires sanctionnés dans les Caraïbes et tenté d'y échapper (AP). Le Département de la Guerre (Pentagone) affirme que l'abordage s'est déroulé sans incident et que les eaux internationales ne protègent pas les acteurs sanctionnés (gCaptain). Le Trésor américain dit vouloir réduire les revenus liés aux exportations pétrolières sous sanctions (gCaptain). La Russie a jugé ces actions illégales et a averti d'éventuelles représailles contre les navires battant pavillon américain (gCaptain). L'AP ne rapporte aucune réaction de l'Iran, de la Chine, du Venezuela ou de l'armateur.\n\nCe qui reste inconnu. Le statut juridique exact, la destination, la position et l'heure de l'abordage, le sort de l'équipage et les suites judiciaires ne sont pas précisés. La cargaison est estimée à environ 1,9 million de barils de brut par TankerTrackers.com (via l'AP), chiffre non confirmé par les autorités; sa destination et son propriétaire ne sont pas établis. L'identité du propriétaire actuel du navire n'est pas établie non plus.\n\nÉvaluation. Fiabilité élevée pour l'abordage : deux médias (AP et gCaptain) concordent sur l'abordage et sur la sanction américaine (OFAC selon l'AP), et les annonces officielles sont citées. Les chiffres de cargaison et de flotte reposent surtout sur TankerTrackers.com, source privée non confirmée par les autorités. Statut « allégué par les autorités » : l'abordage et ses motifs sont affirmés par Washington, sans preuve publique complète dans les articles lus. Suspicion 2 (inhabituel), comme pour le Marinera : il s'agit d'une application de sanctions annoncée par les autorités américaines, avec des anomalies d'identité et de pavillon, mais aucun indice d'opération clandestine établi. L'article USNI proposé comme source d'origine n'a pas pu être ouvert (erreur 403); les faits ci-dessus proviennent de l'AP (via PBS) et de gCaptain.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Océan Indien, position exacte non précisée",
+      "province": null,
+      "pays": "Océan Indien",
+      "lat": null,
+      "lon": null,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "États-Unis (Commandement Sud, Pentagone, Trésor américain)",
+        "Shanghai Legendary Ship Management Company Limited (gestionnaire du navire en 20",
+        "Réseau de transport de pétrole iranien sous sanctions américaines (lien avec l'I"
+      ],
+      "cibles": [
+        "Pétrolier Bertha (OMI 9292163) et son équipage",
+        "Flotte fantôme de pétroliers sanctionnés liés à l'Iran et au Venezuela"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le statut juridique n'est pas établi : les sources parlent d'abordage, de capture ou de saisie, et le Pentagone n'a pas dit si le navire avait été formellement saisi.",
+        "Le pavillon est incertain : l'AP le dit sous pavillon des îles Cook, gCaptain n'en mentionne pas; gCaptain rapporte aussi que le navire opérait sous le nom d'emprunt « EKTA ».",
+        "La base juridique de l'abordage en haute mer n'est pas détaillée dans les sources lues, et la Russie conteste la légalité de ces actions.",
+        "Le transbordement de pétrole iranien vers ce navire est une affirmation de TankerTrackers.com, relayée par l'AP; aucune preuve publique n'est citée dans les articles lus.",
+        "L'image principale de l'article de l'AP montre les forces américaines se préparant à aborder un autre pétrolier, le Veronica III; la date de cette opération n'est pas indiquée (selon PBS).",
+        "L'heure et la date exactes de l'abordage ne sont pas données : il a eu lieu dans la nuit précédant l'annonce du 24 février.",
+        "Le chiffre de 1,9 million de barils est attribué au Bertha par l'AP (citant TankerTrackers), mais au Veronica III par gCaptain, qui ne donne pas de volume de cargaison pour le Bertha."
+      ],
+      "hypotheses": [
+        "Application ordinaire de sanctions américaines contre un navire de la flotte fantôme, dans le cadre de la « quarantaine » des navires sanctionnés dans les Caraïbes, comme le présentent les autorités américaines.",
+        "Les changements de nom et de pavillon sont fréquents chez les navires sanctionnés; ils ne prouvent pas à eux seuls une opération dissimulée.",
+        "Une grande part des chiffres et des détails (cargaison, nombre de navires, transbordements) vient d'une même source privée, TankerTrackers.com; ils peuvent être approximatifs ou incomplets.",
+        "La contestation russe relève autant de la communication politique que du droit de la mer."
+      ],
+      "dossier": "quarantaine-navires-sanctionnes-caraibes-2026",
+      "tags": [
+        "Bertha",
+        "EKTA",
+        "flotte fantôme",
+        "sanctions",
+        "Iran",
+        "Venezuela",
+        "océan Indien"
+      ],
+      "sources": [
+        {
+          "titre": "U.S. military boards third sanctioned oil tanker in the Indian Ocean after tracking it from the Caribbean (dépêche de Ben Finley, AP)",
+          "media": "PBS NewsHour",
+          "url": "https://www.pbs.org/newshour/world/u-s-military-boards-third-sanctioned-oil-tanker-in-the-indian-ocean-after-tracking-it-from-the-caribbean",
+          "date": "2026-02-24"
+        },
+        {
+          "titre": "U.S. chase ends in Indian Ocean with boarding of sanctioned tanker Bertha",
+          "media": "gCaptain",
+          "url": "https://gcaptain.com/u-s-chase-ends-in-indian-ocean-with-boarding-of-sanctioned-tanker-bertha",
+          "date": "2026-02-24"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.895Z",
+      "maj": "2026-12-03T15:50:14.895Z"
     },
     {
       "id": "2026-02-25-breffage-inde-plus-liee-aux-violences",
@@ -8011,6 +8271,131 @@
       "maj": "2026-11-15T21:53:19.602Z"
     },
     {
+      "id": "2026-03-19-doj-saisie-domaines-mois-handala",
+      "date": "2026-03-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le DOJ saisit quatre domaines liés au ministère iranien du Renseignement (MOIS) utilisés par Handala",
+      "resume": "Le 19 mars 2026, le ministère américain de la Justice annonce, dans son communiqué 26-251, la saisie judiciaire de quatre domaines internet qu'il attribue au ministère iranien du Renseignement (MOIS). Selon le communiqué, handala-hack[.]to et handala-redwanted[.]to sont contrôlés par le MOIS et servent au groupe Handala, tandis que justicehomeland[.]org et karmabelow80[.]org sont présentés comme les sites d'une entité hacktiviste de façade utilisée par le MOIS. Le communiqué décrit des opérations cyber et d'influence contre les États-Unis, sans nommer ni accuser de personne.",
+      "details": "Saisie. Un tribunal a autorisé la saisie des quatre domaines, sur la base d'un affidavit de demande de mandat de saisie. Les poursuites sont menées par le bureau du procureur des États-Unis pour le district du Maryland et par la section cyber de la division de la sécurité nationale; l'enquête relève du bureau du FBI à Baltimore, avec la division cyber du FBI. Selon le communiqué, le Département d'État offre jusqu'à 10 millions de dollars (programme Rewards for Justice) pour des renseignements sur des personnes agissant sous la direction d'un gouvernement étranger dans certaines activités cyber malveillantes contre des infrastructures critiques américaines.\n\nActivités reprochées au MOIS, selon le communiqué. Le ministère utiliserait ces domaines pour des intrusions informatiques et de la répression transnationale, sous forme d'opérations psychologiques qualifiées de « faketivisme » (revendiquer des piratages, publier des données volées, proférer des menaces). Exemples cités : une attaque destructrice revendiquée contre une entreprise américaine de technologies médicales en mars 2026; la publication de données personnelles d'environ 190 personnes liées à l'armée ou au gouvernement israéliens; des menaces de mort envoyées par courriel à des dissidents iraniens et à des journalistes, aux États-Unis et ailleurs. Les cibles décrites sont surtout des critiques du régime, des journalistes, des Israéliens et des communautés juives. Selon le communiqué, justicehomeland[.]org aurait servi les 15 juillet et 9 septembre 2022 à revendiquer le vol de documents sensibles d'organisations gouvernementales albanaises; le communiqué n'associe pas karmabelow80[.]org à cette date.\n\nChronologie. 2022 : revendication attribuée au seul domaine justicehomeland[.]org, les 15 juillet et 9 septembre (selon le communiqué). Mars 2026 : attaque revendiquée contre une entreprise de technologies médicales, menaces et publications de données (selon le communiqué). 19 mars 2026 : saisie des domaines et communiqué.\n\nInconnu. Aucun suspect ni prévenu n'est nommé ou accusé dans le communiqué lu, qui cite toutefois des responsables du ministère de la Justice et du FBI. L'affidavit de saisie n'a pas été lu. Les éléments techniques reliant les domaines au MOIS, l'identité des opérateurs et la portée réelle des opérations ne figurent pas dans le texte lu. Le texte a été lu par extraction (WebFetch) : citations et chiffres à recouper avec la version intégrale du communiqué.\n\nÉvaluation. Suspicion 4 (allégation officielle) : le ministère attribue les domaines au MOIS et décrit des opérations contre les États-Unis, sans accusation nominative ni preuve publique complète lue. Fiabilité élevée : le fait de la saisie et la position du ministère proviennent d'un communiqué officiel; l'attribution reste une allégation de ce ministère. Affaire distincte de la publication des courriels de Kash Patel par Handala, consignée le 27 mars 2026 (même groupe, même volet judiciaire possible); dossier à attribuer.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (national); procédure dans le district du Maryland",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Iran (MOIS)",
+        "Handala"
+      ],
+      "cibles": [
+        "Entreprise américaine de technologies médicales (attaque revendiquée)",
+        "Personnes liées à l'armée ou au gouvernement israéliens (données publiées)",
+        "Dissidents iraniens et journalistes (menaces de mort)",
+        "Communautés juives",
+        "États-Unis (opérations cyber et d'influence)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Les exemples d'activités (attaque revendiquée, données de 190 personnes, menaces) sont présentés par le ministère sans détails publics lus ici : ce sont des allégations à vérifier.",
+        "Selon TechCrunch (article du 27 mars 2026, voir la fiche 2026-03-27-handala-courriels-patel-fbi), des sites de Handala saisis par le FBI seraient revenus en ligne sur de nouveaux domaines, sans que l'article date cette saisie : l'effet réel de ces saisies sur l'activité reste à mesurer.",
+        "« Faketivisme » désigne une persona hacktiviste; le rôle exact de cette façade dans la chaîne de commandement ne ressort pas du communiqué lu.",
+        "Le communiqué cite des responsables sans nommer de suspect : aucune accusation d'individu n'est consignée ici."
+      ],
+      "hypotheses": [
+        "Attribution fondée sur des éléments techniques (hébergement, infrastructure partagée) que le communiqué ne détaille pas : elle peut être solide sans être vérifiable ici.",
+        "Les noms Handala et les personas hacktivistes peuvent être repris par des imitateurs ou des tiers; une partie des domaines pourrait avoir servi sans lien direct avec le MOIS.",
+        "Présentation politique d'une menace dans le contexte du conflit entre les États-Unis et l'Iran, avec des exemples choisis pour leur effet.",
+        "Saisie ordinaire de domaines liés à la cybercriminalité, dont la qualification d'opération étatique tient surtout à la présentation du ministère."
+      ],
+      "dossier": null,
+      "tags": [
+        "Handala",
+        "MOIS",
+        "Iran",
+        "saisie de domaines",
+        "faketivisme",
+        "répression transnationale",
+        "FBI",
+        "DOJ"
+      ],
+      "sources": [
+        {
+          "titre": "Justice Department Disrupts Iranian Cyber Enabled Psychological Operations",
+          "media": "U.S. Department of Justice (communiqué 26-251)",
+          "url": "https://www.justice.gov/opa/pr/justice-department-disrupts-iranian-cyber-enabled-psychological-operations",
+          "date": "2026-03-19"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
+    },
+    {
+      "id": "2026-03-19-drones-fort-mcnair-washington",
+      "date": "2026-03-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Survols de drones non identifiés au-dessus de la base de Fort McNair (Washington)",
+      "resume": "Selon WTOP (article du 19 mars 2026), citant une source proche du dossier non nommée, plusieurs drones non identifiés ont été observés pendant une même nuit au-dessus de Fort McNair, à Washington, où résident, selon l'article, le secrétaire d'État Marco Rubio et le secrétaire à la Défense Pete Hegseth. L'armée dit être au courant des observations, travailler avec les forces de l'ordre et des partenaires interagences, et affirme qu'il n'existe actuellement aucune menace crédible pour la base. L'article ne dit pas qui a lancé les drones ni si des appareils ont été récupérés.",
+      "details": "Chronologie selon WTOP : les observations ont eu lieu pendant une même nuit, « environ une semaine et demie » avant la publication de l'article le 19 mars 2026. La date exacte de cette nuit n'est pas donnée; la date retenue dans cette fiche est celle de la révélation, faute de date précise de l'événement. Selon WTOP, le Washington Post aurait été le premier média à faire état de l'affaire. Le nombre exact de drones (« plusieurs ») et la durée des observations ne sont pas précisés.\n\nSources et réactions : le correspondant de WTOP pour la sécurité nationale, J.J. Green, tient l'information d'une source proche du dossier, non nommée. Aucun témoin direct n'est cité. L'armée, que le texte ne désigne pas plus précisément, dit être au courant des observations, travailler avec les forces de l'ordre et des partenaires interagences, et ne pas voir de menace crédible pour Fort McNair, tout en ajustant ses mesures de protection si nécessaire. Aucune déclaration directe d'une police ou d'une autre autorité civile n'est citée.\n\nAttribution : aucune à ce stade. Selon les hypothèses rapportées par WTOP, les auteurs pourraient être une personne curieuse, une organisation terroriste ou une activité criminelle; l'article ne relie pas ces drones à l'Iran. Il replace toutefois l'affaire dans le contexte de la guerre avec l'Iran et des frappes américaines, et indique que deux autres bases, dans le New Jersey et en Floride, ont été placées au deuxième niveau d'alerte.\n\nMise en contexte : le registre consigne déjà des survols répétés de la base aérienne de Barksdale (Louisiane) du 9 au 15 mars 2026. L'article de WTOP ne mentionne pas ce précédent et n'établit pas de lien entre les deux affaires.\n\nRestent inconnus : l'identité et les motivations des opérateurs, le nombre exact d'appareils, la date précise et la durée des survols, la suite de l'enquête.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Fort McNair, Washington (district de Columbia)",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.87,
+      "lon": -77.02,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Fort McNair (Washington), base militaire survolée; l'article n'indique aucune cible visée"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Plusieurs drones non identifiés observés au-dessus d'une base militaire de la capitale pendant une même nuit, selon une source non nommée.",
+        "Base qui abrite, selon WTOP, les résidences de hauts responsables, dont le secrétaire d'État et le secrétaire à la Défense : cible à forte valeur symbolique.",
+        "Aucun opérateur identifié, aucune origine présumée et aucune récupération d'appareil mentionnées dans l'article.",
+        "Survient dans une série de survols de bases américaines en mars 2026 (Barksdale, consigné au 9 mars); l'article ne fait pas explicitement ce lien.",
+        "Contexte de guerre avec l'Iran évoqué par l'article, sans lien établi entre ces drones et l'Iran."
+      ],
+      "hypotheses": [
+        "Curiosité d'un particulier ou de plusieurs personnes : explication la plus banale, évoquée par des sources anonymes citées par J.J. Green (WTOP), qui juge aussi que ce type d'activité n'est pas inhabituel.",
+        "Activité criminelle : hypothèse rapportée par WTOP, sans élément à l'appui dans l'article.",
+        "Organisation terroriste : hypothèse rapportée par WTOP, sans élément à l'appui dans l'article.",
+        "Acteur étatique étranger : possible, mais l'article n'en fait pas état et ne donne aucun indice."
+      ],
+      "dossier": "drones-survols-bases-militaires-2026",
+      "tags": [
+        "drones",
+        "base-militaire",
+        "fort-mcnair",
+        "washington",
+        "etats-unis"
+      ],
+      "sources": [
+        {
+          "titre": "Unidentified drones spotted over DC military base",
+          "media": "WTOP News",
+          "url": "https://wtop.com/national-security/2026/03/unidentified-drones-spotted-over-dc-military-base",
+          "date": "2026-03-19"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
+    },
+    {
       "id": "2026-03-19-us-serveurs-ia-chine-inculpes",
       "date": "2026-03-19",
       "date_precision": "jour",
@@ -8416,6 +8801,75 @@
       "maj": "2026-11-15T21:53:19.600Z"
     },
     {
+      "id": "2026-03-20-us-serveurs-puces-ia-chine-georgie-inculpes",
+      "date": "2026-03-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Trois inculpés (Géorgie) pour complot de contrebande de serveurs et de puces d'IA vers la Chine",
+      "resume": "Selon le ministère américain de la Justice (communiqué du 25 mars 2026), trois hommes ont été inculpés dans le district nord de la Géorgie, par plaintes déposées le 20 mars 2026, pour complot de contrebande et de violation des contrôles d'exportation. Ils sont accusés d'avoir acheté des serveurs contenant des puces d'IA soumises à licence, sous le nom de sociétés thaïlandaises, alors que, selon le DOJ, ces puces étaient destinées à être détournées vers la Chine. Le DOJ précise que ces accusations ne sont que des allégations et que les prévenus sont présumés innocents.",
+      "details": "Chronologie selon le communiqué du DOJ (publié le 25 mars 2026; les plaintes sont datées du 20 mars 2026). Oct. 2023 : selon le DOJ, Tommy Shad English aurait commandé 750 serveurs pour environ 170 millions de dollars auprès d'une entreprise de matériel informatique de Californie (« Company-1 »); 600 de ces serveurs contenaient une puce soumise à licence pour l'exportation vers la Chine, et il aurait signé une « Advanced Computing Certification » affirmant que les serveurs n'étaient pas destinés à la Chine. Janv. 2024 : il aurait versé plus de 20 millions de dollars; Company-1 aurait rappelé l'embargo américain sur la Chine et noté que l'entreprise de Stanley Yi Zheng était basée en Chine. Févr. 2024 : le fabricant des puces (« Company-2 ») n'a pas pu vérifier l'utilisateur final thaïlandais, et la commande n'a pas été exécutée. Mars 2024 : selon le communiqué, Kelly a envoyé à Zheng un projet de message de sollicitation (« draft solicitation message »); Zheng lui aurait répondu de ne rien mentionner de la Chine (« DO NOT MENTION ANYTHING ABOUT CHINA »). Avr. 2024 : selon le DOJ, English aurait cherché 500 serveurs supplémentaires contenant une puce soumise à licence, en signant une attestation d'utilisateur final désignant une seconde société thaïlandaise; cette transaction a aussi échoué. Procédure : Zheng, de Hong Kong, a été arrêté le 22 mars 2026 et a comparu le 23 mars devant un magistrat du district nord de la Californie; le gouvernement demande sa détention avant procès. Kelly (Hopewell Junction, New York) et English (Atlanta, Géorgie) se sont présentés le 25 mars 2026. Enquête : FBI, Bureau of Industry and Security (Département du Commerce), Defense Criminal Investigative Service, Homeland Security Investigations; poursuites par la section contre-espionnage et contrôle des exportations de la Division de la sécurité nationale et le bureau du procureur du district nord de la Géorgie. Le communiqué ne cite aucune disposition légale précise et ne mentionne ni plaidoyer ni date de procès. Le texte des plaintes n'a pas été consulté. Citoyenneté : le titre du communiqué parle de « Chinese National and Two U.S. Citizens », mais le corps du texte n'attribue la nationalité à personne et indique seulement le lieu de résidence. Distinction : l'affaire de Manhattan du 19 mars 2026 (fiche 2026-03-19-us-serveurs-ia-chine-inculpes) concerne un autre district et d'autres prévenus; les deux communiqués désignent une « Company-1 » anonyme, mais elle n'a pas le même rôle (intermédiaire en Asie du Sud-Est à Manhattan, fournisseur basé en Californie ici), et la source ne relie pas les deux affaires.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Plaintes au district nord de la Géorgie (Atlanta); faits impliquant aussi la Californie, New York, Hong Kong et la Thaïlande",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Stanley Yi Zheng, 56 ans, de Hong Kong (inculpé, présumé innocent, selon le DOJ)",
+        "Matthew Kelly, 49 ans, de Hopewell Junction, New York (inculpé, présumé innocent",
+        "Tommy Shad English, 53 ans, d'Atlanta, Géorgie (inculpé, présumé innocent, selon",
+        "Entreprise de matériel informatique de Californie (« Company-1 »), fournisseur, ",
+        "Fabricant des puces (« Company-2 »), non poursuivi dans le communiqué",
+        "Sociétés acheteuses thaïlandaises, non nommées",
+        "Clients finaux en Chine, non identifiés"
+      ],
+      "cibles": [
+        "Contrôles d'exportation américains (licences requises pour la Chine)",
+        "Secteur américain des serveurs et des puces d'IA"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le communiqué ne nomme ni État ni commanditaire chinois : l'entreprise de Zheng est basée en Chine, mais aucun lien avec un appareil d'État n'est allégué.",
+        "La certification « Advanced Computing » signée par English affirme que les serveurs ne sont pas destinés à la Chine; le DOJ allègue, avec la consigne « DO NOT MENTION ANYTHING ABOUT CHINA », une dissimulation délibérée de la destination finale.",
+        "Les sociétés acheteuses en Thaïlande et les clients finaux en Chine ne sont pas identifiés dans le communiqué.",
+        "Deux affaires de même nature (serveurs ou puces d'IA vers la Chine) ont été annoncées à six jours d'intervalle, dans deux districts différents : le communiqué ne dit pas si elles sont liées."
+      ],
+      "hypotheses": [
+        "Trafic de matériel d'IA motivé par le profit : une forte demande de puces en Chine a poussé des intermédiaires à contourner les licences, sans commanditaire étatique.",
+        "Achats d'entreprises chinoises à des fins commerciales, dissimulés pour éviter les restrictions, sans lien avec l'appareil d'État.",
+        "Deux enquêtes distinctes sur un même marché illicite, sans lien opérationnel entre elles.",
+        "Le rôle exact du fournisseur californien n'est pas établi par le communiqué, qui ne le poursuit pas."
+      ],
+      "dossier": null,
+      "tags": [
+        "IA",
+        "puces",
+        "serveurs",
+        "contrôle des exportations",
+        "Chine",
+        "Thaïlande",
+        "Géorgie",
+        "contrebande",
+        "DOJ"
+      ],
+      "sources": [
+        {
+          "titre": "Chinese National and Two U.S. Citizens Charged with Conspiring to Smuggle Artificial Intelligence Technology to China",
+          "media": "U.S. Department of Justice (Office of Public Affairs)",
+          "url": "https://www.justice.gov/opa/pr/chinese-national-and-two-us-citizens-charged-conspiring-smuggle-artificial-intelligence",
+          "date": "2026-03-25"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.893Z",
+      "maj": "2026-12-03T15:50:14.893Z"
+    },
+    {
       "id": "2026-03-23-citizen-lab-tsunami-repression-numerique",
       "date": "2026-03-23",
       "date_precision": "jour",
@@ -8549,6 +9003,68 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.499Z",
       "maj": "2026-11-16T11:45:07.043Z"
+    },
+    {
+      "id": "2026-03-24-dennis-coyle-libere-kaboul",
+      "date": "2026-03-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Libération de l'universitaire américain Dennis Coyle, retenu par les talibans à Kaboul",
+      "resume": "Le 24 mars 2026, les talibans ont annoncé la libération de Dennis Coyle, universitaire de 64 ans originaire du Colorado et citoyen américain, détenu à Kaboul depuis janvier 2025 (421 jours selon sa famille). Selon CBS News, la famille affirme qu'il était retenu par la Direction générale du renseignement (GDI) des talibans, à l'isolement quasi total et sans inculpation. Selon le ministère afghan des Affaires étrangères, il a été gracié pour l'Aïd après une lettre de sa famille; le Département d'État a confirmé la libération, et Coyle a atterri à San Antonio (Texas) le 25 mars.",
+      "details": "Enlèvement et détention : selon sa famille, citée par CBS News, Dennis Coyle a été emmené de force depuis son appartement de Kaboul par les talibans. Il avait passé près de deux décennies en Afghanistan, où il faisait des recherches linguistiques. La famille dit qu'il n'a jamais été inculpé.\n\nDésignation américaine : selon CBS News, les États-Unis l'avaient formellement désigné en juin 2025 comme détenu injustement (wrongfully detained) au sens de la loi Robert Levinson Hostage Recovery and Hostage-Taking Accountability Act. En mars 2026, le Département d'État a aussi désigné l'Afghanistan comme État soutenant des détentions injustes.\n\nContexte : selon CBS News, l'enlèvement est survenu environ six jours après la libération de l'Américain Ryan Corbett, tôt dans le second mandat de Donald Trump. CBS rapporte aussi que Corbett et William McKenty avaient été libérés en janvier en échange d'un détenu taliban condamné à la perpétuité pour trafic de drogue, et que George Glezmann et Faye Hall ont été libérés en mars (CBS ne précise pas l'année).\n\nNégociations : un responsable taliban impliqué dans les discussions sur les prisonniers affirme que les talibans et les États-Unis négocient depuis la dernière semaine de février. Le Qatar sert souvent d'intermédiaire, et les États-Unis n'ont pas de présence diplomatique dans le pays, selon CBS. Une équipe qatarie a rendu visite à Coyle vers Noël, puis a reçu une lettre qu'il avait écrite à sa mère. Un échange envisagé pour le détenu de Guantanamo Muhammad Rahim al Afghani a échoué; ce responsable affirme que les États-Unis n'ont pas encore tenu leurs promesses et engagements. CBS ne décrit pas d'échange lié à la libération de Coyle.\n\nDéclarations : le ministère afghan des Affaires étrangères a parlé de libération pour des motifs humanitaires et de bonne volonté. Le secrétaire d'État Marco Rubio y voit « un pas positif » contre la diplomatie des otages. La famille remercie les autorités américaines, ainsi que des dirigeants émiratis et qataris, et rappelle que Mahmoud Habibi et Paul Overby restent en attente.\n\nCas non résolus (selon CBS News) : Mahmoud Habibi, Afghano-Américain enlevé en 2022, que les talibans n'ont jamais reconnu détenir; une récompense de 5 millions de dollars est offerte pour des informations, et son frère affirme que les services de renseignement talibans l'ont arrêté. Paul Overby : les talibans gardent sa dépouille, et les circonstances de sa mort restent floues.\n\nCe qui reste inconnu : aucune source lue ne dit si la libération a comporté une contrepartie; la base juridique de la détention n'est pas publiée; l'état de santé de Coyle n'est pas décrit dans l'article lu.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Kaboul, Afghanistan (lieu de détention selon la famille); arrivée à San Antonio, Texas, le 25 mars 2026",
+      "province": null,
+      "pays": "Afghanistan",
+      "lat": 34.53,
+      "lon": 69.17,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Talibans (autorités de fait à Kaboul), selon la famille et le ministère afghan d",
+        "Direction générale du renseignement (GDI) des talibans, selon la famille de Denn",
+        "Qatar (médiateur, selon CBS News)"
+      ],
+      "cibles": [
+        "Dennis Coyle, citoyen américain, universitaire du Colorado",
+        "Ressortissants américains détenus en Afghanistan"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "La famille affirme qu'aucune accusation n'a été portée contre Coyle, mais la libération est présentée comme une grâce : la raison officielle de sa détention n'est pas expliquée dans les sources lues.",
+        "La libération est survenue pendant des négociations actives (depuis fin février selon un responsable taliban). La version « grâce pour l'Aïd » et l'existence d'un marchandage sur les détenus ne sont pas départagées par les sources lues.",
+        "L'enlèvement a suivi de quelques jours la libération de Ryan Corbett, elle-même liée à un échange selon CBS. Cette séquence est notée sans lien établi.",
+        "CBS mentionne aussi la libération de Glezmann et de Hall « en mars », sans préciser l'année : un rapprochement avec celle de Coyle ne peut donc pas être établi à partir de cette source.",
+        "Évaluation : suspicion de niveau 4, car les autorités américaines alèguent une détention injustifiée et une implication de l'État afghan. Fiabilité moyenne, car un seul média (CBS News) a été lu, même si les positions officielles y sont rapportées."
+      ],
+      "hypotheses": [
+        "Grâce gracieuse liée à l'Aïd, comme le présente le ministère afghan des Affaires étrangères, sans contrepartie publique. C'est l'explication la plus directe selon les sources lues.",
+        "Libération obtenue grâce à la médiation qatarie et à la lettre de la famille, sans concession de Washington.",
+        "Contrepartie non publique (détenu taliban, gel d'un dossier, autre arrangement) liée aux discussions sur Rahim al Afghani ou sur d'autres cas. Non démontré par les sources lues.",
+        "Geste d'apaisement de la part des talibans pendant des discussions avec les États-Unis, sans lien direct avec un échange de prisonniers."
+      ],
+      "dossier": null,
+      "tags": [
+        "détention arbitraire",
+        "talibans",
+        "Afghanistan",
+        "Qatar",
+        "diplomatie des otages"
+      ],
+      "sources": [
+        {
+          "titre": "Taliban releases U.S. citizen Dennis Coyle over a year after he was detained",
+          "media": "CBS News",
+          "url": "https://www.cbsnews.com/news/taliban-releasing-dennis-coyle-detained-us-citizen",
+          "date": "2026-03-25"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.895Z",
+      "maj": "2026-12-03T15:50:14.895Z"
     },
     {
       "id": "2026-03-24-fr-drone-toulon-quai-cronstadt",
@@ -9462,6 +9978,64 @@
       "maj": "2026-11-16T11:45:07.045Z"
     },
     {
+      "id": "2026-04-06-barksdale-enquete-drones-ouverte",
+      "date": "2026-04-06",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Barksdale (Louisiane) : la base dit que l'enquête fédérale sur les drones reste ouverte début avril 2026",
+      "resume": "Selon DroneXL (article publié le 6 avril 2026), le porte-parole de la base aérienne de Barksdale, en Louisiane, indique que l'enquête fédérale sur les survols de drones signalés entre le 9 et le 15 mars 2026 reste active. La base qualifie le survol d'une installation militaire d'infraction pénale fédérale; l'article ne mentionne ni inculpation, ni arrestation, ni suspect identifié. Le nombre de drones reste contesté : 12 à 15 appareils par vagues selon un document interne rapporté par ABC News, cinq vols non autorisés selon le sénateur Bill Cassidy.",
+      "details": "Chronologie selon DroneXL et les sources qu'il cite :\n- 9 au 15 mars 2026 : incursions selon la base; confinement sur place le 9 mars, levé le jour même.\n- 13 et 14 mars : aucune activité détectée, selon un document de briefing confidentiel daté du 15 mars et obtenu par ABC News.\n- 27 mars : le sénateur Bill Cassidy reçoit un briefing non classifié. Il y évoque cinq vols non autorisés, dont un, selon l'article, piloté par un amateur, et quatre d'origine inconnue. Il indique que deux appareils ont été récupérés, sans que les autorités soient sûres qu'ils soient liés aux incursions.\n- Début avril : le porte-parole de la base affirme que l'enquête fédérale reste active. Les agences citées sont la Federal Aviation Administration (FAA), des forces de l'ordre fédérales et locales, et la police d'État de Louisiane.\n\nLa base affirme que plusieurs appareils non autorisés ont opéré dans un espace aérien réglementé et que les incursions n'ont pas perturbé les opérations aériennes. Elle refuse de détailler ses mesures défensives pour des raisons de sécurité opérationnelle, et ne précise pas le nombre de drones. Le document confidentiel décrit, lui, des vagues de 12 à 15 appareils (voir la fiche 2026-03-09-drones-base-aerienne-barksdale, source ABC News du 20 mars 2026).\n\nRestent inconnus : l'identité et les motivations des opérateurs, le nombre exact d'appareils, s'il y a eu d'autres vols depuis mi-mars, et le résultat de l'enquête. Aucun État étranger, aucun sabotage et aucun suspect n'est mentionné dans la source lue.\n\nLimite de vérification : l'article du Washington Times daté du 2 avril 2026, point de départ de cette fiche (extrait de recherche seulement), n'a pas pu être consulté (HTTP 403); la date du 2 avril n'est donc pas vérifiée ici. Un autre article (Shreveport Bossier Advocate) a répondu HTTP 429. La date retenue est celle de l'article DroneXL; la déclaration du porte-parole est datée seulement « début avril ».",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Base aérienne de Barksdale, Louisiane",
+      "province": "LA",
+      "pays": "États-Unis",
+      "lat": 32.5,
+      "lon": -93.66,
+      "categorie": "inexplique",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Base aérienne de Barksdale (2nd Bomb Wing, bombardiers B-52)"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Près d'un mois après les premiers survols, l'enquête fédérale reste active sans suspect identifié ni explication publique dans la source lue.",
+        "Écart de chiffres non résolu : 12 à 15 appareils par vagues selon le document confidentiel (via ABC News), contre cinq vols selon le sénateur Cassidy; la base ne donne pas de nombre.",
+        "Signaux de caractère non commercial, liaisons de contrôle longue portée et résistance au brouillage décrits par le document confidentiel : ces éléments ne sont ni confirmés par la base ni publiés en version complète.",
+        "Deux appareils récupérés selon le sénateur Cassidy (paraphrase de l'article), sans que le lien avec les incursions soit établi; une citation directe de M. Cassidy, reprise par l'article, ne mentionne qu'un seul drone trouvé."
+      ],
+      "hypotheses": [
+        "Vol amateur ou de loisir : le sénateur Cassidy attribue un des vols à un pilote amateur. C'est l'explication banale à garder en tête, mais elle ne suffit pas à expliquer à elle seule les vagues décrites dans le document confidentiel.",
+        "Tests des défenses de la base par des opérateurs non identifiés : hypothèse que les analystes avancent dans le document de briefing rapporté, sans confirmation.",
+        "Acteur étatique étranger : possible, mais la source lue ne contient aucun indice ni aucune attribution.",
+        "Acteur non étatique (criminel, militant, curieux) : non évoqué par la source, à garder ouvert. Le caractère pénal de l'infraction ne désigne ni acteur ni motif."
+      ],
+      "dossier": "drones-survols-bases-militaires-2026",
+      "tags": [
+        "drones",
+        "base-aerienne",
+        "enquete-federale",
+        "louisiane",
+        "etats-unis"
+      ],
+      "sources": [
+        {
+          "titre": "Mystery Drones Over Barksdale AFB: What We Actually Know",
+          "media": "DroneXL",
+          "url": "https://dronexl.co/2026/04/06/mystery-drones-barksdale-afb/",
+          "date": "2026-04-06"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.895Z",
+      "maj": "2026-12-03T15:50:14.895Z"
+    },
+    {
       "id": "2026-04-06-ice-cinq-bureaux-canada-coupe-du-monde",
       "date": "2026-04-06",
       "date_precision": "jour",
@@ -9860,6 +10434,63 @@
       "origine": "recherche",
       "cree": "2026-12-03T15:25:17.681Z",
       "maj": "2026-12-03T15:25:17.681Z"
+    },
+    {
+      "id": "2026-04-08-us-williams-fuite-informations-classifiees",
+      "date": "2026-04-08",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Courtney Williams, ex-employée de l'armée, inculpée pour fuite présumée d'informations classifiées à un journaliste",
+      "resume": "Selon le communiqué n° 26-331 du ministère de la Justice (8 avril 2026), Courtney Williams, ancienne employée de l'armée titulaire d'une habilitation Top Secret/SCI, a été arrêtée par le FBI la veille de la publication du communiqué, soit le 7 avril, puis inculpée par un grand jury fédéral pour violation présumée de 18 U.S.C. § 793(d). L'accusation lui reproche d'avoir transmis à un journaliste des informations de défense classifiées, que ce dernier aurait publiées dans un livre et un article. Le communiqué ne fait état d'aucun lien avec une puissance étrangère; une accusation n'est qu'une allégation, et l'intéressée est présumée innocente.",
+      "details": "Chronologie selon le communiqué : elle a travaillé pour une unité militaire spéciale de 2010 à 2016, a eu un accès quotidien à un large éventail d'informations classifiées, a reçu une formation sur leur traitement et a signé un accord de non-divulgation. Entre 2022 et 2025, l'accusation décrit plus de 10 heures d'appels et plus de 180 messages (téléphone et SMS) avec un journaliste, non nommé par le DOJ, qui a publié un livre et un article la citant comme source; des propos qui lui sont attribués dans ces textes contiendraient des informations classifiées. Le communiqué évoque aussi des divulgations faites sur ses réseaux sociaux et un média non nommé.\n\nDates : le communiqué ne donne pas les dates exactes de l'arrestation et de l'inculpation; le 7 et le 8 avril 2026 sont déduits de la date du communiqué. La date retenue ici est celle de la mise en accusation rendue publique.\n\nÉtat judiciaire : accusation déposée devant un grand jury fédéral, district est de la Caroline du Nord; aucun verdict. Le DOJ rappelle que l'acte d'accusation n'est qu'une allégation et que toute personne poursuivie est présumée innocente.\n\nCe qui reste inconnu : le contenu précis des informations transmises et leur niveau de classification, la date et le support de chaque transmission, la réaction de la défense (non consultée pour cette fiche) et l'identité du journaliste.\n\nFiabilité élevée : le communiqué officiel du DOJ est une source primaire (catégorie « documents officiels ou judiciaires » du registre). Il établit l'existence des poursuites et ce qu'il attribue à l'accusation; les détails de la chronologie restent des allégations attribuées au DOJ, non vérifiées de façon indépendante.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Caroline du Nord, États-Unis (procédure au district est de la Caroline du Nord)",
+      "province": "NC",
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Courtney Williams, ex-employée de l'armée, inculpée (présumée innocente)"
+      ],
+      "cibles": [
+        "Informations de défense nationale classifiées des États-Unis"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Un accès TS/SCI et des contacts répétés avec un journaliste sur plusieurs années ressemblent à une divulgation interne; le communiqué n'allègue aucune puissance étrangère, ce qui distingue ce cas d'une taupe au sens strict.",
+        "Le niveau 4 retenu tient au fait que des accusations criminelles ont été déposées, selon l'échelle du registre, et non à une implication étrangère : aucune n'est alléguée dans le communiqué.",
+        "Le communiqué ne précise pas le contenu ni le niveau de classification des informations transmises, ce qui limite l'évaluation de la gravité."
+      ],
+      "hypotheses": [
+        "Divulgation d'une personne en désaccord avec l'institution ou voulant alerter le public, sans commanditaire étranger : la lecture la plus banale au regard du communiqué.",
+        "Relation source-journaliste de nature professionnelle ou personnelle, sans intention d'aider un État étranger; la qualification retenue (§ 793(d)) ne suppose pas un tel lien.",
+        "Un lien étranger pourrait apparaître pendant l'instruction; à ce stade, il n'est pas allégué dans le communiqué."
+      ],
+      "dossier": null,
+      "tags": [
+        "fuite",
+        "informations classifiées",
+        "menace interne",
+        "journaliste",
+        "18 U.S.C. 793",
+        "DOJ"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué n° 26-331 : ancien employé de l'armée et détenteur d'une habilitation Top Secret arrêté et inculpé pour fuite d'informations classifiées",
+          "media": "U.S. Department of Justice, Office of Public Affairs",
+          "url": "https://www.justice.gov/opa/pr/former-army-employee-and-top-secret-clearance-holder-arrested-and-charged-leaking-classified",
+          "date": "2026-04-08"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.895Z",
+      "maj": "2026-12-03T15:50:14.895Z"
     },
     {
       "id": "2026-04-10-canadien-tue-liban-drone-israelien",
@@ -11108,6 +11739,65 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.874Z",
       "maj": "2026-11-15T21:53:19.597Z"
+    },
+    {
+      "id": "2026-04-23-avis-cisa-aa26-113a-acteurs-chinois-appareils-compromis",
+      "date": "2026-04-23",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Selon un avis de la CISA, des acteurs parrainés par l'État chinois menacent des infrastructures critiques",
+      "resume": "Le 23 avril 2026, la CISA a publié un avis, avec des organismes partenaires étrangers, selon Bloomberg Law. La référence AA26-113A n'apparaît que dans l'adresse de l'article, non dans le texte lu. D'après cet article, l'avis vise des acteurs cyber parrainés par l'État chinois qui menacent des infrastructures critiques et qui s'appuient sur des appareils domestiques ou de petits bureaux détournés, transformés en botnets. Ces réseaux clandestins servent à se connecter à l'internet à faible coût, à faible risque et de façon dissimulable, pour espionner et voler des données.",
+      "details": "Le 23 avril 2026 à 19 h 24 UTC, Bloomberg Law publie un article de Kaustuv Basu, selon lequel la CISA a publié ce jour-là un avis. La référence AA26-113A n'apparaît que dans l'adresse de l'article, non dans le texte lu. Selon l'article, l'avis a été rédigé avec des organismes partenaires (l'article mentionne des partenaires du Royaume-Uni, d'Allemagne, du Japon et d'autres pays). Il décrit des acteurs cyber parrainés par l'État chinois qui menacent des infrastructures critiques; l'article cite Volt Typhoon et Flax Typhoon comme exemples de groupes concernés. Les appareils détournés sont des appareils domestiques ou de petits bureaux, transformés en botnets et utilisés comme réseaux de connexion à faible coût, à faible risque et de façon dissimulable, pour espionner et voler des données. Selon le FBI, tel que cité par l'article, un réseau nommé Raptor Train a infecté plus de 200 000 appareils dans le monde en 2024. Selon la légende d'une photo de l'article, le directeur par intérim de la CISA veut que les organisations renforcent leurs défenses contre ces réseaux et en réduisent les effets. Non vérifié : la liste complète des co-signataires. La NSA, le NCSC britannique et l'ASD australienne ne sont pas nommés dans les passages lus de l'article; aucun co-signataire précis n'est identifié, et l'avis lui-même n'a pas été consulté. Inconnu à ce stade : le texte intégral de l'avis, ses recommandations détaillées, les secteurs et infrastructures précisément visés, les victimes éventuelles, et la réponse des autorités chinoises (aucune n'est rapportée dans les passages lus). Suspicion 4 : implication étrangère alléguée par la CISA et ses partenaires, sans accusation criminelle ni preuve publique détaillée dans les passages lus (statut « allégué par les autorités »). Fiabilité moyenne : une seule source, un article de presse partiellement accessible derrière un abonnement, qui rapporte l'avis sans en reproduire le texte.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (avis de la CISA; infrastructures visées non précisées dans les passages lus)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Chine (acteurs parrainés par l'État, selon un avis de la CISA et de ses partenai"
+      ],
+      "cibles": [
+        "Infrastructures critiques"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'attribution à l'État chinois repose sur l'avis de la CISA et de ses partenaires; aucune accusation et aucun nom d'individu ou d'unité n'apparaissent dans les passages lus.",
+        "Le texte intégral de l'avis, ses recommandations et la liste de ses co-signataires n'ont pas été lus : l'article n'est accessible qu'en partie, derrière un abonnement.",
+        "Le chiffre de 200 000 appareils, attribué au FBI pour 2024 (réseau Raptor Train), ne dit pas s'il se rattache à la campagne décrite dans l'avis de 2026.",
+        "Aucune réaction de la Chine n'est rapportée dans les passages lus."
+      ],
+      "hypotheses": [
+        "Avis de prévention courant : la CISA publie régulièrement des avis sur des modes opératoires déjà connus, sans menace nouvelle ni imminente.",
+        "Campagne réelle d'acteurs liés à l'État chinois, dont l'avis décrit une partie des techniques pour aider à la défense.",
+        "Les mêmes réseaux de relais peuvent aussi servir à d'autres acteurs (criminels, locataires de botnets); l'attribution à la Chine resterait alors celle de l'avis, non démontrée publiquement."
+      ],
+      "dossier": null,
+      "tags": [
+        "Chine",
+        "CISA",
+        "botnet",
+        "appareils compromis",
+        "infrastructures critiques",
+        "Volt Typhoon",
+        "Flax Typhoon"
+      ],
+      "sources": [
+        {
+          "titre": "US Cyber Agency Warns About China Threats in Compromised Devices",
+          "media": "Bloomberg Law",
+          "url": "https://news.bloomberglaw.com/business-and-practice/us-cyber-agency-warns-about-china-threats-in-compromised-devices",
+          "date": "2026-04-23"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
     },
     {
       "id": "2026-04-23-sms-blasters-toronto-projet-lighthouse",
@@ -15524,6 +16214,73 @@
       "maj": "2026-11-15T21:53:19.598Z"
     },
     {
+      "id": "2026-06-03-min-zin-detention-chine-espionnage",
+      "date": "2026-06-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Min Zin, citoyen américain détenu en Chine pour soupçon d'espionnage, selon Pékin",
+      "resume": "Le ministère chinois des Affaires étrangères a confirmé le 12 juin 2026 la détention de Min Zin, citoyen américain et chercheur spécialiste de la Birmanie, dont la disparition à Kunming (Yunnan) le 3 juin est rapportée par le New York Times. Les autorités le soupçonnent d'espionnage et de mise en danger de la sécurité nationale; aucune accusation formelle n'est signalée dans les sources lues. Le 20 août 2026, le Département d'État l'a désigné « wrongfully detained » (détenu arbitrairement), ce qui oblige Washington à faire de sa libération une priorité; Pékin a rejeté cette désignation le 21 août.",
+      "details": "Chronologie (selon les sources lues; le 11 juin et le 20 août sont déduits des mentions « jeudi » des articles). 3 juin 2026 : Min Zin, cofondateur de l'Institute for Strategy and Policy-Myanmar (ISP-M), se rend au Yunnan pour une conférence académique à l'invitation du gouvernement chinois (selon Al Jazeera, 21 août); il disparaît à Kunming, selon le New York Times (rapporté par Al Jazeera le 12 juin). 11 juin : le New York Times révèle l'arrestation. 12 juin : le porte-parole du ministère chinois des Affaires étrangères, Lin Jian, la confirme lors d'un point de presse; il indique que l'intéressé fait l'objet de mesures pénales coercitives et que les autorités le soupçonnent d'espionnage et de mise en danger de la sécurité nationale. Pékin informe le consulat général des États-Unis à Guangzhou; selon Al Jazeera, le Département d'État confirme connaître l'arrestation et tenter de fournir « l'assistance consulaire appropriée ». 20 août : le Département d'État le désigne « wrongfully detained ». 21 août : le ministère chinois rejette cette désignation, affirme qu'il n'existe pas de détention arbitraire en Chine et maintient que Min Zin est soupçonné d'activités mettant en danger la sécurité nationale (Al Jazeera, 21 août).\n\nNationalité : citoyen américain selon Al Jazeera; selon des médias américains (rapportés par Al Jazeera), il a aussi la nationalité birmane. Il a cofondé l'ISP-M, qui étudie la politique, les ressources et les conflits en Birmanie, et dirige un groupe de réflexion sur la Birmanie (selon Al Jazeera, 21 août).\n\nCe qui reste inconnu : les motifs précis de l'arrestation, la nature des éléments invoqués et l'autorité qui a décidé la détention ne sont pas rendus publics dans les sources lues; Al Jazeera écrit qu'il n'est pas clair pourquoi il a été arrêté. Au plus tard le 21 août 2026, il est toujours détenu.\n\nPrésomption d'innocence : aucune inculpation n'est signalée dans les sources lues; le soupçon émane des autorités chinoises et n'a pas été étayé publiquement.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Kunming (Yunnan), Chine",
+      "province": null,
+      "pays": "Chine",
+      "lat": 25.04,
+      "lon": 102.71,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Autorités chinoises"
+      ],
+      "cibles": [
+        "Ressortissant américain Min Zin, chercheur spécialiste de la Birmanie"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Les autorités chinoises invoquent l'espionnage et la sécurité nationale sans publier d'élément ni d'accusation formelle, à la connaissance des sources lues.",
+        "Pékin confirme une « mesure pénale coercitive » sans la préciser; l'arrestation n'est rendue publique que huit jours après la disparition, d'abord par le New York Times (11 juin, date déduite).",
+        "Rien dans les sources lues ne relie les travaux de Min Zin (ISP-M) à un acte précis; le lien avec l'espionnage allégué reste à démontrer.",
+        "Les positions officielles s'opposent : désignation « wrongfully detained » par Washington, rejet par Pékin, sans élément public indépendant pour trancher.",
+        "Niveau de suspicion 2 (inhabituel) retenu plutôt que 3 ou 4 : la détention est le fait direct d'un État, mais aucun indice public d'opération clandestine n'est rapporté, et les sources lues n'identifient aucun acteur étranger (le niveau 4, allégation officielle d'implication étrangère, est donc écarté). Fiabilité élevée : l'arrestation et la désignation sont confirmées par les deux gouvernements et concordent entre plusieurs médias (Al Jazeera, avec AFP, et le New York Times, rapporté dans les deux articles lus)."
+      ],
+      "hypotheses": [
+        "Détention pour un dossier réel de sécurité nationale dont les éléments ne sont pas publics (hypothèse retenue par Pékin, non démontrée publiquement).",
+        "Otage diplomatique : détention utilisée comme levier dans les relations sino-américaines (hypothèse suggérée par la désignation américaine, non démontrée).",
+        "Procédure ordinaire de contrôle visant un chercheur étranger travaillant sur la Birmanie, sans lien particulier avec la politique américaine.",
+        "Explication banale : information partielle dans les premiers jours, la détention n'ayant été rendue publique que le 11 juin (date déduite)."
+      ],
+      "dossier": "min-zin-detention-chine-2026",
+      "tags": [
+        "Chine",
+        "détention",
+        "espionnage présumé",
+        "wrongfully detained",
+        "Birmanie",
+        "ressortissant américain",
+        "sécurité nationale"
+      ],
+      "sources": [
+        {
+          "titre": "China arrests US researcher it says is suspected of 'spying'",
+          "media": "Al Jazeera (avec AFP)",
+          "url": "https://www.aljazeera.com/amp/news/2026/6/12/china-arrests-us-researcher-it-says-is-suspected-of-spying",
+          "date": "2026-06-12"
+        },
+        {
+          "titre": "China rejects US claim that Myanmar analyst wrongfully detained",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/8/21/china-rejects-us-claim-that-myanmar-analyst-wrongfully-detained",
+          "date": "2026-08-21"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
+    },
+    {
       "id": "2026-06-04-ex-enqueteur-eisn-accuse-fuites",
       "date": "2026-06-04",
       "date_precision": "jour",
@@ -19642,6 +20399,79 @@
       "maj": "2026-11-15T09:08:42.140Z"
     },
     {
+      "id": "2026-07-13-avis-conjoint-nsa-fsb-centre-16-routeurs",
+      "date": "2026-07-13",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Selon un avis conjoint NSA, CISA, FBI, DC3 et partenaires, le 16e Centre du FSB exploiterait des routeurs mal configurés",
+      "resume": "Le 13 juillet 2026, la NSA, la CISA, le FBI et le DC3, avec des agences partenaires de plusieurs pays, ont publié un avis conjoint sur la sécurité des routeurs. Selon cet avis, résumé par le NCSC néo-zélandais et par BleepingComputer, des acteurs cyber du 16e Centre du FSB russe balaient Internet à la recherche de routeurs dont le service SNMP accepte des identifiants par défaut ou courants, puis copient leurs fichiers de configuration. Les sources lues ne nomment aucune victime précise.",
+      "details": "Chronologie. Selon l'article de BleepingComputer (publié ce jour-là), l'avis est daté du 13 juillet 2026. Un communiqué de la NSA, non intégré aux sources et non lisible (accès refusé, HTTP 403), n'a pas pu être vérifié : sa date n'est pas établie. La page du NCSC néo-zélandais porte la date du 14 juillet 2026, 10 h 15 heure de Nouvelle-Zélande, soit le 13 juillet en Amérique du Nord. Une date du 9 juillet, avancée sans source identifiée, n'est corroborée ni par la page du NCSC (datée du 14 juillet) ni par l'article de BleepingComputer.\n\nCe que l'avis décrit, selon les deux pages lues. Acteurs : 16e Centre du FSB (« Center 16 »). Mode opératoire principal : balayage de plages d'adresses pour trouver des routeurs dont le service SNMP accepte des chaînes communautaires par défaut ou courantes, puis copie des fichiers de configuration, transférés notamment par TFTP vers des serveurs contrôlés par les acteurs. Moins souvent : exploitation de failles de Cisco (fonction Smart Install, CVE-2018-0171, exploitée selon BleepingComputer depuis novembre 2021; CVE-2008-4128 également citée par le NCSC) et de portails de gestion d'équipements réseau. Secteurs cités comme ciblés : télécommunications, base industrielle de défense, énergie, services financiers, administrations (surtout étatiques et locales), santé. Mesures recommandées : désactiver Cisco Smart Install, passer de SNMPv1/v2 à SNMPv3, utiliser des mots de passe uniques par équipement, restreindre les objets SNMP accessibles, filtrer SNMP et TFTP au périmètre, appliquer les correctifs et remplacer les équipements en fin de vie.\n\nPartenaires. Le NCSC néo-zélandais liste 19 agences partenaires de 13 pays (dont Australie, Canada, Royaume-Uni, France, Italie, Pologne, Suède, Finlande, Estonie, Danemark et Tchéquie). BleepingComputer parle de 15 agences en plus de la NSA, du FBI et de la CISA. Le décompte diffère selon les sources.\n\nNon vérifié. Le PDF de l'avis (ic3.gov) n'a pas pu être lu, et le site cyber.gov.au n'a pas répondu : le détail technique de l'attribution n'est donc pas vérifié à la source primaire.\n\nLien avec un autre fait du même jour. La France a attribué le même jour une campagne cyber au FSB; selon Solutions numériques, la désignation vise le 16e Centre (fiche 2026-07-13-fr-attribution-fsb-campagne-cyber, fondée sur d'autres sources). Les deux faits ne sont pas identiques : intrusions visant des ministères et entreprises françaises d'un côté, exploitation de routeurs de l'autre. Les sources lues n'établissent pas de lien entre les deux.\n\nSuspicion 4 : implication étrangère alléguée par des organismes officiels, sans preuve publique complète. Fiabilité élevée : avis officiel de plusieurs agences, repris de façon concordante par le NCSC néo-zélandais et par BleepingComputer. Aucune personne n'est nommée.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Routeurs et équipements réseau (pays des victimes non précisés par les sources)",
+      "province": null,
+      "pays": "Non précisé",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "FSB (16e Centre)",
+        "Russie"
+      ],
+      "cibles": [
+        "Opérateurs de télécommunications",
+        "Base industrielle de défense",
+        "Secteur de l'énergie",
+        "Services financiers",
+        "Administrations, surtout étatiques et locales",
+        "Santé et santé publique"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le 16e Centre du FSB est nommé par plusieurs agences américaines et partenaires le jour même où la France attribue une campagne cyber au même centre (désignation rapportée par Solutions numériques) : démarches coordonnées ou simple coïncidence de calendrier, à vérifier.",
+        "L'avis ne nomme aucune victime et ne dit pas si des réseaux américains ont été compromis; les secteurs cités sont génériques. Le lien avec les États-Unis tient à l'émetteur de l'avis et à l'objet de la protection, non à un incident précis situé sur le territoire américain.",
+        "Les failles citées remontent à 2008 et 2018, et l'exploitation de Smart Install est décrite depuis 2021 : l'avis décrit un mode opératoire ancien et persistant, sans incident nouveau identifié.",
+        "Le décompte des agences partenaires diffère selon les sources (15 agences en plus de la NSA, du FBI et de la CISA, ou 19 agences de 13 pays)."
+      ],
+      "hypotheses": [
+        "Avis de prévention sans incident nouveau : les agences diffusent des consignes de durcissement des routeurs à des opérateurs critiques, pratique courante.",
+        "Démarche concertée avec les partenaires européens, publiée le même jour que la mesure française, sans lien opérationnel entre les deux campagnes.",
+        "Activité réelle mais déjà connue et réexposée : les techniques décrites (SNMP à identifiants par défaut, Cisco Smart Install) sont anciennes et largement documentées.",
+        "Attribution imprécise : certaines compromissions pourraient relever d'autres acteurs utilisant des techniques proches."
+      ],
+      "dossier": null,
+      "tags": [
+        "FSB",
+        "16e Centre",
+        "routeurs",
+        "SNMP",
+        "Cisco",
+        "avis conjoint",
+        "NSA",
+        "CISA"
+      ],
+      "sources": [
+        {
+          "titre": "Improve router hygiene to protect against Russian state-sponsored targeting",
+          "media": "NCSC-NZ (Nouvelle-Zélande)",
+          "url": "https://www.ncsc.govt.nz/alerts/improve-router-hygiene-to-protect-against-russian-state-sponsored-targeting",
+          "date": "2026-07-14"
+        },
+        {
+          "titre": "US and allies share defense tips against Russian hackers targeting critical infrastructure",
+          "media": "BleepingComputer",
+          "url": "https://bleepingcomputer.com/news/security/us-and-allies-share-defense-tips-against-russian-hackers-targeting-critical-infrastructure",
+          "date": "2026-07-13"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.895Z",
+      "maj": "2026-12-03T15:50:14.895Z"
+    },
+    {
       "id": "2026-07-13-belarus-repression-diaspora",
       "date": "2026-07-13",
       "date_precision": "jour",
@@ -19998,6 +20828,65 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.507Z",
       "maj": "2026-11-16T11:45:07.046Z"
+    },
+    {
+      "id": "2026-07-16-iran-liberation-citoyenne-americaine",
+      "date": "2026-07-16",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Iran : libération annoncée d'une femme ayant la citoyenneté américaine, détenue depuis décembre 2024",
+      "resume": "Selon The Jerusalem Post (article du 16 juillet 2026), le président Donald Trump a annoncé sur Truth Social la libération par l'Iran d'une femme de nationalité américaine détenue en Iran depuis décembre 2024. Selon Trump, elle se trouve désormais hors d'Iran et en bon état, et il présente cette libération comme un geste de bonne volonté de l'Iran. L'article ne nomme pas la personne et ne mentionne aucune confirmation des autorités iraniennes.",
+      "details": "Chronologie (source principale : The Jerusalem Post, 16 juillet 2026) : détention en Iran depuis décembre 2024 selon l'article; annonce de Donald Trump sur Truth Social, reprise par le Post. L'article indique que l'annonce est intervenue un mercredi, sans date précise; le mercredi précédant la publication du jeudi 16 juillet est le 15 juillet 2026 (inférence). La date exacte de l'annonce n'est donc pas établie, et la date de la fiche est celle de la publication.\n\nQui a dit quoi : Donald Trump affirme la libération, la sortie d'Iran et l'état de santé de la personne. Aucune déclaration iranienne n'est citée dans l'article consulté. Le Post renvoie à un article du New York Times de août 2025 qui décrit la personne comme une Iranienne-américaine; ce NYT n'a pas été lu directement.\n\nÉtat judiciaire : selon le New York Times (août 2025), cité par le Post, la personne avait été inculpée d'espionnage; elle travaillait pour une entreprise technologique américaine et dirigeait une association pour enfants iraniens. Ces éléments sont des allégations rapportées par un média, non vérifiées dans les sources lues, et non un verdict. Le même article du NYT indiquait qu'elle était déjà sortie de prison, mais que ses passeports lui avaient été confisqués.\n\nInconnu : l'identité de la personne (non nommée dans l'article), les conditions de la libération (Trump parle seulement d'un geste de bonne volonté), un éventuel accord ou échange, la confirmation par Téhéran, la date exacte de l'annonce et le lieu où se trouve la personne aujourd'hui.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Iran (détention); lieu de la libération non précisé",
+      "province": null,
+      "pays": "Iran",
+      "lat": null,
+      "lon": null,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Autorités iraniennes"
+      ],
+      "cibles": [
+        "Ressortissante de nationalité américaine"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "La libération n'est confirmée que par l'annonce du président américain; aucune confirmation iranienne n'apparaît dans l'article consulté.",
+        "Les sources ne concordent pas sur la situation de la personne : détenue depuis décembre 2024 selon l'article de 2026, mais déjà sortie de prison selon le NYT de 2025, ses passeports étant confisqués.",
+        "Une libération présentée comme un « geste de bonne volonté » sans aucune condition publique laisse ouverte la question d'une négociation ou d'un échange.",
+        "La date de l'annonce n'est pas précisée : l'article indique seulement un mercredi, soit probablement le 15 juillet 2026 (inférence), tandis que la fiche retient la date de publication du 16 juillet.",
+        "L'accusation d'espionnage n'est rapportée que par un média, à partir d'un article de 2025 non vérifié dans les sources lues."
+      ],
+      "hypotheses": [
+        "Libération négociée par des canaux diplomatiques discrets, sans conditions rendues publiques : hypothèse compatible avec une annonce politique tardive.",
+        "Libération survenue plus tôt, la personne étant déjà hors d'Iran; l'annonce concernerait alors un fait ancien ou marquerait une étape politique.",
+        "Annonce politique anticipée ou simplifiée par le président américain, dont le détail n'est pas encore vérifié par une source officielle.",
+        "Fin d'une mesure administrative (restitution des passeports ou levée d'une interdiction de sortie), sans lien avec un échange : explication banale, compatible avec la situation décrite par le NYT."
+      ],
+      "dossier": null,
+      "tags": [
+        "iran",
+        "ressortissant-americain",
+        "detention",
+        "liberation",
+        "trump"
+      ],
+      "sources": [
+        {
+          "titre": "Libération d'une citoyenne américaine détenue en Iran depuis 2024, annoncée par Donald Trump (traduction du titre anglais)",
+          "media": "The Jerusalem Post",
+          "url": "https://www.jpost.com/middle-east/iran-news/article-902671",
+          "date": "2026-07-16"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
     },
     {
       "id": "2026-07-16-ossnr-capacites-techniques-scrs",
@@ -21391,6 +22280,70 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.495Z",
       "maj": "2026-11-16T11:45:07.042Z"
+    },
+    {
+      "id": "2026-07-27-us-alerte-conjointe-cyberespionnage-russe",
+      "date": "2026-07-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Selon Business AM, une alerte conjointe américaine et alliée décrit un cyberespionnage lié à l'État russe",
+      "resume": "Selon Business AM (article du 27 juillet 2026), une alerte de sécurité conjointe des États-Unis et de plus de dix pays partenaires décrit une campagne de cyberespionnage menée depuis environ un an par des pirates liés à l'État russe, contre des agences gouvernementales, des industriels de la défense et des scientifiques du nucléaire, aux États-Unis et dans d'autres pays de l'OTAN. Selon l'article, la méthode exploite une faille peu courante d'un logiciel de messagerie électronique : un message malveillant suffit à prendre le contrôle d'un compte, sans pièce jointe ni lien. L'article ne nomme ni l'agence émettrice de l'alerte, ni sa date, ni ne donne de lien vers l'avis original.",
+      "details": "Source unique lue : l'article de Business AM, lu par extraction automatique de la page (synthèse, et non texte intégral). La date retenue est celle de la révélation dans l'article, non celle de l'alerte, qui n'est pas identifiée.\n\nFaits rapportés : selon l'article, la campagne vise à obtenir des renseignements sur les technologies de défense et sur la recherche en fusion nucléaire. Les pirates auraient accès à des listes de contacts complètes et à jusqu'à 90 jours d'historique de courriels.\n\nQui dit quoi : selon Dan Jarvis, présenté comme ministre britannique de la Sécurité, Moscou affinerait ces outils en Ukraine avant de les utiliser contre des cibles de l'OTAN. Brett Leatherman, de la division cybercriminalité du FBI, observe une nouvelle hausse des cyberattaques russes contre les États-Unis, après une accalmie au début de l'invasion de l'Ukraine. Les services de renseignement néerlandais sont cités sans nom précis. Selon des experts non nommés, la finalité serait de renforcer les capacités militaires russes dans le conflit avec l'Ukraine : il s'agit d'une appréciation, non d'un constat.\n\nSuites judiciaires alléguées : selon l'article, un ressortissant russe de 30 ans, soupçonné d'avoir participé au complot, aurait été arrêté en Thaïlande l'année précédente, puis transféré à Boston pour y être jugé. L'article ne donne ni nom, ni acte d'inculpation, ni décision de justice. Cette personne est présumée innocente.\n\nContexte cité sans détail ni date : les services néerlandais auraient découvert un piratage de caméras de sécurité au sein de l'OTAN, utilisé pour suivre les livraisons militaires à l'Ukraine. Ce point relève d'un autre fait et n'est pas repris dans cette fiche.\n\nRecoupement : ne pas confondre avec la mise à jour du FBI et de la CISA du 26 juin 2026 sur les clés de sauvegarde de messageries (2026-06-26-fbi-cisa-cles-sauvegarde-messageries-russie) ni avec l'attribution française au FSB du 13 juillet 2026 (2026-07-13-fr-attribution-fsb-campagne-cyber). Ces fiches portent sur d'autres faits, à d'autres dates et sur d'autres sources; un lien éventuel n'est pas établi dans les sources lues.\n\nInconnus : date et référence de l'alerte originale, agence ou agences émettrices, liste des pays partenaires, nom de la faille et du logiciel, nombre de victimes, et identité de la cellule russe (non nommée).",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Cyberespace (cibles aux États-Unis et dans des pays de l'OTAN, selon l'article)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Agences gouvernementales",
+        "Industriels de la défense",
+        "Scientifiques du nucléaire",
+        "Pays membres de l'OTAN"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Source unique et secondaire : aucune alerte originale n'est citée, ni son émetteur, ni sa date, ni de lien; l'existence même de l'avis n'est pas vérifiée dans les sources lues.",
+        "Pour une alerte conjointe américaine et alliée, l'absence de référence d'avis et de lien est inhabituelle et fragilise le fait rapporté.",
+        "L'attribution à l'État russe ne s'accompagne d'aucun nom d'unité, de groupe ni de mode opératoire détaillé dans l'article.",
+        "Le FBI n'est représenté que par un responsable de sa division cybercriminalité, et non par un avis officiel du FBI ou de la CISA.",
+        "La durée (environ un an), la faille exploitée et les volumes de données (90 jours de courriels, listes de contacts) ne sont confrontés à aucune source technique publique."
+      ],
+      "hypotheses": [
+        "Alerte réelle des autorités américaines et partenaires sur une campagne d'espionnage attribuée à des acteurs russes, que le média reprend sans l'avoir vérifiée.",
+        "Synthèse d'un ou de plusieurs avis existants, dont certains déjà consignés dans le registre en juin et juillet 2026 (FBI et CISA, France), regroupés ou mal datés.",
+        "Attribution à la Russie non démontrée publiquement : les intrusions pourraient relever de prestataires ou d'acteurs privés, ou d'un autre État utilisant des outils comparables.",
+        "Article de presse spécialisée qui amplifie un thème d'actualité (la menace russe sur la défense) avec des éléments extrapolés."
+      ],
+      "dossier": null,
+      "tags": [
+        "Russie",
+        "cyberespionnage",
+        "OTAN",
+        "alerte conjointe",
+        "nucléaire",
+        "messagerie électronique",
+        "Business AM"
+      ],
+      "sources": [
+        {
+          "titre": "La Russie vise les secrets de défense et nucléaires américains et de l'OTAN",
+          "media": "Business AM (édition française)",
+          "url": "https://fr.businessam.be/?p=267674",
+          "date": "2026-07-27"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.893Z",
+      "maj": "2026-12-03T15:50:14.893Z"
     },
     {
       "id": "2026-07-28-fr-big-lettres-mir-guadeloupe",
@@ -22983,6 +23936,62 @@
       "maj": "2026-11-15T09:08:42.141Z"
     },
     {
+      "id": "2026-08-11-russie-grace-robert-gilman-ancien-marine",
+      "date": "2026-08-11",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Robert Gilman, ancien Marine américain détenu en Russie, libéré pour raisons humanitaires et sans échange, selon Washington",
+      "resume": "Le 11 août 2026, le gouvernement américain a annoncé la libération de Robert Gilman, ancien Marine américain détenu en Russie depuis 2022, selon l'AFP. Selon Donald Trump, cité par l'AFP, la Russie a accepté de le libérer « en grande partie pour des raisons humanitaires ». Un responsable américain non identifié affirme que cette libération « ne fait pas partie d'un échange » et qu'aucune autre concession n'a été faite. L'article ne rapporte pas de déclaration officielle russe.",
+      "details": "Chronologie selon l'AFP (dépêche du 11 août 2026, à 23 h 26, republiée par The Times of Israel, édition française) :\n\n- 2022 : selon l'article, Robert Gilman, citoyen américain décrit comme ancien Marine, est condamné par un tribunal du sud-ouest de la Russie à quatre ans et demi de prison pour « violences » envers un policier.\n- Selon l'article, la peine est ensuite étendue à 10 ans « pour violence envers le personnel pénitentiaire »; la date et le tribunal de cette décision ne sont pas précisés.\n- 11 août 2026 : le département d'État annonce la libération. Donald Trump la confirme sur Truth Social : après ses « discussions avec le président (Vladimir) Poutine », la Russie a accepté de le libérer « en grande partie pour des raisons humanitaires ».\n- Dans un communiqué, Marco Rubio affirme que Gilman « est sur le chemin du retour afin d'être réunifié avec sa famille ».\n\nContrepartie : un responsable américain non identifié affirme que la libération ne fait pas partie d'un échange et qu'aucune autre concession n'a été faite.\n\nSanté : l'article rapporte des inquiétudes. Selon sa sœur, Lexie Hudson, son état de santé s'était gravement détérioré; selon l'ONG Global Reach, il avait été transféré le 30 juin, dans un état « critique », d'un hôpital pénitentiaire vers un hôpital civil.\n\nCe qui reste inconnu : la date et le tribunal de l'aggravation de la peine, le fondement juridique de la libération (l'article ne parle pas de grâce), la position officielle du Kremlin et l'état de santé de l'intéressé à sa libération.\n\nÉvaluation : les condamnations rapportées ont été prononcées par des tribunaux russes; le registre ne les vérifie pas et les présente comme rapportées. Fiabilité moyenne : les détails judiciaires reposent sur une seule dépêche reprise par un média, et seules les déclarations américaines confirment la libération. Suspicion 2 : incident inhabituel, sans attribution russe à une opération visant le ressortissant dans l'article.",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Russie (détention et condamnation); annonce de la libération à Washington",
+      "province": null,
+      "pays": "Russie",
+      "lat": null,
+      "lon": null,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Ressortissant américain Robert Gilman, ancien Marine"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "La peine rapportée est passée de quatre ans et demi à 10 ans, sans date ni tribunal précisés; l'article attribue l'aggravation à un autre motif (« violence envers le personnel pénitentiaire »), sans lien explicite avec la condamnation de 2022.",
+        "Washington affirme qu'il n'y a pas eu de contrepartie, mais cette affirmation vient d'un responsable non identifié; l'article ne rapporte aucune version russe, alors que Donald Trump évoque des « discussions » avec Vladimir Poutine.",
+        "La justification humanitaire vient du président américain, tandis que les inquiétudes sur la santé de l'intéressé viennent de sa famille et d'une ONG, non des autorités russes."
+      ],
+      "hypotheses": [
+        "Libération humanitaire ordinaire, motivée par la santé du détenu ou par une demande de sa famille, sans lien avec la diplomatie entre les deux États.",
+        "Négociation bilatérale discrète ayant abouti à la libération avec une contrepartie non rendue publique; le démenti américain ne prouve pas l'absence de contrepartie.",
+        "Geste politique unilatéral de Moscou dans le contexte des relations américano-russes, sans contrepartie formelle."
+      ],
+      "dossier": null,
+      "tags": [
+        "Russie",
+        "ressortissant américain",
+        "détention",
+        "libération humanitaire",
+        "ancien Marine"
+      ],
+      "sources": [
+        {
+          "titre": "La Russie libère un ancien Marine pour raisons « humanitaires »",
+          "media": "The Times of Israel (édition française), dépêche AFP",
+          "url": "https://fr.timesofisrael.com/la-russie-libere-un-ancien-marine-pour-raisons-humanitaires/",
+          "date": "2026-08-11"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.893Z",
+      "maj": "2026-12-03T15:50:14.893Z"
+    },
+    {
       "id": "2026-08-11-troisieme-panne-fibre-nord-cb-citywest",
       "date": "2026-08-11",
       "date_precision": "jour",
@@ -24340,6 +25349,73 @@
       "maj": "2026-11-15T22:23:29.268Z"
     },
     {
+      "id": "2026-08-20-min-zin-designe-wrongfully-detained",
+      "date": "2026-08-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Min Zin, citoyen américain détenu en Chine pour soupçon d'espionnage, désigné « wrongfully detained » par Washington",
+      "resume": "Selon CNN (repris par KVIA) et Reuters (repris par NBC News), Min Zin, spécialiste de la Birmanie et citoyen américain, a été arrêté le 3 juin 2026 à son arrivée en Chine, où il venait assister à une conférence à l'université de Kunming. Les autorités chinoises le disent soupçonné d'espionnage et de mise en danger de la sécurité nationale. Le 20 août 2026, le secrétaire d'État Marco Rubio l'a désigné « wrongfully detained », une qualification officielle du gouvernement américain, qui juge la détention injustifiée.",
+      "details": "Chronologie. 3 juin 2026 : arrestation à l'arrivée en Chine, selon CNN et Reuters; Reuters précise qu'il a été retenu à l'intérieur d'un aéroport du Yunnan, après un voyage pour une conférence à Kunming. Juin 2026 : le ministère chinois des Affaires étrangères confirme l'arrestation et dit le soupçonner d'espionnage, selon Reuters. 20 août 2026 : désignation par le secrétaire d'État Marco Rubio, annoncée par un haut responsable du Département d'État (KVIA et NBC News).\n\nQui dit quoi. Selon Reuters, le ministère chinois des Affaires étrangères dit le soupçonner d'espionnage et de mise en danger de la sécurité nationale. Selon un haut responsable américain cité par Reuters, les autorités du Yunnan auraient indiqué à l'ambassade des États-Unis qu'il fait l'objet d'une enquête pénale pour mise en danger de la sécurité nationale. Selon Reuters, la Chine affirme traiter ces affaires selon le droit et qu'il n'existe pas de cas de détention arbitraire dans le pays; l'article ne reproduit pas de réponse de l'ambassade chinoise à la désignation américaine. Le gouvernement américain estime que la détention est injustifiée.\n\nÉtat judiciaire. Les sources lues ne signalent ni acte d'accusation ni procès, seulement une enquête. Elles ne signalent pas non plus de libération.\n\nCe qui reste inconnu. La nature exacte de l'accusation, le lieu précis de l'arrestation, les conditions de détention, et les éléments avancés par Pékin à l'appui de ses soupçons. Le communiqué du Département d'État n'a pas pu être consulté (accès refusé par le site).",
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Yunnan, Chine (aéroport, à l'arrivée; conférence prévue à Kunming)",
+      "province": null,
+      "pays": "Chine",
+      "lat": 25.04,
+      "lon": 102.72,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Autorités chinoises"
+      ],
+      "cibles": [
+        "Ressortissant américain Min Zin, spécialiste de la Birmanie"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "L'accusation d'espionnage n'est assortie d'aucune preuve publique dans les sources lues, et aucune accusation formelle n'est signalée.",
+        "Les formulations diffèrent : enquête pénale pour mise en danger de la sécurité nationale, selon un haut responsable américain cité par Reuters (autorités du Yunnan), soupçon d'espionnage selon le ministère des Affaires étrangères; la qualification exacte reste floue.",
+        "La date d'arrestation varie selon les sources : 3 juin 2026 dans les deux articles lus; une recherche signale le 6 juin (ABC News), non vérifié.",
+        "L'article KVIA attribue la désignation à Marco Rubio; l'adresse (URL) du communiqué du Département d'État lié dans cet article nomme un secrétaire adjoint, Dylan Johnson. Le communiqué lui-même n'a pas pu être consulté (HTTP 403), et l'article NBC ne cite pas ce nom. Les deux peuvent être compatibles : décision du secrétaire, annoncée par un responsable.",
+        "La page KVIA (reprise d'une dépêche CNN) porte une date de publication du 19 juillet 2024, alors que l'entrée Min Zin est datée de 2026; sa date de source n'est donc pas retenue (champ laissé vide)."
+      ],
+      "hypotheses": [
+        "Contrôle de sécurité à l'arrivée qui s'est prolongé, sans dossier d'espionnage fondé (explication banale).",
+        "Recherche ou propos universitaires jugés sensibles par les autorités chinoises, sans activité de renseignement au sens strict.",
+        "Détention utilisée dans le contexte des relations sino-américaines, sans lien direct avec le travail universitaire de la personne.",
+        "Activité de renseignement réelle, dont les autorités chinoises n'ont rendu publique aucune preuve."
+      ],
+      "dossier": "min-zin-detention-chine-2026",
+      "tags": [
+        "Chine",
+        "Min Zin",
+        "détention",
+        "espionnage allégué",
+        "wrongfully detained",
+        "ressortissant américain",
+        "Yunnan"
+      ],
+      "sources": [
+        {
+          "titre": "Detained Americans Fast Facts (fiche de référence CNN, reprise par KVIA)",
+          "media": "KVIA (CNN Newsource)",
+          "url": "https://kvia.com/?p=1261697",
+          "date": null
+        },
+        {
+          "titre": "US designates Min Zin, American scholar held by China, as wrongfully detained",
+          "media": "NBC News (Reuters)",
+          "url": "https://www.nbcnews.com/world/asia/us-designates-min-zin-american-scholar-held-china-wrongfully-detained-rcna593500",
+          "date": "2026-08-20"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
+    },
+    {
       "id": "2026-08-21-glengarry-eisn-adolescent-menace-potentielle",
       "date": "2026-08-21",
       "date_precision": "jour",
@@ -24735,6 +25811,72 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T21:38:50.827Z",
       "maj": "2026-11-15T21:38:51.228Z"
+    },
+    {
+      "id": "2026-08-24-us-tresor-sanctionne-cinq-pirates-iraniens-mois",
+      "date": "2026-08-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le Trésor américain sanctionne cinq Iraniens qu'il accuse de piratage pour le compte du MOIS",
+      "resume": "Le 24 août 2026, le Trésor américain a annoncé des sanctions contre cinq ressortissants iraniens, dont quatre sont présentés comme participant à une opération de piratage dirigée par le ministère iranien du Renseignement et de la Sécurité (MOIS). Selon le Trésor, ces intrusions ont visé des entreprises énergétiques, des sous-traitants de défense, des établissements de santé, des entreprises technologiques et des institutions financières américaines. L'article ajoute que plusieurs bureaux gouvernementaux locaux, d'État et fédéraux auraient aussi été compromis à l'été 2024 (formulation conditionnelle). Selon l'article, quatre des cinq personnes avaient été inculpées la semaine précédente dans l'affaire Mabna, qui vise 17 acteurs.",
+      "details": "Source lue : article de Route Fifty (David DiMolfetta) publié le 26 août 2026, qui cite le communiqué du Trésor (réf. sb0613). Le communiqué lui-même n'a pas été consulté. La date du 24 août vient de la légende d'une photo de la conférence de presse du Trésor; l'article indique une annonce « un lundi ».\n\nPersonnes désignées par le Trésor : Keyvan Fayyaz Ghareh Blagh, Saber Shahbazi Balujeh et Mohammad Reza Kadkhoda'i (selon le Trésor, les trois auraient mené la plupart des intrusions); Mojtaba Ghal'eh-Kuhi (dirigeant du groupe depuis au moins 2023, avec Behzad Mesri, qui est sanctionné depuis 2018 mais ne fait pas partie des cinq); Arman Kahzadian (membre présumé du réseau, spécialisé dans le vol d'actifs numériques, avec la prise de contrôle d'un portefeuille bitcoin de plus de 30 000 $ en 2023). Selon le Trésor, Balujeh aurait aussi volé en 2025, avec Ghal'eh-Kuhi, des données d'une entreprise de télécoms iranienne.\n\nCalendrier et périmètre selon le Trésor : intrusions depuis fin 2023 dans les secteurs énergétique, de la défense, de la santé, de la technologie et de la finance américains. À l'été 2024, plusieurs bureaux gouvernementaux locaux, d'État et fédéraux « auraient été » compromis (formulation conditionnelle dans l'article, sans source nommée). Les cinq désignations font partie d'un ensemble d'environ 60 personnes, entreprises et navires visés (programmes nucléaire et balistique, commerce pétrolier, opérations de piratage).\n\nAutre attribution : dans l'affaire Mabna, les procureurs (ministère de la Justice, cités par l'article) décrivent l'Institut Mabna, firme basée à Téhéran, comme menant des opérations de piratage à la demande des Gardiens de la révolution islamique (CGRI) et d'autres partenaires iraniens. Le Trésor, lui, parle du MOIS; l'article ne commente pas cet écart. Universités, agences publiques et entreprises figurent parmi les cibles relevées par les procureurs.\n\nInfrastructures d'eau : l'article ne relie pas ces désignations aux intrusions visant des services d'eau. Il indique que le CISA et le FBI ont récemment aidé des services d'eau à se rétablir après des cyberattaques ayant touché au moins 12 États, et que des responsables non nommés soupçonnent des pirates liés à l'Iran; le CISA n'a pas publiquement attribué ces intrusions. Aucune des cinq personnes n'est reliée à ces attaques.\n\nPrésomption d'innocence : ce sont des désignations de sanctions, non un verdict. Les personnes nommées sont présumées innocentes. L'article ne mentionne aucun verdict et ne date pas les inculpations (« la semaine précédente »); voir la fiche du 18 août 2026 pour cette date.\n\nFiabilité moyenne : une seule source lue, un média reconnu qui cite le communiqué du Trésor. Le texte du communiqué et de l'acte d'accusation n'a pas été consulté directement, et l'article a été lu via un outil de résumé : les noms et les dates sont à recouper avec le communiqué sb0613 avant toute reprise.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis (aucun État précis; annonce du Trésor américain)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "MOIS (ministère iranien du Renseignement et de la Sécurité), selon le Trésor amé",
+        "Cinq ressortissants iraniens désignés par le Trésor (noms dans les détails)"
+      ],
+      "cibles": [
+        "Entreprises énergétiques américaines",
+        "Sous-traitants de défense américains",
+        "Établissements de santé américains",
+        "Entreprises technologiques américaines",
+        "Institutions financières américaines",
+        "Bureaux gouvernementaux locaux, d'État et fédéraux (selon l'article, formulation conditionnelle)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Attribution divergente : le Trésor désigne le MOIS, alors que les procureurs de l'affaire Mabna attribuent des opérations de même nature au CGRI (voir la fiche du 18 août 2026). L'article n'explique pas cet écart.",
+        "Le Trésor souligne un intérêt de profit personnel important et présente le vol de données de 2025 chez une entreprise iranienne comme une primauté donnée à l'argent sur le travail pour Téhéran : le profil mêle opération d'État et criminalité à gages.",
+        "Les intrusions décrites datent de fin 2023 à 2025, alors que les désignations sont annoncées en 2026, dans un ensemble d'environ 60 désignations. Le délai et le regroupement ne sont pas expliqués dans l'article.",
+        "L'article rapproche ces sanctions des attaques contre les services d'eau sans les relier : cette proximité n'est pas un lien établi."
+      ],
+      "hypotheses": [
+        "Suite judiciaire ordinaire : quatre des cinq personnes désignées sont déjà inculpées dans l'affaire Mabna (17 acteurs selon l'article), élargie en août 2026; les sanctions ajoutent une mesure administrative à ce dossier.",
+        "Opération de cyberespionnage pilotée par le MOIS, comme l'affirme le Trésor.",
+        "Réseau de pirates à gages travaillant d'abord pour leur profit, avec un lien de commandement plus lâche que celui présenté par les autorités américaines; le Trésor évoque lui-même en partie cette motivation.",
+        "Annonce groupée d'environ 60 désignations dans un contexte de tensions, plutôt que réaction à une nouvelle découverte d'intrusion."
+      ],
+      "dossier": null,
+      "tags": [
+        "sanctions",
+        "Trésor américain",
+        "piratage",
+        "Iran",
+        "MOIS",
+        "infrastructures critiques",
+        "affaire Mabna"
+      ],
+      "sources": [
+        {
+          "titre": "Treasury sanctions Iranian hackers tied to critical infrastructure breaches",
+          "media": "Route Fifty (David DiMolfetta)",
+          "url": "https://www.route-fifty.com/cybersecurity/2026/08/treasury-sanctions-iranian-hackers-tied-critical-infrastructure-breaches/415643/",
+          "date": "2026-08-26"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.895Z",
+      "maj": "2026-12-03T15:50:14.895Z"
     },
     {
       "id": "2026-08-25-avis-menace-pannun-fbi-grc",
@@ -30006,6 +31148,69 @@
       "maj": "2026-11-15T21:53:19.601Z"
     },
     {
+      "id": "2026-10-14-x-suspend-13000-comptes-iran-chine-russie",
+      "date": "2026-10-14",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "X suspend plus de 13 000 comptes reliés, selon elle, à l'Iran, à la Chine et à la Russie (politique américaine)",
+      "resume": "Selon Middle East Eye (15 octobre 2026), qui reprend l'annonce publiée par la plateforme X le 14 octobre, X a suspendu plus de 13 000 comptes répartis entre trois opérations d'influence présumées, qu'elle relie à l'Iran, à la Chine et à la Russie. Selon X, ces comptes publiaient et amplifiaient des contenus sur la politique américaine visant des candidats et des personnalités de tout l'éventail politique. Selon l'article, la politique d'authenticité de X est au centre de ce travail, qu'il replace dans la perspective des élections de mi-mandat de 2026, sans dire que ces opérations visaient ce scrutin.",
+      "details": "14 octobre 2026 : X annonce la suspension de plus de 13 000 comptes, liés à trois réseaux qu'elle juge inauthentiques. Selon l'article, la plateforme dit les avoir repérés par des balayages proactifs et des enquêtes, ainsi que par les méthodes de détection de son équipe de sûreté. Elle rappelle sa politique d'intégrité civique, son système de Notes de communauté, les signalements des utilisateurs et les étiquettes qu'elle peut apposer sur les publications.\n\n15 octobre 2026 : Middle East Eye rapporte l'annonce dans un fil en direct consacré à la guerre contre l'Iran. L'article ne donne ni la répartition des comptes par pays ni les éléments qui relient chaque réseau à un État. Il ne cite ni le gouvernement américain ni de chercheurs indépendants.\n\nCe qui reste inconnu : le nombre de comptes par pays, les candidats et publications visés, la portée réelle des contenus et la réaction éventuelle des autorités américaines.",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Réseau social X (cyberespace), débat politique américain",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Iran (selon X)",
+        "Chine (selon X)",
+        "Russie (selon X)"
+      ],
+      "cibles": [
+        "Conversation politique américaine sur X",
+        "Candidats et personnalités politiques de tout l'éventail politique"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "L'attribution des trois réseaux à l'Iran, à la Chine et à la Russie repose sur l'affirmation de X; l'article ne décrit pas les éléments qui relient chaque réseau à un État et ne cite aucune confirmation des autorités américaines.",
+        "X ne précise pas la répartition des 13 000 comptes entre les trois réseaux, ni leur portée ni le contenu exact qu'ils ont publié.",
+        "Aucun chercheur indépendant n'est cité, ce qui empêche de vérifier l'ampleur réelle de l'opération à partir de cette seule source.",
+        "Un lien avec le signalement de Graphika du 30 octobre 2026 (faux électeurs américains sur X, probablement liés à la Chine) est possible mais non établi : l'article est antérieur de deux semaines et ne mentionne pas ce rapport.",
+        "Suspicion 3 (indices crédibles, sans confirmation) : l'annonce vient d'une plateforme qui dit avoir enquêté et qui relie les comptes à trois États; ces indices sont crédibles mais non vérifiés, et l'article n'en donne aucun détail. Fiabilité moyenne : l'annonce de X et son chiffre sont correctement rapportés par le média, mais l'attribution repose sur une seule source, X."
+      ],
+      "hypotheses": [
+        "Retrait de comptes annoncé par la plateforme elle-même, sans élément vérifiable sur les acteurs : l'annonce peut relever de sa politique d'authenticité, sans que l'attribution à trois États soit démontrée.",
+        "Opérations d'influence réelles de plusieurs États, cohérentes avec d'autres signalements publics sur l'ingérence dans la campagne de mi-mandat (fiches 2026-10-21-russie-cible-democrates-soutiens-ukraine-mi-mandat et 2026-10-30-us-spamouflage-graphika-faux-electeurs-x).",
+        "Attribution simplifiée : une partie des comptes peut avoir été détournée ou revendue, ou avoir des origines diverses, ce qui fragiliserait le regroupement sous trois États."
+      ],
+      "dossier": null,
+      "tags": [
+        "X",
+        "réseaux inauthentiques",
+        "Iran",
+        "Chine",
+        "Russie",
+        "élections de mi-mandat",
+        "politique américaine"
+      ],
+      "sources": [
+        {
+          "titre": "X suspends 13,000 accounts linked to Iran, China and Russia targeting US (fil en direct)",
+          "media": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/live-blog/live-blog-update/x-suspends-13000-accounts-linked-iran-china-and-russia-targeting-us",
+          "date": "2026-10-15"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
+    },
+    {
       "id": "2026-10-15-discover-tech-publicites-logiciels-espions",
       "date": "2026-10-15",
       "date_precision": "jour",
@@ -31952,6 +33157,68 @@
       "maj": "2026-11-15T21:38:51.230Z"
     },
     {
+      "id": "2026-10-27-pentagone-drones-sabotage-bases-americaines",
+      "date": "2026-10-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le Pentagone s'inquiète des drones contre ses bases et renforce leur protection, selon The Intercept",
+      "resume": "Selon The Intercept (article de Nick Turse publié le 27 octobre 2026), deux responsables anonymes affirment que de hauts responsables de la défense s'inquiètent de la vulnérabilité des bases américaines, sur le sol national comme à l'étranger, face aux drones bon marché. Selon l'article, Pete Hegseth a déclaré en septembre 2026 que le Pentagone renforçait chaque installation située sur le sol américain contre le sabotage et les drones. Un rapport de l'inspecteur général cité par l'article fait état d'incursions de drones touchant 10 installations et activités du ministère de la Défense.",
+      "details": "Date retenue : 27 octobre 2026, date de publication de l'article. Les propos de Pete Hegseth datent de septembre 2026 et le contrat antidrones de fin septembre 2026. L'article cite un rapport de l'inspecteur général daté de janvier 2026 et un autre rapport plus récent, sans date précise dans le passage consulté; le chiffre de 10 installations n'est rattaché à aucun des deux, de sorte que la date exacte de l'événement n'est pas établie.\n\nMenace perçue : selon deux responsables anonymes, de hauts responsables s'inquiètent de la vulnérabilité des bases américaines aux drones bon marché, aux États-Unis comme à l'étranger. L'article affirme aussi que le Pentagone est réputé gonfler les menaces pour obtenir des financements, tout en jugeant que l'inquiétude des responsables est réelle.\n\nIncidents cités hors du sol américain : le 28 février 2026, une attaque iranienne de missiles et de drones aurait détruit des installations navales à Manama (Bahreïn); le centre d'opérations aériennes combinées d'Al Udeid (Qatar) a été gravement endommagé par des missiles iraniens au début de la guerre. En août 2026, trois drones ont été impliqués à Leipzig-Halle (Allemagne), dont un a touché un avion-cargo transportant de l'aide militaire à l'Ukraine; deux responsables attribuent l'incident à la Russie, que Moscou nie. Selon le renseignement cité, les Gardiens de la révolution iraniens préparaient une attaque de petits drones contre des bombardiers B-1 et du personnel américain à la RAF Fairford (Royaume-Uni); les bombardiers ont été évacués.\n\nIncident cité sur le sol américain : en mars 2026, de petits drones ont survolé la base aérienne de Barksdale (Louisiane), déjà consignée (fiche 2026-03-09-drones-base-aerienne-barksdale).\n\nMesures évoquées, selon l'article : le bureau de Dale R. Marks, secrétaire adjoint à la Guerre pour l'énergie, les installations et l'environnement, a publié un avis spécial. Il s'agit d'une demande d'informations pour des achats à court terme et des stratégies de modernisation, non d'une décision; l'avis évoque des matériaux avancés, le camouflage des installations, le masquage de leurs signatures thermiques et électromagnétiques et leur enfouissement. Pete Hegseth présente l'initiative FORTRESS America comme une politique d'assurance nationale pour le territoire, avec des bases produisant leur propre énergie; un ancien analyste du Pentagone, anonyme, y voit un abandon des civils. Fin septembre 2026, l'US Air Force a attribué un contrat de systèmes antidrones pour la Joint Base McGuire-Dix-Lakehurst (New Jersey); des solutions sont envisagées pour Yokota (Japon), Minot (Dakota du Nord), Battle Creek (Michigan) et Shaw (Caroline du Sud).\n\nChiffres et transparence : un rapport de l'inspecteur général cité par l'article compte 10 installations et activités du DoD touchées par des incursions de drones; un autre fait état de centaines de bâtiments et structures endommagés ou détruits sur des bases dans huit pays. Un responsable américain estime le coût des réparations à plus de 50 millions de dollars, potentiellement bien davantage; le Pentagone ne l'a présenté que dans un briefing classifié. Cinq sénateurs démocrates ont demandé à l'amiral Brad Cooper, chef du CENTCOM, de publier ces coûts. Le CENTCOM et le bureau de Pete Hegseth n'ont pas répondu aux sollicitations de l'article.\n\nRenseignement cité : un mémo daté du 23 octobre 2026, transmis à Fox News et Axios selon l'article, indique que l'Iran a nettement accru ses efforts pour cibler des diplomates et responsables américains; un responsable américain en confirme l'exactitude et doute des motifs de la fuite. Le Département d'État a ordonné de nouvelles réductions de personnel en Jordanie, au Liban, au Qatar, en Arabie saoudite et aux Émirats arabes unis.\n\nLecture : fiche établie à partir de l'article lu par WebFetch (résumé d'extraction, non comparé ligne à ligne au texte source). Les rapports de l'inspecteur général, les documents sénatoriaux et les articles cités n'ont pas été ouverts. Inconnu à ce stade : les auteurs et les dates des incursions sur le sol américain, le détail des rapports de l'inspecteur général, le coût réel des dégâts.",
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Bases et installations militaires américaines, sur le sol national et à l'étranger (plusieurs États et pays cités)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Bases et installations militaires américaines, sur le sol national et à l'étranger"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Incursions de drones signalées sur 10 installations ou activités du ministère de la Défense, selon un rapport de l'inspecteur général cité par l'article; le passage consulté ne dit ni quand ni par qui ces incursions ont été menées.",
+        "Coût des dégâts (plus de 50 millions de dollars selon un responsable, potentiellement bien davantage) non publié par le Pentagone, présenté seulement dans un briefing classifié.",
+        "Selon un autre rapport de l'inspecteur général cité par l'article, des centaines de bâtiments et structures ont été endommagés ou détruits sur des bases situées dans huit pays.",
+        "Les incidents concrets cités par l'article sont presque tous hors du sol américain, alors que les mesures de protection annoncées visent surtout les installations sur le sol américain; la source ne démontre pas de lien entre les deux.",
+        "Le CENTCOM (coût total) et le bureau de Pete Hegseth n'ont pas répondu aux demandes de l'article; le passage consulté n'indique aucune réponse à la lettre des cinq sénateurs démocrates."
+      ],
+      "hypotheses": [
+        "Menace réelle : l'article indique que l'inquiétude des responsables est sincère, et plusieurs incidents sont cités.",
+        "Surestimation pour obtenir des financements : l'article présente le Pentagone comme réputé gonfler les menaces pour obtenir des financements, sans l'appliquer explicitement à ce cas.",
+        "Vols de drones de loisir ou non autorisés près des bases : explication banale pour les incursions sur le sol américain, à garder tant que leurs auteurs ne sont pas identifiés.",
+        "Acteurs étatiques étrangers (Iran, Russie) : attribués par l'article à des incidents hors des États-Unis (Manama, Al Udeid, Leipzig-Halle, RAF Fairford); aucun lien avec les incursions sur le sol américain n'est établi dans le passage consulté."
+      ],
+      "dossier": "drones-survols-bases-militaires-2026",
+      "tags": [
+        "drones",
+        "bases-militaires",
+        "pentagone",
+        "sabotage",
+        "defense-interieure",
+        "iran",
+        "russie",
+        "etats-unis"
+      ],
+      "sources": [
+        {
+          "titre": "Pentagon Fears Drone Attacks on U.S. and Foreign Bases",
+          "media": "The Intercept",
+          "url": "https://theintercept.com/2026/10/27/pentagon-drone-attacks-military-bases/",
+          "date": "2026-10-27"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.893Z",
+      "maj": "2026-12-03T15:50:14.893Z"
+    },
+    {
       "id": "2026-10-28-onu-embargo-cuba-vote-canada",
       "date": "2026-10-28",
       "date_precision": "jour",
@@ -32297,6 +33564,76 @@
       "maj": "2026-12-03T14:57:08.678Z"
     },
     {
+      "id": "2026-10-30-google-bulletin-influence-t3-chine-russie-etats-unis",
+      "date": "2026-10-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Google : bulletin d'influence T3 2026, chaînes YouTube chinoises, russes et une campagne « liée aux États-Unis »",
+      "resume": "Dans son bulletin du troisième trimestre 2026 sur les opérations d'influence, publié le 30 octobre 2026, Google indique avoir mis fin à des campagnes coordonnées sur ses plateformes entre juillet et septembre. Une campagne qu'il rattache à la Chine (« PRC ») représente 6 103, 3 406 et 4 963 chaînes YouTube retirées en juillet, en août et en septembre. Une campagne que Google rattache aux « États-Unis » (« linked to the United States ») représente 274 chaînes YouTube et un blogue Blogger, en anglais, qui critiquent selon le bulletin un parti politique américain (et, pour la ligne d'août, le gouvernement fédéral). Le bulletin ne cite aucune autorité américaine à l'appui de cette attribution.",
+      "details": "Chronologie : les retraits couvrent juillet, août et septembre 2026. Le bulletin, sans auteur nommé (équipe Trust & Safety, rubrique Safety & Security), est daté du 30 octobre 2026 (dernière mise à jour à la même date). Il ne donne ni total général ni sous-totaux; les chiffres ci-dessous sont ceux des lignes du bulletin. Origine « PRC » (Chine) : 6 103 chaînes YouTube en juillet, 3 406 en août, 4 963 en septembre, campagne décrite comme « en cours » (« ongoing investigation »), en chinois et en anglais; Google indique que ces constats sont cohérents avec ses rapports précédents. Origine « China » (libellé distinct dans le bulletin) : des lignes de juillet à septembre; les deux lignes de juillet (89 chaînes YouTube et 1 blogue; 6 chaînes YouTube et 11 blogues) ont un contenu qui soutient la Chine et critique les États-Unis, selon le bulletin. Le bulletin ne donne pas de total pour cette origine. Origine « United States » : 74 chaînes YouTube et un blogue Blogger en août, puis 180 et 20 chaînes YouTube en septembre (274 chaînes et un blogue au total), en anglais. Russie (« linked to Russia ») : 2 321 chaînes YouTube au total (1 065 en juillet, 821 en août, 435 en septembre); une campagne d'août, en portugais, critique les États-Unis. Iran (« linked to Iran ») : des lignes de juillet à septembre; celle de juillet (4 chaînes YouTube, en anglais) soutient l'Iran et critique Israël et les États-Unis, selon le bulletin. Le bulletin attribue aussi des campagnes à d'autres origines (dont l'Indonésie, l'Inde, l'Azerbaïdjan, le Pakistan et Israël), et d'autres sans origine indiquée. Il ne donne aucun niveau de confiance ni méthodologie détaillée, et cite trois signalements externes (Anthropic, Meta, Amnesty International); Google indique avoir reçu de la part d'Anthropic des pistes qui ont appuyé une enquête. Ce qui reste inconnu : la nature des acteurs derrière la campagne attribuée aux États-Unis, sa portée réelle et le contenu exact des comptes retirés. Ne pas confondre avec la fiche 2026-10-30-us-spamouflage-graphika-faux-electeurs-x (Graphika, plateforme X, autre source).",
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Cyberespace : YouTube, Blogger, Google Ads et Google News",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Acteurs « liés aux États-Unis » (selon Google; nature non précisée)",
+        "Chine, libellée « PRC » (selon Google)",
+        "Chine, libellée « China » (selon Google)",
+        "Russie (selon Google)",
+        "Iran (selon Google)"
+      ],
+      "cibles": [
+        "Un parti politique américain (campagne attribuée aux États-Unis)",
+        "Gouvernement fédéral américain (campagne attribuée aux États-Unis)",
+        "Politique étrangère américaine (campagne chinoise « PRC », selon le bulletin)"
+      ],
+      "statut": "non-verifie",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le bulletin attribue à des acteurs « liés aux États-Unis » une campagne qui critique un parti politique américain (et, en août, le gouvernement fédéral). D'autres lignes, attribuées à la Chine, à la Russie et à l'Iran, critiquent elles aussi les États-Unis ou leur politique étrangère : la campagne « liée aux États-Unis » n'est pas la seule à viser le pays suivi.",
+        "« Linked to » n'établit pas un lien étatique : le bulletin ne dit pas si ces acteurs sont une agence, un prestataire, une entreprise ou des particuliers, ni s'ils agissent pour le compte de l'État.",
+        "Aucune autorité américaine n'est citée à l'appui de cette attribution, et le bulletin ne donne ni méthode détaillée ni niveau de confiance pour ses attributions.",
+        "Le bulletin ne donne pas de total général : les volumes par origine proviennent d'une seule source (Google) et ne mesurent ni l'audience ni l'impact des comptes retirés.",
+        "Niveau de suspicion 3 : le bulletin décrit des réseaux coordonnés retirés par Google, dont plusieurs sont rattachés à la Chine, à la Russie et à l'Iran (« linked to »), sans confirmation d'une autorité; pour la campagne rattachée aux États-Unis, l'implication étrangère n'est pas établie. Fiabilité « moyenne » : source unique, mais de première main (Google publie ses propres retraits et leurs volumes), sans méthode détaillée ni recoupement."
+      ],
+      "hypotheses": [
+        "Attribution imprécise : l'étiquette « United States » peut désigner une origine géographique ou une infrastructure américaine (comptes, hébergement, prestataire) plutôt qu'un acteur étatique américain; le bulletin ne l'explique pas.",
+        "Activité privée ou partisane : des acteurs américains (groupes militants, entreprises de communication politique, particuliers) menant une campagne en ligne sans lien avec l'État.",
+        "Campagne étrangère utilisant un contenu américain pour critiquer un parti ou le gouvernement : hypothèse que le bulletin n'établit pas.",
+        "Portée limitée : sans mesure de l'audience, l'effet réel de ces chaînes sur le débat politique américain peut être faible."
+      ],
+      "dossier": null,
+      "tags": [
+        "Google",
+        "YouTube",
+        "Blogger",
+        "opérations d'influence",
+        "réseaux inauthentiques",
+        "Chine",
+        "Russie",
+        "Iran",
+        "États-Unis",
+        "T3 2026"
+      ],
+      "sources": [
+        {
+          "titre": "Influence Operations Bulletin Q3 2026",
+          "media": "Google (Safety & Security, équipe Trust & Safety)",
+          "url": "https://blog.google/security/influence-operations-bulletin-q3-2026/",
+          "date": "2026-10-30"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.894Z",
+      "maj": "2026-12-03T15:50:14.894Z"
+    },
+    {
       "id": "2026-10-30-haiti-declaration-candidats-sanctionnes",
       "date": "2026-10-30",
       "date_precision": "jour",
@@ -32418,6 +33755,68 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T21:38:50.821Z",
       "maj": "2026-11-15T21:38:51.227Z"
+    },
+    {
+      "id": "2026-10-30-us-lai-chen-espionnage-mss",
+      "date": "2026-10-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Deux ressortissants chinois condamnés à 30 mois pour avoir agi au profit du MSS, selon le DOJ",
+      "resume": "Selon Al Jazeera (31 octobre 2026), qui relaie un communiqué du ministère américain de la Justice (DOJ), Liren « Ryan » Lai, 40 ans, et Yuance Chen, 39 ans, ont plaidé coupable et ont été condamnés chacun à 30 mois de prison, suivis de trois ans de liberté surveillée, pour avoir agi comme agents d'un gouvernement étranger sans en avoir informé le procureur général. Le DOJ affirme qu'ils agissaient pour le ministère chinois de la Sécurité d'État (MSS) : paiements clandestins, tentatives de recrutement de militaires américains et photos d'une installation navale.",
+      "details": "Chronologie selon le DOJ, telle que la rapporte Al Jazeera :\n- Au plus tard en mai 2021 : selon le DOJ, les deux hommes agissent comme agents du MSS.\n- Mai 2022 : ils organisent un paiement de 10 000 dollars en espèces venu de Chine. Des personnes basées aux États-Unis déposent l'argent à un endroit convenu pour qu'un tiers le récupère (« dead drop »).\n- Une opération similaire suit, avec un paiement de 20 000 dollars; le total est d'au moins 30 000 dollars.\n- Ils cherchent à organiser des paiements de ce type en échange d'informations sur la sécurité nationale américaine.\n- Ils tentent de recruter des membres des forces armées américaines pour espionner au profit de Pékin.\n- Ils obtiennent des photos d'une installation navale, de recrues militaires et de marins en service actif. Chen recueille des renseignements personnels sur un employé de la US Navy et tient des dossiers biographiques de militaires, considérés comme des cibles possibles.\n- Juin 2025 : arrestation et inculpation des deux hommes.\n- Plaidoyers de culpabilité, puis condamnation : 30 mois de prison et trois ans de liberté surveillée pour chacun. La source ne nomme ni le tribunal ni la ville, et ne donne pas la date exacte du prononcé.\n\nDOJ : le procureur général adjoint à la Sécurité nationale, John A. Eisenberg, qualifie le dispositif de longue durée, étendu et audacieux.\n\nRapporté par la source : Lai est arrivé aux États-Unis avec un visa de tourisme et aurait recruté Chen, qui a le statut de résident permanent et recevait ensuite ses instructions directement de son officier traitant.\n\nInconnu : nombre de paiements effectivement reçus, nombre de militaires sollicités, identité des officiers traitants, tribunal et date exacte du prononcé.\n\nNiveaux : suspicion 5 (Confirmé), parce que les deux hommes ont été condamnés après plaidoyers de culpabilité et que le DOJ attribue officiellement l'affaire au MSS. Fiabilité moyenne, parce qu'une seule source a été lue : le communiqué du DOJ et le dossier judiciaire n'ont pas été consultés directement.\n\nDate : le communiqué du DOJ est annoncé « un vendredi », sans date calendaire dans la source. L'article étant daté du 31 octobre 2026 (un samedi), la fiche retient le vendredi 30 octobre 2026 comme date de révélation; cette date est une déduction, non écrite dans la source. La date de l'article figure dans les sources.",
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "États-Unis (tribunal et ville non précisés dans la source)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Ministère chinois de la Sécurité d'État (MSS), selon le DOJ"
+      ],
+      "cibles": [
+        "Forces armées américaines (recrutement de militaires en service actif)",
+        "US Navy (photos d'une installation navale, de recrues et de marins; dossier sur un employé)",
+        "Sécurité nationale américaine"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 5,
+      "anomalies": [
+        "La source résume le communiqué du DOJ sans en reproduire le texte : l'attribution au MSS et le détail des paiements ne sont pas vérifiés dans un document judiciaire consulté.",
+        "Le DOJ ne dit pas combien de paiements ont été effectivement réalisés ni combien de personnes ont été sollicitées, alors que l'affaire est présentée comme étendue.",
+        "Les deux hommes ont été arrêtés en juin 2025, mais la condamnation n'est annoncée qu'en octobre 2026, sans que la source explique ce délai.",
+        "La source ne nomme ni le tribunal ni la ville, et la date du prononcé n'est pas connue : la date retenue est celle de l'annonce du DOJ (vendredi 30 octobre 2026, par déduction)."
+      ],
+      "hypotheses": [
+        "Affaire de deux intermédiaires rémunérés, pour 30 000 dollars au total, plutôt que d'un programme d'État à grande échelle : la motivation financière serait alors première.",
+        "Liens réels avec des intermédiaires qui se présentaient comme liés au MSS, sans direction directe de l'État; le DOJ attribue pourtant l'affaire au ministère.",
+        "Plaidoyers de culpabilité négociés : les peines peuvent refléter un accord de plaidoyer, ce qui ne signifie pas que tous les faits décrits par le DOJ ont été établis devant un tribunal."
+      ],
+      "dossier": null,
+      "tags": [
+        "espionnage",
+        "MSS",
+        "Chine",
+        "dead drop",
+        "militaires américains",
+        "US Navy",
+        "plaidoyer de culpabilité",
+        "condamnation"
+      ],
+      "sources": [
+        {
+          "titre": "US jails two Chinese nationals for spying",
+          "media": "Al Jazeera English",
+          "url": "https://aljazeera.com/news/2026/10/31/us-jails-two-chinese-nationals-for-spying",
+          "date": "2026-10-31"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "recherche",
+      "cree": "2026-12-03T15:50:14.893Z",
+      "maj": "2026-12-03T15:50:14.893Z"
     },
     {
       "id": "2026-10-30-us-russe-espionnage-employes-silicon-valley",
