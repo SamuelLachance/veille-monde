@@ -37718,6 +37718,50 @@
    "texteComplet": false,
    "minutes": 20,
    "media": true
+  },
+  {
+   "id": "qatar-tr-moi",
+   "nom": "Qatar - Ministère de l'Intérieur, nouvelles",
+   "famille": "police",
+   "pays": "qatar",
+   "region": null,
+   "type": "liens",
+   "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/mediacenter/news",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "maroc-tr-dgssi",
+   "nom": "Maroc - DGSSI (cybersécurité), actualités",
+   "famille": "agence",
+   "pays": "maroc",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.dgssi.gov.ma/fr/actualites",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "maroc-tr-macert",
+   "nom": "Maroc - maCERT (DGSSI), bulletins de sécurité",
+   "famille": "agence",
+   "pays": "maroc",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.dgssi.gov.ma/fr/bulletins",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "israel-tr-shabak",
+   "nom": "Israël - Shin Bet (ISA), communiqués",
+   "famille": "agence",
+   "pays": "israel",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.shabak.gov.il/en/",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }
