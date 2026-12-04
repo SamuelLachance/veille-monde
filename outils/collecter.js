@@ -474,7 +474,7 @@ async function principal() {
   const sante = [...actives.values()].map((s) => {
     const e = eSource(s.id);
     const la = e.erreur && lusAilleurs.get(s.id);
-    return { id: s.id, point: la ? la.succes : undefined, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', succes: e.succes || null, erreur: e.erreur || null, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
+    return { id: s.id, point: la ? la.succes : undefined, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', media: s.media || undefined, succes: e.succes || null, erreur: e.erreur || null, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
   });
   const depuis7 = jours(7);
   const somme = { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 };

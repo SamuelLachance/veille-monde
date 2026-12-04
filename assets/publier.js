@@ -40,8 +40,11 @@ ${u}`;
     if (indexCouverture.source !== d) {
       const mots = new Map();
       const limite = Date.now() - 5 * 864e5;
+      const medias = new Set(d.sources.filter((x) => x.media).map((x) => x.id));
+      // Avant que le robot publie le champ media, on compte toutes les sources.
+      const tous = !medias.size;
       d.signaux.forEach((s) => {
-        if (!s.media || Date.parse(s.date) < limite) return;
+        if ((!tous && !medias.has(s.source)) || Date.parse(s.date) < limite) return;
         for (const m of motsTitre(s.titre)) {
           if (!mots.has(m)) mots.set(m, []);
           mots.get(m).push(s);
@@ -63,9 +66,12 @@ ${u}`;
     return medias.size;
   }
   V.viralite = function (c) {
-    const autres = Math.max(0, couverture(c.titre) - (c.type === 'signal' && c.x.media ? 1 : 0));
+    const titres = c.type === 'fiche' ? [c.titre, ...(c.x.sources || []).map((x) => x.titre || '')] : [c.titre];
+    const autres = Math.max(0, Math.max(...titres.map(couverture)) - (c.type === 'signal' ? 1 : 0));
     let v = 3 + (autres <= 1 ? 2 : autres <= 3 ? 1 : autres <= 7 ? 0 : autres <= 15 ? -1 : -2);
-    const origine = c.type === 'signal' ? !c.x.media : (c.x.sources || []).some((s) => s.nature === 'origine');
+    const d = etat.direct.donnees;
+    const src = c.type === 'signal' && d ? d.sources.find((x) => x.id === c.x.source) : null;
+    const origine = c.type === 'signal' ? !(src && src.media) : (c.x.sources || []).some((x) => x.nature === 'origine');
     if (origine) v += 0.5;
     const heures = (Date.now() - Date.parse(c.date)) / 36e5;
     v += heures < 24 ? 0.5 : heures > 30 * 24 ? -2 : heures > 7 * 24 ? -1 : 0;
