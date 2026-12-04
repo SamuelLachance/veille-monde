@@ -20,7 +20,9 @@ const path = require('path');
 const { execFile } = require('child_process');
 const flux = require('../lib/flux');
 const { videosDePage } = require('../lib/video-page');
+const { imageDePage } = require('../lib/image-page');
 const videosLues = new Map();
+const imagesLues = new Map();
 
 const racine = path.join(__dirname, '..');
 const option = (nom, defaut) => {
@@ -171,6 +173,7 @@ async function lirePage(url) {
   if (!/html|text|xml/i.test(r.type || 'html')) throw Object.assign(new Error('format non lu'), { definitif: true });
   const corps = flux.corpsDePage(r.texte);
   videosLues.set(url, videosDePage(r.texte, r.url || url));
+  imagesLues.set(url, imageDePage(r.texte, r.url || url));
   if (corps.length < 200) throw Object.assign(new Error('page presque vide (contenu chargé par script ou bloqué)'), { definitif: true });
   return corps;
 }
@@ -344,6 +347,23 @@ async function principal() {
       });
     }
   });
+  // Image d'aperçu de chaque rapport : les nouveaux, puis les récents qui n'en ont pas encore.
+  const imageVoulue = new Date(Date.now() - 14 * 864e5).toISOString();
+  await enParallele([...signaux.values()].filter((x) => x.image === undefined && x.date > imageVoulue && !imagesLues.has(x.lien) && !x.lien.startsWith('https://t.me/')).slice(0, 60), 8, async (x) => {
+    try {
+      await lirePage(x.lien);
+    } catch {
+      x.image = imagesLues.get(x.lien) || '';
+    }
+  });
+  const imagesPrises = new Map();
+  for (const x of signaux.values()) {
+    if (x.image === undefined && imagesLues.has(x.lien)) x.image = imagesLues.get(x.lien);
+    if (x.image) imagesPrises.set(x.image, (imagesPrises.get(x.image) || 0) + 1);
+  }
+  // La même image sur plusieurs rapports est l'habillage du site.
+  for (const x of signaux.values()) if (x.image && imagesPrises.get(x.image) > 1) x.image = '';
+
   // Vidéos des pages officielles : les nouvelles pages, puis peu à peu les rapports récents déjà gardés.
   const limiteVideo = new Date(Date.now() - 14 * 864e5).toISOString();
   const aVoir = [...signaux.values()].filter((x) => x.videoCherchee !== 1 && !videosLues.has(x.lien) && !x.lien.startsWith('https://t.me/') && x.date > limiteVideo && actives.has(x.source) && !actives.get(x.source).media).slice(0, 40);

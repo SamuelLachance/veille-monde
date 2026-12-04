@@ -179,9 +179,12 @@ ${u}`;
     const boite = h('div', { class: 'pub-image' });
     const connu = a.droits && a.droits !== 'non indiqué';
     const ligne = (nom, valeur) => [h('dt', null, nom), h('dd', null, valeur)];
+    // L'image se montre tout de suite; les droits et la copie s'ouvrent au clic. Image morte : le bloc disparaît.
+    const voir = () => h('img', { src: a.url, alt: 'Image de l’article de ' + a.media, loading: 'lazy', referrerpolicy: 'no-referrer', onerror: () => boite.remove() });
+    boite.appendChild(voir());
     boite.appendChild(h('button', { class: 'bouton', type: 'button', onclick() {
       V.vider(boite);
-      boite.appendChild(h('img', { src: a.url, alt: 'Image de l’article de ' + a.media, referrerpolicy: 'no-referrer' }));
+      boite.appendChild(voir());
       boite.appendChild(h('dl', { class: 'pub-droits' },
         ligne('Droits', connu ? a.droits : 'Non indiqué : présumez le média, l’agence ou le photographe'),
         ligne('Trouvé dans', connu ? a.origineDroits : 'rien dans l’article'),
@@ -211,7 +214,7 @@ ${u}`;
       boite.appendChild(h('div', { class: 'pub-actions' }, integrer, h('a', { class: 'bouton', href: a.page, target: '_blank', rel: 'noopener noreferrer' }, 'Vérifier dans l’article')));
       boite.appendChild(etat);
       boite.appendChild(h('p', { class: 'direct-note' }, 'Crédit à mettre dans la réponse : Image : ' + (connu ? a.droits + ', via ' : '') + a.media));
-    } }, 'Image de l’article : voir et ses droits'));
+    } }, 'Voir les droits et utiliser cette image'));
     return boite;
   };
 
@@ -267,7 +270,7 @@ ${u}`;
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
       c.type === 'fiche' ? V.blocImage(c.x) : null,
       photo ? h('p', { class: 'direct-note' }, 'Sur PC : la photo est copiée, faites Ctrl+V dans X. Sur téléphone : choisissez X dans le menu de partage.') : null,
-      c.type === 'fiche' ? V.blocApercu(c.x.apercu, () => zone.value) : null,
+      c.type === 'fiche' ? (photo ? null : V.blocApercu(c.x.apercu, () => zone.value)) : V.blocApercu(c.x.image ? { url: c.x.image, page: c.x.lien, media: c.x.service, droits: 'non indiqué' } : null, () => zone.value),
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
         h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
