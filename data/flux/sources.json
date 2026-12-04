@@ -37842,6 +37842,126 @@
    "texteComplet": false,
    "minutes": 20,
    "media": true
+  },
+  {
+   "id": "maroc-m9-siteinfo",
+   "nom": "Le Site info",
+   "famille": "agence",
+   "pays": "maroc",
+   "region": null,
+   "type": "rss",
+   "url": "https://lesiteinfo.com/feed/",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "maroc-m9-hesspol",
+   "nom": "Hespress FR politique",
+   "famille": "agence",
+   "pays": "maroc",
+   "region": null,
+   "type": "rss",
+   "url": "https://fr.hespress.com/politique/feed",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "liban-m9-tib",
+   "nom": "This is Beirut",
+   "famille": "agence",
+   "pays": "liban",
+   "region": null,
+   "type": "rss",
+   "url": "https://thisisbeirut.com.lb/rss",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "palestine-m9-resalah",
+   "nom": "Al Resalah",
+   "famille": "agence",
+   "pays": "palestine",
+   "region": null,
+   "type": "rss",
+   "url": "https://alresalah.ps/rss",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "israel-m9-jforum",
+   "nom": "JForum",
+   "famille": "agence",
+   "pays": "israel",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.jforum.fr/feed",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "israel-m9-ynetsec",
+   "nom": "Ynet news security",
+   "famille": "agence",
+   "pays": "israel",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.ynetnews.com/Integration/StoryRss1854.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "emirats-m9-natmena",
+   "nom": "The National MENA",
+   "famille": "agence",
+   "pays": "emirats",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/category/news/mena/?outputType=xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "emirats-m9-ktworld",
+   "nom": "Khaleej Times world",
+   "famille": "agence",
+   "pays": "emirats",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.khaleejtimes.com/api/v1/collections/world.rss",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "arabie-saoudite-m9-alarabiyaen",
+   "nom": "Al Arabiya English",
+   "famille": "agence",
+   "pays": "arabie-saoudite",
+   "region": null,
+   "type": "rss",
+   "url": "https://english.alarabiya.net/feed/rss2/en.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "arabie-saoudite-m9-jazirah",
+   "nom": "Al Jazirah",
+   "famille": "agence",
+   "pays": "arabie-saoudite",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.al-jazirah.com/rss/ln.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
   }
  ]
 }
