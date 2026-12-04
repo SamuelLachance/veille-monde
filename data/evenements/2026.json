@@ -73188,6 +73188,78 @@
       "maj": "2026-12-04T02:14:37.994Z"
     },
     {
+      "id": "2026-11-30-ee-threod-deuxieme-tentative",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Estonie : deuxième tentative contre le fabricant de drones Threod en un mois, le lien avec Moscou n'est pas établi",
+      "resume": "Dans la nuit du 29 au 30 novembre 2026, une personne a tenté de casser une fenêtre de l'usine de drones Threod Systems à Viimsi, en Estonie. Un gardien l'en a empêchée. Les autorités ont ouvert une enquête. Le parquet ne peut pas dire si la Russie est impliquée.",
+      "details": "Les faits. L'incident a eu lieu vers deux heures du matin, selon Kommersant, qui cite l'entreprise. Il n'y a ni blessé ni dégât. Threod fabrique des drones et du matériel de surveillance, notamment pour l'Ukraine et des pays de l'OTAN.\n\nLa première tentative. Le 14 novembre, des inconnus avaient tenté d'incendier le bâtiment. Huit personnes ont été arrêtées. L'Estonie attribue cette première attaque au renseignement russe et a fermé sa frontière terrestre avec la Russie le 1er décembre.\n\nL'enquête. Les enquêteurs cherchent l'identité du suspect, son mobile et un lien possible avec la première attaque. Le parquet ne voit pas de raison de croire à une riposte contre la fermeture de la frontière, selon Meduza. Le service de sécurité KaPo dit que cette fermeture n'élimine pas le risque de sabotage.\n\nInconnus. L'auteur, son mobile et un éventuel commanditaire.",
+      "tweet": "🇪🇪👁️ SABOTAGE | Un fabricant estonien de drones fournisseur de l'Ukraine visé une DEUXIÈME fois en un mois.\n\nUn gardien a empêché le bris d'une fenêtre. Le parquet ne peut pas dire si la Russie est impliquée (Meduza).",
+      "image": null,
+      "apercu": {
+        "url": "https://tvrain.tv/media/articles_share_images/57/90/25/image.png?2026-12-02-19-04-49",
+        "page": "https://tvrain.tv/news/prokuratura-estonii-soobschila-o-novoj-popytke-diversii-na-zavode-threod-systems-posle-predyduschej-vlasti-strany-zakryli-granitsu-s-rf-579025/?from=rss",
+        "media": "TV Rain",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "etranger",
+      "lieu": "Viimsi",
+      "province": null,
+      "pays": "Estonie",
+      "lat": 59.5,
+      "lon": 24.84,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Threod Systems"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "La même usine est visée deux fois en seize jours."
+      ],
+      "hypotheses": [
+        "Une nouvelle opération commandée de l'étranger.",
+        "Un vandale sans lien avec la première attaque."
+      ],
+      "dossier": null,
+      "tags": [
+        "drones",
+        "Estonie",
+        "Threod"
+      ],
+      "sources": [
+        {
+          "titre": "Прокуратура Эстонии сообщила о новой попытке диверсии на заводе Threod Systems",
+          "media": "TV Rain",
+          "url": "https://tvrain.tv/news/prokuratura-estonii-soobschila-o-novoj-popytke-diversii-na-zavode-threod-systems-posle-predyduschej-vlasti-strany-zakryli-granitsu-s-rf-579025/?from=rss",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Эстонское оборонное предприятие заявило о новой попытке диверсии",
+          "media": "Kommersant",
+          "url": "https://www.kommersant.ru/doc/9148200",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Estonian prosecutors report another sabotage attempt at a drone maker that supplies Ukraine",
+          "media": "Meduza",
+          "url": "https://meduza.io/en/news/2026/12/02/estonian-prosecutors-report-another-sabotage-attempt-at-a-drone-maker-that-supplies-ukraine",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.185Z",
+      "maj": "2026-12-04T02:17:26.461Z"
+    },
+    {
       "id": "2026-11-30-fr-arcom-meta-telegram-x-medias-russes",
       "date": "2026-11-30",
       "date_precision": "jour",
@@ -73268,6 +73340,72 @@
       "origine": "rapports",
       "cree": "2026-12-03T20:30:07.019Z",
       "maj": "2026-12-03T23:07:44.581Z"
+    },
+    {
+      "id": "2026-11-30-no-petrolier-midag-arctique",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Contrôlé par l'Union européenne sous un faux pavillon, le pétrolier Midag repart et file vers l'Arctique",
+      "resume": "Le 13 novembre 2026, des militaires de l'opération européenne IRINI sont montés à bord du pétrolier Midag en Méditerranée et ont conclu à un faux pavillon. Le 30 novembre, il naviguait au nord de la Norvège, probablement vers Mourmansk, selon le Barents Observer.",
+      "details": "Le contrôle. Kaja Kallas, cheffe de la diplomatie européenne, dit que le Midag naviguait sous un faux pavillon. Le Barents Observer précise qu'il s'agit de celui du Zimbabwe. L'Union européenne le soupçonne d'appartenir à la flotte fantôme russe.\n\nLa route. Le navire a pu repartir, selon The Insider, cité par le Barents Observer. Il a pris la direction de la Baltique, puis a fait demi-tour en mer du Nord et longé la Norvège.\n\nLe navire. Ce pétrolier de 23 ans est sanctionné par les États-Unis depuis mai 2026 pour des transports de pétrole iranien. Depuis 2022, il a changé quatre fois de nom et cinq fois de pavillon, selon la base Equasis. Au 30 novembre, son propriétaire était une société chinoise, Xuanye Shipping & Trading Co.\n\nInconnus. La raison du demi-tour et l'arrivée à Mourmansk. Les articles lus ne donnent pas de réponse du propriétaire ni de Moscou.",
+      "tweet": "🇳🇴🇷🇺👁️ SANCTIONS | Contrôlé par l'Union européenne sous FAUX pavillon, un pétrolier sanctionné repart et passe au nord de la Norvège.\n\nDestination probable : Mourmansk. Cinq changements de pavillon depuis 2022 (Barents Observer).",
+      "image": null,
+      "apercu": {
+        "url": "https://image.thebarentsobserver.com/462978.jpg?imageId=462978&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "page": "https://www.thebarentsobserver.com/news/after-boarding-by-eu-force-sanctioned-tanker-makes-arctic-escape/462971",
+        "media": "The Barents Observer",
+        "droits": "Kaja Kallas on Bluesky",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "norvege",
+      "territoire": "etranger",
+      "lieu": "Mer de Barents, au nord du cap Nord",
+      "province": null,
+      "pays": "Eaux internationales",
+      "lat": 72,
+      "lon": 26,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Flotte fantôme russe"
+      ],
+      "cibles": [
+        "Sanctions occidentales"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Le navire a fait demi-tour en mer du Nord après s'être dirigé vers la Baltique."
+      ],
+      "hypotheses": [
+        "Il évite les contrôles en Baltique.",
+        "Il a reçu un nouvel ordre commercial."
+      ],
+      "dossier": null,
+      "tags": [
+        "flotte fantôme",
+        "IRINI",
+        "Mourmansk"
+      ],
+      "sources": [
+        {
+          "titre": "After boarding by EU force, sanctioned tanker makes Arctic escape",
+          "media": "The Barents Observer",
+          "url": "https://www.thebarentsobserver.com/news/after-boarding-by-eu-force-sanctioned-tanker-makes-arctic-escape/462971",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "EU forces board suspected Russian shadow fleet tanker in Mediterranean, Kallas says",
+          "media": "Euronews",
+          "url": "https://www.euronews.com/2026/11/15/eu-forces-board-suspected-russian-shadow-fleet-tanker-in-mediterranean-kallas-says",
+          "date": "2026-11-15"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.187Z",
+      "maj": "2026-12-04T02:17:26.418Z"
     },
     {
       "id": "2026-11-30-ohio-state-liens-chine-subventions-nasa",
@@ -73476,6 +73614,81 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.017Z",
       "maj": "2026-12-03T23:57:04.435Z"
+    },
+    {
+      "id": "2026-11-30-ru-baltic-leader-disparu-egypte",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le cargo russe Baltic Leader, sanctionné, aurait coulé au large de l'Égypte après une attaque",
+      "resume": "Le 30 novembre 2026, Reuters a rapporté que le cargo russe Baltic Leader, disparu le 11 novembre au nord de l'Égypte, aurait coulé. Une source européenne de sécurité et une source maritime disent qu'il a probablement été attaqué par de petits bateaux et des drones. Quinze marins secourus ont été débarqués à Port-Saïd.",
+      "details": "La disparition. Le navire a envoyé un message d'« attaque armée en cours », selon la source européenne. Le contact a été perdu à environ 180 km au nord d'El Alamein. Le cargo Napa a recueilli 15 marins, confirme son assureur, West.\n\nL'attaque. Selon l'agence AP, une source militaire européenne parle de quatre bateaux rapides et de drones. Le naufrage est présumé : l'assureur dit ne rien savoir du navire lui-même.\n\nLe navire. Il avait quitté Saint-Pétersbourg pour l'Inde, avec une escale en Algérie. Son propriétaire, MG-Flot, est sanctionné par les États-Unis et l'Union européenne. Washington l'accuse de transporter des armes pour la Russie.\n\nLes réactions. Ni l'Ukraine ni la Russie n'ont commenté, et l'Égypte non plus, selon AP au 1er décembre. Kyiv a revendiqué une autre attaque, le 22 novembre à Benghazi.\n\nInconnus. L'auteur, la cargaison et l'état réel du navire. Les heures du dernier signal diffèrent : 13 h 07 selon AP, 18 h 31 selon Reuters.",
+      "tweet": "🇷🇺👁️ GUERRE | Un cargo russe sanctionné, disparu au large de l'Égypte le 11 novembre, aurait COULÉ.\n\nPetits bateaux et drones l'auraient attaqué, selon des sources de Reuters et de l'agence AP. 15 marins secourus, aucune revendication.",
+      "image": null,
+      "apercu": {
+        "url": "https://www.opex360.com/wp-content/uploads/magura-20260324.jpg",
+        "page": "https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/",
+        "media": "Zone militaire",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "etranger",
+      "lieu": "Méditerranée, au nord d'El Alamein",
+      "province": null,
+      "pays": "Eaux internationales",
+      "lat": 32.4,
+      "lon": 29,
+      "categorie": "guerre",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Baltic Leader",
+        "MG-Flot"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "La perte présumée du navire a été rapportée 19 jours plus tard.",
+        "Les heures du dernier signal diffèrent selon les sources."
+      ],
+      "hypotheses": [
+        "Une attaque ukrainienne non revendiquée.",
+        "Une attaque d'un autre acteur.",
+        "Une avarie aggravée : AP note un arrêt et des signes de difficulté le 7 novembre."
+      ],
+      "dossier": null,
+      "tags": [
+        "cargo",
+        "Méditerranée",
+        "drones navals"
+      ],
+      "sources": [
+        {
+          "titre": "Berlin et Rome mettent en garde Kiev contre toute extension de la guerre",
+          "media": "Zone militaire",
+          "url": "https://www.opex360.com/2026/12/01/berlin-et-rome-mettent-en-garde-kiev-contre-toute-extension-de-la-guerre-a-la-mer-baltique-et-a-la-mediterranee/",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Russian cargo ship possibly sank off Egypt’s coast, three sources say",
+          "media": "Reuters, via Cyprus Mail",
+          "url": "https://cyprus-mail.com/2026/11/30/russian-cargo-ship-possibly-sank-off-egypts-coast-three-sources-say",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "Sanctioned Russian cargo ship said to have sunk off the coast of Egypt after coming under attack",
+          "media": "AP, via OPB",
+          "url": "https://www.opb.org/article/2026/12/01/sanctioned-russian-cargo-ship-said-to-have-sunk-off-the-coast-of-egypt-after-coming-under-attack/",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.187Z",
+      "maj": "2026-12-04T02:17:26.666Z"
     },
     {
       "id": "2026-11-30-ru-estonie-ferme-frontiere",
@@ -75237,6 +75450,72 @@
       "maj": "2026-12-03T23:56:39.017Z"
     },
     {
+      "id": "2026-12-02-de-ionos-cyberattaque-nuage",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Allemagne : l'hébergeur Ionos confirme une intrusion dans son nuage public, des sites touchés dans cinq pays",
+      "resume": "Le 2 décembre 2026, l'hébergeur allemand Ionos a confirmé à heise un accès non autorisé à son nuage public. Des sites en Allemagne, en France, au Royaume-Uni, en Espagne et aux États-Unis sont touchés. L'ampleur de l'attaque n'est pas connue.",
+      "details": "La chronologie. Le 29 novembre, Ionos enquête sur une panne de ses passerelles VPN. Le lendemain, des lecteurs de heise évoquent une cyberattaque. Le 2 décembre, l'entreprise confirme un accès non autorisé.\n\nLa réponse. Ionos dit avoir limité certains services par précaution, prévenu les clients touchés et contacté les autorités. Elle enquête encore.\n\nLes sources. Le blogue de Günter Born parle aussi de pannes causées par un incident de sécurité. Le détail des faits vient surtout de heise.\n\nInconnus. L'auteur, la méthode et un éventuel vol de données ne sont pas précisés dans les passages lus.",
+      "tweet": "🇩🇪👁️ CYBERATTAQUE | L'hébergeur allemand Ionos confirme une INTRUSION dans son nuage public.\n\nDes sites sont touchés dans cinq pays, dont la France et les États-Unis. Ampleur inconnue (heise).",
+      "image": null,
+      "apercu": {
+        "url": "https://heise.cloudimg.io/v7/_www-heise-de_/imgs/18/5/2/1/2/2/2/3/2025-05-16-0101-Attack-bf65638d596f5b4b.jpg?func=bound&height=1200&org_if_sml=1&q=85&width=1200",
+        "page": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+        "media": "heise security",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "allemagne",
+      "territoire": "cyber",
+      "lieu": "Montabaur",
+      "province": null,
+      "pays": "Allemagne",
+      "lat": 50.44,
+      "lon": 7.83,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Ionos"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Trois jours séparent la première panne et la confirmation d'une intrusion."
+      ],
+      "hypotheses": [
+        "Une attaque criminelle.",
+        "Une partie des pannes vient des coupures de précaution."
+      ],
+      "dossier": null,
+      "tags": [
+        "Ionos",
+        "nuage",
+        "hébergeur"
+      ],
+      "sources": [
+        {
+          "titre": "Cyberangriff auf Ionos: Cloud, VPS und andere Dienste gestört",
+          "media": "heise security",
+          "url": "https://www.heise.de/news/Cyberangriff-auf-Ionos-Cloud-VPS-und-andere-Dienste-gestoert-11546123.html",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Sicherheits-News zum 2.12.2026",
+          "media": "Borns IT-Blog",
+          "url": "https://borncity.com/blog/2026/12/02/sicherheits-news-zum-2-12-2026-ionos-cloud-2fa-apps-mit-malware-etc/",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.187Z",
+      "maj": "2026-12-04T02:17:26.569Z"
+    },
+    {
       "id": "2026-12-02-de-proces-nord-stream-telephone-horodatage",
       "date": "2026-12-02",
       "date_precision": "jour",
@@ -75451,6 +75730,76 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.013Z",
       "maj": "2026-12-03T23:57:04.634Z"
+    },
+    {
+      "id": "2026-12-02-gt13-check-point-22-organisations",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Des pirates non identifiés attaquent des serveurs de sécurité Check Point dans 22 organisations de 17 pays",
+      "resume": "La société GreyNoise décrit une campagne contre des serveurs qui commandent des pare-feu Check Point. Au moins 22 organisations de 17 pays sont touchées, dont des administrations et des entreprises d'énergie, selon Sekurak. Des indices suggèrent l'emploi d'intelligence artificielle. L'auteur, nommé GT13, n'est pas identifié.",
+      "details": "La campagne. L'activité confirmée va du 17 octobre au 2 novembre 2026. Elle a pu commencer plus tôt, et il n'est pas exclu qu'elle continue, selon Sekurak, qui la présente le 2 décembre. Les pirates exploitaient la faille CVE-2026-16232 et une faille d'un serveur de fichiers. Check Point a publié des correctifs.\n\nLes victimes. Elles ont des installations notamment au Royaume-Uni, en France, en Allemagne, en Pologne, en Chine et aux États-Unis, selon Security Affairs. Le but principal était de voler des données et de garder un accès, selon Sekurak.\n\nL'indice de l'IA. Pour GreyNoise, un échec de téléchargement pourrait trahir un système de plusieurs agents automatiques. Il s'agit d'une évaluation.\n\nInconnus. GreyNoise dit manquer d'informations sur le mobile et le pays d'origine. Les victimes ne sont pas nommées dans les passages lus.",
+      "tweet": "🇵🇱🇫🇷👁️ CYBERATTAQUE | Des pirates ont visé des serveurs qui COMMANDENT des pare-feu dans au moins 22 organisations de 17 pays.\n\nDes indices suggèrent l'emploi de l'IA. Auteur et pays d'origine inconnus (GreyNoise).",
+      "image": null,
+      "apercu": {
+        "url": "https://sekurak.pl/wp-content/uploads/2026/12/Zrzut-ekranu-2026-12-2-o-06.07.41.png",
+        "page": "https://sekurak.pl/co-najmniej-22-organizacje-dotkniete-cyberatakiem-na-check-point-security-management-cve-2026-16232-kulisy-kampanii-gt13/",
+        "media": "Sekurak",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "pologne",
+      "territoire": "cyber",
+      "lieu": "17 pays, dont la Pologne",
+      "province": null,
+      "pays": "Plusieurs pays",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Énergie",
+        "Finance",
+        "Gouvernements",
+        "Industrie"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Les pirates visent les serveurs mêmes qui protègent les réseaux.",
+        "Les victimes n'ont en commun ni pays ni secteur."
+      ],
+      "hypotheses": [
+        "De l'espionnage d'État.",
+        "Des criminels qui revendent des accès."
+      ],
+      "dossier": null,
+      "tags": [
+        "Check Point",
+        "GreyNoise",
+        "IA"
+      ],
+      "sources": [
+        {
+          "titre": "Co najmniej 22 organizacje dotknięte cyberatakiem na Check Point Security Management",
+          "media": "Sekurak",
+          "url": "https://sekurak.pl/co-najmniej-22-organizacje-dotkniete-cyberatakiem-na-check-point-security-management-cve-2026-16232-kulisy-kampanii-gt13/",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "GT13: AI-Assisted Hackers Target 22 Organizations Through Check Point Servers",
+          "media": "Security Affairs",
+          "url": "https://securityaffairs.com/?p=203946",
+          "date": "2026-11-25"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.187Z",
+      "maj": "2026-12-04T02:17:26.725Z"
     },
     {
       "id": "2026-12-02-it-ricine-pietracatella-aucune-trace",
@@ -76072,6 +76421,138 @@
       "maj": "2026-12-03T22:01:39.640Z"
     },
     {
+      "id": "2026-12-02-us-syrie-admissible-aide-militaire",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Trump déclare la Syrie admissible à l'aide militaire américaine",
+      "resume": "Une décision de Donald Trump publiée le 2 décembre 2026 rend la Syrie admissible à l'aide militaire, au matériel et aux services de défense américains. Elle a été signée le 20 novembre. Elle ne confirme aucune livraison précise, selon TRT World.",
+      "details": "La décision. M. Trump écrit que cette aide renforcera la sécurité des États-Unis et la paix dans le monde. Le texte s'appuie sur la loi sur l'aide étrangère et sur la loi de contrôle des exportations d'armes. Le secrétaire d'État doit en expliquer les motifs au Congrès.\n\nLe contexte. Washington se rapproche du gouvernement d'Ahmed al-Sharaa depuis la chute de Bachar al-Assad en décembre 2024. Le 23 novembre, Reuters rapportait que les États-Unis envisageaient de former des militaires syriens au déminage. Le lien avec la décision n'est pas clair, selon le Long War Journal. La Syrie combat toujours le groupe État islamique.\n\nInconnus. Le type d'aide, sa valeur et sa date. Les passages lus ne citent pas de réaction d'Israël ni du Congrès.",
+      "tweet": "🇺🇸🇸🇾👁️ GUERRE | Donald Trump déclare la Syrie ADMISSIBLE à l'aide militaire et au matériel de défense américains.\n\nSigné le 20 novembre, publié le 2 décembre. Aucune livraison précise n'est confirmée (TRT World).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.longwarjournal.org/wp-content/uploads/2026/12/syria-jordan-dec01-800.jpg",
+        "page": "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php",
+        "media": "Long War Journal",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Syrie",
+      "province": null,
+      "pays": "Syrie",
+      "lat": 33.51,
+      "lon": 36.29,
+      "categorie": "guerre",
+      "acteurs": [
+        "États-Unis"
+      ],
+      "cibles": [
+        "Syrie"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Douze jours séparent la signature et la publication."
+      ],
+      "hypotheses": [
+        "La mesure prépare une mission de formation au déminage.",
+        "Elle prépare des ventes d'armes.",
+        "Le délai de publication est administratif."
+      ],
+      "dossier": null,
+      "tags": [
+        "Syrie",
+        "aide militaire"
+      ],
+      "sources": [
+        {
+          "titre": "Trump declares Syria eligible for US military assistance",
+          "media": "Long War Journal",
+          "url": "https://www.longwarjournal.org/archives/2026/12/trump-declares-syria-eligible-for-us-military-assistance.php",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "Trump opens door to US military aid for Syria",
+          "media": "TRT World",
+          "url": "https://www.trtworld.com/article/ffaf3366c745",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.187Z",
+      "maj": "2026-12-04T02:17:26.617Z"
+    },
+    {
+      "id": "2026-12-02-us-ubl-emirats-iran-fincen",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Iran : Washington veut couper du dollar les succursales émiraties de la banque pakistanaise UBL",
+      "resume": "Le 2 décembre 2026, le Trésor américain a proposé une règle qui priverait du dollar les succursales de United Bank Limited aux Émirats. Il dit qu'elles ont traité plus de 775 millions de dollars depuis janvier 2024 pour des sociétés peut-être liées à des réseaux bancaires iraniens. Un employé à Dubaï est aussi sanctionné.",
+      "details": "La mesure. Le bureau FinCEN propose d'interdire aux banques américaines tout compte de correspondant pour ces succursales. La règle n'est pas définitive : le public a 30 jours pour commenter après sa publication. Le siège au Pakistan et les bureaux d'autres pays ne sont pas visés.\n\nL'accusation. FinCEN dit avoir repéré 18 possibles sociétés écrans. La banque aurait traité plus de 105 millions de dollars entre 2024 et 2025 pour l'une d'elles, sanctionnée en juillet 2025. Le Trésor relie une partie de l'argent au réseau de Mohammad Hossein Shamkhani.\n\nL'employé. Le Trésor affirme qu'un chargé de clientèle de Bur Dubai a aidé ces réseaux à contourner les contrôles de la banque. Ce sont des évaluations administratives, pas des conclusions d'un tribunal, précise l'agence IANS.\n\nInconnus. Les articles lus ne donnent pas de réponse de la banque, de l'employé ou de Téhéran.",
+      "tweet": "🇺🇸🇵🇰👁️ SANCTIONS | Washington veut couper du DOLLAR les succursales émiraties d'une banque pakistanaise.\n\nLe Trésor évoque 775 millions $ pour des sociétés peut-être liées à l'Iran. La règle n'est pas définitive (TRT World).",
+      "image": null,
+      "apercu": {
+        "url": "https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/02/6b10611fd316702fbae7300e/original/e2e61df5-72b8-4f4e-9c6c-20dfca044aae-1796235551576.JPG?width=1080&format=jpg&quality=80",
+        "page": "https://www.trtworld.com/article/e99933bdf523",
+        "media": "TRT World",
+        "droits": "Reuters",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Dubaï",
+      "province": null,
+      "pays": "Émirats arabes unis",
+      "lat": 25.26,
+      "lon": 55.3,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Iran"
+      ],
+      "cibles": [
+        "Système bancaire américain"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Selon FinCEN, environ 495 des 775 millions ont circulé d'août 2025 à août 2026."
+      ],
+      "hypotheses": [
+        "Un réseau de sociétés écrans utilisait la banque pour l'Iran.",
+        "Les contrôles de la banque ont échoué sans intention de sa direction."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "banque",
+        "FinCEN"
+      ],
+      "sources": [
+        {
+          "titre": "US alleges Pakistani bank's UAE branches helped Iran bypass sanctions",
+          "media": "TRT World",
+          "url": "https://www.trtworld.com/article/e99933bdf523",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "US Treasury proposes cutting UAE branches of Pakistani bank off from dollar clearing",
+          "media": "IANS",
+          "url": "https://ianslive.in/us-treasury-proposes-cutting-uae-branches-of-pakistans-ubl-off-from-dollar-clearing--20261203082703",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.187Z",
+      "maj": "2026-12-04T02:17:26.319Z"
+    },
+    {
       "id": "2026-12-03-cn-github-80000-ordres-espionnage",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -76134,6 +76615,73 @@
       "origine": "import",
       "cree": "2026-12-04T02:13:57.946Z",
       "maj": "2026-12-04T02:14:37.089Z"
+    },
+    {
+      "id": "2026-12-03-de-chef-police-federale-moscou-fsb",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Allemagne : le chef de la police fédérale confirme un voyage à Moscou en 2025, où il aurait vu un général du FSB",
+      "resume": "Dieter Romann, chef de la police fédérale allemande, confirme être allé en Russie en mars 2025 pour des discussions secrètes, selon le Tagesspiegel. Le Spiegel rapporte qu'il y a rencontré un général garde-frontière du FSB pour parler de la flotte fantôme russe. Une porte-parole dit qu'il n'agissait pas de sa propre initiative.",
+      "details": "Le voyage. Selon le Spiegel, cité par le Tagesspiegel, M. Romann est passé par Istanbul avec l'accord du gouvernement allemand. La douane allemande venait de saisir le pétrolier Eventin, soumis à des sanctions européennes. Il aurait dit aux Russes que cette saisie était un cas isolé.\n\nLa réponse. La police fédérale dit à la Süddeutsche Zeitung qu'il n'a pas fait d'autre voyage depuis le début de la guerre en Ukraine. Elle affirme qu'il voulait éviter une escalade avec la marine russe.\n\nLe débat. Selon le Spiegel, la chancellerie, la diplomatie et la défense veulent agir plus fermement contre ces navires; le ministère de l'Intérieur s'y oppose. Des élus de la CDU et du SPD critiquent M. Romann, rapporte t-online. La police a depuis ordonné à 20 navires de s'éloigner de certaines zones; ils ont obéi, selon M. Romann.\n\nInconnus. Le nom du général et le responsable allemand qui a approuvé le voyage ne figurent pas dans les articles lus. Moscou n'y donne pas sa version.",
+      "tweet": "🇩🇪🇷🇺👁️ SÉCURITÉ | Le chef de la police fédérale allemande confirme un voyage SECRET à Moscou en 2025.\n\nSelon le Spiegel, il a vu un général du FSB sur la flotte fantôme. La police dit qu'il n'agissait pas de son propre chef.",
+      "image": null,
+      "apercu": {
+        "url": "https://www.tagesspiegel.de/images/16360038/alternates/BASE_16_9_W1400/1796280509000/german-extremism-report-presented-during-a-news-conference-in-berlin.jpeg",
+        "page": "https://www.tagesspiegel.de/politik/dpa-bundespolizeiprasident-traf-offenbar-russischen-geheimdienstler--um-diesen-zu-beruhigen-16360013.html",
+        "media": "Tagesspiegel",
+        "droits": "Reuters/Pool/Wolfgang Kumm Update Geheimbesuch in Moskau : Bundespolizeipräsident traf rus",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "allemagne",
+      "territoire": "etranger",
+      "lieu": "Moscou",
+      "province": null,
+      "pays": "Russie",
+      "lat": 55.75,
+      "lon": 37.62,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Allemagne",
+        "Russie"
+      ],
+      "cibles": [
+        "Flotte fantôme russe"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le voyage, que la police dit approuvé, n'a été confirmé publiquement qu'un an et demi plus tard."
+      ],
+      "hypotheses": [
+        "Un canal discret pour éviter un affrontement en mer Baltique.",
+        "Des assurances données à Moscou au-delà du mandat policier."
+      ],
+      "dossier": null,
+      "tags": [
+        "flotte fantôme",
+        "FSB",
+        "Eventin"
+      ],
+      "sources": [
+        {
+          "titre": "Geheimbesuch in Moskau: Bundespolizeipräsident traf russischen Geheimdienstler",
+          "media": "Tagesspiegel",
+          "url": "https://www.tagesspiegel.de/politik/dpa-bundespolizeiprasident-traf-offenbar-russischen-geheimdienstler--um-diesen-zu-beruhigen-16360013.html",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Dubiose Reise nach Moskau: Warum macht Deutschland so wenig gegen die Schattenflotte?",
+          "media": "t-online",
+          "url": "https://www.t-online.de/nachrichten/ukraine/id_101559508/russlands-schattenflotte-warum-deutschland-und-die-bundespolizei-wenig-tun.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.186Z",
+      "maj": "2026-12-04T02:17:26.373Z"
     },
     {
       "id": "2026-12-03-de-proces-espionne-presumee-officier-temoigne",
@@ -76945,6 +77493,85 @@
       "origine": "import",
       "cree": "2026-12-04T02:13:57.945Z",
       "maj": "2026-12-04T02:14:37.427Z"
+    },
+    {
+      "id": "2026-12-03-ua-centre-commercial-obolon",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Kyiv : une frappe russe tue quatre personnes dans un centre commercial, Moscou dit abattre 918 drones ukrainiens",
+      "resume": "Le 3 décembre 2026, une frappe russe a tué quatre personnes dans un centre commercial du quartier d'Obolon, à Kyiv, selon le maire. Dans la nuit, l'Ukraine a lancé des centaines de drones vers la Russie. Moscou dit en avoir abattu 918. La veille, des frappes russes avaient fait 24 morts en Ukraine, selon les autorités.",
+      "details": "À Kyiv. Les explosions ont eu lieu pendant l'heure de pointe du matin, selon l'AFP. Le maire Vitali Klitschko parle d'un drone qui a touché le toit, rapporte RFI. Le Copenhagen Post parle d'un missile et d'au moins sept blessés.\n\nEn Russie. Le maire de Moscou dit que 66 drones ont été détruits près de la capitale. Des installations industrielles sont endommagées à Nijnekamsk, sans victime, selon le maire de la ville.\n\nL'opéra. La veille, une frappe a tué un contrebassiste de 80 ans pendant une répétition de ballet à l'opéra national. Des collègues ont été blessés. L'opéra a suspendu ses représentations.\n\nLes versions. Le président Zelensky parle d'actes délibérés. Les articles lus ne donnent pas la version de Moscou sur le centre commercial.\n\nInconnus. Le bilan final et le type exact d'arme.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | Une frappe russe tue QUATRE personnes dans un centre commercial de Kyiv, selon le maire.\n\nDans la nuit, l'Ukraine a lancé des centaines de drones; Moscou dit en avoir abattu 918 (RFI).",
+      "image": null,
+      "apercu": {
+        "url": "https://idsb.tmgrup.com.tr/ly/uploads/images/2026/12/03/thumbs/1200x675/473169.jpg",
+        "page": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+        "media": "Daily Sabah, AFP",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Kyiv, Obolon",
+      "province": "KV",
+      "pays": "Ukraine",
+      "lat": 50.51,
+      "lon": 30.5,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Centre commercial",
+        "Civils"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Les sources parlent tantôt d'un drone, tantôt d'un missile."
+      ],
+      "hypotheses": [
+        "Le bâtiment était la cible.",
+        "L'engin visait autre chose ou a été dévié."
+      ],
+      "dossier": null,
+      "tags": [
+        "Kyiv",
+        "drones",
+        "opéra"
+      ],
+      "sources": [
+        {
+          "titre": "Four killed in Russian missile strike on Kyiv shopping center",
+          "media": "Copenhagen Post",
+          "url": "https://cphpost.dk/2026-12-03/global/four-killed-in-russian-missile-strike-on-kyiv-shopping-center/",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Continued Russian strikes kill 4 at Kyiv shopping center",
+          "media": "Daily Sabah, AFP",
+          "url": "https://www.dailysabah.com/world/europe/continued-russian-strikes-kill-4-at-kyiv-shopping-center",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Ukraine: au lendemain de frappes meurtrières, l'Allemagne alerte",
+          "media": "RFI",
+          "url": "https://www.rfi.fr/fr/europe/20261203-l-ukraine-lance-plus-de-900-drones-vers-la-russie-au-lendemain-de-frappes-meurtri%C3%A8res",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Kiev envoie plus de 900 drones en une nuit sur la Russie",
+          "media": "Midi Libre, AFP",
+          "url": "https://www.midilibre.fr/2026/12/03/guerre-en-ukraine-au-lendemain-de-la-mort-dun-musicien-a-en-pleine-repetition-a-lopera-kiev-envoie-plus-de-900-drones-en-une-nuit-sur-la-russie-13684030.php",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:17:00.187Z",
+      "maj": "2026-12-04T02:17:26.521Z"
     },
     {
       "id": "2026-12-03-ua-tatar-crimee-cancer-mort-arkhangelsk",
