@@ -6415,7 +6415,13 @@
         "credit": "Leonhard Lenz",
         "alt": "Le Parlement de Norvège, à Oslo."
       },
-      "apercu": null,
+      "apercu": {
+        "url": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/arabnews-import/2026/02/4682426-282642579.jpg",
+        "page": "https://www.arabnews.com/node/2631995/world",
+        "media": "Arab News (AFP)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
       "veille": "norvege",
       "territoire": "interieur",
       "lieu": "Svalbard",
@@ -6458,7 +6464,7 @@
       "suivi": "a-surveiller",
       "origine": "import",
       "cree": "2026-12-04T00:33:35.236Z",
-      "maj": "2026-12-04T03:44:27.108Z"
+      "maj": "2026-12-04T04:49:39.623Z"
     },
     {
       "id": "2026-02-06-ps-enquete-zamzam-milice",
@@ -78360,6 +78366,143 @@
       "maj": "2026-12-04T02:17:26.319Z"
     },
     {
+      "id": "2026-12-02-usa-journaliste-premier-canal-ice",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "États-Unis : un correspondant de la télévision d'État russe arrêté par la police de l'immigration; Moscou exige sa libération",
+      "resume": "Selon le ministère américain de la Sécurité intérieure, des agents appuyés par le FBI ont arrêté le 2 décembre 2026, à Arlington (Virginie), un correspondant de Pervy Kanal (Première chaîne), télévision d'État russe visée par des sanctions américaines. Il reste détenu par l'ICE en attendant une procédure d'expulsion. L'ambassade de Russie exige sa « libération immédiate ».",
+      "details": "L'arrestation. Selon un porte-parole du ministère de la Sécurité intérieure cité par The Guardian, le journaliste, Mikhaïl Akintchenko, a été arrêté le mercredi 2 décembre à Arlington par des agents des enquêtes de la Sécurité intérieure (HSI), avec l'aide du FBI. Le ministère le décrit comme un « étranger en situation irrégulière » et dit qu'il avait été arrêté en 2024 par la police du comté d'Arlington pour deux chefs de voies de fait dans un cadre familial. Il est entré aux États-Unis en août 2022.\n\nLe motif lié aux sanctions. Le ministère dit que Pervy Kanal est sous sanctions américaines et que toute personne aux États-Unis qui reçoit sciemment de l'argent de la chaîne sans licence de l'OFAC enfreint la loi IEEPA. Selon Business Online, qui cite RIA Novosti, les autorités américaines jugent qu'il doit être expulsé.\n\nLes réactions russes. L'ambassade a envoyé une note diplomatique au département d'État et dénonce des « accusations tirées par les cheveux ». La porte-parole de la diplomatie russe, Maria Zakharova, a averti que Moscou appliquerait le « principe de réciprocité » s'il n'est pas libéré. La chaîne dit qu'il était en règle et accrédité, et qu'il avait fait un direct depuis la Maison-Blanche quelques jours plus tôt. Kirill Dmitriev, chef du fonds souverain russe RFPI, parle sur X d'une « provocation » visant à saboter la coopération entre Moscou et Washington. Selon un journaliste de NewsNation cité par Business Online, Donald Trump a dit ne rien savoir de cette arrestation.\n\nÉtat judiciaire. Procédure d'expulsion en cours; aucune accusation pénale liée aux sanctions n'est mentionnée dans les sources lues. La présomption d'innocence s'applique.\n\nInconnus. Le moment choisi pour l'arrestation, l'éventuelle suite pénale et la forme de la « réciprocité » annoncée par Moscou.",
+      "tweet": "🇺🇸🇷🇺👁️ SÉCURITÉ | Un correspondant de la télévision d'État russe est arrêté en Virginie par la police de l'immigration, selon Washington.\n\nMotif cité : les sanctions contre sa chaîne. Moscou exige sa libération (The Guardian).",
+      "image": null,
+      "apercu": {
+        "url": "https://i.guim.co.uk/img/media/19a7a8da1e77b8c5026948084fa62c888b4d7b26/499_0_5001_4000/master/5001.jpg?width=1200&height=630&quality=85&auto=format&fit=crop&precrop=40:21,offset-x50,offset-y0&overlay-align=bottom%2Cleft&overlay-width=100p&overlay-base64=L2ltZy9zdGF0aWMvb3ZlcmxheXMvdGctZGVmYXVsdC5wbmc&enable=upscale&s=406c455a1f791dfca09f14b5a038515d",
+        "page": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+        "media": "The Guardian",
+        "droits": "AFP",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Arlington, Virginie",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.88,
+      "lon": -77.1,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Médias d'État russes aux États-Unis"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "L'arrestation survient pendant une phase de contacts entre Washington et Moscou, et le président dit ne pas être au courant.",
+        "Le ministère mêle un motif d'immigration, un ancien dossier de violence familiale et un argument de sanctions."
+      ],
+      "hypotheses": [
+        "Une procédure d'immigration ordinaire, déclenchée par l'ancien dossier pénal.",
+        "Une application plus stricte des sanctions visant les médias d'État russes.",
+        "Un geste de pression dans les relations avec Moscou."
+      ],
+      "dossier": null,
+      "tags": [
+        "Pervy Kanal",
+        "ICE",
+        "sanctions",
+        "journaliste"
+      ],
+      "sources": [
+        {
+          "titre": "Russian embassy demands 'immediate release' of journalist in ICE custody",
+          "media": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/03/russia-channel-one-journalist-ice-detainment",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Дмитриев связал задержание журналиста Акинченко с попытками сорвать диалог РФ и США",
+          "media": "Business Online",
+          "url": "https://www.business-gazeta.ru/news/717359",
+          "date": "2026-12-04"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T04:49:16.223Z",
+      "maj": "2026-12-04T04:49:39.547Z"
+    },
+    {
+      "id": "2026-12-03-allemagne-iris-t-ukraine-ambassade",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Après la frappe près de son ambassade à Kyiv, l'Allemagne envoie à l'Ukraine des missiles Iris-T tirés de ses stocks",
+      "resume": "Selon le ministère allemand de la Défense, cité par Die Welt et la FAZ, Boris Pistorius a décidé de céder vite à l'Ukraine d'autres missiles antiaériens Iris-T SLM pris dans les stocks de la Bundeswehr. L'annonce suit la chute d'un drone russe près de l'ambassade d'Allemagne à Kyiv et la convocation de l'ambassadeur russe à Berlin. Le nombre de missiles n'est pas donné.",
+      "details": "Le contexte. Un drone russe a frappé près de l'ambassade d'Allemagne à Kyiv; le personnel est sain et sauf, mais le bâtiment a été endommagé. Berlin a convoqué l'ambassadeur russe, Sergueï Netchaïev.\n\nLa décision. Selon le ministère, Kyiv a demandé une livraison rapide et a proposé de rendre des missiles l'an prochain, pris sur ses propres commandes à l'industrie. L'aide doit couvrir tout l'hiver; la première tranche est en préparation. Un accord séparé réglera le remplacement des stocks de la Bundeswehr.\n\nQui dit quoi. Boris Pistorius a dit que les frappes russes de la veille avaient tué 25 personnes et blessé 90 en Ukraine, et a parlé de « terreur contre la population civile ». L'ambassadeur russe a affirmé, selon Die Welt, que la Russie ne vise ni les ambassades occidentales ni d'autres cibles civiles.\n\nInconnus. Le nombre de missiles et la date des livraisons.",
+      "tweet": "🇩🇪🇺🇦👁️ GUERRE | Après un drone russe tombé près de son ambassade à Kyiv, l'Allemagne cède à l'Ukraine des missiles antiaériens Iris-T de ses stocks.\n\nLe nombre n'est pas dit (Die Welt, FAZ).",
+      "image": null,
+      "apercu": {
+        "url": "https://images.welt.de/6b1237d5d08af517bfabcb8b/61df14e801b66ff228cbc657b1312370/ci16x9-w1200/dpa-com-261203-936-163781-jpg",
+        "page": "https://www.welt.de/politik/ausland/article6b1237d5d08af517bfabcb8b/nach-drohnenangriffen-bundesregierung-will-zusaetzliche-luftabwehrraketen-an-die-ukraine-liefern.html",
+        "media": "Die Welt",
+        "droits": "Kay Nietfeld/dpa",
+        "origineDroits": "données de l’article"
+      },
+      "veille": "allemagne",
+      "territoire": "etranger",
+      "lieu": "Berlin et Kyiv",
+      "province": null,
+      "pays": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.52,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Ambassade d'Allemagne à Kyiv",
+        "Villes ukrainiennes"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Berlin puise dans les stocks de son armée plutôt que d'attendre la production industrielle."
+      ],
+      "hypotheses": [
+        "Une réponse politique à la frappe près de l'ambassade.",
+        "Un besoin ukrainien urgent de défense aérienne pour l'hiver, indépendant de l'incident."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iris-T",
+        "aide militaire",
+        "défense aérienne",
+        "Pistorius"
+      ],
+      "sources": [
+        {
+          "titre": "Bundesregierung will zusätzliche Luftabwehrraketen an die Ukraine liefern",
+          "media": "Die Welt",
+          "url": "https://www.welt.de/politik/ausland/article6b1237d5d08af517bfabcb8b/nach-drohnenangriffen-bundesregierung-will-zusaetzliche-luftabwehrraketen-an-die-ukraine-liefern.html",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "Deutschland verstärkt nach Drohnenvorfall Hilfe für Ukraine",
+          "media": "Frankfurter Allgemeine Zeitung",
+          "url": "https://www.faz.net/aktuell/politik/ausland/deutschland-verstaerkt-nach-drohnenvorfall-hilfe-fuer-ukraine-accg-201743327.html",
+          "date": "2026-12-04"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T04:49:16.224Z",
+      "maj": "2026-12-04T04:49:39.744Z"
+    },
+    {
       "id": "2026-12-03-cn-github-80000-ordres-espionnage",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -78754,6 +78897,267 @@
       "origine": "import",
       "cree": "2026-12-04T02:13:57.945Z",
       "maj": "2026-12-04T02:14:37.720Z"
+    },
+    {
+      "id": "2026-12-03-iran-germano-iranien-prison-visite-famille",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Iran : un Germano-Iranien de 65 ans purge près de six ans de prison après une visite à sa famille, selon HRANA",
+      "resume": "Un homme de 65 ans, Iranien et Allemand, vivant en Allemagne, purge une peine de cinq ans et sept mois à la prison du Grand Téhéran, selon l'agence de défense des droits HRANA, citée par Iran International. Il avait été arrêté au printemps 2025 à l'aéroport de Téhéran en voulant rentrer en Allemagne. Source unique lue.",
+      "details": "Les faits. Selon HRANA, il était venu voir sa famille. Arrêté à l'aéroport Imam-Khomeini, il a été interrogé environ un mois puis libéré sous caution. Il a été condamné à l'été 2025 pour « rassemblement et collusion » par la 26e chambre du tribunal révolutionnaire de Téhéran, présidée par le juge Iman Afshari. Il est en prison depuis environ cinq mois.\n\nLe juge. Iman Afshari est sanctionné par l'Union européenne depuis janvier 2026 et par le Royaume-Uni depuis décembre 2022 pour de graves violations des droits de la personne.\n\nLa prison. Iran International rapporte des pénuries de nourriture et une forte surpopulation à la prison du Grand Téhéran.\n\nInconnus. Ce qui lui est reproché en détail, son état de santé et toute réaction de Berlin. Aucune réaction allemande n'apparaît dans la source lue.",
+      "tweet": "🇮🇷🇩🇪👁️ RÉPRESSION | Venu voir sa famille, un Germano-Iranien de 65 ans est arrêté à l'aéroport de Téhéran puis condamné à cinq ans et sept mois de prison, selon l'agence HRANA.\n\nLe juge est sanctionné par l'UE (Iran International).",
+      "image": null,
+      "apercu": {
+        "url": "https://i.iranintl.com/images/rdk9umy0/production/833593a134e4ed2f580ebf93a46da486d8213cfa-768x432.avif?rect=0,15,768,403&w=1200&h=630&q=66&fit=max&auto=format",
+        "page": "https://www.iranintl.com/en/202612035841",
+        "media": "Iran International",
+        "droits": "width\\\",\\\"content\\\":\\\"1200\\\"}],[\\\"$\\\",\\\"meta\\\",\\\"15\\\",{\\\"property\\\":\\\"og:image:height\\\",\\\"",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "allemagne",
+      "territoire": "etranger",
+      "lieu": "Téhéran",
+      "province": null,
+      "pays": "Iran",
+      "lat": 35.69,
+      "lon": 51.39,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Iran"
+      ],
+      "cibles": [
+        "Binationaux germano-iraniens"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "L'arrestation a eu lieu au départ, pas à l'arrivée.",
+        "La condamnation n'est connue qu'un an plus tard, par une ONG."
+      ],
+      "hypotheses": [
+        "Une détention à visée politique, comme d'autres cas de binationaux.",
+        "Une affaire liée à des activités en Allemagne que la source ne précise pas."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "binational",
+        "HRANA",
+        "tribunal révolutionnaire"
+      ],
+      "sources": [
+        {
+          "titre": "Iranian-German dual national jailed in Iran after family visit",
+          "media": "Iran International",
+          "url": "https://www.iranintl.com/en/202612035841",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T04:49:16.225Z",
+      "maj": "2026-12-04T04:49:39.794Z"
+    },
+    {
+      "id": "2026-12-03-iran-satellite-ia-puces-nvidia-bases",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Des puces Nvidia auraient servi à entraîner l'IA d'un satellite chinois vendu aux Gardiens de la révolution, selon CNBC",
+      "resume": "Selon CNBC, cité par Iran International, des puces Nvidia A800 ont servi à entraîner l'IA d'un satellite chinois vendu au Corps des gardiens de la révolution, qui a observé des bases américaines au Moyen-Orient. Le satellite a été fabriqué par Chang Guang. Nvidia dit avoir livré ces puces en Chine dans le respect des règles d'exportation. Source unique lue.",
+      "details": "Le satellite. Selon des documents militaires iraniens obtenus en avril par le Financial Times, les Gardiens ont acheté le satellite TEE-01B, du réseau chinois Jilin-1, en septembre 2024. Il aurait photographié des bases américaines avant et après les frappes iraniennes de mars en Arabie saoudite et en Jordanie. La Chine a démenti ces informations.\n\nLes puces. Selon CNBC, un article scientifique de Chang Guang de juillet 2025 montre l'usage de puces A800 pour une IA qui analyse les images Jilin-1. Ces puces étaient permises pour un usage commercial en Chine en 2022-2023, mais pas pour un client militaire. On ne sait pas quand elles ont été achetées. Les documents viennent de la société privée Tesari.\n\nLes sanctions. Le département d'État a sanctionné Chang Guang en mai; le Trésor l'avait déjà fait en décembre 2023 pour des images fournies à l'armée russe.\n\nRéponse. Nvidia dit que l'A800 date de quatre générations, n'est plus vendue depuis 2023 et a été livrée selon les règles.\n\nInconnus. Le rapport de CNBC n'a pas été lu directement.",
+      "tweet": "🇮🇷🇺🇸👁️ ESPIONNAGE | Des puces Nvidia auraient servi à entraîner l'IA d'un satellite chinois vendu à l'Iran et utilisé pour observer des bases américaines, selon CNBC.\n\nNvidia dit avoir respecté les règles d'exportation (Iran International).",
+      "image": null,
+      "apercu": {
+        "url": "https://i.iranintl.com/images/rdk9umy0/production/52477a7912a22a1f189d2ac838ed138201d2586d-800x534.jpg?rect=0,57,800,420&w=1200&h=630&q=66&fit=max&auto=format",
+        "page": "https://www.iranintl.com/en/202612030232",
+        "media": "Iran International",
+        "droits": "width\\\",\\\"content\\\":\\\"1200\\\"}],[\\\"$\\\",\\\"meta\\\",\\\"13\\\",{\\\"property\\\":\\\"og:image:height\\\",\\\"",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Moyen-Orient",
+      "province": null,
+      "pays": "Iran",
+      "lat": null,
+      "lon": null,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Iran",
+        "Chine"
+      ],
+      "cibles": [
+        "Bases militaires américaines",
+        "Contrôles d'exportation américains"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Des puces vendues pour un usage civil se retrouvent dans un outil militaire iranien.",
+        "Le fabricant du satellite était déjà sous sanctions pour avoir aidé l'armée russe."
+      ],
+      "hypotheses": [
+        "Un détournement par le client chinois, sans faute de Nvidia.",
+        "Des puces achetées légalement avant que le client ne devienne militaire."
+      ],
+      "dossier": null,
+      "tags": [
+        "Nvidia",
+        "Chang Guang",
+        "satellite",
+        "CGRI",
+        "contrôles d'exportation"
+      ],
+      "sources": [
+        {
+          "titre": "Iran's IRGC used satellite with Nvidia-trained AI to target US bases – CNBC",
+          "media": "Iran International",
+          "url": "https://www.iranintl.com/en/202612030232",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T04:49:16.225Z",
+      "maj": "2026-12-04T04:49:39.894Z"
+    },
+    {
+      "id": "2026-12-03-kremlin-menace-pologne-missiles",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le Kremlin promet des « mesures symétriques » si la Pologne abat des missiles russes au-dessus de l'Ukraine",
+      "resume": "Selon European Pravda, qui cite Interfax, le porte-parole du Kremlin Dmitri Peskov a dit le 3 décembre 2026 qu'un tir polonais contre des missiles russes au-dessus de l'Ukraine forcerait Moscou à prendre des « mesures symétriques ». Varsovie a proposé à ses alliés d'abattre les missiles qui se dirigent vers l'OTAN. Source unique lue.",
+      "details": "La proposition. La Pologne a demandé aux alliés d'envisager d'abattre, au-dessus de l'Ukraine, les missiles russes qui volent vers le territoire de l'OTAN. Le 1er décembre, le secrétaire général Mark Rutte a dit qu'il n'y avait pas de consensus. Le ministre polonais Radosław Sikorski dit que plusieurs ministres ont trouvé l'idée intéressante.\n\nLa réponse russe. Dmitri Peskov parle d'un pas « très conflictuel ». Il ajoute que l'armée russe surveille l'usage de l'espace aérien européen par des drones ukrainiens.\n\nInconnus. Le contenu des « mesures symétriques ». La citation n'a été lue que par European Pravda, qui reprend Interfax.",
+      "tweet": "🇷🇺🇵🇱👁️ GUERRE | Le Kremlin promet des « mesures symétriques » si la Pologne abat des missiles russes au-dessus de l'Ukraine.\n\nVarsovie l'a proposé. L'OTAN dit qu'il n'y a pas de consensus (European Pravda, source unique).",
+      "image": null,
+      "apercu": {
+        "url": "https://img.eurointegration.com.ua/images/doc/6/9/69bd46c-poland-resize.png",
+        "page": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251348/",
+        "media": "European Pravda",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "pologne",
+      "territoire": "etranger",
+      "lieu": "Moscou et Varsovie",
+      "province": null,
+      "pays": "Russie",
+      "lat": 55.75,
+      "lon": 37.62,
+      "categorie": "militaire-arctique",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Pologne",
+        "OTAN"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Peskov lie la menace à des drones ukrainiens qui passeraient par l'espace aérien européen, sans exemple."
+      ],
+      "hypotheses": [
+        "Une mise en garde verbale pour décourager l'OTAN d'adopter l'idée polonaise.",
+        "Une réponse de principe sans plan précis."
+      ],
+      "dossier": null,
+      "tags": [
+        "Pologne",
+        "missiles",
+        "défense aérienne",
+        "Peskov"
+      ],
+      "sources": [
+        {
+          "titre": "Kremlin threatens Poland if it shoots down Russian missiles over Ukraine",
+          "media": "European Pravda",
+          "url": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251348/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T04:49:16.225Z",
+      "maj": "2026-12-04T04:49:39.428Z"
+    },
+    {
+      "id": "2026-12-03-moscou-kaliningrad-blocus-accuse-europe",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le ministère russe de la Défense accuse Londres et Paris de préparer un blocus de Kaliningrad",
+      "resume": "Le 3 décembre 2026, le ministère russe de la Défense a affirmé que des dirigeants européens, menés par la France et le Royaume-Uni, discutent d'un blocus, voire d'une annexion, de l'enclave de Kaliningrad d'ici début 2027, selon European Pravda et Al-Manar. Aucune preuve n'est donnée. Paris et Londres n'ont pas reconnu le texte d'appel sur lequel s'appuient ces accusations.",
+      "details": "Ce que dit Moscou. Selon le ministère, cité par European Pravda, Kyiv aurait accepté en novembre un plan pour « isoler » Kaliningrad début 2027 avec des drones aériens et navals. Il parle d'une « coalition » européenne en Baltique et cite le Royaume-Uni, l'Allemagne, l'Italie, la Pologne, la France et les Pays-Bas.\n\nLe document contesté. Le 2 décembre, des médias russes ont diffusé un texte présenté comme un appel entre Emmanuel Macron et le premier ministre britannique Andy Burnham. Ni Paris ni Londres n'en ont confirmé l'authenticité et aucun enregistrement n'a été publié. Selon Al-Manar, qui reprend RT, Dmitri Peskov dit que ce texte montre des plans de guerre nucléaire.\n\nLa Lituanie. Selon European Pravda, Vilnius a décidé d'envoyer des soldats en renfort à la frontière de Kaliningrad contre d'éventuelles provocations. Le ministre lituanien des Affaires étrangères avait démenti fin novembre toute participation à une attaque de drones sur Kaliningrad. Al-Manar, citant RT et une entrevue à LRT, dit que Vilnius a ensuite suspendu ce déploiement; cela n'a pas été vérifié ailleurs.\n\nInconnus. Toute preuve du plan décrit par Moscou.",
+      "tweet": "🇷🇺🇬🇧👁️ INGÉRENCE | Le ministère russe de la Défense accuse Londres et Paris de préparer un blocus de Kaliningrad, sans preuve publiée.\n\nIl s'appuie sur un appel Macron-Burnham que les deux pays ne reconnaissent pas (European Pravda).",
+      "image": null,
+      "apercu": {
+        "url": "https://img.eurointegration.com.ua/images/doc/5/5/5552177----2.jpg",
+        "page": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251323/",
+        "media": "European Pravda",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "royaume-uni",
+      "territoire": "etranger",
+      "lieu": "Kaliningrad",
+      "province": null,
+      "pays": "Russie",
+      "lat": 54.71,
+      "lon": 20.51,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Royaume-Uni",
+        "France",
+        "Lituanie"
+      ],
+      "statut": "dementi",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'accusation suit d'un jour la diffusion d'un texte d'appel que Paris et Londres disent ne pas reconnaître.",
+        "Aucun enregistrement ni document n'a été montré."
+      ],
+      "hypotheses": [
+        "Une opération d'influence pour peser sur les discussions de paix.",
+        "Une préparation de l'opinion russe à une crise en Baltique.",
+        "Une inquiétude réelle de Moscou face aux contrôles de navires en Baltique."
+      ],
+      "dossier": null,
+      "tags": [
+        "Kaliningrad",
+        "Baltique",
+        "Burnham",
+        "Macron",
+        "Lituanie"
+      ],
+      "sources": [
+        {
+          "titre": "Russia claims Europe is attempting a blockade and possible annexation of Kaliningrad Oblast",
+          "media": "European Pravda",
+          "url": "https://www.eurointegration.com.ua/eng/news/2026/12/3/7251323/",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "ليتوانيا تعلق نشر قواتها على الحدود مع روسيا",
+          "media": "Al-Manar",
+          "url": "https://www.almanar.com.lb/article/1417707/",
+          "date": "2026-12-04"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T04:49:16.225Z",
+      "maj": "2026-12-04T04:49:39.482Z"
     },
     {
       "id": "2026-12-03-mx-recrutement-mexicains-armee-russe",
@@ -79974,6 +80378,136 @@
       "origine": "import",
       "cree": "2026-12-04T02:13:57.945Z",
       "maj": "2026-12-04T02:14:37.884Z"
+    },
+    {
+      "id": "2026-12-04-dzerjinsk-usine-sverdlov-arsenal-drones",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Région de Nijni Novgorod : des drones frappent l'usine d'explosifs Sverdlov et un arsenal, selon Astra",
+      "resume": "Dans la nuit du 4 décembre 2026, des drones ont frappé l'usine Sverdlov de Dzerjinsk et le 53e arsenal du ministère russe de la Défense, à Iouganets, selon le média Astra, qui a géolocalisé des vidéos de témoins. L'information est rapportée par le média en exil Echo. Les autorités locales n'ont rien dit des dégâts. Source unique lue.",
+      "details": "Les cibles. Selon Echo, l'usine Sverdlov fabrique des explosifs et des pièces pour les missiles Iskander, Kinjal et Tsirkon; elle serait le seul producteur russe d'octogène et d'hexogène. L'arsenal, à environ 14 km de Dzerjinsk, stocke des munitions et produit des bombes FAB-1500 et FAB-3000.\n\nLa nuit. Des alertes aériennes ont été publiées toute la nuit; l'aéroport de Nijni Novgorod a limité les vols.\n\nLe contexte. Cette usine avait déjà été visée, entre autres en avril et en août 2026, selon des médias ukrainiens.\n\nInconnus. Les dégâts réels, les victimes et la revendication ukrainienne. Le seul article lu est celui d'Echo.",
+      "tweet": "🇷🇺🇺🇦👁️ GUERRE | Des drones frappent en Russie une usine qui fabrique des explosifs pour missiles et un arsenal de l'armée, selon le média Astra.\n\nVidéos géolocalisées. Les autorités n'ont rien dit des dégâts (Echo, source unique).",
+      "image": null,
+      "apercu": {
+        "url": "https://echofm.online/app/uploads/2026/12/10-2.jpg",
+        "page": "https://echofm.online/news/v-nizhegorodskoj-oblasti-bespilotniki-atakovali-voennyj-zavod-i-arsenal-minoborony",
+        "media": "Echo",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "interieur",
+      "lieu": "Dzerjinsk, région de Nijni Novgorod",
+      "province": null,
+      "pays": "Russie",
+      "lat": 56.24,
+      "lon": 43.46,
+      "categorie": "guerre",
+      "acteurs": [
+        "Ukraine"
+      ],
+      "cibles": [
+        "Usine Sverdlov",
+        "53e arsenal du ministère russe de la Défense"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 1,
+      "anomalies": [
+        "Une usine déjà frappée plusieurs fois reste une cible, ce qui pose la question de sa défense aérienne."
+      ],
+      "hypotheses": [
+        "Une frappe ukrainienne de longue portée contre l'industrie de guerre.",
+        "Des dégâts plus faibles que ce que laissent croire les vidéos."
+      ],
+      "dossier": null,
+      "tags": [
+        "Dzerjinsk",
+        "usine Sverdlov",
+        "drones",
+        "arsenal"
+      ],
+      "sources": [
+        {
+          "titre": "В Нижегородской области беспилотники атаковали военный завод и арсенал Минобороны",
+          "media": "Echo",
+          "url": "https://echofm.online/news/v-nizhegorodskoj-oblasti-bespilotniki-atakovali-voennyj-zavod-i-arsenal-minoborony",
+          "date": "2026-12-04"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T04:49:16.225Z",
+      "maj": "2026-12-04T04:49:39.845Z"
+    },
+    {
+      "id": "2026-12-04-paris-conference-flotte-fantome",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Flotte fantôme russe : à Paris, les alliés étudient plus d'abordages et de contrôles en mer",
+      "resume": "La France et le Royaume-Uni réunissent le 4 décembre 2026 à Paris une conférence contre la « flotte fantôme » qui transporte le pétrole russe malgré les sanctions. Selon une note préparatoire vue par Reuters, les pays présents veulent augmenter le nombre d'abordages et de contrôles en mer. La Russie menace de répondre.",
+      "details": "Le but. Selon la note citée par Reuters (reprise par Al-Monitor), il s'agit de « renforcer la dissuasion collective » par plus d'abordages, dans le respect du droit de la mer. Elle prévoit aussi de pousser les États du pavillon à radier les navires suspects et de durcir les sanctions contre leurs réseaux financiers. Un porte-parole du Quai d'Orsay parle, selon Handelsblatt, d'un « signal européen » de pression accrue.\n\nLes chiffres. Selon Handelsblatt, l'UE a inscrit 673 navires sur sa liste en juillet, le Royaume-Uni 621 et les États-Unis 216, avec des doublons. Selon Reuters, les Européens ont saisi plus d'une douzaine de pétroliers suspects depuis le début de 2026.\n\nLes réserves. L'Allemagne et l'Italie ont mis Kyiv en garde contre une extension du conflit après des attaques ukrainiennes contre des navires russes en Baltique et en Méditerranée, selon Handelsblatt. Berlin dit préparer une ligne plus dure après le drone de l'aéroport de Leipzig-Halle, qu'il attribue à la Russie. Reuters rappelle les manques de navires et le risque d'affrontement : en mai 2025, la Russie avait envoyé un Su-35 lors d'un contrôle estonien.\n\nLa position russe. Moscou rejette le terme de flotte fantôme. Dmitri Medvedev a écrit en août que les Européens n'ont « aucun droit » de retenir ces navires.\n\nInconnus. Les décisions prises en séance.",
+      "tweet": "🇫🇷🇬🇧👁️ SANCTIONS | À Paris, la France et le Royaume-Uni réunissent leurs alliés pour aborder plus souvent les pétroliers de la flotte fantôme russe.\n\nPlus d'une douzaine saisis en 2026, selon Reuters. Moscou menace de répondre (Handelsblatt).",
+      "image": null,
+      "apercu": {
+        "url": "https://images.handelsblatt.com/7qiF3wMKeRQ0/cover/2048/1152/0/0/148/148/0.5/0.5/schwedische-kuestenwache.jpg",
+        "page": "https://www.handelsblatt.com/politik/international/ukraine-krieg-westen-will-staerker-gegen-russlands-schattenflotte-vorgehen/100274977.html",
+        "media": "Handelsblatt",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "france",
+      "territoire": "mixte",
+      "lieu": "Paris",
+      "province": "IDF",
+      "pays": "France",
+      "lat": 48.86,
+      "lon": 2.35,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Régime des sanctions",
+        "Commerce maritime"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Des navires liés à la Russie sont attaqués en mer pendant que les alliés discutent d'abordages."
+      ],
+      "hypotheses": [
+        "Un durcissement coordonné des sanctions, sans changement militaire.",
+        "Une annonce surtout politique, freinée par le manque de navires."
+      ],
+      "dossier": null,
+      "tags": [
+        "flotte fantôme",
+        "pétrole",
+        "sanctions",
+        "abordages"
+      ],
+      "sources": [
+        {
+          "titre": "Ukraine-Krieg: Westen will stärker gegen Russlands Schattenflotte vorgehen",
+          "media": "Handelsblatt",
+          "url": "https://www.handelsblatt.com/politik/international/ukraine-krieg-westen-will-staerker-gegen-russlands-schattenflotte-vorgehen/100274977.html",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "Western allies weigh more ship boardings to disrupt Russia's shadow fleet",
+          "media": "Al-Monitor (Reuters)",
+          "url": "https://www.al-monitor.com/originals/2026/12/western-allies-weigh-more-ship-boardings-disrupt-russias-shadow-fleet",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T04:49:16.225Z",
+      "maj": "2026-12-04T04:49:39.682Z"
     }
   ]
 }
