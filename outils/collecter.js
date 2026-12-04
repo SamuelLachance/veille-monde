@@ -299,7 +299,7 @@ async function principal() {
   const debutExamen = Date.now();
   const reste = [];
   const ordre = [...enAttente.values()].sort((a, b) => a.essais - b.essais || String(b.date || b.vu).localeCompare(String(a.date || a.vu)));
-  await enParallele(ordre, 20, async (x) => {
+  await enParallele(ordre, 30, async (x) => {
     const s = actives.get(x.source);
     if (!s) return;
     const e = eSource(s.id);
@@ -312,9 +312,10 @@ async function principal() {
     let lu = Boolean(s.texteComplet && x.texte.length + x.resume.length > 400) || x.texte.length > 1500 || s.type === 'telegram';
     let motif = null;
     // Média : si ni le titre ni le résumé ne contiennent un mot surveillé, la page n'est pas ouverte. Les institutions sont toujours lues.
-    const inutile = s.media && !res.raisons.length;
+    // Page ouverte seulement si elle peut changer la décision : communiqué de police au titre vague.
+    const inutile = (s.media || !police) && !res.raisons.length;
     // Média dont le titre suffit déjà : retenu tout de suite, sans attendre l'ouverture de la page.
-    if (s.media && res.note >= 6 && res.niveau !== 'jamais') lu = true;
+    if (res.note >= (s.media ? 6 : 4.5) && res.niveau !== 'jamais') lu = true;
     if (res.niveau !== 'jamais' && !lu && !inutile) {
       if (pages >= MAX_PAGES || Date.now() - debutExamen > LIMITE_MS) {
         reste.push(x);
@@ -454,7 +455,11 @@ async function principal() {
     }
   }
   const garde = jours(GARDE_JOURS);
-  const liste = [...signaux.values()].filter((x) => x.date.slice(0, 10) >= garde && actives.has(x.source));
+  // Fichier public léger : rapports officiels 30 jours, rapports de médias et Telegram 48 heures, extraits courts.
+  const gardeMedia = new Date(Date.now() - 48 * 36e5).toISOString();
+  const liste = [...signaux.values()].filter((x) => (actives.get(x.source) && (actives.get(x.source).media || actives.get(x.source).type === 'telegram') ? x.date >= gardeMedia : x.date.slice(0, 10) >= jours(30)) && actives.has(x.source));
+  for (const x of liste) if (x.extrait && x.extrait.length > 400) x.extrait = x.extrait.slice(0, 400);
+  for (const x of liste) { x.raisons = (x.raisons || []).slice(0, 3); delete x.motifNonLu; }
   for (const x of liste) {
     const ev = duRegistre.get(x.lien);
     if (ev) x.registre = ev;
