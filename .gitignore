@@ -12,3 +12,4 @@ node_modules/
 # État du collecteur : gardé sur la branche « flux »
 data/flux/etat/
 data/flux/point-*/
+.claude/

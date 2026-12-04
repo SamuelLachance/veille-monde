@@ -142,6 +142,21 @@
 
       h('section', null, h('h3', null, 'Les faits rapportés'), paragraphes(e.resume), paragraphes(e.details)),
 
+      // Rapport du direct : image de l'article, droits, puis tweet prêt à ouvrir dans X.
+      e.signal
+        ? (() => {
+            const sg = e.signal;
+            const zone = h('textarea', { class: 'pub-texte', rows: 4, 'aria-label': 'Texte du tweet', value: sg.titre });
+            return h('section', null,
+              h('h3', null, 'Préparer un tweet'),
+              V.blocApercu(sg.image ? { url: sg.image, page: sg.lien, media: sg.service, droits: 'non indiqué' } : null, () => zone.value) || h('p', { class: 'direct-note' }, 'Aucune image trouvée dans cet article.'),
+              zone,
+              h('div', { class: 'pub-actions' },
+                h('button', { class: 'bouton principal', type: 'button', onclick: () => window.open('https://x.com/intent/post?text=' + encodeURIComponent(zone.value), '_blank', 'noopener') }, 'Préparer le tweet')),
+              V.blocReponse(sg.lien, null));
+          })()
+        : null,
+
       e.tweet
         ? h(
             'section',
