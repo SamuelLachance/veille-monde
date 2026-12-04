@@ -213,6 +213,17 @@ async function principal() {
   const actives = new Map(config.sources.filter((s) => s.actif !== false && (!seulesIds || seulesIds.has(s.id)) && (!hotes || hotes.test(new URL(s.url).host))).map((s) => [s.id, s]));
 
   const jour = maintenant.slice(0, 10);
+  // Le tri a changé : les publications des trois derniers jours sont réexaminées avec les nouvelles règles.
+  const versionRegles = flux.empreinte(fs.readFileSync(path.join(racine, 'data', 'flux', 'regles.json'), 'utf8') + fs.readFileSync(path.join(racine, 'data', 'flux', 'paires.json'), 'utf8'));
+  const reexamen = etat.versionRegles !== versionRegles;
+  if (reexamen) {
+    const depuis3 = jours(3);
+    let n = 0;
+    for (const [k, v] of Object.entries(etat.vus)) if (v >= depuis3 && !signaux.has(k)) { delete etat.vus[k]; n++; }
+    for (const e of Object.values(etat.sources)) { delete e.etag; delete e.modifie; }
+    etat.versionRegles = versionRegles;
+    console.log(`Nouvelles règles : ${n} publications récentes réexaminées.`);
+  }
   const compte = (etat.parJour[jour] = etat.parJour[jour] || { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 });
   const eSource = (id) => (etat.sources[id] = etat.sources[id] || { examines: 0, retenus: 0, echecs: 0, n: 0, df: {} });
 
@@ -251,7 +262,8 @@ async function principal() {
       if (e.modifie) entetes['if-modified-since'] = e.modifie;
       const r = await parSite(new URL(s.url).host, () => obtenir(s.url, { entetes, max: 2.5e7, delai: 40000 }));
       // Première lecture d'une source : seulement les quatre derniers jours, pour ne pas noyer les nouveautés.
-      const premiere = !e.succes;
+      const premiere = !e.succes && !e.essaiAvant;
+      e.essaiAvant = true;
       e.succes = e.essai;
       e.echecs = 0;
       delete e.erreur;
@@ -269,8 +281,8 @@ async function principal() {
           continue;
         }
         etat.vus[id] = jour;
-        if (x.date && x.date.slice(0, 10) < (premiere ? jours(4) : DEPUIS)) continue;
-        if (premiere && !x.date) continue;
+        if (x.date && x.date.slice(0, 10) < (premiere || reexamen ? jours(3) : DEPUIS)) continue;
+        if ((premiere || reexamen) && !x.date) continue;
         // Une date future (faute de frappe, échéance) ne doit pas rester en tête de liste.
         const date = x.date && Date.parse(x.date) < Date.now() + 36e5 * 26 ? x.date : null;
         nouveaux++;
