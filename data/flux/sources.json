@@ -14718,18 +14718,6 @@
    "media": true
   },
   {
-   "id": "italie-limes",
-   "nom": "Limes",
-   "famille": "agence",
-   "pays": "italie",
-   "region": null,
-   "type": "rss",
-   "url": "https://www.limesonline.com/rss/",
-   "texteComplet": false,
-   "minutes": 30,
-   "media": true
-  },
-  {
    "id": "italie-d3lab",
    "nom": "D3Lab",
    "famille": "agence",
@@ -17504,7 +17492,7 @@
    "type": "rss",
    "url": "https://www.vg.no/rss/feed/",
    "texteComplet": false,
-   "minutes": 30,
+   "minutes": 120,
    "media": true
   },
   {

@@ -1,0 +1,3 @@
+# Certificats intermédiaires que certains sites officiels oublient d envoyer.
+# Ils viennent des autorités de certification elles-mêmes (adresse « CA Issuers » du certificat du site).
+# La vérification TLS reste complète : ce fichier ne fait qu ajouter des maillons manquants.

@@ -81,7 +81,7 @@ async function obtenir(url, { entetes = {}, max = 8e6, delai = 25000 } = {}) {
   const controle = new AbortController();
   const minuterie = setTimeout(() => controle.abort(), delai);
   try {
-    const r = await fetch(url, { headers: { 'user-agent': AGENT, accept: '*/*', ...entetes }, redirect: 'follow', signal: controle.signal });
+    const r = await fetch(url, { headers: { 'user-agent': AGENT, accept: 'text/html,application/xhtml+xml,application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.8', ...entetes }, redirect: 'follow', signal: controle.signal });
     if (r.status === 304) return { statut: 304 };
     if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { statut: r.status });
     const morceaux = [];
