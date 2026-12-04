@@ -28,7 +28,12 @@ for (const f of fichiers) {
   for (const e of s.maj || []) {
     if (!existe.has(e.id)) bilan.absentes++;
     else if (!(e.sources || []).some((x) => x && x.nature === 'origine')) bilan.refusees.push(e.id);
-    else bonnes.push(e);
+    else {
+      // L'aperçu de l'article sert aux tweets : on le garde s'il a disparu. Une photo retirée exprès (victime, mauvais sujet) reste retirée.
+      const avant = depot.tousEvenements().find((y) => y.id === e.id);
+      if (avant && !e.apercu && avant.apercu) e.apercu = avant.apercu;
+      bonnes.push(e);
+    }
   }
   if (bonnes.length) {
     const r = depot.importer(bonnes, { origine: 'reprise-origine', mode: 'remplacer' });

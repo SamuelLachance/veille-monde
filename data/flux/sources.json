@@ -38374,6 +38374,237 @@
    "url": "https://t.me/s/astrapress",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "maroc-or-amnesty-org",
+   "nom": "Maroc - Amnesty International, pages Maroc et Sahara occidental",
+   "famille": "agence",
+   "pays": "maroc",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.amnesty.org/en/location/middle-east-and-north-africa/north-africa/morocco-and-western-sahara/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-beget-com",
+   "nom": "Russie - Beget (hébergeur), actualités",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://beget.com/ru/news",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-t-me-3",
+   "nom": "Russie - ESTT (hébergeur), canal Telegram officiel",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/dcestt",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-fortifyrights-org",
+   "nom": "Thaïlande - Fortify Rights, communiqués (flux RSS)",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.fortifyrights.org/feed/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "france-or-newsroom-bred-fr",
+   "nom": "France - BRED Banque Populaire, communiqués",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "liens",
+   "url": "https://newsroom.bred.fr/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-securelist-com",
+   "nom": "Russie - Kaspersky Securelist, rapports techniques",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://securelist.com/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "maroc-or-amnesty-org-2",
+   "nom": "Maroc - Amnesty International, actualités (version anglaise)",
+   "famille": "agence",
+   "pays": "maroc",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.amnesty.org/en/latest/news/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-accessnow-org",
+   "nom": "International - Access Now, communiqués",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.accessnow.org/press-releases/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-vizslasilvercorp-com",
+   "nom": "Canada - Vizsla Silver (minière), communiqués",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://vizslasilvercorp.com/news/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "etats-unis-or-costa-house-gov",
+   "nom": "États-Unis - Représentant Jim Costa, communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "liens",
+   "url": "https://costa.house.gov/media/press-releases",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-ca-china-embassy-gov-cn",
+   "nom": "Chine - Ambassade au Canada, actualités",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://ca.china-embassy.gov.cn/eng/sgxw/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "pologne-or-icct-nl",
+   "nom": "Pays-Bas - ICCT, publications",
+   "famille": "agence",
+   "pays": "pologne",
+   "region": null,
+   "type": "liens",
+   "url": "https://icct.nl/publications",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "etats-unis-or-fbi-gov",
+   "nom": "États-Unis - FBI, liste des dix fugitifs les plus recherchés (RSS)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.fbi.gov/wanted/topten/rss.xml",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "qatar-or-mofa-gov-qa",
+   "nom": "Qatar - Ministère des Affaires étrangères, déclarations",
+   "famille": "agence",
+   "pays": "qatar",
+   "region": null,
+   "type": "liens",
+   "url": "https://mofa.gov.qa/en/latest-articles/statements",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "etats-unis-or-blog-google",
+   "nom": "Monde - Google, section Sécurité (flux RSS; vérifier qu'il inclut les bulletins sur les opérations d'influence)",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://blog.google/security/rss/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-lasalle-ca",
+   "nom": "Canada - Police de LaSalle, communiqués",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.lasalle.ca/living-in-lasalle/lasalle-police-services/news/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-jewishtoronto-com",
+   "nom": "Canada - Jewish Security Network (UJA Federation Toronto), mises à jour de sécurité",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.jewishtoronto.com/news-media",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-citycouncil-richmond-ca",
+   "nom": "Canada - Ville de Richmond (C.-B.), divulgations des séances à huis clos",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://citycouncil.richmond.ca/decisions/closed.htm",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "france-or-presse-economie-gouv-fr",
+   "nom": "France - Ministère de l'Économie et des Finances, communiqués de presse",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "liens",
+   "url": "https://presse.economie.gouv.fr/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "suede-or-via-tt-se",
+   "nom": "Suède - Säkerhetspolisen, communiqués (diffusés par TT)",
+   "famille": "agence",
+   "pays": "suede",
+   "region": null,
+   "type": "liens",
+   "url": "https://via.tt.se/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "etats-unis-or-blog-texasbar-com",
+   "nom": "États-Unis - State Bar of Texas, communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "liens",
+   "url": "https://blog.texasbar.com/",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }
