@@ -37706,6 +37706,18 @@
    "texteComplet": false,
    "minutes": 20,
    "media": true
+  },
+  {
+   "id": "arabie-saoudite-cv-alarabiya",
+   "nom": "Al Arabiya (saoudien)",
+   "famille": "agence",
+   "pays": "arabie-saoudite",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.alarabiya.net/feed/rss2/ar.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
   }
  ]
 }
