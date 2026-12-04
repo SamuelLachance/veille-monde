@@ -353,7 +353,7 @@ async function principal() {
       parUrl.set(v.url, { ...v, id: 'p:' + flux.empreinte(v.url), lien, titre: x.titre, date: x.date || x.vu, source: s.id, nom: s.nom, pays: s.pays, points: Math.round(Math.min(30, n * 3) + (FILME.test(x.titre) ? 15 : 0) + 20) });
     }
   }
-  const listeVideos = [...parUrl.values()].filter((v) => v.date > limiteVideo).sort((a, b) => b.points - a.points).slice(0, 200);
+  const listeVideos = [...parUrl.values()].filter((v) => v.date > limiteVideo && actives.has(v.source) && !actives.get(v.source).media).sort((a, b) => b.points - a.points).slice(0, 200);
   const gardees = Object.entries(avant.vues).slice(-4000);
   ecrire(fichierVideos, { genere: maintenant, videos: listeVideos, vues: Object.fromEntries(gardees) }, true);
   console.log(`${listeVideos.length} vidéos officielles.`);
