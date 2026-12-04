@@ -20,6 +20,13 @@
     return `${debut}${titre.length > place ? titre.slice(0, place - 1).join('') + '…' : s.titre} »\n\n${s.lien}`;
   }
 
+  function brouillonSignalEn(s) {
+    const debut = `${s.service.replace(/\s*\(.*$/, '').slice(0, 70)}: "`;
+    const place = 280 - compter(debut) - 2;
+    const titre = [...s.titre];
+    return `${debut}${titre.length > place ? titre.slice(0, place - 1).join('') + '…' : s.titre}"\n\n${s.lien}`;
+  }
+
   /* Le lien vers la source est toujours dans le message, même après une retouche. */
   V.tweetAvecSource = function (texte, url) {
     const u = V.urlSure(url);
@@ -101,10 +108,18 @@ ${u}`;
       const solide = { elevee: 14, moyenne: 8, faible: 0 }[e.fiabilite] || 4;
       l.push({ cle: 'e:' + e.id, type: 'fiche', x: e, pays: e.veille, theme: e.categorie, date: e.date, titre: e.titre, texte: e.tweet, points: frais + solide + e.suspicion * 4 + (e.anomalies.length > 2 ? 4 : 0) - (e.statut === 'non-verifie' ? 12 : 0), pourquoi: [V.dateCourte(e.date), `sources : ${V.nom('fiabilites', e.fiabilite).toLowerCase()}`, `suspicion ${e.suspicion}/5`] });
     }
+    const en = M.langue === 'en';
     for (const c of l) {
+      if (en) {
+        c.texte = c.type === 'fiche' ? c.x.tweetEn || '' : brouillonSignalEn(c.x);
+        c.sansEn = c.type === 'fiche' && !c.x.tweetEn;
+      }
+      c.cleTexte = en ? c.cle + ':en' : c.cle;
       const m = M.suivi[c.cle];
-      if (m && m.texte && m.base === c.texte) c.texte = m.texte;
-      c.base = c.type === 'fiche' ? c.x.tweet : c.texte;
+      const mt = M.suivi[c.cleTexte];
+      const base0 = c.texte;
+      if (mt && mt.texte && mt.base === c.texte) c.texte = mt.texte;
+      c.base = base0;
       // Le lien va dans la réponse : on l'enlève des textes retouchés avant ce changement.
       const lienSource = sourceDe(c);
       if (lienSource) c.texte = c.texte.split(lienSource).join('').trimEnd();
@@ -311,7 +326,7 @@ ${u}`;
     };
     zone.addEventListener('input', () => {
       c.texte = zone.value;
-      M.suivi[c.cle] = { ...(M.suivi[c.cle] || {}), texte: zone.value, base: c.base };
+      M.suivi[c.cleTexte] = { ...(M.suivi[c.cleTexte] || {}), texte: zone.value, base: c.base };
       garder();
       maj();
     });
@@ -324,6 +339,7 @@ ${u}`;
       h('div', { class: 'pub-haut' }, rang ? h('span', { class: 'pub-rang' }, String(rang)) : null, h('span', { class: 'pub-type ' + c.type }, c.type === 'signal' ? 'Nouveau rapport' : 'Fiche vérifiée'), h('span', { class: 'direct-meta' }, V.nomPays(c.pays)), h('span', { class: 'pub-viral', title: 'Viralité potentielle : plus l’information est rare dans les médias, plus elle monte' }, 'Viralité ' + V.etoilesViralite(c.viral.etoiles))),
       h('h3', { class: 'direct-titre' }, c.titre),
       h('p', { class: 'direct-pourquoi' }, c.pourquoi.join(' · ')),
+      c.sansEn ? h('p', { class: 'pub-alerte' }, 'Pas encore de version anglaise pour cette fiche. ', h('a', { href: 'https://translate.google.com/?sl=fr&tl=en&text=' + encodeURIComponent(c.x.tweet || ''), target: '_blank', rel: 'noopener noreferrer' }, 'Traduire le tweet français'), ' (à relire avant de publier).') : null,
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
       c.type === 'fiche' ? V.blocImage(c.x) : null,
       photo ? h('p', { class: 'direct-note' }, 'Sur PC : la photo est copiée, faites Ctrl+V dans X. Sur téléphone : choisissez X dans le menu de partage.') : null,
@@ -357,7 +373,7 @@ ${u}`;
     return [
       h('div', { class: 'pub-tete' },
         h('div', null, h('h2', null, faits >= M.objectif ? 'Objectif du jour atteint' : 'Quoi publier aujourd’hui?'), h('p', null, `${faits} publié${faits > 1 ? 's' : ''} sur ${M.objectif}`, ' · ', h('span', { class: vieux || etat.direct.erreur ? 'pub-alerte' : '' }, d ? `dernier relevé ${V.ilYa(d.genere)}` : etat.direct.erreur ? 'relevé indisponible' : 'chargement des rapports…'), d ? ` · ${listes.rapports.length} nouveaux rapports` : '')),
-        h('div', { class: 'pub-reglages' }, V.selectPays('pub-pays'), h('label', null, 'Par jour ', h('select', { class: 'bouton', value: String(M.objectif), 'data-cle': 'pub-objectif', onchange: (ev) => { M.objectif = Number(ev.target.value); garder(); V.rendre(); } }, [1, 2, 3, 5, 8].map((n) => h('option', { value: String(n) }, String(n))))), notif ? h('button', { class: 'bouton', type: 'button', onclick: () => Notification.requestPermission().then(() => V.rendre()) }, 'M’avertir des rapports prioritaires') : null)),
+        h('div', { class: 'pub-reglages' }, V.selectPays('pub-pays'), h('label', null, 'Langue ', h('select', { class: 'bouton', value: M.langue === 'en' ? 'en' : 'fr', 'aria-label': 'Langue des tweets', 'data-cle': 'pub-langue', onchange: (ev) => { M.langue = ev.target.value; garder(); V.rendre(); } }, h('option', { value: 'fr' }, 'Français'), h('option', { value: 'en' }, 'English'))), h('label', null, 'Par jour ', h('select', { class: 'bouton', value: String(M.objectif), 'data-cle': 'pub-objectif', onchange: (ev) => { M.objectif = Number(ev.target.value); garder(); V.rendre(); } }, [1, 2, 3, 5, 8].map((n) => h('option', { value: String(n) }, String(n))))), notif ? h('button', { class: 'bouton', type: 'button', onclick: () => Notification.requestPermission().then(() => V.rendre()) }, 'M’avertir des rapports prioritaires') : null)),
       h('div', { class: 'pub-onglets', role: 'group', 'aria-label': 'Listes' }, Object.keys(noms).map((k) => h('button', { class: 'bouton' + (P.onglet === k ? ' actif' : ''), type: 'button', 'aria-pressed': String(P.onglet === k), 'data-cle': 'pub-onglet-' + k, onclick: () => { P.onglet = k; P.limite = 12; V.rendre(); } }, k === 'choix' ? noms[k] : `${noms[k]} (${listes[k].length})`))),
       P.onglet === 'rapports' || P.onglet === 'fiches' ? h('input', { class: 'pub-recherche', type: 'search', placeholder: 'Chercher un sujet…', 'aria-label': 'Chercher un sujet', value: P.q, 'data-cle': 'pub-q', oninput: V.delai((ev) => { P.q = ev.target.value; V.rendre(); }, 250) }) : null,
       liste.length ? h('div', { class: 'pub-grille' }, liste.slice(0, P.limite).map((c, i) => carte(c, P.onglet === 'choix' ? i + 1 : 0))) : V.vide('Rien ici pour l’instant.'),
