@@ -26947,6 +26947,129 @@
    "url": "https://www.presseportal.de/rss/dienststelle_50275.rss2",
    "texteComplet": false,
    "minutes": 30
+  },
+  {
+   "id": "fr-ecpad",
+   "nom": "ECPAD, images de la Défense",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.ecpad.fr/feed/",
+   "texteComplet": false,
+   "minutes": 120
+  },
+  {
+   "id": "fr-senat-videos",
+   "nom": "Sénat - vidéos",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "liens",
+   "url": "https://videos.senat.fr/index",
+   "texteComplet": false,
+   "minutes": 120
+  },
+  {
+   "id": "fr-publicsenat",
+   "nom": "Public Sénat (chaîne parlementaire publique)",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.publicsenat.fr/feed",
+   "texteComplet": false,
+   "minutes": 30,
+   "media": true
+  },
+  {
+   "id": "fr-lcp",
+   "nom": "LCP Assemblée nationale (chaîne parlementaire publique)",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://lcp.fr/rss-actualites.xml",
+   "texteComplet": false,
+   "minutes": 30,
+   "media": true
+  },
+  {
+   "id": "suede-riksdag-webbtv",
+   "nom": "Riksdag - débats filmés",
+   "famille": "agence",
+   "pays": "suede",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.riksdagen.se/sv/webb-tv/",
+   "texteComplet": false,
+   "minutes": 120
+  },
+  {
+   "id": "us-chambre-veterans",
+   "nom": "Chambre des représentants - anciens combattants",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://veterans.house.gov/news/rss.aspx",
+   "texteComplet": false,
+   "minutes": 120
+  },
+  {
+   "id": "ukraine-esbu",
+   "nom": "Bureau de sécurité économique",
+   "famille": "police",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://esbu.gov.ua/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "turquie-tbmm-president",
+   "nom": "Assemblée nationale - nouvelles du président",
+   "famille": "agence",
+   "pays": "turquie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.tbmm.gov.tr/baskan/haberler",
+   "texteComplet": false,
+   "minutes": 120
+  },
+  {
+   "id": "pologne-pol-warmie-mazurie",
+   "nom": "Police de Varmie-Mazurie",
+   "famille": "police",
+   "pays": "pologne",
+   "region": null,
+   "type": "liens",
+   "url": "https://warminsko-mazurska.policja.gov.pl/ol/aktualnosci",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "pologne-pol-sainte-croix",
+   "nom": "Police de Sainte-Croix",
+   "famille": "police",
+   "pays": "pologne",
+   "region": null,
+   "type": "liens",
+   "url": "https://swietokrzyska.policja.gov.pl/",
+   "texteComplet": false,
+   "minutes": 30
+  },
+  {
+   "id": "pologne-pol-lubusz",
+   "nom": "Police de Lubusz",
+   "famille": "police",
+   "pays": "pologne",
+   "region": null,
+   "type": "liens",
+   "url": "https://lubuska.policja.gov.pl/",
+   "texteComplet": false,
+   "minutes": 30
   }
  ]
 }
