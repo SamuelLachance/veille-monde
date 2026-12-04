@@ -313,6 +313,8 @@ async function principal() {
     let motif = null;
     // Média : si ni le titre ni le résumé ne contiennent un mot surveillé, la page n'est pas ouverte. Les institutions sont toujours lues.
     const inutile = s.media && !res.raisons.length;
+    // Média dont le titre suffit déjà : retenu tout de suite, sans attendre l'ouverture de la page.
+    if (s.media && res.note >= 6 && res.niveau !== 'jamais') lu = true;
     if (res.niveau !== 'jamais' && !lu && !inutile) {
       if (pages >= MAX_PAGES || Date.now() - debutExamen > LIMITE_MS) {
         reste.push(x);
