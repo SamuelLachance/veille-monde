@@ -16,12 +16,13 @@
     { id: 'dossiers', nom: 'Dossiers' },
     { id: 'acteurs', nom: 'Acteurs', replie: true },
     { id: 'anomalies', nom: 'Anomalies', replie: true },
-    { id: 'pistes', nom: 'Pistes' },
+    { id: 'pistes', nom: 'Pistes', cache: true },
     { id: 'synthese', nom: 'Synthèse', replie: true },
-    { id: 'methode', nom: 'Méthode' }
+    { id: 'methode', nom: 'Méthode', cache: true }
   ];
   // Vues rangées sous le tableau de bord : elles gardent leur adresse, sans onglet à elles.
-  const ONGLETS = VUES.filter((v) => !v.replie);
+  // Vues cachées : plus d'onglet ni de bouton, l'adresse directe marche encore.
+  const ONGLETS = VUES.filter((v) => !v.replie && !v.cache);
   V.vuesRepliees = VUES.filter((v) => v.replie);
   const VUES_SANS_FILTRES = new Set(['publier', 'videos', 'demandes', 'pistes', 'synthese', 'methode']);
   const PAR_PAGE = 50;
