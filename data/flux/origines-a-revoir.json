@@ -446,5 +446,110 @@
   "pays": "suede",
   "raison": "aucun élément daté lisible",
   "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.instructure.com/incident_update",
+  "nom": "États-Unis - Instructure (Canvas), mises à jour d'incident",
+  "pays": "etats-unis",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.ualberta.ca/en/provost/projects-initiatives/canvas/canvas-cybersecurity-incident.html",
+  "nom": "Canada - Université de l'Alberta, incident Canvas",
+  "pays": "canada",
+  "raison": "HTTP 403",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/s/SBUkr",
+  "nom": "Ukraine - SBU, canal Telegram officiel",
+  "pays": "ukraine",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/s/mod_russia",
+  "nom": "Russie - Ministère de la Défense, Telegram officiel",
+  "pays": "russie",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://api.sejm.gov.pl/sejm/term10/committees/OBN/sittings",
+  "nom": "Pologne - Sejm, commission de la Défense nationale, séances",
+  "pays": "pologne",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.bundestag.de/presse/hib",
+  "nom": "Allemagne - Bundestag, « heute im bundestag » (réponses du gouvernement)",
+  "pays": "allemagne",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.dfat.gov.au/news/media-release",
+  "nom": "Australie - DFAT, communiqués et déclarations conjointes",
+  "pays": "canada",
+  "raison": "HTTP 404",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://x.com/Prok_Okreg_Lub",
+  "nom": "Pologne - Prokuratura Okręgowa w Lublinie (X), communiqués",
+  "pays": "pologne",
+  "raison": "robots.txt interdit",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://um.dk/nyheder/",
+  "nom": "Danemark - Ministère des Affaires étrangères, nouvelles",
+  "pays": "danemark",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites",
+  "nom": "France - Ministère des Affaires étrangères, actualités",
+  "pays": "france",
+  "raison": "fetch failed",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://mediatechdemocracy.com/en/meo/",
+  "nom": "Canada - Centre for Media, Technology and Democracy (McGill), Observatoire de l'écosystème médiatique, publications",
+  "pays": "canada",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://migsinstitute.org/reports/",
+  "nom": "Canada - Institut montréalais d'études sur la sécurité mondiale (MIGS), rapports",
+  "pays": "canada",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://cloud.google.com/blog/topics/threat-intelligence",
+  "nom": "États-Unis - Google Threat Intelligence Group, billets",
+  "pays": "canada",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.unrwa.org/newsroom/press-releases",
+  "nom": "Palestine - UNRWA, communiqués de presse",
+  "pays": "palestine",
+  "raison": "HTTP 403",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.sgdsn.gouv.fr/publications/bulletins-du-reseau-de-coordination-et-de-protection-des-elections",
+  "nom": "France - SGDSN, bulletins du RCPE (ingérences numériques, élections)",
+  "pays": "france",
+  "raison": "HTTP 403",
+  "date": "2026-12-04"
  }
 ]

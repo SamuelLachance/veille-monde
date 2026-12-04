@@ -38803,6 +38803,215 @@
    "url": "https://t.me/s/idfofficial",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "canada-or-ourcommons-ca-5",
+   "nom": "Canada - Chambre des communes, comité de la défense nationale, réunions",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.ourcommons.ca/Committees/fr/NDDN",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "allemagne-or-generalstaatsanwaltschaft-stut",
+   "nom": "Allemagne - Parquet général de Stuttgart, communiqués",
+   "famille": "agence",
+   "pays": "allemagne",
+   "region": null,
+   "type": "liens",
+   "url": "https://generalstaatsanwaltschaft-stuttgart.justiz-bw.de/pb/,Lde/Startseite/Presse",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-consejociudadanomx-org",
+   "nom": "Mexique - Consejo Ciudadano (CDMX), communiqués",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.consejociudadanomx.org/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-t-me-5",
+   "nom": "Russie - Ministère des Affaires étrangères (dont ambassades), Telegram officiel",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/MID_Russia",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-t-me-6",
+   "nom": "Russie - Mairie de Moscou (Sergueï Sobianine), Telegram officiel",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/mos_sobyanin",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "pologne-or-gov-pl-3",
+   "nom": "Pologne - Ministère de la Défense nationale, actualités",
+   "famille": "agence",
+   "pays": "pologne",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.gov.pl/web/obrona-narodowa/aktualnosci",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-sikhsforjustice-org",
+   "nom": "Canada - Sikhs for Justice, bilans et communiqués des référendums",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.sikhsforjustice.org/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "ukraine-or-t-me-2",
+   "nom": "Ukraine - Rouslan Kravtchenko, chaîne Telegram personnelle (déclarations de l'auteur)",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/ruslan_kravchenko_ua",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "palestine-or-boardofpeace-org",
+   "nom": "Palestine - Conseil de paix pour Gaza (Board of Peace), communiqués",
+   "famille": "agence",
+   "pays": "palestine",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.boardofpeace.org/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "tunisie-or-ugtt-org-tn",
+   "nom": "Tunisie - UGTT, communiqués et journal Echaab",
+   "famille": "agence",
+   "pays": "tunisie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.ugtt.org.tn/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-travel-gc-ca",
+   "nom": "Canada - Affaires mondiales Canada, conseils aux voyageurs (États-Unis)",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://travel.gc.ca/destinations/united-states",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-mid-ru",
+   "nom": "Russie - Ministère des Affaires étrangères, briefings de la porte-parole",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://mid.ru/en/press_service/spokesman/briefings/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "italie-or-interno-gov-it",
+   "nom": "Italie - Ministère de l'Intérieur, communiqués",
+   "famille": "agence",
+   "pays": "italie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.interno.gov.it/it/stampa-e-comunicazione/comunicati-stampa",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-assembly-ab-ca",
+   "nom": "Canada - Assemblée législative de l'Alberta, transcriptions (Hansard)",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.assembly.ab.ca/assembly-business/transcripts/transcripts-by-type",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "emirats-or-anthropic-com",
+   "nom": "Anthropic - actualités et rapports sur les usages abusifs de l'IA (opérations liées aux Émirats)",
+   "famille": "agence",
+   "pays": "emirats",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.anthropic.com/news",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "france-or-questions-assemblee-nationale-",
+   "nom": "France - Assemblée nationale, questions écrites",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "liens",
+   "url": "https://questions.assemblee-nationale.fr/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "suede-or-regeringen-se",
+   "nom": "Suède - Försvarsberedningen, rapports et communiqués",
+   "famille": "agence",
+   "pays": "suede",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.regeringen.se/regeringens-politik/forsvarsberedningen/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "france-or-lighthousereports-com",
+   "nom": "Lighthouse Reports, enquêtes publiées",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.lighthousereports.com/investigations/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-assembly-ab-ca-2",
+   "nom": "Canada - Assemblée législative de l'Alberta, comités et transcriptions",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.assembly.ab.ca/",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }
