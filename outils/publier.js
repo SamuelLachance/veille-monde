@@ -26,6 +26,8 @@ fs.mkdirSync(path.join(sortie, 'data'), { recursive: true });
 fs.copyFileSync(path.join(racine, 'index.html'), path.join(sortie, 'index.html'));
 fs.cpSync(path.join(racine, 'assets'), path.join(sortie, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(racine, 'data', 'videos-fr.json'), path.join(sortie, 'data', 'videos-fr.json'));
+// Enquêtes sur demande : publiées telles quelles.
+if (fs.existsSync(path.join(racine, 'data', 'demandes'))) fs.cpSync(path.join(racine, 'data', 'demandes'), path.join(sortie, 'data', 'demandes'), { recursive: true });
 fs.writeFileSync(
   path.join(sortie, 'data', 'data.js'),
   '/* Fichier généré automatiquement — version publique, sans annotations personnelles. */\n' +
