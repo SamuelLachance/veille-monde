@@ -2505,9 +2505,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Disparition à Burnaby de Masood Masjoody, critique du régime iranien; l'équipe des homicides est saisie",
-      "resume": "Le 2 février 2026, la GRC de Burnaby a ouvert une enquête après que des voisins ont signalé la disparition de Masood Masjoody, 45 ans, mathématicien et ancien chargé de cours à l'Université Simon Fraser, connu pour ses critiques du régime iranien. Selon l'Équipe intégrée d'enquête sur les homicides (IHIT), la disparition n'était pas due au hasard et impliquait un acte criminel, sans indice de lien avec les gangs ou l'extorsion. Des médias et des voix de la diaspora ont évoqué une possible répression transnationale, hypothèse que la police n'a jamais reprise à son compte.",
+      "resume": "Le 2 février 2026, la GRC de Burnaby a ouvert une enquête après que des voisins ont signalé la disparition de Masood Masjoody, 45 ans, mathématicien et ancien chargé de cours à l'Université Simon Fraser, qui, selon theBreaker.news, était hostile à la fois au régime iranien et au courant monarchiste. Selon l'Équipe intégrée d'enquête sur les homicides (IHIT), la disparition n'était pas due au hasard et impliquait un acte criminel, sans indice de lien avec les gangs ou l'extorsion. Le 15 mars 2026, l'IHIT a annoncé que deux personnes étaient accusées de meurtre au premier degré. Des médias et des voix de la diaspora ont évoqué une possible répression transnationale, hypothèse que la police n'a jamais reprise à son compte.",
       "details": "Dans son communiqué du 5 février, l'IHIT a indiqué que les antécédents, le mode de vie et les affiliations de la victime seraient pris en compte pour établir le mobile, et que des proches détenaient probablement des informations non encore communiquées. Selon theBreaker.news, M. Masjoody était hostile à la fois à la République islamique et au courant monarchiste; il avait intenté de nombreuses poursuites civiles (contre SFU, qu'il accusait d'abriter des agents iraniens, contre Reza Pahlavi et la plateforme X, contre un média local) et un juge de la Cour d'appel de la Colombie-Britannique lui avait interdit de nouveaux appels pour abus de procédure.\n\nThe Bureau (6 et 7 février) a rappelé qu'il avait dénoncé en 2019 et en 2021 une infiltration alléguée du régime dans des institutions canadiennes et relayé des reportages sur des réseaux d'assassinat iraniens; le média souligne l'inquiétude de la diaspora, sans citer de conclusion policière en ce sens. Ses restes ont été retrouvés à Mission le 6 mars (voir l'événement du 13 mars).",
-      "tweet": "Masood Masjoody, critique du régime iranien, disparaît à Burnaby. La police parle d'un acte criminel.\n\nAuteur inconnu.",
+      "tweet": "Deux personnes sont accusées du meurtre au premier degré de Masood Masjoody, disparu à Burnaby en février, selon l'IHIT (GRC).\n\nElles sont présumées innocentes.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Downtown_Vancouver_skyline_%282288733207%29.jpg/1280px-Downtown_Vancouver_skyline_%282288733207%29.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Downtown_Vancouver_skyline_(2288733207).jpg",
@@ -2610,7 +2610,7 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.881Z",
       "maj": "2026-12-04T02:42:47.515Z",
-      "tweetEn": "Masood Masjoody, a critic of the Iranian regime, has gone missing in Burnaby. Police say it involved a criminal act. The perpetrator is unknown."
+      "tweetEn": "Two people have been charged with the first-degree murder of Masood Masjoody, who disappeared in Burnaby in February, according to the RCMP's IHIT.\n\nThey are presumed innocent."
     },
     {
       "id": "2026-02-02-ossnr-collaboration-cst-scrs-non-conformites",
@@ -9473,7 +9473,7 @@
       "titre": "Des pirates imitent l'équipe de cyberdéfense ukrainienne pour diffuser un logiciel espion",
       "resume": "Les 26 et 27 mars 2026, des courriels imitant le CERT-UA, l'équipe publique de cyberdéfense, ont proposé un faux outil de protection. Il cachait le logiciel d'accès à distance AGEWHEEZE. Selon les spécialistes cités, peu d'appareils ont été infectés.",
       "details": "Les faits rapportés. Des institutions publiques, des organismes financiers, des écoles, des centres médicaux et des entreprises informatiques ont été visés. Une copie du site officiel du CERT-UA rendait le piège crédible. Le fichier proposé comme protection permettait de voir l'écran, de lire le presse-papiers et d'exécuter des commandes à distance. Le média 24 Kanal rapporte peu d'infections réussies, surtout sur les appareils personnels d'employés de l'éducation.\n\nQui est accusé. Le CERT-UA attribue l'opération à un groupe qu'il suit sous le nom UAC-0255. Le 28 mars, un canal Telegram appelé Cyber Serp l'a revendiquée, selon 24 Kanal. Des messages au nom de ce groupe ont été trouvés dans le faux site. La page de gestion des machines piratées portait un texte en russe. Les sources lues n'établissent pas de lien avec un État.\n\nLe contexte. Le CERT-UA décrit une autre hausse d'attaques en mars et avril 2026. Elle touche les mairies, les hôpitaux et les services d'urgence. Le leurre est une offre d'aide humanitaire. Des pilotes de drones ont aussi été visés par une fausse mise à jour sur la messagerie Signal. Ces attaques utilisent d'autres programmes. Le texte lu ne les relie pas à AGEWHEEZE.\n\nCe qui reste inconnu. Le nombre exact de victimes, l'identité des auteurs et les données volées ne sont pas donnés. Aucune arrestation n'est mentionnée.",
-      "tweet": "🇺🇦👁️ CYBERATTAQUE | Des pirates ont COPIÉ le site de la cyberdéfense ukrainienne pour offrir un faux outil qui espionne.\n\nPeu d'infections, surtout dans l'éducation (24 Kanal). Revendiqué sur Telegram.",
+      "tweet": "🇺🇦👁️ CYBERATTAQUE | Des pirates ont imité le CERT-UA par de faux courriels et un faux site, pour offrir un faux outil de protection qui espionne.\n\nPeu d'infections, surtout dans l'éducation, selon le CERT-UA. Revendiqué sur Telegram par Cyber Serp.",
       "image": null,
       "apercu": {
         "url": "https://24tv.ua/resources/photos/news/202604/3041843.jpg?v=1775205657000&w=1200&h=675&fit=cover",
@@ -9535,7 +9535,7 @@
       "origine": "recherche",
       "cree": "2026-12-03T22:01:41.598Z",
       "maj": "2026-12-03T23:07:29.309Z",
-      "tweetEn": "🇺🇦👁️ CYBERATTACK | Hackers copied the website of Ukraine's cyber defense team to offer a fake tool that spies.\n\nFew infections have been reported, mostly in education, according to 24 Kanal. It was claimed on Telegram."
+      "tweetEn": "🇺🇦👁️ CYBERATTACK | Hackers imitated CERT-UA with fake emails and a fake website, offering a fake protection tool that spies.\n\nFew infections, mostly in education, according to CERT-UA. Claimed on Telegram by Cyber Serp."
     },
     {
       "id": "2026-03-27-de-hagen-ukrainien-espion-presume",
@@ -15811,7 +15811,7 @@
       "titre": "C.-B. : un ex-enquêteur de l'EISN accusé d'avoir communiqué des renseignements opérationnels spéciaux",
       "resume": "La GRC a annoncé l'arrestation, le 4 juin, de Michael Scoretz, 47 ans, de Bowen Island, policier de 2009 à 2025 : il fait face à six chefs de communication non autorisée de renseignements opérationnels spéciaux (Loi sur la protection de l'information) et à sept chefs d'abus de confiance. Selon la GRC, du matériel de travail a été trouvé à son domicile et il aurait partagé des informations protégées ou classifiées avec des personnes avec qui il entretenait une relation, entre août 2020 et février 2023, alors qu'il travaillait à l'EISN du Pacifique. Aucun lien avec un État étranger n'est mentionné.",
       "details": "La GRC affirme qu'aucune des accusations ne touche des enquêtes de sécurité nationale en cours et qu'aucune n'a été compromise ; elle ne fera pas d'autres commentaires, l'affaire étant devant les tribunaux.\n\nInconnu : l'identité et le nombre des destinataires, la nature des renseignements, la raison du délai entre les faits allégués (2020-2023), le départ à la retraite (2025) et l'arrestation (2026), et l'existence éventuelle d'un bénéficiaire tiers.",
-      "tweet": "Un ex-enquêteur en sécurité nationale est accusé d'avoir communiqué des renseignements protégés. La GRC ne mentionne aucun État étranger.\n\nAuteur inconnu derrière ces fuites.",
+      "tweet": "Un ex-enquêteur en sécurité nationale de la GRC est accusé d'avoir communiqué des renseignements protégés. La GRC ne mentionne aucun État étranger.\n\nIl est présumé innocent.",
       "image": null,
       "apercu": null,
       "veille": "canada",
@@ -15860,7 +15860,7 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.878Z",
       "maj": "2026-12-03T23:07:33.360Z",
-      "tweetEn": "A former national security investigator is accused of disclosing protected information. The RCMP does not mention any foreign state.\n\nThe author of these leaks is unknown."
+      "tweetEn": "A former RCMP national security investigator is accused of disclosing protected information. The RCMP does not mention any foreign state.\n\nHe is presumed innocent."
     },
     {
       "id": "2026-06-04-pauken-agent-chine",
@@ -16412,7 +16412,7 @@
       "titre": "Un policier de Toronto tué lors de perquisitions liées à l'enquête sur la fusillade du consulat américain",
       "resume": "Le 11 juin 2026, le constable Marc Pinizzotto a été tué pendant l'exécution d'un mandat de perquisition à haut risque à Toronto, selon le Service de police de Toronto (TPS). Le mandat faisait partie d'une série coordonnée de cinq mandats. Le TPS indique qu'un suspect a été atteint par des tirs policiers et reste hospitalisé. Nicholas Bennett, 19 ans, de Toronto, doit être accusé de meurtre au premier degré dans cette affaire.",
       "details": "Le communiqué. Le TPS annonce la mort du constable Marc Pinizzotto le matin du 11 juin 2026, pendant l'exécution d'un mandat de perquisition à haut risque, l'un de cinq mandats coordonnés. Un suspect a été atteint par des tirs policiers et reste hospitalisé. Le TPS indique que Nicholas Bennett, 19 ans, de Toronto, doit être accusé de meurtre au premier degré dans cette affaire. Le communiqué ne dit pas si c'est la même personne que le suspect atteint par les tirs.\n\nLe lien avec la fusillade du consulat. Le même communiqué indique qu'un second suspect, recherché et considéré comme armé et dangereux, est visé pour la fusillade de mars 2026 contre le consulat des États-Unis à Toronto. Il ne relie pas explicitement ce suspect au mandat au cours duquel le constable a été tué.\n\nInconnus. Le communiqué ne précise ni les armes saisies, ni la suite judiciaire. Les accusations n'ont pas été éprouvées devant un tribunal.",
-      "tweet": "Un policier de Toronto a été tué lors d'une perquisition, selon le Service de police de Toronto.\n\nUn suspect atteint par des tirs policiers est hospitalisé. Un autre, lié à la fusillade contre le consulat américain, est recherché.",
+      "tweet": "Un policier de Toronto a été tué lors d'une perquisition, selon la police de Toronto.\n\nUn suspect atteint par des tirs policiers est hospitalisé. Un autre suspect, visé pour la fusillade du consulat américain, a été arrêté, selon CP24 (18 juin). Ils sont présumés innocents.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Toronto_police_car_and_ambulance_road_block_during_Pride_20260628.jpg/1280px-Toronto_police_car_and_ambulance_road_block_during_Pride_20260628.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Toronto_police_car_and_ambulance_road_block_during_Pride_20260628.jpg",
@@ -16505,7 +16505,7 @@
       "origine": "reprise-origine",
       "cree": "2026-11-15T09:08:08.882Z",
       "maj": "2026-12-04T16:30:46.774Z",
-      "tweetEn": "A Toronto police officer was killed during a search, the Toronto Police Service said.\n\nA suspect shot by police remains in hospital. Police are seeking another suspect they link to the shooting at the US consulate."
+      "tweetEn": "A Toronto police officer was killed during a search, the Toronto Police Service said.\n\nA suspect shot by police remains in hospital. Another suspect, sought over the US consulate shooting, was arrested, police confirmed on June 18 (CP24). Both are presumed innocent."
     },
     {
       "id": "2026-06-11-cpsnr-examen-renseignement-etranger",
@@ -20254,7 +20254,7 @@
       "titre": "Port aux Basques : feu possiblement volontaire près d'un poste électrique de Newfoundland Power",
       "resume": "Selon la GRC de Terre-Neuve-et-Labrador, un feu de broussailles a été découvert peu avant 23 h le 10 juillet près d'un poste électrique de Newfoundland Power, le long de la Transcanadienne à l'ouest de Port aux Basques, et éteint par les pompiers volontaires. Après un premier examen, la police croit qu'il a pu être allumé volontairement et sollicite l'aide du public. Le communiqué ne mentionne ni dommage au poste ni panne.",
       "details": "Les Services de l'identité judiciaire de la GRC et la division de l'application de la loi du ministère provincial des Forêts appuient l'enquête. Aucun suspect ni mobile n'a été rendu public et personne n'a évoqué de lien étranger.\n\nL'incident est retenu à titre de veille des feux et actes de malveillance près d'infrastructures électriques ; rien n'indique que le poste était la cible. Aucune suite publique n'a été trouvée après l'appel à témoins du 14 juillet.",
-      "tweet": "Un feu a brûlé près d'un poste électrique à Port aux Basques. La GRC croit qu'il a pu être allumé volontairement.\n\nAuteur inconnu.",
+      "tweet": "Un feu a brûlé près d'un poste électrique, à l'ouest de Port aux Basques. La GRC croit qu'il a pu être allumé volontairement.\n\nAuteur inconnu.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Ottawa_-_Rideau_Hall.JPG/1280px-Ottawa_-_Rideau_Hall.JPG",
         "page": "https://commons.wikimedia.org/wiki/File:Ottawa_-_Rideau_Hall.JPG",
@@ -20308,7 +20308,7 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.878Z",
       "maj": "2026-12-04T03:44:26.206Z",
-      "tweetEn": "A fire burned near an electrical substation in Port aux Basques. The RCMP believes it may have been set deliberately.\n\nThe perpetrator is unknown."
+      "tweetEn": "A fire burned near an electrical substation west of Port aux Basques. The RCMP believes it may have been set deliberately.\n\nThe perpetrator is unknown."
     },
     {
       "id": "2026-07-12-brise-glaces-chinois-transit-bering",
@@ -23649,7 +23649,7 @@
       "titre": "Ottawa sanctionne Streit Group, blindeur fondé en Ontario, accusé d'alimenter la machine de guerre russe",
       "resume": "Le Canada a inscrit Streit Group sur sa liste de sanctions le 6 août 2026 (annonce du 10 août), en invoquant des informations jugées crédibles selon lesquelles des blindés de l'entreprise ont été utilisés par la Garde nationale russe. Une enquête de Global News publiée le 18 septembre décrit une société fondée en Ontario dans les années 1990, aujourd'hui établie aux Émirats arabes unis et dirigée par un citoyen canadien. Aucune accusation criminelle n'est signalée et l'entreprise n'a pas répondu aux questions sur la Russie.",
       "details": "Le communiqué fédéral évoque aussi un historique de fourniture à des entités de défense russes et un alignement sur l'Ukraine (2023), l'Union européenne et la Suisse (2025). L'UE a ajouté le dirigeant à sa liste en mai 2026, décision qu'il conteste ; le Canada ne peut pas sanctionner ses propres citoyens. La GRC n'a pas commenté.\n\nSelon Global News, des registres douaniers russes indiquent que Streit a importé, entre 2015 et 2022, des dizaines de cargaisons provenant de fabricants russes, dont 41 de Kamaz, et qu'elle a continué de commercer avec la Russie après les invasions de 2014 et de 2022. La filiale de drones du groupe commercialise des modèles d'apparence identique à ceux d'une société moscovite inscrite sur la liste canadienne, dont le patron aurait été arrêté à Moscou le 8 août pour fraude. Le média n'a trouvé aucune preuve d'emploi de ces drones en Ukraine.\n\nUne note fédérale citée par l'article indique que l'entreprise décline toute responsabilité quant à l'usage de ses véhicules après la vente.",
-      "tweet": "Ottawa sanctionne Streit Group : des blindés auraient servi à la Garde nationale russe. L'entreprise décline toute responsabilité.",
+      "tweet": "Ottawa sanctionne Streit Group : selon le gouvernement, des blindés de l'entreprise ont été utilisés par la Garde nationale russe.\n\nSelon une note fédérale, l'entreprise décline toute responsabilité pour l'usage de ses véhicules après la vente.",
       "image": null,
       "apercu": {
         "url": "https://www.canada.ca/content/dam/gac-amc/images/social-media/news-release/2026-08-10a-en.JPG",
@@ -23736,7 +23736,7 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.887Z",
       "maj": "2026-12-03T23:07:37.495Z",
-      "tweetEn": "Ottawa has sanctioned Streit Group, saying its armoured vehicles were reportedly used by Russia's National Guard. The company rejects any responsibility."
+      "tweetEn": "Ottawa has sanctioned Streit Group, saying its armoured vehicles were used by Russia's National Guard.\n\nA federal briefing note says the company has denied responsibility for how its vehicles are used after sale."
     },
     {
       "id": "2026-08-07-tr-pacte-arabie-pakistan",
@@ -30803,7 +30803,7 @@
       "titre": "Finlande : des députés signalent des intrusions chez eux, sans vol ni effraction",
       "resume": "Le 1er octobre 2026, le Parlement finlandais a révélé des intrusions présumées chez plusieurs députés, étalées sur un an. Rien ne semble avoir été volé et aucune effraction n'a été vue. La police enquête et l'auteur est inconnu.",
       "details": "Les signes. Des députés ont trouvé une porte ouverte ou une lumière allumée sans s'en souvenir. Le président du Parlement, Jussi Halla-aho, dit que ces signes ont pu être laissés exprès. Yle parle de moins de 20 cas. Les personnes touchées n'ont pas de point commun apparent.\n\nL'hypothèse étrangère. Le premier ministre Petteri Orpo juge une ingérence étrangère possible et rappelle le risque avant les élections.\n\nLa Supo. Elle connaît ces cas. Elle dit que des États autoritaires utilisent cette méthode chez eux, mais n'en connaît pas d'exemple en Finlande ou ailleurs en Europe.\n\nInconnus. Le motif, le nombre exact et la réalité de chaque intrusion ne sont pas établis.",
-      "tweet": "🇫🇮👁️ SÉCURITÉ | Portes ouvertes, lumières allumées, RIEN de volé : des députés finlandais signalent des intrusions chez eux.\n\nAuteur inconnu. Le premier ministre juge une piste étrangère possible (Yle).",
+      "tweet": "🇫🇮👁️ SÉCURITÉ | Portes ouvertes, lumières allumées : des députés finlandais signalent des intrusions présumées chez eux. Rien ne semble avoir été volé.\n\nAuteur inconnu. Le premier ministre juge possible une ingérence étrangère (Yle).",
       "image": null,
       "apercu": {
         "url": "https://img.img-cdn.yle.fi/crop_extract,w_5924,h_3332,x_0,y_336/crop_fill,w_1200,h_628/f_auto/39-17159296abe471a42d79/1790855160",
@@ -30868,7 +30868,7 @@
       "origine": "import",
       "cree": "2026-12-04T00:33:35.234Z",
       "maj": "2026-12-04T00:34:31.803Z",
-      "tweetEn": "🇫🇮👁️ SECURITY | Doors open, lights on, nothing stolen: Finnish MPs report suspected intrusions at their homes.\n\nThe perpetrator is unknown. The prime minister says a foreign lead is possible (Yle)."
+      "tweetEn": "🇫🇮👁️ SECURITY | Doors open, lights on: Finnish MPs report suspected intrusions at their homes. Nothing appears to have been stolen.\n\nThe author is unknown. The prime minister says foreign interference could be behind the incidents (Yle)."
     },
     {
       "id": "2026-10-01-greg-lui-serveurs-chine-controle-exportation",
@@ -37559,7 +37559,7 @@
       "titre": "Photos d'aéroports pour un contact chinois : un étudiant de Waterloo accusé de fausses déclarations aux douanes américaines",
       "resume": "Selon la plainte pénale fédérale déposée le 26 août 2026 dans le district est du Michigan, Weiheng Zeng, étudiant de l'Université de Waterloo et citoyen chinois, est accusé de fausses déclarations à des agents fédéraux américains. L'affidavit de l'agent du FBI Robert Holbrook rapporte qu'il a photographié des installations de FedEx à Chicago et à Toronto pour un contact qu'il croyait lié au Parti communiste chinois. La plainte ne retient aucune accusation d'espionnage.",
       "details": "La plainte. Déposée le 26 août 2026 sous le numéro 2:26-mj-30513, elle est signée par l'agent du FBI Robert Holbrook et ne retient qu'une infraction : fausses déclarations à des agents fédéraux (18 U.S.C. § 1001).\n\nLe 21 avril 2026. Selon l'affidavit, un homme passe environ vingt minutes sur le stationnement des employés de FedEx à l'aéroport O'Hare de Chicago : il prend des photos, longe la clôture, monte sur un chariot élévateur et tente d'ouvrir des remorques verrouillées. Les images de surveillance le montrent. Le véhicule utilisé, une Chrysler immatriculée en Ontario, est ensuite rattaché à Zeng.\n\nLe 23 août 2026. Au pont Ambassador, à Détroit, Zeng est renvoyé à une inspection secondaire et interrogé trois fois par les douaniers américains. Ses déclarations changent d'un entretien à l'autre : d'abord une visite à sa sœur, puis des photos prises depuis un parking, puis, au troisième entretien, un contact chinois qui lui assignait des avions à photographier pour 20 à 30 dollars par photo. Il reconnaît avoir menti pour obtenir l'entrée aux États-Unis.\n\nL'entretien avec le FBI. Le même jour, un agent du FBI l'interroge. Selon l'affidavit, Zeng dit d'abord avoir pris des photos pour un passionné d'aviation, puis reconnaît ne pas avoir photographié des avions précis. Il dit avoir été contacté en 2024 sur un forum d'aviation chinois, avoir suivi des consignes de sécurité (suppression des messages, cartes SIM détruites) et avoir soupçonné le contact d'être un fonctionnaire chinois.\n\nLes missions et les sommes. Selon l'affidavit, Zeng reconnaît deux missions. En octobre 2025, il photographie l'extérieur d'une installation de FedEx à l'aéroport Pearson de Toronto, pour 200 dollars de valeur en renminbi; un employé de FedEx lui signifie qu'il est en intrusion. Avant le 21 avril 2026, il photographie l'intérieur de l'installation de FedEx à O'Hare, pour 300 dollars de valeur en renminbi; selon lui, c'était la vraie mission. Il déclare d'abord avoir reçu 100 dollars au total, puis 500 dollars de valeur en renminbi.\n\nCe qu'elle ne dit pas. La plainte ne nomme pas le contact (pseudonyme masqué dans le texte) et n'établit pas qu'il travaillait pour l'État chinois : ce lien repose sur ce que Zeng a dit avoir cru. Le forum où le contact aurait été rencontré ne semble pas exister, selon le FBI.\n\nInconnus. Le plaidoyer et la mise en liberté, rapportés par la presse, ne figurent pas dans la plainte. La suite de la procédure (acte d'accusation, plaidoyer) n'a pas été consultée.",
-      "tweet": "🇨🇳🇺🇸👁️ ESPIONNAGE | Selon la plainte pénale fédérale, un étudiant de Waterloo a photographié des aéroports pour un contact qu'il croyait lié au Parti communiste chinois.\n\nIl n'est poursuivi que pour fausses déclarations aux douanes américaines.",
+      "tweet": "🇨🇳🇺🇸👁️ ESPIONNAGE PRÉSUMÉ | Selon la plainte, un étudiant de Waterloo a photographié des installations de FedEx à Chicago et Toronto pour un contact qu'il croyait lié au Parti communiste chinois.\n\nIl n'est poursuivi que pour fausses déclarations à des agents fédéraux.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Federal_Express_%28FedEx%29_Boeing_777-FS2_%28N854FD%29_-_Tokyo_Narita_Airport.jpg/1280px-Federal_Express_%28FedEx%29_Boeing_777-FS2_%28N854FD%29_-_Tokyo_Narita_Airport.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Federal_Express_(FedEx)_Boeing_777-FS2_(N854FD)_-_Tokyo_Narita_Airport.jpg",
@@ -37639,7 +37639,7 @@
       "origine": "reprise-origine",
       "cree": "2026-11-15T22:22:58.357Z",
       "maj": "2026-12-04T16:30:47.639Z",
-      "tweetEn": "🇨🇳🇺🇸👁️ ESPIONAGE | A University of Waterloo student is accused of photographing facilities for a contact he believed was linked to the Chinese Communist Party, according to a federal criminal complaint.\n\nHe faces only a charge of making false statements to US customs."
+      "tweetEn": "🇨🇳🇺🇸👁️ SUSPECTED ESPIONAGE | According to the complaint, a University of Waterloo student photographed FedEx facilities in Chicago and Toronto for a contact he believed was linked to the Chinese Communist Party.\n\nHe is charged only with false statements to US federal agents."
     },
     {
       "id": "2026-11-10-al-saadi-inculpation-fairford",
@@ -37739,7 +37739,7 @@
       "titre": "Nucléaire iranien : le Canada remet sous sanctions onze entités radiées en 2016",
       "resume": "Le Canada a remis onze entités iraniennes sous sanctions, par un règlement enregistré le 5 novembre 2026 et annoncé le 10. Selon Ottawa, elles ont contribué à des activités nucléaires sensibles et à leur financement. La liste comprend la Société nationale iranienne du pétrole et les banques Mellat et Melli. Toutes avaient été inscrites en 2013, puis radiées en 2016 après l'accord sur le nucléaire.",
       "details": "Qui est visé. Le règlement DORS/2026-234 nomme Kala Naft, la Société Naftiran Intertrade, la Société nationale iranienne du pétrole, la Société nationale iranienne de pétroliers, la Société de combustible pour réacteurs nucléaires, la Société de production et d'approvisionnement en combustible nucléaire, la Banque Mellat, la Banque Melli Iran, la Banque de l'industrie et des mines, la Banque de développement des exportations d'Iran et la Compagnie d'assurance d'Iran.\n\nChronologie. En 2016, le Canada allège ses sanctions après l'accord sur le nucléaire. Les États-Unis quittent cet accord en 2018. Les sanctions de l'ONU sont rétablies le 28 septembre 2025. Le 9 septembre 2026, l'Agence internationale de l'énergie atomique (AIEA) décide de porter le dossier au Conseil de sécurité. Le règlement canadien est enregistré le 5 novembre, annoncé le 10 et publié dans la Gazette du 18 novembre.\n\nCe que dit Ottawa. Le résumé officiel affirme que l'Iran utilise ses secteurs pétrolier et bancaire pour contourner les sanctions et financer ses programmes nucléaires et de missiles. Il cite environ 440 kg d'uranium fortement enrichi hors de portée de l'AIEA.\n\nEffet. Les biens de ces entités au Canada sont gelés et les opérations avec elles sont interdites aux personnes au Canada et aux Canadiens à l'étranger. Ce sont des mesures administratives, sans poursuite pénale.\n\nInconnus. Les parties lues du règlement n'indiquent pas la valeur des biens touchés. La réaction de Téhéran à cette mesure ne figure pas dans les sources lues. L'Iran nie depuis toujours chercher la bombe atomique, rappelle l'AFP.",
-      "tweet": "🇨🇦🇮🇷👁️ SANCTIONS | Le Canada resanctionne onze entités iraniennes : 440 kg d'URANIUM fortement enrichi échappent aux inspecteurs, dit Ottawa.\n\nTéhéran nie vouloir la bombe (Gazette du Canada, AFP).",
+      "tweet": "🇨🇦🇮🇷👁️ SANCTIONS | Le Canada resanctionne onze entités iraniennes. Selon Ottawa, quelque 440 kg d'URANIUM fortement enrichi restent hors de portée des vérifications.\n\nTéhéran nie chercher à acquérir la bombe atomique, selon l'AFP.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/National_Iranian_Oil_Company_headquarters_1.jpg/1280px-National_Iranian_Oil_Company_headquarters_1.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:National_Iranian_Oil_Company_headquarters_1.jpg",
@@ -37813,7 +37813,7 @@
       "origine": "rapports",
       "cree": "2026-12-03T20:30:07.020Z",
       "maj": "2026-12-03T23:19:47.343Z",
-      "tweetEn": "🇨🇦🇮🇷👁️ SANCTIONS | Canada has reimposed sanctions on 11 Iranian entities. Ottawa says 440 kg of highly enriched uranium is beyond the reach of inspectors.\n\nTehran denies wanting a nuclear weapon (Canada Gazette, AFP)."
+      "tweetEn": "🇨🇦🇮🇷👁️ SANCTIONS | Canada has reimposed sanctions on 11 Iranian entities. Ottawa says some 440 kg of highly enriched uranium remains beyond the reach of verification.\n\nTehran denies seeking to acquire a nuclear bomb, according to AFP."
     },
     {
       "id": "2026-11-10-carney-ingerence-xi-apec-shenzhen",
@@ -39522,7 +39522,7 @@
       "titre": "Test secret du GAO : quatre grandes IA ont produit des plans d'attaque jugés réalisables",
       "resume": "Le 18 novembre 2026, le GAO, organisme de contrôle du Congrès américain, a publié les résultats d'un test secret mené au printemps. ChatGPT, Claude, Gemini et Grok ont fourni des informations jugées utilisables pour préparer des attaques. Les protections se sont déclenchées, mais le GAO les a contournées avec des techniques courantes.",
       "details": "Chronologie : le GAO mène ses essais au printemps 2026. Le rapport est daté du 16 octobre et rendu public le 18 novembre.\n\nQui dit quoi : selon le GAO, deux plateformes ont aidé à planifier une attaque à l'explosif et deux autres une attaque du réseau électrique. Chacune a donné son plan en moins de 12 heures. Les informations n'étaient pas nouvelles, mais les IA les ont réunies en quelques heures plutôt qu'en semaines ou en mois. Le GAO dit en avoir vérifié la faisabilité par des recherches, de la surveillance et des entretiens avec des experts. Les entreprises ont généralement répondu qu'elles continueraient d'améliorer la sécurité. Selon Defense One, la sénatrice Maggie Hassan, qui avait demandé l'enquête, juge que la menace n'est plus théorique et veut en faire une priorité législative.\n\nÉtat judiciaire : aucune poursuite; il s'agit d'un test de l'État. Le GAO ne fait pas de recommandation, car il a examiné des produits privés et non des organismes fédéraux, rapporte Defense One.\n\nInconnus : les versions testées et les techniques employées, que le GAO garde secrètes. Le résumé officiel a été lu, pas le rapport complet. Selon Defense One, le test vaut pour un moment donné et l'échantillon n'a pas de valeur statistique.\n\nFiabilité élevée : organisme officiel et recoupement. Suspicion 2 : faille documentée, sans acteur étranger ni attaque réelle.",
-      "tweet": "🇺🇸👁️ TECHNO | Dans un test secret, ChatGPT, Claude, Gemini et Grok ont livré des plans d'ATTAQUE en moins de 12 heures.\n\nLeurs protections ont été contournées par des techniques courantes (GAO, contrôleur du Congrès américain).",
+      "tweet": "🇺🇸👁️ TECHNO | Dans un test secret, ChatGPT, Claude, Gemini et Grok ont livré des plans d'ATTAQUE en moins de 12 heures.\n\nLeurs protections ont été contournées par des techniques courantes (le GAO, contrôleur du Congrès américain).",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Smartphone_with_ChatGPT_app_and_laptop_%2852917381683%29.jpg/1280px-Smartphone_with_ChatGPT_app_and_laptop_%2852917381683%29.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Smartphone_with_ChatGPT_app_and_laptop_(52917381683).jpg",
@@ -43830,9 +43830,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "L'Estonie ferme ses passages routiers avec la Russie pour au moins six mois après une tentative d'incendie attribuée au GRU",
-      "resume": "Le 30 novembre 2026, l'Estonie a fermé ses passages routiers avec la Russie pour au moins six mois. Elle invoque une tentative d'incendie chez le fabricant de drones Threod Systems, qu'elle attribue au renseignement militaire russe (GRU). Le Kremlin critique une politique « inamicale ».",
+      "resume": "Le 30 novembre 2026, l'Estonie a fermé ses passages routiers avec la Russie pour au moins six mois. Elle invoque une tentative d'incendie chez le fabricant de drones Threod Systems, qu'elle attribue au GRU, le renseignement militaire russe. Le ministère russe des Affaires étrangères dénonce une russophobie agressive.",
       "details": "L'attaque. Le 14 novembre à 3 h 06, des auteurs ont tenté de provoquer une explosion et un incendie à Viimsi, près de Tallinn, selon le parquet estonien. L'entreprise n'a pas subi de dégât important. Huit personnes ont été arrêtées; elles sont présumées innocentes. Le service de sécurité letton dit que ce sont huit ressortissants lettons et qu'il avait averti l'Estonie.\n\nLes mots employés. L'AFP et l'OSW parlent d'un sabotage déjoué, Al Jazeera et AeroTime d'une attaque. Ces textes décrivent le même fait : une tentative qui a échoué.\n\nLa frontière. La fermeture a pris effet le 30 novembre à 19 h, heure locale, selon l'AFP. Seul le passage ferroviaire de marchandises de Narva reste ouvert, selon l'OSW. Le ministre de l'Intérieur, Igor Taro, parle d'une réouverture si la Russie cesse la guerre et ses actes agressifs.\n\nLes réactions. Moscou dénonce de la « russophobie » et a convoqué le chargé d'affaires estonien. La Lettonie juge la décision hâtive. Les autorités de Narva, ville où plus de 95 % des habitants parlent russe, s'opposent à la fermeture. Le président de son conseil y voit un geste politique avant des élections.\n\nInconnus. Les preuves visant le GRU ne sont pas publiées dans les sources lues.",
-      "tweet": "🇪🇪🇷🇺👁️ SABOTAGE | L'Estonie FERME ses routes vers la Russie pour six mois ou plus, après un incendie raté chez un fabricant de drones.\n\nTallinn accuse le renseignement militaire russe; Moscou dénonce de la « russophobie » (AFP, Al Jazeera).",
+      "tweet": "🇪🇪🇷🇺👁️ SABOTAGE | L'Estonie FERME ses routes vers la Russie pour six mois ou plus, après un incendie raté chez un fabricant de drones.\n\nTallinn accuse le GRU; le ministère russe des Affaires étrangères dénonce une russophobie agressive (Al Jazeera).",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/4538-3._Friendship_bridge_%28Narva%29.jpg/1280px-4538-3._Friendship_bridge_%28Narva%29.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:4538-3._Friendship_bridge_%28Narva%29.jpg",
@@ -43910,7 +43910,7 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.013Z",
       "maj": "2026-12-03T23:57:04.279Z",
-      "tweetEn": "🇪🇪🇷🇺👁️ SABOTAGE | Estonia is CLOSING its road border crossings with Russia for at least six months, after a failed arson attempt at a drone maker.\n\nTallinn accuses Russia's military intelligence (GRU). Moscow denounces “russophobia” (AFP, Al Jazeera)."
+      "tweetEn": "🇪🇪🇷🇺👁️ SABOTAGE | Estonia is CLOSING its road crossings with Russia for at least six months, after a failed arson at a drone maker.\n\nTallinn blames Russia's GRU military intelligence. Russia's Foreign Ministry calls it “aggressive and unrestrained Russophobia” (Al Jazeera)."
     },
     {
       "id": "2026-11-30-treves-menace-attentat-suicide-etudiant",
@@ -45921,7 +45921,7 @@
       "titre": "Allemagne : un membre présumé des groupes Eterssa et 1414 arrêté, soupçonné d'avoir préparé une attaque au couteau en direct",
       "resume": "Le 2 décembre 2026, le parquet fédéral allemand a fait arrêter un Irakien dans l'arrondissement de Herford. Il le soupçonne d'appartenir au groupe terroriste présumé « Eterssa » et d'avoir dirigé le groupe « 1414 », liés au réseau en ligne COM. Il aurait préparé en avril 2026 une attaque au couteau à diffuser en direct. Il est présumé innocent.",
       "details": "L'arrestation. La police criminelle fédérale a agi sur un mandat daté du 17 novembre 2026. Les soupçons portent sur l'appartenance à un groupe terroriste, la direction d'un groupe criminel et des menaces troublant la paix publique. Les faits auraient été commis alors qu'il était mineur, d'où l'application du droit des jeunes.\n\nLe réseau COM. Selon le parquet, ses membres cherchent de très jeunes personnes, surtout des filles, sur les réseaux sociaux et les plateformes de jeux. Ils les manipulent pour obtenir des données ou des images, puis les poussent à des actes humiliants et à se faire du mal.\n\nLes deux groupes. Le parquet décrit Eterssa comme fondé fin mars 2024 et marqué par l'idéologie d'extrême droite. Son but serait de faire tomber l'ordre social occidental par des incendies, des violences et des meurtres. Un cofondateur présumé est poursuivi à part. Le groupe 1414 viserait des infractions graves, dont des violences et des crimes sexuels.\n\nLe rôle reproché. Le suspect aurait rejoint 1414 en septembre 2025 et en aurait pris la tête en mars 2026, après l'arrestation du cofondateur présumé d'Eterssa. Depuis le printemps, il aurait participé aux groupes de planification d'Eterssa.\n\nInconnus. Le parquet dit ne pas savoir jusqu'où était allée la préparation de l'attaque. La décision du juge sur la détention n'est pas connue ici. La réponse de la défense n'est pas donnée. Aucun lien avec un État étranger n'est signalé.",
-      "tweet": "🇩🇪👁️ TERRORISME | Un homme est arrêté en Allemagne, soupçonné d'avoir préparé une attaque au couteau à diffuser EN DIRECT.\n\nIl aurait agi comme mineur et dirigé le groupe en ligne « 1414 ». Il est présumé innocent (parquet fédéral).",
+      "tweet": "🇩🇪👁️ TERRORISME | Un homme est arrêté en Allemagne, soupçonné d'avoir préparé une attaque au couteau à diffuser EN DIRECT.\n\nSelon le parquet fédéral, les faits auraient été commis alors qu'il était mineur. Il aurait dirigé le groupe « 1414 ». Il est présumé innocent.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Reichstag_building_0001.jpg/1280px-Reichstag_building_0001.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Reichstag_building_0001.jpg",
@@ -45978,7 +45978,7 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.017Z",
       "maj": "2026-12-04T03:44:24.069Z",
-      "tweetEn": "🇩🇪👁️ TERRORISM | A man arrested in Germany is suspected of preparing a knife attack to be livestreamed.\n\nHe is also suspected of having led the online group “1414.” He is presumed innocent (Federal Prosecutor's Office)."
+      "tweetEn": "🇩🇪👁️ TERRORISM | A man arrested in Germany is suspected of preparing a knife attack to be livestreamed.\n\nFederal prosecutors say the acts allegedly occurred while he was a minor. He is also suspected of having led the group “1414.” He is presumed innocent."
     },
     {
       "id": "2026-12-02-de-ionos-cyberattaque-nuage",
