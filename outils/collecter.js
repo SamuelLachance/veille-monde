@@ -204,7 +204,7 @@ async function principal() {
     if (!['officiel', 'media'].includes(c.nature)) continue;
     config.sources.push({ id: 'tg-' + c.chaine.toLowerCase(), nom: c.nom + ' (Telegram)', famille: FAMILLE_POLICE.test(c.nom) ? 'police' : 'agence', pays: c.pays, region: null, type: 'telegram', chaine: c.chaine, url: 'https://t.me/s/' + c.chaine, minutes: 30, media: c.nature === 'media' || undefined });
   }
-  const regles = flux.compilerRegles(lire(path.join(racine, 'data', 'flux', 'regles.json')));
+  const regles = flux.compilerRegles({ ...lire(path.join(racine, 'data', 'flux', 'regles.json')), paires: lire(path.join(racine, 'data', 'flux', 'paires.json')) });
   const etat = lire(path.join(dossierEtat, 'etat.json'), { sources: {}, vus: {}, attente: [], parJour: {} });
   const base = lire(path.join(dossierEtat, 'signaux.json'), { signaux: [] });
   // Anciens signaux retenus sur de simples mots du texte, avant le resserrement des règles.
@@ -292,7 +292,7 @@ async function principal() {
     if (!s) return;
     const e = eSource(s.id);
     const police = s.famille !== 'agence';
-    const element = { ...x, poids: s.poids || 0, viePrivee: police };
+    const element = { ...x, poids: s.poids || 0, viePrivee: police, strict: !s.media };
     const ignorer = (mot) => e.n >= 15 && (e.df[mot] || 0) / e.n > 0.4;
     let res = flux.noter(element, regles, { ignorer });
     let lu = Boolean(s.texteComplet && x.texte.length + x.resume.length > 400) || x.texte.length > 1500 || s.type === 'telegram';
