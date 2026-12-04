@@ -1,0 +1,350 @@
+[
+ {
+  "chaine": "dsns_telegram",
+  "nom": "Service d'urgence d'État (DSNS)",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "SBUkr",
+  "nom": "Service de sécurité (SBU)",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "DIUkraine",
+  "nom": "Renseignement militaire (GUR)",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "GeneralStaffZSU",
+  "nom": "État-major général",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "ministry_of_defense_ua",
+  "nom": "Ministère de la Défense",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "mvs_ukraine",
+  "nom": "Ministère de l'Intérieur",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "DPSUkr",
+  "nom": "Gardes-frontières",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "pgo_gov_ua",
+  "nom": "Parquet général",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "nab_ukraine",
+  "nom": "Bureau anticorruption (NABU)",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "CyberpolUA",
+  "nom": "Cyberpolice",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "UA_National_Police",
+  "nom": "Police nationale",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "kpszsu",
+  "nom": "Armée de l'air",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "ukr_sof",
+  "nom": "Forces d'opérations spéciales",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "ua_dshv",
+  "nom": "Troupes aéroportées",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "ukrainian_navy",
+  "nom": "Marine (essai)",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "usf_army",
+  "nom": "Forces des systèmes sans pilote",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "V_Zelenskiy_official",
+  "nom": "Volodymyr Zelensky, président",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "dnipropetrovskaODA",
+  "nom": "Administration régionale de Dnipropetrovsk",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "kharkivoda",
+  "nom": "Administration régionale de Kharkiv",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "synegubov",
+  "nom": "Oleh Syniehoubov, gouverneur de Kharkiv",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "ihor_terekhov",
+  "nom": "Ihor Terekhov, maire de Kharkiv",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "vitaliy_klitschko",
+  "nom": "Vitali Klitschko, maire de Kyiv",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "VA_Kyiv",
+  "nom": "Administration militaire de Kyiv",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "kyivoda",
+  "nom": "Administration régionale de Kyiv",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "odeskaODA",
+  "nom": "Administration régionale d'Odessa",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "DonetskaODA",
+  "nom": "Administration régionale de Donetsk",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "ivan_fedorov_zp",
+  "nom": "Ivan Fedorov, gouverneur de Zaporijjia",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "zoda_gov_ua",
+  "nom": "Administration régionale de Zaporijjia",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "olexandrprokudin",
+  "nom": "Oleksandr Prokoudine, gouverneur de Kherson",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "khersonskaODA",
+  "nom": "Administration régionale de Kherson",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "Sumy_news_ODA",
+  "nom": "Administration régionale de Soumy",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "VinnytsiaODA",
+  "nom": "Administration régionale de Vinnytsia",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "poltavskaOVA",
+  "nom": "Administration régionale de Poltava",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "prokuratura_kharkiv",
+  "nom": "Parquet de Kharkiv",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "kyiv_pro_office",
+  "nom": "Parquet de Kyiv",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "CenterCounteringDisinformation",
+  "nom": "Centre contre la désinformation",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "dsszzi_official",
+  "nom": "Protection de l'information (Derjspetszviazok)",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "OP_UA",
+  "nom": "Bureau du président",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "Pravda_Gerashchenko",
+  "nom": "Anton Gerashchenko",
+  "pays": "ukraine",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "suspilnenews",
+  "nom": "Suspilne",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "ukrpravda_news",
+  "nom": "Ukraïnska Pravda",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "hromadske_ua",
+  "nom": "Hromadske",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "radiosvoboda",
+  "nom": "Radio Svoboda",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "KyivIndependent_official",
+  "nom": "Kyiv Independent",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "uniannet",
+  "nom": "UNIAN",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "ukrinform_news",
+  "nom": "Ukrinform",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "RBC_ua_news",
+  "nom": "RBC-Ukraine",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "TCH_channel",
+  "nom": "TSN",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "espresotb",
+  "nom": "Espreso TV",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "milinua",
+  "nom": "Militarnyi",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "nikvesti",
+  "nom": "NikVesti",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "channel24_ua",
+  "nom": "24 Kanal",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "truexanewsua",
+  "nom": "Trukha Ukraine",
+  "pays": "ukraine",
+  "nature": "media"
+ },
+ {
+  "chaine": "DeepStateUA",
+  "nom": "DeepState",
+  "pays": "ukraine",
+  "nature": "osint"
+ },
+ {
+  "chaine": "informnapalm",
+  "nom": "InformNapalm",
+  "pays": "ukraine",
+  "nature": "osint"
+ },
+ {
+  "chaine": "mod_russia",
+  "nom": "Ministère de la Défense",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "MID_Russia",
+  "nom": "Ministère des Affaires étrangères",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "mediamvd",
+  "nom": "Ministère de l'Intérieur (MVD)",
+  "pays": "russie",
+  "nature": "officiel"
+ }
+]

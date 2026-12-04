@@ -208,7 +208,7 @@ async function principal() {
   });
   const enAttente = new Map(etat.attente.map((x) => [x.id, x]));
   let nouveaux = 0;
-  await enParallele(dues, 10, async (s) => {
+  await enParallele(dues, 24, async (s) => {
     const e = eSource(s.id);
     e.essai = new Date().toISOString();
     try {
@@ -217,6 +217,8 @@ async function principal() {
       if (e.etag) entetes['if-none-match'] = e.etag;
       if (e.modifie) entetes['if-modified-since'] = e.modifie;
       const r = await parSite(new URL(s.url).host, () => obtenir(s.url, { entetes, max: 2.5e7, delai: 40000 }));
+      // Première lecture d'une source : seulement les quatre derniers jours, pour ne pas noyer les nouveautés.
+      const premiere = !e.succes;
       e.succes = e.essai;
       e.echecs = 0;
       delete e.erreur;
@@ -234,11 +236,12 @@ async function principal() {
           continue;
         }
         etat.vus[id] = jour;
-        if (x.date && x.date.slice(0, 10) < DEPUIS) continue;
+        if (x.date && x.date.slice(0, 10) < (premiere ? jours(4) : DEPUIS)) continue;
+        if (premiere && !x.date) continue;
         // Une date future (faute de frappe, échéance) ne doit pas rester en tête de liste.
         const date = x.date && Date.parse(x.date) < Date.now() + 36e5 * 26 ? x.date : null;
         nouveaux++;
-        enAttente.set(id, { id, source: s.id, titre: x.titre.slice(0, 400), lien: x.lien, date, resume: x.resume.slice(0, 6000), texte: x.texte.slice(0, 60000), agence: x.agence, vu: e.essai, essais: 0 });
+        enAttente.set(id, { id, source: s.id, titre: x.titre.slice(0, 400), lien: x.lien, date, resume: x.resume.slice(0, 6000), texte: x.texte.slice(0, 20000), agence: x.agence, vu: e.essai, essais: 0 });
       }
     } catch (err) {
       e.echecs = (e.echecs || 0) + 1;
@@ -248,9 +251,10 @@ async function principal() {
 
   // 2. Examen de chaque publication, texte complet compris.
   let pages = 0;
+  const debutExamen = Date.now();
   const reste = [];
   const ordre = [...enAttente.values()].sort((a, b) => a.essais - b.essais || String(b.date || b.vu).localeCompare(String(a.date || a.vu)));
-  await enParallele(ordre, 10, async (x) => {
+  await enParallele(ordre, 20, async (x) => {
     const s = actives.get(x.source);
     if (!s) return;
     const e = eSource(s.id);
@@ -260,8 +264,10 @@ async function principal() {
     let res = flux.noter(element, regles, { ignorer });
     let lu = Boolean(s.texteComplet && x.texte.length + x.resume.length > 400) || x.texte.length > 1500;
     let motif = null;
-    if (res.niveau !== 'jamais' && !lu) {
-      if (pages >= MAX_PAGES || Date.now() - debut > LIMITE_MS) {
+    // Média : si ni le titre ni le résumé ne contiennent un mot surveillé, la page n'est pas ouverte. Les institutions sont toujours lues.
+    const inutile = s.media && !res.raisons.length;
+    if (res.niveau !== 'jamais' && !lu && !inutile) {
+      if (pages >= MAX_PAGES || Date.now() - debutExamen > LIMITE_MS) {
         reste.push(x);
         return;
       }
@@ -292,6 +298,7 @@ async function principal() {
     if (res.niveau === 'prioritaire' && res.themes.length && res.themes.every((y) => ['guerre', 'militaire', 'sabotage'].includes(y)) && res.themes.includes('guerre') && !res.raisons.some((y) => y.ou === 'titre' && grave.test(y.mot))) res.niveau = 'examiner';
     // Un média ou une ONG raconte le monde entier : à lire, mais sans faire sonner le téléphone.
     if (s.media && res.niveau === 'prioritaire') res.niveau = 'examiner';
+    if (s.media && res.note < 6) res.niveau = res.niveau === 'jamais' ? 'jamais' : 'ecarte';
     compte.examines++;
     e.examines++;
     if (res.niveau === 'jamais') compte.proteges++;
@@ -307,7 +314,7 @@ async function principal() {
       });
     }
   });
-  etat.attente = reste.slice(0, 6000);
+  etat.attente = reste.slice(0, 15000);
 
   // Rapports retenus avant l'ajout de l'extrait : on le complète peu à peu.
   let complements = 0;

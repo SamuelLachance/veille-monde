@@ -40,6 +40,7 @@ jobs:
           git fetch -q --depth 1 origin flux
           git show FETCH_HEAD:etat.json > data/flux/etat/etat.json
           git show FETCH_HEAD:signaux.json > data/flux/etat/signaux.json
+          git show FETCH_HEAD:videos.json > data/flux/etat/videos.json || rm -f data/flux/etat/videos.json
       - name: Relever en continu
         env:
           JETON: ${{ github.token }}
@@ -51,10 +52,12 @@ jobs:
           fin=$((SECONDS + DUREE)); echecs=0
           while [ $SECONDS -lt $fin ]; do
             debut=$SECONDS
-            if node outils/collecter.js --minutes 4; then
+            if node outils/collecter.js --minutes 3; then
               node outils/alerter.js data/flux/etat $ESSAI || echo "::warning::Alerte non envoyée"
               ESSAI=''
+              timeout 240 node outils/videos.js --max 30 || echo "::warning::Vidéos non relevées"
               tmp=$(mktemp -d); cp data/flux/etat/etat.json data/flux/etat/signaux.json "$tmp"/
+              if [ -f data/flux/etat/videos.json ]; then cp data/flux/etat/videos.json "$tmp"/; fi
               ( set -e; cd "$tmp"; git init -q -b flux; git add .
                 git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -qm "État du collecteur"
                 git push -q --force "https://x-access-token:${JETON}@github.com/${GITHUB_REPOSITORY}.git" flux ) && echecs=0 || echecs=$((echecs+1))
