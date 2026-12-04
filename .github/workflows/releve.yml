@@ -44,7 +44,6 @@ jobs:
           git show FETCH_HEAD:videos-officielles.json > data/flux/etat/videos-officielles.json || rm -f data/flux/etat/videos-officielles.json
       - name: Relever en continu
         env:
-          NODE_EXTRA_CA_CERTS: ${{ github.workspace }}/certs/intermediaires.pem
           JETON: ${{ github.token }}
           GH_TOKEN: ${{ github.token }}
           ESSAI: ${{ inputs.essai_alerte && '--essai' || '' }}
