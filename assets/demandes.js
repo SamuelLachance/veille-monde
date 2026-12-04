@@ -55,7 +55,7 @@
       h('h2', null, r.sujet),
       h('p', { style: { fontStyle: 'italic' } }, r.question),
       h('p', { style: { fontSize: '18px', fontWeight: '700' } }, r.verdict),
-      jauge(r.probabiliteVrai),
+      typeof r.probabiliteVrai === 'number' ? jauge(r.probabiliteVrai) : null,
       r.justificationProbabilite ? h('p', { class: 'direct-note' }, r.justificationProbabilite) : null,
       h('section', null, h('h3', null, 'En bref'), h('p', null, r.resume)),
       (r.sections || []).map((s) => h('section', null, h('h3', null, s.titre), String(s.texte || '').split(/\n+/).map((p) => h('p', null, p)))),
@@ -66,6 +66,12 @@
       liste('Ce qui va dans le sens du faux', r.contreAuthenticite),
       qui.length
         ? h('section', null, h('h3', null, 'Qui est derrière ? (hypothèses)'), h('ul', null, qui.map((x) => h('li', null, h('strong', null, `${x.acteur} — ${x.probabilite} %`), ' : ', x.elements))))
+        : null,
+      r.documents && r.documents.length
+        ? h('section', null, h('h3', null, `Documents d’époque numérisés (${r.documents.length})`), h('ul', null, r.documents.map((x) => h('li', null,
+            V.urlSure(x.url) ? h('a', { href: x.url, target: '_blank', rel: 'noopener noreferrer' }, x.titre) : x.titre,
+            h('span', { class: 'direct-meta' }, ' — ' + [x.auteur, x.date, x.bibliotheque, x.cote, x.langue].filter(Boolean).join(' · ')),
+            x.dit ? h('div', { class: 'direct-note' }, x.dit) : null))))
         : null,
       liste('Conséquences', r.consequences),
       liste('Ce qu’on ne sait pas encore', r.inconnus),

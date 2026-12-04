@@ -1,0 +1,113 @@
+{
+ "pourquoi": "Archives et bibliothèques numériques de documents d époque, pour les sujets d histoire (onglet Sur demande et catégorie histoire). Sources d origine seulement : numérisations et éditions des textes originaux.",
+ "archives": [
+  {
+   "nom": "Internet Archive",
+   "url": "https://archive.org",
+   "pays": "États-Unis",
+   "ce_quon_y_trouve": "Numérisations (PDF et texte OCR) de Théophane (Bonn 1839), Cédrénos (Bonn 1838), Liutprand (Pertz 1839), De administrando imperio (1967), Skylitzès (CFHB 5, 1973), Léon VI (Meursius 1612) et Anne Comnène (Reifferscheid 1884)."
+  },
+  {
+   "nom": "Biblioteca Nazionale Centrale di Firenze",
+   "url": "https://archive.org/details/ita-bnc-pos-0000047-001",
+   "pays": "Italie",
+   "ce_quon_y_trouve": "Numérisation de l'édition des Taktika de Léon VI par Meursius (1612), diffusée via l'Internet Archive."
+  },
+  {
+   "nom": "Biblioteca Nacional de España",
+   "url": "https://www.bne.es",
+   "pays": "Espagne",
+   "ce_quon_y_trouve": "Skylitzès de Madrid (VITR/26/2) : publication sur les images, avec les folios (fol. 34v, p. 53 de la publication). Le visualiseur bdh.bne.es a refusé l'accès (403)."
+  },
+  {
+   "nom": "Dumbarton Oaks Research Library",
+   "url": "https://doaks.org",
+   "pays": "États-Unis",
+   "ce_quon_y_trouve": "Notice de microfilm du Vitr. 26-2 (234 feuillets) ; édition de De administrando imperio (Dumbarton Oaks Texts 1)."
+  },
+  {
+   "nom": "Princeton University, Index of Medieval Art",
+   "url": "https://ima.princeton.edu",
+   "pays": "États-Unis",
+   "ce_quon_y_trouve": "Images du Skylitzès de Madrid, dont le fol. 34v (notice 48033, fichier bgmmadrid26.20.034vb.jpg), vérifiées."
+  },
+  {
+   "nom": "Gallica (BnF)",
+   "url": "https://gallica.bnf.fr/",
+   "pays": "France",
+   "ce_quon_y_trouve": "manuscrits, imprimés anciens, presse ancienne"
+  },
+  {
+   "nom": "Biblioteca Digital Hispánica (BNE)",
+   "url": "https://bdh.bne.es/",
+   "pays": "Espagne",
+   "ce_quon_y_trouve": "manuscrits dont le Skylitzès de Madrid"
+  },
+  {
+   "nom": "DigiVatLib (Bibliothèque vaticane)",
+   "url": "https://digi.vatlib.it/",
+   "pays": "Vatican",
+   "ce_quon_y_trouve": "manuscrits grecs et latins"
+  },
+  {
+   "nom": "e-codices",
+   "url": "https://www.e-codices.unifr.ch/",
+   "pays": "Suisse",
+   "ce_quon_y_trouve": "manuscrits médiévaux"
+  },
+  {
+   "nom": "MDZ (Bayerische Staatsbibliothek)",
+   "url": "https://www.digitale-sammlungen.de/",
+   "pays": "Allemagne",
+   "ce_quon_y_trouve": "imprimés et manuscrits anciens"
+  },
+  {
+   "nom": "Internet Archive",
+   "url": "https://archive.org/",
+   "pays": "États-Unis",
+   "ce_quon_y_trouve": "éditions critiques numérisées (CSHB, MGH, Patrologia)"
+  },
+  {
+   "nom": "HathiTrust",
+   "url": "https://www.hathitrust.org/",
+   "pays": "États-Unis",
+   "ce_quon_y_trouve": "éditions anciennes numérisées"
+  },
+  {
+   "nom": "Europeana",
+   "url": "https://www.europeana.eu/",
+   "pays": "Europe",
+   "ce_quon_y_trouve": "portail des archives européennes"
+  },
+  {
+   "nom": "Bibliothèque et Archives Canada",
+   "url": "https://recherche-collection-search.bac-lac.gc.ca/",
+   "pays": "Canada",
+   "ce_quon_y_trouve": "archives fédérales numérisées"
+  },
+  {
+   "nom": "National Archives (Royaume-Uni)",
+   "url": "https://discovery.nationalarchives.gov.uk/",
+   "pays": "Royaume-Uni",
+   "ce_quon_y_trouve": "archives d État, documents déclassifiés"
+  },
+  {
+   "nom": "NARA",
+   "url": "https://catalog.archives.gov/",
+   "pays": "États-Unis",
+   "ce_quon_y_trouve": "archives fédérales, documents déclassifiés"
+  },
+  {
+   "nom": "CIA Reading Room (FOIA)",
+   "url": "https://www.cia.gov/readingroom/",
+   "pays": "États-Unis",
+   "ce_quon_y_trouve": "documents déclassifiés"
+  },
+  {
+   "nom": "Wilson Center Digital Archive",
+   "url": "https://digitalarchive.wilsoncenter.org/",
+   "pays": "États-Unis",
+   "ce_quon_y_trouve": "documents diplomatiques déclassifiés de la guerre froide"
+  }
+ ]
+}
