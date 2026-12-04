@@ -18,7 +18,8 @@ const regles = flux.compilerRegles(lire(path.join(racine, 'data', 'flux', 'regle
 const fichier = path.join(dossier, 'videos.json');
 const base = lire(fichier, { videos: [], chaines: {} });
 /* Ce qui se voit : explosion, drone, poursuite, interception... en plusieurs langues. */
-const VISUEL = /explo|blast|drone|бпла|дрон|шахед|shahed|missile|raket|ракет|вибух|взрыв|strike|frappe|удар|intercept|перехват|перехоп|збит|сбит|poursuit|chase|погон|arrest|затрим|задерж|crash|fire|пожеж|пожар|naval|ship|navire|bateau|jet|helico|submarin|انفجار|مسيرة|صاروخ|اعتراض|حريق|רחפן|פיצוץ|טיל|יירוט|patlama|iha|yangin/i;
+const VISUEL = /explo|blast|drone|бпла|дрон|шахед|shahed|missile|raket|ракет|вибух|взрыв|strike|удар|intercept|перехват|перехоп|збит|сбит|погон|crash|пожеж|пожар|naval|navire|bateau|helico|submarin|انفجار|مسيرة|صاروخ|اعتراض|حريق|רחפן|פיצוץ|טיל|יירוט|patlama|iha|yangin/i;
+const BANAL = /психолог|вітаємо|поздравля|вшанув|хвилина мовчання|минута молчания|памят|пам.ят|збір|донат|сбор|нагород|награжд|інтерв|интервью|концерт|молит|interview|ceremon|anniversa|condol|حفل|تهنئة|عزاء|راديو/i;
 /* Jamais : corps, exécutions, enfants victimes. */
 const CHOQUANT = /cadavre|dead bod|corpse|behead|execution|exécution|труп|тіла загиб|тела погиб|обезглав|расстрел|страт(а|и) |جثة|جثث|إعدام|גופות|ceset|infaz|18\+/i;
 const nombre = (t) => { const m = /([\d.]+)\s*([KM]?)/i.exec(t || ''); return m ? Math.round(Number(m[1]) * ({ K: 1e3, M: 1e6 }[m[2].toUpperCase()] || 1)) : null; };
@@ -62,7 +63,9 @@ function lireChaine(html, c) {
         const n = flux.noter({ titre: x.texte.slice(0, 200), texte: x.texte }, regles);
         if (n.niveau === 'jamais') continue;
         const visuel = VISUEL.test(x.texte);
-        if (n.note < 3 && !visuel) continue;
+        // Cérémonies, hommages, aide psychologique, entrevues, collectes : rien à voir à l'écran.
+        const terne = BANAL.test(x.texte);
+        if (!visuel || terne) continue;
         const s = x.duree.split(':').reduce((a, b) => a * 60 + Number(b), 0);
         const ecart = mediane && x.vues != null ? x.vues / mediane : 1;
         x.points = Math.round(Math.min(30, n.note * 3) + (visuel ? 12 : 0) + (x.nature === 'officiel' ? 15 : 0) + (x.vues == null ? 0 : x.vues < 5000 ? 20 : x.vues < 30000 ? 10 : x.vues > 200000 ? -15 : 0) + Math.min(15, Math.max(0, ecart - 1) * 8) + (s >= 5 && s <= 140 ? 8 : s > 600 ? -8 : 0) - (x.transmis ? 8 : 0));
@@ -77,7 +80,8 @@ function lireChaine(html, c) {
   }
   const limite = new Date(Date.now() - 7 * 864e5).toISOString();
   const actives = new Set(chaines.map((c) => c.chaine));
-  const liste = [...par.values()].filter((v) => v.date >= limite.slice(0, 19) && actives.has(v.chaine)).sort((a, b) => b.points - a.points).slice(0, 300);
+  const parChaine = {};
+  const liste = [...par.values()].filter((v) => v.date >= limite.slice(0, 19) && actives.has(v.chaine) && VISUEL.test(v.texte) && !BANAL.test(v.texte)).sort((a, b) => b.points - a.points).filter((v) => (parChaine[v.chaine] = (parChaine[v.chaine] || 0) + 1) <= 5).slice(0, 300);
   fs.mkdirSync(dossier, { recursive: true });
   fs.writeFileSync(fichier, JSON.stringify({ genere: new Date().toISOString(), videos: liste, chaines: base.chaines }));
   console.log(`${lues} chaînes lues, ${liste.length} vidéos gardées.`);
