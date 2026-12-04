@@ -1615,6 +1615,26 @@
       "id": "guerre",
       "nom": "Guerre et conflits armés",
       "description": "Offensives, frappes, cessez-le-feu, crimes de guerre, armes et aide militaire."
+    },
+    {
+      "id": "politique",
+      "nom": "Politique",
+      "description": "Crises de gouvernement, élections, coalitions, motions de censure, démissions et grandes décisions politiques."
+    },
+    {
+      "id": "innovation",
+      "nom": "Innovation et technologie",
+      "description": "Percées technologiques à portée stratégique : IA, quantique, puces, espace, drones, armes nouvelles, contrôle des exportations."
+    },
+    {
+      "id": "corruption",
+      "nom": "Corruption",
+      "description": "Pots-de-vin, détournements, fraude dans les marchés publics, enquêtes anticorruption et procès d’élus ou de fonctionnaires."
+    },
+    {
+      "id": "histoire",
+      "nom": "Histoire",
+      "description": "Archives déclassifiées, révélations sur des affaires passées, réhabilitations et nouvelles preuves sur des événements anciens."
     }
   ],
   "statuts": [

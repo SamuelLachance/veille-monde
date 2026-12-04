@@ -112,6 +112,15 @@ crimes de guerre, armes, aide militaire, mobilisation, prisonniers, coups d'Éta
 par frappe marquante, pas une par jour. Les deux versions, les bilans attribués (« selon… »), aucune
 généralisation sur un peuple, aucun détail sanglant gratuit. Sujet du tweet : GUERRE.
 
+## Politique, innovation, corruption, histoire
+
+Quatre sujets de plus (catégories `politique`, `innovation`, `corruption`, `histoire`) :
+- Politique : crises de gouvernement, motions de censure, élections anticipées, démissions, coups d'État.
+- Innovation : percées à portée stratégique (IA, quantique, puces, espace, armes nouvelles, contrôle des exportations).
+- Corruption : pots-de-vin, détournements, marchés truqués, enquêtes et procès anticorruption.
+- Histoire : archives déclassifiées, nouvelles preuves sur une affaire ancienne, réhabilitations, fosses communes.
+Une fiche par fait marquant, pas la vie politique ordinaire. Sujets du tweet : POLITIQUE, INNOVATION, CORRUPTION, HISTOIRE.
+
 ## Tenir le registre à jour
 
 ### À la main
