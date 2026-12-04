@@ -39056,6 +39056,39 @@
    "url": "https://www.fhr.ru/news/",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "etats-unis-or-nvidianews-nvidia-com",
+   "nom": "États-Unis - Nvidia, communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "liens",
+   "url": "https://nvidianews.nvidia.com/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-vs-tat-sudrf-ru",
+   "nom": "Russie - Cour suprême de la République du Tatarstan, communiqués",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://vs.tat.sudrf.ru/modules.php?name=press_dep",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-t-me-7",
+   "nom": "Russie - Boris Nadejdine, canal Telegram",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/BorisNadezhdin",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }
