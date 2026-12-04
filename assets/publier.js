@@ -75,14 +75,15 @@ ${u}`;
   V.viralite = function (c) {
     const titres = c.type === 'fiche' ? [c.titre, ...(c.x.sources || []).map((x) => x.titre || '')] : [c.titre];
     const autres = Math.max(0, Math.max(...titres.map(couverture)) - (c.type === 'signal' ? 1 : 0));
-    let v = 3 + (autres <= 1 ? 2 : autres <= 3 ? 1 : autres <= 7 ? 0 : autres <= 15 ? -1 : -2);
+    // La couverture pèse le plus : 0 média = 5 étoiles, 1 = 4 à 5, 2-3 = 4, 4-7 = 3, 8-15 = 2, plus = 1.
+    let v = 2.5 + (autres === 0 ? 2.5 : autres === 1 ? 2 : autres <= 3 ? 1 : autres <= 7 ? 0 : autres <= 15 ? -1 : -2);
     const d = etat.direct.donnees;
     const src = c.type === 'signal' && d ? d.sources.find((x) => x.id === c.x.source) : null;
     const origine = c.type === 'signal' ? !(src && src.media) : (c.x.sources || []).some((x) => x.nature === 'origine');
-    if (origine) v += 0.5;
+    if (origine) v += 0.25;
     const heures = (Date.now() - Date.parse(c.date)) / 36e5;
-    v += heures < 24 ? 0.5 : heures > 30 * 24 ? -2 : heures > 7 * 24 ? -1 : 0;
-    if (c.type === 'fiche' ? c.x.image || c.x.apercu : c.x.image) v += 0.5;
+    v += heures < 24 ? 0.25 : heures > 30 * 24 ? -2 : heures > 7 * 24 ? -1 : 0;
+    if (c.type === 'fiche' ? c.x.image || c.x.apercu : c.x.image) v += 0.25;
     return { etoiles: Math.max(1, Math.min(5, Math.round(v))), autres };
   };
   V.etoilesViralite = (n) => '★'.repeat(n) + '☆'.repeat(5 - n);
