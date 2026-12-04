@@ -207,7 +207,7 @@ fiches sans pays » correspond à `--veille`.
 | `hypotheses` | Autres explications possibles, y compris les plus banales. |
 | `dossier` | Identifiant du dossier qui relie l'affaire, ou `null`. |
 | `tags` | Mots-clés. |
-| `sources` | `[{ "titre", "media", "url", "date" }]` — au moins une adresse vérifiée. |
+| `sources` | `[{ "titre", "media", "url", "date", "nature" }]` — `nature` : `origine` ou `signalement`; au moins une `origine`. |
 | `suivi` | État du dossier public : `a-surveiller`, `en-cours`, `clos`. |
 
 Les catégories, statuts, libellés et pays suivis sont dans `data/meta.json` : on peut
@@ -217,6 +217,29 @@ vaut pour tout pays suivi.
 
 Les dossiers (`dossiers.json`) et les pistes (`pistes.json`) acceptent aussi un champ
 `veille` facultatif; sans lui, ils sont visibles quel que soit le pays sélectionné.
+
+## Sources d'origine (règle de l'utilisateur, prioritaire)
+
+Veille Monde ne relaie pas les médias. Il remonte à la source et juge par lui-même.
+
+1. **Un média n'est jamais une source de faits.** Un article de presse, une agence, une chaîne
+   Telegram de média ou un blogue ne sert qu'à **signaler** un fait. Son contenu (texte, chiffres,
+   analyse, citations) n'est pas repris.
+2. **Remonter à l'auteur du fait.** Si un média parle d'une source, on va la trouver nous-mêmes :
+   communiqué de l'institution, acte de procédure, jugement, rapport, budget, registre, déclaration
+   publiée par la personne elle-même, compte officiel, document, données. C'est la source **d'origine**.
+3. **Juger nous-mêmes.** La fiche décrit ce que dit la source d'origine, et nos propres constats.
+   Les conclusions (anomalies, hypothèses) sont les nôtres, tirées des documents lus.
+4. **Pas de source d'origine trouvée = pas de fiche.** Le fait devient une piste « source d'origine
+   à trouver », avec le lien du média en signalement.
+5. **Champ `nature` de chaque source** : `"origine"` (l'auteur du fait) ou `"signalement"`
+   (le média qui nous a mis sur la piste). Au moins une source `origine` par fiche :
+   `outils/valider.js` refuse sinon (fiches créées depuis le 4 décembre 2026).
+6. **Le tweet cite l'origine** (« selon le parquet de… », « selon le communiqué du ministère… »),
+   jamais un média.
+7. **Surveillance des sources d'origine.** Chaque source d'origine trouvée (page de communiqués,
+   flux, rôle d'un tribunal, compte officiel) est proposée dans `nouvellesSources` du fichier de
+   sortie, puis ajoutée au robot par `outils/ajouter-origines.js` : on la surveille ensuite en permanence.
 
 ## Règles de saisie
 

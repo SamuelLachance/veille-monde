@@ -23,6 +23,8 @@ const meta = depot.meta();
 const paysConnus = schema.paysSuivis(meta).map((p) => p.id);
 const fichier = args.find((a, i) => !a.startsWith('--') && args[i - 1] !== '--donnees');
 
+// Date d'adoption de la règle : seules les fiches créées après doivent la respecter.
+const REGLE_ORIGINE = '2026-12-04T16:00:00.000Z';
 let erreurs = 0;
 let avertissements = 0;
 const err = (m) => {
@@ -66,6 +68,8 @@ function verifier(evenements, etiquette, anneeAttendue) {
     const idN = r.evenement.id;
     const repere = `${etiquette} · ${brut.id || idN || brut.titre || '(sans identifiant)'}`;
     for (const m of r.erreurs) err(`${repere} : ${m}`);
+    // Règle des sources d'origine : toute fiche créée depuis son adoption cite au moins une source d'origine.
+    if (r.evenement && String(r.evenement.cree || new Date().toISOString()) >= REGLE_ORIGINE && !r.evenement.sources.some((x) => x.nature === 'origine')) err(`${repere} : aucune source d'origine (nature "origine") : un média ne suffit pas, il faut remonter à l'auteur du fait`);
     for (const m of r.avertissements) avert(`${repere} : ${m}`);
     if (idN && vus.has(idN)) err(`${repere} : identifiant en double (${idN})`);
     if (idN) vus.set(idN, brut);
