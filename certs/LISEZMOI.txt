@@ -1,3 +1,4 @@
 # Certificats intermédiaires que certains sites officiels oublient d envoyer.
 # Ils viennent des autorités de certification elles-mêmes (adresse « CA Issuers » du certificat du site).
 # La vérification TLS reste complète : ce fichier ne fait qu ajouter des maillons manquants.
+# Utilisé SEULEMENT pour la lecture depuis le PC (fiches-du-jour/nouveaux.js). Sur les serveurs de GitHub (Linux), il cassait la vérification des sites du gouvernement du Canada.
