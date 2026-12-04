@@ -735,7 +735,17 @@
   "sebeke*",
   "cellule",
   "cell",
-  "cartel"
+  "cartel",
+  "теракт*",
+  "террор*",
+  "измен*",
+  "госизмен*",
+  "предател*",
+  "подросток",
+  "подростк*",
+  "langtraekkende",
+  "long range",
+  "rakkevidde"
  ],
  "faits": [
   "arrete",
@@ -1620,7 +1630,20 @@
   "cree",
   "stand up",
   "established",
-  "set up"
+  "set up",
+  "подготовк*",
+  "готовил*",
+  "данн*",
+  "передавал*",
+  "сбили",
+  "сбиты",
+  "уничтожен*",
+  "анскаф*",
+  "anskaff*",
+  "kob",
+  "purchase*",
+  "acquire*",
+  "procure*"
  ],
  "faibles": [
   "sign*",

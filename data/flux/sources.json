@@ -36604,6 +36604,18 @@
    "texteComplet": false,
    "minutes": 30,
    "media": true
+  },
+  {
+   "id": "russie-cv-rt-ru",
+   "nom": "RT en russe (média d’État)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "rss",
+   "url": "https://russian.rt.com/rss",
+   "texteComplet": false,
+   "minutes": 30,
+   "media": true
   }
  ]
 }
