@@ -29,6 +29,51 @@ ${u}`;
   };
   const sourceDe = (c) => (c.type === 'signal' ? c.x.lien : (c.x.sources.find((s) => V.urlSure(s.url)) || {}).url);
 
+  /* Viralité potentielle (1 à 5 étoiles) : ce que les autres médias ont raté monte, ce qu'ils ont déjà repris descend.
+     La couverture = nombre de médias différents du relevé qui parlent du même fait (mêmes mots rares dans le titre). */
+  const VIDES = new Set('avec dans pour selon apres avant contre entre leurs cette their about after under over from with that this what have been were will would could les des une sur par aux est sont mais plus tres'.split(' '));
+  let indexCouverture = { source: null, mots: new Map() };
+  const motsTitre = (t) => [...new Set(V.simplifier(t).split(' ').filter((m) => m.length >= 5 && !VIDES.has(m) && !/^\d+$/.test(m)))];
+  function couverture(titre) {
+    const d = etat.direct.donnees;
+    if (!d) return 0;
+    if (indexCouverture.source !== d) {
+      const mots = new Map();
+      const limite = Date.now() - 5 * 864e5;
+      d.signaux.forEach((s) => {
+        if (!s.media || Date.parse(s.date) < limite) return;
+        for (const m of motsTitre(s.titre)) {
+          if (!mots.has(m)) mots.set(m, []);
+          mots.get(m).push(s);
+        }
+      });
+      indexCouverture = { source: d, mots };
+    }
+    const cherches = motsTitre(titre);
+    if (cherches.length < 2) return 0;
+    const seuil = Math.min(3, Math.ceil(cherches.length / 2));
+    const compte = new Map();
+    for (const m of cherches) {
+      const l = indexCouverture.mots.get(m) || [];
+      if (l.length > 400) continue; // mot trop courant pour distinguer un fait
+      for (const s of l) compte.set(s, (compte.get(s) || 0) + 1);
+    }
+    const medias = new Set();
+    for (const [s, n] of compte) if (n >= seuil) medias.add(s.service);
+    return medias.size;
+  }
+  V.viralite = function (c) {
+    const autres = Math.max(0, couverture(c.titre) - (c.type === 'signal' && c.x.media ? 1 : 0));
+    let v = 3 + (autres <= 1 ? 2 : autres <= 3 ? 1 : autres <= 7 ? 0 : autres <= 15 ? -1 : -2);
+    const origine = c.type === 'signal' ? !c.x.media : (c.x.sources || []).some((s) => s.nature === 'origine');
+    if (origine) v += 0.5;
+    const heures = (Date.now() - Date.parse(c.date)) / 36e5;
+    v += heures < 24 ? 0.5 : heures > 30 * 24 ? -2 : heures > 7 * 24 ? -1 : 0;
+    if (c.type === 'fiche' ? c.x.image || c.x.apercu : c.x.image) v += 0.5;
+    return { etoiles: Math.max(1, Math.min(5, Math.round(v))), autres };
+  };
+  V.etoilesViralite = (n) => '★'.repeat(n) + '☆'.repeat(5 - n);
+
   function candidats() {
     const l = [];
     const sujets = new Set();
@@ -59,6 +104,12 @@ ${u}`;
       if (lienSource) c.texte = c.texte.split(lienSource).join('').trimEnd();
       c.etat = (m && m.etat) || '';
       c.quand = m && m.quand;
+    }
+    for (const c of l) {
+      c.viral = V.viralite(c);
+      // Classement : la viralité d'abord; l'ancienne note ne départage que les égalités.
+      c.points = c.viral.etoiles * 100 + c.points;
+      c.pourquoi.unshift(c.viral.autres ? `repris par ${c.viral.autres} autre${c.viral.autres > 1 ? 's' : ''} média${c.viral.autres > 1 ? 's' : ''}` : 'aucun autre média ne l’a repris');
     }
     return l.sort((a, b) => b.points - a.points);
   }
@@ -264,7 +315,7 @@ ${u}`;
     return h(
       'article',
       { class: 'pub-carte' },
-      h('div', { class: 'pub-haut' }, rang ? h('span', { class: 'pub-rang' }, String(rang)) : null, h('span', { class: 'pub-type ' + c.type }, c.type === 'signal' ? 'Nouveau rapport' : 'Fiche vérifiée'), h('span', { class: 'direct-meta' }, V.nomPays(c.pays))),
+      h('div', { class: 'pub-haut' }, rang ? h('span', { class: 'pub-rang' }, String(rang)) : null, h('span', { class: 'pub-type ' + c.type }, c.type === 'signal' ? 'Nouveau rapport' : 'Fiche vérifiée'), h('span', { class: 'direct-meta' }, V.nomPays(c.pays)), h('span', { class: 'pub-viral', title: 'Viralité potentielle : plus l’information est rare dans les médias, plus elle monte' }, 'Viralité ' + V.etoilesViralite(c.viral.etoiles))),
       h('h3', { class: 'direct-titre' }, c.titre),
       h('p', { class: 'direct-pourquoi' }, c.pourquoi.join(' · ')),
       c.type === 'signal' ? h('p', { class: 'pub-alerte' }, 'Brouillon automatique : lisez la source avant de publier.') : null,
@@ -292,7 +343,7 @@ ${u}`;
     const mots = V.simplifier(P.q).split(/\s+/).filter(Boolean);
     const chercher = (l) => l.filter((c) => mots.every((m) => V.simplifier(c.titre + ' ' + c.texte).includes(m)));
     const choix = selection(libres.filter((c) => c.type === 'fiche'), M.objectif);
-    const listes = { choix, rapports: chercher(libres.filter((c) => c.type === 'signal').sort((a, b) => (a.date < b.date ? 1 : -1))), fiches: chercher(libres.filter((c) => c.type === 'fiche')), garde: tous.filter((c) => c.etat === 'garde'), publie: tous.filter((c) => c.etat === 'publie').sort((a, b) => (a.quand < b.quand ? 1 : -1)), ecarte: tous.filter((c) => c.etat === 'ecarte') };
+    const listes = { choix, rapports: chercher(libres.filter((c) => c.type === 'signal')), fiches: chercher(libres.filter((c) => c.type === 'fiche')), garde: tous.filter((c) => c.etat === 'garde'), publie: tous.filter((c) => c.etat === 'publie').sort((a, b) => (a.quand < b.quand ? 1 : -1)), ecarte: tous.filter((c) => c.etat === 'ecarte') };
     const noms = { choix: 'Choix du jour', rapports: 'Rapports à analyser', fiches: 'Fiches vérifiées', garde: 'Plus tard', publie: 'Publiés', ecarte: 'Écartés' };
     const liste = listes[P.onglet];
     const vieux = d && Date.now() - Date.parse(d.genere) > 36e5;

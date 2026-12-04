@@ -1677,6 +1677,7 @@ button.puce:hover {
 .pub-haut { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
 .pub-rang { font-weight: 800; font-size: 20px; }
 .pub-type { font-size: 12px; font-weight: 700; border: 1px solid currentColor; border-radius: 999px; padding: 2px 8px; }
+.pub-viral { font-size: 13px; color: #d4a017; letter-spacing: 1px; white-space: nowrap; }
 .pub-type.signal { background: var(--encre); color: var(--surface); }
 .pub-texte { width: 100%; box-sizing: border-box; font: inherit; font-size: 16px; line-height: 1.4; padding: 10px; resize: vertical; background: var(--surface-2); color: var(--encre); border: 1px solid rgba(128,128,128,.4); border-radius: 8px; flex: 1; min-height: 170px; }
 .pub-compte { font-variant-numeric: tabular-nums; font-size: 13px; color: var(--encre-2); margin-right: auto; }
