@@ -75137,6 +75137,75 @@
       "maj": "2026-12-03T23:07:44.581Z"
     },
     {
+      "id": "2026-11-30-londres-bank-sepah-international-administration",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Sanctions : la filiale londonienne de la Bank Sepah, banque iranienne liée à l'armée, va être mise en faillite",
+      "resume": "La Banque d'Angleterre a annoncé le 30 novembre 2026 que Bank Sepah International, filiale londonienne de la banque iranienne Sepah, allait demander au tribunal sa mise en administration. Selon la Banque d'Angleterre, le régulateur bancaire a jugé qu'elle était « en défaillance ou susceptible de l'être ». La banque est sanctionnée par Londres depuis octobre 2025.",
+      "details": "Chronologie. Selon la Banque d'Angleterre : en août 2025, le régulateur (PRA) interdit à la banque de prendre de nouveaux dépôts; le 28 septembre 2025, les sanctions de l'ONU contre l'Iran sont rétablies; le 1er octobre 2025, Londres réimpose ses sanctions à la banque. Le 27 novembre 2026, le conseil de la banque annonce qu'il demandera au tribunal la mise en administration. La Banque d'Angleterre conclut qu'elle n'a pas de chance raisonnable de se rétablir et ne compte pas s'y opposer.\n\nLes déposants. Le fonds de garantie (FSCS) rembourse jusqu'à 120 000 livres par personne, 240 000 pour un compte joint, sous réserve du tribunal et des sanctions. Selon le Financial Times, cité par Iran International, seuls 700 000 livres environ de dépôts seraient couverts, en grande partie des comptes dormants.\n\nLe contexte. Selon Iran International, la Bank Sepah, plus vieille banque d'Iran, sert les forces armées. Londres lui reproche d'aider les programmes nucléaire et de missiles balistiques iraniens. En Europe, sa succursale de Francfort a été déclarée insolvable en septembre et celle de Rome est sous administration.\n\nInconnus. La décision du tribunal.",
+      "tweet": "🇬🇧🇮🇷👁️ SANCTIONS | La filiale londonienne de la Bank Sepah, banque iranienne qui sert l'armée, va être mise en faillite, annonce la Banque d'Angleterre.\n\nLondres l'accuse d'aider les programmes de missiles iraniens et la sanctionne depuis 2025.",
+      "image": null,
+      "apercu": {
+        "url": "https://i.iranintl.com/images/rdk9umy0/production/b685fcb108a8f21c4002b8e08cbf9cfc5c1c2d50-766x400.jpg?rect=2,0,762,400&w=1200&h=630&q=66&fit=max&auto=format",
+        "page": "https://www.iranintl.com/en/202612012346",
+        "media": "Iran International",
+        "droits": "width\\\",\\\"content\\\":\\\"1200\\\"}],[\\\"$\\\",\\\"meta\\\",\\\"13\\\",{\\\"property\\\":\\\"og:image:height\\\",\\\"",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.51,
+      "lon": -0.09,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Iran (Bank Sepah)",
+        "Royaume-Uni"
+      ],
+      "cibles": [
+        "Système financier britannique",
+        "Programmes militaires iraniens"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Une banque liée à l'armée iranienne a gardé une filiale à Londres près de dix ans après son retour dans le système financier mondial."
+      ],
+      "hypotheses": [
+        "La suite normale des sanctions : sans nouveaux dépôts ni licences, la banque ne pouvait plus vivre.",
+        "Un retrait coordonné des branches européennes de la banque, sans autre motif caché."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran",
+        "Bank Sepah",
+        "sanctions",
+        "Banque d'Angleterre"
+      ],
+      "sources": [
+        {
+          "titre": "Bank of England statement: Bank Sepah International Plc",
+          "media": "Banque d'Angleterre",
+          "url": "https://www.bankofengland.co.uk/news/2026/november/boe-statement-bank-sepah-international-plc",
+          "date": "2026-11-30"
+        },
+        {
+          "titre": "Sanctions sink London arm of Iran's military-linked Bank Sepah",
+          "media": "Iran International",
+          "url": "https://www.iranintl.com/en/202612012346",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T05:17:40.286Z",
+      "maj": "2026-12-04T05:17:59.995Z"
+    },
+    {
       "id": "2026-11-30-no-petrolier-midag-arctique",
       "date": "2026-11-30",
       "date_precision": "jour",
@@ -75571,6 +75640,60 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.013Z",
       "maj": "2026-12-03T23:57:04.279Z"
+    },
+    {
+      "id": "2026-11-30-treves-menace-attentat-suicide-etudiant",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Trèves : un étudiant étranger de 22 ans en détention provisoire pour avoir annoncé un attentat-suicide en ligne",
+      "resume": "Le parquet général de Coblence enquête sur un Jordanien de 22 ans, étudiant invité à Trèves, soupçonné d'avoir annoncé un attentat-suicide sur les réseaux sociaux les 29 et 30 novembre 2026. Il a été interpellé le 30 novembre sans arme. Un juge l'a placé en détention provisoire le 1er décembre. Selon le parquet, rien n'indiquait une radicalisation islamiste.",
+      "details": "Les faits, selon le communiqué du parquet général de Coblence publié par la police de Trèves le 1er décembre : sur un profil public, l'homme aurait annoncé un attentat-suicide et dit adieu à sa mère. Il aurait quitté son logement en laissant ses objets de valeur et son téléphone. Après d'importantes recherches de la police, il a été retrouvé l'après-midi du 30 novembre au centre-ville et placé en garde à vue. Il n'avait ni arme ni objet dangereux.\n\nL'enquête. Elle est menée par le service régional de lutte contre le terrorisme et l'extrémisme, pour menace d'acte terroriste. Il était à Trèves depuis octobre 2026. Le juge du tribunal de Coblence a ordonné sa détention provisoire le 1er décembre. Il est présumé innocent.\n\nInconnus. Ses motifs. Aucun lien avec un groupe ou un État n'est évoqué. Source unique : le parquet.",
+      "tweet": "🇩🇪👁️ TERRORISME | À Trèves, un étudiant de 22 ans est en détention provisoire : il aurait annoncé en ligne un attentat-suicide, selon le parquet.\n\nArrêté sans arme. Aucun signe de radicalisation islamiste, dit le parquet (source unique).",
+      "image": null,
+      "apercu": null,
+      "veille": "allemagne",
+      "territoire": "interieur",
+      "lieu": "Trèves",
+      "province": "RP",
+      "pays": "Allemagne",
+      "lat": 49.75,
+      "lon": 6.64,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Population de Trèves"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Une menace d'attentat sans arme et sans signe de radicalisation, selon le parquet."
+      ],
+      "hypotheses": [
+        "Une détresse personnelle exprimée de façon menaçante.",
+        "Une menace réelle encore mal comprise."
+      ],
+      "dossier": null,
+      "tags": [
+        "Trèves",
+        "menace terroriste",
+        "détention provisoire"
+      ],
+      "sources": [
+        {
+          "titre": "Pressemeldung der Generalstaatsanwaltschaft Koblenz: Bedrohungslage in Trier am 30.11.2026",
+          "media": "Police de Trèves (Presseportal)",
+          "url": "https://www.presseportal.de/blaulicht/pm/117701/6401627",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T05:17:40.286Z",
+      "maj": "2026-12-04T05:17:40.286Z"
     },
     {
       "id": "2026-11-30-us-chine-essai-arme-orbite",
@@ -77131,6 +77254,75 @@
       "maj": "2026-12-04T02:14:36.966Z"
     },
     {
+      "id": "2026-12-01-vardo-methanier-melicertes-sanctionne-equipage",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Norvège : un méthanier russe sanctionné par Londres change d'équipage au large de Vardø avec l'aide du port",
+      "resume": "Le méthanier Melicertes, exploité par le groupe russe Novatek et sanctionné par le Royaume-Uni en novembre, a changé d'équipage le 1er décembre 2026 au large de Vardø, ville norvégienne qui abrite plusieurs radars militaires, selon The Barents Observer. Le directeur du port confirme l'opération. La Norvège et l'Union européenne ne sanctionnent pas ce navire.",
+      "details": "Les faits. Selon The Barents Observer, le changement d'équipage a duré quelques minutes, à quelques kilomètres de la côte, puis le navire est reparti vers la mer de Barents. Le directeur du port de Vardø, Leif Arne Haugom, a confirmé l'opération au média. Il dit que le port a inspecté le navire avant, sans trouver d'infraction, en lien avec l'Administration côtière norvégienne. La demande venait de l'agent du navire. Il ne sait pas de quels pays viennent les marins.\n\nLe navire. Melicertes (IMO 9958303), près de 300 m, ex-North Moon. Selon Equasis, cité par le média, il a été renommé le 1er octobre 2026, est passé du pavillon de Singapour à celui du Panama et appartient à Norvex PTE Ltd, société de Novatek. Il venait de Sabetta, où il a chargé du gaz de Yamal LNG, selon MarineTraffic.\n\nLes sanctions. Londres l'a inscrit en novembre, le soupçonnant de participer à des activités qui déstabilisent l'Ukraine; l'Ukraine le sanctionne aussi. Ni l'UE ni la Norvège.\n\nInconnus. S'il a déjà chargé à Arctic LNG 2, projet sous fortes sanctions. Source unique : The Barents Observer.",
+      "tweet": "🇳🇴🇷🇺👁️ SANCTIONS | Un méthanier russe sanctionné par Londres change d'équipage au large de Vardø, ville norvégienne aux radars militaires, avec l'aide du port.\n\nLa Norvège ne le sanctionne pas (source unique : The Barents Observer).",
+      "image": null,
+      "apercu": {
+        "url": "https://image.thebarentsobserver.com/463117.jpg?imageId=463117&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683",
+        "page": "https://ru.thebarentsobserver.com/novosti/rossijskij-spgtanker-pod-sankciami-posetil-norvezskij-port-varde/463135",
+        "media": "The Barents Observer",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "norvege",
+      "territoire": "interieur",
+      "lieu": "Vardø",
+      "province": "FIN",
+      "pays": "Norvège",
+      "lat": 70.37,
+      "lon": 31.11,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Russie (Novatek)"
+      ],
+      "cibles": [
+        "Régime des sanctions"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Un navire sanctionné par un allié s'arrête près d'une ville qui abrite des radars militaires.",
+        "Changement de nom, de pavillon et de propriétaire un mois avant les sanctions britanniques."
+      ],
+      "hypotheses": [
+        "Une escale légale : la Norvège ne sanctionne pas ce navire.",
+        "Un simple besoin de relève d'équipage sur la route arctique."
+      ],
+      "dossier": null,
+      "tags": [
+        "Novatek",
+        "GNL",
+        "Vardø",
+        "sanctions",
+        "Arctique"
+      ],
+      "sources": [
+        {
+          "titre": "Российский СПГ-танкер под санкциями посетил норвежский порт Вардё",
+          "media": "The Barents Observer",
+          "url": "https://ru.thebarentsobserver.com/novosti/rossijskij-spgtanker-pod-sankciami-posetil-norvezskij-port-varde/463135",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Message Telegram : Танкер под санкциями посетил норвежский порт",
+          "media": "The Barents Observer (Telegram)",
+          "url": "https://t.me/BarentsObserver/5478",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T05:17:40.286Z",
+      "maj": "2026-12-04T05:17:59.793Z"
+    },
+    {
       "id": "2026-12-02-ae-retrait-quad-soudan",
       "date": "2026-12-02",
       "date_precision": "jour",
@@ -77681,6 +77873,69 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.016Z",
       "maj": "2026-12-03T23:57:04.981Z"
+    },
+    {
+      "id": "2026-12-02-kyiv-agent-fsb-15-ans-3e-corps",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Kyiv : 15 ans de prison pour un homme qui repérait pour le FSB des postes de commandement de l'armée",
+      "resume": "Selon le Service de sécurité de l'Ukraine (SBU), un tribunal a condamné à 15 ans de prison, avec confiscation de ses biens, un homme recruté par le FSB russe. D'après le SBU, il repérait à Kyiv les postes de commandement de réserve du 3e corps d'armée et de l'état-major des forces terrestres. Il a été arrêté en avril 2025 pendant qu'il filmait un site militaire.",
+      "details": "Ce que dit le SBU. Dans un message publié le 2 décembre 2026 sur sa chaîne Telegram officielle, le SBU écrit que l'homme, un ouvrier à tout faire de la région, a été recruté quand il cherchait de « l'argent facile » sur des chaînes Telegram. Il se déplaçait à pied ou en minibus, filmait en cachette des lieux qu'il croyait utilisés par l'armée, les plaçait sur Google Maps et envoyait le tout au FSB par une messagerie anonyme. Il suivait aussi des usines de drones.\n\nL'arrestation. Selon le SBU, il a été pris en avril 2025 en train de filmer un site militaire, en faisant semblant de téléphoner. Deux téléphones ont été saisis : l'un pour les renseignements, l'autre pour parler avec ses contacts.\n\nLe jugement. Condamné pour haute trahison en temps de loi martiale (article 111, partie 2, du Code pénal ukrainien). Le message ne nomme ni le tribunal ni l'homme. L'enquête a été menée par la direction du SBU de Kyiv, sous le contrôle du parquet de Kyiv.\n\nInconnus. Le nom de l'homme, la date du jugement, un éventuel appel. Source unique : le SBU.",
+      "tweet": "🇺🇦🇷🇺👁️ ESPIONNAGE | À Kyiv, un homme recruté sur Telegram par le FSB russe prend 15 ans de prison pour avoir repéré des postes de commandement, selon le SBU.\n\nPris en filmant un site militaire, en faisant semblant de téléphoner (source unique).",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/falQN2hzY-3fYMkKNKPY96_KZj7YfxjuErrXzdfHDh3gQh66vMu3wwJn5VsnmN9qrSeTlioc77hsLKFGbEajawgM-4lOlaPwBsgt9piFqtA9bQQB-88fjFrHWI2MpPQwe9ETKxwAEwNCk6Io9uDd-gzyTjK5sSmi0krbsub1R_d_B4U8l4QT5JQ0tYX0J3bt2zZKMzzgtgeHnvctRPeCuNpxzquEAlLtLoUFlfpLoxD489xrK4DRiBi8kt8E1onGlyjrgoKANKXFLgbZfSvjM4Y56GuR0s6gE3Yp61QKgL2ERKH_Kv59S2ctBSqVHZXMxJo9Gjl9f22LC6SzFNfPrA.jpg",
+        "page": "https://t.me/SBUkr/19212",
+        "media": "SBU (chaîne Telegram officielle)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Kyiv",
+      "province": "KV",
+      "pays": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.52,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Russie (FSB)"
+      ],
+      "cibles": [
+        "Forces armées ukrainiennes",
+        "Industrie des drones"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le recrutement passe par des offres de petits travaux sur Telegram, un schéma déjà souvent décrit par le SBU."
+      ],
+      "hypotheses": [
+        "Un agent payé à la tâche, sans formation, comme le SBU en signale souvent.",
+        "Une communication du SBU qui met en avant ses réussites, sans détail vérifiable du dossier."
+      ],
+      "dossier": null,
+      "tags": [
+        "FSB",
+        "SBU",
+        "trahison",
+        "Kyiv",
+        "drones"
+      ],
+      "sources": [
+        {
+          "titre": "Message du SBU sur la condamnation d'un agent du FSB",
+          "media": "SBU (chaîne Telegram officielle)",
+          "url": "https://t.me/SBUkr/19212",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "import",
+      "cree": "2026-12-04T05:17:40.285Z",
+      "maj": "2026-12-04T05:17:59.944Z"
     },
     {
       "id": "2026-12-02-ru-condamne-cheremetievo-trahison",
@@ -79088,6 +79343,68 @@
       "maj": "2026-12-04T04:49:39.428Z"
     },
     {
+      "id": "2026-12-03-marioupol-juges-russes-soupcons-crimes-de-guerre",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Défenseurs de Marioupol condamnés en Russie : l'Ukraine soupçonne un sixième juge militaire russe de crime de guerre",
+      "resume": "Le parquet général ukrainien et le SBU disent avoir notifié en 2026 des soupçons de crimes de guerre à six juges du tribunal militaire du district Sud, en Russie, qui ont condamné des défenseurs de Marioupol. Le dernier visé a infligé le 17 juin 2026 18 ans de prison à un soldat du régiment Azov, prisonnier de guerre. Trois dossiers sont déjà renvoyés en jugement.",
+      "details": "Selon le message du parquet général publié le 3 décembre 2026 sur sa chaîne Telegram officielle : le soldat a défendu Marioupol de février à mai 2022 et a été fait prisonnier le 17 mai 2022 à Azovstal. Les autorités russes l'ont poursuivi pour terrorisme. Le parquet estime que le juge a violé la Convention de Genève, qui interdit de punir un prisonnier pour sa participation légale aux combats, et a privé le soldat d'un procès équitable. Les faits sont qualifiés de crime de guerre (article 438 du Code pénal ukrainien).\n\nLe bilan. Six juges du même tribunal visés depuis début 2026; trois actes d'accusation envoyés au tribunal. Le parquet parle d'un usage systématique de la justice russe contre les prisonniers ukrainiens.\n\nLa version russe. Le message n'en donne pas; la Russie considère Azov comme une organisation terroriste.\n\nInconnus. Les noms des juges et la date des procès. Source unique : le parquet ukrainien.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | L'Ukraine soupçonne de crime de guerre un sixième juge militaire russe : il a infligé 18 ans de prison à un défenseur de Marioupol, prisonnier de guerre.\n\nLa Russie l'a jugé pour terrorisme, selon le parquet ukrainien.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/P6vCv8--SLofVi5oEd7gLZNoUxQMeKctzPvhQLNKxSKlcUfm3EMJ3X2goAtAkhbxaZZpAc_2HGZmdaBOhcfiLAaR7nthzXk-nzcJUTaSF9ybYHpSFmhNq71DnnF8UKe6lqHSbdYceTmWScC5prGUTxKObhMWMefMWYxu_lzwmdV07w-PAxpVLwPoKAW5pzWy9QowfWz_sPiBkSU0bBCJJRoVGL2v4OC5mz2YVIsfEDOblMy0jkWFxWoS8mLPuHEdZs-XqELnNvE6VJoJSmFRRCJCV62AIIDN8s4_2kY3oNZvbL7ewXQbCwpjlQullHFld-bwFNcWevMYI0LZoxkFKA.jpg",
+        "page": "https://t.me/pgo_gov_ua/41541",
+        "media": "Parquet général d'Ukraine (chaîne Telegram officielle)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "etranger",
+      "lieu": "Rostov-sur-le-Don",
+      "province": null,
+      "pays": "Russie",
+      "lat": 47.24,
+      "lon": 39.71,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie (justice militaire)"
+      ],
+      "cibles": [
+        "Prisonniers de guerre ukrainiens"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Des prisonniers de guerre jugés pour terrorisme au lieu d'être protégés par leur statut."
+      ],
+      "hypotheses": [
+        "Une démarche surtout symbolique : les juges ne seront sans doute jamais livrés.",
+        "Une préparation de dossiers pour de futurs échanges ou tribunaux internationaux."
+      ],
+      "dossier": null,
+      "tags": [
+        "Marioupol",
+        "Azov",
+        "prisonniers de guerre",
+        "crimes de guerre",
+        "juges"
+      ],
+      "sources": [
+        {
+          "titre": "Незаконні вироки захисникам Маріуполя: вже шестеро суддів отримали підозри",
+          "media": "Parquet général d'Ukraine (chaîne Telegram officielle)",
+          "url": "https://t.me/pgo_gov_ua/41541",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T05:17:40.287Z",
+      "maj": "2026-12-04T05:17:59.905Z"
+    },
+    {
       "id": "2026-12-03-moscou-kaliningrad-blocus-accuse-europe",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -80378,6 +80695,73 @@
       "origine": "import",
       "cree": "2026-12-04T02:13:57.945Z",
       "maj": "2026-12-04T02:14:37.884Z"
+    },
+    {
+      "id": "2026-12-03-zelensky-attend-pentagone-intercepteurs-antibalistiques",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Zelensky dit attendre toujours l'accord du Pentagone pour des missiles intercepteurs antibalistiques",
+      "resume": "Volodymyr Zelensky a déclaré le 3 décembre 2026 que l'Ukraine attend toujours la signature du Pentagone pour recevoir des missiles capables d'intercepter les missiles balistiques. Il dit que certains paquets d'aide promis ne sont pas livrés et demande d'accélérer. Selon Espreso, 60 missiles Patriot déjà attribués sont bloqués depuis plus de deux mois.",
+      "details": "Ce qu'a dit Zelensky, selon Hromadske et Espreso : « Malheureusement, nous attendons toujours la signature du Pentagone » pour ces intercepteurs, et certains paquets discutés avec les partenaires « ne sont toujours pas réalisés ». Il ajoute : « S'il vous plaît, accélérez les livraisons de défense. C'est notre vie. »\n\nLe blocage. Selon Espreso, le Pentagone retient depuis plus de deux mois l'envoi de 60 missiles pour le système Patriot, alors que les missiles existent et que des partenaires sont prêts à payer.\n\nLe contexte. La déclaration suit trois jours de frappes russes sur Kyiv.\n\nLa version américaine. Aucune réponse du Pentagone n'est citée. Un autre message du lot rapporte que le chef d'état-major de l'OTAN dit que les États-Unis ne bloquent pas ces livraisons; non vérifié ici.\n\nInconnus. La raison du retard.",
+      "tweet": "🇺🇦🇺🇸👁️ GUERRE | Zelensky dit que l'Ukraine attend TOUJOURS la signature du Pentagone pour des missiles qui arrêtent les missiles balistiques.\n\n60 missiles Patriot seraient bloqués depuis plus de deux mois, selon le média Espreso.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/LZIKTssfXp_KSNCJd6RAPsa-R4YhzhEnVCQl1mZEtcCctb1q5qBBGbfrLl5Q1Yxu37QOptsfGNULmaQ9dJlGVhiNScCEnbOLm0mUtYthmxY1QVa4v-qgk-yl3tLMy8g2cr8sF-18967q350GSSnOn1POtYdrD21d0xY-sxATtpPqH9Q16S5NP4EkkqVIN4mc2Aj9nKe5fcSeZZe4WVF4EHA3OBajtM7FHTzF5d03mPh5ca7a2vSWPRAm5Tbfc4ujBMZBbsbN0XXXOrRhYcBfaGPrbf_IHO13JiTtspcZk_zMnH5HYMY6opW9nI0w_VRYDOhBjZKfBDmxB-KDbOCV7A.jpg",
+        "page": "https://t.me/hromadske_ua/92048",
+        "media": "Hromadske (Telegram)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "mixte",
+      "lieu": "Kyiv",
+      "province": "KV",
+      "pays": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.52,
+      "categorie": "guerre",
+      "acteurs": [
+        "États-Unis (Pentagone)"
+      ],
+      "cibles": [
+        "Défense aérienne ukrainienne"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Des missiles déjà financés restent bloqués au niveau administratif pendant des frappes intenses."
+      ],
+      "hypotheses": [
+        "Des stocks américains limités, gardés pour d'autres besoins.",
+        "Une lenteur administrative ou un levier dans les négociations de paix."
+      ],
+      "dossier": null,
+      "tags": [
+        "Patriot",
+        "Pentagone",
+        "défense aérienne",
+        "Zelensky"
+      ],
+      "sources": [
+        {
+          "titre": "Зеленський: Україна досі чекає на погодження Пентагону",
+          "media": "Hromadske (Telegram)",
+          "url": "https://t.me/hromadske_ua/92048",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Зеленський: Україна досі чекає підпису Пентагону щодо перехоплювачів",
+          "media": "Espreso (Telegram)",
+          "url": "https://t.me/espresotb/171831",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T05:17:40.287Z",
+      "maj": "2026-12-04T05:17:59.849Z"
     },
     {
       "id": "2026-12-04-dzerjinsk-usine-sverdlov-arsenal-drones",
