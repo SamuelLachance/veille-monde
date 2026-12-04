@@ -18,6 +18,9 @@
       const r = await fetch(ADRESSE + t, { cache: 'no-store' });
       if (!r.ok) throw new Error('réponse ' + r.status);
       D.donnees = await r.json();
+      // Vidéos trouvées dans les pages des institutions (aucun nombre de vues).
+      const o = await fetch(ADRESSE.replace('videos.json', 'videos-officielles.json') + t, { cache: 'no-store' }).catch(() => null);
+      if (o && o.ok) D.donnees.videos = D.donnees.videos.concat((await o.json()).videos.map((v) => ({ ...v, page: true, texte: v.titre, nature: 'officiel', vues: null, ecart: 0, duree: '' })));
       D.erreur = '';
       const f = await fetch('data/videos-fr.json' + t).catch(() => null);
       if (f && f.ok) D.fr = await f.json();
@@ -41,12 +44,15 @@
     const zone = h('textarea', { class: 'pub-texte', rows: 5, 'aria-label': 'Texte du tweet', value: depart, 'data-cle': 'vid-' + v.id });
     const cadre = h('div', { class: 'pub-image' }, h('button', { class: 'bouton', type: 'button', onclick() {
       V.vider(cadre);
-      cadre.appendChild(h('iframe', { src: v.lien + '?embed=1&mode=tme', title: 'Vidéo de ' + v.nom, width: '100%', height: '520', style: { border: '0' }, loading: 'lazy', referrerpolicy: 'no-referrer', sandbox: 'allow-scripts allow-same-origin allow-popups' }));
+const adresse = v.page ? v.integre : v.lien + '?embed=1&mode=tme';
+      if (v.page && v.type === 'fichier' && adresse) cadre.appendChild(h('video', { src: adresse, controls: true, preload: 'metadata', style: { width: '100%' } }));
+      else if (adresse) cadre.appendChild(h('iframe', { src: adresse, title: 'Vidéo de ' + v.nom, width: '100%', height: v.page ? '300' : '520', style: { border: '0' }, loading: 'lazy', referrerpolicy: v.page ? 'strict-origin-when-cross-origin' : 'no-referrer', allow: 'fullscreen', sandbox: 'allow-scripts allow-same-origin allow-popups allow-presentation' }));
+      else window.open(v.url, '_blank', 'noopener');
     } }, '▶ Voir la vidéo' + (v.duree ? ` (${v.duree})` : '')));
     return h('article', { class: 'pub-carte' },
       h('div', { class: 'pub-haut' }, h('span', { class: 'pub-type signal' }, NATURE[v.nature] || 'Chaîne'), h('span', { class: 'direct-meta' }, V.nomPays(v.pays))),
       h('h3', { class: 'direct-titre' }, fr ? fr.titre : v.nom),
-      h('p', { class: 'direct-pourquoi' }, [V.ilYa(v.date), v.vues != null ? `${v.vues.toLocaleString('fr-CA')} vues` : 'vues inconnues', v.ecart >= 1.5 ? `${v.ecart} fois plus vue que d’habitude` : ''].filter(Boolean).join(' · ')),
+      h('p', { class: 'direct-pourquoi' }, [V.ilYa(v.date), v.vues != null ? `${v.vues.toLocaleString('fr-CA')} vues` : 'vues inconnues', v.page ? 'page officielle' : '', v.ecart >= 1.5 ? `${v.ecart} fois plus vue que d’habitude` : ''].filter(Boolean).join(' · ')),
       fr ? null : h('p', { class: 'direct-note' }, '« ' + v.texte.slice(0, 260) + (v.texte.length > 260 ? '…' : '') + ' »'),
       cadre,
       h('p', { class: 'pub-alerte' }, (v.transmis ? 'Reprise d’une autre chaîne. ' : '') + 'À vérifier avant de publier : lieu, date et auteur de la vidéo.'),
@@ -54,7 +60,8 @@
       zone,
       h('div', { class: 'pub-actions' },
         h('button', { class: 'bouton principal', type: 'button', onclick: () => window.open('https://x.com/intent/post?text=' + encodeURIComponent(zone.value), '_blank', 'noopener') }, 'Préparer le tweet'),
-        h('a', { class: 'bouton', href: v.lien, target: '_blank', rel: 'noopener noreferrer' }, 'Ouvrir l’original'),
+        h('a', { class: 'bouton', href: v.lien, target: '_blank', rel: 'noopener noreferrer' }, v.page ? 'Ouvrir la page' : 'Ouvrir l’original'),
+        v.page ? h('a', { class: 'bouton', href: v.url, target: '_blank', rel: 'noopener noreferrer' }, 'Ouvrir la vidéo') : null,
         fr ? null : h('a', { class: 'bouton', href: 'https://translate.google.com/?sl=auto&tl=fr&text=' + encodeURIComponent(v.texte.slice(0, 600)), target: '_blank', rel: 'noopener noreferrer' }, 'Traduire'),
         h('button', { class: 'bouton', type: 'button', onclick: () => marquer(v, 'publie') }, 'C’est publié'),
         h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(v, 'ecarte') }, 'Écarter')),

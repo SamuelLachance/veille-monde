@@ -19,6 +19,8 @@ const os = require('os');
 const path = require('path');
 const { execFile } = require('child_process');
 const flux = require('../lib/flux');
+const { videosDePage } = require('../lib/video-page');
+const videosLues = new Map();
 
 const racine = path.join(__dirname, '..');
 const option = (nom, defaut) => {
@@ -166,6 +168,7 @@ async function lirePage(url) {
   if (/application\/pdf/i.test(r.type) || r.brut.subarray(0, 5).toString('latin1') === '%PDF-') return pdfEnTexte(r.brut);
   if (!/html|text|xml/i.test(r.type || 'html')) throw Object.assign(new Error('format non lu'), { definitif: true });
   const corps = flux.corpsDePage(r.texte);
+  videosLues.set(url, videosDePage(r.texte, r.url || url));
   if (corps.length < 200) throw Object.assign(new Error('page presque vide (contenu chargé par script ou bloqué)'), { definitif: true });
   return corps;
 }
@@ -314,6 +317,45 @@ async function principal() {
       });
     }
   });
+  // Vidéos des pages officielles : les nouvelles pages, puis peu à peu les rapports récents déjà gardés.
+  const limiteVideo = new Date(Date.now() - 14 * 864e5).toISOString();
+  const aVoir = [...signaux.values()].filter((x) => x.videoCherchee !== 1 && !videosLues.has(x.lien) && x.date > limiteVideo && actives.has(x.source) && !actives.get(x.source).media).slice(0, 40);
+  await enParallele(aVoir, 6, async (x) => {
+    try {
+      await lirePage(x.lien);
+    } catch {
+      /* page illisible : pas de vidéo */
+    }
+    x.videoCherchee = 1;
+  });
+  const fichierVideos = path.join(dossierEtat, 'videos-officielles.json');
+  const avant = lire(fichierVideos, { videos: [], vues: {} });
+  const parUrl = new Map(avant.videos.map((v) => [v.url, v]));
+  const origine = new Map([...ordre.map((x) => [x.lien, x]), ...[...signaux.values()].map((x) => [x.lien, x])]);
+  const FILME = /video|vidéo|footage|bodycam|body.?cam|dashcam|drone|explos|intercept|poursuite|chase|hearing|audition|témoign|testif|arrest|raid|navire|ship|vessel|aircraft|avion|helico|hélico|missile|sous.?marin|submarin|incendie|fire|attaque|attack|saisi|seiz|überwach|filmat|видео|відео|فيديو|וידאו/i;
+  for (const [lien, l] of videosLues) {
+    const x = origine.get(lien);
+    const s = x && actives.get(x.source);
+    if (!s || s.media || (x.date && x.date < limiteVideo)) continue;
+    const garde = signaux.get(x.id);
+    const note = garde ? garde.note : flux.noter({ titre: x.titre, resume: x.resume || '', texte: '', viePrivee: s.famille !== 'agence' }, regles);
+    if (!garde && (note.niveau === 'jamais' || (note.note < 2.5 && !FILME.test(x.titre)))) continue;
+    for (const v of l) {
+      // La même vidéo sur plusieurs pages est un habillage du site.
+      const pages2 = (avant.vues[v.url] = [...new Set([...(avant.vues[v.url] || []), lien])].slice(0, 3));
+      if (pages2.length > 1) {
+        parUrl.delete(v.url);
+        continue;
+      }
+      const n = garde ? garde.note : note.note;
+      parUrl.set(v.url, { ...v, id: 'p:' + flux.empreinte(v.url), lien, titre: x.titre, date: x.date || x.vu, source: s.id, nom: s.nom, pays: s.pays, points: Math.round(Math.min(30, n * 3) + (FILME.test(x.titre) ? 15 : 0) + 20) });
+    }
+  }
+  const listeVideos = [...parUrl.values()].filter((v) => v.date > limiteVideo).sort((a, b) => b.points - a.points).slice(0, 200);
+  const gardees = Object.entries(avant.vues).slice(-4000);
+  ecrire(fichierVideos, { genere: maintenant, videos: listeVideos, vues: Object.fromEntries(gardees) }, true);
+  console.log(`${listeVideos.length} vidéos officielles.`);
+
   etat.attente = reste.slice(0, 15000);
 
   // Rapports retenus avant l'ajout de l'extrait : on le complète peu à peu.

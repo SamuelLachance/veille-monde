@@ -6317,7 +6317,8 @@
    "type": "rss",
    "url": "https://rss.dw.com/rdf/rss-en-ger",
    "texteComplet": false,
-   "minutes": 30
+   "minutes": 30,
+   "media": true
   },
   {
    "id": "allemagne-tag",

@@ -47,7 +47,8 @@ const CSP = [
   "style-src 'self' 'unsafe-inline' https://unpkg.com",
   "img-src 'self' https: data: blob: https://upload.wikimedia.org https://thumb.wikimedia.org https://tile.openstreetmap.org https://unpkg.com",
   "connect-src 'self' https://raw.githubusercontent.com https://upload.wikimedia.org https://thumb.wikimedia.org https:",
-  "frame-src https://t.me",
+  "frame-src https://t.me https://www.youtube-nocookie.com https://player.vimeo.com https://www.dailymotion.com https://players.brightcove.net",
+  "media-src https:",
   "object-src 'none'",
   "base-uri 'none'",
   "frame-ancestors 'none'"
