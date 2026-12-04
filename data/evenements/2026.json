@@ -73888,6 +73888,71 @@
       "maj": "2026-12-03T23:06:05.180Z"
     },
     {
+      "id": "2026-11-26-bachkortostan-recruteurs-noirs",
+      "date": "2026-11-26",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Bachkortostan : moins de volontaires pour le front, et des familles disent que des hommes sont enlevés pour signer",
+      "resume": "Le Bachkortostan, en Russie, veut réduire d'un milliard de roubles le budget des primes d'engagement dans l'armée, faute de candidats, selon un projet du ministère régional des Finances. Dans le même temps, selon Idel.Realii (Radio Svoboda), des familles disent que des hommes sont enivrés, battus ou enlevés pour les forcer à signer un contrat militaire. Des militants des droits parlent de « recruteurs noirs ».",
+      "details": "Le budget. Selon Idel.Realii, le ministère des Finances du Bachkortostan a publié le 11 novembre 2026 un projet qui ramène de 13,6 à 12,6 milliards de roubles les primes à la signature d'un contrat avec le ministère de la Défense. La note jointe parle d'une « baisse du nombre de citoyens » qui signent. Fin septembre, 8,12 milliards avaient été dépensés.\n\nLes cas rapportés. Le média décrit plusieurs cas : à Askarovo, le 8 octobre, un homme de 34 ans emmené par des hommes en uniforme et poussé à signer, selon sa famille; à Salavat, trois hommes condamnés en février 2026 à des peines de 8 à 9,5 ans pour avoir séquestré un homme afin qu'il signe et leur cède ses primes, selon le parquet; dans le district d'Iglino, un homme arrêté début novembre, accusé sur Telegram d'enlever des sans-abri. Plusieurs autres cas viennent de chaînes Telegram et ne sont pas vérifiés.\n\nCe que disent les militants. Ivan Tchouviliaev, du projet « Idite lesom », dit que les « recruteurs noirs » sont devenus la principale source d'hommes du ministère de la Défense et que les enlèvements augmentent dans toute la Russie depuis juin 2026. Timofeï Vaskine, de « Chkola prizyvnika », cite l'Oudmourtie, Omsk et Penza comme autres foyers et dit que beaucoup de récits sont difficiles à vérifier.\n\nVersion officielle. Le chef de la république, Radi Khabirov, a dit le 11 novembre que la région vit l'opération militaire « sans secousses ». Aucune réponse officielle aux accusations d'enrôlement forcé n'est citée.\n\nInconnus. Le nombre réel de cas. Source unique : Idel.Realii (Radio Svoboda, financée par le Congrès américain).",
+      "tweet": "🇷🇺👁️ GUERRE | Au Bachkortostan, la région réduit d'un milliard de roubles les primes pour l'armée, faute de candidats, selon Idel.Realii.\n\nDes familles disent que des hommes sont ENLEVÉS pour signer. Plusieurs cas non vérifiés.",
+      "image": null,
+      "apercu": {
+        "url": "https://gdb.rferl.org/43D31045-75E1-4914-B98D-A4434E309423.jpg",
+        "page": "https://www.svoboda.org/a/otlazhennaya-administrativnaya-i-silovaya-mashiny-stanet-li-bashkortostan-odnim-iz-tsentrov-chernogo-rekrutinga-v-rossii/33906178.html",
+        "media": "Idel.Realii (Radio Svoboda)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "etranger",
+      "lieu": "Bachkortostan",
+      "province": null,
+      "pays": "Russie",
+      "lat": 54.73,
+      "lon": 55.95,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie (ministère de la Défense)",
+        "Recruteurs non identifiés"
+      ],
+      "cibles": [
+        "Hommes vulnérables",
+        "Population du Bachkortostan"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "La région baisse les primes en disant manquer de candidats, au moment où les récits d'enrôlement forcé se multiplient.",
+        "Selon le média, des policiers, des responsables locaux et des criminels participeraient à ces enrôlements."
+      ],
+      "hypotheses": [
+        "Des cas isolés de criminels qui touchent une part des primes, comme à Salavat.",
+        "Une pression organisée pour tenir les quotas de recrutement malgré la baisse des volontaires."
+      ],
+      "dossier": null,
+      "tags": [
+        "Bachkortostan",
+        "recrutement",
+        "mobilisation",
+        "contrats militaires",
+        "primes"
+      ],
+      "sources": [
+        {
+          "titre": "Отлаженная административная и силовая машины: станет ли Башкортостан одним из центров черного рекрутинга в России",
+          "media": "Idel.Realii (Radio Svoboda)",
+          "url": "https://www.svoboda.org/a/otlazhennaya-administrativnaya-i-silovaya-mashiny-stanet-li-bashkortostan-odnim-iz-tsentrov-chernogo-rekrutinga-v-rossii/33906178.html",
+          "date": "2026-11-26"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T05:48:23.791Z",
+      "maj": "2026-12-04T05:48:44.956Z"
+    },
+    {
       "id": "2026-11-26-cyberattaque-afp-forum",
       "date": "2026-11-26",
       "date_precision": "jour",
@@ -76602,6 +76667,76 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.014Z",
       "maj": "2026-12-03T23:57:04.395Z"
+    },
+    {
+      "id": "2026-12-01-moscou-gordeeva-arret-par-contumace",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Moscou : la journaliste Katerina Gordeeva arrêtée par contumace pour des « fausses nouvelles » sur l'armée",
+      "resume": "Le tribunal Koptevski de Moscou a ordonné le 1er décembre 2026 la détention par contumace de la journaliste Katerina Gordeeva pour deux mois, selon le service de presse des tribunaux de Moscou. Elle est accusée d'avoir diffusé de « fausses informations » sur l'armée russe, par haine politique selon l'accusation. Elle est classée « agent de l'étranger » depuis 2022.",
+      "details": "La décision. Selon le message du service de presse des tribunaux de Moscou sur sa chaîne Telegram, le tribunal a placé Katerina Gordeeva en détention pour deux mois à compter de son arrestation réelle, ou de sa remise à la Russie en cas d'extradition ou d'expulsion. Elle est accusée selon l'article 207.3, partie 2, point « d » du Code pénal (diffusion de fausses informations sur l'armée, par motif de haine politique).\n\nLe contexte. Selon Zona Media, les faits reprochés sont des publications sur Telegram. L'affaire est connue depuis août et la journaliste a été déclarée recherchée en novembre 2026. Le ministère de la Justice l'a inscrite au registre des « agents de l'étranger » en 2022.\n\nÉtat judiciaire. Mesure prise en son absence; elle est présumée innocente. Les publications visées ne sont pas précisées.\n\nInconnus. Les textes reprochés. Version du gouvernement russe : celle du service de presse des tribunaux, recoupée par Zona Media.",
+      "tweet": "🇷🇺👁️ RÉPRESSION | Un tribunal de Moscou ordonne l'ARRESTATION par contumace de la journaliste Katerina Gordeeva, accusée de « fausses informations » sur l'armée.\n\nSelon les tribunaux de Moscou. « Agent de l'étranger » depuis 2022.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/sr8UYQU2MNSG9L7Y0jZ4S70XjGZGWBG4zMP2w_ic-Vi8r3gKz2u-srRHzGKxdzmaNmUoSuIInMQmsUWeA1nB0kqmMkdtXrkd-wyc_1YTk4ptoBrntIjSDrrmPjml72q-JvylRmPNDg1T4o-ER3R7514Nlzq1aQ_W5wCLIEcq0T1PWxDg3aNmdz_mSZxSlx27pVy4rFIPdwYdOOBQ7HhD4rdWdNPug3FahnbLeka1OfVqvZhq--slA9aPY6dzseiUCHMR8TOI6hosiMtso7qVU39PxQm89xPb7tF2W5mRoLbBxuRcmYLVZZTUAVKQLYFEnFP0viXDmDjFIYERbnhE2w.jpg",
+        "page": "https://t.me/moscowcourts/9413",
+        "media": "Tribunaux de Moscou (chaîne Telegram officielle)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "etranger",
+      "lieu": "Moscou",
+      "province": null,
+      "pays": "Russie",
+      "lat": 55.75,
+      "lon": 37.62,
+      "categorie": "repression-transnationale",
+      "acteurs": [
+        "Russie (justice)"
+      ],
+      "cibles": [
+        "Journalistes en exil",
+        "Liberté de la presse"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "La loi sur les « fausses informations » sur l'armée sert de nouveau contre une journaliste qui vit hors de Russie.",
+        "Le tribunal prévoit déjà le cas d'une extradition ou d'une expulsion vers la Russie."
+      ],
+      "hypotheses": [
+        "Une procédure de routine contre les critiques de la guerre partis à l'étranger.",
+        "Une pression pour la faire taire, sans moyen réel de l'arrêter hors de Russie."
+      ],
+      "dossier": null,
+      "tags": [
+        "Gordeeva",
+        "fausses informations",
+        "agent de l'étranger",
+        "presse",
+        "contumace"
+      ],
+      "sources": [
+        {
+          "titre": "Le tribunal arrête par contumace la journaliste Katerina Gordeeva",
+          "media": "Tribunaux de Moscou (chaîne Telegram officielle)",
+          "url": "https://t.me/moscowcourts/9413",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Московский суд заочно арестовал журналистку Екатерину Гордееву по обвинению в военных «фейках»",
+          "media": "Zona Media",
+          "url": "https://zona.media/news/2026/12/01/gordeeva",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T05:48:23.791Z",
+      "maj": "2026-12-04T05:48:45.023Z"
     },
     {
       "id": "2026-12-01-nexcol-affaires-mondiales-125000-documents",
@@ -79496,6 +79631,77 @@
       "maj": "2026-12-04T04:49:39.894Z"
     },
     {
+      "id": "2026-12-03-italie-faux-parquet-rome-pec",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Italie : de faux courriels du parquet de Rome réclament aux hôtels les papiers d'identité de leurs clients",
+      "resume": "Le CERT-AGID, l'équipe italienne de réponse aux incidents informatiques de l'administration, signale une campagne de faux messages au nom du parquet de Rome. Envoyés par courriel certifié (PEC), ils demandent à des hôtels et à des agences immobilières des pièces d'identité, des contrats et des moyens de paiement, avec un délai de 12 heures. L'auteur n'est pas identifié.",
+      "details": "Ce que dit le CERT-AGID. Dans un avis du 3 décembre 2026, l'organisme écrit que les messages imitent le parquet du tribunal de Rome et sa section de police judiciaire. Ils partent de boîtes PEC créées pour l'occasion, avec des adresses qui commencent par « polizia@ » et « poliziapostale@ ».\n\nLes cibles. Aux hôtels, les faux enquêteurs disent chercher de faux papiers d'identité et demandent les données des clients présents et partis depuis 72 heures : copies des pièces d'identité, chambres, fiches transmises à la police, moyens de paiement, avec un fichier PDF par chambre. Aux agences immobilières, ils demandent les contrats de location et de vente des 72 dernières heures et des semaines précédentes : noms, pièces d'identité, montants, documents fiscaux.\n\nLa méthode. Les pièces jointes copient de vrais actes judiciaires : en-têtes, armoiries, tampons, signatures. Les messages invoquent le secret de l'enquête, donnent 12 heures pour répondre et menacent de poursuites.\n\nLa réponse. Le CERT-AGID travaille avec les fournisseurs de PEC pour fermer les boîtes utilisées. Il conseille de ne rien envoyer, de vérifier auprès du tribunal par ses coordonnées officielles et de porter plainte auprès de la police postale.\n\nInconnus. L'auteur, le nombre de victimes, l'usage prévu des données (le CERT-AGID cite le vol d'identité et la fraude). Source unique : le CERT-AGID.",
+      "tweet": "🇮🇹👁️ CYBERATTAQUE | En Italie, de faux courriels du parquet de Rome réclament aux hôtels les PAPIERS d'identité de leurs clients, selon le CERT-AGID.\n\nDes agences immobilières aussi, avec 12 heures pour répondre. Auteur inconnu.",
+      "image": null,
+      "apercu": {
+        "url": "https://cert-agid.gov.it/wp-content/uploads/2026/12/image-300x216.png",
+        "page": "https://cert-agid.gov.it/news/false-richieste-di-documenti-riservati-via-pec-a-nome-della-procura-di-roma/",
+        "media": "CERT-AGID",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "italie",
+      "territoire": "cyber",
+      "lieu": "Italie",
+      "province": null,
+      "pays": "Italie",
+      "lat": 41.9,
+      "lon": 12.5,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Hôtels",
+        "Agences immobilières",
+        "Clients des hôtels"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Les données demandées (identité et séjour des clients d'hôtel) servent aussi à suivre les déplacements de personnes, pas seulement à la fraude.",
+        "Les messages partent de vraies boîtes de courriel certifié, ce qui leur donne un air officiel."
+      ],
+      "hypotheses": [
+        "Une escroquerie criminelle visant le vol d'identité, comme le pense le CERT-AGID.",
+        "Une collecte de renseignements sur des voyageurs, sans indice public en ce sens."
+      ],
+      "dossier": null,
+      "tags": [
+        "CERT-AGID",
+        "hameçonnage",
+        "PEC",
+        "parquet de Rome",
+        "hôtels"
+      ],
+      "sources": [
+        {
+          "titre": "False richieste di documenti riservati via PEC a nome della Procura di Roma",
+          "media": "CERT-AGID",
+          "url": "https://cert-agid.gov.it/news/false-richieste-di-documenti-riservati-via-pec-a-nome-della-procura-di-roma/",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Message du CERT-AGID sur la campagne",
+          "media": "CERT-AGID (chaîne Telegram officielle)",
+          "url": "https://t.me/certagid/1138",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T05:48:23.791Z",
+      "maj": "2026-12-04T05:48:45.145Z"
+    },
+    {
       "id": "2026-12-03-kremlin-menace-pologne-missiles",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -81046,6 +81252,70 @@
       "maj": "2026-12-04T02:14:37.884Z"
     },
     {
+      "id": "2026-12-03-witkoff-lettre-38-elus-retrait",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "États-Unis : 38 élus de la Chambre demandent de retirer Steve Witkoff des pourparlers sur l'Ukraine",
+      "resume": "Selon l'agence Anadolu, 38 membres de la Chambre des représentants, démocrates et républicains, ont écrit à Donald Trump et à Marco Rubio pour demander que l'envoyé spécial Steve Witkoff soit retiré des négociations entre la Russie et l'Ukraine. Ils l'accusent de déférence envers Moscou et de conflits d'intérêts non réglés. Ni Steve Witkoff ni la Maison-Blanche n'avaient répondu dans l'immédiat.",
+      "details": "La lettre. Selon Anadolu, la lettre a été versée au Congressional Record le mercredi 2 décembre 2026. Elle est menée par les démocrates Jim Costa et Bill Keating et signée entre autres par le républicain Don Bacon. Les élus écrivent que le passage de Steve Witkoff a été marqué par « la flatterie, des concessions unilatérales et une diplomatie parallèle », sans cessez-le-feu ni paix.\n\nLes reproches. Les élus citent ses huit voyages en Russie avant sa visite à Kyiv en septembre, ses éloges de Vladimir Poutine qualifié d'« humanitaire », la reprise d'arguments russes et la mise à l'écart des diplomates de carrière. Ils évoquent aussi des « conflits d'intérêts non résolus » liés à sa participation dans World Liberty Financial, qui a des liens avec les Émirats arabes unis.\n\nLes demandes. Le remplacer par un diplomate confirmé par le Sénat, nommer un ambassadeur à Kyiv, faire respecter la vente de ses intérêts et associer aux pourparlers des experts du département d'État et du renseignement.\n\nLes réponses. Selon des médias américains cités par Anadolu, Steve Witkoff et Jared Kushner ont nié, lors d'une réunion à huis clos de la commission des affaires étrangères du Sénat, reprendre des arguments russes. Steve Witkoff a écrit sur X que le but de Washington est une Ukraine « souveraine, sûre et prospère ».\n\nInconnus. La liste complète des signataires. Source unique : Anadolu, agence d'État turque; nous n'avons pas trouvé le texte de la lettre.",
+      "tweet": "🇺🇸🇷🇺👁️ INGÉRENCE | 38 élus américains des deux partis demandent de RETIRER l'envoyé Steve Witkoff des pourparlers sur l'Ukraine (agence Anadolu).\n\nIls l'accusent de déférence envers Moscou. Il nie reprendre des arguments russes.",
+      "image": null,
+      "apercu": {
+        "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/03/thumbs_b_c_8f092e2f2bb932cf7020c53b97f3e42c.jpg",
+        "page": "https://www.aa.com.tr/en/americas/bipartisan-us-lawmakers-urge-trump-rubio-to-remove-witkoff-from-ukraine-talks/4146473",
+        "media": "Anadolu",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "ingerence-politique",
+      "acteurs": [
+        "Russie (selon les élus signataires)"
+      ],
+      "cibles": [
+        "Diplomatie américaine",
+        "Négociations sur l'Ukraine"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Des élus des deux partis accusent publiquement l'envoyé du président de suivre la ligne du Kremlin.",
+        "Le conflit d'intérêts évoqué passe par une société de cryptomonnaie liée aux Émirats."
+      ],
+      "hypotheses": [
+        "Une lettre surtout politique, menée par l'opposition, avec quelques républicains.",
+        "Une méthode de négociation directe que ses critiques prennent pour de la complaisance."
+      ],
+      "dossier": null,
+      "tags": [
+        "Witkoff",
+        "Congrès",
+        "Ukraine",
+        "négociations",
+        "conflit d'intérêts"
+      ],
+      "sources": [
+        {
+          "titre": "Bipartisan US lawmakers urge Trump, Rubio to remove Witkoff from Ukraine talks",
+          "media": "Anadolu",
+          "url": "https://www.aa.com.tr/en/americas/bipartisan-us-lawmakers-urge-trump-rubio-to-remove-witkoff-from-ukraine-talks/4146473",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T05:48:23.790Z",
+      "maj": "2026-12-04T05:48:45.217Z"
+    },
+    {
       "id": "2026-12-03-zelensky-attend-pentagone-intercepteurs-antibalistiques",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -81173,6 +81443,70 @@
       "origine": "import",
       "cree": "2026-12-04T04:49:16.225Z",
       "maj": "2026-12-04T04:49:39.845Z"
+    },
+    {
+      "id": "2026-12-04-kongsberg-inconnus-autour-des-usines",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Norvège : Kongsberg signale des inconnus autour de ses usines d'armement, qui s'enfuient quand on les interroge",
+      "resume": "Le fabricant d'armes norvégien Kongsberg Gruppen dit voir de plus en plus d'incidents numériques et physiques autour de ses sites, selon l'agence NTB, qui cite le journal Gjengangeren. Des inconnus ont été vus devant ses installations et sont partis très vite quand on leur a demandé qui ils étaient. Le groupe a renforcé sa sécurité.",
+      "details": "Ce que dit l'entreprise. Selon NTB, repris par Aftenposten le 4 décembre 2026, le directeur de la communication, Ivar Simensen, a déclaré au journal Gjengangeren que le groupe constate une hausse des incidents numériques et physiques depuis 2022, et une hausse de plus cette année. Il dit que des personnes inconnues ont été observées devant les sites du groupe et qu'elles « choisissent de disparaître très vite » quand on leur demande qui elles sont. Il rappelle aussi les incidents qui ont visé ces dernières années des dirigeants d'entreprises de défense européennes.\n\nLes mesures. Kongsberg Gruppen a renforcé ses mesures de sécurité, apprend à ses employés à repérer et à signaler les activités inhabituelles, et fait protéger son principal dirigeant par du personnel de sécurité. L'entreprise ne veut pas en dire plus sur ces mesures.\n\nInconnus. Aucun chiffre, aucun site précis, aucune date d'incident n'est donné. Aucun État n'est nommé par l'entreprise. L'article ne cite ni la police ni le PST (service de sécurité de la police norvégienne). Source unique : NTB, qui reprend Gjengangeren.",
+      "tweet": "🇳🇴👁️ ESPIONNAGE | Le fabricant d'armes norvégien Kongsberg dit voir des inconnus devant ses usines, qui FILENT dès qu'on leur demande qui ils sont.\n\nHausse des incidents depuis 2022, aucun pays nommé (source unique : l'agence NTB).",
+      "image": null,
+      "apercu": {
+        "url": "https://premium.vgc.no/v2/images/fd31a146-6c88-3225-b33f-250766c7b7da?fit=crop&format=auto&h=1365&w=2048&s=71a75430d8ad6f415c2873db468d904d35da4da5",
+        "page": "https://www.aftenposten.no/okonomi/i/g3WRMA/kongsberg-gruppen-har-registrert-mer-uoensket-aktivitet-rundt-fabrikkene",
+        "media": "Aftenposten (NTB)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "norvege",
+      "territoire": "interieur",
+      "lieu": "Kongsberg",
+      "province": null,
+      "pays": "Norvège",
+      "lat": 59.67,
+      "lon": 9.65,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Kongsberg Gruppen",
+        "Industrie de défense norvégienne"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Des inconnus qui partent dès qu'on les interroge font penser à du repérage, mais l'entreprise ne dit pas qui ils pourraient être.",
+        "La hausse est datée de 2022, l'année de l'invasion à grande échelle de l'Ukraine; Kongsberg fabrique des missiles et des systèmes de défense aérienne utilisés par l'Ukraine."
+      ],
+      "hypotheses": [
+        "Du repérage par un service de renseignement étranger.",
+        "Des curieux, des photographes ou des militants sans lien avec un État.",
+        "Une communication de l'entreprise pour justifier des dépenses de sécurité plus élevées."
+      ],
+      "dossier": null,
+      "tags": [
+        "Kongsberg",
+        "industrie de défense",
+        "repérage",
+        "sécurité"
+      ],
+      "sources": [
+        {
+          "titre": "Kongsberg Gruppen har registrert mer uønsket aktivitet rundt fabrikkene",
+          "media": "Aftenposten (NTB)",
+          "url": "https://www.aftenposten.no/okonomi/i/g3WRMA/kongsberg-gruppen-har-registrert-mer-uoensket-aktivitet-rundt-fabrikkene",
+          "date": "2026-12-04"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T05:48:23.789Z",
+      "maj": "2026-12-04T05:48:45.087Z"
     },
     {
       "id": "2026-12-04-paris-conference-flotte-fantome",
