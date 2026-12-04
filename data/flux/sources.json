@@ -36568,6 +36568,42 @@
    "texteComplet": false,
    "minutes": 30,
    "media": true
+  },
+  {
+   "id": "maroc-cv-yabiladi-en",
+   "nom": "Yabiladi (anglais)",
+   "famille": "agence",
+   "pays": "maroc",
+   "region": null,
+   "type": "rss",
+   "url": "https://en.yabiladi.com/rss/",
+   "texteComplet": false,
+   "minutes": 30,
+   "media": true
+  },
+  {
+   "id": "turquie-cv-takvim",
+   "nom": "Takvim (pro-gouvernement)",
+   "famille": "agence",
+   "pays": "turquie",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.takvim.com.tr/rss/guncel.xml",
+   "texteComplet": false,
+   "minutes": 30,
+   "media": true
+  },
+  {
+   "id": "royaume-uni-cv-defence-industry",
+   "nom": "Defence Industry Europe",
+   "famille": "agence",
+   "pays": "royaume-uni",
+   "region": null,
+   "type": "rss",
+   "url": "https://defence-industry.eu/feed/",
+   "texteComplet": false,
+   "minutes": 30,
+   "media": true
   }
  ]
 }
