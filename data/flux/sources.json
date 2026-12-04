@@ -37762,6 +37762,50 @@
    "url": "https://www.shabak.gov.il/en/",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "algerie-tr2-aps-ministere-defense-nationale",
+   "nom": "Algérie - APS, rubrique Ministère de la Défense nationale",
+   "famille": "agence",
+   "pays": "algerie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.aps.dz/fr/tags/ministere-defense-nationale",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "algerie-tr2-aps-premier-ministre",
+   "nom": "Algérie - APS, rubrique Premier ministre",
+   "famille": "agence",
+   "pays": "algerie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.aps.dz/fr/tags/premier-ministre",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "algerie-tr2-aps-dgsn",
+   "nom": "Algérie - APS, rubrique DGSN (Sûreté nationale)",
+   "famille": "agence",
+   "pays": "algerie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.aps.dz/fr/tags/dgsn",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "algerie-tr2-aps-justice",
+   "nom": "Algérie - APS, rubrique Justice",
+   "famille": "agence",
+   "pays": "algerie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.aps.dz/fr/tags/justice",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }
