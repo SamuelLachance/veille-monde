@@ -31,7 +31,7 @@ function lireChaine(html, c) {
     const post = /data-post="([^"]+)"/.exec(bloc);
     if (!post) continue;
     const vues = nombre((/message_views">([^<]+)/.exec(bloc) || [])[1]);
-    const texte = flux.enTexte((/class="tgme_widget_message_text[^>]*>([\s\S]*?)<\/div>/.exec(bloc) || [])[1] || '').slice(0, 700);
+    const texte = flux.enTexte((/class="tgme_widget_message_text[^>]*>([\s\S]*?)<\/div>/.exec(bloc) || [])[1] || '').slice(0, 1500);
     const date = (/<time[^>]*datetime="([^"]+)"/.exec(bloc.slice(bloc.indexOf('tgme_widget_message_date'))) || [])[1];
     const video = /tgme_widget_message_video_(?:player|wrap)/.test(bloc);
     const duree = (/message_video_duration[^>]*>([\d:]+)/.exec(bloc) || [])[1] || '';
@@ -46,6 +46,9 @@ function lireChaine(html, c) {
   const par = new Map(base.videos.map((v) => [v.id, v]));
   let echecs = 0;
   let lues = 0;
+  // Textes des messages : le collecteur les traite comme des communiqués.
+  const fichierTextes = path.join(dossier, 'telegram.json');
+  const textes = lire(fichierTextes, {});
   for (const c of file) {
     // Si Telegram nous freine, on s'arrête : le prochain passage reprendra.
     if (echecs >= 3) break;
@@ -55,6 +58,7 @@ function lireChaine(html, c) {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       const l = lireChaine(await r.text(), c);
       lues++;
+      textes[c.chaine] = l.filter((x) => x.texte && x.date && !x.transmis).map((x) => ({ lien: x.lien, texte: x.texte, date: x.date }));
       const vs = l.map((x) => x.vues).filter((x) => x != null).sort((a, b) => a - b);
       const mediane = vs.length ? vs[vs.length >> 1] : 0;
       base.chaines[c.chaine] = { vu: new Date().toISOString(), messages: l.length, mediane };
@@ -83,6 +87,7 @@ function lireChaine(html, c) {
   const parChaine = {};
   const liste = [...par.values()].filter((v) => v.date >= limite.slice(0, 19) && actives.has(v.chaine) && VISUEL.test(v.texte) && !BANAL.test(v.texte)).sort((a, b) => b.points - a.points).filter((v) => (parChaine[v.chaine] = (parChaine[v.chaine] || 0) + 1) <= 5).slice(0, 300);
   fs.mkdirSync(dossier, { recursive: true });
+  fs.writeFileSync(fichierTextes, JSON.stringify(textes));
   fs.writeFileSync(fichier, JSON.stringify({ genere: new Date().toISOString(), videos: liste, chaines: base.chaines }));
   console.log(`${lues} chaînes lues, ${liste.length} vidéos gardées.`);
 })();

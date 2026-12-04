@@ -1258,5 +1258,95 @@
   "nom": "Rebel News (droite)",
   "pays": "canada",
   "nature": "partisan"
+ },
+ {
+  "chaine": "centralbank_russia",
+  "nom": "Banque centrale de Russie",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "government_rus",
+  "nom": "Gouvernement russe",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "duma_gov_ru",
+  "nom": "Douma d’État",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "sovfedofficial",
+  "nom": "Conseil de la Fédération (Russie)",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "rosatomru",
+  "nom": "Rosatom, nucléaire russe",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "minfin",
+  "nom": "Ministère russe des Finances",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "minpromtorg_ru",
+  "nom": "Ministère russe de l’Industrie",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "minenergo_official",
+  "nom": "Ministère russe de l’Énergie",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "minzdrav_ru",
+  "nom": "Ministère russe de la Santé",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "procspb",
+  "nom": "Parquet de Saint-Pétersbourg",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "kondratyevvi",
+  "nom": "Veniamine Kondratiev, gouverneur de Krasnodar",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "a_beglov",
+  "nom": "Alexandre Beglov, gouverneur de Saint-Pétersbourg",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "mod_russia_en",
+  "nom": "Défense russe (anglais)",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "mariavladimirovnazakharova",
+  "nom": "Maria Zakharova, porte-parole de la diplomatie russe",
+  "pays": "russie",
+  "nature": "officiel"
+ },
+ {
+  "chaine": "medvedev_telegram",
+  "nom": "Dmitri Medvedev",
+  "pays": "russie",
+  "nature": "officiel"
  }
 ]

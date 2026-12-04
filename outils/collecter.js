@@ -192,6 +192,15 @@ async function enParallele(liste, n, travail) {
 async function principal() {
   const config = lire(path.join(racine, 'data', 'flux', 'sources.json'));
   if (!config) throw new Error('data/flux/sources.json absent');
+  // Chaînes publiques : lues par outils/videos.js, sans demande de plus ici.
+  const textesTelegram = lire(path.join(dossierEtat, 'telegram.json'), {});
+  // Mention obligatoire « agent étranger » des médias russes : elle ne parle pas d'espionnage.
+  const sansMention = (s) => s.replace(/(?:18\+ ?)?НАСТОЯЩИЙ МАТЕРИАЛ[^.]*?(?:АГЕНТА?|АГЕНТОМ)[^а-яё]*?(?:18\+|[.!]|(?=[А-ЯЁ][а-яё]))/g, ' ').replace(/ +/g, ' ').trim();
+  const FAMILLE_POLICE = /police|polizei|polizia|parquet|procur|tribunal|MVD|enqu[eê]te|huissier|gendarm/i;
+  for (const c of lire(path.join(racine, 'data', 'flux', 'chaines.json'), [])) {
+    if (!['officiel', 'media'].includes(c.nature)) continue;
+    config.sources.push({ id: 'tg-' + c.chaine.toLowerCase(), nom: c.nom + ' (Telegram)', famille: FAMILLE_POLICE.test(c.nom) ? 'police' : 'agence', pays: c.pays, region: null, type: 'telegram', chaine: c.chaine, url: 'https://t.me/s/' + c.chaine, minutes: 30, media: c.nature === 'media' || undefined });
+  }
   const regles = flux.compilerRegles(lire(path.join(racine, 'data', 'flux', 'regles.json')));
   const etat = lire(path.join(dossierEtat, 'etat.json'), { sources: {}, vus: {}, attente: [], parJour: {} });
   const base = lire(path.join(dossierEtat, 'signaux.json'), { signaux: [] });
@@ -217,6 +226,22 @@ async function principal() {
     const e = eSource(s.id);
     e.essai = new Date().toISOString();
     try {
+      if (s.type === 'telegram') {
+        const l = textesTelegram[s.chaine];
+        if (!l) return;
+        e.succes = e.essai;
+        e.echecs = 0;
+        delete e.erreur;
+        for (const x of l) {
+          const id = flux.empreinte(x.lien);
+          if (etat.vus[id] || x.date < new Date(Date.now() - 4 * 864e5).toISOString()) continue;
+          etat.vus[id] = jour;
+          nouveaux++;
+          enAttente.set(id, { id, source: s.id, titre: sansMention(x.texte).slice(0, 220), lien: x.lien, date: x.date, resume: '', texte: sansMention(x.texte), vu: e.essai, essais: 0 });
+        }
+        e.dernier = l.map((x) => x.date).sort().pop() || e.dernier;
+        return;
+      }
       if (!(await autorise(s.url))) throw new Error('robots.txt interdit ce flux');
       const entetes = {};
       if (e.etag) entetes['if-none-match'] = e.etag;
@@ -267,7 +292,7 @@ async function principal() {
     const element = { ...x, poids: s.poids || 0, viePrivee: police };
     const ignorer = (mot) => e.n >= 15 && (e.df[mot] || 0) / e.n > 0.4;
     let res = flux.noter(element, regles, { ignorer });
-    let lu = Boolean(s.texteComplet && x.texte.length + x.resume.length > 400) || x.texte.length > 1500;
+    let lu = Boolean(s.texteComplet && x.texte.length + x.resume.length > 400) || x.texte.length > 1500 || s.type === 'telegram';
     let motif = null;
     // Média : si ni le titre ni le résumé ne contiennent un mot surveillé, la page n'est pas ouverte. Les institutions sont toujours lues.
     const inutile = s.media && !res.raisons.length;
@@ -302,7 +327,7 @@ async function principal() {
     const grave = /cease|cessez|truce|peace agreement|accord de paix|declar|nuclea|invasion|martial|mobili|огня|вогню/;
     if (res.niveau === 'prioritaire' && res.themes.length && res.themes.every((y) => ['guerre', 'militaire', 'sabotage'].includes(y)) && res.themes.includes('guerre') && !res.raisons.some((y) => y.ou === 'titre' && grave.test(y.mot))) res.niveau = 'examiner';
     // Un média ou une ONG raconte le monde entier : à lire, mais sans faire sonner le téléphone.
-    if (s.media && res.niveau === 'prioritaire') res.niveau = 'examiner';
+    if ((s.media || s.type === 'telegram') && res.niveau === 'prioritaire') res.niveau = 'examiner';
     if (s.media && res.note < 6) res.niveau = res.niveau === 'jamais' ? 'jamais' : 'ecarte';
     compte.examines++;
     e.examines++;
@@ -321,7 +346,7 @@ async function principal() {
   });
   // Vidéos des pages officielles : les nouvelles pages, puis peu à peu les rapports récents déjà gardés.
   const limiteVideo = new Date(Date.now() - 14 * 864e5).toISOString();
-  const aVoir = [...signaux.values()].filter((x) => x.videoCherchee !== 1 && !videosLues.has(x.lien) && x.date > limiteVideo && actives.has(x.source) && !actives.get(x.source).media).slice(0, 40);
+  const aVoir = [...signaux.values()].filter((x) => x.videoCherchee !== 1 && !videosLues.has(x.lien) && !x.lien.startsWith('https://t.me/') && x.date > limiteVideo && actives.has(x.source) && !actives.get(x.source).media).slice(0, 40);
   await enParallele(aVoir, 6, async (x) => {
     try {
       await lirePage(x.lien);
@@ -362,7 +387,7 @@ async function principal() {
 
   // Rapports retenus avant l'ajout de l'extrait : on le complète peu à peu.
   let complements = 0;
-  await enParallele([...signaux.values()].filter((x) => x.extrait == null && (x.essaisExtrait || 0) < 3).slice(0, 60), 6, async (x) => {
+  await enParallele([...signaux.values()].filter((x) => x.extrait == null && !x.lien.startsWith('https://t.me/') && (x.essaisExtrait || 0) < 3).slice(0, 60), 6, async (x) => {
     try {
       x.extrait = (await lirePage(x.lien)).slice(0, 1800);
       complements++;
