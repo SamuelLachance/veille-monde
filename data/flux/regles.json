@@ -259,7 +259,12 @@
     "اختراق الكتروني",
     "מתקפת סייבר",
     "התקפת סייבר",
-    "siber saldiri*"
+    "siber saldiri*",
+    "cyberarmee",
+    "cyber armee",
+    "armee electronique",
+    "cyber army",
+    "الجيش الالكتروني"
    ],
    "moyen": [
     "cyberattack*",
@@ -482,7 +487,10 @@
     "פיגוע",
     "פיגועים",
     "teror saldirisi",
-    "teror orgutu"
+    "teror orgutu",
+    "ימין קיצוני",
+    "jewish extremist*",
+    "extremistes juifs"
    ],
    "moyen": [
     "terroris*",
@@ -561,7 +569,12 @@
     "naruszenie przestrzeni powietrznej",
     "مناورات عسكرية",
     "انتهاك المجال الجوي",
-    "hava sahasi ihlal*"
+    "hava sahasi ihlal*",
+    "polisario",
+    "الجيش الصحراوي",
+    "industrie militaire",
+    "military industr*",
+    "entites mixtes"
    ],
    "moyen": [
     "norad",
@@ -633,7 +646,11 @@
     "تمويل الارهاب",
     "הלבנת הון",
     "terorun finansmani",
-    "kara para*"
+    "kara para*",
+    "hawala",
+    "الحوالة",
+    "reseaux de transfert informels",
+    "informal transfer network*"
    ],
    "moyen": [
     "sanction*",
@@ -686,7 +703,11 @@
     "اعتقال صحفي",
     "اعتقال صحفية",
     "احتجاز رهائن",
-    "gazeteci tutuklan*"
+    "gazeteci tutuklan*",
+    "ans de prison",
+    "years in prison",
+    "سنة سجنا",
+    "سنوات سجنا"
    ],
    "moyen": [
     "hostage*",
@@ -819,7 +840,18 @@
     "פשעי מלחמה",
     "hava saldirisi",
     "ateskes*",
-    "savas suc*"
+    "savas suc*",
+    "colonists",
+    "settler attack*",
+    "attaque de colons",
+    "مستعمرون",
+    "ship attacks",
+    "tanker attack*",
+    "shipping attacks",
+    "guerilla",
+    "guerrilla",
+    "גרילה",
+    "מלחמת דת"
    ],
    "moyen": [
     "war",

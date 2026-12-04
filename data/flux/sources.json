@@ -7216,7 +7216,7 @@
    "type": "rss",
    "url": "https://fr.hespress.com/feed",
    "texteComplet": true,
-   "minutes": 30,
+   "minutes": 15,
    "media": true
   },
   {
@@ -7652,7 +7652,7 @@
    "type": "atom",
    "url": "https://www.naharnet.com/tags/lebanon/en/feed.atom",
    "texteComplet": false,
-   "minutes": 30,
+   "minutes": 15,
    "media": true
   },
   {
@@ -19198,7 +19198,7 @@
    "type": "rss",
    "url": "https://www.hespress.com/feed",
    "texteComplet": true,
-   "minutes": 30,
+   "minutes": 15,
    "media": true
   },
   {
@@ -19210,7 +19210,7 @@
    "type": "rss",
    "url": "https://en.hespress.com/feed",
    "texteComplet": true,
-   "minutes": 30,
+   "minutes": 15,
    "media": true
   },
   {
@@ -37806,6 +37806,66 @@
    "url": "https://www.aps.dz/fr/tags/justice",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "qatar-cv-peninsula",
+   "nom": "The Peninsula (Qatar)",
+   "famille": "agence",
+   "pays": "qatar",
+   "region": null,
+   "type": "rss",
+   "url": "https://thepeninsulaqatar.com/rss",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "emirats-cv-thenational-tout",
+   "nom": "The National - toutes rubriques",
+   "famille": "agence",
+   "pays": "emirats",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "liban-cv-olj",
+   "nom": "L'Orient-Le Jour (accueil)",
+   "famille": "agence",
+   "pays": "liban",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.lorientlejour.com/",
+   "texteComplet": false,
+   "minutes": 15,
+   "media": true
+  },
+  {
+   "id": "palestine-cv-wafa-en",
+   "nom": "WAFA en anglais (accueil)",
+   "famille": "agence",
+   "pays": "palestine",
+   "region": null,
+   "type": "liens",
+   "url": "https://english.wafa.ps/",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "algerie-cv-tsa-accueil",
+   "nom": "TSA (accueil)",
+   "famille": "agence",
+   "pays": "algerie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.tsa-algerie.com/",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
   }
  ]
 }
