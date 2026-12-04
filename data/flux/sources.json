@@ -37610,6 +37610,102 @@
    "url": "https://brpd.gov.pl/feed/",
    "texteComplet": false,
    "minutes": 120
+  },
+  {
+   "id": "canada-cv-rc-inter",
+   "nom": "Radio-Canada, international",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://ici.radio-canada.ca/rss/96",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "allemagne-cv-spiegel-politik",
+   "nom": "Der Spiegel, politique",
+   "famille": "agence",
+   "pays": "allemagne",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.spiegel.de/politik/index.rss",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "royaume-uni-cv-bbc-politique",
+   "nom": "BBC, politique",
+   "famille": "agence",
+   "pays": "royaume-uni",
+   "region": null,
+   "type": "rss",
+   "url": "https://feeds.bbci.co.uk/news/politics/rss.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "etats-unis-cv-nyt-politique",
+   "nom": "New York Times, politique",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "rss",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "italie-cv-repubblica-esteri",
+   "nom": "La Repubblica, international",
+   "famille": "agence",
+   "pays": "italie",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.repubblica.it/rss/esteri/rss2.0.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "italie-cv-ansa-politica",
+   "nom": "ANSA, politique",
+   "famille": "agence",
+   "pays": "italie",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.ansa.it/sito/notizie/politica/politica_rss.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "france-cv-franceinfo-monde",
+   "nom": "franceinfo, monde",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.francetvinfo.fr/monde.rss",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "italie-cv-repubblica-cronaca",
+   "nom": "La Repubblica, faits",
+   "famille": "agence",
+   "pays": "italie",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.repubblica.it/rss/cronaca/rss2.0.xml",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
   }
  ]
 }
