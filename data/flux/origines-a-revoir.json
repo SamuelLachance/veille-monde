@@ -551,5 +551,47 @@
   "pays": "france",
   "raison": "HTTP 403",
   "date": "2026-12-04"
+ },
+ {
+  "url": "https://minjust.gov.ru/ru/",
+  "nom": "Russie - Ministère de la Justice, actualités et registres",
+  "pays": "russie",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/s/V_Zelenskiy_official",
+  "nom": "Ukraine - Présidence (Volodymyr Zelensky), canal Telegram officiel",
+  "pays": "ukraine",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/s/sledcom_press",
+  "nom": "Russie - Comité d'enquête, canal Telegram officiel",
+  "pays": "russie",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/s/informnapalm",
+  "nom": "France - InformNapalm, publications Telegram (enquêtes OSINT)",
+  "pays": "france",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.difesa.it/eng/primo-piano/",
+  "nom": "Italie - Ministère de la Défense, communiqués",
+  "pays": "italie",
+  "raison": "fetch failed",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/s/SBUkr",
+  "nom": "Ukraine - SBU, canal Telegram officiel",
+  "pays": "ukraine",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
  }
 ]

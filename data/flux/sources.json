@@ -39012,6 +39012,50 @@
    "url": "https://www.assembly.ab.ca/",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "russie-or-theins-press",
+   "nom": "Russie - The Insider, enquêtes",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://theins.press/en/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-occrp-org",
+   "nom": "Monde - OCCRP, enquêtes (journalisme d'investigation)",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.occrp.org/en/investigations",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-pmindia-gov-in",
+   "nom": "Inde - Bureau du premier ministre, flux RSS des communiqués",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.pmindia.gov.in/en/rss/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-fhr-ru",
+   "nom": "Russie - Fédération russe de hockey, actualités",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.fhr.ru/news/",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }
