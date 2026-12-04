@@ -38022,6 +38022,105 @@
    "texteComplet": false,
    "minutes": 20,
    "media": true
+  },
+  {
+   "id": "ukraine-or-t-me",
+   "nom": "Ukraine - Bureau du procureur général, canal Telegram officiel",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/pgo_gov_ua",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "france-or-diplomatie-gouv-fr",
+   "nom": "France - Ministère de l'Europe et des Affaires étrangères, actualités",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.diplomatie.gouv.fr/fr/presse/decouvrir-et-s-informer/actualites",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "royaume-uni-or-mynewsdesk-com",
+   "nom": "Royaume-Uni - Police métropolitaine (Counter Terrorism Policing London), communiqués",
+   "famille": "agence",
+   "pays": "royaume-uni",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.mynewsdesk.com/uk/metpoliceuk/news",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-ourcommons-ca",
+   "nom": "Canada - Chambre des communes, Sous-comité des droits internationaux de la personne (témoignages)",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.ourcommons.ca/Committees/en/SDIR",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-hongkongwatch-org",
+   "nom": "Hong Kong Watch - publications et témoignages parlementaires",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.hongkongwatch.org/all-posts",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-montreal-ca",
+   "nom": "Canada - Ville de Montréal, communiqués de presse",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://montreal.ca/communiques-de-presse",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-ourcommons-ca-2",
+   "nom": "Canada - Chambre des communes, comité PROC, réunions",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.ourcommons.ca/Committees/en/PROC/Meetings",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-4kas-sudrf-ru",
+   "nom": "Russie - Quatrième tribunal de cassation de justice générale, communiqués",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://4kas.sudrf.ru/modules.php?name=press_dep",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-international-canada-ca",
+   "nom": "Canada - Affaires mondiales Canada, rapports consulaires annuels",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://international.canada.ca/en/global-affairs/corporate/reports/consular",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }
