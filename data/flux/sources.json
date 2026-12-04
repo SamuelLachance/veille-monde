@@ -7547,7 +7547,7 @@
    "type": "rss",
    "url": "https://www.jpost.com/rss/rssfeedsfrontpage.aspx",
    "texteComplet": false,
-   "minutes": 30,
+   "minutes": 10,
    "media": true
   },
   {
@@ -21948,7 +21948,7 @@
    "type": "rss",
    "url": "https://libnanews.com/feed/",
    "texteComplet": false,
-   "minutes": 30,
+   "minutes": 10,
    "media": true
   },
   {
@@ -36410,7 +36410,7 @@
    "type": "rss",
    "url": "https://www.timesofisrael.com/feed/",
    "texteComplet": false,
-   "minutes": 30,
+   "minutes": 10,
    "media": true
   },
   {
@@ -36615,6 +36615,54 @@
    "url": "https://russian.rt.com/rss",
    "texteComplet": false,
    "minutes": 30,
+   "media": true
+  },
+  {
+   "id": "turquie-cv-aa-monde",
+   "nom": "Anadolu, monde (agence d’État turque)",
+   "famille": "agence",
+   "pays": "turquie",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.aa.com.tr/en/rss/default?cat=world",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "liban-cv-dailybeirut",
+   "nom": "Daily Beirut",
+   "famille": "agence",
+   "pays": "liban",
+   "region": null,
+   "type": "rss",
+   "url": "https://dailybeirut.com/feed",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "israel-cv-jpost-defense",
+   "nom": "Jerusalem Post, défense",
+   "famille": "agence",
+   "pays": "israel",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.jpost.com/rss/rssfeedsisraelnews.aspx",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "emirats-cv-thenational-tech",
+   "nom": "The National, technologie",
+   "famille": "agence",
+   "pays": "emirats",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/category/future/technology/?outputType=xml",
+   "texteComplet": false,
+   "minutes": 20,
    "media": true
   }
  ]

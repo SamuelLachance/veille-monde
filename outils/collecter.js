@@ -292,7 +292,9 @@ async function principal() {
     if (!s) return;
     const e = eSource(s.id);
     const police = s.famille !== 'agence';
-    const element = { ...x, poids: s.poids || 0, viePrivee: police, strict: !s.media };
+    // Résumé du jour : son titre ne dit rien, on note son début à la place.
+    const resume = /essentiel en|en bref|daily brief|overnight brief|morning brief|главное за|головне за|главное к|головне на|ملخص|أبرز|הבוקר|gunun ozet|günün özet|kurz gemeldet|das wichtigste/i.test(x.titre);
+    const element = { ...x, titre: resume ? x.titre + ' ' + String(x.resume || x.texte || '').slice(0, 400) : x.titre, poids: s.poids || 0, viePrivee: police, strict: !s.media };
     const ignorer = (mot) => e.n >= 15 && (e.df[mot] || 0) / e.n > 0.4;
     let res = flux.noter(element, regles, { ignorer });
     let lu = Boolean(s.texteComplet && x.texte.length + x.resume.length > 400) || x.texte.length > 1500 || s.type === 'telegram';
