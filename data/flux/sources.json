@@ -38605,6 +38605,127 @@
    "url": "https://blog.texasbar.com/",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "canada-or-cjpme-org",
+   "nom": "Canada - CJPME, rapports et communiqués",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.cjpme.org/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "france-or-uyghur-institute-org",
+   "nom": "France - Institut ouïghour d'Europe, actualités",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.uyghur-institute.org/en/category/news/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "tunisie-or-amnesty-org",
+   "nom": "Tunisie - Amnesty International, communiqués",
+   "famille": "agence",
+   "pays": "tunisie",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.amnesty.org/en/location/middle-east-and-north-africa/north-africa/tunisia/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "ukraine-or-naftogaz-com",
+   "nom": "Ukraine - Naftogaz, communiqués",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.naftogaz.com/en/news",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "france-or-hrw-org",
+   "nom": "France - Human Rights Watch, communiqués en français",
+   "famille": "agence",
+   "pays": "france",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.hrw.org/fr/rss/news",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "arabie-saoudite-or-reprieve-org-uk",
+   "nom": "Royaume-Uni - Reprieve, communiqués (flux)",
+   "famille": "agence",
+   "pays": "arabie-saoudite",
+   "region": null,
+   "type": "rss",
+   "url": "https://reprieve.org.uk/feed/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "royaume-uni-or-gov-uk",
+   "nom": "Royaume-Uni - DWP (ministère du Travail et des Retraites), communiqués",
+   "famille": "agence",
+   "pays": "royaume-uni",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.gov.uk/government/organisations/department-for-work-pensions.atom",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "israel-or-btselem-org",
+   "nom": "Israël - B'Tselem (ONG), publications",
+   "famille": "agence",
+   "pays": "israel",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.btselem.org/publications",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-cohere-com",
+   "nom": "Canada - Cohere, blogue (analyses de sécurité)",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://cohere.com/blog",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "italie-or-cultura-gov-it",
+   "nom": "Italie - Ministère de la Culture, avvisi (communiqués)",
+   "famille": "agence",
+   "pays": "italie",
+   "region": null,
+   "type": "liens",
+   "url": "https://cultura.gov.it/comunicati/avvisi",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-sherritt-com",
+   "nom": "Canada - Sherritt International, communiqués",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://sherritt.com/investors/news/",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }

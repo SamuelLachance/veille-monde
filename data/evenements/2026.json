@@ -1113,9 +1113,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Arabie saoudite : 356 exécutions en 2025, un record, selon Human Rights Watch",
-      "resume": "Le 13 janvier 2026, Human Rights Watch a annoncé qu'au moins 356 personnes avaient été exécutées en Arabie saoudite en 2025. C'est un record pour la deuxième année de suite, après 345 en 2024. Selon d'autres ONG, 240 des personnes exécutées étaient condamnées pour des affaires de drogue non mortelles.",
-      "details": "Parmi ces 240 personnes, 188 étaient étrangères, selon Reprieve et l'Organisation européenne saoudienne pour les droits humains. HRW cite aussi au moins deux hommes exécutés pour des faits reprochés quand ils étaient mineurs.\n\nLe 22 juin 2026, Amnesty International comptait déjà 96 exécutions depuis le début de l'année. Les textes lus viennent d'ONG; la réponse de Riyad n'y a pas été lue.",
-      "tweet": "🇸🇦👁️ RÉPRESSION | Au moins 356 EXÉCUTIONS en 2025 : l'Arabie saoudite bat son record, selon Human Rights Watch.\n\n240 de ces personnes étaient condamnées pour des affaires de drogue non mortelles, selon deux ONG.",
+      "resume": "Selon Human Rights Watch, au moins 356 personnes ont été exécutées en Arabie saoudite en 2025, un record pour la deuxième année de suite, après 345 en 2024. Selon Reprieve, 240 de ces personnes avaient été condamnées pour des infractions de drogue non mortelles, dont 188 étrangères.",
+      "details": "Chronologie. Human Rights Watch publie le 13 janvier 2026 son décompte pour 2025 : au moins 356 exécutions, contre 345 en 2024. Reprieve précise que le chiffre de 356, annoncé officiellement par l'agence de presse gouvernementale saoudienne, est le plus élevé depuis le début du suivi.\n\nQui est concerné. Selon HRW, la hausse vient surtout des exécutions d'étrangers condamnés pour des infractions de drogue non mortelles. Reprieve compte en outre 98 exécutions pour du haschich seulement. Reprieve et l'Organisation européenne saoudienne pour les droits humains suivent les exécutions en recoupant les annonces officielles avec d'autres sources publiques, des avocats et des familles.\n\nMineurs au moment des faits. HRW cite au moins deux hommes exécutés pour des faits commis alors qu'ils étaient mineurs. Elle donne l'exemple d'un homme exécuté le 20 octobre 2025, condamné pour terrorisme en raison de sa participation à des manifestations et à des cortèges funéraires, et âgé de 17 ans au moment des faits allégués, en 2012.\n\nSuivi de 2026. Amnesty International recense 96 exécutions entre le 1er janvier et le 22 juin 2026, dont 61 pour infractions liées à la drogue. Parmi ces 61 personnes, 39 étaient étrangères.\n\nInconnus. Les textes lus ne donnent pas la réponse des autorités saoudiennes à ces décomptes. Reprieve indique que le nombre réel d'exécutions pourrait être plus élevé que 356.",
+      "tweet": "🇸🇦👁️ RÉPRESSION | Au moins 356 EXÉCUTIONS en 2025 : un record, selon Human Rights Watch. 240 de ces personnes étaient condamnées pour des infractions de drogue non mortelles, selon Reprieve.",
       "image": null,
       "apercu": {
         "url": "https://www.amnesty.org/en/wp-content/uploads/2026/06/GettyImages-934813974-e1782139362545.jpg",
@@ -1143,35 +1143,48 @@
       "fiabilite": "elevee",
       "suspicion": 2,
       "anomalies": [
-        "Le record est battu deux années de suite."
+        "Le record est battu deux années de suite.",
+        "Le chiffre de 356 est un minimum : Reprieve reconnaît que le nombre réel peut être plus élevé.",
+        "Les textes lus n'expliquent pas pourquoi les exécutions pour drogue ont augmenté à ce point, ni pourquoi elles visent surtout des étrangers."
       ],
       "hypotheses": [
-        "La hausse peut refléter une ligne plus dure contre la drogue.",
-        "Le suivi des ONG a pu devenir plus complet."
+        "Une ligne plus dure contre les infractions de drogue, appliquée surtout aux étrangers.",
+        "Un suivi plus complet des exécutions par les ONG, qui recoupent désormais les annonces officielles avec d'autres sources."
       ],
       "dossier": null,
       "tags": [
         "peine de mort",
-        "HRW"
+        "HRW",
+        "Reprieve",
+        "Amnesty"
       ],
       "sources": [
         {
           "titre": "Saudi Arabia: Record Number of Executions in 2025",
           "media": "Human Rights Watch",
           "url": "https://www.hrw.org/news/2026/01/13/saudi-arabia-record-number-of-executions-in-2025",
-          "date": "2026-01-13"
+          "date": "2026-01-13",
+          "nature": "origine"
+        },
+        {
+          "titre": "The Saudi regime executed at least 356 people in 2025 - the most ever in the modern era",
+          "media": "Reprieve",
+          "url": "https://reprieve.org/uk/2026/01/01/the-saudi-regime-executed-at-least-356-people-in-2025-the-most-ever-in-the-modern-era/",
+          "date": "2026-01-01",
+          "nature": "origine"
         },
         {
           "titre": "Saudi Arabia: Almost 100 people executed so far this year as dozens more remain on death row for drug-related offences",
           "media": "Amnesty International",
           "url": "https://www.amnesty.org/en/latest/news/2026/06/saudi-arabia-almost-100-people-executed-this-year-for-drug-related-offences/",
-          "date": "2026-06-22"
+          "date": "2026-06-22",
+          "nature": "origine"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.239Z",
-      "maj": "2026-12-04T00:34:23.244Z"
+      "maj": "2026-12-04T17:41:16.817Z"
     },
     {
       "id": "2026-01-14-fr-bordeaux-professeur-delegation-chinoise",
@@ -1592,10 +1605,10 @@
       "date": "2026-01-15",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Deux militants ouïghours de Paris appelés par un prétendu responsable d'Urumqi pour espionner ou se taire",
-      "resume": "Selon Human Rights Watch (18 février 2026), un homme se présentant comme un responsable d'Urumqi a appelé le 15 janvier Abdurahman Tohti, réfugié à Paris, pour lui demander de surveiller la diaspora ouïghoure, puis le 19 janvier le militant Mirkamel Tourghoun pour qu'il cesse ses activités. Tourghoun a enregistré l'appel et l'a diffusé. Ni l'ambassade de Chine ni le ministère de l'Intérieur n'ont répondu à HRW.",
-      "details": "Selon HRW, l'interlocuteur demandait à Abdurahman Tohti, 37 ans, réfugié en France depuis 2022, de surveiller l'Institut ouïghour d'Europe, dont le siège parisien a été inauguré le 20 janvier 2026, en échange d'un contact avec sa famille. HRW rapporte que son père, sa mère, son épouse et sa sœur auraient été condamnés en juin 2025 à 20 à 25 ans de prison et que ses deux enfants seraient placés en orphelinat d'État depuis une dizaine d'années. Mirkamel Tourghoun, 42 ans, musicien et cinéaste, s'est vu proposer de pouvoir revoir ses parents s'il renonçait à son militantisme ; il a refusé.\n\nHRW appelle la France à se doter d'un cadre juridique contre la répression transnationale et à profiter de sa présidence du G7. La Human Rights Foundation reprend ces faits dans une note sur la répression visant la diaspora en Europe. L'identité réelle de l'appelant et l'existence d'une enquête française ne sont pas connues.",
-      "tweet": "Deux militants ouïghours de Paris disent avoir été appelés par un homme se présentant comme un responsable d'Urumqi, selon l’ONG HRW.",
+      "titre": "Deux militants ouïghours de Paris appelés par un homme se présentant comme un responsable d'Urumqi",
+      "resume": "Selon Human Rights Watch, publié le 18 février 2026, un homme se présentant comme un responsable d'Urumqi a appelé le 15 janvier Abdurahman Tohti, réfugié en France, pour lui demander de surveiller la diaspora ouïghoure. Le 19 janvier, il a appelé le militant Mirkamel Tourghoun pour lui demander de cesser ses activités. Tourghoun a enregistré l'appel et l'a publié. Ni l'ambassade de Chine ni le ministère de l'Intérieur n'ont répondu aux sollicitations de HRW.",
+      "details": "Les appels. Selon HRW, l'interlocuteur proposait à Abdurahman Tohti, 37 ans, de le mettre en contact avec sa famille et de lui permettre de la retrouver à l'étranger, en échange de la surveillance de l'Institut ouïghour d'Europe. Mirkamel Tourghoun, 42 ans, musicien, cinéaste et militant, s'est vu proposer de revoir ses parents s'il renonçait à son militantisme. Il a refusé et décrit ces pressions comme un « calvaire psychologique ».\n\nLa famille de Tohti. Il dit n'avoir plus de nouvelles de ses proches. Selon HRW, des informations crédibles obtenues en juin 2025 indiquent que son père, sa mère, son épouse et sa sœur ont été condamnés à des peines de 20 à 25 ans de prison pour « incitation à la haine et à la discrimination ethniques ». HRW qualifie cette infraction de vague. Ses deux enfants seraient placés dans des orphelinats d'État depuis une dizaine d'années.\n\nL'Institut ouïghour d'Europe. Présidé par Dilnur Reyhan, il a inauguré son siège parisien le 20 janvier 2026. Reyhan estime que l'ambassade de Chine a fait pression sur les autorités françaises locales pour qu'elles n'assistent pas à la cérémonie. Il s'agit de son appréciation, rapportée par HRW.\n\nLes réponses. HRW a sollicité l'ambassade de Chine à Paris et le ministère de l'Intérieur. Aucun des deux n'a répondu.\n\nLes recommandations. HRW demande à la France d'adopter un cadre juridique contre la répression transnationale, de faire enquêter et poursuivre les auteurs d'infractions, et de demander à Pékin de mettre fin à ces pratiques sur son sol. Elle invite aussi la France à profiter de sa présidence du G7 en 2026.\n\nInconnus. La Human Rights Foundation reprend ces faits dans une note sur la répression visant la diaspora en Europe. L'identité réelle de l'appelant et l'existence d'une enquête française sont inconnues.",
+      "tweet": "Selon Human Rights Watch, un homme se présentant comme un responsable d'Urumqi a appelé deux militants ouïghours de Paris. Il demandait à l'un de surveiller la diaspora, à l'autre de cesser son militantisme.",
       "image": null,
       "apercu": null,
       "veille": "france",
@@ -1639,19 +1652,21 @@
           "titre": "Les autorités chinoises font pression sur des Ouïghours en France",
           "media": "Human Rights Watch",
           "url": "https://www.hrw.org/fr/news/2026/02/18/les-autorites-chinoises-font-pression-sur-des-ouighours-en-france",
-          "date": "2026-02-18"
+          "date": "2026-02-18",
+          "nature": "origine"
         },
         {
           "titre": "Protecting EU-based youth activists and diaspora communities from China's transnational repression",
           "media": "Human Rights Foundation",
           "url": "https://hrf.org/latest/protecting-eu-based-youth-activists-and-diaspora-communities-from-chinas-transnational-repression/",
-          "date": "2026-01-01"
+          "date": "2026-01-01",
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "recherche-france",
+      "origine": "reprise-origine",
       "cree": "2026-11-16T11:45:06.494Z",
-      "maj": "2026-12-03T23:07:24.825Z"
+      "maj": "2026-12-04T17:41:16.535Z"
     },
     {
       "id": "2026-01-15-protocole-grc-securite-publique-chine",
@@ -1767,10 +1782,10 @@
       "date": "2026-01-16",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Carney et Xi annoncent un « nouveau partenariat stratégique » et un compromis véhicules électriques contre canola",
-      "resume": "Le 16 janvier 2026 à Pékin, Mark Carney a conclu avec Xi Jinping un accord préliminaire : jusqu'à 49 000 véhicules électriques chinois par an au tarif de 6,1 % au lieu de 100 %, contre une baisse attendue des droits chinois sur le canola de 84 % à 15 % au 1er mars, selon La Presse Canadienne et Global News. M. Carney a parlé d'une « nouvelle ère » et affirmé que M. Xi s'était engagé à exempter les Canadiens de visa.",
-      "details": "Autres éléments : tourteau de canola, homards, crabes et pois exemptés des droits chinois dits antidiscrimination de mars jusqu'à la fin de l'année au moins; objectif de hausse de 50 % des exportations vers la Chine d'ici 2030; série de protocoles d'entente, dont celui entre la GRC et la police chinoise. L'huile de canola (100 %) et le porc (25 %) ne sont pas couverts.\n\nSur la sécurité, M. Carney a dit que le paysage sécuritaire « continue de changer » et qu'il avait soulevé les droits de la personne. Global News note que sa réponse à la question de savoir si la Chine demeure une menace était peu nette, alors qu'il l'avait qualifiée de plus grande menace pour la sécurité du Canada durant la campagne de 2025. Pierre Poilievre a exigé des explications sur ce revirement; Doug Ford a dénoncé un « pied dans le marché canadien ».\n\nVisas : le 21 janvier, l'ambassadeur Wang Di a déclaré à La Presse Canadienne que Pékin étudiait activement l'exemption et qu'il fallait attendre une annonce officielle. Le 15 février, Global News rapportait que, selon le ministère chinois des Affaires étrangères, les Canadiens n'auraient plus besoin de visa pour des séjours de 30 jours à compter du mardi suivant, et ce au moins jusqu'à la fin de l'année.",
-      "tweet": "Carney et Xi s'entendent : jusqu'à 49 000 véhicules électriques chinois par an à 6,1 %, contre une baisse attendue des droits sur le canola.",
+      "titre": "Carney et Xi concluent un accord de principe préliminaire : véhicules électriques chinois contre baisse des droits sur le canola",
+      "resume": "Le 16 janvier 2026 à Pékin, Mark Carney et Xi Jinping ont conclu un accord de principe préliminaire, selon le communiqué du Bureau du premier ministre du Canada. Le Canada permettra jusqu'à 49 000 véhicules électriques chinois au tarif de 6,1 %. Il attend en retour que la Chine ramène ses droits sur le canola à environ 15 % d'ici le 1er mars 2026.",
+      "details": "Le cadre. Le communiqué présente un nouveau partenariat stratégique axé sur l'énergie, l'agroalimentaire et le commerce. Carney a rencontré Xi Jinping, le premier ministre Li Qiang et Zhao Leji, président du Comité permanent de l'Assemblée populaire nationale. Une déclaration conjointe résume les piliers du partenariat. C'est la première visite d'un premier ministre canadien en Chine depuis 2017.\n\nLes véhicules. Le Canada permettra jusqu'à 49 000 véhicules électriques chinois au tarif de la nation la plus favorisée, 6,1 %. Selon le communiqué, ce volume correspond aux importations de 2023-2024, avant les récentes frictions commerciales. Le Canada prévoit que l'accord attirera des investissements conjoints chinois dans l'automobile au Canada d'ici trois ans, et que plus de la moitié de ces véhicules coûteront moins de 35 000 dollars d'ici cinq ans.\n\nAgroalimentaire. Le Canada s'attend à ce que la Chine ramène ses droits sur les graines de canola à environ 15 %, contre environ 85 % actuellement, d'ici le 1er mars 2026. Il s'attend aussi à ce que le tourteau de canola, les homards, les crabes et les pois ne soient plus visés par les droits antidiscrimination chinois à partir du 1er mars 2026, au moins jusqu'à la fin de l'année. Le communiqué évoque près de 3 milliards de dollars de commandes d'exportation.\n\nLe reste. Le communiqué fixe un objectif de hausse de 50 % des exportations vers la Chine d'ici 2030. Il annonce une coopération accrue des services policiers contre le trafic de stupéfiants, la cybercriminalité et le blanchiment d'argent. Carney a salué l'engagement de Xi à instaurer une exemption de visa pour les Canadiens qui voyagent en Chine.\n\nInconnus. Le communiqué ne donne ni la date ni les modalités de l'exemption de visa. Il ne chiffre pas les investissements attendus et ne reproduit pas la déclaration conjointe.",
+      "tweet": "🇨🇦🇨🇳👁️ COMMERCE | Ottawa permettra jusqu'à 49 000 véhicules électriques chinois à 6,1 %; le Canada attend une baisse des droits chinois sur le canola, à environ 15 %.\n\nSelon le communiqué du Bureau du premier ministre (16 janvier 2026).",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/SIN_BYD_e6_SNF4771J_2023-10-26.jpg/1280px-SIN_BYD_e6_SNF4771J_2023-10-26.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:SIN_BYD_e6_SNF4771J_2023-10-26.jpg",
@@ -1805,15 +1820,15 @@
       "fiabilite": "elevee",
       "suspicion": 1,
       "anomalies": [
-        "Revirement rapide : la Chine, « plus grande menace » en campagne électorale de 2025, devient partenaire stratégique moins d'un an plus tard.",
-        "L'engagement sur les visas annoncé par M. Carney n'a pas été confirmé par l'ambassadeur cinq jours plus tard (il s'est concrétisé ensuite).",
-        "Une partie des allègements chinois n'est garantie que jusqu'à la fin de 2026, alors que le contingent de véhicules s'inscrit dans la durée.",
-        "Le volet policier de l'entente n'apparaît pas dans les comptes rendus initiaux et son texte reste secret."
+        "Le communiqué parle d'un accord de principe préliminaire et d'attentes du Canada; les engagements chinois sur le canola ne sont pas détaillés dans ce texte.",
+        "L'exemption de visa est présentée comme un engagement de Xi, sans date ni modalités.",
+        "Les allègements sur le canola et les produits de la mer sont annoncés pour mars 2026, et jusqu'à la fin de l'année au moins.",
+        "Le communiqué ne chiffre pas les investissements chinois attendus au Canada en lien avec les véhicules."
       ],
       "hypotheses": [
-        "Diversification commerciale pragmatique face aux droits de douane américains.",
-        "Succès de la coercition économique chinoise : les droits de rétorsion sur le canola ont obtenu la levée de la surtaxe sur les véhicules.",
-        "Réalignement durable de la politique étrangère, au prix d'une mise en sourdine des dossiers d'ingérence."
+        "Diversification commerciale : le communiqué dit vouloir diversifier les partenariats commerciaux du Canada.",
+        "Lien direct entre deux dossiers : l'entrée de véhicules chinois et la baisse des droits sur le canola font partie d'un même accord.",
+        "Rapprochement durable avec Pékin, dont la portée sur la sécurité reste à juger."
       ],
       "dossier": "rapprochement-canada-chine",
       "tags": [
@@ -1825,28 +1840,38 @@
       ],
       "sources": [
         {
+          "titre": "Prime Minister Carney forges new strategic partnership with the People's Republic of China focused on energy, agri-food, and trade",
+          "media": "Bureau du premier ministre du Canada",
+          "url": "https://www.pm.gc.ca/en/news/news-releases/2026/01/16/prime-minister-carney-forges-new-strategic-partnership-peoples",
+          "date": "2026-01-16",
+          "nature": "origine"
+        },
+        {
           "titre": "Five things to know about Canada's new 'strategic partnership' with China",
           "media": "La Presse Canadienne (CFJC Today)",
           "url": "https://cfjctoday.com/2026/01/16/five-things-to-know-about-canadas-new-strategic-partnership-with-china/",
-          "date": "2026-01-16"
+          "date": "2026-01-16",
+          "nature": "signalement"
         },
         {
           "titre": "Article sur l'accord tarifaire Carney-Xi (véhicules électriques, canola) et les réactions",
           "media": "Global News",
           "url": "https://globalnews.ca/news/11616295/carney-landmark-china-deal-tariffs-quota",
-          "date": "2026-01-16"
+          "date": "2026-01-16",
+          "nature": "signalement"
         },
         {
           "titre": "Chinese ambassador casts doubt on PM's claim that Beijing agreed to visa-free entry",
           "media": "La Presse Canadienne (National Newswatch)",
           "url": "https://nationalnewswatch.com/2026/01/22/chinese-ambassador-casts-doubt-on-pms-claim-that-beijing-agreed-to-visa-free-entry",
-          "date": "2026-01-22"
+          "date": "2026-01-22",
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-11-15T09:08:08.872Z",
-      "maj": "2026-12-04T02:42:50.417Z"
+      "maj": "2026-12-04T17:41:16.432Z"
     },
     {
       "id": "2026-01-16-pl-colis-incendiaires-cinq-mis-en-accusation",
@@ -2047,10 +2072,10 @@
       "date": "2026-01-20",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "L'ambassade de Chine aurait pressé des élus locaux de boycotter l'inauguration de l'Institut ouïghour à Paris",
-      "resume": "Selon Dilnur Reyhan, fondatrice de l'Institut ouïghour d'Europe, citée par Human Rights Watch, l'ambassade de Chine a fait pression sur des autorités locales françaises pour qu'elles n'assistent pas à l'inauguration du siège parisien de l'institut, le 20 janvier 2026. L'ambassade n'a pas répondu à HRW.",
-      "details": "L'affirmation provient d'une seule source, la fondatrice de l'institut, relayée par HRW le 18 février 2026 ; les autorités locales concernées ne sont pas nommées et la date exacte des démarches, antérieures à l'inauguration, n'est pas précisée. HRW rappelle qu'en octobre 2025 Dilnur Reyhan a été condamnée pour dégradation après une plainte de l'ambassade (peinture rouge jetée sur une banderole lors d'un festival près de Paris), ce que la Human Rights Foundation qualifie de recours abusif au droit. Aucune réaction officielle française n'a été trouvée.",
-      "tweet": "La fondatrice de l'Institut ouïghour d'Europe dit que la Chine a pressé des élus de bouder son inauguration. Rien n'est vérifié.",
+      "titre": "Selon Dilnur Reyhan, l'ambassade de Chine a fait pression pour écarter des élus de l'inauguration de l'Institut ouïghour",
+      "resume": "Le 20 janvier 2026, l'Institut ouïghour d'Europe devait inaugurer son siège parisien. Dans une tribune signée par Dilnur Reyhan, republiée en février 2026, celle-ci affirme que l'ambassade de Chine a fait pression sur la mairie de Paris pour qu'elle écarte ses élus de la cérémonie. Elle ne fournit ni document ni source nommée à l'appui de cette démarche.",
+      "details": "Les faits, selon l'auteure. La cérémonie, prévue d'abord le jour de la République du Turkestan oriental, a été reportée à la dernière minute par la mairie pour des raisons d'agenda, puis reprogrammée au 20 janvier, date à laquelle le Parlement français a reconnu le génocide ouïghour.\n\nLe motif invoqué. Trois jours avant la cérémonie, la ville a annoncé qu'aucun représentant municipal ne pourrait venir, en invoquant les élections municipales de mars. L'auteure conteste ce motif et juge une pression chinoise probable; elle ne documente pas cette appréciation.\n\nLa pression alléguée. Elle affirme que l'ambassade de Chine à Paris a fait pression sur la municipalité pour annuler la cérémonie et écarter les élus, et présente cela comme une interprétation. Elle rappelle une plainte de l'ambassade contre elle en 2022, classée puis, selon elle, rouverte par le parquet de Paris avant la visite de Xi Jinping en mai 2024.\n\nLes élus présents. Malgré l'annonce, elle cite la présence d'un adjoint au maire, d'un représentant d'un candidat aux municipales, d'une déléguée aux droits de l'homme de la Ville et de plusieurs adjoints d'arrondissement.\n\nAutres démarches. Elle affirme que plusieurs Ouïghours en France ont reçu des appels de policiers ouïghours travaillant pour l'État chinois, qui auraient tenté de les faire espionner, notamment l'institut et elle. Elle évoque des représailles possibles contre leurs familles au pays.\n\nLimites. L'auteure est partie au différend. Le texte ne fournit ni document ni source vérifiable pour la pression de l'ambassade ni pour les appels. Les pages de présentation de l'institut ne mentionnent ni l'inauguration ni cette démarche.",
+      "tweet": "🇫🇷🇨🇳👁️ INGÉRENCE | Selon une tribune de Dilnur Reyhan, l'ambassade de Chine a fait pression pour écarter des élus de l'inauguration de l'Institut ouïghour.\n\nLa mairie invoquait les élections municipales; l'auteure le conteste, sans preuve.",
       "image": null,
       "apercu": {
         "url": "https://hrf.org/wp-content/uploads/2026/07/Latest-Thumbnail-Protecting-US-Based-Youth-Activists-and-Diaspora-Communities-from-Chinas-Transnational-Repression-V1.png",
@@ -2079,12 +2104,15 @@
       "fiabilite": "moyenne",
       "suspicion": 3,
       "anomalies": [
-        "La démarche diplomatique alléguée coïncide avec les appels intimidants reçus par deux militants dans la même semaine."
+        "La tribune relie la démarche présumée à des appels reçus par plusieurs Ouïghours en France, sans les documenter.",
+        "Le motif officiel de la ville (élections municipales) est contesté par l'auteure, sans preuve à l'appui.",
+        "La page de présentation de l'institut ne mentionne ni l'inauguration ni la démarche de l'ambassade."
       ],
       "hypotheses": [
-        "Démarche diplomatique ordinaire de protestation, présentée par l'ambassade comme relevant de sa position sur le Xinjiang.",
+        "Démarche diplomatique ordinaire de protestation de la part de l'ambassade.",
+        "Report pour des raisons d'agenda et contrainte électorale, sans pression extérieure.",
         "Pression ciblée sur des élus pour isoler une organisation de la diaspora.",
-        "Récit amplifié par une partie prenante militante (non vérifié)."
+        "Récit d'une partie prenante, non vérifié."
       ],
       "dossier": "fr-ouighours-pressions-2026",
       "tags": [
@@ -2095,22 +2123,24 @@
       ],
       "sources": [
         {
+          "titre": "Tribune de Dilnur Reyhan sur l'inauguration de l'Institut ouïghour à Paris (titre non relevé)",
+          "media": "Dilnur Reyhan (tribune signée), republiée par Uyghur Times",
+          "url": "https://uyghurtimes.com/transnational-repression-of-the-uyghur-france/",
+          "date": "2026-02-08",
+          "nature": "origine"
+        },
+        {
           "titre": "Les autorités chinoises font pression sur des Ouïghours en France",
           "media": "Human Rights Watch",
           "url": "https://www.hrw.org/fr/news/2026/02/18/les-autorites-chinoises-font-pression-sur-des-ouighours-en-france",
-          "date": "2026-02-18"
-        },
-        {
-          "titre": "Protecting EU-based youth activists and diaspora communities from China's transnational repression",
-          "media": "Human Rights Foundation",
-          "url": "https://hrf.org/latest/protecting-eu-based-youth-activists-and-diaspora-communities-from-chinas-transnational-repression/",
-          "date": "2026-01-01"
+          "date": "2026-02-18",
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "recherche-france",
+      "origine": "reprise-origine",
       "cree": "2026-11-16T11:45:06.495Z",
-      "maj": "2026-12-03T23:07:24.985Z"
+      "maj": "2026-12-04T17:41:16.353Z"
     },
     {
       "id": "2026-01-20-fr-serie-fuites-organismes-publics",
@@ -9805,9 +9835,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Pologne : six personnes accusées d'avoir voulu passer en Russie une machine utile aux drones de combat",
-      "resume": "Le 25 février 2026, l'ABW et le parquet polonais ont annoncé l'arrestation de quatre Biélorusses et de deux Polonais. Ils sont accusés d'avoir tenté d'envoyer en Russie, par la Biélorussie, une machine pour fabriquer des circuits intégrés. Elle pouvait servir à assembler des drones de combat.",
-      "details": "Les faits reprochés. La machine automatise la production de circuits. Le fisc et les douanes, la KAS, ont d'abord bloqué l'envoi. Le parquet affirme que cela a gêné des livraisons aux troupes russes en Ukraine.\n\nLa justice. Les six ont été arrêtés la semaine précédente. Trois sont en détention provisoire. Trois sont libres sous caution, sous surveillance et sans droit de quitter le pays. La loi de 2022 sur les sanctions prévoit au moins trois ans de prison. Ils sont présumés innocents.\n\nInconnus. Le destinataire russe et la position des accusés ne sont pas donnés.\n\nSource unique. La fiche repose sur un seul article, publié par Notes from Poland.",
-      "tweet": "🇵🇱🇷🇺👁️ SANCTIONS | Une machine utile aux DRONES de combat bloquée en route vers la Russie.\n\nSix personnes accusées en Pologne : quatre Biélorusses et deux Polonais. Elles sont présumées innocentes (Notes from Poland).",
+      "resume": "Le 18 février 2026, des agents de l'Agence de sécurité intérieure (ABW) et de l'administration fiscale et douanière (KAS) ont arrêté en Pologne quatre citoyens biélorusses et une Polonaise, soupçonnés d'avoir voulu faire passer en Russie, par la Biélorussie, un appareil servant à produire des circuits intégrés, utilisés notamment dans le montage de drones de combat. Six personnes sont accusées, dont une amenée de la maison d'arrêt de Łódź.",
+      "details": "Chronologie. Le 18 février 2026, les agents de l'ABW et de la KAS ont procédé aux arrestations sur ordre de la section de Łódź du parquet national. Selon l'ABW, des actions antérieures de la KAS et de l'ABW, qui ont abouti à la saisie de la machine, ont fait échouer la tentative d'envoi.\n\nAccusations. Le parquet a présenté des charges à cinq personnes arrêtées et à une sixième amenée de la maison d'arrêt de Łódź. Elles reposent sur la loi du 13 avril 2022 sur certaines mesures contre le soutien à l'agression contre l'Ukraine et de protection de la sécurité nationale, dite « loi sanctions », ainsi que sur des chefs de fraude et d'infractions fiscales. Selon l'ABW, la violation de cette loi est qualifiée de crime passible d'au moins trois ans de prison.\n\nMesures. Le 20 février 2026, le tribunal de district de Łódź-Śródmieście a placé trois suspects en détention provisoire pour trois mois. Les trois autres sont sous caution, sous surveillance policière et interdits de quitter le pays.\n\nEffet revendiqué. Selon l'ABW, la coopération des services polonais a perturbé la chaîne d'approvisionnement en matériel militaire des forces russes opérant dans l'est de l'Ukraine.\n\nInconnus. Le communiqué ne donne ni la nationalité de la sixième personne, ni le destinataire russe, ni le rôle de chacun. L'enquête est en cours, et les personnes sont présumées innocentes.",
+      "tweet": "🇵🇱🇷🇺👁️ SANCTIONS | Un appareil servant à fabriquer des puces, utile aux drones de combat, saisi en route vers la Russie.\n\nSelon l'ABW, six personnes sont accusées en Pologne, dont quatre citoyens biélorusses. Elles sont présumées innocentes.",
       "image": null,
       "apercu": {
         "url": "https://notesfrompoland.com/wp-content/uploads/2026/02/Remains_of_Shahed_drone_in_Vinnytsia_Oblast_2024-03-18_01_croppeda.jpg",
@@ -9825,20 +9855,23 @@
       "lon": 19.3,
       "categorie": "coercition-economique",
       "acteurs": [
-        "Réseau présumé de contournement"
+        "Six personnes accusées : quatre citoyens biélorusses, une Polonaise et une personne dont la nationalité n'est pas donnée"
       ],
       "cibles": [
         "Sanctions contre la Russie"
       ],
       "statut": "accusations",
-      "fiabilite": "moyenne",
+      "fiabilite": "elevee",
       "suspicion": 4,
       "anomalies": [
-        "L'envoi devait passer par la Biélorussie."
+        "Le communiqué ne dit pas quand la machine a été saisie, ni combien de temps s'est écoulé avant les arrestations du 18 février.",
+        "L'envoi devait passer par la Biélorussie, mais le communiqué ne dit ni qui l'a commandé ni à qui il était destiné en Russie.",
+        "Le communiqué donne la nationalité des cinq personnes arrêtées, mais pas celle de la sixième, amenée de la maison d'arrêt."
       ],
       "hypotheses": [
-        "Un réseau fournissait l'industrie militaire russe.",
-        "Des intermédiaires cherchaient seulement un profit."
+        "Un réseau de contournement des sanctions qui fournissait l'industrie militaire russe par des intermédiaires en Biélorussie.",
+        "Des intermédiaires cherchant surtout un profit, sans connaître l'usage militaire final de l'appareil.",
+        "Une erreur ou une irrégularité de déclaration douanière, que l'enquête devra écarter."
       ],
       "dossier": null,
       "tags": [
@@ -9848,16 +9881,24 @@
       ],
       "sources": [
         {
+          "titre": "Śledztwo ws. naruszenia ustawy sankcyjnej (communiqué de l'ABW)",
+          "media": "Agence de sécurité intérieure (ABW)",
+          "url": "https://www.abw.gov.pl/pl/aktualnosci/2722,Sledztwo-ws-naruszenia-ustawy-sankcyjnej.html",
+          "date": "2026-02-18",
+          "nature": "origine"
+        },
+        {
           "titre": "Poland charges six with attempting to smuggle drone-making equipment to Russia",
           "media": "Notes from Poland",
           "url": "https://notesfrompoland.com/2026/02/25/poland-charges-six-with-attempting-to-smuggle-drone-making-equipment-to-russia/",
-          "date": "2026-02-25"
+          "date": "2026-02-25",
+          "nature": "signalement"
         }
       ],
       "suivi": "en-cours",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.232Z",
-      "maj": "2026-12-04T00:34:24.164Z"
+      "maj": "2026-12-04T17:41:16.817Z"
     },
     {
       "id": "2026-02-26-asfc-donnees-18000-employes-cpvp",
@@ -9996,10 +10037,10 @@
       "date": "2026-02-26",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "L'Iranienne Mahdieh Esfandiari condamnée à Paris, dossier que Téhéran liait aux otages français",
-      "resume": "Le 26 février 2026, la justice française a condamné l'Iranienne Mahdieh Esfandiari pour apologie du terrorisme, selon franceinfo. Téhéran avait fait savoir qu'il souhaitait l'échanger contre Cécile Kohler et Jacques Paris, alors bloqués en Iran. Les sources divergent sur le quantum de la peine.",
-      "details": "Selon franceinfo, le procès s'est tenu à Paris du 13 au 16 janvier 2026 ; le parquet avait requis quatre ans de prison dont trois avec sursis. Une page de franceinfo résume la décision du 26 février comme un an de prison ferme assorti d'une interdiction définitive du territoire, tandis qu'un autre article de franceinfo (8 avril) parle de quatre ans dont un ferme ; les deux lectures sont compatibles si la peine totale est de quatre ans dont un ferme, mais ce point n'est pas vérifié.\n\nElle n'a pas été incarcérée dans l'attente de l'appel mais était assignée à résidence à Paris. Les autorités iraniennes avaient publiquement présenté son cas comme une monnaie d'échange contre les deux enseignants français condamnés pour espionnage en Iran ; Paris refusait tout lien entre les deux dossiers.",
-      "tweet": "Une Iranienne est condamnée à Paris pour apologie du terrorisme. Téhéran voulait l'échanger contre deux Français.",
+      "titre": "L'Iranienne Mahdieh Esfandiari condamnée à Paris à quatre ans de prison, dont trois avec sursis, pour apologie du terrorisme",
+      "resume": "Le 26 février 2026, la 16e chambre correctionnelle du tribunal judiciaire de Paris condamne l'Iranienne Mahdieh Esfandiari à quatre ans d'emprisonnement, dont trois avec sursis simple, pour apologie d'acte de terrorisme, et prononce une interdiction définitive du territoire français. Selon le communiqué du tribunal, les publications visées célèbrent les attaques du 7 octobre 2023 et déshumanisent les victimes.",
+      "details": "Le jugement. Le tribunal a jugé cinq prévenus dans un même dossier. Pour Mahdieh Esfandiari, il retient que les investigations techniques et ses propres déclarations la montrent gestionnaire des comptes à l'origine des publications, et pleinement engagée dans leur fonctionnement. Compte tenu du ton des propos, de leur réitération et de la gravité des faits, il la condamne à quatre ans, dont trois avec sursis simple. Comme elle n'a aucune attache avec le territoire français, il prononce une interdiction définitive du territoire et son inscription au FIJAIT.\n\nLes publications. Le tribunal les rattache aux attaques du Hamas du 7 octobre 2023, publiées presque aussitôt ou à la date anniversaire l'année suivante. Il relève que le Hamas est classé organisation terroriste par l'Union européenne et que des otages étaient encore détenus à ce moment. Il retient l'apologie, sauf pour un article d'Alain Soral.\n\nLe réseau. Le tribunal décrit les chaînes « Axe de la résistance » comme organisées et administrées, et relève, sur la base des perquisitions et de conversations WhatsApp, des liens forts entre les protagonistes et l'Iran.\n\nLes autres prévenus. Maurizio Busson, administrateur de la chaîne, reçoit quatre ans dont trois avec sursis. Arnaud Sam Azimzadeh Sadrae, coadministrateur, reçoit trois ans dont dix-huit mois avec sursis, et un mandat d'arrêt est décerné. Yoan Rocamora reçoit deux ans avec sursis. Alain Bonnet dit Soral est relaxé pour l'apologie, mais condamné pour association de malfaiteurs à deux ans de prison, un mandat d'arrêt et 15 000 € d'amende.\n\nInconnu. Le communiqué ne dit pas comment la part ferme sera exécutée, ni quelles suites donneront les éventuels appels. Il ne mentionne ni négociation ni échange de détenus.",
+      "tweet": "🇫🇷👁️ JUSTICE | Selon le tribunal de Paris, l'Iranienne Mahdieh Esfandiari est condamnée à quatre ans de prison, dont trois avec sursis, pour apologie du terrorisme.\n\nLe tribunal prononce aussi une interdiction définitive du territoire français.",
       "image": null,
       "apercu": {
         "url": "https://www.franceinfo.fr/pictures/dO1M0cbVF6444Rd69hgDE3abDmg/0x49:1024x625/1500x843/2026/02/26/000-92ja4nz-69a050f484ae8599626337.jpg",
@@ -10017,49 +10058,49 @@
       "lon": 2.35,
       "categorie": "canadiens-etranger",
       "acteurs": [
-        "Iran"
+        "Mahdieh Esfandiari (condamnée)"
       ],
       "cibles": [
-        "Cécile Kohler",
-        "Jacques Paris",
-        "Justice française"
+        "Victimes des attaques du 7 octobre 2023 (selon le tribunal)"
       ],
       "statut": "confirme",
       "fiabilite": "elevee",
       "suspicion": 3,
       "anomalies": [
-        "Deux formulations différentes de la peine circulent dans les articles de franceinfo.",
-        "Une ressortissante condamnée en France devient l'objet explicite d'une revendication d'échange par un État tiers."
+        "Une peine de quatre ans dont trois avec sursis laisse un an ferme; le communiqué ne dit pas comment cette part sera exécutée.",
+        "Le tribunal relève des liens avec l'Iran pour le réseau, sans les rattacher à la situation de personnes détenues à l'étranger."
       ],
       "hypotheses": [
-        "Téhéran utilise le procès comme levier dans une logique d'otages d'État.",
-        "Dossier pénal ordinaire d'apologie du terrorisme, instrumentalisé a posteriori par l'Iran."
+        "Dossier pénal d'apologie du terrorisme au sens du droit français, dont le jugement ne fait pas état d'une instrumentalisation.",
+        "Lien possible avec un contexte diplomatique qui n'est pas documenté dans le communiqué."
       ],
       "dossier": "fr-otages-iran",
       "tags": [
         "Iran",
         "apologie du terrorisme",
-        "échange",
-        "otages d'État"
+        "tribunal judiciaire de Paris",
+        "Axe de la résistance"
       ],
       "sources": [
         {
-          "titre": "Otages en Iran (dossier)",
-          "media": "franceinfo",
-          "url": "https://www.franceinfo.fr/monde/iran/otages-en-iran/",
-          "date": "2026-04-15"
+          "titre": "Communiqué de presse : jugement du 26 février 2026, 16e chambre correctionnelle",
+          "media": "Tribunal judiciaire de Paris",
+          "url": "https://www.tribunal-de-paris.justice.fr/sites/default/files/2026-02/CP2026.02.2616%C3%A8mechambre_0.pdf",
+          "date": "2026-02-26",
+          "nature": "origine"
         },
         {
           "titre": "Une Iranienne a été condamnée en France à un an de prison ferme et une interdiction définitive du territoire",
           "media": "franceinfo",
           "url": "https://www.franceinfo.fr/monde/iran/otages-en-iran/a-l-issue-d-un-proces-suivi-de-pres-par-teheran-une-iranienne-a-ete-condamnee-en-france-a-un-an-de-prison-ferme-et-une-interdiction-definitive-du-territoire_7831367.html",
-          "date": "2026-02-26"
+          "date": "2026-02-26",
+          "nature": "signalement"
         }
       ],
-      "suivi": "clos",
-      "origine": "recherche-france",
+      "suivi": "en-cours",
+      "origine": "reprise-origine",
       "cree": "2026-11-16T11:45:06.501Z",
-      "maj": "2026-12-03T23:07:27.004Z"
+      "maj": "2026-12-04T17:41:16.694Z"
     },
     {
       "id": "2026-02-27-dk-elections-ingerence-russie-etats-unis",
@@ -10547,10 +10588,10 @@
       "date": "2026-02-28",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Qatar : 66 missiles iraniens visent le pays; 16 blessés par des éclats",
-      "resume": "Le 28 février 2026, l'Iran tire des missiles vers le Qatar après les frappes américaines et israéliennes contre lui. Le ministère qatari de l'Intérieur compte 66 missiles, 16 blessés, dont un grave, et 114 signalements d'éclats. Doha dénonce une violation de sa souveraineté.",
-      "details": "La défense. Le ministère de la Défense dit avoir arrêté une deuxième vague avant qu'elle atteigne le territoire.\n\nLa réponse. Les Affaires étrangères se réservent le droit de répondre et demandent le retour aux négociations.\n\nContexte. Le Koweït, les Émirats et Bahreïn disent aussi avoir intercepté des missiles, selon Reuters.\n\nLa version de l'Iran. Son envoyé à l'ONU affirmait le 2 mars que Téhéran visait seulement des cibles militaires, pas les intérêts de ses voisins.\n\nLimites. Les chiffres viennent des autorités qataries.",
-      "tweet": "🇶🇦🇮🇷👁️ GUERRE | 66 MISSILES iraniens vers le Qatar en une journée : 16 blessés par des éclats, selon Doha.\n\nL'Iran dit viser des cibles militaires et répondre aux frappes américaines et israéliennes (Al Jazeera).",
+      "titre": "Qatar : 65 missiles balistiques détectés et 8 blessés, selon le communiqué conjoint des ministères qataris",
+      "resume": "Le 28 février 2026, des missiles et des drones iraniens ont visé le Qatar. Selon le communiqué conjoint des ministères de la Défense, de l'Intérieur et des Affaires étrangères, 65 missiles balistiques ont été détectés et 63 interceptés. Le ministère de l'Intérieur compte 8 blessés, dont un dans un état critique, et 114 signalements de débris tombés.",
+      "details": "La défense. Le ministère de la Défense indique que la première détection a eu lieu à 11 h 39 (heure locale) et que les missiles sont arrivés en plusieurs vagues. Il compte 65 missiles balistiques détectés, 63 interceptés, 12 drones détectés et 11 interceptés. Deux missiles ont atteint la base aérienne d'Al-Udeid et un drone a visé un radar d'alerte précoce, sans victime.\n\nLes blessés et les débris. Le ministère de l'Intérieur compte 8 blessés au Qatar : quatre hospitalisés, dont un dans un état critique, et quatre soignés puis sortis. Il signale 114 cas de débris tombés et des dommages matériels non chiffrés. Le communiqué ne signale aucun décès au Qatar.\n\nAbou Dhabi. Le ministère des Affaires étrangères signale un décès à Abou Dhabi, celui d'un ressortissant pakistanais touché par des éclats.\n\nUn bilan plus tardif. Des médias rapportent un total de 16 blessés au 1er mars. Nous n'avons pas lu ce bilan dans un communiqué officiel.\n\nInconnus. Le communiqué ne dit pas quelles cibles étaient visées ni combien d'éclats ont été recensés au Qatar. Les chiffres viennent des autorités qataries, sans vérification indépendante.",
+      "tweet": "🇶🇦🇮🇷👁️ GUERRE | Selon le communiqué conjoint des ministères qataris, 65 missiles iraniens ont été détectés contre le Qatar le 28 février, dont 63 interceptés.\n\nLe ministère de l'Intérieur compte 8 blessés et 114 signalements de débris tombés.",
       "image": null,
       "apercu": {
         "url": "https://www.aljazeera.com/wp-content/uploads/2026/02/2026-02-28T095448Z_123013543_RC2XUJABQBB9_RTRMADP_3_IRAN-CRISIS-QATAR-1772316531.jpg?resize=1920%2C1440",
@@ -10577,11 +10618,13 @@
       "fiabilite": "moyenne",
       "suspicion": 3,
       "anomalies": [
-        "114 signalements d'éclats ont été reçus malgré les interceptions."
+        "114 signalements de débris ont été reçus malgré les interceptions.",
+        "Le titre du communiqué (« sans victimes ») côtoie 8 blessés dans son texte.",
+        "Le bilan de blessés du communiqué lu (8) diffère du total de 16 rapporté ensuite par des médias."
       ],
       "hypotheses": [
-        "L'Iran visait la base américaine d'Al-Udeid.",
-        "L'Iran voulait aussi faire pression sur les pays du Golfe."
+        "Les tirs visaient peut-être la base américaine d'Al-Udeid, que deux missiles ont atteinte selon le communiqué.",
+        "Les tirs visaient peut-être aussi à faire pression sur les pays du Golfe."
       ],
       "dossier": null,
       "tags": [
@@ -10590,32 +10633,34 @@
       ],
       "sources": [
         {
+          "titre": "Ministries of Defense, Interior, Foreign Affairs: Armed Forces Interrupted Waves of Iranian Missiles, No Casualties",
+          "media": "Ministères de la Défense, de l'Intérieur et des Affaires étrangères du Qatar (communiqué conjoint)",
+          "url": "https://mofa.gov.qa/en/qatar/latest-articles/latest-news/details/2026/03/01/ministries-of-defense--interior--foreign-affairs--armed-forces-interrupted-waves-of-iranian-missiles--no-casualties",
+          "date": "2026-02-28",
+          "nature": "origine"
+        },
+        {
           "titre": "Missile debris injures 16 in Qatar after Iran launches barrage",
           "media": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/2/28/missile-debris-injures-eight-in-qatar-after-iran-launches-barrage",
-          "date": "2026-02-28"
-        },
-        {
-          "titre": "Qatar downs two Iranian fighter jets as conflict widens",
-          "media": "Al Jazeera",
-          "url": "https://www.aljazeera.com/news/2026/3/2/qatar-says-it-downed-two-iranian-fighter-jets-as-conflict-widens",
-          "date": "2026-03-02"
+          "date": "2026-02-28",
+          "nature": "signalement"
         }
       ],
       "suivi": "clos",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.230Z",
-      "maj": "2026-12-04T00:34:24.215Z"
+      "maj": "2026-12-04T17:41:16.353Z"
     },
     {
       "id": "2026-03-01-dk-ddosia-elections-groenland",
       "date": "2026-03-01",
       "date_precision": "mois",
       "date_fin": null,
-      "titre": "Des pirates prorusses visent des sites danois et groenlandais autour des élections, selon CSIS",
-      "resume": "La société de cybersécurité CSIS a vu de nouvelles attaques DDoSIA contre des institutions et des partis danois, de fin février à mars 2026, autour des élections législatives. Des sites groenlandais étaient aussi visés. CSIS dit que le vote n'a pas été touché.",
-      "details": "Les cibles. Ministères, communes, justice, transports, médias, universités, énergie et sites de partis. À Pâques, la campagne est passée aux transports et à la poste, puis aux banques début avril.\n\nL'effet. Ces attaques saturent les sites. CSIS n'a vu ni intrusion, ni vol de données, ni vote modifié. Elle y voit une perturbation destinée à influencer.\n\nLe Groenland. Selon CSIS, l'attaque profite d'un débat déjà vif après les déclarations américaines.\n\nInconnus. La liste complète des cibles n'est pas publiée. La date de la fiche est approximative.\n\nSource unique. Une seule source a été lue pour cette fiche.",
-      "tweet": "🇩🇰🇷🇺👁️ CYBERATTAQUE | Des pirates prorusses ont visé des sites danois et GROENLANDAIS autour des élections, dit la société CSIS.\n\nElle n'a vu ni vol de données ni effet sur le vote.",
+      "titre": "Des hacktivistes prorusses visent des institutions danoises et des entités groenlandaises autour des élections, selon CSIS",
+      "resume": "De fin février à mars 2026, la société de cybersécurité CSIS observe de nouvelles attaques DDoSIA contre des institutions et des partis danois, autour des élections législatives. Des entités groenlandaises figurent aussi parmi les cibles. CSIS n’a constaté ni intrusion, ni vol de données, ni atteinte au vote.",
+      "details": "Trois vagues. Selon CSIS, fin 2025 les attaques visent les élections municipales et régionales de novembre 2025 : sites de partis, plateformes municipales, services publics, médias et transports. De fin février à mars 2026, la campagne reprend après l’annonce d’élections législatives anticipées. Les cibles s’étendent aux ministères, aux municipalités, aux tribunaux, aux universités, aux fournisseurs d’énergie et aux entités groenlandaises. À Pâques, les cibles passent aux transports, à la poste et aux services locaux; début avril, aux services financiers et aux banques.\n\nLe mode d’action. Les attaques saturent des fonctions coûteuses des sites, comme la connexion, la réinitialisation de mot de passe, la recherche et les interfaces de programmation. CSIS parle de perturbations temporaires des sites web.\n\nLe Groenland. Le rapport ne nomme aucun site groenlandais. Des hôtes publics et commerciaux groenlandais figurent sur les listes de cibles, pendant un débat électoral sur la souveraineté de l’île, né de déclarations américaines, selon CSIS.\n\nInconnus. La liste complète des cibles n’est pas donnée dans le rapport. La date de publication n’est pas indiquée sur la page lue.",
+      "tweet": "🇩🇰🇷🇺👁️ CYBERATTAQUE | Des hacktivistes prorusses ont visé des institutions danoises et des entités groenlandaises, autour des élections.\n\nSelon la société CSIS, il n’y a eu ni intrusion, ni vol de données, ni effet sur le vote.",
       "image": null,
       "apercu": {
         "url": "https://www.csis.com/hubfs/Images%20for%20sections/Blog/CSIS_website_blog_cover_ddosia%20attack_v2.jpg",
@@ -10643,11 +10688,12 @@
       "fiabilite": "moyenne",
       "suspicion": 3,
       "anomalies": [
-        "Des sites groenlandais sont visés en pleine dispute sur l'île."
+        "Le rapport place la reprise des attaques fin février, mais date l’annonce des élections anticipées au 24 mars : la chronologie reste à vérifier.",
+        "Des sites groenlandais sont visés pendant un débat politique sur la souveraineté de l’île, sans que le rapport précise leurs noms."
       ],
       "hypotheses": [
-        "Des militants cherchent de la publicité.",
-        "Une campagne utile à Moscou pour diviser."
+        "Des militants cherchent surtout de la visibilité, avec des campagnes qui suivent les événements publics.",
+        "Une campagne qui pourrait diviser l’opinion, sans que le rapport établisse un commanditaire."
       ],
       "dossier": null,
       "tags": [
@@ -10660,13 +10706,14 @@
           "titre": "What the Recent DDoSIA Campaigns in Denmark Tell Us About Pro-Russian Hacktivist Operations",
           "media": "CSIS",
           "url": "https://www.csis.com/csis-tech-blog/ddosia-pro-russian-hacktivist-operations",
-          "date": null
+          "date": null,
+          "nature": "origine"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.234Z",
-      "maj": "2026-12-04T00:34:24.944Z"
+      "maj": "2026-12-04T17:41:16.182Z"
     },
     {
       "id": "2026-03-01-fr-abou-dhabi-base-touchee",
@@ -18518,9 +18565,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Sahara occidental : selon HRW, une résolution de l'ONU menace le droit des Sahraouis à choisir leur avenir",
-      "resume": "Le 25 mars 2026, Human Rights Watch dit que le droit des Sahraouis à décider de leur avenir est en danger. La résolution 2797 de l'ONU, d'octobre 2025, ne soutient que le plan d'autonomie marocain. Ce plan exclut l'indépendance.",
-      "details": "Les critiques. L'organisation dit que le texte ne définit pas qui est sahraoui, ne prévoit pas de réparations et ne garantit pas le choix du peuple. Elle ajoute que le Maroc a réprimé des militants indépendantistes. Elle ne prend pas position sur l'indépendance.\n\nCe que dit aussi le texte. Selon l'organisation, la résolution affirme le droit des Sahraouis à l'autodétermination.\n\nLe contexte. Le Maroc occupe la plus grande part du territoire depuis 1975. Le référendum prévu n'a jamais eu lieu. Au moins 173 000 réfugiés vivent près de Tindouf, en Algérie.\n\nLa réponse. L'organisation a écrit en décembre 2025 à plusieurs gouvernements et à l'envoyé de l'ONU. Elle dit n'avoir reçu aucune réponse.\n\nLimites. Source unique : l'auteur du rapport.",
-      "tweet": "🇲🇦👁️ SÉCURITÉ | Le droit des Sahraouis à CHOISIR leur avenir est en danger, dit l'ONG Human Rights Watch.\n\nSelon elle, une résolution de l'ONU ne soutient que le plan marocain, sans indépendance.",
+      "resume": "Le 25 mars 2026, Human Rights Watch (HRW) estime que le droit des Sahraouis à décider de leur avenir est en danger. Selon l'organisation, la résolution 2797 du Conseil de sécurité de l'ONU, adoptée en octobre 2025, ne retient que la proposition d'autonomie marocaine, qui exclut l'indépendance.",
+      "details": "Le texte. Selon HRW, la résolution a été adoptée le 31 octobre 2025, à l'initiative des États-Unis. Son objectif affiché est une solution juste, durable et mutuellement acceptable. HRW estime qu'elle ne prévoit pas de réparations et ne définit pas les titulaires du droit à l'autodétermination.\n\nLe droit. HRW rappelle que le peuple du Sahara occidental a droit à l'autodétermination en vertu du droit international. L'organisation ne prend pas position sur l'indépendance. Elle demande que toute proposition marocaine actualisée prévoie des réparations, dont l'indemnisation et le droit au retour des personnes déplacées et de leurs descendants ayant des liens avec le territoire.\n\nLe contexte. Selon HRW, le Maroc contrôle la majeure partie du territoire depuis 1975. Le référendum prévu avec le cessez-le-feu de 1991 n'a jamais eu lieu. Au moins 173 000 réfugiés vivent près de Tindouf, en Algérie, selon le chiffre du HCR cité par HRW.\n\nLa réponse. En décembre 2025, HRW a écrit à plusieurs gouvernements, dont ceux des États-Unis, du Royaume-Uni, de la France, du Maroc et de l'Algérie, ainsi qu'à l'envoyé spécial du secrétaire général de l'ONU. À la date de publication, elle n'a reçu aucune réponse.\n\nLimites. Le texte intégral de la résolution n'a pas pu être consulté : les extraits viennent du communiqué de HRW. La lettre n'est pas publiée.",
+      "tweet": "🇲🇦👁️ SÉCURITÉ | Selon Human Rights Watch, la résolution 2797 de l'ONU ne retient que le plan d'autonomie marocain, qui exclut l'indépendance.\n\nL'organisation estime que le droit des Sahraouis à choisir leur avenir est menacé.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Boat_passing_United_Nations_Headquarters_and_surrounds%2C_seen_from_the_East_River.jpg/1280px-Boat_passing_United_Nations_Headquarters_and_surrounds%2C_seen_from_the_East_River.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Boat_passing_United_Nations_Headquarters_and_surrounds,_seen_from_the_East_River.jpg",
@@ -18557,20 +18604,22 @@
       "dossier": null,
       "tags": [
         "Sahara occidental",
-        "HRW"
+        "HRW",
+        "résolution 2797"
       ],
       "sources": [
         {
           "titre": "UN: Western Sahara Peoples' Self-Determination at Risk",
           "media": "Human Rights Watch",
           "url": "https://www.hrw.org/news/2026/03/25/un-western-sahara-peoples-self-determination-at-risk",
-          "date": "2026-03-25"
+          "date": "2026-03-25",
+          "nature": "origine"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.236Z",
-      "maj": "2026-12-04T03:44:23.907Z"
+      "maj": "2026-12-04T17:41:16.535Z"
     },
     {
       "id": "2026-03-25-maroc-espagne-cellule-tanger-majorque",
@@ -19292,9 +19341,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Liban : trois journalistes tués dans leur voiture; Israël accuse l'un d'eux d'appartenir au Hezbollah",
-      "resume": "Le 28 mars 2026, une frappe israélienne a tué trois journalistes sur la route de Jezzine. Israël confirme la frappe et dit que l'un d'eux appartenait au Hezbollah. Selon le Comité pour la protection des journalistes (CPJ), l'armée n'a pas fourni de preuve.",
-      "details": "Les victimes sont Ali Shoaib, de la chaîne Al-Manar liée au Hezbollah, Fatima Ftouni, d'Al-Mayadeen, et son frère Mohamad Ftouni, photojournaliste indépendant.\n\nL'armée israélienne affirme qu'Ali Shoaib était membre de la force Radwan et que son métier lui servait de couverture. Elle a ensuite dit au CPJ que l'incident faisait l'objet d'une enquête. Le président libanais Joseph Aoun parle d'un « crime flagrant ».\n\nLe communiqué du CPJ est la seule source lue.",
-      "tweet": "🇱🇧🇮🇱👁️ GUERRE | Une frappe israélienne TUE trois journalistes dans leur voiture, dans le sud du Liban.\n\nIsraël dit que l'un d'eux était du Hezbollah, sans preuve fournie selon le Comité pour la protection des journalistes.",
+      "resume": "Le 28 mars 2026, une frappe israélienne a touché une voiture de presse sur la route de Jezzine, dans le sud du Liban, et tué trois journalistes, selon le Comité pour la protection des journalistes (CPJ). L'armée israélienne confirme la frappe et affirme qu'Ali Shoaib était membre de la force Radwan du Hezbollah; elle n'a pas fourni de preuve à l'appui, selon le CPJ.",
+      "details": "Les faits. Le CPJ identifie les victimes : Ali Shoaib, journaliste de la chaîne Al-Manar, que le CPJ décrit comme liée au Hezbollah; Fatima Ftouni, d'Al-Mayadeen; et son frère Mohamad Ftouni, photojournaliste indépendant. Selon Al-Mayadeen, citée par le CPJ, les journalistes se rendaient à une mission de couverture. L'alerte est datée d'Amman.\n\nL'armée. Les Forces de défense israéliennes ont confirmé au CPJ être à l'origine de la frappe. Elles affirment qu'Ali Shoaib, désigné sous le nom d'« Ali Hassan Shaib », était membre de la force Radwan et utilisait son statut de journaliste comme couverture pour du renseignement. Elles n'ont fourni aucune preuve à l'appui, selon le CPJ. Le porte-parole Avichay Adraee a publié une accusation similaire sur X. Interrogées sur la suite, les FDI ont répondu que l'incident fait l'objet d'un examen complémentaire.\n\nRéactions. Le président libanais Joseph Aoun a qualifié l'attaque de crime flagrant, contraire aux normes qui protègent les journalistes en temps de guerre. Le ministre de l'Information, Paul Morcos, a condamné le meurtre des journalistes, selon le CPJ.\n\nMéthode. L'alerte est provisoire : le CPJ indique qu'il enquête et qu'aucun rapport n'est publié à cette date. Elle ne cite ni témoin direct ni entretien, et une seule photo de l'agence AP est mentionnée.\n\nInconnus. Les affirmations de l'armée sur l'appartenance d'Ali Shoaib au Hezbollah et sur son rôle de renseignement ne sont pas étayées dans l'alerte. La mission annoncée par Al-Mayadeen n'est pas vérifiée. La suite de l'examen annoncé par l'armée n'est pas connue à la date de l'alerte.",
+      "tweet": "🇱🇧🇮🇱👁️ GUERRE | Selon le CPJ, une frappe israélienne a touché une voiture de presse sur la route de Jezzine, au Liban, et tué trois journalistes.\n\nL'armée israélienne affirme que l'un d'eux était membre du Hezbollah; elle n'a fourni aucune preuve, selon le CPJ.",
       "image": null,
       "apercu": {
         "url": "https://cpj.org/wp-content/uploads/2026/03/Israeli-strike-3-killed-Lebanon.jpg?resize=1200,800&strip=all&quality=80",
@@ -19321,12 +19370,14 @@
       "fiabilite": "moyenne",
       "suspicion": 4,
       "anomalies": [
-        "L'accusation lue ne vise qu'un des trois journalistes.",
-        "Selon le CPJ, aucune preuve n'a été fournie."
+        "L'accusation de l'armée ne vise qu'Ali Shoaib, alors que la frappe a tué trois personnes.",
+        "L'armée confirme la frappe, mais n'a fourni aucune preuve à l'appui de son accusation, selon le CPJ.",
+        "L'alerte ne précise pas si la frappe visait une personne en particulier à bord de la voiture."
       ],
       "hypotheses": [
-        "L'armée a pu viser une seule personne dans la voiture.",
-        "La voiture a pu être visée parce qu'elle transportait des journalistes."
+        "L'armée a pu viser une personne qu'elle juge liée au Hezbollah, à bord d'une voiture qui transportait aussi d'autres journalistes.",
+        "La voiture a pu être visée parce qu'elle transportait des journalistes.",
+        "Les accusations de l'armée peuvent reposer sur des renseignements non publiés, que l'alerte ne peut ni confirmer ni écarter."
       ],
       "dossier": null,
       "tags": [
@@ -19338,13 +19389,14 @@
           "titre": "Israeli strike on media car targets, kills 3 journalists in south Lebanon",
           "media": "CPJ",
           "url": "https://cpj.org/2026/03/israeli-strike-on-media-car-targets-kills-3-journalists-in-south-lebanon/",
-          "date": "2026-03-28"
+          "date": "2026-03-28",
+          "nature": "origine"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.238Z",
-      "maj": "2026-12-04T00:34:25.672Z"
+      "maj": "2026-12-04T17:41:16.055Z"
     },
     {
       "id": "2026-03-29-fi-drones-ukrainiens-kouvola-propagande",
@@ -27278,9 +27330,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Tunisie : le journaliste Zied El Heni condamné à un an de prison après avoir critiqué la justice",
-      "resume": "Le journaliste Zied El Heni a été condamné le 7 mai 2026 à un an de prison après avoir critiqué la justice. La cour d'appel de Tunis a confirmé la peine le 26 juin. Deux autres journalistes ont été condamnés en quelques semaines, selon Reporters sans frontières.",
-      "details": "Chronologie. Zied El Heni, fondateur du média Tunisian Press, a été arrêté le 24 avril 2026. Son procès s'est ouvert le 30 avril. Le 7 mai, un tribunal de Tunis l'a condamné pour avoir nui à autrui, selon l'article 86 du Code des télécommunications. La cour d'appel a confirmé le 26 juin.\n\nFaits reprochés. Il avait dénoncé un « complot judiciaire » dans l'emprisonnement du journaliste Khalifa Guesmi et d'un officier de la Garde nationale, tous deux acquittés ensuite. Reporters sans frontières précise qu'il s'était exprimé dans un séminaire, puis sur Facebook.\n\nVersion de la défense. Depuis la prison de Mornaguia, il a affirmé que les poursuites venaient d'« instructions verbales » et non d'une plainte. Sa fille dit que la justice a contourné la loi sur la presse. Le Comité pour la protection des journalistes (CPJ) demandait sa libération.\n\nVersion officielle. Le CPJ a écrit à la présidence tunisienne, sans réponse. Les deux textes lus ne citent pas la position du parquet.\n\nAutres cas. Khaoula Boukrim, exilée à Paris, a appris le 9 juin sa condamnation par contumace à quatre ans, dans deux affaires. Haythem El Mekki a reçu un an le 15 juillet, après une publication sur une morgue d'hôpital.\n\nInconnus. Les textes judiciaires n'ont pas été lus. La situation de M. El Heni après l'appel n'est pas précisée dans ces deux sources. Il est aussi poursuivi dans deux autres affaires, selon Reporters sans frontières.",
-      "tweet": "🇹🇳👁️ RÉPRESSION | Un journaliste tunisien critique la justice : il reçoit UN AN de prison, confirmé en appel.\n\nIl dénonce des « instructions verbales ». La présidence n'a pas répondu au CPJ.",
+      "resume": "Le 7 mai 2026, un tribunal de Tunis a condamné le journaliste Zied El Heni, fondateur du média Tunisian Press, à un an de prison pour atteinte à autrui, sur le fondement de l'article 86 du Code des télécommunications. Il avait dénoncé un « complot judiciaire » dans l'emprisonnement du journaliste Khalifa Guesmi et d'un officier de la Garde nationale, tous deux acquittés ensuite. Selon Reporters sans frontières, la cour d'appel de Tunis a confirmé la peine le 26 juin 2026.",
+      "details": "Chronologie. Selon le Comité pour la protection des journalistes (CPJ), Zied El Heni a été arrêté le 24 avril 2026 puis placé en détention préventive. Son procès s'est ouvert le 30 avril, et le tribunal l'a condamné le 7 mai. Selon Reporters sans frontières (RSF), la cour d'appel de Tunis a confirmé la peine le 26 juin.\n\nFaits reprochés. Il a dénoncé un « complot judiciaire » dans l'emprisonnement de Khalifa Guesmi et d'un officier de la Garde nationale, tous deux acquittés depuis. Selon RSF, il s'était exprimé d'abord dans un séminaire scientifique, auquel il assistait comme journaliste, puis dans une publication sur Facebook.\n\nVersion de l'intéressé. Dans une déclaration écrite depuis la prison de Mornaguia, transmise au CPJ par sa fille, il affirme que les poursuites viennent d'« instructions verbales » et non d'une plainte. Sa fille déclare au CPJ que la poursuite contourne le décret-loi 115, le code de la presse.\n\nAutres poursuites. Selon RSF, il est aussi poursuivi dans deux autres affaires : l'une fondée sur la législation antiterroriste, que sa défense rattache à son activité de journaliste, et l'autre pour abus de pouvoir liés à ses anciennes fonctions à la tête du conseil municipal de Carthage.\n\nAutres journalistes. Selon RSF, la journaliste Khaoula Boukrim, exilée à Paris, a appris le 9 juin 2026 sa condamnation par contumace à quatre ans de prison, dans deux affaires, sans avoir été informée de la procédure. Le 15 juillet, la cour d'appel de Sfax a condamné à un an de prison le journaliste Haythem El Mekki.\n\nRéponse officielle. Le CPJ a demandé une réaction à la présidence tunisienne, sans réponse à la date de sa publication. Les textes lus ne citent pas la position du parquet.\n\nInconnus. Les jugements eux-mêmes ne sont pas publiés dans les sources lues, et le motif précis retenu par le tribunal n'est pas détaillé.",
+      "tweet": "🇹🇳👁️ RÉPRESSION | Le journaliste Zied El Heni est condamné à un an de prison après avoir dénoncé un « complot judiciaire ». La cour d'appel confirme la peine le 26 juin, selon Reporters sans frontières.",
       "image": null,
       "apercu": {
         "url": "https://cpj.org/wp-content/uploads/2026/04/Screenshot-2026-04-27-at-3.34.44-PM.png?resize=1200,635&strip=all&quality=80",
@@ -27308,14 +27360,14 @@
       "fiabilite": "elevee",
       "suspicion": 2,
       "anomalies": [
-        "Le confrère qu'il défendait a été acquitté, mais lui a été condamné.",
-        "Les juges ont utilisé une loi sur les télécommunications au lieu de la loi sur la presse.",
-        "Une journaliste exilée a été condamnée sans avoir été informée du procès."
+        "Le confrère dont il dénonçait l'emprisonnement a été acquitté, alors que lui-même a été condamné.",
+        "Selon sa fille, citée par le CPJ, la poursuite n'a pas été engagée sur plainte formelle, et le texte retenu relève du Code des télécommunications et non de la loi sur la presse.",
+        "Une journaliste exilée a été condamnée sans avoir été informée du procès, selon RSF."
       ],
       "hypotheses": [
-        "Le tribunal a estimé que la publication visait des personnes et dépassait la critique.",
-        "Le pouvoir utilise des lois générales pour punir des journalistes.",
-        "Plusieurs juges appliquent la même loi sans plan commun."
+        "Le tribunal a estimé que la publication visait des personnes et dépassait la critique, un motif que les textes lus ne détaillent pas.",
+        "Les juges ont appliqué un texte général, l'article 86, plutôt que le décret-loi sur la presse, sans que ce choix soit expliqué.",
+        "Une répression plus large des journalistes par des textes généraux, comme le dénonce RSF. C'est une lecture des faits, non démontrée par les sources lues."
       ],
       "dossier": null,
       "tags": [
@@ -27330,19 +27382,21 @@
           "titre": "Tunisia court sentences journalist Zied el-Heni to 1 year in prison",
           "media": "CPJ",
           "url": "https://cpj.org/2026/05/tunisia-court-sentences-journalist-zied-el-heni-to-1-year-in-prison/",
-          "date": "2026-05-08"
+          "date": "2026-05-08",
+          "nature": "origine"
         },
         {
-          "titre": "Condamnations de Haythem El Mekki, Zied El Heni et Khaoula Boukrim",
+          "titre": "Condamnations de Haythem El Mekki, Zied El Heni et Khaoula Boukrim : symboles de l'instrumentalisation des poursuites judiciaires contre les journalistes qui se poursuit en Tunisie",
           "media": "Reporters sans frontières",
           "url": "https://rsf.org/fr/condamnations-de-haythem-el-mekki-zied-el-heni-et-khaoula-boukrim-symboles-de-l-instrumentalisation",
-          "date": "2026-07-15"
+          "date": "2026-07-15",
+          "nature": "origine"
         }
       ],
       "suivi": "en-cours",
-      "origine": "recherche",
+      "origine": "reprise-origine",
       "cree": "2026-12-03T22:08:21.126Z",
-      "maj": "2026-12-03T23:07:31.866Z"
+      "maj": "2026-12-04T17:41:16.817Z"
     },
     {
       "id": "2026-05-08-fr-retour-ambassadeur-alger",
@@ -27412,9 +27466,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Qatar : des experts de l'ONU craignent la disparition de la communauté bahaïe du pays",
-      "resume": "Le 8 mai 2026, des experts de l'ONU s'alarment du risque de disparition de la communauté bahaïe du Qatar. Des dizaines de ses membres auraient appris que leur permis de séjour ne serait pas renouvelé. En juin, Human Rights Watch dit qu'au moins quatre personnes ayant un rôle dans ses institutions ont reçu l'ordre de partir depuis mars.",
-      "details": "L'ONU. Les experts citent des expulsions, des listes noires et des détentions. Une personne libérée n'aurait eu que quelques semaines pour quitter le pays, où sa famille vit depuis quatre générations. Ils demandent au Qatar de changer de cap.\n\nHuman Rights Watch. L'organisation a parlé à trois personnes au courant des dossiers. Les ordres auraient été donnés sans moyen légal de les contester. Un couple convoqué en mars a deux enfants à l'école au Qatar.\n\nLimites. Les cas sont rapportés par l'ONU et une organisation de défense des droits.",
-      "tweet": "🇶🇦👁️ RÉPRESSION | Des experts de l'ONU craignent la DISPARITION d'une minorité religieuse au Qatar, les bahaïs.\n\nDes dizaines perdraient leur droit de séjour. Quatre au moins ont reçu l'ordre de partir (l'ONU, Human Rights Watch).",
+      "resume": "Le 8 mai 2026, des experts indépendants de l'ONU, mandatés par le Conseil des droits de l'homme, s'alarment du risque de disparition de la communauté bahaïe du Qatar. Des dizaines de membres auraient appris que leur titre de séjour ne serait pas renouvelé. Le 14 juin 2026, Human Rights Watch affirme qu'au moins quatre personnes ayant un rôle dans les institutions bahaïes ont reçu l'ordre de quitter le pays depuis mars.",
+      "details": "L'ONU. Dans son communiqué, le groupe d'experts dit que les expulsions et les mises sur liste noire se sont accélérées « exponentiellement » ces dernières semaines. Il cite un résident dont la famille vit au Qatar depuis quatre générations, détenu puis libéré avec quelques semaines pour partir, et une famille de trois générations à qui l'on a laissé quelques jours. Les experts demandent aux autorités qataries de revenir sur cette tendance et de cesser de viser la communauté.\n\nLe précédent. Une lettre des procédures spéciales de l'ONU, datée du 23 juin 2025 (AL QAT 1/2025), signalait déjà la détention d'un responsable de la communauté et l'expulsion d'un autre membre, qu'elle présentait comme un schéma plus large.\n\nHuman Rights Watch. L'organisation dit avoir interrogé trois personnes au courant des dossiers, entre avril et juin 2026. Le 3 mars, un couple bahaï a été convoqué au ministère de l'Intérieur; le 4 mars, les autorités lui ont ordonné de quitter le pays, sans motif ni recours, avec interdiction d'y revenir. Les passeports de la famille ont été confisqués jusqu'à la présentation de billets de vol confirmés. Le 7 avril, un autre membre, âgé de 43 ans, a reçu un ordre de départ alors que son titre de séjour était valable jusqu'en août 2028. Le 22 avril, un ancien membre de l'Assemblée spirituelle nationale a été détenu une semaine, puis libéré le 30 avril à condition de quitter le pays; le délai a été repoussé au 16 juin.\n\nLimites. Les textes lus ne contiennent pas de réponse des autorités qataries. Les cas viennent de l'ONU et, pour HRW, de sources informées.",
+      "tweet": "🇶🇦👁️ RÉPRESSION | Des experts de l'ONU craignent la DISPARITION de la communauté bahaïe du Qatar.\n\nDes dizaines de membres auraient appris que leur séjour ne serait pas renouvelé. Au moins quatre ont reçu l'ordre de partir (Human Rights Watch).",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Shore_of_the_East_River_with_Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231005_1131_2224.jpg/1280px-Shore_of_the_East_River_with_Headquarters_of_the_United_Nations%2C_New_York_City%2C_20231005_1131_2224.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Shore_of_the_East_River_with_Headquarters_of_the_United_Nations,_New_York_City,_20231005_1131_2224.jpg",
@@ -27444,15 +27498,17 @@
         "Communauté bahaïe"
       ],
       "statut": "allegue-officiel",
-      "fiabilite": "elevee",
+      "fiabilite": "moyenne",
       "suspicion": 3,
       "anomalies": [
-        "Des familles présentes depuis trois ou quatre générations sont touchées.",
-        "Human Rights Watch dit que la pression monte depuis le début de la guerre."
+        "Des familles présentes depuis trois ou quatre générations sont touchées, selon les experts de l'ONU.",
+        "Les ordres de départ sont donnés sans motif écrit ni voie de recours, selon HRW.",
+        "HRW relie la hausse des pressions au début du conflit entre Israël, les États-Unis et l'Iran, sans établir de lien direct avec une décision précise."
       ],
       "hypotheses": [
-        "Une politique qui vise cette religion, selon les experts.",
-        "Des décisions de sécurité prises pendant la guerre avec l'Iran."
+        "Une politique visant la communauté bahaïe, selon les experts de l'ONU, qui parlent de discrimination fondée sur la foi.",
+        "Des décisions administratives sur les titres de séjour, où le parrain joue un rôle central, sans motif de sécurité avancé.",
+        "Des décisions de sécurité prises pendant le conflit avec l'Iran, que les textes lus n'établissent pas."
       ],
       "dossier": null,
       "tags": [
@@ -27463,21 +27519,37 @@
       "sources": [
         {
           "titre": "Qatar's pluralism at risk, warn UN experts",
-          "media": "ONU, repris par National Tribune",
-          "url": "https://www.nationaltribune.com.au/qatar-s-pluralism-at-risk-warn-un-experts/",
-          "date": "2026-05-08"
+          "media": "OHCHR (Haut-Commissariat des Nations unies aux droits de l'homme)",
+          "url": "https://www.ohchr.org/en/press-releases/2026/05/qatars-pluralism-risk-warn-un-experts",
+          "date": "2026-05-08",
+          "nature": "origine"
         },
         {
           "titre": "Qatar: New Efforts to Deport Baha'i Leaders",
           "media": "Human Rights Watch",
           "url": "https://hrw.org/news/2026/06/14/qatar-new-efforts-to-deport-bahai-leaders",
-          "date": "2026-06-14"
+          "date": "2026-06-14",
+          "nature": "origine"
+        },
+        {
+          "titre": "AL QAT 1/2025 : lettre des procédures spéciales de l'ONU au Qatar",
+          "media": "Procédures spéciales de l'ONU (HCDH)",
+          "url": "https://spcommreports.ohchr.org/TMResultsBase/DownLoadPublicCommunicationFile?gId=30076",
+          "date": "2025-06-23",
+          "nature": "origine"
+        },
+        {
+          "titre": "Qatar's pluralism at risk, warn UN experts",
+          "media": "National Tribune",
+          "url": "https://www.nationaltribune.com.au/qatar-s-pluralism-at-risk-warn-un-experts/",
+          "date": "2026-05-08",
+          "nature": "signalement"
         }
       ],
       "suivi": "en-cours",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.230Z",
-      "maj": "2026-12-04T02:42:46.668Z"
+      "maj": "2026-12-04T17:41:16.694Z"
     },
     {
       "id": "2026-05-09-directeur-scrs-referendum-cible-ingerence",
@@ -28017,10 +28089,10 @@
       "date": "2026-05-13",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Un rapport de CJPME accuse Israël d'influence clandestine et de répression transnationale au Canada",
-      "resume": "Le 13 mai 2026, l'organisme militant Canadiens pour la justice et la paix au Moyen-Orient (CJPME) a publié un rapport affirmant qu'Israël mène au Canada des opérations d'influence clandestines et demandant qu'il soit désigné comme acteur de menace, selon Middle East Eye. Le rapport compile surtout des enquêtes journalistiques antérieures: sondage commandé sans divulgation par le consulat à Toronto, cabinet d'avocats engagé discrètement, voyages payés, faux sites et comptes automatisés. Selon The Grind, Ottawa n'a pas répondu sur le fond.",
-      "details": "Parmi les éléments cités: un sondage d'octobre 2023 réalisé par Aurora Strategies Global sans divulguer qu'il était payé par le consulat israélien, dont des députés libéraux auraient reçu les résultats à l'avance (The Breach); l'embauche discrète du cabinet Torys par le ministère israélien de la Justice dans le litige sur l'étiquetage des vins des colonies (The Breach); des voyages financés pour des élus et des journalistes (PressProgress); et la campagne de 2024 de faux sites, dont « United Citizens for Canada », et de centaines de comptes alimentés par ChatGPT, attribuée au ministère israélien de la Diaspora par Haaretz et le New York Times. Le rapport allègue aussi surveillance, profilage et divulgation de données de militants.\n\nSelon The Grind (7 juillet), le consulat, Torys, Aurora et la fondation Exigent n'ont pas répondu; Sécurité publique a envoyé une réponse générique indiquant que les principaux auteurs d'ingérence identifiés par le SCRS demeurent inchangés. CJPME est un groupe de défense engagé: ses conclusions sont des allégations, et celles qui portent sur la répression transnationale sont les moins documentées. Le rapport lui-même n'a pas été consulté directement pendant cette recherche.",
-      "tweet": "Le groupe militant CJPME accuse Israël d'opérations d'influence cachées au Canada. Son rapport reprend surtout des enquêtes de presse.",
+      "titre": "Un rapport du CJPME allègue qu'Israël mène des opérations d'influence clandestines et de répression transnationale au Canada",
+      "resume": "Le 13 mai 2026, le groupe militant Canadiens pour la justice et la paix au Moyen-Orient (CJPME) a publié un rapport qui allègue qu'Israël mène au Canada des opérations d'influence clandestines et de répression transnationale. Le rapport s'appuie surtout sur des enquêtes de presse qu'il cite : sondage financé sans le dire, cabinet d'avocats engagé discrètement, voyages financés, faux sites et comptes en ligne. Il demande au gouvernement canadien de reconnaître Israël comme acteur de menace.",
+      "details": "Les allégations du rapport, dans l'ordre où il les présente.\n\n1. Sondage (octobre 2023). Selon The Breach, cité par le rapport, le consulat d'Israël à Toronto aurait fait réaliser un sondage sur la guerre à Gaza par la firme Aurora Strategies Global, sans révéler son origine. Des membres du Parti libéral auraient été informés que le sondage venait du consulat, et auraient discuté de le transmettre au Bureau du premier ministre avant sa publication.\n\n2. Cabinet d'avocats (2019-2021). Le rapport, citant The Breach, affirme que le ministère israélien de la Justice a engagé discrètement un cabinet de Toronto dans un litige sur l'étiquetage des vins des colonies.\n\n3. Voyages financés. Selon PressProgress, cité par le rapport, au moins deux voyages en Israël de la fin 2025 auraient été financés par le ministère israélien des Affaires étrangères, pour près de 175 000 $ CAD, par l'intermédiaire de la fondation Exigent (Ontario). Certains participants ne l'auraient pas su.\n\n4. Faux sites et comptes (2024). Selon une enquête de Haaretz et du New York Times, citée par le rapport, le ministère israélien de la Diaspora aurait commandé une campagne de faux sites en anglais, dont « United Citizens for Canada », et de centaines de faux comptes produits avec ChatGPT. Le rapport indique que le gouvernement canadien a reconnu que des « éléments » des allégations étaient corroborés.\n\n5. Répression transnationale. Le rapport décrit une surveillance de militants propalestiniens : des rapports du ministère de la Diaspora sur des manifestations, un document d'octobre 2024 qui profile des militants et journalistes critiques d'Israël, et une rencontre, en août 2024, entre le ministre de la Diaspora et la firme Black Cube au sujet d'une enquête sur un groupe étudiant. Les auteurs écrivent que l'ampleur exacte reste à établir.\n\n6. Parlement. Le rapport note qu'Israël n'est nommé nulle part dans le rapport 2024 du comité parlementaire de sécurité nationale (NSICOP), dont des passages ont été caviardés; il est possible qu'Israël figure parmi les pays caviardés.\n\nRecommandations. Le rapport demande que le Canada reconnaisse Israël comme acteur de menace et expulse l'ambassadeur israélien et les diplomates jugés responsables.\n\nCe que le rapport n'établit pas. Ses exemples reposent surtout sur des enquêtes de presse citées, pas sur des documents publiés par les autorités israéliennes.\n\nAuteurs. Michael Bueckert (auteur principal) et Alex Paterson, pour le CJPME.",
+      "tweet": "Selon le rapport du CJPME, groupe militant, Israël aurait mené au Canada des opérations d'influence cachées. Le rapport s'appuie surtout sur des enquêtes de presse, dont un sondage commandé sans le dire.",
       "image": null,
       "apercu": {
         "url": "https://www.thegrindmag.ca/wp-content/uploads/2026/07/canada-israel-friendship.jpg",
@@ -28049,14 +28121,14 @@
       "fiabilite": "moyenne",
       "suspicion": 3,
       "anomalies": [
-        "Rapport ignoré par les grands médias canadiens et resté sans réponse officielle sur le fond, selon The Grind.",
-        "Mélange de faits documentés par des médias reconnus (campagne de faux comptes de 2024) et d'allégations peu étayées (répression transnationale).",
-        "Le comité des parlementaires sur la sécurité nationale refuse de dire si Israël figure parmi les pays caviardés de son rapport de 2024."
+        "La plupart des exemples reposent sur des enquêtes de presse citées, sans document israélien publié.",
+        "Israël n'est pas nommé dans le rapport 2024 du NSICOP, dont certains passages ont été caviardés.",
+        "Selon le rapport, aucune mesure n'a suivi la reconnaissance par Ottawa de certains éléments des allégations de 2024."
       ],
       "hypotheses": [
-        "Diplomatie publique agressive mais en grande partie légale, non déclarée faute de registre alors en vigueur.",
-        "Ingérence clandestine caractérisée, tolérée pour des raisons diplomatiques.",
-        "Lecture militante regroupant sous le terme d'ingérence des activités de lobbying ordinaires."
+        "Diplomatie publique agressive mais en grande partie légale, non déclarée faute de registre en vigueur (le registre de transparence prévu en 2024 n'est pas encore entré en vigueur, selon le rapport).",
+        "Ingérence clandestine caractérisée, tolérée pour des raisons diplomatiques (hypothèse du rapport).",
+        "Lecture militante qui range sous le mot ingérence des activités de lobbying ordinaires."
       ],
       "dossier": "israel-influence-canada",
       "tags": [
@@ -28068,22 +28140,31 @@
       ],
       "sources": [
         {
+          "titre": "Israeli Foreign Influence, Interference, and Transnational Repression in Canada (rapport du CJPME, mai 2026)",
+          "media": "Canadiens pour la justice et la paix au Moyen-Orient (CJPME)",
+          "url": "https://assets.nationbuilder.com/cjpme/pages/20996/attachments/original/1778607022/EN_-_Israeli_Influence_Interference_and_Transnational_Repression_-_2026_Final.pdf?1778607022",
+          "date": "2026-05-13",
+          "nature": "origine"
+        },
+        {
           "titre": "'Rogue state behaviour': Israel carrying out covert influence operations in Canada, report says",
           "media": "Middle East Eye",
           "url": "https://www.middleeasteye.net/news/rogue-state-behaviour-israel-carrying-out-covert-influence-operations-canada-report-says",
-          "date": "2026-05-13"
+          "date": "2026-05-13",
+          "nature": "signalement"
         },
         {
           "titre": "Israel Engaged in Illicit Foreign Interference in Canada: Report",
           "media": "The Grind",
           "url": "https://www.thegrindmag.ca/israel-engaged-in-illicit-foreign-interference-in-canada-report/",
-          "date": "2026-07-07"
+          "date": "2026-07-07",
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "recherche",
+      "origine": "reprise-origine",
       "cree": "2026-11-15T09:08:08.881Z",
-      "maj": "2026-12-03T23:07:45.076Z"
+      "maj": "2026-12-04T17:41:16.353Z"
     },
     {
       "id": "2026-05-13-lb-frappes-voitures-treve",
@@ -36381,10 +36462,10 @@
       "date": "2026-06-25",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Un ancien haut responsable antiterroriste du SBU condamné à la perpétuité pour trahison",
-      "resume": "Le 25 juin 2026, les autorités ukrainiennes ont annoncé la condamnation à vie d'un ancien chef d'état-major du Centre antiterroriste du SBU. Il a été reconnu coupable de haute trahison. Le SBU dit s'être servi de lui pour tromper le FSB avant son arrestation.",
-      "details": "Chronologie. Le SBU affirme que le colonel avait été recruté par le FSB à Vienne en 2018. Les Russes auraient repris contact avec lui à la fin de décembre 2024. Il est arrêté en février 2025 lors d'une opération baptisée « Rat ». Sa condamnation est annoncée le 25 juin 2026 par le SBU et le procureur général.\n\nCe que dit le SBU. Le FSB lui aurait demandé ce que Kyiv savait des forces russes. Il voulait aussi des données sur les armes, les infrastructures vitales, l'effet des frappes et les dirigeants ukrainiens. Le colonel aurait communiqué depuis un logement discret de Kyiv avec un téléphone réservé à cet usage. Le service dit l'avoir surveillé et avoir transmis par lui de fausses informations à la Russie.\n\nLes autres personnes citées. Le SBU dit avoir identifié un intermédiaire en Russie, ancien collaborateur d'un ex-membre du Parti des régions. Il nomme aussi un officier présumé du FSB.\n\nLe jugement. L'ancien responsable est coupable de haute trahison en temps de loi martiale et de détention illégale d'armes. Les articles lus ne précisent pas s'il fait appel.\n\nCe qui reste inconnu. La version de la défense n'est pas donnée, ni une réponse du FSB. L'ampleur des dégâts entre 2018 et 2025 n'est pas publique. Le récit de la ruse contre le FSB vient du seul SBU.",
-      "tweet": "🇺🇦👁️ ESPIONNAGE | Un chef de l'antiterrorisme ukrainien condamné à vie pour TRAHISON.\n\nLe SBU dit que le FSB l'avait recruté à Vienne en 2018, et s'être servi de lui pour tromper Moscou (Kyiv Post).",
+      "titre": "Un ancien chef d'état-major du Centre antiterroriste du SBU condamné à vie pour haute trahison",
+      "resume": "Le 25 juin 2026, le SBU annonce que le tribunal de district de Chevtchenkivskyi, à Kyiv, a condamné à la prison à vie un ancien chef d'état-major du Centre antiterroriste du SBU, pour haute trahison et détention illégale d'armes. Selon le SBU, cet homme avait été recruté par le FSB à Vienne en 2018 et lui a transmis des informations jusqu'à son arrestation en février 2025.",
+      "details": "Le SBU. Dans sa publication officielle, le SBU dit que l'homme avait été recruté par le FSB à Vienne en 2018, puis laissé en sommeil. Les contacts ont repris fin décembre 2024, quand des officiers russes lui ont fixé de nouvelles missions. Le SBU l'a arrêté en février 2025 lors d'une opération de contre-espionnage nommée « Chtchour » (« Щур »).\n\nCe qu'il aurait transmis. Selon le SBU, le FSB voulait savoir ce que l'Ukraine connaissait du déploiement et des mouvements des forces russes, mais aussi l'armement des forces ukrainiennes, l'état des infrastructures critiques, les conséquences des bombardements sur les villes et des données sur la direction politique et militaire. Le SBU dit avoir suivi chacun de ses pas et l'avoir utilisé pour transmettre au FSB un grand volume de fausses informations.\n\nLe montage. Selon le SBU, l'homme passait par un intermédiaire en Russie, ancien collaborateur d'un ex-député du Parti des régions, interdit depuis. Il communiquait avec un officier russe depuis un logement discret à Kyiv, avec un téléphone et un routeur Wi-Fi dédiés. Le SBU dit aussi avoir identifié l'officier du FSB qui encadrait le réseau. Des perquisitions ont saisi des équipements de communication.\n\nLe jugement. Le tribunal l'a reconnu coupable de haute trahison commise sous la loi martiale et de détention illégale d'armes, de munitions ou d'explosifs. Le Bureau du procureur général a soutenu l'accusation.\n\nInconnu. La publication ne montre pas les pièces du dossier, ne donne pas la défense et ne dit rien de la réponse du FSB. Elle ne chiffre pas les dégâts entre 2018 et 2025.",
+      "tweet": "🇺🇦👁️ ESPIONNAGE | Un ancien chef d'état-major du centre antiterroriste du SBU condamné à vie pour HAUTE TRAHISON.\n\nSelon le SBU, il avait été recruté par le FSB à Vienne en 2018.",
       "image": null,
       "apercu": {
         "url": "https://static.kyivpost.com/storage/2026/06/26/6c677437797d82c0131edd955ca07070.jpg?w=1200&q=90&f=jpg",
@@ -36409,17 +36490,17 @@
         "Centre antiterroriste"
       ],
       "statut": "confirme",
-      "fiabilite": "elevee",
+      "fiabilite": "moyenne",
       "suspicion": 5,
       "anomalies": [
-        "L'homme travaillait à la tête de l'antiterrorisme et aurait été recruté sept ans avant son arrestation.",
-        "Le SBU dit l'avoir utilisé pour tromper Moscou, sans preuve publique.",
+        "Le récit (recrutement en 2018, contre-espionnage, fausses informations transmises au FSB) vient du seul SBU, sans preuve publique.",
+        "L'homme occupait un poste au sein du centre antiterroriste et aurait été recruté sept ans avant son arrestation.",
         "Aucun bilan des dégâts n'est donné."
       ],
       "hypotheses": [
-        "Le FSB avait bien un agent à ce niveau, désormais condamné.",
-        "Le recrutement de 2018 est resté dormant jusqu'à la fin de 2024.",
-        "Le SBU embellit l'opération pour limiter l'embarras."
+        "Le FSB avait bien un agent à ce niveau, si le récit du SBU est exact.",
+        "Le recrutement de 2018 est resté dormant jusqu'à la fin de 2024, selon le SBU.",
+        "Le SBU met en avant une opération réussie; son récit ne peut pas être vérifié de l'extérieur."
       ],
       "dossier": null,
       "tags": [
@@ -36430,22 +36511,24 @@
       ],
       "sources": [
         {
+          "titre": "Publication officielle du SBU sur Telegram (message 17923)",
+          "media": "SBU (Service de sécurité d'Ukraine)",
+          "url": "https://t.me/SBUkr/17923",
+          "date": "2026-06-25",
+          "nature": "origine"
+        },
+        {
           "titre": "Top FSB Mole Inside Ukraine's SBU Gets Life Sentence",
           "media": "Kyiv Post",
           "url": "https://www.kyivpost.com/post/79028",
-          "date": "2026-06-26"
-        },
-        {
-          "titre": "An SBU colonel, who was personally detained by Malyuk, was sentenced to life in prison for treason",
-          "media": "LIGA.net",
-          "url": "https://news.liga.net/en/politics/news/an-sbu-colonel-who-was-personally-detained-by-malyuk-was-sentenced-to-life-in-prison-for-treason",
-          "date": "2026-06-25"
+          "date": "2026-06-26",
+          "nature": "signalement"
         }
       ],
       "suivi": "clos",
-      "origine": "recherche",
+      "origine": "reprise-origine",
       "cree": "2026-12-03T22:01:41.599Z",
-      "maj": "2026-12-03T23:07:45.214Z"
+      "maj": "2026-12-04T17:41:16.694Z"
     },
     {
       "id": "2026-06-26-fbi-cisa-cles-sauvegarde-messageries-russie",
@@ -36660,10 +36743,10 @@
       "date": "2026-06-26",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Suède : prison pour avoir voulu implanter un groupe d'extrême droite jugé terroriste",
-      "resume": "Le 26 juin 2026, Säpo a annoncé une condamnation à un an et six mois de prison pour participation à une organisation terroriste. La personne avait rejoint un groupe violent d'extrême droite et tenté de l'implanter en Suède.",
-      "details": "Chronologie. L'acte d'accusation du 2 juin place les faits entre novembre 2025 et l'arrestation, en février 2026. Il décrit un groupe qui veut accélérer l'effondrement de la société.\n\nCe que dit le tribunal. La personne a aussi diffusé de la propagande et tenté de recruter. Le groupe n'avait jamais fait l'objet d'une accusation sous la loi antiterroriste suédoise. Le tribunal l'a reconnu comme terroriste.\n\nInconnus. Les communiqués ne nomment ni la personne ni le groupe. Ils ne parlent ni d'appel ni d'État étranger.",
-      "tweet": "🇸🇪👁️ TERRORISME | 18 MOIS de prison en Suède pour avoir voulu implanter un groupe violent d'extrême droite.\n\nLe tribunal juge ce groupe terroriste, une première pour lui dans le pays (Säpo).",
+      "titre": "Suède : un homme condamné à 18 mois de prison pour participation à une organisation terroriste",
+      "resume": "Le 26 juin 2026, Säkerhetspolisen (Säpo) annonce qu'un homme a été condamné à un an et six mois de prison pour participation à une organisation terroriste. Selon Säpo, il était devenu membre d'un groupe violent d'extrême droite et avait tenté de l'implanter en Suède. Le tribunal d'Attunda juge que ce groupe, le MKY, est une organisation terroriste.",
+      "details": "L'acte d'accusation. Rendu public par Säpo le 2 juin 2026, il retient la participation à une organisation terroriste, qualifiée d'infraction grave, pour des faits commis de novembre 2025 jusqu'à l'arrestation en février 2026. L'enquête préliminaire a été menée par Säpo, sous la direction d'un procureur du parquet national chargé des affaires de sécurité.\n\nLe jugement. Le tribunal d'Attunda, dans la région de Stockholm, rend sa décision le 26 juin 2026. Selon son communiqué, l'homme, âgé de 20 ans, a diffusé et créé de la propagande pour le groupe et tenté de recruter de nouveaux membres. Le tribunal ne retient pas la qualification de crime grave demandée par l'accusation. Il juge que le MKY est une organisation terroriste.\n\nCe que dit Säpo. Selon Säpo, le tribunal a jugé ce groupe terroriste alors qu'il n'avait jamais fait l'objet de poursuites sur ce fondement.\n\nInconnus. La personne n'est pas nommée. Le communiqué de Säpo ne nomme pas le groupe. Les communiqués ne disent rien d'un éventuel appel ni d'un lien avec un réseau étranger.",
+      "tweet": "🇸🇪👁️ TERRORISME | Un homme condamné à 18 mois de prison en Suède pour participation à une organisation terroriste.\n\nSelon le tribunal d'Attunda, le groupe MKY est une organisation terroriste. Selon Säpo, ce groupe est violent et d'extrême droite.",
       "image": null,
       "apercu": {
         "url": "https://via.tt.se/data/images/public/3236713/4457717/68737b4d-1581-4b72-9f24-c0805fb65d43.jpg/social",
@@ -36681,7 +36764,7 @@
       "lon": 17.94,
       "categorie": "violence-ciblee",
       "acteurs": [
-        "Groupe violent d'extrême droite"
+        "Groupe violent d'extrême droite (MKY, selon le tribunal)"
       ],
       "cibles": [
         "Société suédoise"
@@ -36690,7 +36773,8 @@
       "fiabilite": "elevee",
       "suspicion": 2,
       "anomalies": [
-        "Le nom du groupe n'est pas publié dans les communiqués."
+        "Le communiqué de Säpo ne nomme ni la personne ni le groupe; seul le communiqué du tribunal nomme le MKY.",
+        "L'accusation demandait la qualification de crime grave; le tribunal ne l'a pas retenue."
       ],
       "hypotheses": [
         "Une personne isolée, inspirée par Internet.",
@@ -36699,26 +36783,36 @@
       "dossier": null,
       "tags": [
         "Suède",
-        "Groupe violent d'extrême droite"
+        "Groupe violent d'extrême droite",
+        "MKY"
       ],
       "sources": [
         {
           "titre": "Fängelse för deltagande i terroristorganisation",
-          "media": "Säkerhetspolisen / Via TT",
+          "media": "Säkerhetspolisen (communiqué diffusé par Via TT)",
           "url": "https://via.tt.se/pressmeddelande/4457717/fangelse-for-deltagande-i-terroristorganisation?lang=sv",
-          "date": "2026-06-26"
+          "date": "2026-06-26",
+          "nature": "origine"
         },
         {
           "titre": "Åtal för deltagandebrott",
-          "media": "Säkerhetspolisen / Via TT",
+          "media": "Säkerhetspolisen (communiqué diffusé par Via TT)",
           "url": "https://via.tt.se/pressmeddelande/4413961/atal-for-deltagandebrott?lang=sv",
-          "date": "2026-06-02"
+          "date": "2026-06-02",
+          "nature": "origine"
+        },
+        {
+          "titre": "Communiqué du tribunal d'Attunda sur la condamnation",
+          "media": "Tribunal d'Attunda (domstol.se)",
+          "url": "https://www.domstol.se/attunda-tingsratt/nyheter/2026/06/en-20-arig-man-doms-for-deltagande-i-terroristorganisationen-mky/",
+          "date": "2026-06-26",
+          "nature": "origine"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.235Z",
-      "maj": "2026-12-04T00:34:28.089Z"
+      "maj": "2026-12-04T17:41:16.535Z"
     },
     {
       "id": "2026-06-26-tn-bensedrine-25-ans",
@@ -36726,9 +36820,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Tunisie : Sihem Bensedrine, ex-présidente de la commission vérité, condamnée à 25 ans de prison",
-      "resume": "Le 26 juin 2026, un tribunal de Tunis condamne Sihem Bensedrine, 75 ans, à 25 ans de prison et à une amende commune d'environ 1,8 milliard de dinars. Elle présidait l'Instance vérité et dignité. Elle fait appel et reste libre.",
-      "details": "Les peines. Vingt ans dans un dossier, cinq ans dans l'autre. L'avocat Khaled Krichi, ancien membre de la commission, reçoit dix ans.\n\nLes accusations. Fraude, usage de faux et abus de fonction, selon Amnesty. L'ONG dit qu'elles visent le rapport final de la commission, notamment ses pages sur la corruption dans les banques. Selon HRW, le second dossier porte plutôt sur un accord de réconciliation avec l'homme d'affaires Slim Chiboub.\n\nLe contexte. Elle avait été détenue du 1er août 2024 au 19 février 2025. Les deux sources sont des ONG.",
-      "tweet": "🇹🇳👁️ RÉPRESSION | Elle présidait la commission vérité de Tunisie. À 75 ans, elle est condamnée à 25 ANS de prison.\n\nElle fait appel. Les dossiers visent son travail à la commission, selon Human Rights Watch.",
+      "resume": "Le 26 juin 2026, le tribunal de première instance de Tunis a condamné Sihem Bensedrine, 75 ans, ex-présidente de l'Instance vérité et dignité, à 25 ans de prison au total, dans deux dossiers : 20 ans dans l'un, 5 ans dans l'autre. Selon Human Rights Watch et Amnesty International, elle reste libre et a fait appel.",
+      "details": "Les peines. Selon Human Rights Watch, le tribunal a prononcé 20 ans dans le premier dossier et 5 ans dans le second, avec une amende commune d'environ 1,8 milliard de dinars avec d'autres prévenus. L'avocat Khaled Krichi, ancien membre de la commission, arrêté le 3 juin, est condamné à 10 ans dans le même jour.\n\nLes accusations. Selon Amnesty, les chefs retenus sont la fraude, l'usage de faux et l'abus de fonction. Ils visent le contenu du rapport final de la commission, notamment ses constats sur la corruption dans le secteur bancaire. Selon HRW, le second dossier porte sur un accord d'arbitrage et de réconciliation conclu par la commission avec l'homme d'affaires Slim Chiboub.\n\nLa procédure. Selon Amnesty, la décision de renvoi n'avait pas été remise à la défense quand le procès a commencé. Les audiences se sont tenues pendant une grève nationale des avocats. Des observateurs d'Amnesty et des journalistes ont été empêchés d'assister au procès sans motif suffisant.\n\nLe contexte. Bensedrine a été placée en détention préventive le 1er août 2024, puis libérée provisoirement le 19 février 2025, après une grève de la faim (HRW). Elle fait face à sept procédures pénales liées à son travail à la commission (Amnesty). Amnesty réagit le 20 novembre 2026 à une peine de cinq ans de prison et rappelle la condamnation totale de 25 ans.\n\nInconnus. La date de l'audience d'appel n'est pas donnée dans les textes lus.",
+      "tweet": "🇹🇳👁️ RÉPRESSION | Sihem Bensedrine, ex-présidente de la commission vérité de Tunisie, a été condamnée le 26 juin à 25 ans de prison au total, dans deux dossiers.\n\nElle reste libre et a fait appel, selon Human Rights Watch et Amnesty International.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Tunis_from_the_hill.jpg/1280px-Tunis_from_the_hill.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Tunis_from_the_hill.jpg",
@@ -36755,11 +36849,12 @@
       "fiabilite": "elevee",
       "suspicion": 4,
       "anomalies": [
-        "Les accusations portent sur le rapport d'une commission officielle, selon Amnesty."
+        "Selon Amnesty, les accusations portent sur le contenu d'un rapport officiel, des constats protégés par la liberté d'expression.",
+        "Selon Amnesty, la décision de renvoi n'a pas été remise à la défense avant l'ouverture du procès."
       ],
       "hypotheses": [
-        "La justice punit des fraudes.",
-        "Elle punit le travail de la commission, comme le dit Amnesty."
+        "La justice poursuit des fraudes présumées dans la rédaction d'un rapport officiel, comme le soutiennent les accusations.",
+        "Les poursuites visent le travail de la commission, comme le soutiennent HRW et Amnesty."
       ],
       "dossier": null,
       "tags": [
@@ -36771,19 +36866,21 @@
           "titre": "Tunisia: Harsh Sentences for Rights Defenders",
           "media": "Human Rights Watch",
           "url": "https://www.hrw.org/news/2026/07/07/tunisia-harsh-sentences-for-rights-defenders",
-          "date": "2026-07-07"
+          "date": "2026-07-07",
+          "nature": "origine"
         },
         {
           "titre": "Tunisia: Authorities escalate assault on human rights with five-year prison sentence for Sihem Ben Sedrine",
           "media": "Amnesty International",
           "url": "https://www.amnesty.org/en/latest/news/2026/11/tunisia-authorities-escalate-assault-on-human-rights-with-five-year-prison-sentence-for-sihem-ben-sedrine/",
-          "date": "2026-11-20"
+          "date": "2026-11-20",
+          "nature": "origine"
         }
       ],
       "suivi": "en-cours",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.232Z",
-      "maj": "2026-12-04T03:44:26.333Z"
+      "maj": "2026-12-04T17:41:16.432Z"
     },
     {
       "id": "2026-06-26-venezuela-ambassade-aucun-plan-canadiens-inscrits",
@@ -46061,10 +46158,10 @@
       "date": "2026-08-06",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Comptes piratés de l'ARC en 2020 : Ottawa règle un recours collectif pour 8,7 millions de dollars",
-      "resume": "Radio-Canada a rapporté le 6 août 2026 que le gouvernement fédéral s'est engagé à verser 8,7 millions de dollars pour régler un recours collectif devant la Cour fédérale. Il vise environ 42 000 Canadiens dont les comptes gouvernementaux en ligne, notamment à l'Agence du revenu du Canada, ont été consultés sans autorisation entre le 15 juin et le 13 août 2020, des fraudeurs ayant encaissé des prestations d'urgence à leur nom. L'entente ne comporte aucun aveu de responsabilité.",
-      "details": "Les membres du groupe peuvent réclamer jusqu'à 80 $ si leurs renseignements ont été consultés, jusqu'à 200 $ s'ils ont été utilisés frauduleusement et jusqu'à 5 000 $ pour des frais engagés dans l'année suivant le piratage; les montants peuvent être réduits selon le nombre de demandes, et les réclamations sont acceptées jusqu'au 3 février 2027 auprès de l'administrateur KPMG. Le Secrétariat du Conseil du Trésor juge l'accord équitable et raisonnable.\n\nLe règlement s'ajoute au rapport spécial de mai 2026 du commissaire à la vie privée, qui relevait des lacunes de l'Agence en matière de prévention, de surveillance, de détection et de gestion des atteintes. L'article ne précise ni la date d'approbation par la Cour, ni la méthode employée par les fraudeurs, ni leur identité.",
-      "tweet": "Ottawa versera 8,7 M$ pour régler un recours sur des comptes fédéraux piratés en 2020, sans admettre de faute.",
+      "titre": "Comptes gouvernementaux piratés en 2020 : la Cour fédérale approuve le règlement du recours Sweet",
+      "resume": "Un avis publié sur Canada.ca annonce que la Cour fédérale a approuvé le règlement du recours collectif Sweet c. Sa Majesté le Roi (dossier T-982-20). Le recours vise les personnes dont les renseignements ont été consultés sans autorisation dans des comptes en ligne du gouvernement, dont celui de l'Agence du revenu du Canada, entre le 1er mars et le 31 décembre 2020. Le règlement n'est pas une admission de responsabilité.",
+      "details": "Le recours. Le représentant des demandeurs reproche au gouvernement d'avoir mal protégé les renseignements personnels et financiers consultés par ses portails en ligne, ce qui a permis à des tiers d'accéder à des comptes sans autorisation et, dans certains cas, de demander des prestations de PCU. La Cour fédérale a certifié le recours le 25 août 2022. Le gouvernement nie les allégations et nie avoir fait quoi que ce soit de mal. Le règlement est un compromis, sans admission de responsabilité.\n\nLes étapes. Le Secrétariat du Conseil du Trésor a annoncé le 18 décembre 2025 un règlement proposé, avec une audience devant la Cour fédérale le 31 mars 2026. Cette audience devait déterminer si le règlement était équitable, raisonnable et conforme aux intérêts des membres. Selon l'avis, la Cour l'a approuvé.\n\nIndemnités. Une personne dont les données ont été consultées sans être utilisées peut réclamer 20 $ de l'heure, jusqu'à 4 heures (80 $). Une personne victime de fraude peut réclamer 20 $ de l'heure, jusqu'à 10 heures (200 $). Un fonds spécial rembourse les frais liés à l'incident, jusqu'à 5 000 $. Les montants peuvent être réduits selon le nombre de réclamations approuvées. Tous les membres ne sont pas admissibles : seuls ceux dont le compte a subi des attaques par bourrage d'identifiants entre le 15 juin et le 30 août 2020, ou dont les renseignements ont été consultés par un compte « Représenter un client » entre le 8 octobre et le 25 novembre 2020, peuvent recevoir un paiement.\n\nRéclamations. Elles se font auprès de l'administrateur KPMG (fuitereglementcanada.kpmg.ca), ouvertes depuis le 4 août 2026, et doivent être soumises au plus tard le 3 février 2027. Les avocats du groupe demandent 33,33 % du produit net du règlement, plus les frais. Le tribunal a approuvé ces honoraires et des versements à titre gratuit (5 000 $ au représentant, 1 500 $ à deux autres représentants).\n\nInconnu. L'avis ne donne ni le montant total du règlement, ni le nombre de personnes touchées. Il ne dit rien de la méthode employée ni de l'identité des auteurs des accès.",
+      "tweet": "Selon l'avis publié sur Canada.ca, la Cour fédérale a approuvé le règlement d'un recours sur des comptes du gouvernement consultés sans autorisation en 2020, sans admission de faute.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Connaught_Building_%2836419331762%29.jpg/1280px-Connaught_Building_%2836419331762%29.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Connaught_Building_(36419331762).jpg",
@@ -46092,11 +46189,13 @@
       "fiabilite": "moyenne",
       "suspicion": 1,
       "anomalies": [
-        "Le gouvernement paie sans reconnaître de faute, six ans après les faits."
+        "L'avis ne chiffre pas le montant total du règlement, ni le nombre de membres du groupe.",
+        "Les deux mécanismes d'indemnisation couvrent des périodes différentes : 15 juin au 30 août 2020 pour les attaques par bourrage d'identifiants, 8 octobre au 25 novembre 2020 pour le compte « Représenter un client ».",
+        "Le règlement intervient six ans après les faits, sans reconnaissance de faute."
       ],
       "hypotheses": [
-        "Règlement pragmatique d'un litige ancien portant sur une fraude par réutilisation d'identifiants.",
-        "Volonté de clore le dossier après le rapport critique du commissaire."
+        "Règlement de compromis pour clore un litige ancien, plutôt qu'un jugement sur le fond.",
+        "Coût final incertain : les paiements peuvent être réduits si les réclamations approuvées sont nombreuses."
       ],
       "dossier": null,
       "tags": [
@@ -46107,16 +46206,38 @@
       ],
       "sources": [
         {
+          "titre": "Avis d'approbation du règlement : Sweet c. Sa Majesté le Roi, dossier de la Cour fédérale no T-982-20",
+          "media": "Gouvernement du Canada (Canada.ca)",
+          "url": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/securite-confidentialite-ligne/recours-collectif-sweet-c-sa-majeste-roi/avis-approbation-reglement-sweet-c-sa-majeste-roi-dossier-cour-federale-t-982-20.html",
+          "date": "2026-08-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Recours collectif Sweet c. Sa Majesté le Roi",
+          "media": "Gouvernement du Canada (Canada.ca)",
+          "url": "https://www.canada.ca/fr/gouvernement/systeme/gouvernement-numerique/securite-confidentialite-ligne/recours-collectif-sweet-c-sa-majeste-roi.html",
+          "date": "2026-08-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Déclaration du gouvernement du Canada concernant le règlement proposé dans le cadre du recours collectif Sweet c. Sa Majesté le Roi",
+          "media": "Secrétariat du Conseil du Trésor du Canada",
+          "url": "https://www.canada.ca/fr/secretariat-conseil-tresor/nouvelles/2025/12/declaration-du-gouvernement-du-canada-concernant-le-reglement-propose-dans-le-cadre-du-recours-collectif-sweet-c-sa-majeste-le-roi.html",
+          "date": "2025-12-18",
+          "nature": "origine"
+        },
+        {
           "titre": "Profil piraté à l'Agence du revenu du Canada? Vous pourriez avoir droit à jusqu'à 5000 $",
           "media": "Radio-Canada",
           "url": "https://ici.radio-canada.ca/article/info/2273906/profil-pirate-revenu-canada-indemnisation",
-          "date": "2026-08-06"
+          "date": "2026-08-06",
+          "nature": "signalement"
         }
       ],
       "suivi": "en-cours",
-      "origine": "seconde-passe",
+      "origine": "reprise-origine",
       "cree": "2026-11-15T21:38:50.827Z",
-      "maj": "2026-12-04T02:42:45.159Z"
+      "maj": "2026-12-04T17:41:16.694Z"
     },
     {
       "id": "2026-08-06-il-mossad-deux-chefs-ecartes",
@@ -46406,10 +46527,10 @@
       "date": "2026-08-07",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "La Turquie, l'Arabie saoudite et le Pakistan signent un pacte de défense à La Mecque",
-      "resume": "La Turquie, l'Arabie saoudite et le Pakistan ont signé un accord de défense à La Mecque le 7 août 2026. Leur déclaration dit qu'une attaque armée contre l'un sera vue comme une attaque contre tous. Un responsable turc dit à Reuters que l'accord ne vise personne.",
-      "details": "Les signataires. Le président Erdoğan, le prince héritier Mohammed ben Salmane et le premier ministre Shehbaz Sharif.\n\nLa portée. Un expert du German Marshall Fund y voit un cadre de coopération, pas un équivalent de l'OTAN.\n\nLe contexte. Le Pakistan a l'arme nucléaire et la Turquie est membre de l'OTAN.\n\nInconnus. Source unique : Al Jazeera. Le texte complet n'a pas été lu. Israël n'avait pas réagi.",
-      "tweet": "🇹🇷🇸🇦👁️ GUERRE | La Turquie, l'Arabie saoudite et le Pakistan signent : une attaque contre l'un sera une attaque contre TOUS.\n\nUn responsable turc dit que le pacte ne vise personne (Al Jazeera).",
+      "titre": "La Turquie, l'Arabie saoudite et le Pakistan signent un accord de défense conjoint à La Mecque",
+      "resume": "Le 7 août 2026, à La Mecque, Recep Tayyip Erdoğan, le prince héritier Mohammed ben Salmane et Shehbaz Sharif ont signé un accord de défense conjoint, selon le communiqué de la présidence turque. Toute attaque armée contre l'un des trois États y est considérée comme une attaque contre les trois.",
+      "details": "Les signataires. Le communiqué de la Direction des communications de la présidence turque décrit une visite au palais Al-Safa, à La Mecque, à l'invitation du roi Salmane. Il nomme le président turc Recep Tayyip Erdoğan, le prince héritier et premier ministre saoudien Mohammed ben Salmane, et le premier ministre pakistanais Shehbaz Sharif.\n\nLe texte. L'accord vise à renforcer la dissuasion collective contre tout acte d'agression. Une attaque armée contre l'un des trois États est considérée comme une attaque contre les trois. Il prévoit aussi d'élargir tous les aspects de la coopération de défense entre eux. Le communiqué s'appuie sur des liens historiques et une coopération de défense de longue date.\n\nInconnus. Le communiqué ne reproduit pas le texte de l'accord. Il ne précise ni les moyens, ni les engagements militaires concrets, ni la durée. Il ne désigne aucun adversaire.",
+      "tweet": "🇹🇷🇸🇦🇵🇰👁️ DÉFENSE | La Turquie, l'Arabie saoudite et le Pakistan signent un accord de défense conjoint : une attaque contre l'un sera une attaque contre les trois.\n\nSelon le communiqué de la présidence turque (7 août 2026).",
       "image": null,
       "apercu": {
         "url": "https://www.aljazeera.com/wp-content/uploads/2026/08/2026-08-07T111909Z_2067458142_RC2NTMANEKYZ_RTRMADP_3_SAUDI-DEFENCE-AGREEMENT-1786102761.jpg?resize=1920%2C1440",
@@ -46435,14 +46556,16 @@
         "Sécurité régionale"
       ],
       "statut": "confirme",
-      "fiabilite": "moyenne",
+      "fiabilite": "elevee",
       "suspicion": 1,
       "anomalies": [
-        "Un membre de l'OTAN promet une défense commune avec un pays nucléaire hors de l'OTAN."
+        "Le communiqué ne nomme aucun adversaire et ne précise pas les obligations militaires des signataires.",
+        "La Turquie, membre de l'OTAN, s'engage à une défense commune avec le Pakistan, qui possède l'arme nucléaire et n'appartient pas à l'Alliance."
       ],
       "hypotheses": [
-        "L'accord est surtout un message politique.",
-        "Les trois pays veulent moins dépendre des États-Unis."
+        "Le texte formalise une coopération de défense déjà ancienne, comme le dit le communiqué.",
+        "L'accord sert surtout de message politique : le communiqué n'annonce aucun déploiement.",
+        "Les trois États cherchent à diversifier leurs garanties de sécurité."
       ],
       "dossier": null,
       "tags": [
@@ -46451,16 +46574,24 @@
       ],
       "sources": [
         {
+          "titre": "Türkiye and Saudi Arabia sign a Joint Defence Agreement",
+          "media": "Présidence de la République de Türkiye, Direction des communications",
+          "url": "https://www.iletisim.gov.tr/english/Haberler/detay/turkiye-and-saudi-arabia-sign-a-joint-defence-agreement",
+          "date": "2026-08-07",
+          "nature": "origine"
+        },
+        {
           "titre": "Turkiye, Saudi Arabia, Pakistan sign joint defence agreement: What's in it?",
           "media": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/8/7/turkiye-saudi-arabi-pakistan-sign-joint-defence-agreement-whats-in-it",
-          "date": "2026-08-07"
+          "date": "2026-08-07",
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.237Z",
-      "maj": "2026-12-04T00:34:29.415Z"
+      "maj": "2026-12-04T17:41:16.432Z"
     },
     {
       "id": "2026-08-09-dz-militant-hirak-detenu",
@@ -46828,9 +46959,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "La Suède dit avoir stoppé une opération russe passant par un agent lié à une mission diplomatique",
-      "resume": "Le 10 août 2026, le service de sécurité suédois (Säpo) a dit avoir interrompu une longue opération du SVR, le renseignement extérieur russe. Elle utilisait un agent lié à une mission diplomatique étrangère en Suède. Le but était d'influencer les décisions suédoises et de discréditer la Suède, l'Union européenne et l'OTAN.",
-      "details": "Ce que dit Säpo. L'agent devait recueillir des informations pour que la Russie puisse influencer et salir les décisions suédoises, sur des sujets qui divisent. Säpo ajoute que le renseignement russe s'intéresse en général à l'OTAN, à l'Union européenne, à l'aide à l'Ukraine et à l'armée suédoise.\n\nLa méthode. Avant une rencontre au restaurant, un officier a pris des mesures pour ne pas être repéré. L'agent y a reçu des cadeaux contre des informations, puis de nouvelles tâches. Säpo dit avoir suivi les échanges en détail.\n\nL'autre version. Ni le communiqué ni l'article d'Euronews ne donnent de réponse russe.\n\nInconnus. La mission, l'agent, les dates et d'éventuelles poursuites ne sont pas indiqués.",
-      "tweet": "🇸🇪🇷🇺👁️ ESPIONNAGE | Des CADEAUX contre des informations : la Suède dit avoir stoppé une opération du renseignement russe.\n\nElle passait par un agent lié à une mission diplomatique étrangère, non nommée (Säpo).",
+      "resume": "Le 10 août 2026, le service de sécurité suédois (Säpo) a annoncé dans un communiqué avoir interrompu une longue opération du SVR, le renseignement extérieur russe. Elle passait par un agent lié à une mission diplomatique étrangère en Suède, non nommée. Selon la Säpo, le but était d'influencer les décisions suédoises et de discréditer la Suède, l'Union européenne et l'OTAN.",
+      "details": "Ce que dit la Säpo. Dans son communiqué, la Säpo affirme que l'agent devait recueillir des informations sur la prise de décision en Suède : positions politiques, travail au sein de l'OTAN et de l'UE, soutien à l'Ukraine et capacités militaires. Le but, selon elle, était de permettre des actions d'influence sur des sujets qui divisent, de saper les décisions suédoises et de discréditer la Suède, l'Union européenne et l'OTAN.\n\nLa méthode, selon la Säpo. L'agent, recruté au sein d'une mission étrangère en Suède, a été suivi sur la durée. Avant une rencontre au restaurant, l'officier a pris des mesures pour ne pas être repéré. Lors des rencontres, il remettait des cadeaux contre des informations, puis confiait de nouvelles tâches. La Säpo dit avoir suivi ces échanges en détail.\n\nL'autre version. Le communiqué ne donne pas de réponse de la Russie.\n\nInconnus. Le communiqué ne nomme ni la mission ni l'agent, et ne précise pas les dates ni d'éventuelles poursuites.",
+      "tweet": "🇸🇪🇷🇺👁️ ESPIONNAGE | Des cadeaux contre des informations : la Suède dit avoir stoppé une opération du SVR, le renseignement extérieur russe.\n\nElle passait par un agent lié à une mission diplomatique étrangère non nommée, selon la Säpo.",
       "image": null,
       "apercu": {
         "url": "https://via.tt.se/data/images/public/3236713/4492277/509931b9-38cb-4771-9314-0e106705508a.jpg/social",
@@ -46860,7 +46991,7 @@
       "suspicion": 5,
       "anomalies": [
         "La mission diplomatique n'est pas nommée.",
-        "Säpo suivait les échanges avant d'agir."
+        "La Säpo suivait les échanges avant d'agir."
       ],
       "hypotheses": [
         "Le silence protège une enquête ou la relation avec un pays tiers.",
@@ -46873,22 +47004,24 @@
       ],
       "sources": [
         {
-          "titre": "Rysk underrättelseoperation avbruten",
-          "media": "Säkerhetspolisen / Via TT",
+          "titre": "Rysk underrättelseoperation avbruten (communiqué de Säkerhetspolisen)",
+          "media": "Säkerhetspolisen (Säpo), diffusé via Via TT",
           "url": "https://via.tt.se/pressmeddelande/4492277/rysk-underrattelseoperation-avbruten?lang=sv",
-          "date": "2026-08-10"
+          "date": "2026-08-10",
+          "nature": "origine"
         },
         {
           "titre": "Säpo: Russische Geheimdienstaktion gegen Schweden, EU und NATO vereitelt",
           "media": "Euronews",
           "url": "https://de.euronews.com/2026/08/10/saepo-russische-geheimdienstaktion-gegen-schweden-eu-und-nato-vereitelt",
-          "date": "2026-08-10"
+          "date": "2026-08-10",
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.235Z",
-      "maj": "2026-12-04T00:34:30.705Z"
+      "maj": "2026-12-04T17:41:16.353Z"
     },
     {
       "id": "2026-08-10-tr-pardon-conditionnel-pkk",
@@ -56448,10 +56581,10 @@
       "date": "2026-09-21",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Tunis : trois journalistes de Nawaat retenus près de deux heures après un faux appel de livreur",
-      "resume": "Le 21 septembre 2026, trois journalistes du site Nawaat sont retenus près de deux heures à Tunis, selon le CPJ. Une photographe est interrogée sur une marche du 19 septembre pour des militants détenus de la flottille de Gaza. Source unique.",
-      "details": "Les journalistes. Une photographe reçoit l'appel d'un faux livreur. Des agents en civil l'embarquent avec deux collègues. Ils l'interrogent sur la marche et les avertissent de n'en rien dire, selon le CPJ.\n\nLes réactions. Le syndicat dénonce des humiliations. La présidence n'a pas répondu au CPJ.",
-      "tweet": "🇹🇳👁️ RÉPRESSION | Un FAUX LIVREUR appelle une photographe tunisienne. Des agents en civil l'embarquent avec deux collègues.\n\nOn l'interroge sur une marche, selon l'ONG CPJ. Tunis ne lui a pas répondu.",
+      "titre": "Tunis : des journalistes de Nawaat retenus près de deux heures après un faux appel de livreur",
+      "resume": "Le 21 septembre 2026, des journalistes du site Nawaat sont attirés par un faux appel de livreur, puis retenus près de deux heures par des agents en civil à Tunis. Le CPJ en compte trois; Reporters sans frontières (RSF) ne donne pas de chiffre exact. Les deux ONG présentent ces faits comme des allégations; aucune version des agents n’apparaît dans les textes lus.",
+      "details": "Le déroulé. Une personne se présentant comme employée d’une société de livraison appelle la rédaction et demande qu’on vienne récupérer un colis à l’entrée. Une collègue juge l’appel suspect et demande à plusieurs autres de l’accompagner, selon RSF. Dehors, des agents en civil les font monter dans un véhicule, puis les conduisent à l’unité centrale de la Garde nationale à Aouina, au nord de Tunis. Ils sont relâchés près de deux heures plus tard, sans accusation notifiée, selon RSF.\n\nLes propos et gestes allégués. Selon RSF, des agents auraient affirmé que les journalistes « ne verraient plus la lumière », puis dit qu’il s’agissait d’une plaisanterie. Ils auraient aussi proféré des insultes et tenté d’accéder à leurs téléphones. Les journalistes auraient refusé et demandé les autorisations judiciaires. Selon le CPJ, qui cite le syndicat SNJT, ils ont subi des propos abusifs et des humiliations. Avant leur libération, ils auraient été menacés s’ils révélaient l’incident.\n\nLes questions. Selon RSF, les agents disaient enquêter sur les participants à une marche du 19 septembre en soutien à la flottille Sumud pour Gaza. Les journalistes ont aussi été interrogés sur le travail de la rédaction. Ils ont demandé un procès-verbal, qui n’a pas été dressé, selon RSF.\n\nLes réactions. RSF demande l’ouverture sans délai d’une enquête sur le guet-apens et sur les insultes, et le respect des garanties légales pour l’accès aux téléphones. Le CPJ demande une enquête immédiate. La présidence tunisienne n’a pas répondu au CPJ.\n\nInconnus. Le CPJ s’appuie sur un journaliste local qui a demandé l’anonymat. La version des agents n’est publiée dans aucun des textes lus.",
+      "tweet": "🇹🇳👁️ RÉPRESSION | Des journalistes de Nawaat, attirés par un faux livreur, sont retenus près de deux heures par des agents en civil à Tunis.\n\nSelon l’ONG RSF, des agents auraient insulté les journalistes et tenté d’accéder à leurs téléphones.",
       "image": null,
       "apercu": {
         "url": "https://cpj.org/wp-content/uploads/2026/09/AFP__20260424__A8WT4XJ__v1__MidRes__TunisiaPoliticsMediaJustice.jpg?resize=1200,800&strip=all&quality=80",
@@ -56478,31 +56611,42 @@
       "fiabilite": "moyenne",
       "suspicion": 4,
       "anomalies": [
-        "Un faux livreur a servi d'appât.",
-        "Les agents auraient demandé le silence."
+        "Le nombre de journalistes diffère selon les sources : trois pour le CPJ, plusieurs pour RSF.",
+        "Le véhicule aurait porté une plaque d’immatriculation étrangère, selon RSF.",
+        "Un procès-verbal n’aurait pas été dressé malgré la demande des journalistes, selon RSF.",
+        "Les faits reposent sur des témoignages anonymes et sur les propos du syndicat, sans version des agents publiée."
       ],
       "hypotheses": [
-        "Les agents enquêtaient sur la marche.",
-        "Ils voulaient intimider le média."
+        "Les agents enquêtaient sur les participants à la marche du 19 septembre, comme ils l’auraient dit selon RSF.",
+        "L’opération visait à intimider la rédaction de Nawaat."
       ],
       "dossier": null,
       "tags": [
         "Nawaat",
         "flottille",
-        "CPJ"
+        "CPJ",
+        "RSF"
       ],
       "sources": [
         {
           "titre": "3 Tunisian journalists briefly detained as media crackdown intensifies",
           "media": "CPJ",
           "url": "https://cpj.org/2026/09/3-tunisian-journalists-briefly-detained-as-media-crackdown-intensifies/",
-          "date": "2026-09-24"
+          "date": "2026-09-24",
+          "nature": "origine"
+        },
+        {
+          "titre": "Communiqué de RSF sur les journalistes de Nawaat retenus à Tunis (version française)",
+          "media": "RSF",
+          "url": "https://rsf.org/fr/tunisie-un-guet-apens-tendu-aux-journalistes-de-nawaat-pour-les-interpeller-symptomatique-d-une",
+          "date": "2026-09-23",
+          "nature": "origine"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.232Z",
-      "maj": "2026-12-04T00:34:31.412Z"
+      "maj": "2026-12-04T17:41:16.182Z"
     },
     {
       "id": "2026-09-22-dk-accord-groenland-bases",
@@ -65738,10 +65882,10 @@
       "date": "2026-10-26",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Russie : 459 verdicts pour trahison et espionnage en neuf mois, un record, selon des défenseurs des droits",
-      "resume": "Selon le groupe Pervy Otdel et Parubets Analytics, les tribunaux russes ont rendu 459 verdicts de trahison, d'espionnage ou d'aide à l'ennemi de janvier à septembre 2026, contre 487 personnes. C'est déjà plus que toute l'année 2025. Les groupes disent que beaucoup de dossiers restent cachés.",
-      "details": "Les chiffres. Le Moscow Times rapporte 111 verdicts au premier trimestre, 162 au deuxième et 186 au troisième, soit environ deux par jour. En 2025, il y en avait eu 458, contre 478 personnes. Au troisième trimestre, 183 condamnations portaient sur la trahison et 12 sur l'espionnage.\n\nLe secret. Dans 167 cas sur 203 au troisième trimestre, le nom du condamné n'a pas été publié. En octobre, au moins 242 affaires visant 279 personnes étaient en cours. Les tribunaux militaires ont traité près de la moitié des cas.\n\nQui est visé. Verstka a compté au moins 1 904 personnes poursuivies de 2022 à juin 2026. L'âge moyen à l'arrestation est de 37 ans. Au moins 14 étaient mineures. Verstka estime que 85 seulement avaient peut-être accès à des secrets d'État. La peine moyenne pour trahison est passée de 12 ans en 2022 à 16 ans au premier semestre 2026. Aucun acquittement n'est recensé depuis 2022.\n\nLa méthode. Selon Verstka, la plupart des affaires depuis 2023 ont commencé par un piège du FSB, comme un faux robot Telegram. Un avocat, Evgueni Smirnov, affirme que près d'un accusé sur deux est torturé à l'arrestation. Au moins 13 personnes arrêtées après 2022 sont mortes en détention.\n\nLes limites. Ces décomptes viennent de médias et de groupes indépendants. La Cour suprême, citée par Verstka, donne 262 condamnations pour trahison en 2025. Certains condamnés ont pu réellement aider un service étranger. Aucune réponse du FSB ne figure dans les articles lus.",
-      "tweet": "🇷🇺👁️ RÉPRESSION | RECORD en Russie : 459 verdicts pour trahison et espionnage en neuf mois, plus que toute l'année 2025.\n\nEn été, plus de 8 condamnés sur 10 restent sans nom (groupe Pervy Otdel).",
+      "titre": "Russie : 459 verdicts pour trahison et espionnage de janvier à septembre 2026, selon Pervy Otdel et Parubets Analytics",
+      "resume": "Selon le groupe Pervy Otdel, réalisé avec Parubets Analytics, les tribunaux russes ont rendu 459 verdicts de trahison, d'espionnage ou d'aide à l'ennemi de janvier à septembre 2026, pour au moins 487 personnes condamnées. Le troisième trimestre, avec 186 verdicts, est le plus élevé des trois trimestres publiés. Les auteurs précisent que leurs chiffres sont des minimums et que la plupart des noms des condamnés restent cachés.",
+      "details": "Les chiffres du rapport. Pervy Otdel donne 111 verdicts au premier trimestre, 162 au deuxième et 186 au troisième, pour 114, 170 et 203 personnes condamnées. Au troisième trimestre, 183 condamnations portaient sur la trahison et 12 sur l'espionnage. Au 30 septembre, au moins 242 affaires visant 279 personnes étaient en cours.\n\nLe secret. Au troisième trimestre, le nom de 167 des 203 condamnés (82,3 %) n'a pas été publié. Les tribunaux militaires ont rendu 89 des 186 verdicts du trimestre (47,8 %).\n\nLes personnes visées, selon Verstka. Dans son étude du 28 juillet 2026, Verstka recense au moins 1 904 personnes poursuivies pour des affaires de sécurité de l'État de 2022 à juin 2026, dont 1 497 identifiées. L'âge moyen à l'arrestation est de 37 ans (1 098 cas renseignés), et 14 personnes étaient mineures. Verstka estime que 85 seulement pouvaient avoir accès à des secrets d'État. La peine moyenne pour trahison est passée de 12 ans en 2022 à 16 ans au premier semestre 2026. Aucun acquittement n'est recensé depuis 2022, sur 987 verdicts analysés.\n\nLa méthode, selon Verstka. Depuis 2023, la grande majorité des affaires seraient nées d'une provocation du FSB, sans pourcentage précis. Au moins 13 personnes arrêtées après 2022 sont mortes en détention; le détail par nationalité en compte 14.\n\nLes limites. Les données de Verstka sont des minimums, et celles de 2026 ne couvrent que le premier semestre. Verstka indique que le Tribunal suprême annonce 262 condamnations pour trahison en 2025, un chiffre inférieur au sien. Pour 158 des 186 verdicts du troisième trimestre, la date d'entrée en vigueur manquait au moment de la collecte, selon Pervy Otdel. Les deux décomptes ne portent pas sur les mêmes objets : des verdicts d'un côté, des personnes poursuivies de l'autre. Aucune réponse du FSB ne figure dans les sources lues. Les décomptes ne disent pas si les condamnés ont réellement aidé un service étranger.",
+      "tweet": "🇷🇺👁️ RÉPRESSION | Russie : 459 verdicts pour trahison et espionnage de janvier à septembre 2026, selon le groupe Pervy Otdel.\n\nAu troisième trimestre, le nom de 167 des 203 personnes condamnées n'a pas été publié, selon le même décompte.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Moscow_-_2026-3_-_FSB_building%2C_side_view.jpg/1280px-Moscow_-_2026-3_-_FSB_building%2C_side_view.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Moscow_-_2026-3_-_FSB_building,_side_view.jpg",
@@ -65776,50 +65920,60 @@
       "fiabilite": "elevee",
       "suspicion": 3,
       "anomalies": [
-        "Plus de huit noms sur dix sont cachés au troisième trimestre.",
-        "Verstka ne recense aucun acquittement depuis 2022.",
-        "Peu d'accusés avaient accès à des secrets d'État, selon Verstka."
+        "Plus de huit condamnés sur dix ne sont pas nommés au troisième trimestre.",
+        "Aucun acquittement recensé depuis 2022, selon Verstka.",
+        "Peu d'accusés avaient accès à des secrets d'État : 85 sur au moins 1 904, selon Verstka."
       ],
       "hypotheses": [
-        "Le FSB fabrique des affaires pour remplir des objectifs.",
-        "La guerre multiplie les vrais cas d'aide à l'Ukraine.",
-        "Le suivi s'améliore et gonfle une partie de la hausse."
+        "Hausse réelle des affaires, liée à la guerre et à de vrais cas d'aide à l'Ukraine.",
+        "Meilleur suivi des affaires par les défenseurs, qui gonfle une partie de la hausse.",
+        "Dossiers issus de provocations du FSB, selon Verstka, qui ajoutent au total."
       ],
       "dossier": null,
       "tags": [
         "trahison",
         "FSB",
         "Pervy Otdel",
+        "Parubets Analytics",
         "Verstka"
       ],
       "sources": [
         {
+          "titre": "Госизмена — вторая по популярности политическая статья в Уголовном кодексе. Публикуем данные за III квартал 2026 года",
+          "media": "Pervy Otdel (Первый отдел), avec Parubets Analytics",
+          "url": "https://dept.one/story/2026-3kvartal/",
+          "date": "2026-10-23",
+          "nature": "origine"
+        },
+        {
+          "titre": "1904 шпиона и предателя родины после 2022 года (étude de Verstka)",
+          "media": "Verstka",
+          "url": "https://verstka.media/issledovanie-vyorstki-o-presledovanii-po-delam-svyazannym-s-gosbezopasnostyu",
+          "date": "2026-07-28",
+          "nature": "origine"
+        },
+        {
           "titre": "Два приговора в день : record des affaires de trahison et d'espionnage",
           "media": "The Moscow Times (russe)",
           "url": "https://ru.themoscowtimes.com/2026/10/26/dva-prigovora-vden-rossiiskie-sudi-ustanovili-novii-rekord-sovremen-sssr-podelam-ogosizmene-ishpionazhe-a209613",
-          "date": "2026-10-26"
-        },
-        {
-          "titre": "Étude de Verstka sur les affaires de sécurité de l'État",
-          "media": "Verstka",
-          "url": "https://verstka.media/issledovanie-vyorstki-o-presledovanii-po-delam-svyazannym-s-gosbezopasnostyu",
-          "date": "2026-07-28"
+          "date": "2026-10-26",
+          "nature": "signalement"
         }
       ],
       "suivi": "en-cours",
-      "origine": "recherche",
+      "origine": "reprise-origine",
       "cree": "2026-12-03T22:01:41.783Z",
-      "maj": "2026-12-03T23:53:02.891Z"
+      "maj": "2026-12-04T17:41:16.353Z"
     },
     {
       "id": "2026-10-26-uk-sanctions-quinze-soudan",
       "date": "2026-10-26",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Londres sanctionne 15 responsables des deux camps au Soudan pour des crimes à El Facher",
-      "resume": "Le 26 octobre 2026, le Royaume-Uni a sanctionné 15 commandants et responsables soudanais des deux camps. Ils sont accusés de crimes de guerre lors de la chute d'El Facher. Leurs voyages sont interdits et leurs biens gelés.",
-      "details": "Les accusations. Elles portent sur des violences sexuelles, des tortures et des attaques contre des civils.\n\nLes preuves citées. La décision suit des travaux du Centre for Information Resilience, payés par Londres.\n\nLe message politique. Le ministre Ed Miliband demande aux soutiens étrangers des deux camps d'arrêter leur aide.\n\nL'aide. Londres annonce 5 millions de livres pour les victimes de violences sexuelles et 10 millions d'aide humanitaire.\n\nInconnus. L'article lu ne donne pas de réponse des personnes visées. Source unique.",
-      "tweet": "🇬🇧🇸🇩👁️ SANCTIONS | Londres sanctionne 15 RESPONSABLES des deux camps au Soudan, accusés de crimes de guerre à El Facher.\n\nVoyages interdits et biens gelés (Al Jazeera).",
+      "titre": "Londres sanctionne 15 commandants soudanais des deux camps, impliqués dans une campagne de viols",
+      "resume": "Le 26 octobre 2026, le gouvernement britannique annonce des sanctions contre 15 commandants soudanais des Forces de soutien rapide et des Forces armées soudanaises. Il les dit impliqués dans une campagne de viols au Soudan, dont des faits liés au siège d’El Facher. Les mesures sont une interdiction de voyager et le gel des avoirs.",
+      "details": "Le communiqué. Il est publié sur gov.uk le 26 octobre 2026, à l’occasion du premier anniversaire de la prise d’El Facher. Il annonce des sanctions contre 15 commandants supérieurs des Forces de soutien rapide (FSR) et des Forces armées soudanaises, sans préciser leur répartition entre les deux camps. Deux noms sont donnés : le colonel Hussein Abu Jalak, des FSR, lié aux exactions du siège, et Al-Nour Ahmed Adam, dit « al-Qubba », présenté comme un acteur majeur du siège et de l’attaque de la ville.\n\nLes mesures. Les personnes visées ne peuvent pas voyager et leurs avoirs sont gelés. Le communiqué ne mentionne pas d’autres mesures.\n\nLes preuves citées. Le communiqué s’appuie sur les rapports du Centre for Information Resilience, financés par le Royaume-Uni. Selon ce communiqué, ces rapports montrent une campagne de famine et de violences sexuelles liées au conflit, pratiquée par les deux camps. Le rapport du Centre n’a pas été lu ici.\n\nL’aide annoncée. Le Royaume-Uni annonce 5 millions de livres pour les survivantes de violences sexuelles liées au conflit, et 10 millions de livres pour la réponse humanitaire, dont l’accès à l’eau et à l’assainissement autour de Tawila et le soutien sanitaire à El Obeid.\n\nLes déclarations. Le ministre des Affaires étrangères, Ed Miliband, parle de « crimes contre notre humanité » et demande que leurs auteurs rendent des comptes. Il demande aussi aux parties de cesser d’attaquer les convois humanitaires.\n\nInconnus. Le communiqué ne donne aucune réaction des personnes sanctionnées, ni la liste complète des 15 noms.",
+      "tweet": "🇬🇧🇸🇩👁️ SANCTIONS | Le Royaume-Uni sanctionne 15 commandants soudanais des deux camps, impliqués dans une campagne de viols.\n\nSelon le communiqué du ministère des Affaires étrangères : interdiction de voyager et gel des avoirs.",
       "image": null,
       "apercu": {
         "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6adf61a4-1793024420.jpg?resize=1920%2C1440",
@@ -65848,11 +66002,13 @@
       "fiabilite": "moyenne",
       "suspicion": 2,
       "anomalies": [
-        "Londres finance aussi l'organisme dont les travaux précèdent la décision."
+        "Le Royaume-Uni finance le Centre for Information Resilience, dont les rapports fondent la décision.",
+        "Le communiqué ne répartit pas les 15 personnes entre les deux camps et ne nomme que deux d’entre elles.",
+        "Aucune poursuite judiciaire n’est annoncée : les mesures sont des interdictions de voyager et des gels d’avoirs."
       ],
       "hypotheses": [
-        "Londres veut punir des crimes documentés.",
-        "La mesure sert surtout de message aux pays qui aident les deux camps."
+        "Le Royaume-Uni veut signaler que ces crimes documentés ne resteront pas impunis.",
+        "La mesure sert aussi de message aux pays qui soutiennent les deux camps."
       ],
       "dossier": null,
       "tags": [
@@ -65861,16 +66017,24 @@
       ],
       "sources": [
         {
+          "titre": "UK sanctions senior commanders implicated in campaign of rape in Sudan and unveils new support for survivors",
+          "media": "FCDO (gouvernement britannique, gov.uk)",
+          "url": "https://www.gov.uk/government/news/uk-sanctions-senior-commanders-implicated-in-campaign-of-rape-in-sudan-and-unveils-new-support-for-survivors",
+          "date": "2026-10-26",
+          "nature": "origine"
+        },
+        {
           "titre": "Britain sanctions Sudanese commanders over weaponised rape",
           "media": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/10/26/britain-sanctions-sudanese-commanders-over-weaponised-rape",
-          "date": "2026-10-26"
+          "date": "2026-10-26",
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T00:44:43.797Z",
-      "maj": "2026-12-04T00:45:09.097Z"
+      "maj": "2026-12-04T17:41:16.182Z"
     },
     {
       "id": "2026-10-27-benevole-canadien-tue-ukraine-drone",
@@ -74832,10 +74996,10 @@
       "date": "2026-11-22",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Cisjordanie : un collaborateur palestinien de l'AFP détenu sans procès par Israël, 38 journalistes en prison selon le CPJ",
-      "resume": "Le 22 novembre 2026, un collaborateur de l'AFP en Cisjordanie a été placé en détention administrative par Israël, selon son père cité par le CPJ. Il est accusé de liens avec le Hamas, accusation que le CPJ dit non prouvée. L'armée et la prison n'ont pas répondu au CPJ.",
-      "details": "Chronologie. Le collaborateur de l'AFP a été arrêté le 15 novembre. Le 18, un caméraman de Palestine TV a été arrêté chez lui à Qalqilya et son drone saisi. Le même jour, un autre caméraman a été pris à Ramallah, puis libéré quatre jours plus tard. Le 19, deux reporters ont été retenus deux heures près d'Hébron, pendant qu'ils couvraient des travaux au bulldozer.\n\nLe précédent. Au début de novembre, le CPJ avait déjà signalé quatre arrestations en quatre jours, en Cisjordanie et en Israël. Un reporter disait que les soldats avaient fait sauter sa porte et l'avaient menacé. Un autre, sorti peu avant de plus de deux ans de prison, aurait été menotté sept heures. Il aurait été averti de ne pas parler aux médias.\n\nLe cadre. La détention administrative permet de garder quelqu'un sans accusation ni procès. Le CPJ compte 38 journalistes palestiniens en prison. Le Club des prisonniers palestiniens en comptait 37 en septembre, dont 19 en détention administrative.\n\nLa version d'Israël. Les articles lus n'en donnent aucune. Le CPJ dit avoir écrit à l'armée et au service pénitentiaire sans obtenir de réponse. Le soupçon de liens avec le Hamas est la seule raison citée pour le collaborateur de l'AFP.\n\nInconnus. La durée de sa détention n'est pas connue. Aucune preuve n'a été rendue publique dans les sources lues.",
-      "tweet": "🇵🇸🇮🇱👁️ RÉPRESSION | Un collaborateur de l'AFP est détenu par Israël SANS PROCÈS, accusé de liens non prouvés avec le Hamas.\n\nLe CPJ compte 38 journalistes palestiniens en prison. L'armée n'a pas répondu.",
+      "titre": "Cisjordanie : un contributeur de l'AFP placé en détention arbitraire, selon le CPJ",
+      "resume": "Selon le CPJ, Mohammed Ateeq, contributeur de l'AFP, a été détenu par les forces israéliennes le 15 novembre 2026, puis placé en détention arbitraire le 22 novembre, selon son père, qui ignore la durée. Le CPJ qualifie d'accusations non prouvées à ce jour les soupçons de liens avec le Hamas. Le CPJ compte 38 journalistes palestiniens emprisonnés; l'armée israélienne n'avait pas répondu à ses demandes de commentaire à la publication.",
+      "details": "Chronologie. Le 15 novembre 2026, Mohammed Ateeq, contributeur de l'AFP, a été détenu par les forces israéliennes. Le 22 novembre, il a été placé en détention arbitraire, selon son père, Ali Ateeq, qui ne connaît pas la durée de la détention. Le 18 novembre, des forces israéliennes ont arrêté à son domicile de Qalqilya le caméraman de Palestine TV Mohammad Anaya et saisi son drone; selon une source anonyme citée par le CPJ, il est détenu au centre de détention de Salem, près de Jenin, sans motif donné. Le même jour, le caméraman de l'agence Khabar Amjad al-Arabeed a été arrêté à son domicile de Ramallah; il a été libéré quatre jours plus tard. Le 19 novembre, deux journalistes d'Al-Ghad TV, Raed al-Sharif et Jamil Salhab, ont été retenus deux heures près d'Hébron, pendant qu'ils couvraient des travaux de bulldozers.\n\nPrécédent. Le 5 novembre 2026, le CPJ avait signalé quatre journalistes détenus en quatre jours. Selon des sources anonymes citées par le CPJ, l'un d'eux a été menotté les mains derrière le dos pendant sept heures, puis averti que parler de ses conditions de détention aux médias entraînerait son arrestation.\n\nIslam Amarneh, journaliste, est détenue par Israël depuis le 3 mai 2026. Son père, Abdelmajeed Amarneh, dit au CPJ qu'elle a été mise à l'isolement après avoir été photographiée sans voile malgré ses objections; il tient cela d'autres détenus.\n\nLe cadre. Le CPJ compte 38 journalistes palestiniens emprisonnés (chiffre de sa déclaration du 23 novembre 2026). Il demande la libération de Mohammad Anaya, de Mohammed Ateeq, d'Islam Amarneh et de tous les journalistes détenus.\n\nLa version d'Israël. Le CPJ a écrit à l'armée israélienne et au service pénitentiaire pour demander un commentaire; aucune réponse n'était parvenue à la publication.\n\nInconnus. Les motifs précis de l'arrestation de Mohammed Ateeq, la durée de sa détention, et les preuves de l'accusation de liens avec le Hamas, que le CPJ qualifie de non prouvée à ce jour.",
+      "tweet": "🇵🇸🇮🇱👁️ RÉPRESSION | Un contributeur de l'AFP est détenu par Israël depuis le 15 novembre, accusé de liens avec le Hamas sans preuve publique.\n\nSelon le CPJ, il a été placé en détention arbitraire le 22 novembre.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Ofer_prison_entrance.jpg/1280px-Ofer_prison_entrance.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Ofer_prison_entrance.jpg",
@@ -74868,14 +75032,15 @@
       "fiabilite": "moyenne",
       "suspicion": 2,
       "anomalies": [
-        "La durée de la détention du collaborateur de l'AFP n'est pas connue.",
-        "Aucune raison n'a été donnée pour l'arrestation du caméraman de Qalqilya, selon une source du CPJ.",
-        "Un journaliste tout juste libéré aurait été averti de ne pas parler de sa détention."
+        "Le motif de l'arrestation de Mohammed Ateeq se réduit à une accusation de liens avec le Hamas, que le CPJ juge non prouvée à ce jour; aucune preuve publique n'est citée.",
+        "Aucun motif n'a été donné pour l'arrestation de Mohammad Anaya, selon une source anonyme citée par le CPJ; son drone a été saisi.",
+        "Un journaliste libéré a été averti que parler de ses conditions de détention aux médias entraînerait son arrestation, selon des sources anonymes citées par le CPJ le 5 novembre.",
+        "L'armée israélienne et le service pénitentiaire n'ont pas répondu aux demandes de commentaire du CPJ."
       ],
       "hypotheses": [
-        "Les arrestations visent à décourager les reportages en Cisjordanie.",
-        "Israël dispose de renseignements secrets sur certains journalistes.",
-        "Les reporters sont pris dans une vague d'arrestations qui ne vise pas leur métier."
+        "Des éléments de renseignement non publics motivent ces arrestations; aucune pièce publique ne le confirme ni ne l'exclut, faute de réponse officielle.",
+        "Les arrestations tiennent au contexte sécuritaire en Cisjordanie et ne visent pas le métier de journaliste; le CPJ ne donne pas de preuve du contraire.",
+        "Le CPJ y voit une intimidation de la presse; cette intention reste à établir."
       ],
       "dossier": null,
       "tags": [
@@ -74889,25 +75054,21 @@
           "titre": "CPJ condemns new wave of arrests, extended detentions by Israeli authorities",
           "media": "CPJ",
           "url": "https://cpj.org/2026/11/cpj-condemns-new-wave-of-arrests-extended-detentions-by-israeli-authorities/amp/",
-          "date": null
+          "date": "2026-11-23",
+          "nature": "origine"
         },
         {
           "titre": "CPJ alarmed by surge in Israeli detentions, alleged abuse of journalists",
           "media": "CPJ",
           "url": "https://cpj.org/2026/11/cpj-alarmed-by-surge-in-israeli-detentions-alleged-abuse-of-journalists/",
-          "date": "2026-11-05"
-        },
-        {
-          "titre": "37 Palestinian journalists held in Israeli jails, rights group says",
-          "media": "Anadolu",
-          "url": "https://aa.com.tr/en/middle-east/37-palestinian-journalists-held-in-israeli-jails-rights-group-says/4056064",
-          "date": "2026-09-13"
+          "date": "2026-11-05",
+          "nature": "origine"
         }
       ],
       "suivi": "en-cours",
-      "origine": "recherche",
+      "origine": "reprise-origine",
       "cree": "2026-12-03T22:08:21.316Z",
-      "maj": "2026-12-03T23:19:47.149Z"
+      "maj": "2026-12-04T17:41:16.888Z"
     },
     {
       "id": "2026-11-22-ua-corvette-merkury-benghazi",
@@ -75817,9 +75978,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Check Point attribue à l'Iran un groupe de pirates inconnu qui vise Chypre et la santé en Arabie saoudite",
-      "resume": "Le 24 novembre 2026, l'entreprise israélienne Check Point a décrit un groupe de pirates nommé Volant Manticore, qu'elle relie au ministère iranien du Renseignement. Chypre serait sa cible principale. Depuis septembre 2026, le groupe viserait aussi des organismes de santé saoudiens.",
-      "details": "L'enquête part d'un faux CV, celui d'une professionnelle du tourisme inventée par IA. Selon Check Point, il visait probablement une compagnie aérienne chypriote. Le document menait à KuboShell, un programme d'accès caché piloté par un réseau public de partage de fichiers.\n\nFin septembre, des messages piégés sur le thème de l'IA en santé ont visé l'Arabie saoudite. Le compte de courriel lié à l'un des fichiers appartient à un hôpital privé saoudien et a probablement été piraté. Check Point pense que le groupe réunit probablement d'anciens membres de MuddyWater, un autre groupe lié à l'Iran. L'ampleur des vols n'est pas connue et l'analyse vient d'une seule entreprise.",
-      "tweet": "🇸🇦🇮🇷👁️ CYBERATTAQUE | Des pirates liés à l'Iran viseraient la SANTÉ en Arabie saoudite et des compagnies à Chypre.\n\nL'un de leurs pièges : le CV d'une fausse employée créée par IA, selon l'entreprise israélienne Check Point.",
+      "resume": "Le 24 novembre 2026, l'entreprise de cybersécurité Check Point Research publie un rapport sur Volant Manticore, un groupe jusqu'ici inconnu qu'elle relie au ministère iranien du Renseignement (MOIS). Selon le rapport, Chypre est au centre de ses opérations. Depuis septembre 2026, le groupe s'en prend aussi à des organismes de santé en Arabie saoudite.",
+      "details": "Le rapport. Check Point Research dit avoir identifié Volant Manticore et estime qu'il est probablement composé d'anciens opérateurs de MuddyWater, un autre groupe d'espionnage lié au MOIS, qui se seraient détachés de celui-ci. Les outils partagent des éléments avec MuddyWater, mais le rapport souligne un ciblage régional et des implants propres au groupe.\n\nChypre. L'enquête part d'un faux CV, celui d'une professionnelle du tourisme générée par IA et basée à Chypre. Le lien du document renvoie à une archive hébergée sur Catbox, qui installe la porte dérobée KuboShell. Le rapport estime que ce piège visait une compagnie aérienne chypriote dont l'activité est tournée vers les vols entre Chypre et Israël. Il décrit aussi des entreprises de télécommunications et des infrastructures critiques parmi les cibles de l'île.\n\nKuboShell. Ce logiciel malveillant utilise IPFS, un réseau de partage de fichiers pair à pair, pour recevoir ses commandes via le service commercial Pinata. Le groupe déploie ensuite le Homa Framework, une réécriture d'un client utilisé par MuddyWater.\n\nArabie saoudite. Fin septembre 2026, une campagne vise le secteur de la santé avec une archive intitulée AI_Healthcare_Seminar, qui installe KuboShell ou un outil d'administration à distance. L'adresse courriel liée à l'un des fichiers appartient à un hôpital privé saoudien et a probablement été compromise avec des identifiants fuités. Check Point dit que ce changement de cible pourrait refléter les tensions entre l'Arabie saoudite et les Houthis, sans le démontrer.\n\nInconnu. Le rapport ne mesure pas l'ampleur des vols de données. Il repose sur l'analyse d'une seule entreprise et ne donne pas de réponse de l'Iran.",
+      "tweet": "🇸🇦🇮🇷👁️ CYBERATTAQUE | Des pirates qu'une entreprise lie à l'Iran viseraient la SANTÉ en Arabie saoudite et des compagnies à Chypre.\n\nL'un de leurs pièges : le CV d'une fausse professionnelle créé avec l'IA, selon Check Point Research.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Aerial_view_of_the_Larnaca_International_Airport_in_2022.jpg/1280px-Aerial_view_of_the_Larnaca_International_Airport_in_2022.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_the_Larnaca_International_Airport_in_2022.jpg",
@@ -75854,11 +76015,14 @@
       "fiabilite": "moyenne",
       "suspicion": 4,
       "anomalies": [
-        "Changement soudain de cible en pleine tension entre Riyad et les Houthis."
+        "Changement de cible soudain : Check Point le rapproche des tensions entre Riyad et les Houthis, sans le démontrer.",
+        "Le lien avec MuddyWater repose sur des ressemblances d'outils et de modes opératoires; le rapport le juge probable, pas établi.",
+        "L'ampleur des données volées n'est pas établie dans le rapport."
       ],
       "hypotheses": [
-        "Espionnage pour le renseignement iranien.",
-        "Groupe distinct qui réutilise les outils de MuddyWater."
+        "Espionnage pour le compte du renseignement iranien (MOIS), comme l'attribue Check Point.",
+        "Groupe distinct qui réutilise les outils de MuddyWater, comme le suppose le rapport.",
+        "Campagne opportuniste visant des identifiants déjà fuités, sans objectif d'État précis."
       ],
       "dossier": null,
       "tags": [
@@ -75872,13 +76036,14 @@
           "titre": "Volant Manticore: Flying Under the Radar",
           "media": "Check Point Research",
           "url": "https://research.checkpoint.com/2026/volant-manticore-flying-under-the-radar/",
-          "date": "2026-11-24"
+          "date": "2026-11-24",
+          "nature": "origine"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-03T23:56:39.014Z",
-      "maj": "2026-12-03T23:57:04.050Z"
+      "maj": "2026-12-04T17:41:16.694Z"
     },
     {
       "id": "2026-11-24-suvorov-plaide-coupable-composants-russie",
@@ -76839,10 +77004,10 @@
       "date": "2026-11-27",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Drones de Wright-Patterson : les dossiers du FBI montrent trois enquêtes fermées sans pilote identifié",
-      "resume": "Le FBI a rendu publiques sept pages sur les drones signalés en décembre 2024 à la base de Wright-Patterson, en Ohio. Les trois enquêtes sont fermées sans pilote identifié, rapporte DroneXL le 27 novembre 2026. Un garde décrit quatre drones en losange et deux radios qui ne fonctionnaient plus.",
-      "details": "Publication. Le FBI a remis les pages le 13 novembre 2026. Le site The Black Vault les avait obtenues grâce à la loi d'accès à l'information. Elles viennent du service d'enquête de l'armée de l'air (AFOSI) et couvrent trois nuits, entre le 11 et le 17 décembre 2024.\n\nTémoignages. Un garde dit avoir vu le 13 décembre, à environ 24 mètres, quatre drones en losange. Sous son projecteur, leurs lumières se sont éteintes et ils sont partis ensemble. Sa radio et celle de son collègue ne pouvaient plus émettre; elles ont repris après le départ des drones. L'espace aérien a été fermé à 22 h 30. Le 16 décembre, des patrouilles, un pompier et des agents de l'AFOSI signalent des drones. La tour de contrôle dit n'avoir vu ni avion ni drone.\n\nLimites du dossier. Les pages ne contiennent ni test des radios ni analyse des fréquences. Un autre garde s'était trompé, selon les enquêteurs. Une vidéo de 16 secondes montre des lumières qui ressemblent à celles d'un avion. The Black Vault signale que des données de la FAA comptaient de 7 à 17 cibles radar le 16 décembre; les rapports n'en parlent pas.\n\nEnquête. Les enquêteurs ont vérifié des véhicules garés près de la base et interrogé un propriétaire. Le dossier ne relie personne aux vols. L'AFOSI avait d'abord répondu n'avoir aucun document, puis a dit en janvier 2026 les avoir transmis au FBI.\n\nInconnus. L'origine des objets et la cause des pannes de radio ne sont pas établies. Aucun État n'est désigné.",
-      "tweet": "🇺🇸👁️ DRONES | Quatre drones en losange près d'une base américaine et deux radios MUETTES : c'est le récit d'un garde.\n\nLe FBI a fermé trois enquêtes sans trouver de pilote (DroneXL).",
+      "titre": "Drones de Wright-Patterson : des documents du FBI décrivent trois nuits de survols en décembre 2024, sans opérateur identifié",
+      "resume": "Le 13 novembre 2026, le FBI a remis à The Black Vault sept pages de l’armée de l’air (AFOSI) sur des drones signalés à la base de Wright-Patterson, en Ohio, entre le 11 et le 17 décembre 2024. Dans les trois dossiers, l’opérateur des drones n’est pas identifié. Un garde décrit quatre drones en losange, et ses radios ne fonctionnaient plus pendant leur présence.",
+      "details": "La demande. La lettre du FBI, datée du 13 novembre 2026, répond à une demande d’accès à l’information de The Black Vault (FOIPA 1708151-000, dossier AFOSI 2025-00121-A). Le FBI précise qu’il s’agit de la dernière remise de documents pour cette demande.\n\nNuit du 11 au 12 décembre 2024. Vers 23 h 36, des patrouilles de la base suivent un petit drone à quatre rotors, estimé dans un premier rapport à environ 1,5 m sur 1,8 m. Il part vers le nord-est, puis disparaît en direction de la piste. Aucun vol de drone n’est programmé. La FAA répond le 12 décembre qu’aucun vol ne correspond à la description.\n\nNuit du 13 au 14 décembre 2024. L’espace aérien de la base est fermé à 22 h 30, après ces observations. Un garde de l’escadron de sécurité (88e SFS) dit avoir vu quatre drones en losange, à environ 24 mètres (80 pieds). Sous son projecteur, leurs lumières s’éteignent et ils s’éloignent ensemble. Sa radio et celle de son collègue ne peuvent plus émettre pendant leur présence, puis fonctionnent après leur départ. Le 14 décembre, le FBI de Dayton et l’AFOSI interrogent 88 gardes. Selon le document, un premier garde s’était trompé et n’avait pas vu de drone.\n\nNuit du 16 au 17 décembre 2024. Entre 21 h 38 et 23 h 09, des patrouilles de la base et des agents de l’AFOSI signalent de un à six petits drones, parfois à 600 ou 800 pieds d’altitude. À 23 h 34, un avion approche à basse altitude au-dessus de la piste. Une vidéo de 16 secondes, fournie par des gardes, montre un objet à feux rouges et verts et un feu clignotant rouge; le document le désigne comme un drone suspect. Le contrôle aérien dit n’avoir vu ni avion ni drone. Un véhicule garé hors de la base, à Fairborn, est retrouvé dans des images de caméras de lecture de plaques; son propriétaire possède un petit drone de loisir de 15 à 20 cm et affirme ne pas avoir été dans la zone le 16 décembre.\n\nLimites du dossier. Les pages ne contiennent aucune analyse des fréquences radio. Elles ne désignent ni opérateur ni État. L’origine des objets et la cause des pannes radio ne sont pas établies.",
+      "tweet": "🇺🇸👁️ DRONES | Selon les documents du FBI, un garde de la base de Wright-Patterson a vu quatre drones en losange en décembre 2024.\n\nSes radios ne fonctionnaient plus pendant leur présence. Aucun opérateur n’est identifié.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/445th_Airlift_Wing_-_Boeing_C-17A_Lot_IX_Globemaster_III_97-0044.jpg/1280px-445th_Airlift_Wing_-_Boeing_C-17A_Lot_IX_Globemaster_III_97-0044.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:445th_Airlift_Wing_-_Boeing_C-17A_Lot_IX_Globemaster_III_97-0044.jpg",
@@ -76876,14 +77041,15 @@
       "fiabilite": "moyenne",
       "suspicion": 3,
       "anomalies": [
-        "Deux radios tombent en panne en même temps et reprennent après le départ des drones, selon un garde.",
-        "Les pages publiées ne mentionnent pas les cibles radar que The Black Vault attribue à la FAA.",
-        "L'AFOSI a d'abord répondu n'avoir aucun document."
+        "Deux radios cessent d’émettre pendant la présence des drones et reprennent après leur départ, selon un garde.",
+        "Le contrôle aérien et la FAA disent n’avoir vu aucun avion ni vol de drone correspondant, les 12 et 16 décembre.",
+        "Un premier témoignage du 13 décembre a été écarté par l’enquête : son auteur s’était trompé.",
+        "La vidéo du 16 décembre est décrite comme un drone suspect, alors que le texte compare ses feux à ceux d’un avion."
       ],
       "hypotheses": [
-        "Des avions, des étoiles et des drones de loisir ont été pris pour un essaim, en pleine vague de signalements.",
-        "Des amateurs ont survolé la base sans être retrouvés.",
-        "Un service étranger a testé les défenses de la base; le dossier ne l'établit pas."
+        "Des avions, des drones de loisir et des témoignages de nuit ont pu se confondre pendant cette série de signalements.",
+        "Des amateurs ont pu survoler la base sans être retrouvés. Le dossier ne relie personne aux vols.",
+        "Un service étranger a pu tester les défenses de la base; rien dans les pages ne l’établit."
       ],
       "dossier": null,
       "tags": [
@@ -76895,22 +77061,38 @@
       ],
       "sources": [
         {
+          "titre": "Réponse FOIPA 1708151-000 du FBI et sept pages de l’AFOSI (lettre du 13 novembre 2026)",
+          "media": "FBI",
+          "url": "https://documents2.theblackvault.com/documents/fbifiles/1708151-000.pdf",
+          "date": "2026-11-13",
+          "nature": "origine"
+        },
+        {
           "titre": "FBI Files On Wright-Patterson Drones: Cases Closed, Nobody Identified",
           "media": "DroneXL",
           "url": "https://dronexl.co/2026/11/27/fbi-files-wright-patterson-drone-incursions-cases-closed-no-operator/",
-          "date": "2026-11-27"
+          "date": "2026-11-27",
+          "nature": "signalement"
+        },
+        {
+          "titre": "Inside the Wright-Patterson drone mystery (The Black Vault)",
+          "media": "The Black Vault",
+          "url": "https://www.theblackvault.com/documentarchive/inside-the-wrightpatterson-drone-mystery-radio-disruptions-synchronized-maneuvers-and-conflicting-accounts/",
+          "date": null,
+          "nature": "signalement"
         },
         {
           "titre": "FBI files reveal alarming new details of 2024 drone swarms that Trump blew off",
           "media": "MassLive (reprise Yahoo News)",
           "url": "https://www.yahoo.com/news/us/articles/fbi-files-reveal-alarming-details-221334092.html",
-          "date": null
+          "date": null,
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "rapports",
+      "origine": "reprise-origine",
       "cree": "2026-12-03T19:13:15.731Z",
-      "maj": "2026-12-03T23:07:45.625Z"
+      "maj": "2026-12-04T17:41:16.181Z"
     },
     {
       "id": "2026-11-27-ua-ukrainska-pravda-filatures",
@@ -86264,9 +86446,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Propos de Rubio sur la Libye : selon un centre ukrainien, RT en espagnol les présente comme une condamnation des frappes de Kyiv",
-      "resume": "Le 3 décembre 2026, le Centre ukrainien de communication stratégique a dit que la version en espagnol de RT avait déformé des propos de Marco Rubio. Interrogé sur une frappe contre une corvette russe près de la Libye, le secrétaire d'État américain s'était dit inquiet d'une extension de la guerre. RT, selon le centre, l'a présenté comme si Washington condamnait les frappes ukrainiennes.",
-      "details": "Les propos. Marco Rubio a été interrogé sur la frappe contre une corvette russe près de la Libye. Il a dit que Washington craignait qu'une guerre longue ne s'étende à d'autres pays. Il a cité la Libye, l'Estonie et des tentatives de sabotage.\n\nLa déformation, selon le centre. Un média en espagnol lié à RT a présenté cette réponse comme une opposition américaine aux frappes ukrainiennes. Le centre souligne que Rubio n'a pas dit que Washington s'y opposait.\n\nLes autres textes relevés. Le site tchèque cz24.news a écrit, sans preuve, que Giorgia Meloni avait « convoqué » Friedrich Merz au sujet des actions de Kyiv. Le réseau Pravda a utilisé des drones vus au-dessus de l'Estonie pour présenter l'Ukraine comme un danger pour ses alliés.\n\nLes chiffres. En une journée, le centre dit avoir compté 388 contenus disant que l'Ukraine met en danger les pays de l'OTAN, sur 78 sites et en 17 langues. Cela fait 7,1 % de ce qu'il classe comme manipulation de l'information par l'étranger.\n\nInconnus. Le centre est un organisme de l'État ukrainien. Sa méthode de comptage n'est pas expliquée. RT n'a pas répondu dans le texte lu.",
-      "tweet": "🇺🇦🇺🇸👁️ INGÉRENCE | Marco Rubio s'inquiète d'une extension de la guerre; RT en espagnol en fait une CONDAMNATION des frappes de Kyiv, dit un centre ukrainien.\n\nIl dit avoir relevé 388 textes de ce type en une journée, en 17 langues.",
+      "resume": "Le 3 décembre 2026, le Centre de communication stratégique et de sécurité de l'information (Ukraine) a publié une analyse selon laquelle la version en espagnol de RT a déformé des propos de Marco Rubio. Interrogé sur une frappe contre une corvette russe près de la Libye, le secrétaire d'État américain se serait dit inquiet d'une extension de la guerre, selon le Centre. RT, toujours selon le Centre, présente ces propos comme une condamnation américaine des frappes ukrainiennes.",
+      "details": "Les propos, selon le Centre. Marco Rubio aurait dit que Washington craignait qu'une guerre longue ne s'étende à d'autres pays, et cité la Libye, l'Estonie et des tentatives de sabotage. Une recherche n'a pas trouvé de transcription officielle de ces propos, ni de déclaration de Rubio sur la frappe libyenne : les reportages retrouvés portent surtout sur ses propos concernant les pays baltes.\n\nLa déformation, selon le Centre. Un média en espagnol lié à RT, analysé par le Centre, présente cette réponse comme une opposition américaine aux frappes ukrainiennes. Le Centre souligne que Rubio n'a pas affirmé que Washington s'opposait à ces frappes.\n\nLes autres textes relevés, selon le Centre. Le site tchèque cz24.news a écrit, sans preuve, que Giorgia Meloni avait convoqué Friedrich Merz au sujet des actions de Kyiv. Le réseau Pravda a utilisé des drones signalés au-dessus de l'Estonie pour présenter l'Ukraine comme un danger pour ses alliés. Le Centre ne donne de lien vers aucun de ces textes.\n\nLes chiffres, selon le Centre. En une journée, le Centre dit avoir relevé 388 contenus affirmant que l'Ukraine met en danger les pays de l'OTAN, sur 78 sites et en 17 langues, soit 7,1 % de ce qu'il classe comme manipulation de l'information par l'étranger. L'article ne décrit pas la méthode de comptage et ne renvoie à aucune base de données.\n\nInconnus. Le décompte n'est pas vérifiable à partir de l'article seul. Le Centre est une institution ukrainienne et l'auteur de cette lecture; aucune vérification indépendante n'a été trouvée.",
+      "tweet": "🇺🇦🇺🇸👁️ INGÉRENCE | Selon un centre ukrainien, Marco Rubio s'est dit inquiet d'une extension de la guerre; le média RT en espagnol en fait une condamnation des frappes de Kyiv.\n\nLe centre dit avoir relevé 388 contenus de ce type en une journée.",
       "image": {
         "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025_%28cropped%29.jpg/1280px-Official_portrait_of_Secretary_Marco_Rubio%2C_January_2025_%28cropped%29.jpg",
         "page": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Secretary_Marco_Rubio,_January_2025_(cropped).jpg",
@@ -86301,13 +86483,14 @@
       "fiabilite": "moyenne",
       "suspicion": 3,
       "anomalies": [
-        "La déformation passe par la version en espagnol, pas en russe ni en anglais.",
-        "Plusieurs sites dans plusieurs pays reprennent le même message le même jour."
+        "La déformation alléguée porte sur la version espagnole des propos, analysée par le Centre.",
+        "Selon le Centre, plusieurs sites dans plusieurs pays reprennent le même message le même jour.",
+        "Les chiffres du Centre ne renvoient à aucune base de données publiée."
       ],
       "hypotheses": [
-        "Campagne russe coordonnée pour séparer Kyiv de ses alliés.",
+        "Campagne coordonnée pour séparer Kyiv de ses alliés.",
         "Simple titre trompeur, repris sans plan d'ensemble.",
-        "Le centre ukrainien lit les propos de Rubio de la façon qui l'arrange."
+        "Le Centre lit les propos de Rubio d'une façon qui sert sa propre démonstration."
       ],
       "dossier": null,
       "tags": [
@@ -86320,15 +86503,16 @@
       "sources": [
         {
           "titre": "«США проти українських ударів»: як RT перекручує слова Рубіо",
-          "media": "Centre de communication stratégique (Spravdi)",
+          "media": "Centre de communication stratégique et de sécurité de l'information (Ukraine), portail Spravdi",
           "url": "https://spravdi.org/ssha-proty-ukrayinskyh-udariv-yak-rt-perekruchuye-slova-rubio/",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "nature": "origine"
         }
       ],
       "suivi": "clos",
-      "origine": "recherche",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T10:01:19.190Z",
-      "maj": "2026-12-04T10:01:56.522Z"
+      "maj": "2026-12-04T17:41:16.353Z"
     },
     {
       "id": "2026-12-03-ua-sbu-blogueur-kramatorsk-frappes",
@@ -86618,9 +86802,9 @@
       "date_precision": "jour",
       "date_fin": null,
       "titre": "Royaume-Uni : Londres veut interdire aux hôpitaux, écoles et infrastructures critiques de payer une rançon",
-      "resume": "Le 3 décembre 2026, le gouvernement britannique a confirmé son projet d'interdire aux hôpitaux, écoles, municipalités et infrastructures critiques de payer des pirates. Il a réduit l'obligation de signalement prévue pour les autres victimes. Les mesures doivent encore être inscrites dans une loi.",
-      "details": "L'annonce. Selon le ministre de la Sécurité Dan Jarvis, les moyennes et grandes organisations devront signaler une attaque dans les 72 heures, puis remettre un rapport après 28 jours.\n\nLe recul. Un premier projet obligeait toutes les victimes à signaler l'attaque et à demander un permis avant de payer. Désormais, elles déclareront le paiement après coup. Les autorités ne pourront donc pas l'arrêter par ce moyen.\n\nLa suite. Le plan national de cybersécurité est attendu la semaine suivante. La future loi sur la sécurité nationale portera les mesures. La liste complète des infrastructures visées ne sera pas publiée, pour des raisons de sécurité, selon la BBC citée par The Record.\n\nInconnus. Le gouvernement n'a pas répondu à The Record sur l'effet dissuasif si les pirates ignorent qui est visé. Une seule source a été lue.",
-      "tweet": "🇬🇧👁️ TECHNO | Londres veut INTERDIRE aux hôpitaux, aux écoles et aux infrastructures critiques de payer une rançon aux pirates.\n\nLes autres pourront payer, mais devront le déclarer ensuite s'ils sont assez grands (The Record).",
+      "resume": "Le 3 décembre 2026, le gouvernement britannique annonce l'interdiction de payer une rançon de rançongiciel pour les hôpitaux, les écoles, les collectivités locales et les infrastructures critiques. Les entreprises privées moyennes et grandes devront signaler les attaques. Selon le communiqué, ces mesures seront portées par le projet de loi sur la sécurité nationale, sans date d'adoption.",
+      "details": "L'annonce. Le communiqué du gouvernement du 3 décembre 2026, publié sur gov.uk au nom du Cabinet Office et du ministre de la Sécurité Dan Jarvis, présente une « interdiction inédite ». Les hôpitaux, les écoles et les collectivités locales ne pourraient plus payer une rançon. Pour les infrastructures critiques, le texte parle d'une interdiction totale des paiements, avec pour exemples les centrales électriques et les pôles de transport. Le communiqué ne publie pas de liste complète de ces infrastructures.\n\nSignalement. Les entreprises privées moyennes et grandes devront signaler les attaques; les autres sont invitées à le faire. Selon le communiqué, plus de 300 organisations ont signalé l'an dernier par le service Report Fraud. Le gouvernement annonce 90 millions de livres pour aider les PME à accéder aux services du NCSC, et des cyber-officiers spécialisés pour les entreprises qui signalent à la police.\n\nLe document de 2025. La consultation du Home Office, publiée en juillet 2025, proposait trois mesures : une interdiction ciblée des paiements pour le secteur public et les opérateurs d'infrastructures critiques; un régime de prévention des paiements, avec notification préalable de l'intention de payer et blocage possible d'un paiement risquant de profiter à des criminels sanctionnés; un signalement obligatoire, avec un rapport initial dans les 72 heures suivant l'attaque, puis un rapport détaillé dans les 28 jours. Selon la réponse du gouvernement, 72 % des répondants soutenaient l'interdiction ciblée, et 63 % d'accord net soutenaient une obligation de signalement pour toutes les organisations et personnes. Le régime de prévention ne prévoyait aucune autorisation de payer.\n\nCe qui ne figure plus. Le communiqué de 2026 ne mentionne ni les délais de 72 heures et de 28 jours, ni le régime de prévention des paiements. Le recul vient de cet écart entre les deux textes : le communiqué ne l'annonce pas comme tel.\n\nCalendrier. Le communiqué annonce un plan d'action national en matière de cyber (National Cyber Action Plan) pour plus tard ce mois-ci. Les mesures doivent être intégrées au projet de loi sur la sécurité nationale, annoncé dans le discours du Trône. Aucune date d'adoption n'est donnée.\n\nInconnus. La déclaration écrite du ministre au Parlement, datée du 3 décembre 2026, n'a pas pu être lue : le site du Parlement refuse l'accès. Les délais de signalement de 2026 ne sont donc pas vérifiés. Le communiqué lu ne détaille pas la façon dont l'interdiction serait contrôlée.",
+      "tweet": "🇬🇧👁️ CYBER | Le gouvernement britannique annonce l'interdiction de payer une rançon pour les hôpitaux, les écoles, les collectivités et les infrastructures critiques.\n\nSelon son communiqué du 3 décembre 2026, les entreprises moyennes et grandes devront signaler les attaques.",
       "image": null,
       "apercu": {
         "url": "https://cms.therecord.media/uploads/London_electricity_9889741a93.jpg",
@@ -86647,11 +86831,14 @@
       "fiabilite": "elevee",
       "suspicion": 1,
       "anomalies": [
-        "Le contrôle avant paiement, prévu plus tôt, n'apparaît plus."
+        "Le communiqué de 2026 ne reprend pas les délais de signalement de 72 heures puis 28 jours, présents dans la consultation de 2025.",
+        "La liste des infrastructures visées n'est pas publiée; le communiqué ne donne que des exemples.",
+        "Le régime de prévention des paiements, décrit en 2025, ne figure pas dans le communiqué lu."
       ],
       "hypotheses": [
-        "Le gouvernement veut alléger la charge des entreprises.",
-        "Le permis de payer était trop difficile à appliquer."
+        "Le gouvernement veut alléger la charge des entreprises : le signalement obligatoire est limité aux entreprises moyennes et grandes.",
+        "Le régime de prévention, proposé en 2025, était peut-être difficile à appliquer; le communiqué ne l'explique pas.",
+        "Le communiqué vise à faire du Royaume-Uni « le pays le plus difficile au monde » pour les cyberattaques par rançongiciel; son effet sur les attaquants n'est pas démontré."
       ],
       "dossier": null,
       "tags": [
@@ -86661,16 +86848,31 @@
       ],
       "sources": [
         {
+          "titre": "Government to make UK hardest place in the world to conduct ransomware cyber attacks by introducing first-of-its-kind ban",
+          "media": "GOV.UK (Cabinet Office)",
+          "url": "https://www.gov.uk/government/news/government-to-make-uk-hardest-place-in-the-world-to-conduct-ransomware-cyber-attacks-by-introducing-first-of-its-kind-ban",
+          "date": "2026-12-03",
+          "nature": "origine"
+        },
+        {
+          "titre": "Government response to ransomware legislative proposals (réponse à la consultation du Home Office, publiée le 22 juillet 2025)",
+          "media": "GOV.UK (Home Office)",
+          "url": "https://www.gov.uk/government/consultations/ransomware-proposals-to-increase-incident-reporting-and-reduce-payments-to-criminals/outcome/government-response-to-ransomware-legislative-proposals-reducing-payments-to-cyber-criminals-and-increasing-incident-reporting-accessible",
+          "date": "2025-07-22",
+          "nature": "origine"
+        },
+        {
           "titre": "UK moves forward on ransomware ban, waters down reporting requirements",
           "media": "The Record",
           "url": "https://therecord.media/ransomware-united-kingdom-ban",
-          "date": "2026-12-03"
+          "date": "2026-12-03",
+          "nature": "signalement"
         }
       ],
       "suivi": "a-surveiller",
-      "origine": "import",
+      "origine": "reprise-origine",
       "cree": "2026-12-04T02:13:57.945Z",
-      "maj": "2026-12-04T02:14:37.475Z"
+      "maj": "2026-12-04T17:41:16.054Z"
     },
     {
       "id": "2026-12-03-uk-smyrtos-petrole-toujours-a-bord",
