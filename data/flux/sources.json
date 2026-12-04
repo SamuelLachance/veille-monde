@@ -39089,6 +39089,28 @@
    "url": "https://t.me/s/BorisNadezhdin",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "ukraine-or-t-me-3",
+   "nom": "Ukraine - Agence anticorruption (NAZK), Telegram officiel",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/NAZK_gov_ua",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-oblsud-sam-sudrf-ru",
+   "nom": "Russie - Tribunal régional de Samara, communiqués de presse",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://oblsud.sam.sudrf.ru/modules.php?name=press_dep",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }

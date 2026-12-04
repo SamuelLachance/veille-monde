@@ -9794,6 +9794,85 @@
       "maj": "2026-12-03T23:07:29.637Z"
     },
     {
+      "id": "2026-04-02-us-match-act-controles-puces-allies",
+      "date": "2026-04-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "États-Unis : un projet de loi fixe un délai de 150 jours pour aligner les contrôles des alliés sur les puces",
+      "resume": "Le projet de loi H.R. 8170, dit MATCH Act, a été déposé à la Chambre des représentants des États-Unis le 2 avril 2026, selon le texte officiel. Il prévoit que les responsables du Département du Commerce et du Département d'État doivent, dans un délai de 150 jours, certifier au Congrès que les pays alliés fournisseurs d'équipements de fabrication de semi-conducteurs ont adopté les mêmes contrôles d'exportation, ou transmettre la liste de ceux qui ne l'ont pas fait. Le texte vise les exportations vers la Chine, la Russie, l'Iran, Cuba et la Corée du Nord.",
+      "details": "Chronologie. Le projet de loi a été déposé le 2 avril 2026 à la Chambre des représentants, pendant la deuxième session du 119e Congrès. Le représentant Baumgartner en est le parrain principal, avec dix cosignataires. Il a été renvoyé à la commission des affaires étrangères. Le texte officiel ne mentionne aucune autre étape, et l'historique de la procédure n'a pas été lu lors de cette vérification.\n\nCe que prévoit le texte. Après l'adoption, les responsables du Commerce et du Département d'État doivent, dans les 60 jours, établir la liste des équipements et installations visés (art. 3(a)). Le texte demande aussi d'engager des démarches auprès des pays alliés fournisseurs pour qu'ils adoptent des contrôles nationaux équivalents (art. 3(b)). Il fixe ensuite un délai de 150 jours : publier des règlements, puis certifier au Congrès que ces pays ont mis en place les contrôles requis, ou transmettre la liste de ceux qui ne l'ont pas fait (art. 3(c)). À défaut, des règlements étendraient la juridiction américaine aux équipements exportés depuis ces pays et imposeraient des licences avec politique de refus pour la maintenance dans certaines installations. Le délai peut être prolongé une seule fois, de 90 jours au plus, pour raisons de sécurité nationale (art. 3(d)). Les mesures cessent de produire effet cinq ans après l'adoption (art. 3(h)).\n\nPays et entreprises. Le texte vise les exportations vers la Chine, y compris Hong Kong et Macao, Cuba, l'Iran, la Corée du Nord et la Russie (art. 3(i)(5)). Une déclaration de sens du Congrès cite des entreprises, dont Huawei, SMIC, YMTC et CXMT (art. 2, point 6).\n\nRéactions rapportées (signalement). Le 4 décembre 2026, Politico Europe rapporte que le premier ministre néerlandais, Rob Jetten, juge ce texte exceptionnellement peu judicieux et inutile, et qu'il s'agit d'une première protestation commune des pays de l'UE à Washington. Le lien n'a pas pu être ouvert et ces déclarations n'ont pas été retrouvées à leur source : elles ne figurent ici qu'à titre de signalement.\n\nInconnus. Le texte ne nomme ni les Pays-Bas, ni le Japon, ni l'Union européenne. Le calendrier d'examen et l'état d'avancement au 4 décembre 2026 n'ont pas été vérifiés. Les règlements qui définiraient les contrôles à aligner ne sont pas publiés avec ce texte.",
+      "tweet": "🇺🇸🇨🇳👁️ INNOVATION | Un projet de loi américain vise les machines de fabrication de puces exportées vers la Chine.\n\nSelon le texte officiel, Washington doit certifier dans 150 jours que ses alliés ont suivi, ou nommer ceux qui ne l'ont pas fait.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Capitol_Building_Full_View.jpg/1280px-Capitol_Building_Full_View.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+        "licence": "Public domain",
+        "credit": "Noclip",
+        "alt": "Façade ouest du Capitole des États-Unis, siège du Congrès, sous un ciel bleu."
+      },
+      "apercu": {
+        "url": "https://www.politico.eu/cdn-cgi/image/width=1200,height=630,fit=crop,quality=80,onerror=redirect/wp-content/uploads/2026/12/04/14496052-scaled.jpg",
+        "page": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/",
+        "media": "Politico Europe",
+        "droits": "EPA",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": "DC",
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77.01,
+      "categorie": "innovation",
+      "acteurs": [
+        "Congrès des États-Unis (projet de loi H.R. 8170, parrain principal : le représentant Baumgartner)"
+      ],
+      "cibles": [
+        "Secteur des semi-conducteurs (équipements de fabrication)",
+        "Entreprises citées dans une déclaration de sens du Congrès, dont Huawei, SMIC, YMTC et CXMT"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Les obligations visent les pays alliés fournisseurs, mais le texte ne les nomme pas : leur liste dépendrait de la certification prévue à 150 jours.",
+        "Les contrôles à aligner renvoient à des règlements à venir (art. 3(c)(1)), dont le contenu ne figure pas dans le texte."
+      ],
+      "hypotheses": [
+        "Une loi ordinaire de contrôle des exportations de technologies sensibles, débattue en commission, sans lien avec une opération clandestine.",
+        "Un levier de négociation avec les alliés fournisseurs d'équipements, qui devraient aligner leurs contrôles ou figurer sur la liste transmise au Congrès.",
+        "Un texte qui peut être modifié en commission ou ne pas être adopté sous cette forme."
+      ],
+      "dossier": null,
+      "tags": [
+        "semi-conducteurs",
+        "contrôle des exportations",
+        "Chine",
+        "Congrès américain",
+        "MATCH Act"
+      ],
+      "sources": [
+        {
+          "titre": "H.R. 8170, Multilateral Alignment of Technology Controls on Hardware Act (MATCH Act), texte du projet de loi, 119e Congrès",
+          "media": "GovInfo (Congrès des États-Unis)",
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8170ih/html/BILLS-119hr8170ih.htm",
+          "date": "2026-04-02",
+          "nature": "origine"
+        },
+        {
+          "titre": "Dutch PM slams US bill on chip export controls",
+          "media": "Politico Europe",
+          "url": "https://www.politico.eu/article/exceptionally-unwise-dutch-pm-jetten-slams-us-bill-chip-export-controls-match-act/",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.348Z",
+      "maj": "2026-12-04T19:55:54.511Z"
+    },
+    {
       "id": "2026-04-03-fr-pnat-huit-procedures-terrorisme-etat",
       "date": "2026-04-05",
       "date_precision": "jour",
@@ -27503,6 +27582,108 @@
       "maj": "2026-12-04T00:34:31.168Z"
     },
     {
+      "id": "2026-09-07-de-exportations-armes-israel-deuxieme-trimestre-2026",
+      "date": "2026-09-07",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Allemagne : environ 735,76 millions d’euros d’armes autorisées pour Israël au deuxième trimestre 2026",
+      "resume": "Dans une réponse à une question du groupe Die Linke, le gouvernement fédéral allemand indique avoir accordé des autorisations définitives d’exportation d’armement vers Israël pour environ 735,76 millions d’euros entre le 1er avril et le 30 juin 2026. Le Bundestag a publié cette réponse le 7 septembre 2026 (hib 689/2026), et le gouvernement précise que les chiffres sont provisoires. Des médias rapportent en décembre un total de plus de 900 millions d’euros pour les neuf premiers mois de 2026, chiffre qu’aucun document officiel lu ne confirme à ce stade.",
+      "details": "Chronologie. Le groupe Die Linke a déposé une petite interpellation (Kleine Anfrage 21/7457) auprès du gouvernement fédéral. La réponse (Drucksache 21/7784, « Waffenexporte nach Israel im zweiten Quartal 2026 ») couvre la période du 1er avril au 30 juin 2026. Le Bundestag l’a publiée le 7 septembre 2026 (hib 689/2026).\n\nChiffres officiels. Le gouvernement indique des autorisations définitives d’exportation vers Israël pour environ 735,76 millions d’euros sur ce trimestre. Il précise que les chiffres sont provisoires, « vorläufige Zahlen, die sich noch ändern könnten », et qu’il peut refuser certaines informations pour des raisons de secret d’État.\n\nTrimestres précédents. La réponse du 19 mai 2026 (hib 410/2026, Drucksache 21/5906) indique 63 589 742 euros pour la période du 1er janvier au 31 mars 2026, et 103 804 460 euros pour novembre et décembre 2025.\n\nCe que la presse rapporte sans origine retrouvée. Milliyet attribue à une réponse du ministère fédéral de l’Économie et de l’Énergie un total de 903 millions d’euros pour les neuf premiers mois de 2026; Anadolu reprend ce chiffre. Ultra Palestine cite 104 millions pour le troisième trimestre et une projection d’environ 1 milliard d’euros d’ici fin 2026, d’après Haaretz. Aucun de ces chiffres ne figure dans les documents officiels lus. Additionnés, 63,59 + 735,76 + 104 millions donnent environ 903 millions : le total de presse semble donc une somme de trimestres, dont le troisième n’est pas attesté.\n\nAutres réponses. La réponse du 28 septembre 2026 (Drucksache 21/8141, hib 753/2026, question de Die Linke 21/7736) porte sur les États-Unis et Israël. Elle ne donne aucun montant : le gouvernement dit ne pas pouvoir indiquer si des armes de guerre ont été livrées entre le 1er mars et le 30 juin 2026, invoquant le secret commercial.\n\nInconnu. Montants réellement livrés (et non seulement autorisés), liste des matériels, destinataires finaux, chiffres officiels du troisième trimestre et des neuf premiers mois.",
+      "tweet": "🇩🇪🇮🇱👁️ GUERRE | L'Allemagne a autorisé des exportations d'armes vers Israël pour environ 735,76 millions d'euros au deuxième trimestre 2026.\n\nChiffre provisoire, selon une réponse du gouvernement fédéral au Bundestag.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Reichstagsgeb%C3%A4ude_von_Westen.jpg/1280px-Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Reichstagsgeb%C3%A4ude_von_Westen.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Jörg Braukmann",
+        "alt": "Le Reichstag à Berlin, siège du Bundestag, vu de l’ouest."
+      },
+      "apercu": {
+        "url": "https://www.bundestag.de/resource/blob/710792/1412e3a264dedb70095c5662743aee3e/adler.png",
+        "page": "https://www.bundestag.de/presse/hib/kurzmeldungen-1210752",
+        "media": "Bundestag (hib)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "allemagne",
+      "territoire": "interieur",
+      "lieu": "Berlin",
+      "province": "BE",
+      "pays": "Allemagne",
+      "lat": 52.52,
+      "lon": 13.405,
+      "categorie": "guerre",
+      "acteurs": [
+        "Gouvernement fédéral allemand"
+      ],
+      "cibles": [
+        "Israël (pays destinataire des autorisations)"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le trimestre d’avril à juin 2026 (735,76 millions d’euros) dépasse à lui seul les montants lus pour les périodes précédentes : 63,59 millions au premier trimestre 2026, 103,8 millions pour novembre et décembre 2025.",
+        "Le gouvernement présente ses chiffres comme provisoires et se réserve de taire certaines données.",
+        "Les autorisations ne disent pas les livraisons : pour la période de mars à juin 2026, le gouvernement ne peut pas dire si des armes de guerre ont été livrées à Israël ou aux États-Unis.",
+        "Le chiffre de neuf mois publié par la presse n’apparaît dans aucune réponse officielle lue."
+      ],
+      "hypotheses": [
+        "Quelques contrats importants signés pendant le même trimestre, sans changement général de politique.",
+        "Une reprise des autorisations après la levée de restrictions partielles en 2025, rapportée par la presse et non vérifiée dans les documents officiels.",
+        "Un écart de méthode : autorisations, livraisons et chiffres de presse ne mesurent pas la même chose."
+      ],
+      "dossier": null,
+      "tags": [
+        "Israël",
+        "exportations d’armes",
+        "Bundestag",
+        "Die Linke",
+        "autorisations",
+        "aide militaire"
+      ],
+      "sources": [
+        {
+          "titre": "Waffenexporte nach Israel im zweiten Quartal 2026 (hib 689/2026, Bundestag, 7 septembre 2026)",
+          "media": "Bundestag (hib)",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1210752",
+          "date": "2026-09-07",
+          "nature": "origine"
+        },
+        {
+          "titre": "Waffenexporte nach Israel (hib 410/2026, Bundestag, 19 mai 2026; Drucksache 21/5906)",
+          "media": "Bundestag (hib)",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1178776",
+          "date": "2026-05-19",
+          "nature": "origine"
+        },
+        {
+          "titre": "Rüstungsexporte in die USA und nach Israel (hib 753/2026, Bundestag, 28 septembre 2026; Drucksache 21/8141)",
+          "media": "Bundestag (hib)",
+          "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1218034",
+          "date": "2026-09-28",
+          "nature": "origine"
+        },
+        {
+          "titre": "Almanya’dan İsrail’e rekor silah desteği (titre original en turc)",
+          "media": "Milliyet",
+          "url": "https://www.milliyet.com.tr/rss/rssnew/7714351",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "Ventes d’armes à Israël : 903 millions d’euros en neuf mois (titre original en arabe)",
+          "media": "Anadolu (arabe)",
+          "url": "https://www.aa.com.tr/ar/%D8%AF%D9%88%D9%84%D9%8A/%D8%A3%D9%84%D9%85%D8%A7%D9%86%D9%8A%D8%A7-%D8%AA%D9%88%D8%A7%D9%81%D9%82-%D8%B9%D9%84%D9%89-%D8%B5%D8%A7%D8%AF%D8%B1%D8%A7%D8%AA-%D8%A3%D8%B3%D9%84%D8%AD%D8%A9-%D9%84%D8%A5%D8%B3%D8%B1%D8%A7%D8%A6%D9%8A%D9%84-%D8%A8%D9%80903-%D9%85%D9%84%D8%A7%D9%8A%D9%8A%D9%86-%D9%8A%D9%88%D8%B1%D9%88-%D9%81%D9%8A-9-%D8%A3%D8%B4%D9%87%D8%B1/4148298",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.350Z",
+      "maj": "2026-12-04T19:55:54.772Z"
+    },
+    {
       "id": "2026-09-09-fi-enquete-drones-ukrainiens-close",
       "date": "2026-09-09",
       "date_precision": "jour",
@@ -28691,6 +28872,85 @@
       "origine": "reprise-origine",
       "cree": "2026-12-04T00:33:35.229Z",
       "maj": "2026-12-04T18:25:19.378Z"
+    },
+    {
+      "id": "2026-09-17-ru-samara-verdict-penal-resident-finlande",
+      "date": "2026-09-17",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Russie : verdict pénal à Samara, dans une affaire qui viserait un résident de Finlande (selon la presse)",
+      "resume": "Le tribunal régional de Samara (Russie) a rendu un verdict pénal le 17 septembre 2026 dans le dossier 2-35/2026, selon sa fiche publique, où un recours est enregistré le 6 octobre. Cette fiche ne précise ni l'infraction ni la peine. Selon Hufvudstadsbladet, qui reprend une enquête de Novaya Gazeta Europe, l'homme, établi en Finlande depuis trente ans, aurait été condamné à la prison à vie pour trahison après avoir combattu pour l'Ukraine.",
+      "details": "Le dossier officiel. La fiche du tribunal régional de Samara classe le dossier 2-35/2026 parmi les affaires pénales. Elle indique une réception le 15 juin 2026, un examen par un juge unique, une dizaine d'étapes jusqu'au 17 septembre 2026, et la mention « Вынесен ПРИГОВОР » (verdict rendu) à cette date. Le 6 octobre 2026, un recours (appel) est enregistré et accepté pour examen. La fiche n'affiche ni l'infraction, ni la peine, ni la date d'audience en appel.\n\nCe que rapporte la presse. Selon Hufvudstadsbladet (4 décembre 2026), l'homme a vécu en Finlande pendant trente ans. Il aurait combattu pour l'Ukraine après l'invasion de 2022, puis serait allé en Afrique travailler comme garde. Arrêté au Burkina Faso quelques mois plus tard, il aurait été transféré en secret en Russie, où il aurait été soumis à la torture. Selon Novaya Gazeta Europe, citée par le journal, il a été condamné à la prison à vie pour trahison.\n\nCe qui reste inconnu. Aucun communiqué du tribunal, du Comité d'enquête russe ou du ministère des Affaires étrangères finlandais n'a été trouvé. Rien dans la fiche publique ne relie explicitement ce dossier à l'homme décrit par la presse. L'arrestation au Burkina Faso, le transfert et les mauvais traitements ne sont confirmés par aucune source officielle lue.",
+      "tweet": "🇷🇺👁️ RÉPRESSION | Un tribunal de Samara, en Russie, a rendu un verdict pénal le 17 septembre 2026. La fiche publique ne précise ni l'infraction ni la peine.\n\nSelon cette fiche, un appel a été enregistré le 6 octobre.",
+      "image": null,
+      "apercu": {
+        "url": "https://static.bonniernews.se/ba/96d97bb5-353f-41f7-83ca-ed2d5dfe1046.jpeg?crop=4000%2C2250%2Cx0%2Cy209&width=1200&format=pjpg&auto=avif",
+        "page": "https://www.hbl.fi/varlden/helsingforsbo-domd-till-livstid-i-ryssland-stred-for-ukraina/",
+        "media": "Hufvudstadsbladet",
+        "droits": "AFP",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "finlande",
+      "territoire": "etranger",
+      "lieu": "Samara",
+      "province": null,
+      "pays": "Russie",
+      "lat": 53.2,
+      "lon": 50.15,
+      "categorie": "canadiens-etranger",
+      "acteurs": [
+        "Tribunal régional de Samara (Russie), selon la fiche publique",
+        "Autorités russes (présumées, selon la presse)"
+      ],
+      "cibles": [
+        "Un homme établi en Finlande, ex-combattant pour l'Ukraine (selon la presse)"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "La presse publie l'affaire en décembre 2026, environ trois mois après le verdict du 17 septembre.",
+        "La fiche officielle ne donne ni le nom, ni l'infraction, ni la peine : aucun document lu ne relie explicitement ce dossier à l'homme décrit par la presse.",
+        "Le récit d'une arrestation au Burkina Faso suivie d'un transfert secret vers la Russie ne repose sur aucune source officielle lue.",
+        "Les informations de presse reprennent une même enquête de Novaya Gazeta Europe : aucune deuxième source indépendante n'a été lue.",
+        "L'accusation de trahison visant un ancien combattant volontaire n'est expliquée par aucune pièce publique lue."
+      ],
+      "hypotheses": [
+        "Procès pénal ordinaire contre un ancien combattant pour l'Ukraine, sans opération clandestine établie : la condamnation serait réelle, l'enlèvement allégué non prouvé.",
+        "Récit exagéré ou mal rapporté par la presse, à partir de témoignages non vérifiés.",
+        "Dossier de Samara sans rapport avec l'homme décrit : seules la date et le tribunal rapprochent les deux.",
+        "Peine ou qualification modifiées en appel, le recours ayant été accepté le 6 octobre."
+      ],
+      "dossier": null,
+      "tags": [
+        "Russie",
+        "Finlande",
+        "Ukraine",
+        "trahison",
+        "tribunal de Samara",
+        "Burkina Faso",
+        "détention à l'étranger"
+      ],
+      "sources": [
+        {
+          "titre": "Dossier 2-35/2026 : fiche publique du tribunal régional de Samara (verdict du 17.09.2026, recours du 06.10.2026)",
+          "media": "Tribunal régional de Samara (Самарский областной суд)",
+          "url": "https://oblsud.sam.sudrf.ru/modules.php?name=sud_delo&name_op=case&_id=47823730&_uid=8b7ae2e0-8f12-4403-a050-3cd868c9d94c&_deloId=1540006&_caseType=0&_new=0&srv_num=1",
+          "date": "2026-09-17",
+          "nature": "origine"
+        },
+        {
+          "titre": "Helsingforsbo dömd till livstid i Ryssland – stred för Ukraina",
+          "media": "Hufvudstadsbladet",
+          "url": "https://www.hbl.fi/varlden/helsingforsbo-domd-till-livstid-i-ryssland-stred-for-ukraina/",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.350Z",
+      "maj": "2026-12-04T19:55:54.729Z"
     },
     {
       "id": "2026-09-17-sa-mort-commentaire-facebook",
@@ -38257,6 +38517,67 @@
       "maj": "2026-12-04T18:25:31.347Z"
     },
     {
+      "id": "2026-11-16-ru-confiscation-biens-ancien-vice-ministre-krasnodar",
+      "date": "2026-11-16",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Russie : la justice confirme la saisie des biens d'un ancien premier vice-ministre du Kraï de Krasnodar",
+      "resume": "Selon le communiqué du Quatrième tribunal de cassation de justice générale, publié le 16 novembre 2026, la chambre civile a confirmé la saisie au profit de l'État des biens d'un ancien premier vice-ministre des Ressources naturelles du Kraï de Krasnodar, de ses proches et de personnes de confiance. Les biens visés valent 76,6 millions de roubles, et une somme de 29,8 millions de roubles est aussi saisie, équivalente à des biens cédés. Le tribunal dit que ces biens ont été obtenus en violation de la législation anticorruption.",
+      "details": "La chronologie. En mars 2026, le tribunal de district d'Oktiabrski, à Krasnodar, ordonne la saisie d'un terrain à Gorjatchi Kliutch, de trois appartements à Krasnodar, de quatre voitures de luxe et d'une place de stationnement, pour une valeur totale de 76,6 millions de roubles. La même décision porte sur 29,8 millions de roubles, somme que le communiqué présente comme équivalente à la valeur de biens cédés.\n\nLes décisions. La cour d'appel confirme la saisie. Selon le communiqué daté du 16 novembre 2026, le Quatrième tribunal de cassation de justice générale juge les décisions de première et de deuxième instance légales et fondées, et rejette les recours des défendeurs.\n\nQui dit quoi. Le tribunal affirme que les biens appartenaient en fait à l'ancien responsable et ont été obtenus en violation de la législation anticorruption. Le communiqué ne publie ni les pièces du dossier ni les arguments des défendeurs.\n\nÉtat judiciaire. Il s'agit d'une affaire civile de confiscation. Le communiqué ne mentionne aucune procédure pénale. Les décisions ont été maintenues en cassation.\n\nInconnu. Le communiqué ne nomme ni l'ancien responsable ni ses proches. Il ne décrit pas les faits de corruption à l'origine du dossier, ni la nature exacte des biens cédés.",
+      "tweet": "🇷🇺👁️ CORRUPTION | Un tribunal russe confirme la saisie des biens d'un ancien premier vice-ministre du Kraï de Krasnodar.\n\nSelon le communiqué, ces biens valent 76,6 millions de roubles, dans une procédure civile.",
+      "image": null,
+      "apercu": null,
+      "veille": "russie",
+      "territoire": "interieur",
+      "lieu": "Krasnodar",
+      "province": "KDA",
+      "pays": "Russie",
+      "lat": 45.04,
+      "lon": 38.98,
+      "categorie": "corruption",
+      "acteurs": [
+        "Ancien premier vice-ministre des Ressources naturelles du Kraï de Krasnodar (non nommé dans le communiqué), ses proches et ses personnes de confiance"
+      ],
+      "cibles": [
+        "Administration des ressources naturelles du Kraï de Krasnodar"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le communiqué décrit une procédure civile de saisie sans dire quelle infraction de corruption a été jugée.",
+        "La somme de 29,8 millions de roubles n'est pas détaillée : le communiqué ne dit pas quels biens elle représente.",
+        "Le communiqué ne dit pas si une enquête pénale vise l'ancien responsable ou ses proches."
+      ],
+      "hypotheses": [
+        "Une confiscation de routine : les tribunaux russes publient régulièrement des décisions de saisie liées à la lutte anticorruption.",
+        "Une affaire de corruption réelle, traitée par la voie civile, qui ne suppose pas de condamnation pénale.",
+        "Une affaire à motivation politique, ce que le communiqué ne permet pas d'écarter."
+      ],
+      "dossier": null,
+      "tags": [
+        "corruption",
+        "confiscation",
+        "cassation",
+        "Krasnodar",
+        "procédure civile",
+        "anticorruption"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué du Quatrième tribunal de cassation de justice générale du 16 novembre 2026 : cassation confirme la saisie des biens de l'ancien premier vice-ministre des Ressources naturelles du Kraï de Krasnodar",
+          "media": "Quatrième tribunal de cassation de justice générale (Russie)",
+          "url": "https://4kas.sudrf.ru/modules.php?name=press_dep&op=1&did=470",
+          "date": "2026-11-16",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.351Z",
+      "maj": "2026-12-04T19:55:37.351Z"
+    },
+    {
       "id": "2026-11-17-manuchekhri-coupable-soutien-ei-brooklyn",
       "date": "2026-11-17",
       "date_precision": "jour",
@@ -39348,6 +39669,94 @@
       "origine": "rapports",
       "cree": "2026-12-03T20:30:07.019Z",
       "maj": "2026-12-03T23:07:44.210Z"
+    },
+    {
+      "id": "2026-11-20-decret-entrepreneurs-federaux-congres",
+      "date": "2026-11-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "États-Unis : un décret impose aux entrepreneurs fédéraux de passer par la Maison-Blanche avant de répondre au Congrès",
+      "resume": "Le décret 14438, intitulé « Protecting the Executive's Privileges and Enhancing Efficiencies in Federal Contracting », signé le 20 novembre 2026 selon le texte publié par la Maison-Blanche, oblige les entrepreneurs et sous-traitants fédéraux à informer la Maison-Blanche et l'agence contractante de toute demande du Congrès touchant leurs travaux avec l'exécutif, et à retenir les communications que l'exécutif juge protégées. Les manquements peuvent entraîner la résiliation des contrats, leur suspension ou l'exclusion. Le 4 décembre 2026, les élus démocrates Jamie Raskin (Chambre) et Richard Blumenthal (Sénat) demandent au président de révoquer ce décret, selon leur communiqué, et estiment que des représailles contre ces entrepreneurs pourraient violer les lois RICO sur l'intimidation et la subornation de témoins.",
+      "details": "Chronologie. Le 20 novembre 2026, le président signe le décret. Section 2 : les entrepreneurs doivent informer immédiatement la Maison-Blanche et l'agence contractante de toute demande du Congrès, présente ou future, portant sur leurs communications ou leurs travaux avec l'exécutif, et suivre les instructions de retenue des communications jugées protégées par le privilège de l'exécutif. Les agences doivent coordonner la réponse avec la Maison-Blanche, y compris pour invoquer les privilèges, et imposer les mêmes obligations aux sous-traitants. Section 3 : le Bureau de la gestion et du budget doit publier des orientations, sans délai fixé. Section 4 : en cas de manquement, les agences examinent les mesures à prendre, dont la résiliation ou l'annulation des contrats et la suspension ou l'exclusion des entrepreneurs. Le texte ne fixe pas de date d'entrée en vigueur distincte et renvoie au droit applicable et aux crédits disponibles. Le 4 décembre 2026, le communiqué de la commission judiciaire démocrate de la Chambre, adressé à Donald Trump et à deux responsables de l'administration, demande la révocation immédiate du décret et avance que les menaces contre les entrepreneurs pourraient violer les lois RICO sur l'intimidation et la subornation de témoins. Le titre du communiqué présente les deux élus comme futurs présidents de commissions, son corps du texte comme membres de la minorité : la fiche retient le corps du texte pour la fonction actuelle. Ce qui reste inconnu : les orientations de l'OMB, la réaction des entrepreneurs concernés, et l'existence de cas de sanction.",
+      "tweet": "Un entrepreneur fédéral qui répond au Congrès sans prévenir la Maison-Blanche risque de perdre son contrat.\n\nLe décret du 20 novembre le prévoit, selon le texte officiel. Des élus démocrates disent que les représailles pourraient violer la loi RICO.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/North_Portico_of_the_White_House_photo_Don_Ramey_Logan.jpg/1280px-North_Portico_of_the_White_House_photo_Don_Ramey_Logan.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:North_Portico_of_the_White_House_photo_Don_Ramey_Logan.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Don Ramey Logan",
+        "alt": "La façade nord de la Maison-Blanche, avec la statue équestre d'Andrew Jackson au premier plan."
+      },
+      "apercu": {
+        "url": "https://democrats-judiciary.house.gov/sites/evo-subsites/democrats-judiciary.house.gov/files/evo-media-image/social-card.jpg",
+        "page": "https://democrats-judiciary.house.gov/media-center/press-releases/incoming-chairs-raskin-and-blumenthal-warn-trump-and-administration-officials-that-threats-of-reprisal-against-federal-contractors-may-violate-rico-statutes-prohibiting-witness-intimidation-and-tampering",
+        "media": "Commission judiciaire de la Chambre, minorité démocrate (communiqué)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington, D.C.",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.8977,
+      "lon": -77.0365,
+      "categorie": "politique",
+      "acteurs": [
+        "Maison-Blanche (président Donald Trump)"
+      ],
+      "cibles": [
+        "Entrepreneurs et sous-traitants fédéraux",
+        "Commissions de contrôle du Congrès"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Le décret fait passer par l'exécutif les réponses des entrepreneurs aux demandes du Congrès, avant qu'elles ne soient transmises.",
+        "Le titre et la section 2 étendent le privilège de l'exécutif à des communications d'entreprises privées et de sous-traitants; les sections lues n'en précisent pas le fondement juridique.",
+        "Les sanctions (résiliation, suspension, exclusion) donnent à l'exécutif un levier économique sur les réponses données au Congrès.",
+        "Aucune date d'entrée en vigueur n'est fixée, alors que les obligations de la section 2 sont décrites comme immédiates."
+      ],
+      "hypotheses": [
+        "Coordination juridique : l'administration veut centraliser les réponses sur les documents sensibles et les privilèges avant toute divulgation, une pratique connue dans les conflits entre pouvoirs.",
+        "Protection d'informations classifiées ou de secrets commerciaux de sous-traitants, qui pourrait justifier une coordination sans intention d'intimider.",
+        "Conflit juridique durable : la portée du décret pourrait relever des tribunaux plutôt que de l'application administrative."
+      ],
+      "dossier": null,
+      "tags": [
+        "décret présidentiel",
+        "Congrès",
+        "privilège de l'exécutif",
+        "entrepreneurs fédéraux",
+        "RICO"
+      ],
+      "sources": [
+        {
+          "titre": "Protecting the Executive's Privileges and Enhancing Efficiencies in Federal Contracting (décret 14438)",
+          "media": "Maison-Blanche (whitehouse.gov)",
+          "url": "https://www.whitehouse.gov/presidential-actions/2026/11/protecting-the-executives-privileges-and-enhancing-efficiencies-in-federal-contracting/",
+          "date": "2026-11-20",
+          "nature": "origine"
+        },
+        {
+          "titre": "Incoming Chairs Raskin and Blumenthal Warn Trump and Administration Officials That Threats of Reprisal Against Federal Contractors May Violate RICO Statutes Prohibiting Witness Intimidation and Tampering",
+          "media": "Commission judiciaire de la Chambre, minorité démocrate (communiqué)",
+          "url": "https://democrats-judiciary.house.gov/media-center/press-releases/incoming-chairs-raskin-and-blumenthal-warn-trump-and-administration-officials-that-threats-of-reprisal-against-federal-contractors-may-violate-rico-statutes-prohibiting-witness-intimidation-and-tampering",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Article de CityNews Calgary sur la demande de révocation du décret (signalement)",
+          "media": "CityNews Calgary",
+          "url": "https://calgary.citynews.ca/2026/12/04/democrats-ask-trump-to-rescind-executive-order-on-federal-contractors-they-call-a-mob-boss-tactic/",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.350Z",
+      "maj": "2026-12-04T19:55:54.459Z"
     },
     {
       "id": "2026-11-20-dz-naama-deux-marocains-tues",
@@ -41927,6 +42336,68 @@
       "origine": "reprise-origine",
       "cree": "2026-12-03T19:13:15.731Z",
       "maj": "2026-12-04T18:25:14.516Z"
+    },
+    {
+      "id": "2026-11-27-ru-donetsk-fsb-drones-trahison",
+      "date": "2026-11-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Donetsk : le FSB dit avoir déjoué un attentat par drones contre un militaire russe",
+      "resume": "Le 27 novembre 2026, le FSB a publié un communiqué selon lequel il a arrêté à Donetsk une femme accusée d'avoir, pour le compte de services ukrainiens, surveillé un militaire russe en vue d'un attentat par drones. Selon ce communiqué, la femme est poursuivie pour trahison d'État et placée en détention provisoire par un tribunal. Le communiqué ne présente aucune preuve publique.",
+      "details": "Chronologie. Selon le communiqué du FSB, publié le 27 novembre 2026 sur le portail du Comité antiterroriste national (NAC), une femme née en 1997, ancienne résidente de Volnovakha, a été contactée via Telegram par des représentants des services ukrainiens, puis a échangé avec eux sur WhatsApp.\n\nActivités alléguées. Elle leur aurait transmis des informations sur le déploiement d'unités des forces armées russes dans les municipalités de Volnovakha et de Marioupol. Sur instruction de ses contrôleurs, elle se serait installée à Donetsk et aurait surveillé le domicile d'une cible, puis transmis ses déplacements et ceux de ses véhicules.\n\nAttentat allégué. Selon le communiqué, trois drones « Baba Yaga » chargés d'engins explosifs artisanaux auraient été envoyés contre la cible. Ils auraient été brouillés par la guerre électronique, puis désamorcés par des spécialistes du FSB.\n\nProcédure. Le FSB l'a arrêtée à l'issue de mesures opérationnelles de recherche. Son service d'enquête en Donetsk a ouvert une procédure pour trahison d'État (article 275 du Code pénal russe), et un tribunal a ordonné sa détention provisoire.\n\nCe qui reste inconnu. Le communiqué ne nomme pas la cible et la décrit tantôt comme un haut gradé militaire, tantôt comme un agent d'un service de sécurité. Il ne publie aucune preuve. Aucune vérification indépendante n'a été trouvée. Ce sont les allégations du FSB; la présomption d'innocence s'applique.",
+      "tweet": "🇷🇺🇺🇦👁️ ESPIONNAGE | Une femme est accusée à Donetsk d'avoir surveillé un militaire russe pour l'Ukraine, selon le FSB.\n\nDes drones piégés auraient été brouillés. Aucune preuve n'est publiée (communiqué du FSB, 27 novembre).",
+      "image": null,
+      "apercu": null,
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Donetsk (région de Donetsk, occupée)",
+      "province": "DO",
+      "pays": "Ukraine",
+      "lat": 48.0159,
+      "lon": 37.8028,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Services de renseignement ukrainiens, selon le FSB"
+      ],
+      "cibles": [
+        "Militaire russe non identifié, selon le FSB"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "faible",
+      "suspicion": 4,
+      "anomalies": [
+        "Le communiqué ne présente aucune preuve publique : ni document, ni élément de procédure rendu public.",
+        "La cible reste non identifiée; le texte la qualifie tantôt de haut gradé militaire, tantôt d'agent d'un service de sécurité.",
+        "Le mode opératoire (trois drones brouillés puis désamorcés) n'est étayé par aucun élément public.",
+        "Le récit vient d'une partie au conflit qui accuse des services adverses d'une opération qu'elle dit avoir déjouée."
+      ],
+      "hypotheses": [
+        "Affaire réelle, mais racontée par le FSB selon sa propre version des faits.",
+        "Contacts ordinaires sur Telegram, requalifiés en trahison et en projet d'attentat.",
+        "Affaire réelle dans ses grandes lignes, avec une implication et un projet d'attentat exagérés.",
+        "Communication destinée à justifier des arrestations et des poursuites pour trahison dans une zone occupée."
+      ],
+      "dossier": null,
+      "tags": [
+        "FSB",
+        "Donetsk",
+        "recrutement",
+        "drones",
+        "trahison"
+      ],
+      "sources": [
+        {
+          "titre": "Donetsk : un attentat contre un militaire russe prévenu, selon le FSB (communiqué)",
+          "media": "Comité antiterroriste national (NAC), communiqué du FSB",
+          "url": "https://nac.gov.ru/view/01a21ec8-dcc7-7a09-ae04-d5f7d140c34c",
+          "date": "2026-11-27",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.350Z",
+      "maj": "2026-12-04T19:55:37.350Z"
     },
     {
       "id": "2026-11-27-ua-ukrainska-pravda-filatures",
@@ -46424,6 +46895,86 @@
       "maj": "2026-12-04T15:34:50.139Z"
     },
     {
+      "id": "2026-12-03-ca-cyberattaque-affaires-mondiales-exportations",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Canada : Affaires mondiales Canada confirme une intrusion dans son système de contrôle des exportations",
+      "resume": "Affaires mondiales Canada a confirmé une importante atteinte à la sécurité, rapidement maîtrisée, selon la mise à jour du gouvernement du Canada datée du 3 décembre 2026. Le ministère a averti immédiatement les personnes et organisations touchées, et son système de contrôle des exportations, appelé NCEDD, est de nouveau opérationnel. Par précaution, le portail de recrutement des Forces armées canadiennes a été mis hors ligne après la détection d’une activité suspecte par le Centre de la sécurité des télécommunications; une analyse plus poussée n’a confirmé aucune violation de données.",
+      "details": "Chronologie. La mise à jour est datée d’Ottawa, le 3 décembre 2026. Elle ne donne ni la date de l’intrusion ni le nombre de personnes ou d’organisations touchées.\n\nQui dit quoi. Le texte officiel désigne Affaires mondiales Canada comme la victime. Il ne nomme aucun auteur ni aucun État. Il décrit en termes généraux des auteurs de menace qui visent régulièrement les réseaux gouvernementaux pour perturber des activités ou obtenir de l’information sans autorisation. Juno News (signalement) écrit que le Centre de la sécurité des télécommunications a refusé de dire s’il soupçonne des acteurs étrangers ou liés à un État; le texte officiel ne dit rien de tel.\n\nPortail de recrutement. Mis hors ligne à titre préventif après la détection d’une activité suspecte par le Centre de la sécurité des télécommunications. Une analyse plus poussée n’a confirmé aucune violation de données. Le texte ne dit pas s’il est de nouveau en ligne.\n\nÉtat judiciaire. Le texte ne mentionne ni enquête publique ni accusation.\n\nInconnu. Date de l’intrusion, moyen d’accès, données éventuellement consultées, auteur, durée de l’interruption du système de contrôle des exportations.",
+      "tweet": "🇨🇦👁️ CYBERATTAQUE | Une intrusion a touché le système de contrôle des exportations d’Affaires mondiales Canada.\n\nLe portail de recrutement de l’armée canadienne a été mis hors ligne par précaution, sans violation de données (gouvernement du Canada).",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/125_Sussex_Drive_-_02.jpg/1280px-125_Sussex_Drive_-_02.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:125_Sussex_Drive_-_02.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Jeangagnon",
+        "alt": "Le bâtiment Lester B. Pearson, au 125 Sussex Drive à Ottawa, siège d’Affaires mondiales Canada."
+      },
+      "apercu": {
+        "url": "https://substackcdn.com/image/fetch/$s_!aWK_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Faedbf13a-f4fd-4d19-9e03-eaeeca515129_1732x908.png",
+        "page": "https://www.junonews.com/p/cybersecurity-institute-wont-name-suspected-hackers",
+        "media": "Juno News",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "canada",
+      "territoire": "cyber",
+      "lieu": "Ottawa",
+      "province": "ON",
+      "pays": "Canada",
+      "lat": 45.4215,
+      "lon": -75.6972,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Affaires mondiales Canada (système de contrôle des exportations)",
+        "Portail de recrutement des Forces armées canadiennes"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le texte confirme une intrusion sans dire quand elle a eu lieu ni combien de personnes ou d’organisations sont touchées.",
+        "Le texte ne dit pas si le portail de recrutement des Forces armées canadiennes est de nouveau en ligne.",
+        "Le texte affirme que des auteurs de menace visent régulièrement les réseaux gouvernementaux, sans donner de cas précis ni de chiffres."
+      ],
+      "hypotheses": [
+        "Une intrusion criminelle ou opportuniste, sans lien avec un État.",
+        "Une opération d’un acteur étatique, non attribuée publiquement à ce stade.",
+        "Une communication volontairement limitée pendant l’analyse, sans information sur les auteurs."
+      ],
+      "dossier": null,
+      "tags": [
+        "cyberattaque",
+        "Affaires mondiales Canada",
+        "Forces armées canadiennes",
+        "contrôle des exportations",
+        "Centre de la sécurité des télécommunications"
+      ],
+      "sources": [
+        {
+          "titre": "Mise à jour sur l’environnement de cybersécurité au Canada (gouvernement du Canada, 3 décembre 2026)",
+          "media": "Gouvernement du Canada (Centre canadien pour la cybersécurité)",
+          "url": "https://cyber.gc.ca/fr/nouvelles-evenements/mise-jour-lenvironnement-cybersecurite-canada",
+          "date": "2026-12-03",
+          "nature": "origine"
+        },
+        {
+          "titre": "Canadian cybersecurity institute refuses to name suspects in cyber attack",
+          "media": "Juno News",
+          "url": "https://www.junonews.com/p/cybersecurity-institute-wont-name-suspected-hackers",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.350Z",
+      "maj": "2026-12-04T19:55:54.551Z"
+    },
+    {
       "id": "2026-12-03-cellebrite-polices-europe-unite-8200",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -48247,6 +48798,81 @@
       "maj": "2026-12-04T18:25:15.417Z"
     },
     {
+      "id": "2026-12-03-ua-poltava-policier-declaration-38-millions",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : un policier de la région de Poltava soupçonné d'une fausse déclaration de patrimoine de plus de 38,5 millions de hryvnias",
+      "resume": "Le bureau territorial de Poltava du Bureau d'enquête de l'État (DBR) a notifié un soupçon de déclaration mensongère à un policier de la région de Poltava, chef d'un service de la direction régionale de la police nationale. Selon le message publié par l'Agence nationale de prévention de la corruption (NAZK) le 3 décembre 2026, les informations inexactes de sa déclaration dépassent 38,5 millions de hryvnias, d'après les vérifications complètes des déclarations 2024 et 2025. L'enquête préliminaire est en cours; aucune décision sur le fond n'a été rendue.",
+      "details": "Chronologie. Le 3 décembre 2026, la NAZK publie un message sur son compte Telegram officiel et sur son site : des agents de la DBR, au bureau territorial de Poltava, ont notifié un soupçon de déclaration mensongère à un policier, à la suite de vérifications complètes de ses déclarations de 2024 et 2025. La somme en cause dépasse 38,5 millions de hryvnias. Le message détaille les biens et revenus visés, dont des immeubles à Poltava, un véhicule, des revenus et des avoirs en espèces, certains rattachés à sa compagne; la personne n'est pas nommée. Il précise qu'une autre procédure pour enrichissement illicite avait déjà été ouverte contre la même personne. Dans cette autre affaire, un tribunal a pris une mesure préventive; il ne s'agit pas d'un verdict. Qui dit quoi : la NAZK publie le message et attribue la notification à la DBR, sous la direction procédurale du Bureau du procureur général. Ce qui reste inconnu : le nom du policier et son service, sa réponse, la date exacte de la notification, et la suite de l'enquête préliminaire.",
+      "tweet": "Un policier de la région de Poltava est soupçonné d'avoir fourni de fausses informations dans sa déclaration de patrimoine.\n\nSelon l'agence anticorruption ukrainienne, la somme dépasse 38,5 millions de hryvnias. L'enquête préliminaire se poursuit.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/JeUf3KqiIBY1bvTNksnc2IJ1m_R_O3KZSWDyFIM_b0c9EKT1QkjP89UfhqrE4q9UAbIKyNa8GmpkPUbM87DxsJdrQud7INxGf8dKhLAqjcnD_Xn21vYHQnVkmu8JjWLvA76nkNa0lzUevbpdH4tuIJQ0TnldNUhKATK5W_4pO5k_MgnZdXByI_PT0S8JAU1_qznYGRs_VGp96Fu1JDz5Ro8Rlsf_tDG4xnAFyxu0fyEXYOcvqjSIKD2JINzKRL9fvTZde4PQlwqThzqAeJqeTx25y_G7PLERKbseXWDVDflYVgNHEOexHvAppfZoyddrhiagr0J2XklyH4Ag33bNPQ.jpg",
+        "page": "https://t.me/NAZK_gov_ua/5711",
+        "media": "NAZK (Agence anticorruption), compte Telegram officiel",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Poltava",
+      "province": null,
+      "pays": "Ukraine",
+      "lat": 49.5883,
+      "lon": 34.5514,
+      "categorie": "corruption",
+      "acteurs": [
+        "Policier non nommé (région de Poltava)"
+      ],
+      "cibles": [
+        "Déclarations de patrimoine des agents publics",
+        "Police nationale (région de Poltava)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le soupçon vise un policier en poste; la vérification de sa déclaration a été menée par l'agence anticorruption avant la notification de la DBR.",
+        "Selon le message, une autre procédure pour enrichissement illicite vise déjà la même personne, ce qui fait deux dossiers distincts.",
+        "Le montant de 38,5 millions de hryvnias dépend de l'évaluation des biens faite lors des vérifications; il n'a pas encore été établi devant un tribunal."
+      ],
+      "hypotheses": [
+        "Erreurs de déclaration ou de valorisation des biens (immobilier, véhicule), corrigibles sans intention frauduleuse.",
+        "Revenus ou biens détenus par des proches et déclarés séparément, qui peuvent expliquer une partie des montants contestés.",
+        "Contestation des méthodes d'évaluation de l'agence par la défense, qui peut réduire le montant retenu."
+      ],
+      "dossier": null,
+      "tags": [
+        "corruption",
+        "déclaration de patrimoine",
+        "police",
+        "Poltava",
+        "NAZK",
+        "DBR"
+      ],
+      "sources": [
+        {
+          "titre": "Message officiel de la NAZK sur le soupçon notifié à un policier de Poltava (message 5711)",
+          "media": "NAZK (Agence anticorruption), compte Telegram officiel",
+          "url": "https://t.me/NAZK_gov_ua/5711",
+          "date": "2026-12-03",
+          "nature": "origine"
+        },
+        {
+          "titre": "Publication de la NAZK sur le soupçon de déclaration mensongère à Poltava",
+          "media": "NAZK (site officiel)",
+          "url": "https://nazk.gov.ua/uk/85967/",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.350Z",
+      "maj": "2026-12-04T19:55:54.685Z"
+    },
+    {
       "id": "2026-12-03-ua-rt-rubio-propos-deformes",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -49412,6 +50038,101 @@
       "origine": "reprise-origine",
       "cree": "2026-12-04T05:17:40.287Z",
       "maj": "2026-12-04T18:25:04.644Z"
+    },
+    {
+      "id": "2026-12-04-arabie-houthis-ciblent-riyad-blesses",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Arabie saoudite : les Émirats condamnent le ciblage de Riyad par les Houthis, qui a fait des blessés",
+      "resume": "Le ministère des Affaires étrangères des Émirats arabes unis condamne dans les termes les plus fermes le ciblage de la ville de Riyad par le groupe houthi, en Arabie saoudite. Selon son communiqué du 4 décembre 2026, ce ciblage a fait plusieurs blessés. Des médias rapportent qu'une coalition menée par l'Arabie saoudite a annoncé avoir intercepté un missile de croisière visant Riyad, sans communiqué officiel saoudien retrouvé.",
+      "details": "Le communiqué. Le ministère émirati des Affaires étrangères publie, le 4 décembre 2026, un communiqué intitulé « UAE Strongly Condemns Houthi Group's Targeting of Riyadh in Saudi Arabia ». Selon l'extrait lu sur son site, il condamne dans les termes les plus fermes le ciblage de la ville de Riyad par le groupe houthi et précise que ce ciblage a fait plusieurs blessés. Le communiqué ne donne ni l'heure ni le lieu précis de l'attaque.\n\nCe que rapportent les médias. Khaleej Times, qui reprend le communiqué, écrit que le ministère y qualifie ce ciblage de violation flagrante de la souveraineté saoudienne et de menace pour sa sécurité et sa stabilité. Ce passage n'a pas été vérifié sur le site du ministère. Al-Araby Al-Jadeed (média arabe, financé par le Qatar) rapporte que la coalition menée par l'Arabie saoudite a annoncé, vendredi matin, avoir intercepté un missile de croisière visant la région de Riyad, la veille de l'annonce de l'interception d'un drone dirigé vers le sud du royaume. Des médias proches des Houthis affirment de leur côté que des frappes saoudiennes ont fait des morts et des blessés à Taëz, Hajjah et Saada. Ces affirmations ne sont pas vérifiées.\n\nStatut. Déclaration officielle d'un État voisin, sans preuve publiée. L'interception et les blessés ne sont pas confirmés par une source officielle saoudienne consultée.\n\nInconnus. La date et le lieu exacts de l'attaque, l'étendue des dégâts, le nombre et l'identité des blessés, le communiqué de la coalition saoudienne ou du ministère saoudien de la Défense, et la position officielle des Houthis.",
+      "tweet": "🇸🇦🇾🇪👁️ GUERRE | Riyad, la capitale saoudienne, a été ciblée et plusieurs personnes sont blessées, selon les Émirats.\n\nLe ministère émirati des Affaires étrangères attribue ce ciblage au groupe houthi et le condamne dans les termes les plus fermes.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_%28KAFD%29_and_the_famous_Kingdom_Tower_.jpg/1280px-Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_%28KAFD%29_and_the_famous_Kingdom_Tower_.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Riyadh_Skyline_showing_the_King_Abdullah_Financial_District_(KAFD)_and_the_famous_Kingdom_Tower_.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "B.alotaby",
+        "alt": "Vue de Riyad au coucher du soleil, avec la tour Kingdom au centre. Photo d'illustration, sans lien avec l'attaque."
+      },
+      "apercu": {
+        "url": "https://imgengine.khaleejtimes.com/khaleejtimes-english/2026-12-04/trtd9no0/UAE-flag.avif?width=1200&height=630&q=60&format=auto&ogImage=true&mode=crop&rect=0,0,600,400",
+        "page": "https://www.khaleejtimes.com/uae/uae-strongly-condemns-houthi-groups-targeting-of-riyadh-in-saudi-arabia",
+        "media": "Khaleej Times",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Riyad",
+      "province": "RIY",
+      "pays": "Arabie saoudite",
+      "lat": 24.7136,
+      "lon": 46.6753,
+      "categorie": "guerre",
+      "acteurs": [
+        "Groupe houthi (Ansar Allah)"
+      ],
+      "cibles": [
+        "Ville de Riyad"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Une page de Gulf Today au titre identique porte une date du 25 novembre 2026 dans son adresse; la date du communiqué n'est donc pas certaine.",
+        "Aucun communiqué saoudien ni de la coalition n'a été retrouvé pour le 3 ou le 4 décembre : l'interception n'est attestée que par un média.",
+        "Le communiqué condamne sans décrire l'attaque : les blessés et les dégâts ne sont pas décrits par une source officielle."
+      ],
+      "hypotheses": [
+        "Les blessés peuvent provenir de débris d'un missile intercepté au-dessus de la ville, et non d'un impact direct.",
+        "La déclaration peut répondre à un tir antérieur de la même semaine, sans lien avec une nouvelle offensive.",
+        "L'épisode s'inscrit dans la reprise des hostilités au Yémen depuis la fin de la trêve de juillet 2026 (voir la fiche 2026-07-13-sa-abha-fin-treve-houthis)."
+      ],
+      "dossier": null,
+      "tags": [
+        "houthis",
+        "yemen",
+        "arabie-saoudite",
+        "riyad",
+        "emirats",
+        "missile",
+        "guerre"
+      ],
+      "sources": [
+        {
+          "titre": "UAE Strongly Condemns Houthi Group's Targeting of Riyadh in Saudi Arabia",
+          "media": "Ministère des Affaires étrangères des Émirats arabes unis (site officiel)",
+          "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/12/4/UAE-Saudi-Arabia",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "UAE strongly condemns Houthi group’s targeting of Riyadh in Saudi Arabia",
+          "media": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/uae/uae-strongly-condemns-houthi-groups-targeting-of-riyadh-in-saudi-arabia",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "الإمارات: ندين استهداف الحوثيين للرياض بوصفه انتهاكا صارخا للسيادة السعودية",
+          "media": "Ajel",
+          "url": "https://ajel.sa/local/0oxd5f42s",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "اليمن | اعتراض صاروخ كروز فوق الرياض وغارات على مدن يمنية",
+          "media": "Al-Araby Al-Jadeed",
+          "url": "https://www.aajsa.com/politics/%D8%A7%D9%84%D9%8A%D9%85%D9%86-%D8%A7%D8%B9%D8%AA%D8%B1%D8%A7%D8%B6-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE-%D9%83%D8%B1%D9%88%D8%B2-%D9%81%D9%88%D9%82-%D8%A7%D9%84%D8%B1%D9%8A%D8%A7%D8%B6-%D9%88%D8%BA%D8%A7%D8%B1%D8%A7%D8%AA-%D8%B9%D9%84%D9%89-%D9%85%D8%AF%D9%86-%D9%8A%D9%85%D9%86%D9%8A%D8%A9",
+          "date": "2026-12-03",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.350Z",
+      "maj": "2026-12-04T19:55:54.594Z"
     },
     {
       "id": "2026-12-04-ca-nippak-atomwaffen-terrorisme-condamnation",
@@ -51353,6 +52074,81 @@
       "origine": "recherche",
       "cree": "2026-12-04T15:33:56.958Z",
       "maj": "2026-12-04T15:34:52.081Z"
+    },
+    {
+      "id": "2026-12-04-ua-kremenchouk-attaque-deux-morts-dix-blesses",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Kremenchouk (Poltava) : deux morts et dix blessés, dont quatre enfants, selon le ministère de l'Intérieur ukrainien",
+      "resume": "Selon le ministère de l'Intérieur ukrainien, une attaque russe a tué deux personnes et blessé dix autres à Kremenchouk, dans l'oblast de Poltava, le 4 décembre 2026. Parmi les blessés figurent quatre enfants. Le ministère indique que deux immeubles d'habitation ont été endommagés et que six voitures ont brûlé.",
+      "details": "Le ministère de l'Intérieur d'Ukraine publie son bilan sur son canal Telegram officiel le 4 décembre 2026. Le message attribue l'attaque à la Russie et annonce deux morts, dix blessés dont quatre enfants, deux immeubles d'habitation endommagés et six voitures incendiées. Les sauveteurs du service d'État des situations d'urgence (DSNS) interviennent sur place.\n\nLe même jour, selon Ukrainska Pravda (signalement, sur son canal Telegram), l'administration militaire régionale de Poltava annonce un premier bilan d'un mort et dix blessés, dont quatre enfants. Une mise à jour publiée plus tard le même jour, sans source nommée, fait état de seize blessés et de deux morts supplémentaires.\n\nLes bilans ne concordent pas. Le message du ministère annonce deux morts au total; la mise à jour relayée parle de deux morts en plus du premier bilan, ce qui donnerait trois. Aucune des sources lues ne donne de total définitif. Les documents lus ne précisent pas l'engin utilisé.\n\nCe qui reste inconnu : le total définitif des morts et des blessés, le lieu exact de l'impact, la cible visée, l'engin utilisé, et la réponse des autorités russes (non lue). Les documents consultés ne mentionnent aucune procédure judiciaire.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | Selon le ministère de l'Intérieur ukrainien, une attaque russe fait deux morts et dix blessés à Kremenchouk, dont quatre enfants.\n\nLe même ministère fait état de deux immeubles endommagés et de six voitures incendiées.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/m5zj7IOAGKnVe-FeYqT1ylx2oukZcfKV2ZrSI1kM0PswF_6t2u-M1s13Wn-jS27KdkkCIcsB5XIoOyatwwKK_qKEyR6ZChJXH-LNmRZrtqWVJ4nBUiNNWas7H94VGUV-emMzapvYwfuXEv9W3dwapNoSqi_z0wkAs5cIulgT6DTn1DskBO2JnHB_-J9D3hZvn1kre0dx4SnMUoXl5jWIbcwPoGgl-Ixk1rA2vhcgJKQ0dS-A9p-jK1hMa_z_q92jKIwzW9YNs1483k8mXOEE04vVUpc21unp6eymZ10_fxw2UBs_682JM3O8sEenHsKa99i4lxDR-HrZeBCTeYhdag.jpg",
+        "page": "https://t.me/mvs_ukraine/71012",
+        "media": "Ministère de l'Intérieur d'Ukraine (Telegram officiel)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Kremenchouk (oblast de Poltava)",
+      "province": "PL",
+      "pays": "Ukraine",
+      "lat": 49.0683,
+      "lon": 33.4204,
+      "categorie": "guerre",
+      "acteurs": [
+        "Forces armées russes (selon les autorités ukrainiennes)"
+      ],
+      "cibles": [
+        "Habitants de Kremenchouk",
+        "Immeubles d'habitation",
+        "Véhicules"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le message du ministère annonce deux morts au total, alors que la mise à jour relayée par Ukrainska Pravda parle de deux morts supplémentaires après un premier bilan d'un mort.",
+        "Le nombre de blessés passe de dix à seize dans la mise à jour relayée, alors que le ministère maintient dix blessés.",
+        "L'attribution à l'armée russe repose sur les autorités ukrainiennes; aucune vérification indépendante ne figure dans les documents lus."
+      ],
+      "hypotheses": [
+        "Bilans provisoires : les autorités publient des chiffres à mesure que les hospitalisations et les constats avancent, d'où des écarts entre communiqués publiés à quelques heures d'intervalle.",
+        "Décomptes différents : le ministère et l'administration régionale ne comptent pas forcément les mêmes personnes (blessés hospitalisés ou soignés sur place)."
+      ],
+      "dossier": null,
+      "tags": [
+        "Ukraine",
+        "Kremenchouk",
+        "Poltava",
+        "frappe",
+        "civils",
+        "enfants"
+      ],
+      "sources": [
+        {
+          "titre": "Message du ministère de l'Intérieur ukrainien sur l'attaque : deux morts, dix blessés dont quatre enfants, deux immeubles et six voitures touchés",
+          "media": "Ministère de l'Intérieur d'Ukraine (Telegram officiel)",
+          "url": "https://t.me/mvs_ukraine/71012",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Message Telegram d'Ukrainska Pravda : bilan initial d'un mort et dix blessés, puis mise à jour à seize blessés et deux morts supplémentaires",
+          "media": "Ukrainska Pravda (Telegram)",
+          "url": "https://t.me/ukrpravda_news/87570",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "recherche",
+      "cree": "2026-12-04T19:55:37.351Z",
+      "maj": "2026-12-04T19:55:54.650Z"
     },
     {
       "id": "2026-12-04-ua-operation-kit-37-localites",

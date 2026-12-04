@@ -677,5 +677,26 @@
   "pays": "france",
   "raison": "HTTP 403",
   "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.lansstyrelsen.se/norrbotten/om-oss/nyheter-och-press.html",
+  "nom": "Suède - Länsstyrelsen Norrbotten, communiqués",
+  "pays": "suede",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/luhanskaprokuratura",
+  "nom": "Ukraine - Parquet régional de Louhansk, Telegram (communiqués)",
+  "pays": "ukraine",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/mvs_ukraine",
+  "nom": "Ukraine - Ministère de l'Intérieur, Telegram officiel",
+  "pays": "ukraine",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
  }
 ]
