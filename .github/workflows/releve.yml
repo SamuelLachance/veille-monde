@@ -53,6 +53,11 @@ jobs:
           fin=$((SECONDS + DUREE)); echecs=0
           while [ $SECONDS -lt $fin ]; do
             debut=$SECONDS
+            mkdir -p data/flux/etat/points; rm -f data/flux/etat/points/*.json
+            for b in $(git ls-remote --heads origin 'point-*' | sed 's#.*refs/heads/##'); do
+              [[ "$b" =~ ^point-[a-z-]+$ ]] || continue
+              git fetch -q --depth 1 origin "$b" && git show FETCH_HEAD:signaux.json > "data/flux/etat/points/${b#point-}.json" || rm -f "data/flux/etat/points/${b#point-}.json"
+            done
             if node outils/collecter.js --minutes 3; then
               node outils/alerter.js data/flux/etat $ESSAI || echo "::warning::Alerte non envoyée"
               ESSAI=''

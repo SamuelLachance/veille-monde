@@ -11,3 +11,4 @@ node_modules/
 *.tmp-*
 # État du collecteur : gardé sur la branche « flux »
 data/flux/etat/
+data/flux/point-*/

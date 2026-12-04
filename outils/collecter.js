@@ -31,6 +31,8 @@ const dossierEtat = path.resolve(option('etat', path.join(racine, 'data', 'flux'
 const seule = option('source', null);
 // Relevé depuis ce PC : seulement les sites qui refusent les serveurs de GitHub.
 const hotes = option('hotes', null) ? new RegExp(option('hotes', null)) : null;
+// Point de lecture d'un pays : seulement ces sources.
+const seulesIds = option('ids', null) ? new Set(option('ids', null).split(',')) : null;
 const MAX_PAGES = Number(option('max-pages', 800));
 const DEPUIS = option('depuis', '2026-11-13');
 const LIMITE_MS = Number(option('minutes', 12)) * 60000;
@@ -196,7 +198,7 @@ async function principal() {
   // Anciens signaux retenus sur de simples mots du texte, avant le resserrement des règles.
   base.signaux = base.signaux.filter((s) => !s.lien.includes('//example.')).filter((s) => s.regles === 2 || s.raisons.some((r) => r.ou === 'titre' && r.points > 0));
   const signaux = new Map(base.signaux.map((s) => [s.id, s]));
-  const actives = new Map(config.sources.filter((s) => s.actif !== false && (!hotes || hotes.test(new URL(s.url).host))).map((s) => [s.id, s]));
+  const actives = new Map(config.sources.filter((s) => s.actif !== false && (!seulesIds || seulesIds.has(s.id)) && (!hotes || hotes.test(new URL(s.url).host))).map((s) => [s.id, s]));
 
   const jour = maintenant.slice(0, 10);
   const compte = (etat.parJour[jour] = etat.parJour[jour] || { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 });
@@ -377,6 +379,19 @@ async function principal() {
     const j = lire(path.join(dossierEv, f));
     for (const ev of j.evenements || j) for (const so of ev.sources || []) duRegistre.set(flux.lienAbsolu(so.url, 'https://x.invalid'), ev.id);
   }
+  // Rapports lus par les points de lecture des pays : une source ne peut y parler que pour son pays.
+  const dossierPoints = path.join(dossierEtat, 'points');
+  const lusAilleurs = new Map();
+  for (const f of fs.existsSync(dossierPoints) ? fs.readdirSync(dossierPoints).filter((n) => /^[a-z-]+\.json$/.test(n)) : []) {
+    try {
+      const j = lire(path.join(dossierPoints, f));
+      const ici = (id) => actives.has(id) && actives.get(id).pays === f.slice(0, -5);
+      for (const s of j.sources || []) if (ici(s.id) && s.succes) lusAilleurs.set(s.id, s);
+      for (const x of j.signaux || []) if (ici(x.source) && /^https?:/.test(x.lien) && x.id === flux.empreinte(x.lien) && !signaux.has(x.id)) signaux.set(x.id, x);
+    } catch {
+      console.log('point illisible : ' + f);
+    }
+  }
   const garde = jours(GARDE_JOURS);
   const liste = [...signaux.values()].filter((x) => x.date.slice(0, 10) >= garde && actives.has(x.source));
   for (const x of liste) {
@@ -392,7 +407,8 @@ async function principal() {
 
   const sante = [...actives.values()].map((s) => {
     const e = eSource(s.id);
-    return { id: s.id, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', succes: e.succes || null, erreur: e.erreur || null, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
+    const la = e.erreur && lusAilleurs.get(s.id);
+    return { id: s.id, point: la ? la.succes : undefined, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', succes: e.succes || null, erreur: e.erreur || null, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
   });
   const depuis7 = jours(7);
   const somme = { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 };
