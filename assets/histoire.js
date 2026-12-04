@@ -65,8 +65,16 @@
       a.methode ? h('p', { class: 'direct-note' }, a.methode) : null,
       (a.sections || []).map((s) => h('section', null, h('h3', null, s.titre), (s.paragraphes || []).map((p) => h('p', null, p)))),
       blocDocuments(a),
+      a.tweetLong || a.tweetLongEn
+        ? h('section', null, h('h3', null, 'Long tweet complet (X Premium, 25 000 caractères max)'),
+            [[a.tweetLong, 'Long tweet', 'Français'], [a.tweetLongEn, 'Long tweet anglais', 'English']].filter((x) => x[0]).map(([t, quoi, langue]) =>
+              h('details', { style: { margin: '8px 0' } },
+                h('summary', null, `${langue} · ${t.length.toLocaleString('fr-CA')} caractères`),
+                h('p', { style: { whiteSpace: 'pre-line' } }, t),
+                copier(t, quoi))))
+        : null,
       a.tweet || a.tweetEn
-        ? h('section', null, h('h3', null, 'Tweets prêts à publier'),
+        ? h('section', null, h('h3', null, 'Tweets courts'),
             a.tweet ? h('p', { style: { whiteSpace: 'pre-line' } }, a.tweet) : null, a.tweet ? copier(a.tweet, 'Tweet') : null,
             a.tweetEn ? h('p', { style: { whiteSpace: 'pre-line', marginTop: '12px' } }, a.tweetEn) : null, a.tweetEn ? copier(a.tweetEn, 'Tweet anglais') : null)
         : null);
