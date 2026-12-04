@@ -38726,6 +38726,83 @@
    "url": "https://sherritt.com/investors/news/",
    "texteComplet": false,
    "minutes": 60
+  },
+  {
+   "id": "ukraine-or-unn-ua",
+   "nom": "Ukraine - Agence UNN, déclarations de la rédaction",
+   "famille": "agence",
+   "pays": "ukraine",
+   "region": null,
+   "type": "liens",
+   "url": "https://www.unn.ua/news",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-burnabyschools-ca",
+   "nom": "Canada - District scolaire de Burnaby, avis",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://burnabyschools.ca/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-sharedhealthmb-ca",
+   "nom": "Canada - Soins communs Manitoba, communiqués",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://sharedhealthmb.ca/news/news-releases/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "russie-or-t-me-4",
+   "nom": "Russie - Tchiornaïa Iskra (groupe clandestin), canal Telegram (revendications)",
+   "famille": "agence",
+   "pays": "russie",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/chernayaiskra2",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "canada-or-leadstories-com",
+   "nom": "Canada - Lead Stories, vérifications de fausses informations (fact-checks)",
+   "famille": "agence",
+   "pays": "canada",
+   "region": null,
+   "type": "liens",
+   "url": "https://leadstories.com/hoax-alert/",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "etats-unis-or-krishnamoorthi-house-gov",
+   "nom": "États-Unis - Représentant Krishnamoorthi, communiqués",
+   "famille": "agence",
+   "pays": "etats-unis",
+   "region": null,
+   "type": "liens",
+   "url": "https://krishnamoorthi.house.gov/media/press-releases",
+   "texteComplet": false,
+   "minutes": 60
+  },
+  {
+   "id": "israel-or-t-me",
+   "nom": "Israël - Armée israélienne (anglais), Telegram officiel",
+   "famille": "agence",
+   "pays": "israel",
+   "region": null,
+   "type": "liens",
+   "url": "https://t.me/s/idfofficial",
+   "texteComplet": false,
+   "minutes": 60
   }
  ]
 }

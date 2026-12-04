@@ -397,5 +397,54 @@
   "pays": "ukraine",
   "raison": "HTTP 403",
   "date": "2026-12-04"
+ },
+ {
+  "url": "https://questions-statements.parliament.uk/written-questions",
+  "nom": "Royaume-Uni - Parlement, questions écrites",
+  "pays": "royaume-uni",
+  "raison": "HTTP 403",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.state.gov/releases/office-of-the-spokesperson/",
+  "nom": "États-Unis - Département d'État, communiqués du porte-parole",
+  "pays": "etats-unis",
+  "raison": "HTTP 403",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://defenseanalyses.org/work/",
+  "nom": "États-Unis - DARC (Defense Analyses and Research Corporation), publications",
+  "pays": "canada",
+  "raison": "HTTP 404",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://www.chu-bordeaux.fr/Espace-m%C3%A9dia/Actualit%C3%A9s/",
+  "nom": "France - CHU de Bordeaux, points de situation cyberincidents",
+  "pays": "france",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/s/V_Zelenskiy_official",
+  "nom": "Ukraine - Volodymyr Zelensky, canal Telegram officiel",
+  "pays": "ukraine",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://t.me/s/mod_russia",
+  "nom": "Russie - Ministère de la Défense, canal Telegram officiel",
+  "pays": "russie",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
+ },
+ {
+  "url": "https://alliance4europe.eu/reports/",
+  "nom": "Suède - Alliance4Europe, rapports",
+  "pays": "suede",
+  "raison": "aucun élément daté lisible",
+  "date": "2026-12-04"
  }
 ]
