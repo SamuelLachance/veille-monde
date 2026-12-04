@@ -80,7 +80,7 @@ function lireChaine(html, c) {
       echecs++;
       base.chaines[c.chaine] = { ...(base.chaines[c.chaine] || {}), vu: new Date().toISOString(), erreur: true };
     }
-    await attendre(2500);
+    await attendre(1800);
   }
   const limite = new Date(Date.now() - 7 * 864e5).toISOString();
   const actives = new Set(chaines.map((c) => c.chaine));

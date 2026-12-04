@@ -61,7 +61,7 @@ jobs:
             if node outils/collecter.js --minutes 3; then
               node outils/alerter.js data/flux/etat $ESSAI || echo "::warning::Alerte non envoyée"
               ESSAI=''
-              timeout 240 node outils/videos.js --max 30 || echo "::warning::Vidéos non relevées"
+              timeout 240 node outils/videos.js --max 70 || echo "::warning::Vidéos non relevées"
               tmp=$(mktemp -d); cp data/flux/etat/etat.json data/flux/etat/signaux.json "$tmp"/
               if [ -f data/flux/etat/videos.json ]; then cp data/flux/etat/videos.json "$tmp"/; fi
               if [ -f data/flux/etat/videos-officielles.json ]; then cp data/flux/etat/videos-officielles.json "$tmp"/; fi
