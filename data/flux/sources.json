@@ -37813,8 +37813,8 @@
    "famille": "agence",
    "pays": "qatar",
    "region": null,
-   "type": "rss",
-   "url": "https://thepeninsulaqatar.com/rss",
+   "type": "liens",
+   "url": "https://thepeninsulaqatar.com/category/Qatar",
    "texteComplet": false,
    "minutes": 20,
    "media": true
@@ -37827,30 +37827,6 @@
    "region": null,
    "type": "rss",
    "url": "https://www.thenationalnews.com/arc/outboundfeeds/rss/?outputType=xml",
-   "texteComplet": false,
-   "minutes": 20,
-   "media": true
-  },
-  {
-   "id": "liban-cv-olj",
-   "nom": "L'Orient-Le Jour (accueil)",
-   "famille": "agence",
-   "pays": "liban",
-   "region": null,
-   "type": "liens",
-   "url": "https://www.lorientlejour.com/",
-   "texteComplet": false,
-   "minutes": 15,
-   "media": true
-  },
-  {
-   "id": "palestine-cv-wafa-en",
-   "nom": "WAFA en anglais (accueil)",
-   "famille": "agence",
-   "pays": "palestine",
-   "region": null,
-   "type": "liens",
-   "url": "https://english.wafa.ps/",
    "texteComplet": false,
    "minutes": 20,
    "media": true
