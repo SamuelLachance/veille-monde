@@ -10,6 +10,7 @@
     { id: 'videos', nom: 'Vidéos' },
     { id: 'direct', nom: 'En direct' },
     { id: 'demandes', nom: 'Sur demande' },
+    { id: 'histoire', nom: 'Histoire' },
     { id: 'tableau', nom: 'Tableau de bord' },
     { id: 'registre', nom: 'Registre', replie: true },
     { id: 'carte', nom: 'Carte' },
@@ -24,7 +25,7 @@
   // Vues cachées : plus d'onglet ni de bouton, l'adresse directe marche encore.
   const ONGLETS = VUES.filter((v) => !v.replie && !v.cache);
   V.vuesRepliees = VUES.filter((v) => v.replie);
-  const VUES_SANS_FILTRES = new Set(['publier', 'videos', 'demandes', 'pistes', 'synthese', 'methode']);
+  const VUES_SANS_FILTRES = new Set(['publier', 'videos', 'demandes', 'histoire', 'pistes', 'synthese', 'methode']);
   const PAR_PAGE = 50;
   const PAR_LOT = 60;
   const MOIS_MAX = 36;
