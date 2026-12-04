@@ -74,7 +74,20 @@
     "szpieg*",
     "szpiegostw*",
     "zdrada stanu",
-    "obcego wywiadu"
+    "obcego wywiadu",
+    "تجسس*",
+    "جاسوس*",
+    "جواسيس",
+    "التخابر",
+    "تخابر",
+    "خيانة عظمى",
+    "ריגול",
+    "מרגל",
+    "מרגלים",
+    "casusluk",
+    "casus",
+    "ajanlik*",
+    "vatana ihanet"
    ],
    "moyen": [
     "controlled technolog*",
@@ -110,7 +123,15 @@
     "vastavakoilu",
     "wywiad*",
     "kontrwywiad*",
-    "staatsgeheim*"
+    "staatsgeheim*",
+    "استخبارات*",
+    "مخابرات",
+    "الموساد",
+    "מודיעין",
+    "שב כ",
+    "מוסד",
+    "istihbarat*",
+    "mit"
    ]
   },
   {
@@ -147,7 +168,13 @@
     "pavirkningsoperasjon*",
     "pavirkningsoperation*",
     "vaikuttamisoperaatio*",
-    "operacja wplywu"
+    "operacja wplywu",
+    "تدخل اجنبي",
+    "تدخلات اجنبية",
+    "השפעה זרה",
+    "התערבות זרה",
+    "dis mudahale*",
+    "yabanci mudahale*"
    ],
    "moyen": [
     "disinformation",
@@ -175,7 +202,11 @@
     "disinformaatio*",
     "dezinformacj*",
     "einflussnahme",
-    "wahlbeeinflussung"
+    "wahlbeeinflussung",
+    "تضليل*",
+    "حملة تضليل",
+    "דיסאינפורמציה",
+    "dezenformasyon*"
    ]
   },
   {
@@ -221,7 +252,14 @@
     "dataangrep",
     "kyberhyokkays*",
     "cyberatak*",
-    "atak hakerski"
+    "atak hakerski",
+    "هجوم سيبراني",
+    "هجمات سيبرانية",
+    "هجوم الكتروني",
+    "اختراق الكتروني",
+    "מתקפת סייבר",
+    "התקפת סייבר",
+    "siber saldiri*"
    ],
    "moyen": [
     "cyberattack*",
@@ -261,7 +299,12 @@
     "cybersikkerhed",
     "kyberturvallisuu*",
     "cyberbezpieczenstw*",
-    "cyberspionage"
+    "cyberspionage",
+    "قراصنة",
+    "الامن السيبراني",
+    "סייבר",
+    "האקרים",
+    "siber guvenlik*"
    ]
   },
   {
@@ -312,7 +355,11 @@
     "skyggeflade*",
     "varjolaivasto*",
     "flota cieni",
-    "flotta ombra"
+    "flotta ombra",
+    "تخريب*",
+    "חבלה",
+    "sabotaj*",
+    "kundaklama*"
    ],
    "moyen": [
     "critical infrastructure",
@@ -380,7 +427,14 @@
     "mordbrand",
     "brannstiftelse",
     "podpalen*",
-    "tuhopoltto*"
+    "tuhopoltto*",
+    "طائرة مسيرة",
+    "مسيرات",
+    "حرق متعمد",
+    "רחפן",
+    "רחפנים",
+    "כטב ם",
+    "insansiz hava arac*"
    ]
   },
   {
@@ -421,7 +475,14 @@
     "terrordad",
     "terrorangrep",
     "terrorisku*",
-    "zamach*"
+    "zamach*",
+    "خلية ارهابية",
+    "هجوم ارهابي",
+    "عمل ارهابي",
+    "פיגוע",
+    "פיגועים",
+    "teror saldirisi",
+    "teror orgutu"
    ],
    "moyen": [
     "terroris*",
@@ -457,7 +518,15 @@
     "terroryst*",
     "rechtsextrem*",
     "linksextrem*",
-    "voldelig ekstremisme"
+    "voldelig ekstremisme",
+    "ارهاب*",
+    "داعش",
+    "טרור",
+    "מחבל",
+    "מחבלים",
+    "terorist*",
+    "isid",
+    "deas"
    ]
   },
   {
@@ -489,7 +558,10 @@
     "luftrumskrankning*",
     "kranking av luftrommet",
     "ilmatilaloukkau*",
-    "naruszenie przestrzeni powietrznej"
+    "naruszenie przestrzeni powietrznej",
+    "مناورات عسكرية",
+    "انتهاك المجال الجوي",
+    "hava sahasi ihlal*"
    ],
    "moyen": [
     "norad",
@@ -521,7 +593,13 @@
     "orlogsfartyg",
     "sukellusvene*",
     "okret*",
-    "mysliw*"
+    "mysliw*",
+    "البحرية",
+    "غواصة",
+    "صاروخ",
+    "צוללת",
+    "donanma*",
+    "savas gemisi"
    ]
   },
   {
@@ -550,7 +628,12 @@
     "sanktionsbrott",
     "brudd pa sanksjon*",
     "pakotteiden kierto",
-    "obchodzenie sankcji"
+    "obchodzenie sankcji",
+    "غسل اموال",
+    "تمويل الارهاب",
+    "הלבנת הון",
+    "terorun finansmani",
+    "kara para*"
    ],
    "moyen": [
     "sanction*",
@@ -574,7 +657,10 @@
     "sanktioner",
     "sanksjon*",
     "pakotte*",
-    "sankcj*"
+    "sankcj*",
+    "عقوبات",
+    "סנקציות",
+    "yaptirim*"
    ]
   },
   {
@@ -596,7 +682,11 @@
     "ambassadeur … convoque",
     "обмен пленн*",
     "обмін полонен*",
-    "персона нон грата"
+    "персона нон грата",
+    "اعتقال صحفي",
+    "اعتقال صحفية",
+    "احتجاز رهائن",
+    "gazeteci tutuklan*"
    ],
    "moyen": [
     "hostage*",
@@ -614,7 +704,11 @@
     "политзаключенн*",
     "політв язн*",
     "депортац*",
-    "заложник*"
+    "заложник*",
+    "معتقل سياسي",
+    "اعتقال تعسفي",
+    "gozalti*",
+    "tutuklandi"
    ]
   },
   {
@@ -635,7 +729,11 @@
     "cpsnr",
     "cnctr",
     "intelligence commissioner",
-    "commissaire au renseignement"
+    "commissaire au renseignement",
+    "ديوان المحاسبة",
+    "المجلس الاعلي للحسابات",
+    "מבקר המדינה",
+    "sayistay raporu"
    ],
    "moyen": [
     "national security",
@@ -650,7 +748,10 @@
     "whistleblower*",
     "lanceur* d alerte",
     "research security",
-    "securite de la recherche"
+    "securite de la recherche",
+    "لجنة تحقيق",
+    "ועדת חקירה",
+    "sayistay"
    ]
   },
   {
@@ -707,7 +808,18 @@
     "ракетн* удар*",
     "ракетн* атак*",
     "военн* преступлени*",
-    "воєнн* злочин*"
+    "воєнн* злочин*",
+    "غارة جوية",
+    "غارات",
+    "قصف",
+    "وقف اطلاق النار",
+    "جرائم حرب",
+    "תקיפה אווירית",
+    "הפסקת אש",
+    "פשעי מלחמה",
+    "hava saldirisi",
+    "ateskes*",
+    "savas suc*"
    ],
    "moyen": [
     "war",
@@ -746,7 +858,13 @@
     "military coup",
     "siege",
     "blockade",
-    "blocus"
+    "blocus",
+    "صواريخ",
+    "جبهة",
+    "רקטות",
+    "טילים",
+    "fuze*",
+    "cephe"
    ]
   }
  ],
@@ -785,7 +903,14 @@
     "venalai*",
     "rosja",
     "rosji",
-    "rosyjsk*"
+    "rosyjsk*",
+    "روسيا",
+    "روسي",
+    "روسية",
+    "רוסיה",
+    "רוסי",
+    "rusya*",
+    "rus"
    ]
   },
   {
@@ -803,7 +928,10 @@
     "украин*",
     "україн*",
     "сбу",
-    "гур"
+    "гур",
+    "اوكرانيا",
+    "אוקראינה",
+    "ukrayna*"
    ]
   },
   {
@@ -829,7 +957,12 @@
     "kinesisk*",
     "kiina*",
     "chiny",
-    "chinsk*"
+    "chinsk*",
+    "الصين",
+    "صيني",
+    "סין",
+    "סיני",
+    "cinli*"
    ]
   },
   {
@@ -853,7 +986,13 @@
     "iraniano",
     "iraniani",
     "iransk*",
-    "iranilai*"
+    "iranilai*",
+    "ايران",
+    "ايراني",
+    "ايرانية",
+    "איראן",
+    "איראני",
+    "iranli"
    ]
   },
   {
@@ -1079,6 +1218,23 @@
   "gwalcil*",
   "zgwalc*",
   "seksualn*",
-  "samobojstw*"
+  "samobojstw*",
+  "اطفال",
+  "طفل",
+  "طفلة",
+  "اغتصاب",
+  "قاصر",
+  "انتحار",
+  "ילדים",
+  "ילד",
+  "ילדה",
+  "קטין",
+  "קטינה",
+  "אונס",
+  "התאבדות",
+  "cocuk*",
+  "tecavuz*",
+  "cinsel*",
+  "intihar*"
  ]
 }
