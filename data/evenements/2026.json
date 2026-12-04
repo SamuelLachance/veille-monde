@@ -73120,6 +73120,74 @@
       "maj": "2026-12-03T23:19:47.053Z"
     },
     {
+      "id": "2026-11-29-tw-foxconn-whitearmor",
+      "date": "2026-11-29",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Foxconn confirme une cyberattaque; le groupe WhiteArmor dit avoir volé 55 Go et réclame 15 millions de dollars",
+      "resume": "Le 29 novembre 2026, le groupe WhiteArmor a affirmé avoir volé 55 Go de données à Foxconn, fournisseur d'Apple et de Nvidia. Il réclame 15 millions de dollars, selon Xakep. Foxconn confirme la cyberattaque, mais ne dit pas quelles données sont touchées.",
+      "details": "La revendication. WhiteArmor parle de 30 120 fichiers : données d'employés, fournisseurs, accès aux usines et appels d'offres. Il menace de les publier le 19 décembre.\n\nLa réponse. Foxconn dit n'avoir trouvé aucun chiffrement de ses systèmes. Selon l'entreprise, l'activité reste normale et l'effet financier n'est pas important. Les serveurs touchés ont été protégés et les failles corrigées.\n\nLe groupe. Selon des chercheurs de Reliaquest cités par Cybersecurity Dive, WhiteArmor est apparu en octobre et revendique 25 victimes. Il avait revendiqué en novembre une attaque contre Maersk, qui a confirmé une fuite limitée à une société rachetée.\n\nInconnus. Le contenu et l'ampleur du vol ne sont pas confirmés. L'identité du groupe n'est pas établie.",
+      "tweet": "🇹🇼👁️ CYBERATTAQUE | Foxconn, fournisseur d'Apple et de Nvidia, confirme avoir été PIRATÉ.\n\nLe groupe WhiteArmor dit avoir volé 55 Go et réclame 15 millions de dollars. L'entreprise ne précise pas les données touchées (Xakep).",
+      "image": null,
+      "apercu": {
+        "url": "https://xakep.ru/wp-content/uploads/2026/12/587656/Foxconn-leak.jpg",
+        "page": "https://xakep.ru/2026/12/03/foxconn-whitearmor/",
+        "media": "Xakep",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Taïwan",
+      "province": null,
+      "pays": "Taïwan",
+      "lat": 25,
+      "lon": 121.5,
+      "categorie": "cyber",
+      "acteurs": [
+        "WhiteArmor"
+      ],
+      "cibles": [
+        "Foxconn"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Un groupe apparu en octobre revendique déjà 25 victimes.",
+        "Foxconn confirme l'attaque sans dire ce qui a été pris."
+      ],
+      "hypotheses": [
+        "Une extorsion criminelle ordinaire.",
+        "Le groupe exagère la valeur des données.",
+        "Des données de fournisseurs sensibles ont été prises."
+      ],
+      "dossier": null,
+      "tags": [
+        "Foxconn",
+        "WhiteArmor",
+        "extorsion"
+      ],
+      "sources": [
+        {
+          "titre": "Хакеры заявили о взломе Foxconn. В компании подтвердили факт кибератаки",
+          "media": "Xakep",
+          "url": "https://xakep.ru/2026/12/03/foxconn-whitearmor/",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Foxconn confirms cyberattack following threat actor breach claim",
+          "media": "Cybersecurity Dive",
+          "url": "https://www.cybersecuritydive.com/news/foxconn-cyberattack-threat-actor-breach-claim/876277/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.944Z",
+      "maj": "2026-12-04T02:14:37.994Z"
+    },
+    {
       "id": "2026-11-30-fr-arcom-meta-telegram-x-medias-russes",
       "date": "2026-11-30",
       "date_precision": "jour",
@@ -73495,6 +73563,144 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.013Z",
       "maj": "2026-12-03T23:57:04.279Z"
+    },
+    {
+      "id": "2026-11-30-us-chine-essai-arme-orbite",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "La Chine aurait testé une arme en orbite en octobre; le Pentagone se dit au courant",
+      "resume": "Selon quatre sources anonymes de Reuters, la Chine a testé une arme en orbite basse fin octobre 2026. Un responsable du Pentagone confirme être au courant de l'essai. L'ambassade de Chine à Washington dit n'en rien savoir.",
+      "details": "L'essai. Les sources de Reuters le situent à quelques centaines de kilomètres d'altitude. L'une parle d'un système capable d'attaquer un satellite avec un missile ou un projectile. Deux disent que l'arme a été lancée plusieurs mois plus tôt, et deux que l'essai n'a pas créé de champ de débris dangereux.\n\nLes réponses. Le Pentagone dit que la Chine développe activement des armes qui menacent les intérêts américains. L'ambassade chinoise refuse de dire si son pays a des armes dans l'espace. Elle dit s'opposer à la militarisation de l'espace. Donald Trump répond : « We test weapons in space » (Nous testons des armes dans l'espace).\n\nLe contexte. En septembre, le secrétaire de l'armée de l'air américaine, Troy Meink, avait reconnu que les États-Unis ont des armes en orbite.\n\nInconnus. Le type exact d'arme, sa cible éventuelle et la date précise ne sont pas publics. Le Pentagone ne confirme pas les détails techniques donnés par les sources anonymes.",
+      "tweet": "🇨🇳🇺🇸👁️ TECHNO | La Chine aurait testé une ARME en orbite en octobre, selon quatre sources de Reuters.\n\nLe Pentagone se dit au courant. L'ambassade chinoise dit ne pas connaître cet essai.",
+      "image": null,
+      "apercu": {
+        "url": "https://www.twz.com/wp-content/uploads/2026/12/chinese-space-based-weapons-test.jpg?w=1200",
+        "page": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test",
+        "media": "The War Zone",
+        "droits": "Getty Images",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Orbite terrestre basse",
+      "province": null,
+      "pays": "Espace",
+      "lat": null,
+      "lon": null,
+      "categorie": "guerre",
+      "acteurs": [
+        "Chine"
+      ],
+      "cibles": [
+        "Satellites"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'essai n'a été rendu public qu'un mois plus tard, par des sources anonymes.",
+        "L'ambassade dit ne pas connaître un essai que le Pentagone confirme."
+      ],
+      "hypotheses": [
+        "La Chine a testé une arme antisatellite.",
+        "Une manœuvre ou un largage ambigu a été jugé hostile.",
+        "La fuite sert le débat américain sur les armes spatiales."
+      ],
+      "dossier": null,
+      "tags": [
+        "espace",
+        "arme antisatellite",
+        "Reuters"
+      ],
+      "sources": [
+        {
+          "titre": "Pentagon “Aware” Of Chinese Space-Based Weapon Test",
+          "media": "The War Zone",
+          "url": "https://www.twz.com/space/pentagon-aware-of-chinese-space-based-weapon-test",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "EXCLUSIVE-China tested new space weapon in orbit in October, sources say",
+          "media": "Reuters (ThePrint)",
+          "url": "https://theprint.in/world/exclusive-china-tested-new-space-weapon-in-orbit-in-october-sources-say/3114792/",
+          "date": "2026-11-30"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:36.831Z"
+    },
+    {
+      "id": "2026-12-01-az-protopterus-epouses-prisonniers",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Azerbaïdjan : un logiciel espion vise les épouses de prisonniers politiques, selon Access Now et Citizen Lab",
+      "resume": "Le 1er décembre 2026, Access Now, le Citizen Lab de l'Université de Toronto et Qurium ont décrit un logiciel espion nommé Protopterus. Les messages piégés visaient deux épouses de prisonniers politiques azerbaïdjanais et un centre de recherche en exil. Selon le Citizen Lab, l'auteur est très probablement lié au gouvernement azerbaïdjanais. Bakou a nié des accusations passées d'espionnage numérique.",
+      "details": "Le piège. Selon CyberScoop, l'auteur se faisait passer pour un employé du Comité pour la protection des journalistes. Il disait vouloir saisir la Commission européenne du sort des maris. Le centre de recherche Khar, établi en République tchèque, a reçu un message attribué au Fonds européen pour la démocratie. Le lien menait au site piraté de CARE International dans le Caucase.\n\nLe logiciel. Protopterus enregistre les frappes au clavier et le son, et prend des captures d'écran. Il efface ensuite des traces. La première activité connue date de 2023; le premier signalement à Access Now date d'avril 2026.\n\nLes cibles. L'une des épouses est journaliste. Méfiante, elle n'a pas ouvert le lien reçu. Son mari, un opposant, purge une peine de 12 ans. L'autre reste anonyme.\n\nL'attribution. Le Citizen Lab juge que l'auteur fait partie du gouvernement azerbaïdjanais ou reçoit de lui au moins une partie de ses ordres. Cloudflare a aidé à démanteler l'infrastructure, selon Access Now cité par The Record.\n\nInconnus. Le nombre total de victimes n'est pas connu. Les articles lus ne donnent pas de réponse de Bakou à ce rapport.",
+      "tweet": "🇦🇿👁️ ESPIONNAGE | Un logiciel espion visait les ÉPOUSES de prisonniers politiques azerbaïdjanais, via de fausses offres d'aide.\n\nLe Citizen Lab de Toronto y voit très probablement l'État. Bakou a nié des accusations passées.",
+      "image": null,
+      "apercu": {
+        "url": "https://cyberscoop.com/wp-content/uploads/sites/3/2026/11/GettyImages-2228280399.jpg",
+        "page": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
+        "media": "CyberScoop",
+        "droits": "Kenzo TRIBOUILLARD / AFP / Getty Images)",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "canada",
+      "territoire": "cyber",
+      "lieu": "Azerbaïdjan",
+      "province": null,
+      "pays": "Azerbaïdjan",
+      "lat": 40.41,
+      "lon": 49.87,
+      "categorie": "repression-transnationale",
+      "acteurs": [
+        "Azerbaïdjan"
+      ],
+      "cibles": [
+        "Familles de prisonniers politiques",
+        "Centre Khar"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Les messages imitaient des organismes de défense des droits.",
+        "Le site d'une organisation humanitaire a servi de relais.",
+        "Le logiciel est resté inconnu du public pendant des années."
+      ],
+      "hypotheses": [
+        "Un service azerbaïdjanais surveille les proches des détenus.",
+        "Un prestataire privé agit pour l'État.",
+        "Un autre acteur imite les méthodes connues de Bakou."
+      ],
+      "dossier": null,
+      "tags": [
+        "Protopterus",
+        "Citizen Lab",
+        "logiciel espion"
+      ],
+      "sources": [
+        {
+          "titre": "Apparent Azerbaijan government-linked hackers target political prisoners' spouses, think tank with malware",
+          "media": "CyberScoop",
+          "url": "https://cyberscoop.com/azerbaijani-hackers-protopterus-malware-political-prisoners/",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Azerbaijani civil society figures targeted with novel Windows malware made for spying | The Record from Recorded Future News",
+          "media": "The Record",
+          "url": "https://therecord.media/azerbaijan-civil-society-windows-malware-spyware-capabilities",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.943Z",
+      "maj": "2026-12-04T02:14:36.785Z"
     },
     {
       "id": "2026-12-01-cyberattaque-bred-fuite-donnees",
@@ -73985,6 +74191,74 @@
       "origine": "import",
       "cree": "2026-12-04T00:33:35.231Z",
       "maj": "2026-12-04T00:34:34.103Z"
+    },
+    {
+      "id": "2026-12-01-it-ultramob-logiciel-espion-app-store",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Italie : un logiciel espion caché près de six mois dans une application de l'App Store",
+      "resume": "Le 1er décembre 2026, Next a rapporté que l'application MySupport, offerte sur l'App Store italien, cachait le logiciel espion UltraMob. Il pouvait enregistrer le son autour d'un iPhone verrouillé. L'organisation Osservatorio Nessuno l'a découvert; Apple a retiré l'application.",
+      "details": "Le piège. MySupport disait tester le réseau et la qualité des appels. Elle est restée en ligne d'avril à la fin de septembre. L'espionnage démarrait seulement après l'entrée d'un code « Pro ». Les chercheurs pensent que ce code était réservé aux personnes visées.\n\nLes capacités. L'application pouvait suivre les déplacements et envoyer contacts, photos et vidéos. L'enregistrement cessait quand l'iPhone était déverrouillé, sans doute pour cacher le point orange du micro. La version la plus récente pouvait aussi lire des messages WhatsApp grâce à une faille d'iOS 26, corrigée par Apple en août.\n\nLa portée. Sensor Tower estime le nombre de téléchargements à moins de 5 000. Les chercheurs n'ont identifié aucune victime. Une version Android existe hors du Play Store.\n\nLes sociétés. Les chercheurs relient le logiciel à Robco, une société de Sicile, selon 9to5Mac. Elle fournirait des outils de surveillance à des organismes publics italiens. L'éditeur déclaré, Mkv, est dissous et partageait son adresse avec Robco et Makrovision. Makrovision avait participé en 2019 à une audition publique sur des technologies d'interception. L'article n'indique aucune accusation en justice.\n\nLa réponse. Apple a été prévenue par l'Osservatorio Nessuno et un expert d'Amnesty International. Elle dit avoir rejeté plus de 22 000 applications l'an dernier pour du code caché.\n\nInconnus. Les personnes visées et le client ne sont pas connus dans les textes lus, qui ne donnent pas de réponse de Robco.",
+      "tweet": "🇮🇹👁️ ESPIONNAGE | Une application de l'App Store italien pouvait ÉCOUTER autour d'un iPhone verrouillé, disent des chercheurs.\n\nElle est restée près de six mois. Apple l'a retirée. Aucune victime identifiée (Next).",
+      "image": null,
+      "apercu": {
+        "url": "https://next.ink/wp-content/uploads/2024/10/ecoutes-1024x496.webp",
+        "page": "https://next.ink/271366/une-application-a-cache-le-logiciel-espion-ultramob-sur-lapp-store-pendant-six-mois/",
+        "media": "Next",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "italie",
+      "territoire": "cyber",
+      "lieu": "Italie",
+      "province": null,
+      "pays": "Italie",
+      "lat": 41.9,
+      "lon": 12.5,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Usagers d'iPhone"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "L'espionnage ne démarrait qu'avec un code.",
+        "L'enregistrement cessait au déverrouillage du téléphone."
+      ],
+      "hypotheses": [
+        "Un outil de surveillance vendu à des autorités.",
+        "Un outil employé par des criminels ou des enquêteurs privés.",
+        "Un essai sans victime réelle."
+      ],
+      "dossier": null,
+      "tags": [
+        "UltraMob",
+        "iPhone",
+        "logiciel espion"
+      ],
+      "sources": [
+        {
+          "titre": "Une application a caché le logiciel espion UltraMob sur l’App Store pendant six mois",
+          "media": "Next",
+          "url": "https://next.ink/271366/une-application-a-cache-le-logiciel-espion-ultramob-sur-lapp-store-pendant-six-mois/",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Researchers uncover spyware disguised as a diagnostics app on the App Store",
+          "media": "9to5Mac",
+          "url": "https://9to5mac.com/2026/11/30/report-researchers-uncover-spyware-disguised-as-a-diagnostics-app-on-the-app-store/",
+          "date": "2026-11-30"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:37.302Z"
     },
     {
       "id": "2026-12-01-lb-explosifs-conseil-justice-soldat-tue",
@@ -74559,6 +74833,80 @@
       "maj": "2026-12-03T23:57:04.599Z"
     },
     {
+      "id": "2026-12-01-ue-atalanta-petrolier-soufia-1",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Mer d'Arabie : la marine européenne monte à bord du pétrolier sanctionné Soufia 1 et le dit sans pavillon",
+      "resume": "Le 1er décembre 2026, des militaires espagnols de l'opération européenne ATALANTA sont montés à bord d'un pétrolier soupçonné d'appartenir à la flotte fantôme russe. Le contrôle a conclu qu'il naviguait sans pavillon valide, selon l'Union européenne. C'est le premier contrôle de ce type mené par ATALANTA. Le navire a ensuite pu repartir.",
+      "details": "Le contrôle. La frégate Santa María appelle le Soufia 1 en mer d'Arabie. Selon Naval News, le capitaine coopère et des forces spéciales espagnoles montent à bord. Le navire est sans cargaison, avec 24 marins. Aucun blessé ni dégât n'est signalé. Le pétrolier a ensuite pu continuer sa route, selon l'Associated Press citée par gCaptain.\n\nLe droit. La force européenne cite l'article 110 de la Convention sur le droit de la mer, qui permet de vérifier la nationalité d'un navire. Cet article ne donne pas automatiquement le droit de le saisir, rappelle gCaptain. Le mandat d'ATALANTA a été élargi en juillet.\n\nLe navire. TankerTrackers l'identifie comme un pétrolier de 2003, qui aurait transporté plus de douze millions de barils iraniens, russes et vénézuéliens. Des bases de suivi lui donnaient le pavillon du Mozambique. L'Union européenne l'a sanctionné en décembre 2024, sous le nom d'Alissa, selon gCaptain.\n\nInconnus. La suite donnée par les autorités, par exemple au port d'arrivée, n'est pas connue. Les articles lus ne donnent pas de réaction de Moscou ni du propriétaire.",
+      "tweet": "🇪🇺🇷🇺👁️ SANCTIONS | Des militaires européens montent à bord d'un pétrolier sanctionné en mer d'Arabie : SANS pavillon valide.\n\nIl est soupçonné d'appartenir à la flotte fantôme russe. Il a pu repartir (gCaptain).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.navalnews.com/wp-content/uploads/2026/12/EUNAVFOR-Operation-ATALANTA-Conducts-First-Shadow-Fleet-Boarding-in-Arabian-Sea.jpg",
+        "page": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+        "media": "Naval News",
+        "droits": "Spanish MoD)",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "russie",
+      "territoire": "etranger",
+      "lieu": "Mer d'Arabie",
+      "province": null,
+      "pays": "Eaux internationales",
+      "lat": 15,
+      "lon": 62,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Union européenne",
+        "Espagne"
+      ],
+      "cibles": [
+        "Soufia 1",
+        "Flotte fantôme russe"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Des bases de suivi lui donnaient un pavillon que le contrôle n'a pas confirmé."
+      ],
+      "hypotheses": [
+        "Le navire servait à contourner les sanctions.",
+        "Un défaut d'immatriculation explique l'absence de pavillon valide."
+      ],
+      "dossier": null,
+      "tags": [
+        "flotte fantôme",
+        "ATALANTA",
+        "pétrolier"
+      ],
+      "sources": [
+        {
+          "titre": "Operation ATALANTA Boards First Russian Shadow Fleet Tanker",
+          "media": "Naval News",
+          "url": "https://www.navalnews.com/naval-news/2026/12/operation-atalanta-boards-first-russian-shadow-fleet-tanker/",
+          "date": "2026-12-02"
+        },
+        {
+          "titre": "EU Takes Russian Shadow Fleet Crackdown to Indian Ocean With First Tanker Boarding",
+          "media": "gCaptain",
+          "url": "https://gcaptain.com/eu-takes-russian-shadow-fleet-crackdown-to-indian-ocean-with-first-tanker-boarding/",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "EU Releases Stateless Shadow Fleet Tanker Following Landmark Indian Ocean Boarding",
+          "media": "gCaptain",
+          "url": "https://gcaptain.com/eu-releases-stateless-shadow-fleet-tanker-following-landmark-indian-ocean-boarding",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.135Z"
+    },
+    {
       "id": "2026-12-01-us-nvidia-huang-audition-chambre-chine",
       "date": "2026-12-01",
       "date_precision": "jour",
@@ -74638,6 +74986,135 @@
       "origine": "rapports",
       "cree": "2026-12-03T20:30:07.020Z",
       "maj": "2026-12-03T23:06:05.369Z"
+    },
+    {
+      "id": "2026-12-01-us-retn-interdit-reseaux-americains",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Washington interdit l'opérateur Internet britannique RETN, sans dire publiquement pourquoi",
+      "resume": "Le département américain du Commerce ordonne à l'opérateur Internet RETN, basé à Londres, de retirer ses équipements des réseaux américains au 1er janvier 2027. L'avis parle de risques inacceptables, sans donner de faits ni citer la Russie. RETN dit la décision injustifiée et veut la contester.",
+      "details": "La décision. Le BIS, bureau du Commerce chargé du contrôle des exportations, s'appuie sur un décret de 2019 contre les risques liés à des adversaires étrangers. RETN devait prévenir ses clients américains au plus tard le 2 décembre. L'interdiction couvre notamment le transit Internet, l'interconnexion et les services cloud. Next signale une exception pour d'éventuels câbles sous-marins, que règle la FCC, le régulateur des communications.\n\nL'entreprise. RETN exploite 142 000 km de réseau, selon son communiqué. DCD rapporte des points de présence à Moscou, Saint-Pétersbourg et dans d'autres villes russes. Selon Next, un cofondateur est né en Russie et l'autre au Kazakhstan soviétique; le registre britannique indique que le premier nommé, directeur technique, a la nationalité britannique.\n\nLa réponse. RETN parle d'inexactitudes factuelles et de motivations inconnues. Elle dit respecter toutes les sanctions et avoir coopéré avec les autorités.\n\nInconnus. Les faits qui motivent l'ordre ne sont pas publics. DCD cite un média ukrainien qui le relie à des liens russes présumés, mais l'avis ne mentionne pas la Russie.",
+      "tweet": "🇺🇸🇬🇧👁️ TECHNO | Washington ordonne de retirer de ses réseaux un opérateur Internet britannique, SANS en publier les motifs.\n\nRETN conteste cette décision et la dit injustifiée (Next, DCD).",
+      "image": null,
+      "apercu": {
+        "url": "https://next.ink/wp-content/uploads/2026/05/Russia-max-1024x495.webp",
+        "page": "https://next.ink/271036/les-etats-unis-ordonnent-a-loperateur-retn-de-debrancher-ses-equipements-reseaux/",
+        "media": "Next",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "États-Unis"
+      ],
+      "cibles": [
+        "RETN",
+        "Réseaux Internet"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "L'avis ne dit pas quels faits le justifient."
+      ],
+      "hypotheses": [
+        "Washington a des renseignements qu'il ne publie pas.",
+        "La présence du réseau en Russie a suffi à motiver la mesure.",
+        "La décision repose sur des erreurs, comme le dit RETN."
+      ],
+      "dossier": null,
+      "tags": [
+        "RETN",
+        "Internet",
+        "BIS"
+      ],
+      "sources": [
+        {
+          "titre": "Les États-Unis ordonnent à l'opérateur RETN de débrancher ses équipements réseaux",
+          "media": "Next",
+          "url": "https://next.ink/271036/les-etats-unis-ordonnent-a-loperateur-retn-de-debrancher-ses-equipements-reseaux/",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "US bars Retn from transit, peering, and data center interconnections",
+          "media": "Data Center Dynamics",
+          "url": "https://www.datacenterdynamics.com/en/news/us-bars-retn-from-transit-peering-and-data-center-interconnections/",
+          "date": "2026-11-30"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.352Z"
+    },
+    {
+      "id": "2026-12-01-us-usaid-dossiers-partenaires-exposes",
+      "date": "2026-12-01",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Washington publie des dossiers de l'USAID; d'anciens employés craignent pour des partenaires à l'étranger",
+      "resume": "Le gouvernement américain a publié fin novembre 2026 des documents internes de l'USAID, l'agence d'aide extérieure, qui identifient employés et partenaires. Selon Nextgov, les personnes concernées n'ont pas été prévenues. D'anciens employés craignent des représailles ou un ciblage par des services étrangers.",
+      "details": "La publication. Courriels, présentations et autres documents ont été mis sur le site de l'USAID. Le gouvernement les présente comme la preuve que l'agence avait été détournée pour servir un programme radical. Le département d'État salue ces publications comme une lutte contre le gaspillage et la fraude. Des critiques disent les documents choisis parmi des millions.\n\nLe contenu. Nextgov, qui les a examinés, dit qu'ils portent surtout sur la lutte contre la désinformation, parfois à propos de la guerre en Ukraine. Certains portent la mention « Sensitive But Unclassified » (sensible mais non classifié).\n\nLes craintes. L'association des anciens de l'USAID demande de masquer les données identifiantes. La sénatrice Jeanne Shaheen et le représentant Gregory Meeks, démocrates, ont demandé le 25 novembre le retrait immédiat des fichiers sensibles.\n\nInconnus. Aucun cas de représailles n'est cité. Les craintes portent sur un risque. L'article ne dit pas quel contrôle a précédé la mise en ligne.",
+      "tweet": "🇺🇸👁️ SÉCURITÉ | Washington publie des dossiers internes de l'USAID qui IDENTIFIENT employés et partenaires.\n\nD'anciens employés craignent des représailles. Le département d'État parle de lutte contre la fraude (Nextgov).",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn.nextgov.com/media/img/cd/2026/12/01/120126USAIDNG/open-graph.jpg",
+        "page": "https://www.nextgov.com/digital-government/2026/12/release-usaid-files-raises-fears-staff-and-overseas-partners-may-be-targeted/417481/",
+        "media": "Nextgov/FCW",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "inexplique",
+      "acteurs": [
+        "États-Unis"
+      ],
+      "cibles": [
+        "Employés et partenaires de l'USAID"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Des documents marqués sensibles sont publics.",
+        "Les personnes identifiées n'auraient pas été prévenues."
+      ],
+      "hypotheses": [
+        "La publication visait la transparence et le tri a été insuffisant.",
+        "Le risque est surestimé par les critiques.",
+        "Des services étrangers exploitent ces données."
+      ],
+      "dossier": null,
+      "tags": [
+        "USAID",
+        "données personnelles"
+      ],
+      "sources": [
+        {
+          "titre": "Release of USAID files raises fears staff and overseas partners may be targeted",
+          "media": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/digital-government/2026/12/release-usaid-files-raises-fears-staff-and-overseas-partners-may-be-targeted/417481/",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:36.966Z"
     },
     {
       "id": "2026-12-02-ae-retrait-quad-soudan",
@@ -74758,6 +75235,68 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.017Z",
       "maj": "2026-12-03T23:56:39.017Z"
+    },
+    {
+      "id": "2026-12-02-de-proces-nord-stream-telephone-horodatage",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Procès Nord Stream : un enquêteur ne peut expliquer une heure clé relevée dans le téléphone de l'accusé",
+      "resume": "Au procès du sabotage de Nord Stream, à Hambourg, un enquêteur allemand a reconnu ne pas pouvoir expliquer l'heure d'un document clé. La pièce enregistrée à 18 h 10 contient un cours de change de 19 h 31, selon Legal Tribune Online. L'accusation s'appuie surtout sur ce téléphone et son compte iCloud.",
+      "details": "L'accusation. L'Ukrainien jugé est soupçonné d'avoir dirigé le sabotage des gazoducs du 26 septembre 2022. Il est poursuivi notamment pour crime de guerre. Aucune empreinte ni trace d'ADN ne le relie au voilier Andromeda, écrit Legal Tribune Online.\n\nLe téléphone. Des cartes de profondeur et des recherches sur des drones sous-marins y ont été trouvées. L'accusation relie un document daté du 8 septembre 2022 à 18 h 10 au dernier passage du voilier à Wiek.\n\nLa défense. L'avocat montre que le document, un reçu PayPal, contient un cours de 13 h 31 à New York, soit 19 h 31 à Wiek. L'enquêteur dit ne pas pouvoir expliquer l'écart. Il reconnaît aussi ne plus pouvoir relier ces données à cet appareil. Les fichiers viendraient d'une synchronisation iCloud.\n\nÉtat judiciaire. L'accusé, arrêté en Italie en août 2025, est présumé innocent. Il est le premier de sept suspects à être jugé.\n\nInconnus. On ignore qui utilisait le compte iCloud à l'époque. Le récit de l'audience vient d'un seul média.",
+      "tweet": "🇩🇪🇺🇦👁️ SABOTAGE | Procès Nord Stream : un reçu enregistré à 18 h 10 contient un cours de change de 19 h 31.\n\nL'enquêteur ne peut PAS l'expliquer. L'accusation s'appuie surtout sur ce téléphone (Legal Tribune Online).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.lto.de/fileadmin/_processed_/5/4/csm_nordstream12_01074c2344.jpg",
+        "page": "https://www.lto.de/recht/hintergruende/h/nord-stream-prozess-tag-12-auswertung-handy-belastend-beweis-cloud-untergeschoben?r=rss",
+        "media": "Legal Tribune Online",
+        "droits": "dpa",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "allemagne",
+      "territoire": "interieur",
+      "lieu": "Hambourg",
+      "province": "HH",
+      "pays": "Allemagne",
+      "lat": 53.55,
+      "lon": 9.99,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Ukraine (présumée)"
+      ],
+      "cibles": [
+        "Gazoducs Nord Stream"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "L'heure du document précède celle du cours qu'il contient.",
+        "Le propriétaire du compte iCloud n'est pas établi avec certitude."
+      ],
+      "hypotheses": [
+        "L'heure enregistrée est une erreur technique ou de fuseau.",
+        "Le compte était utilisé par quelqu'un d'autre.",
+        "Les fichiers viennent bien de l'accusé malgré l'heure fausse."
+      ],
+      "dossier": null,
+      "tags": [
+        "Nord Stream",
+        "procès",
+        "iCloud"
+      ],
+      "sources": [
+        {
+          "titre": "Wie eine iCloud Serhii K. zum Verhängnis wurde",
+          "media": "Legal Tribune Online",
+          "url": "https://www.lto.de/recht/hintergruende/h/nord-stream-prozess-tag-12-auswertung-handy-belastend-beweis-cloud-untergeschoben?r=rss",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.389Z"
     },
     {
       "id": "2026-12-02-drone-invalides-deux-russes-expulses",
@@ -75051,6 +75590,127 @@
       "maj": "2026-12-03T23:57:04.918Z"
     },
     {
+      "id": "2026-12-02-ru-convoque-albanie-libye",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Corvette Merkury : Moscou convoque les ambassadeurs d'Albanie et de Libye",
+      "resume": "Le 2 décembre 2026, la Russie a annoncé avoir convoqué les ambassadeurs d'Albanie et de Libye. Elle proteste contre « l'utilisation des territoires de ces pays » par l'Ukraine dans l'attaque du 22 novembre à Benghazi. L'Albanie avait nié toute implication le 23 novembre.",
+      "details": "La demande russe. Selon Crésus, le ministère russe exige des explications et la garantie que de tels actes ne se répéteront pas.\n\nL'attaque. Des drones navals ont frappé un navire de guerre russe au port de Benghazi, puis un cargo au large. Deux officiers de la marine libyenne ont été tués. Le 24 novembre, Volodymyr Zelensky a confirmé que l'Ukraine en était l'auteur.\n\nLes réponses. L'Albanie rejette l'idée d'un départ depuis son territoire. Le gouvernement de Tripoli a rappelé son ambassadeur en Ukraine et dénonce une violation de sa souveraineté. Le gouvernement de l'Est a saisi l'ONU et demande une enquête. Le ministre ukrainien Andrii Sybiha a exprimé ses regrets pour les conséquences « involontaires ».\n\nInconnus. Le lieu de départ des drones n'est pas établi dans l'article lu. Celui-ci ne cite aucune preuve russe. Une seule source a été lue.",
+      "tweet": "🇷🇺🇦🇱👁️ GUERRE | Navire russe frappé à Benghazi : Moscou CONVOQUE les ambassadeurs d'Albanie et de Libye.\n\nElle dit que leurs territoires ont servi à l'Ukraine. L'Albanie nie, Tripoli condamne l'attaque (Crésus).",
+      "image": null,
+      "apercu": null,
+      "veille": "russie",
+      "territoire": "interieur",
+      "lieu": "Moscou",
+      "province": null,
+      "pays": "Russie",
+      "lat": 55.75,
+      "lon": 37.62,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie",
+        "Ukraine"
+      ],
+      "cibles": [
+        "Albanie",
+        "Libye"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Moscou vise l'Albanie malgré son démenti.",
+        "Le lieu de départ des drones reste inconnu."
+      ],
+      "hypotheses": [
+        "La Russie dispose d'indices non publiés.",
+        "Elle veut dissuader des pays d'aider l'Ukraine.",
+        "Les drones ont été lancés d'un navire ou d'un autre territoire."
+      ],
+      "dossier": null,
+      "tags": [
+        "Merkury",
+        "Benghazi",
+        "Albanie",
+        "Libye"
+      ],
+      "sources": [
+        {
+          "titre": "La Russie convoque les ambassadeurs d'Albanie et de Libye après des frappes ukrainiennes contre ses navires",
+          "media": "Crésus",
+          "url": "https://cresus.dz/la-russie-convoque-les-ambassadeurs-dalbanie-et-de-libye-apres-des-frappes-ukrainiennes-contre-ses-navires/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.944Z",
+      "maj": "2026-12-04T02:13:57.944Z"
+    },
+    {
+      "id": "2026-12-02-ru-experts-iran-moteur-icbm",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Des experts russes aideraient l'Iran à bâtir un moteur de missile intercontinental, selon le Wall Street Journal",
+      "resume": "Le 2 décembre 2026, le Wall Street Journal a rapporté, selon des responsables occidentaux, que des experts russes aident l'Iran à fabriquer des pièces de missiles intercontinentaux. L'Iran aurait encore besoin d'années pour en avoir un, selon des responsables américains.",
+      "details": "Le moteur. Selon l'article d'Assabah News qui résume le Wall Street Journal, des experts de NPO Energomash, filiale de l'agence spatiale russe Roscosmos, aident à construire le moteur RD-250. Il équipe des missiles intercontinentaux russes et nord-coréens. L'Iran aurait obtenu des plans de la Corée du Nord en 2011. Le premier essai daterait de mars 2025, après la livraison de matériaux par des entreprises russes.\n\nLes fusées. Les responsables disent que l'Iran a aussi travaillé avec NPO Tekhnomash sur les lanceurs Simorgh et Sarir. Joindre le moteur à Sarir serait peut-être la voie la plus rapide vers un missile capable de menacer les États-Unis.\n\nLes limites. Selon des responsables américains, l'Iran ne semble pas maîtriser la chaleur du retour dans l'atmosphère. Le journal dit qu'il n'y a aucune preuve d'une aide russe au guidage spatial. Le renseignement militaire américain estimait en janvier que l'Iran pourrait déployer jusqu'à 60 missiles de ce type d'ici 2035.\n\nInconnus. L'article original du Wall Street Journal n'a pas été lu. Le résumé ne donne aucune réponse directe de Moscou ou de Téhéran.",
+      "tweet": "🇷🇺🇮🇷👁️ TECHNO | Des experts RUSSES aident l'Iran à bâtir un moteur de missile intercontinental, rapporte le Wall Street Journal.\n\nIl cite des responsables occidentaux. L'Iran aurait encore besoin d'années.",
+      "image": null,
+      "apercu": {
+        "url": "https://www.assabahnews.tn/images/2026/12/1000191856-2.jpg",
+        "page": "https://www.assabahnews.tn/ar/%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/1126260-%d8%ae%d8%a8%d8%b1%d8%a9-%d8%b1%d9%88%d8%b3%d9%8a%d8%a9-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b5%d9%88%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a%d8%a9/",
+        "media": "Assabah News",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "etranger",
+      "lieu": "Iran",
+      "province": null,
+      "pays": "Iran",
+      "lat": 35.69,
+      "lon": 51.39,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie",
+        "Iran"
+      ],
+      "cibles": [
+        "États-Unis"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le premier essai du moteur est rapporté plus d'un an après sa date."
+      ],
+      "hypotheses": [
+        "Une aide russe réelle, mais limitée au moteur.",
+        "Une coopération présentée comme spatiale et civile.",
+        "Les responsables cités exagèrent l'ampleur de l'aide."
+      ],
+      "dossier": null,
+      "tags": [
+        "missile",
+        "RD-250",
+        "Energomash"
+      ],
+      "sources": [
+        {
+          "titre": "\"خبرة روسية\" لتطوير الصواريخ الإيرانية",
+          "media": "Assabah News",
+          "url": "https://www.assabahnews.tn/ar/%d8%a7%d8%ae%d8%a8%d8%a7%d8%b1-%d8%a7%d9%84%d8%b9%d8%a7%d9%84%d9%85/1126260-%d8%ae%d8%a8%d8%b1%d8%a9-%d8%b1%d9%88%d8%b3%d9%8a%d8%a9-%d9%84%d8%aa%d8%b7%d9%88%d9%8a%d8%b1-%d8%a7%d9%84%d8%b5%d9%88%d8%a7%d8%b1%d9%8a%d8%ae-%d8%a7%d9%84%d8%a5%d9%8a%d8%b1%d8%a7%d9%86%d9%8a%d8%a9/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:36.908Z"
+    },
+    {
       "id": "2026-12-02-ua-ambassade-allemande-kyiv-drone",
       "date": "2026-12-02",
       "date_precision": "jour",
@@ -75196,6 +75856,68 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.017Z",
       "maj": "2026-12-03T23:56:39.017Z"
+    },
+    {
+      "id": "2026-12-02-us-amazon-3900-candidatures-coree-nord",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Amazon dit avoir repéré près de 3 900 tentatives d'embauche attribuées à des agents nord-coréens",
+      "resume": "Amazon dit avoir repéré près de 3 900 tentatives d'embauche par des agents nord-coréens présumés depuis avril 2024. L'entreprise en comptait plus de 1 800 un an plus tôt. Son responsable de la sécurité, CJ Moses, l'a dit à Nextgov/FCW.",
+      "details": "Le compte. Il couvre les emplois directs et les contrats, dans toute l'entreprise. CJ Moses précise que le total ne vise que les Nord-Coréens repérés par ce processus.\n\nLa méthode. Amazon trouvait auparavant le même CV sous une douzaine de noms. Selon CJ Moses, les candidats utilisent désormais l'IA pour créer des CV différents, des profils LinkedIn et des historiques en ligne que les contrôles retrouvent ensuite.\n\nLe contexte. Nextgov rappelle que, dans d'autres entreprises, des enquêteurs américains ont relevé des informaticiens embauchés sous de fausses identités, dont les salaires aidaient à financer les armes du régime.\n\nInconnus. L'article ne dit pas combien de candidats ont été embauchés. Le compte vient d'Amazon et n'a pas été vérifié de façon indépendante.",
+      "tweet": "🇺🇸🇰🇵👁️ TECHNO | Amazon dit avoir repéré près de 3 900 tentatives d'embauche par des agents nord-coréens présumés, le DOUBLE d'il y a un an.\n\nL'IA servirait à créer de faux parcours (Nextgov).",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn.nextgov.com/media/img/cd/2026/12/02/120226NKreaNG/open-graph.jpg",
+        "page": "https://www.nextgov.com/cybersecurity/2026/12/amazon-flags-nearly-3900-attempts-suspected-north-korean-operatives-land-jobs/417509/",
+        "media": "Nextgov/FCW",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 47.61,
+      "lon": -122.33,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Corée du Nord (présumée)"
+      ],
+      "cibles": [
+        "Amazon"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le compte a environ doublé en un an.",
+        "De faux historiques sont fabriqués pour répondre aux vérifications."
+      ],
+      "hypotheses": [
+        "Le réseau nord-coréen postule davantage.",
+        "Amazon détecte mieux les faux candidats.",
+        "Certains candidats ont été classés à tort comme nord-coréens."
+      ],
+      "dossier": "coree-du-nord-travailleurs-ti",
+      "tags": [
+        "faux employés",
+        "IA",
+        "Amazon"
+      ],
+      "sources": [
+        {
+          "titre": "Amazon flags nearly 3,900 attempts by suspected North Korean operatives to land jobs",
+          "media": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/cybersecurity/2026/12/amazon-flags-nearly-3900-attempts-suspected-north-korean-operatives-land-jobs/417509/",
+          "date": "2026-12-02"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.028Z"
     },
     {
       "id": "2026-12-02-us-iran-operation-economic-outcast-100-jours",
@@ -75350,6 +76072,132 @@
       "maj": "2026-12-03T22:01:39.640Z"
     },
     {
+      "id": "2026-12-03-cn-github-80000-ordres-espionnage",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Espionnage : plus de 80 000 ordres d'un groupe sinophone retrouvés sur GitHub, 23 pays visés selon Apiiro",
+      "resume": "Le 3 décembre 2026, SecurityWeek a rapporté que la société Apiiro a décodé plus de 80 000 ordres d'un groupe parlant chinois, laissés dans l'historique public de GitHub. Des organisations de 23 pays auraient été visées. Apiiro précise qu'un ordre ne prouve pas qu'une action a eu lieu.",
+      "details": "La découverte. Kaspersky avait décrit cette campagne, ShadowCloud, en novembre. Les pirates donnaient leurs ordres par GitHub puis les effaçaient des heures plus tard. L'historique public les a gardés. Apiiro a trouvé 104 dépôts de code, dont 92 liés à des machines de victimes, sur deux ans.\n\nLes cibles. Aux États-Unis : une société qui fait les sites de 20 clubs et hôtels Trump, le siège informatique d'un grand syndicat et un fournisseur du gouvernement. Aux Philippines : la garde côtière, pour suivre les forces américaines. À Taïwan : les trois grands partis et des fournisseurs de l'armée. Apiiro cite aussi un groupe de réflexion en Italie, le ministère argentin des Affaires étrangères et le péage électronique indien.\n\nLa suite. Selon Apiiro, le groupe a continué après le rapport de Kaspersky du 17 novembre, entre autres contre le KMT, principal parti d'opposition taïwanais.\n\nL'attribution. Sophos nomme ce groupe Bronze Sandcastle. SecurityWeek dit que ses activités correspondent aux intérêts de la Chine.\n\nInconnus. Les données volées ne sont pas connues : Apiiro n'a pas ouvert les dépôts privés. L'article lu ne donne aucune réponse de Pékin. Le rapport d'Apiiro n'a pas été lu.",
+      "tweet": "🇨🇳🇹🇼👁️ ESPIONNAGE | Plus de 80 000 ORDRES d'un groupe parlant chinois retrouvés sur GitHub, dit la société Apiiro.\n\nCibles dans 23 pays, dont les trois grands partis de Taïwan. Un ordre ne prouve pas un vol (SecurityWeek).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.securityweek.com/wp-content/uploads/2025/07/China-Chinese-hacker.jpg",
+        "page": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+        "media": "SecurityWeek",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "23 pays",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine"
+      ],
+      "cibles": [
+        "Partis taïwanais",
+        "Garde côtière philippine",
+        "Entreprises américaines"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Les ordres effacés sont restés lisibles dans l'historique public.",
+        "Le groupe a continué après avoir été exposé."
+      ],
+      "hypotheses": [
+        "Un groupe travaillant pour l'État chinois.",
+        "Des pirates sous contrat, payés par plusieurs clients.",
+        "Une partie des ordres n'a jamais été exécutée."
+      ],
+      "dossier": null,
+      "tags": [
+        "ShadowCloud",
+        "GitHub",
+        "Apiiro"
+      ],
+      "sources": [
+        {
+          "titre": "GitHub History Exposes Two Years of Chinese Espionage Orders",
+          "media": "SecurityWeek",
+          "url": "https://www.securityweek.com/github-history-exposes-two-years-of-chinese-espionage-orders/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:37.089Z"
+    },
+    {
+      "id": "2026-12-03-de-proces-espionne-presumee-officier-temoigne",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Berlin : un ancien officier témoigne au procès d'une femme accusée d'espionnage pour la Russie",
+      "resume": "Un ancien lieutenant-colonel allemand a témoigné au procès d'une femme accusée d'avoir renseigné un agent de l'ambassade russe à Berlin. Lui aussi visé par une enquête, il pouvait se taire. Selon l'enquête, ils ont échangé plus de 2 600 messages de 2017 à 2026.",
+      "details": "L'accusation. Le parquet fédéral reproche à cette Germano-Ukrainienne de 57 ans d'avoir transmis des informations à un vice-attaché et agent de renseignement russe, au plus tard depuis octobre 2023. Elle lui aurait permis d'assister à des événements, parfois sous un faux nom. Elle se tait sur les accusations.\n\nLa rencontre manquée. Selon l'accusation, elle avait tenté d'arranger une rencontre d'apparence fortuite entre l'officier et le vice-attaché, le 15 février 2024. L'officier a annulé peu avant.\n\nLe témoin. L'homme, 65 ans et retraité, dit n'avoir eu que des contacts plutôt sporadiques. Il juge « völlig absurd » (totalement absurde) l'idée qu'il aurait rencontré des majors à un événement de réservistes, où il dit ne pas être allé. Il reconnaît avoir été « wohl zu sorglos » (sans doute trop insouciant).\n\nÉtat judiciaire. La femme a été arrêtée le 21 janvier 2026. Des audiences sont prévues jusqu'à fin mai 2027. L'accusée et l'officier sont présumés innocents.\n\nInconnus. L'article ne dit pas si des secrets ont été transmis et ne donne pas de réponse de Moscou.",
+      "tweet": "🇩🇪🇷🇺👁️ ESPIONNAGE | Procès à Berlin : un ancien officier allemand et une femme accusée d'espionner pour la Russie ont échangé 2 600 MESSAGES, selon l'enquête.\n\nElle se tait. Il dit avoir été trop insouciant (dpa).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.tagesspiegel.de/images/16364360/alternates/BASE_16_9_W1400/1796312516000/beginn-prozess-gegen-eine-mutma-liche-spionin-russlands.jpeg",
+        "page": "https://www.tagesspiegel.de/berlin/dpa-spionage-spionage-prozess-der-offizier-und-die-mutmassliche-agentin-16364361.html",
+        "media": "Tagesspiegel (dpa)",
+        "droits": "Annette Riedl/dpa Spionage : Spionage-Prozess: Der Offizier und die mutmaßliche Agentin Di",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "allemagne",
+      "territoire": "interieur",
+      "lieu": "Berlin",
+      "province": "BE",
+      "pays": "Allemagne",
+      "lat": 52.52,
+      "lon": 13.4,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Russie (alléguée)"
+      ],
+      "cibles": [
+        "Bundeswehr"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le parquet décrit une rencontre préparée pour sembler due au hasard.",
+        "Le témoin parle de contacts sporadiques; l'enquête compte plus de 2 600 messages."
+      ],
+      "hypotheses": [
+        "La femme cherchait des contacts militaires pour un agent russe.",
+        "La relation avec l'officier était seulement personnelle.",
+        "L'officier ignorait tout du but allégué."
+      ],
+      "dossier": null,
+      "tags": [
+        "procès",
+        "Bundeswehr",
+        "ambassade russe"
+      ],
+      "sources": [
+        {
+          "titre": "Spionage-Prozess: Der Offizier und die mutmaßliche Agentin",
+          "media": "Tagesspiegel (dpa)",
+          "url": "https://www.tagesspiegel.de/berlin/dpa-spionage-spionage-prozess-der-offizier-und-die-mutmassliche-agentin-16364361.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.179Z"
+    },
+    {
       "id": "2026-12-03-dk-france-dissuasion-nucleaire",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -75485,6 +76333,136 @@
       "maj": "2026-12-03T23:57:05.012Z"
     },
     {
+      "id": "2026-12-03-il-flydubai-reprise-vols",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Flydubai reprend ses vols vers Israël deux mois après l'attaque d'un copilote, avec l'accord du Mossad et du Shin Bet",
+      "resume": "Selon RMF24 le 3 décembre 2026, flydubai reprend ses vols vers Israël avec l'accord du Mossad et du Shin Bet. La compagnie parle d'approbations des autorités compétentes. Ils étaient suspendus depuis l'attaque d'un copilote contre son commandant le 30 septembre. Les compagnies israéliennes attendent encore une autorisation pour Dubaï.",
+      "details": "La reprise. Le feu vert a suivi des discussions entre Israël et les Émirats. Flydubai prévoit jusqu'à six vols par jour.\n\nLe blocage. Les compagnies israéliennes avaient suspendu leurs vols vers Dubaï après le début de la guerre avec l'Iran, fin février. Selon le Times of Israel cité par RMF24, le Shin Bet veut contrôler lui-même les passagers et les équipages à Dubaï.\n\nL'attaque. Le copilote, un Omanais, aurait reconnu vouloir s'emparer de l'avion pour l'écraser à l'aéroport Ben-Gourion, selon les éléments rapportés par RMF24. L'appareil s'est posé en Arabie saoudite. Selon la chaîne 13, il avait choisi flydubai parce qu'elle desservait Tel-Aviv.\n\nInconnus. RMF24 parle d'un couteau; une fiche antérieure du registre parle d'une hache. Le procureur émirati dit que le copilote voulait provoquer un écrasement, selon l'AFP. Aucune accusation formelle ne figure dans les textes lus. Il est présumé innocent. Le rôle du Mossad et du Shin Bet vient de RMF24, qui cite la presse israélienne.",
+      "tweet": "🇮🇱🇦🇪👁️ SÉCURITÉ | Deux mois après l'attaque d'un COPILOTE en plein vol, flydubai reprend ses vols vers Israël.\n\nLe Mossad et le Shin Bet ont donné leur accord. Les compagnies israéliennes attendent encore (RMF24).",
+      "image": null,
+      "apercu": {
+        "url": "https://rmf.rmffm.pl/news/attachments/ab/97/zdjecie-ilustracyjne-1200x675-ab9795d0.jpg",
+        "page": "https://www.rmf24.pl/fakty/swiat/news-mosad-i-szin-bet-daly-zielone-swiatlo-flydubai-wznawia-loty-,nIdn,1028872",
+        "media": "RMF24",
+        "droits": "Shutterstock",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "israel",
+      "territoire": "mixte",
+      "lieu": "Tel-Aviv",
+      "province": null,
+      "pays": "Israël",
+      "lat": 32,
+      "lon": 34.87,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Israël",
+        "Émirats arabes unis"
+      ],
+      "cibles": [
+        "Flydubai"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Les compagnies israéliennes restent bloquées alors que flydubai repart.",
+        "Les récits diffèrent sur l'arme utilisée."
+      ],
+      "hypotheses": [
+        "Les nouvelles mesures couvrent seulement flydubai.",
+        "Les conditions du Shin Bet à Dubaï restent en négociation."
+      ],
+      "dossier": null,
+      "tags": [
+        "flydubai",
+        "Shin Bet",
+        "aviation"
+      ],
+      "sources": [
+        {
+          "titre": "Mosad i Szin Bet dały zielone światło. Flydubai wznawia loty po próbie zamachu",
+          "media": "RMF24",
+          "url": "https://www.rmf24.pl/fakty/swiat/news-mosad-i-szin-bet-daly-zielone-swiatlo-flydubai-wznawia-loty-,nIdn,1028872",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Flydubai to resume Israel flights on December 3 after suspension of services on Sept 30",
+          "media": "Khaleej Times (AFP)",
+          "url": "https://www.khaleejtimes.com/uae/flydubai-to-resume-israel-flights-on-december-3-after-being-suspended-on-sept-30",
+          "date": "2026-11-26"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.720Z"
+    },
+    {
+      "id": "2026-12-03-mx-recrutement-mexicains-armee-russe",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Mexique : Sheinbaum saisit l'ambassade russe après le recrutement de Mexicains pour la guerre en Ukraine",
+      "resume": "Le 3 décembre 2026, la présidente mexicaine Claudia Sheinbaum a dit que des Mexicains sont recrutés pour la guerre en Ukraine. Son gouvernement contacte l'ambassade russe. Un conseil citoyen parle de plus de 80 hommes attirés par de fausses offres d'emploi; elle ne confirme pas ce chiffre.",
+      "details": "La réponse. Claudia Sheinbaum a chargé le ministre des Affaires étrangères, Roberto Velasco, de contacter l'ambassadeur russe et de retrouver les recrues. « De tels cas existent », a-t-elle dit, selon ZN.UA qui cite Reuters. Certains ont gardé contact avec leur famille. Elle ajoute que des Mexicains ont combattu des deux côtés, parfois de leur plein gré.\n\nLa filière. Le Conseil citoyen pour la sécurité et la justice de Mexico a décrit plus tôt dans la semaine de fausses annonces, surtout sur Facebook et Instagram. Elles promettaient des emplois de mécanicien, de gardien, d'ouvrier ou d'électricien. La plupart des recrues viendraient de plusieurs États mexicains.\n\nInconnus. Le sort des recrues n'est pas connu. La réponse de la Russie n'est pas donnée. ZN.UA est un média ukrainien; la dépêche de Reuters n'a pas été lue.",
+      "tweet": "🇲🇽🇷🇺👁️ GUERRE | Plus de 80 Mexicains auraient été recrutés pour la guerre en Ukraine par de FAUX emplois, dit un conseil citoyen.\n\nLa présidente saisit l'ambassade russe, mais ne confirme pas ce chiffre (ZN.UA, Reuters).",
+      "image": null,
+      "apercu": {
+        "url": "https://zn.ua/img/article/7078/61_main-v1796337743.webp",
+        "page": "https://zn.ua/WORLD/prezident-meksiki-obratilas-k-rossii-v-svjazi-s-verbovkoj-svoikh-hrazhdan-na-vojnu-v-ukraine.html",
+        "media": "ZN.UA",
+        "droits": "EPA/ Jose Mendez Власти выясняют местонахождение новобранцев, часть которых поддерживала с",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "russie",
+      "territoire": "etranger",
+      "lieu": "Mexico",
+      "province": null,
+      "pays": "Mexique",
+      "lat": 19.43,
+      "lon": -99.13,
+      "categorie": "guerre",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Ressortissants mexicains"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Des emplois civils auraient mené à une guerre lointaine.",
+        "Des recrutements semblables sont signalés en Asie et en Afrique."
+      ],
+      "hypotheses": [
+        "Une filière organisée pour l'armée russe.",
+        "Des recruteurs privés payés à la recrue.",
+        "Une partie des hommes est partie volontairement."
+      ],
+      "dossier": null,
+      "tags": [
+        "recrutement",
+        "Mexique",
+        "fausses annonces"
+      ],
+      "sources": [
+        {
+          "titre": "Президент Мексики обратилась к России в связи с вербовкой своих граждан на войну в Украине",
+          "media": "ZN.UA",
+          "url": "https://zn.ua/WORLD/prezident-meksiki-obratilas-k-rossii-v-svjazi-s-verbovkoj-svoikh-hrazhdan-na-vojnu-v-ukraine.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:37.631Z"
+    },
+    {
       "id": "2026-12-03-no-pst-storskog-avertissement",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -75553,6 +76531,88 @@
       "maj": "2026-12-03T23:57:04.952Z"
     },
     {
+      "id": "2026-12-03-pl-starlink-suspects-turcs-extrades",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Incendie de Starlink en Pologne : l'Allemagne remet deux suspects turcs à Varsovie",
+      "resume": "Le 3 décembre 2026, le parquet général de Stuttgart a annoncé la remise à la Pologne de deux Turcs soupçonnés d'avoir incendié une station Starlink. Il les soupçonne d'avoir agi pour le renseignement russe. Ils sont présumés innocents.",
+      "details": "La remise. Gazeta.pl et RMF24 rapportent l'annonce du parquet : l'extradition est faite, et non plus seulement autorisée. Les deux hommes étaient détenus depuis leur arrestation à Nürtingen le 12 octobre, à la demande de la Pologne.\n\nLa décision. Le tribunal régional supérieur de Stuttgart a publié le 30 novembre son accord, daté du 19 novembre selon Kurs. La détention doit respecter la Convention européenne des droits de l'homme, les règles pénitentiaires européennes et la Constitution allemande.\n\nL'incendie. La station de Wola Krobowska a brûlé dans la nuit du 22 au 23 septembre. Selon Euronews, elle appartient à la société publique polonaise Exatel et relaie aussi du trafic vers l'Ukraine. Elle a continué à fonctionner. Les deux hommes doivent bientôt être accusés en Pologne de sabotage pour un service étranger, selon RMF24.\n\nLes autres suspects. Selon RMF FM, la Pologne veut un mandat européen contre un troisième Turc, soupçonné d'avoir organisé leur voyage. Le commanditaire présumé est détenu en Allemagne depuis le début de novembre. Le parquet de Stuttgart mène une enquête distincte. Der Spiegel évoque un lien possible avec le gang turc des Daltons.\n\nLa suite. La Pologne, l'Allemagne, la Lituanie et la Bulgarie négocient à La Haye une équipe d'enquête commune.\n\nInconnus. Le jour exact du transfert n'est pas donné. Les articles lus ne donnent ni réaction russe ni position de la défense. Une fiche du registre porte sur l'incendie; celle-ci ajoute l'extradition.",
+      "tweet": "🇵🇱🇷🇺👁️ SABOTAGE | L'Allemagne REMET à la Pologne deux Turcs soupçonnés d'avoir incendié une station Starlink.\n\nLe parquet de Stuttgart les soupçonne d'avoir agi pour le renseignement russe. Ils sont présumés innocents.",
+      "image": null,
+      "apercu": {
+        "url": "https://rmf.rmffm.pl/news/attachments/2e/f8/sluzby-w-woli-karbowskiej-po-podpaleniu-stacji-starlink-fot-1200x675-2ef8a13c.jpg",
+        "page": "https://www.rmf24.pl/fakty/polska/news-podpalenie-stacji-starlink-turcy-zostali-wydani-polsce,nIdn,1028905",
+        "media": "RMF24",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "pologne",
+      "territoire": "interieur",
+      "lieu": "Wola Krobowska",
+      "province": "MZ",
+      "pays": "Pologne",
+      "lat": 51.86,
+      "lon": 20.9,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Starlink",
+        "Exatel"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Des installations Starlink ont brûlé dans plusieurs pays européens.",
+        "Les exécutants et le commanditaire présumé auraient agi depuis l'Allemagne."
+      ],
+      "hypotheses": [
+        "Un sabotage commandé par la Russie.",
+        "Un acte criminel payé sans que les auteurs connaissent le client.",
+        "Le lien russe ne tient pas au procès."
+      ],
+      "dossier": null,
+      "tags": [
+        "Starlink",
+        "extradition",
+        "incendie",
+        "Daltons"
+      ],
+      "sources": [
+        {
+          "titre": "Podpalenie stacji Starlink. Turcy zostali wydani Polsce",
+          "media": "RMF24",
+          "url": "https://www.rmf24.pl/fakty/polska/news-podpalenie-stacji-starlink-turcy-zostali-wydani-polsce,nIdn,1028905",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Podpalili stację Starlink na Mazowszu. Niemcy wydali Polsce dwóch obywateli Turcji",
+          "media": "Gazeta.pl",
+          "url": "https://wiadomosci.gazeta.pl/polska/7,198073,33163849,podpalili-stacje-starlink-na-mazowszu-niemcy-wydali-polsce.html",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Starlink sabotajı : iki Türk vatandaşının Polonya'ya iadesine onay verildi",
+          "media": "Euronews",
+          "url": "https://tr.euronews.com/2026/12/01/starlink-sabotaji-iki-turk-vatandasinin-polonyaya-iadesine-onay-verildi",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "Germany extradites suspects in Starlink station arson to Poland",
+          "media": "Kurs",
+          "url": "https://kurs.com.ua/en/novost/1490622-nimechchina-ekstradue-do-polshi-pidozrjuvanih-u-pidpali-stanciyi-starlink",
+          "date": "2026-11-30"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:37.773Z"
+    },
+    {
       "id": "2026-12-03-sa-officiers-syriens-morts-exercice-naval",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -75619,6 +76679,74 @@
       "origine": "import",
       "cree": "2026-12-03T23:56:39.017Z",
       "maj": "2026-12-03T23:57:04.791Z"
+    },
+    {
+      "id": "2026-12-03-sa-officiers-syriens-versions-houthis",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Officiers syriens tués en Arabie saoudite : accident selon Damas, frappe revendiquée par les Houthis",
+      "resume": "Le 3 décembre 2026, le chef de la marine syrienne et d'autres officiers sont morts en Arabie saoudite. Damas et Riyad parlent d'un accident d'entraînement. Les Houthis revendiquent une frappe et deux responsables occidentaux pensent aussi à une attaque, selon Middle East Eye.",
+      "details": "La version officielle. Le ministère syrien de la Défense parle d'une « erreur accidentelle » pendant un exercice, selon TRT World. Riyad parle d'un exercice naval commun et annonce une enquête conjointe. Les deux pays disent poursuivre leur coopération.\n\nL'autre version. Les Houthis revendiquent la frappe. Deux responsables occidentaux à Riyad ont dit à Middle East Eye que, selon leur évaluation, les Syriens sont morts dans une attaque aérienne houthie. Celle-ci visait quatre régions, dont des camps à Jazan et dans l'Asir.\n\nLes victimes. Middle East Eye nomme Mohammed al-Saoud, chef de la marine. Son article donne deux bilans : au moins trois autres officiers, puis quatre autres.\n\nLe contexte. Damas et Riyad ont signé un accord militaire en novembre. Une première fiche du registre porte sur l'annonce saoudienne; celle-ci ajoute la contradiction.\n\nInconnus. La cause n'est pas établie. Le lieu exact et le bilan officiel ne sont pas publiés.",
+      "tweet": "🇸🇦🇸🇾👁️ GUERRE | Le chef de la marine syrienne meurt en Arabie saoudite : ACCIDENT selon Damas, frappe selon les Houthis.\n\nDeux responsables occidentaux pensent à une attaque (Middle East Eye). Une enquête est ouverte.",
+      "image": null,
+      "apercu": {
+        "url": "https://d341l694dl30ad.cloudfront.net/images/cms/2026/08/27/6a9001f14292676fd694cb29/original/596a9039-3a5c-4fea-9110-e003f551ef75-1787822577914.jpg?width=1080&format=jpg&quality=80",
+        "page": "https://www.trtworld.com/article/be06d72093e4",
+        "media": "TRT World",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "arabie-saoudite",
+      "territoire": "interieur",
+      "lieu": "Camp naval, lieu non précisé",
+      "province": null,
+      "pays": "Arabie saoudite",
+      "lat": null,
+      "lon": null,
+      "categorie": "guerre",
+      "acteurs": [
+        "Houthis"
+      ],
+      "cibles": [
+        "Officiers syriens"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "La version officielle contredit la revendication houthie et des responsables occidentaux.",
+        "Le chef de la marine est parmi les morts."
+      ],
+      "hypotheses": [
+        "Un accident d'entraînement, comme le dit Damas.",
+        "Une frappe houthie présentée comme un accident pour éviter une escalade.",
+        "Une confusion entre une frappe et un accident voisin."
+      ],
+      "dossier": null,
+      "tags": [
+        "Syrie",
+        "Houthis",
+        "marine"
+      ],
+      "sources": [
+        {
+          "titre": "Why was Syria's navy chief in Saudi Arabia and what does his death mean for the Yemen war?",
+          "media": "Middle East Eye",
+          "url": "https://www.middleeasteye.net/news/why-was-syrias-navy-chief-saudi-arabia-and-what-does-death-mean-yemen-war",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Multiple Syrian soldiers killed, injured in accident during Saudi naval exercise",
+          "media": "TRT World",
+          "url": "https://www.trtworld.com/article/be06d72093e4",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:37.228Z"
     },
     {
       "id": "2026-12-03-sa-riyad-tour-missile-debris",
@@ -75756,6 +76884,69 @@
       "maj": "2026-12-03T23:56:39.017Z"
     },
     {
+      "id": "2026-12-03-ua-44-militaires-morts-empoisonnements",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : la police enquête sur 44 militaires morts dans des empoisonnements présumés",
+      "resume": "La police ukrainienne a ouvert 40 enquêtes sur la mort de 44 militaires, selon un responsable policier cité le 3 décembre 2026 par Verstka. Elle relie une partie des cas à des jeunes femmes qui auraient été recrutées par les services russes. Le total ne compte pas que des meurtres établis : plusieurs causes de décès restent à déterminer.",
+      "details": "Les chiffres. Viktor Lougovoï, chef adjoint de la direction des enquêtes de la police nationale, parle à Censor.net. Trois autres militaires ont survécu à des empoisonnements présumés. Cinq dossiers sont au tribunal, deux ont été transmis au SBU, le service de sécurité ukrainien, et un a été fermé après la mort d'une suspecte. La police garde 32 dossiers; dans 12 d'entre eux, aucun auteur possible n'est identifié.\n\nLe recrutement. Selon la police, les recruteurs passent par des canaux Telegram de rencontre, d'emploi ou de vente de drogue. Les sommes promises vont de 5 000 hryvnias à 5 000 dollars. Dans les cas connus, elles n'ont pas été payées. Sept mineures de 14 à 17 ans seraient impliquées; six ont reçu un avis de soupçon.\n\nLa Russie. Dans deux dossiers, la police dit avoir identifié des Russes qui donnaient des tâches. Elle relie l'un d'eux, 24 ans, au FSB. Elle dit aussi que le travail commun de ses unités a permis d'arrêter environ 30 envois de substances dangereuses présentées comme des vitamines.\n\nInconnus. Un cas d'abord traité comme un empoisonnement à l'alcool, à Odessa, était une intoxication au monoxyde de carbone. Aucun verdict n'est cité. L'article ne donne pas de réponse de Moscou. Les suspectes sont présumées innocentes.",
+      "tweet": "🇺🇦🇷🇺👁️ SÉCURITÉ | La police ukrainienne enquête sur 44 militaires morts dans des empoisonnements PRÉSUMÉS.\n\nElle relie une partie des cas à un recrutement russe. Plusieurs causes restent à établir (Verstka).",
+      "image": null,
+      "apercu": {
+        "url": "https://verstka.media/wp-content/uploads/2026/12/469505125_8890028404385586_6536456813739037160_n.jpg",
+        "page": "https://verstka.media/v-ukraine-rassleduyut-gibel-44-voennyh-ot-otravlenij-chast-sluchaev-policziya-svyazyvaet-s-rossijskoj-verbovkoj",
+        "media": "Verstka",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Ukraine",
+      "province": null,
+      "pays": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.52,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Russie (alléguée)",
+        "Inconnu"
+      ],
+      "cibles": [
+        "Militaires ukrainiens"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Sept mineures seraient impliquées.",
+        "La plupart des personnes arrêtées ne se connaissent pas, selon la police."
+      ],
+      "hypotheses": [
+        "Des services russes recrutent des exécutantes par Internet.",
+        "Une partie des morts vient d'accidents, d'alcool ou de drogues prises volontairement.",
+        "Certains cas relèvent de crimes ordinaires."
+      ],
+      "dossier": null,
+      "tags": [
+        "empoisonnement",
+        "FSB",
+        "Telegram"
+      ],
+      "sources": [
+        {
+          "titre": "В Украине расследуют гибель 44 военных от отравлений",
+          "media": "Verstka",
+          "url": "https://verstka.media/v-ukraine-rassleduyut-gibel-44-voennyh-ot-otravlenij-chast-sluchaev-policziya-svyazyvaet-s-rossijskoj-verbovkoj",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.427Z"
+    },
+    {
       "id": "2026-12-03-ua-tatar-crimee-cancer-mort-arkhangelsk",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -75830,6 +77021,525 @@
       "origine": "recherche",
       "cree": "2026-12-03T22:01:41.602Z",
       "maj": "2026-12-03T23:19:46.997Z"
+    },
+    {
+      "id": "2026-12-03-uk-forgemasters-trois-accuses",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Royaume-Uni : trois hommes accusés d'avoir tenté d'entrer dans une aciérie qui forge des canons pour l'Ukraine",
+      "resume": "Trois Britanniques sont accusés en vertu de la loi sur la sécurité nationale. Selon la police antiterroriste, ils ont tenté d'entrer le 6 juin 2026 dans l'aciérie Forgemasters de Sheffield, propriété du ministère de la Défense. Ils sont présumés innocents.",
+      "details": "Les accusations. Les trois hommes, âgés de 22, 26 et 35 ans, sont accusés d'entrée dans un lieu interdit dans un but nuisible au Royaume-Uni et d'entrée non autorisée. Les articles 4 et 5 de la loi de 2023 sont invoqués. Ils doivent comparaître le 14 décembre à Westminster.\n\nLes autres arrestations. Un homme de 22 ans et une femme de 20 ans, arrêtés le 22 septembre, ont été libérés sans suite.\n\nLe site. L'État a nationalisé Forgemasters en 2021. Un contrat de 61 millions de livres annoncé en 2025 prévoit des canons de 105 et 155 mm destinés à l'artillerie ukrainienne.\n\nInconnus. Le but de l'intrusion n'est pas précisé. L'article lu ne mentionne aucun État étranger ni la position des accusés. Une seule source a été lue.",
+      "tweet": "🇬🇧👁️ SÉCURITÉ | Trois Britanniques accusés d'avoir tenté d'ENTRER dans une aciérie qui forge des canons pour l'Ukraine.\n\nLe site de Sheffield appartient à la Défense. Le motif n'est pas précisé (The Independent).",
+      "image": null,
+      "apercu": {
+        "url": "https://static.independent.co.uk/2021/07/28/10/2000f12de3ce639576363a2e617a99eeY29udGVudHNlYXJjaGFwaSwxNjI3NTQ5MjU4-2.11968677.jpg?width=1200&height=800&crop=1200:800",
+        "page": "https://www.independent.co.uk/news/uk/crime/sheffield-steelworks-british-men-charged-national-security-b3096310.html",
+        "media": "The Independent",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Sheffield",
+      "province": "ENG",
+      "pays": "Royaume-Uni",
+      "lat": 53.38,
+      "lon": -1.47,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Forgemasters",
+        "Ministère de la Défense"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "La loi sur la sécurité nationale est utilisée sans motif publié.",
+        "Les accusations viennent environ six mois après les faits."
+      ],
+      "hypotheses": [
+        "Une action militante visait les armes pour l'Ukraine.",
+        "L'intrusion était commandée par un tiers.",
+        "Les hommes cherchaient à voler ou à explorer le site."
+      ],
+      "dossier": null,
+      "tags": [
+        "Forgemasters",
+        "Sheffield",
+        "National Security Act"
+      ],
+      "sources": [
+        {
+          "titre": "Three British men charged under National Security Act after attempted break-in at MoD-owned site",
+          "media": "The Independent",
+          "url": "https://www.independent.co.uk/news/uk/crime/sheffield-steelworks-british-men-charged-national-security-b3096310.html",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.944Z",
+      "maj": "2026-12-04T02:14:37.681Z"
+    },
+    {
+      "id": "2026-12-03-uk-interdiction-rancons",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Royaume-Uni : Londres veut interdire aux hôpitaux, écoles et infrastructures critiques de payer une rançon",
+      "resume": "Le 3 décembre 2026, le gouvernement britannique a confirmé son projet d'interdire aux hôpitaux, écoles, municipalités et infrastructures critiques de payer des pirates. Il a réduit l'obligation de signalement prévue pour les autres victimes. Les mesures doivent encore être inscrites dans une loi.",
+      "details": "L'annonce. Selon le ministre de la Sécurité Dan Jarvis, les moyennes et grandes organisations devront signaler une attaque dans les 72 heures, puis remettre un rapport après 28 jours.\n\nLe recul. Un premier projet obligeait toutes les victimes à signaler l'attaque et à demander un permis avant de payer. Désormais, elles déclareront le paiement après coup. Les autorités ne pourront donc pas l'arrêter par ce moyen.\n\nLa suite. Le plan national de cybersécurité est attendu la semaine suivante. La future loi sur la sécurité nationale portera les mesures. La liste complète des infrastructures visées ne sera pas publiée, pour des raisons de sécurité, selon la BBC citée par The Record.\n\nInconnus. Le gouvernement n'a pas répondu à The Record sur l'effet dissuasif si les pirates ignorent qui est visé. Une seule source a été lue.",
+      "tweet": "🇬🇧👁️ TECHNO | Londres veut INTERDIRE aux hôpitaux, aux écoles et aux infrastructures critiques de payer une rançon aux pirates.\n\nLes autres pourront payer, mais devront le déclarer ensuite s'ils sont assez grands (The Record).",
+      "image": null,
+      "apercu": {
+        "url": "https://cms.therecord.media/uploads/London_electricity_9889741a93.jpg",
+        "page": "https://therecord.media/ransomware-united-kingdom-ban",
+        "media": "The Record",
+        "droits": "Rose Galloway Green / Unsplash",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.5,
+      "lon": -0.13,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Royaume-Uni"
+      ],
+      "cibles": [
+        "Groupes de rançongiciel"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le contrôle avant paiement, prévu plus tôt, n'apparaît plus."
+      ],
+      "hypotheses": [
+        "Le gouvernement veut alléger la charge des entreprises.",
+        "Le permis de payer était trop difficile à appliquer."
+      ],
+      "dossier": null,
+      "tags": [
+        "rançongiciel",
+        "loi",
+        "cybersécurité"
+      ],
+      "sources": [
+        {
+          "titre": "UK moves forward on ransomware ban, waters down reporting requirements",
+          "media": "The Record",
+          "url": "https://therecord.media/ransomware-united-kingdom-ban",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.475Z"
+    },
+    {
+      "id": "2026-12-03-uk-smyrtos-petrole-toujours-a-bord",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Royaume-Uni : cinq mois après sa saisie, le pétrolier Smyrtos garde plus de 113 000 tonnes de brut russe à bord",
+      "resume": "Le 3 décembre 2026, gCaptain a rapporté que le pétrolier Smyrtos, saisi en juin, reste ancré à Weymouth avec plus de 113 000 tonnes de brut russe. Le gouvernement n'a pas parlé aux propriétaires de son déplacement. Aucun calendrier n'est annoncé.",
+      "details": "La cargaison. Le ministre Keir Mather a confirmé le 18 novembre que les 113 404,5 tonnes sont toujours à bord. Elles valaient environ 30 millions de livres au moment de la saisie, selon gCaptain.\n\nLe blocage. Dans une réponse écrite du 26 novembre, le ministre dit que Londres n'a pas discuté avec les propriétaires ou les gestionnaires du départ de la baie de Weymouth. Les propriétaires doivent payer l'entretien et l'équipage. Le gouvernement n'a pas dit qui paierait le déchargement.\n\nLes craintes. L'article signale des inquiétudes locales sur la sécurité, l'assurance et la pollution pendant l'hiver. L'ONG Urgewald demande un accord sur le déchargement à la conférence de Paris du 4 décembre.\n\nLe contexte. Au 11 novembre, Smyrtos restait le seul navire intercepté avec ces pouvoirs britanniques. Selon le centre CREA, des pétroliers sous sanctions ont porté 69 % du brut russe exporté par mer en octobre.\n\nInconnus. Le port de déchargement, la date et le payeur ne sont pas connus.",
+      "tweet": "🇬🇧🇷🇺👁️ SANCTIONS | Saisi en juin, le pétrolier Smyrtos a TOUJOURS plus de 113 000 tonnes de brut russe à bord.\n\nIl est ancré à Weymouth, sans calendrier de départ, rapporte gCaptain.",
+      "image": null,
+      "apercu": {
+        "url": "https://gcaptain.com/wp-content/uploads/2026/06/Smyrtos-seizure-UK-800x533.jpeg",
+        "page": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
+        "media": "gCaptain",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Baie de Weymouth",
+      "province": "ENG",
+      "pays": "Royaume-Uni",
+      "lat": 50.63,
+      "lon": -2.4,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Flotte fantôme",
+        "Littoral anglais"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Personne n'est désigné pour payer le déchargement."
+      ],
+      "hypotheses": [
+        "L'enquête et le procès bloquent la cargaison.",
+        "Aucun port ni assureur ne veut s'en charger.",
+        "Londres attend un accord avec ses alliés."
+      ],
+      "dossier": null,
+      "tags": [
+        "Smyrtos",
+        "flotte fantôme",
+        "Weymouth"
+      ],
+      "sources": [
+        {
+          "titre": "UK-Seized Shadow Fleet Tanker Still Laden With Russian Oil Five Months After Boarding",
+          "media": "gCaptain",
+          "url": "https://gcaptain.com/uk-seized-shadow-fleet-tanker-still-laden-with-russian-oil-five-months-after-boarding/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:37.513Z"
+    },
+    {
+      "id": "2026-12-03-us-barreau-americain-site-ia",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "L'association du barreau américain garde son site hors ligne depuis le 24 novembre à cause d'une activité malveillante liée à l'IA",
+      "resume": "L'American Bar Association, grande association d'avocats des États-Unis, a confirmé à BleepingComputer avoir coupé son site le 24 novembre 2026. Elle parle d'un fort volume d'activité malveillante « alimentée par l'IA ». Elle n'a pas dit si ses systèmes ont été pénétrés.",
+      "details": "La coupure. Le site est resté hors ligne plus d'une semaine. Les renouvellements en ligne sont bloqués; aucune adhésion ne sera suspendue avant le retour du site.\n\nL'allégation. Une source a parlé à BleepingComputer d'une intrusion et d'une demande de rançon. Le média n'a pas pu le vérifier. L'association n'a pas répondu à ces questions.\n\nAu Texas. Le barreau de l'État a aussi coupé des systèmes par précaution; ils sont rétablis. Il dit n'avoir aucun signe de fuite des données du barreau. Un incident distinct touche un site de formation et des informations liées à environ 3 439 clients.\n\nInconnus. La nature de l'attaque, l'usage exact de l'IA et l'auteur ne sont pas publics. Aucun lien n'est établi entre les deux cas.",
+      "tweet": "🇺🇸👁️ CYBERATTAQUE | La grande association d'avocats des États-Unis garde son site COUPÉ depuis le 24 novembre.\n\nElle invoque une activité malveillante liée à l'IA, sans dire si elle a été piratée (BleepingComputer).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.bleepstatic.com/content/hl-images/2026/12/03/aba-attack.jpg",
+        "page": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+        "media": "BleepingComputer",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "États-Unis",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "American Bar Association"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "L'association parle d'IA sans expliquer son rôle.",
+        "Elle ne répond pas sur une intrusion ou une rançon."
+      ],
+      "hypotheses": [
+        "Des robots saturent le site.",
+        "Une intrusion criminelle est en cours d'examen.",
+        "Le site a été coupé par simple précaution."
+      ],
+      "dossier": null,
+      "tags": [
+        "American Bar Association",
+        "IA"
+      ],
+      "sources": [
+        {
+          "titre": "American Bar Association battles AI-powered cyberattack",
+          "media": "BleepingComputer",
+          "url": "https://www.bleepingcomputer.com/news/security/american-bar-association-battles-ai-powered-cyberattack/",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.944Z",
+      "maj": "2026-12-04T02:14:37.938Z"
+    },
+    {
+      "id": "2026-12-03-us-caroline-nord-mosquees-menace-groupe-russie",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Caroline du Nord : des mosquées ferment après une menace d'un auteur se disant d'un groupe venu de Russie",
+      "resume": "Le 3 décembre 2026, des mosquées et des écoles musulmanes de Caroline du Nord ont fermé après des courriels menaçant de les faire exploser. L'auteur dit appartenir à un groupe venu de Russie, selon l'organisation CAIR. Rien ne le prouve; le FBI enquête.",
+      "details": "La menace. Des responsables de mosquées d'Apex, de Cary et de Greenville, ainsi que la section locale de l'organisation musulmane CAIR, disent avoir reçu un courriel. L'auteur promettait des bombes et des fusillades le 3 décembre à « 10 », sans dire si c'était le matin ou le soir. Il disait faire partie d'un groupe venu de Russie.\n\nLa réponse. L'association islamique de Raleigh a annulé ses activités jusqu'à midi. Des mosquées ont fermé toute la journée ou une partie. CAIR a prévenu la police d'État et le FBI. Le FBI dit évaluer si les menaces sont crédibles. Un responsable de CAIR espère une menace vide faite pour intimider.\n\nInconnus. L'auteur n'est pas identifié. Le texte lu ne signale ni bombe ni blessé. Le lien avec la Russie repose sur la seule parole de l'auteur. La source, TRT World, est un média public turc.",
+      "tweet": "🇺🇸👁️ SÉCURITÉ | Des mosquées de Caroline du Nord FERMENT après une menace de bombes par courriel.\n\nL'auteur se dit d'un groupe venu de Russie, selon l'organisation CAIR. Son identité est inconnue. Le FBI enquête (TRT World).",
+      "image": null,
+      "apercu": {
+        "url": "https://d341l694dl30ad.cloudfront.net/images/cms/2026/12/03/6b11f4f516a1426db9e5ec31/original/23d8bf88-e018-4b83-ac21-fc81c8a014f8-1796338933897.JPG?width=1080&format=jpg&quality=80",
+        "page": "https://www.trtworld.com/article/564544db93ee",
+        "media": "TRT World",
+        "droits": "Reuters",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Raleigh",
+      "province": "NC",
+      "pays": "États-Unis",
+      "lat": 35.78,
+      "lon": -78.64,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Mosquées",
+        "Écoles musulmanes"
+      ],
+      "statut": "non-verifie",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "L'auteur affirme venir d'un groupe russe, sans preuve."
+      ],
+      "hypotheses": [
+        "Un canular local pour faire peur.",
+        "Une campagne étrangère pour semer la tension.",
+        "Un faux indice russe pour cacher l'auteur."
+      ],
+      "dossier": null,
+      "tags": [
+        "mosquées",
+        "menace",
+        "FBI"
+      ],
+      "sources": [
+        {
+          "titre": "Mosques, Islamic schools in central North Carolina closed after statewide bomb threat",
+          "media": "TRT World",
+          "url": "https://www.trtworld.com/article/564544db93ee",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:37.575Z"
+    },
+    {
+      "id": "2026-12-03-us-colorado-identite-numerique-fuite",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Colorado : l'application d'identité numérique revient après un piratage touchant environ 100 000 personnes",
+      "resume": "Le 3 décembre 2026, le Colorado a annoncé le retour de son application d'identité myColorado, coupée plus de deux semaines après une intrusion. Environ 100 000 personnes sont touchées. L'État n'explique pas comment le pirate est entré.",
+      "details": "L'intrusion. Une personne non autorisée a accédé aux sections « myDocuments » et « myCard », selon le Colorado Sun. Les systèmes de sécurité de l'État, hébergés chez Amazon Web Services, ont donné l'alerte le 18 novembre. L'application a alors été fermée.\n\nLes données. Les usagers peuvent y déposer permis de conduire, passeport, assurance et immatriculation. L'État dit que des documents personnels ont été exposés. Plus de 2 millions de personnes ont téléchargé l'application et environ 600 000 l'utilisent chaque mois. Les personnes touchées recevront une lettre détaillant leurs documents exposés. Un premier bilan parlait de près de 150 000 personnes, selon The Record.\n\nLa reprise. La création de comptes reste bloquée. L'enquête continue. La responsable informatique de l'État, Sarah Tuneberg, dit ne pas vouloir précipiter le retour des autres services.\n\nInconnus. L'auteur, la méthode et l'usage des documents ne sont pas connus. Aucun État étranger n'est mis en cause.",
+      "tweet": "🇺🇸👁️ CYBERATTAQUE | L'application d'identité du Colorado a été PIRATÉE : environ 100 000 personnes sont touchées.\n\nDes documents personnels ont été exposés, dit l'État. Elle a fermé plus de deux semaines (Colorado Sun).",
+      "image": null,
+      "apercu": {
+        "url": "https://newspack-coloradosun.s3.amazonaws.com/wp-content/uploads/2026/11/mycolorado_digital_id.png",
+        "page": "https://coloradosun.com/2026/12/03/mycolorado-digital-id-cyberattack-hack/",
+        "media": "The Colorado Sun",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "cyber",
+      "lieu": "Colorado",
+      "province": "CO",
+      "pays": "États-Unis",
+      "lat": 39.74,
+      "lon": -104.99,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Usagers de myColorado"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "L'État n'explique pas la méthode d'entrée.",
+        "Les données touchées sont des pièces d'identité."
+      ],
+      "hypotheses": [
+        "Un vol de données par des criminels.",
+        "Une erreur de configuration exploitée par un inconnu.",
+        "Une collecte pour un État étranger; rien ne l'indique."
+      ],
+      "dossier": null,
+      "tags": [
+        "myColorado",
+        "identité numérique",
+        "fuite"
+      ],
+      "sources": [
+        {
+          "titre": "myColorado digital ID app restored 2 weeks after cyberattack",
+          "media": "The Colorado Sun",
+          "url": "https://coloradosun.com/2026/12/03/mycolorado-digital-id-cyberattack-hack/",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Colorado says cyberattack took down myColorado app, warns 150,000 had data stolen",
+          "media": "The Record",
+          "url": "https://therecord.media/mycolorado-app-down-data-breach",
+          "date": "2026-11-24"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:37.825Z"
+    },
+    {
+      "id": "2026-12-03-us-diesel-russe-dernier-petrolier-demi-tour",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Accord Trump-Poutine sur le diesel : le dernier pétrolier attendu s'éloigne des États-Unis",
+      "resume": "Le 3 décembre 2026, Die Welt a rapporté, selon Bloomberg, que le dernier pétrolier de diesel russe attendu aux États-Unis a changé de cap. Près de deux mois après l'annonce de l'accord, aucune livraison n'est arrivée. Des acheteurs doutent de sa légalité.",
+      "details": "Le navire. L'Agioi Fanendes, sous pavillon maltais, a quitté Primorsk à la fin d'octobre avec près de 300 000 barils de diesel. Il visait New York, puis a dérivé trois semaines au large à partir du 9 novembre. Le gestionnaire grec Eastmed a confirmé à Reuters une nouvelle destination hors des États-Unis. Elle n'est pas connue.\n\nL'accord. À la mi-octobre, Donald Trump a conclu avec Vladimir Poutine un accord sur plus de 300 000 tonnes de diesel pour les États-Unis et le marché mondial. Il voulait faire baisser les prix.\n\nLe blocage. Washington a donné une dérogation aux sanctions. Selon Bloomberg, des raffineries et des acheteurs doutent qu'elle efface l'interdiction d'importer votée en 2022. Des élus démocrates avaient aussi promis des conséquences. Selon les données de Vortexa citées par Bloomberg, aucun autre navire chargé de carburant russe n'est attendu.\n\nInconnus. L'acheteur final et le port d'arrivée ne sont pas connus. Les articles de Bloomberg n'ont pas été lus.",
+      "tweet": "🇺🇸🇷🇺👁️ SANCTIONS | Le DERNIER pétrolier de diesel russe attendu aux États-Unis s'éloigne, selon Bloomberg.\n\nPrès de deux mois après l'accord Trump-Poutine, aucune livraison. Des acheteurs doutent de sa légalité (Die Welt).",
+      "image": null,
+      "apercu": {
+        "url": "https://images.welt.de/6b116fd9d08af517bfabbe1b/84e5e93523faa5ac9f7dc3ab657c05c1-master/ci16x9-w1200/2026-12-01t205409z-1813617953-rc2f47aalbkd-rtrmadp-3-russian-diesel-exports-jpg",
+        "page": "https://www.welt.de/politik/ausland/article6b116fd9d08af517bfabbe1b/trumps-diesel-deal-mit-putin-vor-dem-aus-letzter-tanker-vor-den-usa-dreht-ab.html",
+        "media": "Die Welt",
+        "droits": "Yoruk Isik/REUTERS",
+        "origineDroits": "données de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "mixte",
+      "lieu": "Atlantique, au large de la côte est américaine",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 39,
+      "lon": -68,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Russie",
+        "États-Unis"
+      ],
+      "cibles": [
+        "Marché du diesel"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Un accord annoncé par deux présidents n'a donné aucune livraison aux États-Unis."
+      ],
+      "hypotheses": [
+        "Les acheteurs craignent une poursuite.",
+        "La cargaison a trouvé un meilleur prix ailleurs.",
+        "Les menaces politiques ont découragé les importateurs."
+      ],
+      "dossier": null,
+      "tags": [
+        "diesel",
+        "sanctions",
+        "Agioi Fanendes"
+      ],
+      "sources": [
+        {
+          "titre": "Trumps Diesel-Deal mit Putin vor dem Aus – letzter Tanker vor den USA dreht ab",
+          "media": "Die Welt",
+          "url": "https://www.welt.de/politik/ausland/article6b116fd9d08af517bfabbe1b/trumps-diesel-deal-mit-putin-vor-dem-aus-letzter-tanker-vor-den-usa-dreht-ab.html",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Russian Diesel Tanker Turns Away From U.S. After Three-Week Standoff",
+          "media": "gCaptain (Reuters)",
+          "url": "https://gcaptain.com/russian-diesel-tanker-turns-away-from-u-s-after-three-week-standoff/",
+          "date": "2026-12-01"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.946Z",
+      "maj": "2026-12-04T02:14:38.049Z"
+    },
+    {
+      "id": "2026-12-03-us-nvidia-huang-senat-relation-non-signalee",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Au Sénat, le patron de Nvidia dit n'avoir jamais signalé sa liaison et reconnaît une contrebande de ses puces",
+      "resume": "Devant le Sénat le 3 décembre 2026, le patron de Nvidia, Jensen Huang, a dit n'avoir jamais signalé au gouvernement sa liaison avec une cadre chinoise. Il a aussi dit croire que des ordinateurs dotés de puces Nvidia passent en contrebande. Il dit qu'il ne la croyait pas espionne; Pékin nie tout espionnage.",
+      "details": "La liaison. Jensen Huang la situe de la fin 2024 au début 2026. Elle durait encore quand le Commerce a demandé, en mai 2025, les ventes de Nvidia à Megaspeed, l'entreprise de la cadre. Le Commerce enquêtait sur un détournement possible d'ordinateurs vers la Chine.\n\nLes versions. Il dit ne lui avoir donné aucune information confidentielle et nie un accès sans surveillance à ses appareils. Des républicains de la Chambre disent, après l'avoir interrogé, qu'elle a eu cet accès au moins une fois en Chine. Ses avocats, dit-il, l'ont avisé qu'il n'avait pas à la mentionner dans ses papiers d'habilitation. La sénatrice Catherine Cortez Masto dit que l'habilitation l'obligeait à signaler ce type de relation.\n\nLa contrebande. « Regretfully, I do believe that computers are being smuggled with our chips in it » (je crois malheureusement que des ordinateurs contenant nos puces passent en contrebande), a-t-il dit au président du comité, Tim Scott. Il dit toujours ne pas croire que Megaspeed en a détourné. La sénatrice Elizabeth Warren l'accuse d'avoir menti à plusieurs reprises. Selon TRT World, deux élus disent que le directeur juridique de Nvidia a contredit certaines de ses déclarations.\n\nLa suite. Le comité du renseignement de la Chambre demande une audition secrète le 9 décembre. Le secrétaire au Commerce est attendu au Sénat le 17 décembre.\n\nLe renseignement. Selon plusieurs médias cités par Nextgov, des agences américaines avaient suivi les contacts de cette femme avec des personnes liées à la Sécurité d'État chinoise. Les responsables ne s'accordent pas sur le sens de ces contacts.\n\nInconnus. Rien de lu n'établit un transfert de secrets. Aucune accusation pénale contre les deux personnes n'est mentionnée. La transcription n'a pas été lue.",
+      "tweet": "🇺🇸🇨🇳👁️ TECHNO | Le patron de Nvidia dit au Sénat n'avoir JAMAIS signalé sa liaison avec une cadre chinoise.\n\nIl croit que des puces passent en contrebande, mais dit qu'il ne la croyait pas espionne. Pékin nie (Nextgov).",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn.nextgov.com/media/img/cd/2026/12/03/120326HuangNG/open-graph.jpg",
+        "page": "https://www.nextgov.com/people/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417554/",
+        "media": "Nextgov/FCW",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.89,
+      "lon": -77,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine (alléguée)"
+      ],
+      "cibles": [
+        "Nvidia"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Jensen Huang et des élus se contredisent sur l'accès à ses appareils.",
+        "Il dit n'avoir reçu aucun avertissement officiel."
+      ],
+      "hypotheses": [
+        "La relation était privée et sans lien avec un service.",
+        "Un service chinois a cherché à s'en servir.",
+        "Des puces ont été détournées sans lien avec la relation."
+      ],
+      "dossier": null,
+      "tags": [
+        "Nvidia",
+        "puces",
+        "Sénat",
+        "Megaspeed"
+      ],
+      "sources": [
+        {
+          "titre": "Nvidia CEO says he never reported affair that raised Chinese spying concerns",
+          "media": "Nextgov/FCW",
+          "url": "https://www.nextgov.com/people/2026/12/nvidia-ceo-says-he-never-reported-affair-raised-chinese-spying-concerns/417554/",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "US-Senatoren befragen Nvidia-Chef - Huang geht von Schmuggel von Chips aus",
+          "media": "Deutschlandfunk",
+          "url": "https://www.deutschlandfunk.de/us-senatoren-befragen-nvidia-chef-huang-geht-von-schmuggel-von-chips-aus-102.html",
+          "date": "2026-12-04"
+        },
+        {
+          "titre": "Nvidia chief acknowledges chip smuggling as US lawmakers allege national security scandal",
+          "media": "TRT World",
+          "url": "https://www.trtworld.com/article/43cfbf9f6162",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T02:13:57.945Z",
+      "maj": "2026-12-04T02:14:37.884Z"
     }
   ]
 }
