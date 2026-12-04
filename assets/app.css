@@ -1703,3 +1703,4 @@ button.puce:hover {
 .histoire-chapeau { font-size: 1.15em; font-weight: 600; line-height: 1.5; }
 .histoire-article p { line-height: 1.65; }
 .histoire-article h3 { margin-top: 1.6em; }
+.tri-direct { display: inline-flex; gap: 6px; align-items: center; margin: 6px 0 10px; }

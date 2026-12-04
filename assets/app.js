@@ -818,6 +818,7 @@
           { class: 'pied' },
           e.anomalies.length ? h('span', null, V.pluriel(e.anomalies.length, 'anomalie relevée', 'anomalies relevées')) : null,
           s ? h('span', { class: 'pub-type signal' }, 'Nouveau rapport') : null,
+          etat.vue === 'direct' && V.viraliteDe(e) ? h('span', { class: 'pub-viral', title: 'Viralité potentielle : plus l’information est rare dans les médias, plus elle monte' }, V.etoilesViralite(V.viraliteDe(e).etoiles) + (V.viraliteDe(e).autres ? ` · repris par ${V.viraliteDe(e).autres} média${V.viraliteDe(e).autres > 1 ? 's' : ''}` : ' · aucun autre média')) : null,
           s ? h('span', null, `${e.service} · ${V.ilYa(s.date)}`) : h('span', null, V.pluriel(e.sources.length, 'source')),
           e.dossier ? h('span', null, `Dossier : ${V.titreDossier(e.dossier)}`) : null
         )
@@ -1119,15 +1120,34 @@
     );
   }
 
+  const cacheViral = new Map();
+  V.viraliteDe = function (e) {
+    if (!V.viralite) return null;
+    const d = etat.direct && etat.direct.donnees;
+    const k = e.id;
+    const c = cacheViral.get(k);
+    if (c && c.d === d) return c.v;
+    const v = V.viralite({ type: e.signal ? 'signal' : 'fiche', titre: e.titre, x: e.signal || e, date: e.tri || e.date });
+    cacheViral.set(k, { d, v });
+    return v;
+  };
+  const importance = (e) => (e.signal ? e.signal.note || 0 : (e.suspicion || 0) * 4);
+
   function rendreChronologie(liste, direct) {
-    const tri = liste.slice().sort((a, b) => ((a.tri || a.date) < (b.tri || b.date) ? -1 : (a.tri || a.date) > (b.tri || b.date) ? 1 : a.id < b.id ? -1 : 1));
+    let tri = liste.slice().sort((a, b) => ((a.tri || a.date) < (b.tri || b.date) ? -1 : (a.tri || a.date) > (b.tri || b.date) ? 1 : a.id < b.id ? -1 : 1));
     if (etat.ordre === 'desc') tri.reverse();
+    // En direct : tri par étoiles de viralité ou par importance, au choix (la date départage).
+    const parAutre = direct && (etat.triDirect === 'etoiles' || etat.triDirect === 'importance');
+    if (parAutre) {
+      const cle = etat.triDirect === 'etoiles' ? (e) => (V.viraliteDe(e) || { etoiles: 0 }).etoiles : importance;
+      tri = tri.map((e, i) => [e, cle(e), i]).sort((a, b) => b[1] - a[1] || a[2] - b[2]).map((x) => x[0]);
+    }
     const zone = h('div');
     let rendu = 0;
     let moisCourant = null;
     let sentinelle = null;
     // Nombre de fiches déjà affichées, gardé d'un rendu à l'autre tant que les filtres et l'ordre ne changent pas.
-    const cleChrono = `${requeteFiltres()}|${etat.ordre}|${direct ? 'd' : ''}`;
+    const cleChrono = `${requeteFiltres()}|${etat.ordre}|${direct ? 'd' + (etat.triDirect || '') : ''}`;
     if (!etat.chrono || etat.chrono.cle !== cleChrono) etat.chrono = { cle: cleChrono, n: 0 };
     const memoire = etat.chrono;
 
@@ -1136,7 +1156,7 @@
       const lot = tri.slice(rendu, rendu + taille);
       for (const e of lot) {
         const mois = e.date.slice(0, 7);
-        if (mois !== moisCourant) {
+        if (!parAutre && mois !== moisCourant) {
           moisCourant = mois;
           const n = tri.filter((x) => x.date.slice(0, 7) === mois).length;
           zone.appendChild(h('h3', { class: 'mois-titre' }, V.nomPeriode(mois), h('span', null, V.pluriel(n, 'événement'))));

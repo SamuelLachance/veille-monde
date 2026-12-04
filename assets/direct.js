@@ -84,9 +84,17 @@
     const d = D.donnees;
     const etatReleve = d ? `Dernier relevé ${ilYa(d.genere)}${Date.now() - Date.parse(d.genere) > 36e5 ? ' (en retard)' : ''}.` : D.erreur ? `Nouveaux rapports indisponibles (${D.erreur}).` : 'Chargement des nouveaux rapports…';
     const vue = V.rendreChronologie(liste, `${etatReleve} Les nouveaux rapports ne sont pas vérifiés. Cliquez pour le détail.`);
-    if (!d) return vue;
+    // Choix du tri : date (récents ou anciens), étoiles de viralité, importance.
+    const valeur = etat.triDirect === 'etoiles' || etat.triDirect === 'importance' ? etat.triDirect : etat.ordre === 'asc' ? 'anciens' : 'recents';
+    const choixTri = h('label', { class: 'tri-direct' }, 'Trier par ', h('select', { class: 'bouton', value: valeur, 'aria-label': 'Trier par', 'data-cle': 'direct-tri', onchange: (ev) => {
+      const v = ev.target.value;
+      if (v === 'recents' || v === 'anciens') { etat.triDirect = ''; etat.ordre = v === 'recents' ? 'desc' : 'asc'; } else etat.triDirect = v;
+      V.rendre();
+    } }, h('option', { value: 'recents' }, 'Plus récents'), h('option', { value: 'anciens' }, 'Plus anciens'), h('option', { value: 'etoiles' }, 'Étoiles (viralité)'), h('option', { value: 'importance' }, 'Importance')));
+    if (!d) return [choixTri, vue];
     const pannes = d.sources.filter((s) => s.erreur);
     return [
+      choixTri,
       vue,
       h('details', { class: 'carte', style: { marginTop: '18px' } }, h('summary', null, `Sources : ${d.sources.length - pannes.length} lues sur ${d.sources.length} · ${nombre(d.enAttente)} publications en attente de lecture`), h('div', { class: 'direct-sources' }, h('table', { class: 'tableau' }, h('thead', null, h('tr', null, ['Source', 'Pays', 'Dernière lecture'].map((x) => h('th', { scope: 'col' }, x)))), h('tbody', null, d.sources.slice().sort((a, b) => (a.erreur ? 0 : 1) - (b.erreur ? 0 : 1) || a.nom.localeCompare(b.nom, 'fr')).map((s) => h('tr', null, h('td', null, s.nom, s.erreur ? h('div', { class: 'direct-alerte' }, `Panne : ${s.erreur}`) : null), h('td', null, V.nomPays(s.pays)), h('td', null, s.succes ? ilYa(s.succes) : 'jamais')))))))
     ];
