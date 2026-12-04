@@ -892,6 +892,65 @@
       "maj": "2026-12-03T23:07:24.600Z"
     },
     {
+      "id": "2026-01-12-somalie-annule-accords-emirats",
+      "date": "2026-01-12",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "La Somalie annule tous ses accords avec les Émirats et les accuse de nuire à sa souveraineté",
+      "resume": "Le 12 janvier 2026, la Somalie a annulé tous ses accords avec les Émirats, dont ceux sur les ports et la défense. Elle dit avoir des preuves d'actes contre sa souveraineté. Ces preuves ne sont pas détaillées dans l'article lu.",
+      "details": "La décision. Elle vient du Conseil des ministres somalien. Le ministre de la Défense cite des rapports et des preuves fiables.\n\nLe contexte. En décembre, Israël avait reconnu le Somaliland, région séparatiste. Un analyste dit que bien des Somaliens croient que les Émirats ont aidé. La Somalie enquête aussi sur un possible usage non autorisé de son espace aérien.\n\nLes Émirats. L'article ne cite pas de réaction immédiate. Le 7 janvier, ils avaient déclaré soutenir la souveraineté somalienne.\n\nLes régions. Le Somaliland rejette l'autorité de Mogadiscio. L'obéissance du Puntland et du Jubaland est incertaine.\n\nSource unique pour cette fiche.",
+      "tweet": "🇸🇴🇦🇪👁️ INGÉRENCE | La Somalie annule TOUS ses accords avec les Émirats, qu'elle accuse de nuire à sa souveraineté.\n\nElle dit avoir des preuves, sans les détailler (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2025/12/G9QIdvwWQAAZKzg-1766920993.jpeg?resize=1920%2C1364",
+        "page": "https://www.aljazeera.com/news/2026/1/12/somalia-cancels-all-agreements-with-uae-over-alleged-sovereignty-violations",
+        "media": "Al Jazeera",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "emirats",
+      "territoire": "etranger",
+      "lieu": "Mogadiscio",
+      "province": null,
+      "pays": "Somalie",
+      "lat": 2.05,
+      "lon": 45.32,
+      "categorie": "ingerence-politique",
+      "acteurs": [
+        "Émirats arabes unis, selon la Somalie"
+      ],
+      "cibles": [
+        "Somalie"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Les preuves annoncées ne sont pas détaillées."
+      ],
+      "hypotheses": [
+        "La Somalie répond à une vraie ingérence.",
+        "Le gouvernement cherche un coupable après la reconnaissance du Somaliland."
+      ],
+      "dossier": null,
+      "tags": [
+        "Somalie",
+        "Somaliland"
+      ],
+      "sources": [
+        {
+          "titre": "Somalia cancels all agreements with UAE over alleged sovereignty violations",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/1/12/somalia-cancels-all-agreements-with-uae-over-alleged-sovereignty-violations",
+          "date": "2026-01-12"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:08.652Z"
+    },
+    {
       "id": "2026-01-12-us-navy-wei-espionnage-chine",
       "date": "2026-01-12",
       "date_precision": "jour",
@@ -3406,6 +3465,67 @@
       "origine": "import",
       "cree": "2026-12-04T00:33:35.236Z",
       "maj": "2026-12-04T00:34:23.693Z"
+    },
+    {
+      "id": "2026-01-24-abou-dhabi-pourparlers-ukraine-russie",
+      "date": "2026-01-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Abou Dhabi : deux jours de pourparlers entre Kyiv, Moscou et Washington sans accord",
+      "resume": "Le 24 janvier 2026, des pourparlers entre l'Ukraine, la Russie et les États-Unis se sont achevés à Abou Dhabi sans accord. Les deux camps se disent ouverts à une suite. Selon Kyiv, des frappes russes ont privé de courant environ 1,2 million de personnes à la veille du second jour.",
+      "details": "Les participants. Le chef du renseignement militaire ukrainien, Kyrylo Boudanov, y était avec le négociateur Roustem Oumierov, selon le président Zelensky. La Russie a envoyé des responsables de son armée et de son renseignement militaire. Steve Witkoff et Jared Kushner représentaient les États-Unis.\n\nLe blocage. La Russie demande toujours que l'Ukraine quitte la partie du Donbass qu'elle tient.\n\nLes Émirats. Ils jugent les échanges constructifs et positifs.\n\nInconnus. Le contenu complet des discussions n'est pas public. Source unique.",
+      "tweet": "🇦🇪🇺🇦👁️ GUERRE | Kyiv et Moscou se parlent deux jours à Abou Dhabi, SANS ACCORD.\n\nEntre-temps, des frappes russes coupent le courant à environ 1,2 million de personnes, dit Kyiv (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/01/2026-01-24T144700Z_1665518903_RC2V6JAKW53Z_RTRMADP_3_UKRAINE-CRISIS-POKROVSK-1-1769269388.jpg?resize=1920%2C1440",
+        "page": "https://www.aljazeera.com/news/2026/1/24/us-brokered-talks-on-ukraine-close-with-no-breakthrough",
+        "media": "Al Jazeera",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Abou Dhabi",
+      "province": "ABU",
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Russie",
+        "Ukraine",
+        "États-Unis"
+      ],
+      "cibles": [
+        "Guerre en Ukraine"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 1,
+      "anomalies": [
+        "Des responsables du renseignement se trouvaient à la même table."
+      ],
+      "hypotheses": [
+        "Les deux camps testent une sortie de guerre.",
+        "Chaque camp veut surtout montrer sa bonne volonté à Washington."
+      ],
+      "dossier": null,
+      "tags": [
+        "Ukraine",
+        "pourparlers"
+      ],
+      "sources": [
+        {
+          "titre": "US-brokered Russia-Ukraine talks close with no breakthrough",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/1/24/us-brokered-talks-on-ukraine-close-with-no-breakthrough",
+          "date": "2026-01-24"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:08.785Z"
     },
     {
       "id": "2026-01-24-dz-economiste-slama-ghar-djebilet",
@@ -5945,6 +6065,68 @@
       "origine": "recherche-france",
       "cree": "2026-11-16T11:45:06.495Z",
       "maj": "2026-12-03T23:07:25.913Z"
+    },
+    {
+      "id": "2026-02-05-uk-sanctions-six-soudan",
+      "date": "2026-02-05",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Londres sanctionne six personnes liées à la guerre au Soudan, dont des recruteurs de combattants",
+      "resume": "Le 5 février 2026, le Royaume-Uni a sanctionné six personnes accusées d'atrocités ou d'aide à la guerre au Soudan. Des commandants des deux camps sont visés. Trois étrangers sont accusés d'avoir recruté des combattants et facilité des achats de matériel militaire.",
+      "details": "Les personnes visées. Africanews cite un ancien commandant et un commandant de terrain des Forces de soutien rapide, ainsi qu'un conseiller financier du même groupe. La liste vise aussi l'armée soudanaise.\n\nLes recruteurs. Human Rights Watch dit que Londres a sanctionné ce mois-là trois Colombiens. Ils auraient recruté des mercenaires pour les Forces de soutien rapide.\n\nLe but annoncé. Londres dit vouloir affaiblir les réseaux qui entretiennent la guerre, commencée en avril 2023.\n\nInconnus. Les textes lus ne donnent ni la réponse des personnes visées ni la valeur des biens gelés.",
+      "tweet": "🇬🇧🇸🇩👁️ SANCTIONS | Londres sanctionne six personnes liées à la guerre au Soudan, dont trois étrangers accusés de recruter des COMBATTANTS.\n\nLes deux camps sont visés (Africanews).",
+      "image": null,
+      "apercu": null,
+      "veille": "royaume-uni",
+      "territoire": "etranger",
+      "lieu": "Soudan",
+      "province": null,
+      "pays": "Soudan",
+      "lat": 15.5,
+      "lon": 32.5,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Royaume-Uni",
+        "Forces de soutien rapide",
+        "Armée soudanaise"
+      ],
+      "cibles": [
+        "Réseaux de guerre au Soudan"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Des recruteurs colombiens apparaissent dans une guerre africaine."
+      ],
+      "hypotheses": [
+        "Londres veut couper l'arrivée d'hommes et de matériel.",
+        "Les sanctions ont une portée surtout symbolique pour des personnes sans biens britanniques."
+      ],
+      "dossier": null,
+      "tags": [
+        "Soudan",
+        "mercenaires",
+        "Colombie"
+      ],
+      "sources": [
+        {
+          "titre": "Britain sanctions six over atrocities and arms support in Sudan War",
+          "media": "Africanews",
+          "url": "https://www.africanews.com/amp/2026/02/05/britain-sanctions-six-over-atrocities-and-arms-support-in-sudan-war",
+          "date": "2026-02-05"
+        },
+        {
+          "titre": "UK: Manchester Mayoral Candidates Should Condemn UAE Abuses",
+          "media": "Human Rights Watch",
+          "url": "https://www.hrw.org/news/2026/07/24/uk-manchester-mayoral-candidates-should-condemn-uae-abuses",
+          "date": "2026-07-24"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.794Z",
+      "maj": "2026-12-04T00:44:43.794Z"
     },
     {
       "id": "2026-02-06-no-pst-equipages-refugies",
@@ -11709,6 +11891,72 @@
       "maj": "2026-12-04T00:33:35.237Z"
     },
     {
+      "id": "2026-03-04-uk-trois-arrestations-chine",
+      "date": "2026-03-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Royaume-Uni : trois hommes arrêtés, soupçonnés d'aider le renseignement chinois",
+      "resume": "Le 4 mars 2026, l'arrestation de trois hommes a été annoncée au Royaume-Uni. Ils sont soupçonnés d'aider un service de renseignement lié à la Chine. Ils ont été pris à Londres et au pays de Galles. Aucune accusation ne figure dans les textes lus.",
+      "details": "Les arrestations. Un homme de 39 ans a été pris à Londres. Deux autres, de 68 et 43 ans, ont été pris au pays de Galles. Des lieux ont été fouillés à Londres, au pays de Galles et en Écosse.\n\nLe lien politique. Selon Wikipédia, l'un des hommes est le mari d'une députée travailliste. Elle a quitté le groupe de son parti le 5 mars et y est revenue le 30 juillet. Elle nie tout lien avec la Chine ou avec les affaires de son mari.\n\nLa police. Une responsable dit qu'il n'y a pas de danger immédiat pour le public.\n\nInconnus. Les faits reprochés ne sont pas publics dans les textes lus. Les trois hommes sont présumés innocents.",
+      "tweet": "🇬🇧🇨🇳👁️ ESPIONNAGE | Trois hommes arrêtés au Royaume-Uni, SOUPÇONNÉS d'aider le renseignement chinois.\n\nDes lieux ont été fouillés dans trois nations britanniques (Devdiscourse).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.devdiscourse.com/img?imageUrl=https://devdiscourse.blob.core.windows.net/aiimagegallery/29_07_2025_09_23_26_6140268.png&width=920&format=jpeg",
+        "page": "https://www.devdiscourse.com/article/law-order/3825896-uk-police-break-major-espionage-ring-linked-to-china",
+        "media": "Devdiscourse",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Royaume-Uni",
+      "province": null,
+      "pays": "Royaume-Uni",
+      "lat": 51.51,
+      "lon": -0.13,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Chine, selon la police"
+      ],
+      "cibles": [
+        "Intérêts britanniques"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "L'un des hommes arrêtés est marié à une députée, selon Wikipédia.",
+        "Les faits reprochés restent secrets."
+      ],
+      "hypotheses": [
+        "Un réseau a aidé la Chine contre les intérêts britanniques.",
+        "Des activités professionnelles ordinaires ont été mal comprises."
+      ],
+      "dossier": null,
+      "tags": [
+        "Chine",
+        "National Security Act"
+      ],
+      "sources": [
+        {
+          "titre": "UK Police Break Major Espionage Ring Linked to China",
+          "media": "Devdiscourse",
+          "url": "https://www.devdiscourse.com/article/law-order/3825896-uk-police-break-major-espionage-ring-linked-to-china",
+          "date": "2026-03-04"
+        },
+        {
+          "titre": "Joani Reid",
+          "media": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/Joani_Reid",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.795Z",
+      "maj": "2026-12-04T00:45:09.585Z"
+    },
+    {
       "id": "2026-03-05-de-berlin-memorial-shoah-condamnation",
       "date": "2026-03-05",
       "date_precision": "jour",
@@ -12153,6 +12401,71 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.881Z",
       "maj": "2026-12-03T23:07:27.637Z"
+    },
+    {
+      "id": "2026-03-07-dubai-conducteur-tue-debris",
+      "date": "2026-03-07",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Dubaï : un conducteur tué par les débris d'une interception",
+      "resume": "Le 7 mars 2026, un conducteur a été tué à Dubaï par les débris d'une interception aérienne. D'autres débris ont touché une tour sans faire de blessé. Les Émirats disent avoir arrêté ce jour-là des missiles et des drones venus d'Iran.",
+      "details": "Les faits. Le bureau des médias de Dubaï confirme la mort dans le secteur d'Al Barsha, sans autre détail.\n\nLe même jour. Le président iranien a dit que l'Iran n'attaquerait pas ses voisins, sauf si des attaques partaient de leur sol.\n\nLe bilan. À la fin mars, Khaleej Times compte 11 morts et 171 blessés aux Émirats depuis le 28 février. Les chiffres officiels parlent de 378 missiles balistiques, 15 missiles de croisière et 1 835 drones.\n\nLes versions. Les Émirats disent que leur sol n'a pas servi contre l'Iran. Téhéran dit répondre à la campagne américaine et israélienne.\n\nInconnus. Le type d'engin n'est pas précisé.",
+      "tweet": "🇦🇪🇮🇷👁️ GUERRE | Un conducteur TUÉ à Dubaï par les débris d'une interception.\n\nLes Émirats disent avoir arrêté des missiles et des drones iraniens (Anadolu).",
+      "image": null,
+      "apercu": {
+        "url": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/03/07/thumbs_b_c_b89d09864e09d24909c914374f2ca713.jpg?v=220320",
+        "page": "https://www.aa.com.tr/en/middle-east/driver-killed-in-dubai-after-debris-from-missile-interception-hits-vehicle/3854427",
+        "media": "Anadolu",
+        "droits": "Anadolu",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Dubaï",
+      "province": "DUB",
+      "pays": "Émirats arabes unis",
+      "lat": 25.2,
+      "lon": 55.27,
+      "categorie": "guerre",
+      "acteurs": [
+        "Iran"
+      ],
+      "cibles": [
+        "Civils de Dubaï"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "La mort survient le jour où l'Iran promet d'épargner ses voisins sous condition."
+      ],
+      "hypotheses": [
+        "L'Iran visait des intérêts américains et les débris ont tué un civil.",
+        "Des tirs étaient partis avant la promesse du président."
+      ],
+      "dossier": null,
+      "tags": [
+        "Dubaï",
+        "débris"
+      ],
+      "sources": [
+        {
+          "titre": "Driver killed in Dubai after debris from missile interception hits vehicle",
+          "media": "Anadolu",
+          "url": "https://www.aa.com.tr/en/middle-east/driver-killed-in-dubai-after-debris-from-missile-interception-hits-vehicle/3854427",
+          "date": "2026-03-07"
+        },
+        {
+          "titre": "One month of Iran attacks: UAE’s position explained amid drone, missile strikes",
+          "media": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/uae/one-month-of-iran-attacks-uaes-position-explained-amid-drone-missile-strikes",
+          "date": "2026-03-28"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:09.632Z"
     },
     {
       "id": "2026-03-07-tn-bilan-antiterrorisme-2025",
@@ -16143,6 +16456,74 @@
       "maj": "2026-12-03T23:07:28.797Z"
     },
     {
+      "id": "2026-03-20-diego-garcia-missiles-iran-dementi",
+      "date": "2026-03-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Deux missiles visent la base anglo-américaine de Diego Garcia; Londres accuse l'Iran, qui nie",
+      "resume": "Dans la nuit du 19 au 20 mars 2026, deux missiles balistiques ont visé la base de Diego Garcia, dans l'océan Indien, selon des médias américains. Aucun ne l'a touchée. Londres a accusé l'Iran, qui a nié.",
+      "details": "Le tir. Le Wall Street Journal et CNN, cités par Al Jazeera, disent qu'un missile est tombé en panne en vol. Un navire américain a tiré un intercepteur contre l'autre.\n\nLondres et Israël. Londres a condamné des attaques imprudentes de l'Iran. Le chef de l'armée israélienne a parlé d'un missile d'une portée de 4 000 km. Le chef de l'OTAN a dit ne pas pouvoir confirmer cela.\n\nL'Iran. Un haut responsable a nié. Le porte-parole du ministère a parlé d'une opération sous faux drapeau et évoqué Israël. Le 8 mars, l'Iran disait limiter ses missiles à moins de 2 000 km.\n\nContexte. Quelques heures après l'attaque rapportée, des ministres britanniques se sont réunis. Ils ont accepté que les États-Unis utilisent leurs bases pour certaines frappes contre l'Iran.\n\nInconnus. Les textes lus ne citent aucune vérification indépendante.",
+      "tweet": "🇬🇧🇮🇷👁️ GUERRE | Deux missiles visent la base anglo-américaine de DIEGO GARCIA sans la toucher, selon des médias américains.\n\nLondres accuse l'Iran, qui nie (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/03/AFP__20241003__36J347X__v1__MidRes__FilesMauritiusUsAttacks-1774168717.jpg?resize=1200%2C675",
+        "page": "https://aljazeera.com/news/2026/3/22/did-iran-launch-missiles-at-us-uk-base-on-diego-garcia-heres-what-to-know",
+        "media": "Al Jazeera",
+        "droits": "AFP",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "etranger",
+      "lieu": "Diego Garcia",
+      "province": null,
+      "pays": "Territoire britannique de l'océan Indien",
+      "lat": -7.31,
+      "lon": 72.41,
+      "categorie": "guerre",
+      "acteurs": [
+        "Iran, selon Londres"
+      ],
+      "cibles": [
+        "Base de Diego Garcia"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "La portée dépasserait celle que l'Iran dit s'imposer.",
+        "L'OTAN n'a pas confirmé l'affirmation israélienne."
+      ],
+      "hypotheses": [
+        "L'Iran a montré une portée cachée.",
+        "Les tirs viennent d'un autre acteur, comme le dit l'Iran.",
+        "Des données incomplètes ont été mal lues."
+      ],
+      "dossier": null,
+      "tags": [
+        "Diego Garcia",
+        "missiles",
+        "Iran"
+      ],
+      "sources": [
+        {
+          "titre": "Did Iran launch missiles at US-UK base on Diego Garcia? Here’s what to know",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/3/22/did-iran-launch-missiles-at-us-uk-base-on-diego-garcia-heres-what-to-know",
+          "date": "2026-03-22"
+        },
+        {
+          "titre": "Britain condemns “reckless attacks” after Iran fires missiles at UK-US Diego Garcia base in the Indian Ocean",
+          "media": "AP / WTOP",
+          "url": "https://wtop.com/news/2026/03/britain-condemns-reckless-attacks-after-iran-fires-missiles-at-uk-us-diego-garcia-base-in-the-indian-ocean/",
+          "date": "2026-03-21"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.795Z",
+      "maj": "2026-12-04T00:45:09.192Z"
+    },
+    {
       "id": "2026-03-20-emirats-reseau-hezbollah-iran-facade",
       "date": "2026-03-20",
       "date_precision": "jour",
@@ -17943,6 +18324,59 @@
       "origine": "import",
       "cree": "2026-12-04T00:33:35.239Z",
       "maj": "2026-12-04T00:34:25.633Z"
+    },
+    {
+      "id": "2026-03-28-abou-dhabi-ega-aluminium-attaque",
+      "date": "2026-03-28",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Abou Dhabi : une usine d'aluminium gravement touchée lors d'attaques iraniennes, selon l'entreprise",
+      "resume": "Le 28 mars 2026, l'entreprise Emirates Global Aluminium a annoncé des dégâts importants à son site d'Al Taweelah, à Abou Dhabi. Plusieurs employés ont été blessés, sans danger de mort. L'entreprise parle d'attaques iraniennes par missiles et drones.",
+      "details": "Les faits. Les attaques ont touché la zone économique Khalifa. Les autorités y avaient signalé un feu causé par les débris d'un missile intercepté.\n\nLa source. L'AFP reprend l'annonce de l'entreprise dans le direct du Times of Israel.\n\nInconnus. Le nombre exact de blessés et le coût ne sont pas donnés. On ignore si l'usine était visée. L'extrait lu ne cite pas de réponse iranienne. Source unique.",
+      "tweet": "🇦🇪🇮🇷👁️ GUERRE | Une usine d'aluminium d'Abou Dhabi subit des dégâts IMPORTANTS lors d'attaques iraniennes, selon l'entreprise.\n\nPlusieurs employés blessés, sans danger de mort (AFP).",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Abou Dhabi",
+      "province": "ABU",
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "guerre",
+      "acteurs": [
+        "Iran, selon l'entreprise"
+      ],
+      "cibles": [
+        "Emirates Global Aluminium"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Les autorités parlent de débris, l'entreprise d'attaques contre la zone."
+      ],
+      "hypotheses": [
+        "L'Iran visait l'industrie des Émirats.",
+        "Les débris d'une interception ont touché le site par hasard."
+      ],
+      "dossier": null,
+      "tags": [
+        "aluminium",
+        "Khalifa"
+      ],
+      "sources": [
+        {
+          "titre": "Emirates Global Aluminium reports injuries and damage after Iran attack on Abu Dhabi facility",
+          "media": "AFP / Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/emirates-global-aluminium-reports-injuries-and-damage-after-iran-attack-on-abu-dhabi-facility/",
+          "date": "2026-03-28"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:44:43.797Z"
     },
     {
       "id": "2026-03-28-fr-attentat-dejoue-bank-of-america",
@@ -19774,6 +20208,71 @@
       "origine": "recherche",
       "cree": "2026-12-03T15:25:17.681Z",
       "maj": "2026-12-03T23:07:29.989Z"
+    },
+    {
+      "id": "2026-04-08-emirats-attaques-apres-cessez-le-feu",
+      "date": "2026-04-08",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Les Émirats attaqués quelques heures après l'annonce du cessez-le-feu entre Washington et l'Iran",
+      "resume": "Le 8 avril 2026, les Émirats ont subi de nouveaux tirs quelques heures après l'annonce d'une trêve entre Washington et l'Iran. Ils disent avoir intercepté 17 missiles balistiques et 35 drones dans la journée. Trois personnes ont été blessées au site gazier de Habshan.",
+      "details": "Les dégâts. Des débris ont causé un feu et arrêté Habshan pour un temps. Deux Émiriens et un Indien ont été blessés.\n\nL'Iran. Sa télévision d'État a confirmé les attaques. Elle parle d'une réponse à des frappes sur des sites pétroliers iraniens le même jour.\n\nLe total. Khaleej Times compte 537 missiles balistiques, 26 missiles de croisière et 2 256 drones depuis le début.\n\nInconnus. On ignore quels tirs précèdent ou suivent la trêve. L'auteur des frappes sur le pétrole iranien n'est pas donné dans les textes lus.",
+      "tweet": "🇦🇪🇮🇷👁️ GUERRE | Les Émirats attaqués quelques heures APRÈS l'annonce d'une trêve avec l'Iran. Trois blessés à un site gazier.\n\nL'Iran dit répondre à des frappes sur son pétrole (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/04/afp_69d209f02fd6-1775372784.jpg?resize=1920%2C1440",
+        "page": "https://www.aljazeera.com/news/2026/4/8/uae-kuwait-bahrain-report-attacks-despite-iran-us-ceasefire",
+        "media": "Al Jazeera",
+        "droits": "AFP",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Abou Dhabi",
+      "province": "ABU",
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "guerre",
+      "acteurs": [
+        "Iran"
+      ],
+      "cibles": [
+        "Complexe gazier de Habshan"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Des attaques contre l'Iran et contre les Émirats suivent la trêve presque aussitôt."
+      ],
+      "hypotheses": [
+        "L'Iran a répondu à une vraie frappe.",
+        "Des unités n'avaient pas encore reçu l'ordre d'arrêter."
+      ],
+      "dossier": null,
+      "tags": [
+        "cessez-le-feu",
+        "Habshan"
+      ],
+      "sources": [
+        {
+          "titre": "S Arabia, UAE, Kuwait, Qatar, Bahrain report attacks after Iran-US truce",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/4/8/uae-kuwait-bahrain-report-attacks-despite-iran-us-ceasefire",
+          "date": "2026-04-08"
+        },
+        {
+          "titre": "UAE intercepts 17 ballistic missiles, 35 drones after US-Iran ceasefire",
+          "media": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/uae/uae-intercepts-17-ballistic-missiles-35-drones-april-8",
+          "date": "2026-04-08"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:08.847Z"
     },
     {
       "id": "2026-04-08-lb-journaliste-hameconnage",
@@ -24648,6 +25147,71 @@
       "maj": "2026-12-03T23:07:31.532Z"
     },
     {
+      "id": "2026-05-04-fujairah-raffinerie-attaque-mai",
+      "date": "2026-05-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Fujaïrah : un grand feu dans la zone pétrolière, premières attaques sur les Émirats depuis avril",
+      "resume": "Le 4 mai 2026, un drone a causé un grand feu dans la zone pétrolière de Fujaïrah et trois Indiens ont été blessés, selon les autorités. Les Émirats accusent l'Iran. Ils disent avoir affronté 12 missiles balistiques, trois missiles de croisière et quatre drones.",
+      "details": "Les faits. Ce sont les premières attaques sur le pays depuis la trêve d'avril. Les écoles sont passées à distance jusqu'au vendredi. L'entreprise ADNOC dit qu'un de ses pétroliers vides a aussi été touché.\n\nL'Iran. Le gouvernement n'a pas réagi officiellement. La télévision d'État cite une source militaire anonyme : il n'y avait pas de plan prévu contre ces sites. Elle blâme l'aventurisme militaire américain.\n\nLe contexte. La veille, Donald Trump avait annoncé une escorte de navires dans le détroit d'Ormuz.\n\nInconnus. Les textes lus ne citent pas d'enquête indépendante.",
+      "tweet": "🇦🇪🇮🇷👁️ GUERRE | Un GRAND FEU dans la zone pétrolière de Fujaïrah. Trois blessés. Les Émirats accusent l'Iran.\n\nUne source militaire iranienne nie tout plan prévu contre ces sites (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/05/Screenshot-2026-05-05-at-10.07.06-AM-1777965082.png?resize=1920%2C1238",
+        "page": "https://www.aljazeera.com/amp/news/2026/5/4/uae-reports-missile-and-drone-strikes-incoming-from-iran",
+        "media": "Al Jazeera",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Fujaïrah",
+      "province": "FUJ",
+      "pays": "Émirats arabes unis",
+      "lat": 25.13,
+      "lon": 56.33,
+      "categorie": "guerre",
+      "acteurs": [
+        "Iran, selon les Émirats"
+      ],
+      "cibles": [
+        "Zone pétrolière de Fujaïrah"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "L'attaque suit d'un jour l'annonce d'une escorte américaine à Ormuz."
+      ],
+      "hypotheses": [
+        "L'Iran punit l'aide à l'opération américaine.",
+        "Des unités iraniennes ont agi sans plan central."
+      ],
+      "dossier": null,
+      "tags": [
+        "Fujaïrah",
+        "Ormuz"
+      ],
+      "sources": [
+        {
+          "titre": "UAE accuses Iran of attacks as ‘large fire’ breaks out at oil refinery",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/amp/news/2026/5/4/uae-reports-missile-and-drone-strikes-incoming-from-iran",
+          "date": "2026-05-04"
+        },
+        {
+          "titre": "Iran attacks UAE after 26 days of ceasefire: What happened, why tensions escalated",
+          "media": "Khaleej Times",
+          "url": "https://www.khaleejtimes.com/iran-uae-attacks-us-ceasefire-breakdown-may-4-explained",
+          "date": "2026-05-05"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:08.708Z"
+    },
+    {
       "id": "2026-05-04-kennedy-stewart-ministre-cb-enquete",
       "date": "2026-05-04",
       "date_precision": "jour",
@@ -28261,6 +28825,75 @@
       "origine": "import",
       "cree": "2026-11-15T09:08:08.884Z",
       "maj": "2026-12-03T23:07:32.618Z"
+    },
+    {
+      "id": "2026-05-25-hrw-emirats-colombiens-soudan",
+      "date": "2026-05-25",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "HRW : des combattants colombiens formés aux Émirats avant d'aller au Soudan; Abou Dhabi nie",
+      "resume": "Le 25 mai 2026, Human Rights Watch a publié un rapport sur des Colombiens envoyés dans la guerre au Soudan. Il dit que certains ont été formés dans une base émirienne avant de rejoindre les Forces de soutien rapide. Les Émirats nient.",
+      "details": "Le recrutement. Selon HRW, une entreprise d'Abou Dhabi, Global Security Services Group, semble avoir engagé et payé ces hommes. L'un d'eux dit qu'on lui avait annoncé un travail de garde de sites pétroliers.\n\nLe trajet. Le rapport décrit des passages par la Libye, la Somalie et le Tchad. Un Colombien dit que son passeport n'a pas été tamponné à l'arrivée aux Émirats.\n\nLe nombre. Au moins 300 Colombiens auraient été déployés en date de septembre 2025, selon un média et un officier retraité cités par HRW.\n\nLa réponse. Les Émirats disent interdire leur sol au recrutement, à la formation et au passage de combattants étrangers. L'entreprise n'a pas répondu à HRW.\n\nInconnus. HRW dit que l'opération semble soutenue par l'État. Les textes lus ne citent pas de jugement.",
+      "tweet": "🇦🇪🇸🇩👁️ GUERRE | L'ONG HRW dit que des Colombiens ont été FORMÉS dans une base émirienne avant de combattre au Soudan.\n\nLes Émirats nient et disent interdire tout recrutement sur leur sol.",
+      "image": null,
+      "apercu": {
+        "url": "https://bc.gmg.io/image/upload/c_thumb,q_auto,w_700,f_jpg/media/gmg/SLNBO3YG6RH2JE4PQLUEQMOPYY.jpg?api_key=clickondetroit_06f87fefb2123598",
+        "page": "https://www.clickondetroit.com/news/world/2026/05/26/uae-accused-of-training-colombian-mercenaries-for-sudans-war/",
+        "media": "ClickOnDetroit",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "emirats",
+      "territoire": "mixte",
+      "lieu": "Abou Dhabi",
+      "province": "ABU",
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "guerre",
+      "acteurs": [
+        "Émirats arabes unis, selon HRW",
+        "Forces de soutien rapide"
+      ],
+      "cibles": [
+        "Civils d'El Facher"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Un témoin décrit une entrée aux Émirats sans tampon.",
+        "Des munitions d'abord achetées pour l'armée émirienne ont été trouvées dans un convoi, selon HRW."
+      ],
+      "hypotheses": [
+        "L'État émirien soutient l'opération par une entreprise.",
+        "L'entreprise a agi seule, sans permis de l'État."
+      ],
+      "dossier": null,
+      "tags": [
+        "Soudan",
+        "mercenaires",
+        "Colombie",
+        "HRW"
+      ],
+      "sources": [
+        {
+          "titre": "From Bogotá to El Fasher: The UAE’s Role in the Deployment of Colombian Fighters and Other Backing to the Rapid Support Forces in Sudan",
+          "media": "Human Rights Watch",
+          "url": "https://www.hrw.org/report/2026/05/25/from-bogota-to-el-fasher/the-uaes-role-in-the-deployment-of-colombian-fighters",
+          "date": "2026-05-25"
+        },
+        {
+          "titre": "UAE accused of training Colombian mercenaries for Sudan's war",
+          "media": "ClickOnDetroit",
+          "url": "https://www.clickondetroit.com/news/world/2026/05/26/uae-accused-of-training-colombian-mercenaries-for-sudans-war/",
+          "date": "2026-05-26"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:08.997Z"
     },
     {
       "id": "2026-05-25-peel-17-arrestations-extorsions",
@@ -32657,6 +33290,73 @@
       "maj": "2026-12-03T23:07:34.156Z"
     },
     {
+      "id": "2026-06-16-manche-fregate-russe-tirs-yacht",
+      "date": "2026-06-16",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Manche : une frégate russe tire des coups de semonce près d'un yacht britannique",
+      "resume": "Le 16 juin 2026, la frégate russe Amiral Grigorovitch a tiré des coups de semonce près d'un yacht britannique, au sud de l'île de Wight. Moscou parle d'une approche dangereuse du yacht. Le couple à bord conteste. Personne n'a été blessé.",
+      "details": "La version russe. Le ministère dit que des fusées et des signaux sonores n'ont pas arrêté le yacht. La frégate a alors tiré avec des armes légères.\n\nLa version du couple. Ils disent ne pas avoir été sur une route de collision. Les tirs, partis d'environ 457 mètres, visaient l'air selon eux.\n\nLa version britannique. Le ministère de la Défense dit que les tirs ne visaient pas le yacht et devaient éviter une collision. Une source de défense dit que la frégate semblait dériver.\n\nContexte. Deux jours plus tôt, des commandos britanniques avaient abordé le pétrolier Smyrtos. Une source de défense britannique juge l'incident isolé et ne voit pas de lien.\n\nInconnus. Aucune mesure indépendante de la distance n'est donnée dans les textes lus.",
+      "tweet": "🇬🇧🇷🇺👁️ SÉCURITÉ | Un navire de guerre russe tire des COUPS DE SEMONCE près d'un yacht britannique dans la Manche.\n\nMoscou parle d'une approche dangereuse. Le couple à bord conteste (Moscow Times).",
+      "image": null,
+      "apercu": {
+        "url": "https://static.themoscowtimes.com/image/article_1360/33/AFP__20210228__93Y6FM__v2__HighRes__SudanRussiaNavy.jpg",
+        "page": "https://www.themoscowtimes.com/2026/06/16/russian-frigate-fired-warning-shots-at-british-yacht-in-english-channel-a93031",
+        "media": "The Moscow Times",
+        "droits": "Ibrahim Ishaq / AFP",
+        "origineDroits": "données de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "etranger",
+      "lieu": "Île de Wight (Manche)",
+      "province": null,
+      "pays": "Eaux internationales",
+      "lat": 50.25,
+      "lon": -1.3,
+      "categorie": "militaire-arctique",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Yacht britannique"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Les tirs suivent de deux jours l'abordage d'un pétrolier par Londres.",
+        "La frégate semblait dériver, selon une source britannique."
+      ],
+      "hypotheses": [
+        "L'équipage a voulu éviter un choc.",
+        "La Russie a voulu montrer sa force après l'abordage."
+      ],
+      "dossier": null,
+      "tags": [
+        "Manche",
+        "frégate",
+        "Russie"
+      ],
+      "sources": [
+        {
+          "titre": "Russian Frigate Fired ‘Warning Shots’ at British Yacht in English Channel",
+          "media": "The Moscow Times",
+          "url": "https://www.themoscowtimes.com/2026/06/16/russian-frigate-fired-warning-shots-at-british-yacht-in-english-channel-a93031",
+          "date": "2026-06-16"
+        },
+        {
+          "titre": "Russia says yacht making 'dangerous approach' in Channel prompted warning shots",
+          "media": "Euronews",
+          "url": "https://www.euronews.com/2026/06/16/russian-warship-fires-shots-at-vessel-in-english-channel-uk-media-say",
+          "date": "2026-06-16"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.796Z",
+      "maj": "2026-12-04T00:45:08.901Z"
+    },
+    {
       "id": "2026-06-16-police-toronto-criminels-a-gages",
       "date": "2026-06-16",
       "date_precision": "jour",
@@ -33369,6 +34069,67 @@
       "origine": "recherche",
       "cree": "2026-12-03T22:08:20.940Z",
       "maj": "2026-12-03T23:07:34.439Z"
+    },
+    {
+      "id": "2026-06-19-londres-incendies-starmer-peines",
+      "date": "2026-06-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Londres : sept et deux ans de prison pour des incendies visant des biens liés à Keir Starmer",
+      "resume": "Le 19 juin 2026, deux hommes ont été condamnés à Londres à sept et deux ans de prison. Ils avaient comploté des incendies contre des biens liés au premier ministre Keir Starmer en mai 2025. Un contact russophone, « El Money », leur offrait de l'argent, selon le parquet. La police dit n'avoir aucune preuve que ce contact soit une menace d'État.",
+      "details": "Les faits. Les cibles comprennent une voiture qu'il avait possédée et son ancienne maison, où vivait sa belle-sœur. Le parquet dit que l'un des hommes a allumé les trois feux.\n\nLa justice. Le jury les a reconnus coupables le 15 juin. Le juge a traité l'un d'eux d'idiot utile. Le parquet retient l'argent comme mobile.\n\nLe commanditaire. Selon la BBC, citée par Al Jazeera, « El Money » serait un diplomate russe de 23 ans, fils d'un haut responsable. L'article ne le confirme pas.\n\nLa Russie. Son ambassade à Londres rejette toute participation.\n\nInconnus. L'identité du commanditaire n'est pas établie dans l'article lu. Source unique.",
+      "tweet": "🇬🇧🇷🇺👁️ SABOTAGE | Deux hommes condamnés pour des INCENDIES visant des biens liés à Keir Starmer, sur offre d'un contact russophone.\n\nAucune preuve d'un État, dit la police. Moscou nie (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/06/ap_6a3558c7300df-1781881031.jpg?resize=1920%2C1440",
+        "page": "https://aljazeera.com/news/2026/6/19/two-men-jailed-for-arson-attacks-on-property-linked-to-uk-prime-minister",
+        "media": "Al Jazeera",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.51,
+      "lon": -0.13,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Commanditaire russophone non identifié"
+      ],
+      "cibles": [
+        "Keir Starmer"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Le commanditaire n'a pas été jugé, selon l'article.",
+        "La police et la BBC ne décrivent pas cet homme de la même façon."
+      ],
+      "hypotheses": [
+        "Un service russe a payé des exécutants en ligne.",
+        "Un individu a agi seul pour semer la peur."
+      ],
+      "dossier": null,
+      "tags": [
+        "Starmer",
+        "incendie",
+        "Telegram"
+      ],
+      "sources": [
+        {
+          "titre": "Two men jailed for arson attacks on property linked to UK prime minister",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/6/19/two-men-jailed-for-arson-attacks-on-property-linked-to-uk-prime-minister",
+          "date": "2026-06-19"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.796Z",
+      "maj": "2026-12-04T00:45:09.348Z"
     },
     {
       "id": "2026-06-21-qa-explosion-barzan",
@@ -35526,6 +36287,74 @@
       "maj": "2026-12-04T00:34:28.352Z"
     },
     {
+      "id": "2026-07-03-londres-journaliste-iran-international-peines",
+      "date": "2026-07-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Londres : 12 et 8 ans de prison pour l'attaque au couteau d'un journaliste; la juge y voit la main de l'Iran",
+      "resume": "Le 3 juillet 2026, un tribunal de Londres a condamné deux Roumains à 12 et 8 ans de prison pour l'attaque au couteau d'un présentateur d'Iran International. Selon la juge, les preuves indiquent de façon écrasante un acte commis pour l'Iran. Téhéran a nié, par son diplomate à Londres.",
+      "details": "L'attaque. En mars 2024, le présentateur a été frappé à la jambe devant chez lui, à Wimbledon. Il a repris le travail le mois suivant, puis s'est installé à l'étranger par peur.\n\nL'enquête. Le parquet dit que l'un des condamnés et un autre homme ont surveillé la maison à huit reprises. Les deux condamnés ont été arrêtés en Roumanie en décembre 2024 et remis à Londres. Un troisième homme fait face à d'autres accusations en Roumanie.\n\nLes versions. Les deux hommes niaient. Le jury les a reconnus coupables en juin.\n\nInconnus. Les textes lus ne nomment pas le donneur d'ordre.",
+      "tweet": "🇬🇧🇮🇷👁️ RÉPRESSION | 12 et 8 ans de prison pour l'attaque AU COUTEAU d'un journaliste iranien à Londres.\n\nLa juge dit que les preuves pointent vers l'Iran. Un diplomate iranien nie (Euronews, CP24).",
+      "image": null,
+      "apercu": {
+        "url": "https://images.euronews.com/articles/stories/09/82/48/85/1200x675_cmsv2_d0811d60-5a39-52f8-bdef-380b24a1b0bd-9824885.jpg",
+        "page": "https://www.euronews.com/my-europe/2026/07/03/two-romanian-men-jailed-by-uk-judge-over-london-stabbing-of-iranian-tv-presenter",
+        "media": "Euronews",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.51,
+      "lon": -0.13,
+      "categorie": "repression-transnationale",
+      "acteurs": [
+        "Iran, selon la juge"
+      ],
+      "cibles": [
+        "Iran International",
+        "Journalistes en exil"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Des hommes sont venus exprès pour l'attaque, selon le parquet.",
+        "Le donneur d'ordre reste inconnu."
+      ],
+      "hypotheses": [
+        "L'Iran a payé des criminels pour faire taire un critique.",
+        "Un intermédiaire criminel a agi sans que tous sachent pour qui."
+      ],
+      "dossier": null,
+      "tags": [
+        "Iran International",
+        "presse",
+        "Roumanie"
+      ],
+      "sources": [
+        {
+          "titre": "Two Romanian men jailed by UK judge over London stabbing of Iranian TV presenter",
+          "media": "Euronews",
+          "url": "https://www.euronews.com/my-europe/2026/07/03/two-romanian-men-jailed-by-uk-judge-over-london-stabbing-of-iranian-tv-presenter",
+          "date": "2026-07-03"
+        },
+        {
+          "titre": "London: Men jailed after stabbing Iranian journalist",
+          "media": "AP / CP24",
+          "url": "https://www.cp24.com/news/world/2026/07/03/2-men-jailed-for-stabbing-an-iranian-journalist-in-london-in-an-attack-blamed-on-tehran/",
+          "date": "2026-07-03"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.796Z",
+      "maj": "2026-12-04T00:45:09.048Z"
+    },
+    {
       "id": "2026-07-03-se-chinois-malaisien-renseignement",
       "date": "2026-07-03",
       "date_precision": "jour",
@@ -36687,6 +37516,71 @@
       "origine": "seconde-passe",
       "cree": "2026-11-15T21:38:50.826Z",
       "maj": "2026-12-03T23:07:35.390Z"
+    },
+    {
+      "id": "2026-07-08-parlement-europeen-emirats-soudan",
+      "date": "2026-07-08",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le Parlement européen nomme pour la première fois les Émirats comme acteur de la guerre au Soudan",
+      "resume": "Le 8 juillet 2026, le Parlement européen a adopté une résolution sur le Soudan. Selon Human Rights Watch, elle dit pour la première fois que les Émirats participent à la guerre et l'alimentent. Les Émirats nient soutenir un camp.",
+      "details": "Le texte. Il demande d'agir pour arrêter ce soutien. Il évoque aussi les attaques contre la ville d'El Obeid.\n\nLes civils. HRW cite 15 frappes de drones et au moins 45 civils tués à El Obeid et autour, en trois semaines de juin.\n\nLes demandes de HRW. L'ONG veut des sanctions ciblées et l'arrêt de la coopération militaire européenne avec les Émirats.\n\nLa réponse. Les Émirats ont rejeté l'accusation auprès de l'agence AP en novembre 2025, selon HRW.\n\nInconnus. Le texte du vote n'a pas été lu directement. Les trois sources viennent de HRW.",
+      "tweet": "🇪🇺🇦🇪👁️ GUERRE | Le Parlement européen NOMME pour la première fois les Émirats comme acteur de la guerre au Soudan, selon l'ONG HRW.\n\nLes Émirats nient soutenir un camp.",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "etranger",
+      "lieu": "Strasbourg",
+      "province": null,
+      "pays": "France",
+      "lat": 48.58,
+      "lon": 7.75,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Émirats arabes unis, selon le Parlement européen"
+      ],
+      "cibles": [
+        "Soudan"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Un vote de 2025 ne mentionnait pas les Émirats, selon HRW."
+      ],
+      "hypotheses": [
+        "Les preuves ont convaincu les élus.",
+        "Le vote répond à une pression d'ONG, sans effet concret."
+      ],
+      "dossier": null,
+      "tags": [
+        "Soudan",
+        "Parlement européen"
+      ],
+      "sources": [
+        {
+          "titre": "European Parliament Resolution on Sudan Should Spark Action",
+          "media": "Human Rights Watch",
+          "url": "https://www.hrw.org/news/2026/07/10/european-parliament-resolution-on-sudan-should-spark-action",
+          "date": "2026-07-10"
+        },
+        {
+          "titre": "UAE: UN Secretary-General Candidate Whitewashed Abuses",
+          "media": "Human Rights Watch",
+          "url": "https://www.hrw.org/news/2026/10/28/uae-un-secretary-general-candidate-whitewashed-abuses",
+          "date": "2026-10-28"
+        },
+        {
+          "titre": "From Bogotá to El Fasher: The UAE’s Role in the Deployment of Colombian Fighters and Other Backing to the Rapid Support Forces in Sudan",
+          "media": "Human Rights Watch",
+          "url": "https://www.hrw.org/report/2026/05/25/from-bogota-to-el-fasher/the-uaes-role-in-the-deployment-of-colombian-fighters",
+          "date": "2026-05-25"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:44:43.797Z"
     },
     {
       "id": "2026-07-08-take-back-alberta-penalites-contributions-exterieures",
@@ -38903,6 +39797,76 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.876Z",
       "maj": "2026-12-03T23:07:36.115Z"
+    },
+    {
+      "id": "2026-07-17-uk-premiers-groupes-menace-etat",
+      "date": "2026-07-17",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Londres classe les Gardiens de la révolution et un groupe du GRU comme menaces pour la sécurité nationale",
+      "resume": "Le 17 juillet 2026, Londres a classé trois groupes comme menaces pour la sécurité nationale. Il s'agit des Gardiens de la révolution iraniens, du groupe IMCR et du GRU Volunteer Corps russe. Les soutenir ou les aider peut valoir 14 ans de prison.",
+      "details": "La mesure. Ce sont les premiers groupes visés par une loi de 2026. Le projet a été présenté au Parlement le 13 juillet.\n\nLes groupes. Selon Al Jazeera, l'IMCR est soutenu par l'Iran et a revendiqué sept attaques contre des sites juifs au Royaume-Uni en 2026. Le gouvernement dit que le GRU Volunteer Corps est russe.\n\nLes peines. Un sabotage commis pour ces groupes peut valoir la prison à vie.\n\nLa réponse. Londres a convoqué l'ambassadeur d'Iran. Téhéran a déjà nié employer des intermédiaires.\n\nInconnus. Les textes lus ne donnent pas la réponse de l'Iran ou de la Russie au classement.",
+      "tweet": "🇬🇧🇮🇷👁️ SÉCURITÉ | Soutenir les Gardiens de la révolution iraniens peut désormais valoir 14 ANS de prison au Royaume-Uni.\n\nUn groupe russe est aussi visé (gouvernement britannique).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/07/getty_6a55176103-1783961441.jpg?resize=1920%2C1440",
+        "page": "https://aljazeera.com/news/2026/7/13/uk-to-list-irans-irgc-as-terror-threat",
+        "media": "Al Jazeera",
+        "droits": "Getty Images",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.51,
+      "lon": -0.13,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Iran",
+        "Russie",
+        "Royaume-Uni"
+      ],
+      "cibles": [
+        "Gardiens de la révolution",
+        "GRU Volunteer Corps",
+        "IMCR"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "L'Iran et la Russie sont visés par la même première décision."
+      ],
+      "hypotheses": [
+        "Londres veut juger plus vite les exécutants payés par des États.",
+        "La mesure a surtout une valeur diplomatique."
+      ],
+      "dossier": null,
+      "tags": [
+        "IRGC",
+        "GRU",
+        "loi"
+      ],
+      "sources": [
+        {
+          "titre": "First groups designated as threat to national security",
+          "media": "Gouvernement britannique",
+          "url": "https://www.gov.uk/government/news/first-groups-designated-as-threat-to-national-security",
+          "date": "2026-07-17"
+        },
+        {
+          "titre": "UK to list Iran’s IRGC as ‘terror’ threat",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/7/13/uk-to-list-irans-irgc-as-terror-threat",
+          "date": "2026-07-13"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.796Z",
+      "maj": "2026-12-04T00:45:09.297Z"
     },
     {
       "id": "2026-07-19-fr-diplomates-agresses-teheran",
@@ -43558,6 +44522,60 @@
       "maj": "2026-12-03T23:07:37.526Z"
     },
     {
+      "id": "2026-08-10-emirats-cyberattaques-aviation-energie",
+      "date": "2026-08-10",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Les Émirats disent avoir bloqué des cyberattaques contre l'aviation, l'énergie et l'éducation",
+      "resume": "Le 10 août 2026, le Conseil de cybersécurité des Émirats a dit avoir arrêté des cyberattaques contre l'aviation, l'énergie et l'éducation. L'extrait lu ne cite ni auteur ni dégât.",
+      "details": "L'annonce. Elle vient de l'agence d'État émirienne, reprise par Reuters dans le direct du Times of Israel.\n\nInconnus. Les méthodes, le nombre d'attaques et les auteurs ne sont pas donnés. Aucun lien avec un État n'est affirmé. La date est celle de l'annonce. Source unique.",
+      "tweet": "🇦🇪👁️ CYBERATTAQUE | Les Émirats disent avoir BLOQUÉ des cyberattaques contre l'aviation, l'énergie et l'éducation.\n\nAucun auteur nommé (Reuters).",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "cyber",
+      "lieu": "Émirats arabes unis",
+      "province": null,
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Aviation",
+        "Énergie",
+        "Éducation"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "faible",
+      "suspicion": 2,
+      "anomalies": [
+        "Aucun détail technique ne permet de vérifier l'annonce."
+      ],
+      "hypotheses": [
+        "Un État ennemi a testé ces secteurs.",
+        "Des attaques courantes ont été regroupées dans une annonce."
+      ],
+      "dossier": null,
+      "tags": [
+        "cybersécurité"
+      ],
+      "sources": [
+        {
+          "titre": "UAE says it thwarted cyber attacks targeting energy and aviation sectors",
+          "media": "Reuters / Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uae-says-it-thwarted-cyber-attacks-targeting-energy-and-aviation-sectors/",
+          "date": "2026-08-10"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:44:43.797Z"
+    },
+    {
       "id": "2026-08-10-hsc-winnipeg-rancongiciel-systemes-batiment",
       "date": "2026-08-10",
       "date_precision": "jour",
@@ -45234,6 +46252,74 @@
       "origine": "recherche",
       "cree": "2026-11-15T09:08:08.867Z",
       "maj": "2026-12-03T23:07:37.985Z"
+    },
+    {
+      "id": "2026-08-18-emirats-deux-missiles-arret-commerce-iran",
+      "date": "2026-08-18",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Les Émirats signalent deux missiles iraniens et arrêtent tout commerce avec l'Iran, qui nie",
+      "resume": "Le 18 août 2026, les Émirats ont dit avoir repéré deux missiles balistiques tirés d'Iran. L'un est tombé dans leurs eaux. Le même jour, ils ont arrêté tout commerce et toute opération financière avec l'Iran. Selon Wikipédia, l'Iran a nié le tir.",
+      "details": "Les missiles. Le second est tombé hors des eaux émiriennes, selon le ministère de la Défense. Une alerte avait été envoyée sur les téléphones.\n\nLe commerce. Le ministère des Affaires étrangères dit que l'arrêt dure jusqu'à nouvel ordre. Il invoque l'escalade dans la région.\n\nL'Iran. Il n'avait pas réagi tout de suite, selon Reuters. Wikipédia, qui cite Haaretz, dit qu'il a nié et parlé d'un faux drapeau.\n\nInconnus. La cible des missiles n'est pas connue. Aucune vérification indépendante n'est citée.",
+      "tweet": "🇦🇪🇮🇷👁️ GUERRE | Les Émirats signalent deux missiles venus d'Iran, puis arrêtent TOUT commerce avec lui.\n\nL'un est tombé dans leurs eaux, disent-ils (Reuters). L'Iran nie (Wikipédia).",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Émirats arabes unis",
+      "province": null,
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "guerre",
+      "acteurs": [
+        "Iran, selon les Émirats"
+      ],
+      "cibles": [
+        "Émirats arabes unis"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Aucun missile n'a touché la terre, selon les Émirats.",
+        "L'Iran parle de faux drapeau."
+      ],
+      "hypotheses": [
+        "L'Iran a envoyé un avertissement sans viser la terre.",
+        "Un autre acteur a tiré, comme l'Iran le laisse entendre.",
+        "Un essai a mal tourné."
+      ],
+      "dossier": null,
+      "tags": [
+        "missiles",
+        "commerce",
+        "Iran"
+      ],
+      "sources": [
+        {
+          "titre": "UAE says Iran launched two missiles at it",
+          "media": "Reuters / Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uae-says-iran-launched-two-missiles-at-it/",
+          "date": "2026-08-18"
+        },
+        {
+          "titre": "UAE says all trade, commercial exchanges, financial transactions with Iran halted until further notice",
+          "media": "Reuters / Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uae-says-all-trade-commercial-exchanges-financial-transactions-with-iran-halted-until-further-notice/",
+          "date": "2026-08-18"
+        },
+        {
+          "titre": "2026 in the United Arab Emirates",
+          "media": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_Arab_Emirates",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:44:43.798Z"
     },
     {
       "id": "2026-08-18-fr-expulsion-agents-ambassade-iran",
@@ -47612,6 +48698,129 @@
       "maj": "2026-12-03T23:07:38.867Z"
     },
     {
+      "id": "2026-08-28-londres-ambulances-juives-aveux",
+      "date": "2026-08-28",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Londres : quatre jeunes plaident coupable pour l'incendie d'ambulances d'un service juif",
+      "resume": "Le 28 août 2026, quatre hommes de 18 à 20 ans ont plaidé coupable à Londres dans l'affaire de l'incendie de quatre ambulances du service juif Hatzola, le 23 mars. Le groupe HAYI, dit lié à l'Iran, avait revendiqué l'attaque. Aucun lien avec ces hommes n'est établi dans les textes lus.",
+      "details": "L'attaque. Le feu a pris vers 1 h 35 à Golders Green, près d'une synagogue. Les dégâts sont estimés à un million de livres.\n\nLa justice. Les quatre hommes admettent des dégâts commis sans souci du danger pour la vie d'autrui. Les peines sont attendues au printemps 2027. Un cinquième accusé, présumé innocent, nie avoir aidé un coupable.\n\nLes versions. Le parquet parle d'une attaque planifiée contre la communauté juive. La défense nie tout lien terroriste avec des groupes interdits.\n\nInconnus. La police ne donne ni mobile ni commanditaire dans son communiqué.",
+      "tweet": "🇬🇧👁️ SÉCURITÉ | Quatre jeunes plaident coupable après l'incendie de quatre AMBULANCES d'un service juif à Londres.\n\nLe groupe HAYI l'avait revendiqué. La défense nie tout lien terroriste (Euronews).",
+      "image": null,
+      "apercu": {
+        "url": "https://mnd-assets.mynewsdesk.com/image/upload/c_limit,dpr_auto,f_auto,q_auto:good,w_600/hflmamluybwm8riehigp",
+        "page": "https://news.met.police.uk/news/four-plead-guilty-to-golders-green-ambulance-arson-attack-512290",
+        "media": "Metropolitan Police",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.51,
+      "lon": -0.13,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "HAYI (revendication, lien non établi)"
+      ],
+      "cibles": [
+        "Service d'ambulances Hatzola"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Un groupe revendique, mais aucun lien avec les quatre hommes n'est montré."
+      ],
+      "hypotheses": [
+        "Un commanditaire a payé de jeunes exécutants.",
+        "Le groupe a revendiqué un acte qu'il n'a pas ordonné.",
+        "Les quatre jeunes ont agi sans commande."
+      ],
+      "dossier": null,
+      "tags": [
+        "HAYI",
+        "Hatzola",
+        "incendie"
+      ],
+      "sources": [
+        {
+          "titre": "Four plead guilty to Golders Green ambulance arson attack",
+          "media": "Metropolitan Police",
+          "url": "https://news.met.police.uk/news/four-plead-guilty-to-golders-green-ambulance-arson-attack-512290",
+          "date": "2026-08-28"
+        },
+        {
+          "titre": "Four men plead guilty to London arson attack that destroyed Jewish charity ambulances",
+          "media": "Euronews",
+          "url": "https://www.euronews.com/my-europe/2026/08/28/four-men-plead-guilty-to-london-arson-attack-that-destroyed-jewish-charity-ambulances",
+          "date": "2026-08-28"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.796Z",
+      "maj": "2026-12-04T00:45:08.948Z"
+    },
+    {
+      "id": "2026-08-28-tresor-us-banque-misr-emirats-iran",
+      "date": "2026-08-28",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Washington veut couper du dollar une banque des Émirats, soupçonnée de servir des réseaux iraniens",
+      "resume": "Le 28 août 2026, le Trésor américain a proposé de couper la branche émirienne de Banque Misr des banques américaines. Il y voit un risque majeur de blanchiment. Elle aurait traité environ 1,8 milliard de dollars pour 103 entreprises peut-être liées à des réseaux iraniens.",
+      "details": "La proposition. Elle interdirait aux banques américaines de tenir des comptes pour cette branche. Elle ne vise pas la banque dans d'autres pays. Le public a 30 jours pour répondre après la publication officielle.\n\nLa période. L'estimation va de janvier 2024 à juin 2026.\n\nAutres mesures. Washington a sanctionné le directeur général de la branche de Bank Melli à Dubaï et une entreprise de Hong Kong.\n\nInconnus. Le communiqué ne donne pas la réponse de la banque. Les 103 entreprises ne sont que peut-être liées à ces réseaux. Source unique.",
+      "tweet": "🇺🇸🇦🇪👁️ SANCTIONS | Washington veut COUPER du dollar une banque des Émirats.\n\nElle aurait traité 1,8 milliard de dollars pour 103 entreprises peut-être liées à l'Iran, selon le Trésor américain.",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "etranger",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Iran",
+        "États-Unis"
+      ],
+      "cibles": [
+        "Banque Misr aux Émirats",
+        "Bank Melli"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "La période citée va jusqu'en juin 2026, pendant la guerre."
+      ],
+      "hypotheses": [
+        "La banque a laissé passer l'argent iranien.",
+        "La banque a été trompée par des entreprises écrans."
+      ],
+      "dossier": null,
+      "tags": [
+        "Trésor",
+        "Iran",
+        "banque"
+      ],
+      "sources": [
+        {
+          "titre": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+          "media": "Trésor américain",
+          "url": "https://home.treasury.gov/news/press-releases/sb0617",
+          "date": "2026-08-28"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:44:43.798Z"
+    },
+    {
       "id": "2026-08-30-dz-su30-niamey",
       "date": "2026-08-30",
       "date_precision": "jour",
@@ -49126,6 +50335,60 @@
       "maj": "2026-12-03T23:07:39.234Z"
     },
     {
+      "id": "2026-09-04-emirats-grace-poete-qaradawi",
+      "date": "2026-09-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le président des Émirats gracie un poète condamné à dix ans de prison",
+      "resume": "Le 4 septembre 2026, l'annonce a été faite : le président des Émirats gracie le poète égypto-turc Abdulrahman Youssef al-Qaradawi. Une semaine plus tôt, il avait été condamné à dix ans de prison. Le Liban l'avait livré aux Émirats en janvier 2025.",
+      "details": "L'affaire. Il avait été arrêté au Liban en décembre 2024, après une vidéo critiquant les autorités des Émirats, de l'Arabie saoudite et de l'Égypte.\n\nL'accusation. Elle parlait d'activités visant à troubler la sécurité publique.\n\nLes critiques. Des ONG et des experts de l'ONU demandaient sa libération et invoquaient la liberté d'expression.\n\nInconnus. L'extrait lu ne donne pas les raisons de la grâce. Source unique.",
+      "tweet": "🇦🇪🇱🇧👁️ RÉPRESSION | Les Émirats GRACIENT un poète une semaine après sa condamnation à dix ans de prison.\n\nLe Liban l'avait livré en 2025, après une vidéo critique (Reuters).",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Émirats arabes unis",
+      "province": null,
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "repression-transnationale",
+      "acteurs": [
+        "Émirats arabes unis",
+        "Liban"
+      ],
+      "cibles": [
+        "Poète égypto-turc"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "La grâce arrive une semaine après la peine."
+      ],
+      "hypotheses": [
+        "La pression internationale a joué.",
+        "La grâce était prévue dès la condamnation."
+      ],
+      "dossier": null,
+      "tags": [
+        "extradition",
+        "liberté d'expression"
+      ],
+      "sources": [
+        {
+          "titre": "UAE pardons Egyptian-Turkish poet facing 10 years in jail",
+          "media": "Reuters / Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uae-pardons-egyptian-turkish-poet-facing-10-years-in-jail/",
+          "date": "2026-09-04"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:44:43.798Z"
+    },
+    {
       "id": "2026-09-04-reseau-23-sites-ia-referendum-alberta",
       "date": "2026-09-04",
       "date_precision": "jour",
@@ -49771,6 +51034,63 @@
       "origine": "recherche",
       "cree": "2026-12-03T22:08:20.940Z",
       "maj": "2026-12-03T23:07:39.351Z"
+    },
+    {
+      "id": "2026-09-10-anthropic-operation-ia-emirats-soudan",
+      "date": "2026-09-10",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Anthropic lie à des responsables émiriens une opération d'influence par IA sur le Soudan",
+      "resume": "Le 10 septembre 2026, l'entreprise Anthropic a dit avoir arrêté une campagne d'influence menée avec son IA, Claude. Elle la lie, avec une confiance élevée, à des responsables des Émirats. Les Émirats n'ont pas répondu tout de suite à l'AFP.",
+      "details": "Les méthodes. Anthropic décrit environ 300 faux comptes et des dossiers contre des experts de l'ONU critiques des Émirats au Soudan.\n\nLes témoignages. L'opération aurait pris l'identité d'une vraie ONG soudanaise. Elle aurait écrit des témoignages pour le Conseil des droits de l'homme, avec l'ordre de ne pas citer les Émirats.\n\nLa cible principale. La campagne visait surtout les Frères musulmans, selon Anthropic.\n\nL'effet. L'entreprise ne sait pas si les textes ont atteint leur public.\n\nInconnus. Les preuves viennent de l'entreprise elle-même. Source unique. Cette fiche a été rédigée avec Claude, produit de la même entreprise.",
+      "tweet": "🇦🇪🇸🇩👁️ INGÉRENCE | Anthropic dit que son IA a servi à écrire des TÉMOIGNAGES sur le Soudan. Elle relie l'opération à des responsables émiriens.\n\nLes Émirats n'ont pas répondu tout de suite (AFP).",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "cyber",
+      "lieu": "Émirats arabes unis",
+      "province": null,
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Responsables émiriens, selon Anthropic"
+      ],
+      "cibles": [
+        "Experts de l'ONU",
+        "Frères musulmans"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'opération aurait utilisé le nom d'une vraie ONG.",
+        "L'entreprise est la seule source des preuves."
+      ],
+      "hypotheses": [
+        "Des responsables émiriens ont commandé la campagne.",
+        "Un prestataire a agi avec beaucoup de liberté.",
+        "L'attribution de l'entreprise est fausse ou incomplète."
+      ],
+      "dossier": null,
+      "tags": [
+        "IA",
+        "ONU",
+        "faux comptes"
+      ],
+      "sources": [
+        {
+          "titre": "Anthropic says UAE-linked AI op targeted UN experts over Sudan",
+          "media": "AFP / Al-Monitor",
+          "url": "https://al-monitor.com/originals/2026/09/anthropic-says-uae-linked-ai-op-targeted-un-experts-over-sudan",
+          "date": "2026-09-11"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:44:43.798Z"
     },
     {
       "id": "2026-09-10-dz-rupture-emirats",
@@ -52627,6 +53947,71 @@
       "maj": "2026-12-03T23:07:40.000Z"
     },
     {
+      "id": "2026-09-23-emirats-bank-melli-interdite",
+      "date": "2026-09-23",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "La banque centrale des Émirats interdit à Bank Melli, grande banque iranienne, d'opérer",
+      "resume": "Le 23 septembre 2026, les Émirats ont annoncé que leur banque centrale interdit à Bank Melli, grande banque iranienne, d'opérer dans le pays. Elle invoque le non-respect de règles. L'extrait lu ne précise pas lesquelles.",
+      "details": "La mesure. Reuters rappelle que les liens économiques avec les Émirats sont vitaux pour l'économie iranienne.\n\nLe contexte. En août, Washington avait sanctionné le directeur de la branche de Dubaï. Les Émirats avaient aussi suspendu leurs échanges avec l'Iran.\n\nInconnus. La réponse de la banque et celle de l'Iran ne figurent pas dans l'extrait.",
+      "tweet": "🇦🇪🇮🇷👁️ SANCTIONS | Les Émirats INTERDISENT à une grande banque iranienne d'opérer chez eux.\n\nLa banque centrale parle de règles non respectées (Reuters).",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Émirats arabes unis",
+      "province": null,
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "coercition-economique",
+      "acteurs": [
+        "Émirats arabes unis"
+      ],
+      "cibles": [
+        "Bank Melli Iran"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "La mesure vient un mois après l'arrêt général des échanges."
+      ],
+      "hypotheses": [
+        "Les Émirats répondent à la pression américaine.",
+        "La banque n'a pas respecté des règles ordinaires."
+      ],
+      "dossier": null,
+      "tags": [
+        "Bank Melli",
+        "Iran"
+      ],
+      "sources": [
+        {
+          "titre": "UAE central bank imposes strict sanctions on Bank Melli Iran branches, cutting off lifeline",
+          "media": "Reuters / Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uae-central-bank-imposes-strict-sanctions-on-bank-melli-iran-branches-cutting-off-lifeline/",
+          "date": "2026-09-23"
+        },
+        {
+          "titre": "Iran’s Access to UAE Banks Targeted Under Operation Economic Outcast",
+          "media": "Trésor américain",
+          "url": "https://home.treasury.gov/news/press-releases/sb0617",
+          "date": "2026-08-28"
+        },
+        {
+          "titre": "UAE says all trade, commercial exchanges, financial transactions with Iran halted until further notice",
+          "media": "Reuters / Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/uae-says-all-trade-commercial-exchanges-financial-transactions-with-iran-halted-until-further-notice/",
+          "date": "2026-08-18"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:44:43.798Z"
+    },
+    {
       "id": "2026-09-23-fr-grace-martin-ryan-ousmanov",
       "date": "2026-09-23",
       "date_precision": "jour",
@@ -53849,6 +55234,79 @@
       "maj": "2026-12-03T23:19:47.801Z"
     },
     {
+      "id": "2026-09-30-flydubai-copilote-attaque-hache",
+      "date": "2026-09-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Vol flydubai vers Tel-Aviv : le copilote mis en cause pour une attaque à la hache",
+      "resume": "Le 30 septembre 2026, un vol flydubai de Dubaï vers Tel-Aviv s'est posé en Arabie saoudite après une attaque dans le cockpit. Le procureur général des Émirats dit que le copilote a tenté une attaque terroriste. Le mobile n'est pas établi.",
+      "details": "L'attaque. Le copilote aurait frappé le commandant avec une hache de secours et voulu prendre le contrôle. Passagers et équipage l'ont maîtrisé. Un pilote de réserve a posé l'avion, au gouvernail endommagé.\n\nL'enquête. Les Émirats la mènent, avec des services de quatre pays de la région, dont Israël. Le premier ministre israélien dit que le copilote a été radicalisé, sans donner de preuve.\n\nLa suite. Flydubai a suspendu ses vols vers Israël.\n\nInconnus. Le nombre de personnes à bord varie : 174 pour Al Jazeera, 182 pour Euronews. Aucune accusation formelle ne figure dans les textes lus. Le copilote est présumé innocent.",
+      "tweet": "🇦🇪🇮🇱👁️ TERRORISME | Le copilote d'un vol Dubaï-Tel-Aviv aurait attaqué le commandant à la HACHE.\n\nPassagers et équipage l'ont maîtrisé. Le parquet émirien parle de terrorisme (Euronews).",
+      "image": null,
+      "apercu": {
+        "url": "https://images.euronews.com/articles/stories/09/93/78/96/1200x675_cmsv2_59646faa-d494-513d-8f4a-99e2f90a5916-9937896.jpg",
+        "page": "https://euronews.com/2026/10/03/uae-says-flydubai-co-pilot-attacked-captain-with-axe-in-terrorist-act",
+        "media": "Euronews",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "emirats",
+      "territoire": "etranger",
+      "lieu": "Tabouk (vol Dubaï-Tel-Aviv)",
+      "province": null,
+      "pays": "Arabie saoudite",
+      "lat": 28.37,
+      "lon": 36.62,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Copilote, selon le parquet émirien"
+      ],
+      "cibles": [
+        "Vol FZ1073"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Oman lui aurait interdit de voler, selon des sources citées par Euronews.",
+        "On ignore comment il a pu voler vers Israël."
+      ],
+      "hypotheses": [
+        "Le copilote a agi seul, par conviction.",
+        "Quelqu'un l'a aidé ou guidé.",
+        "Un trouble personnel explique l'acte."
+      ],
+      "dossier": null,
+      "tags": [
+        "flydubai",
+        "aviation"
+      ],
+      "sources": [
+        {
+          "titre": "UAE says FlyDubai co-pilot attacked captain with axe in 'terrorist' act",
+          "media": "Euronews",
+          "url": "https://euronews.com/2026/10/03/uae-says-flydubai-co-pilot-attacked-captain-with-axe-in-terrorist-act",
+          "date": "2026-10-03"
+        },
+        {
+          "titre": "UAE investigates possible ‘terrorist’ link in attack on flight to Israel",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/10/1/uae-investigates-possible-terrorist-link-in-attack-on-flight-to-israel",
+          "date": "2026-10-01"
+        },
+        {
+          "titre": "Flydubai announces suspension of Israel flights amid probe into alleged attempt to crash plane",
+          "media": "Times of Israel",
+          "url": "https://www.timesofisrael.com/liveblog_entry/flydubai-announces-suspension-of-israel-flights-amid-probe-into-attempted-hijacking/",
+          "date": "2026-09-30"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:45:09.454Z"
+    },
+    {
       "id": "2026-09-30-se-solna-secret-defense-condamnation",
       "date": "2026-09-30",
       "date_precision": "jour",
@@ -54442,6 +55900,65 @@
       "origine": "import",
       "cree": "2026-12-04T00:33:35.231Z",
       "maj": "2026-12-04T00:34:32.337Z"
+    },
+    {
+      "id": "2026-10-02-manchester-deux-iraniens-complot",
+      "date": "2026-10-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Manchester : deux Iraniens accusés de préparer un attentat contre la communauté juive",
+      "resume": "Le 2 octobre 2026, deux Iraniens de 34 et 36 ans ont été accusés de préparer un acte terroriste à Manchester, au plus tard pour le Yom Kippour. La police évoque un contact à l'étranger, peut-être en Iran. Ils n'ont pas plaidé.",
+      "details": "Les accusations. La police dit qu'ils ont cherché des pièces pour une bombe artisanale et repéré des cibles. Ils ont été arrêtés le 20 septembre.\n\nLa procédure. Ils ont été placés en détention. Une audience était prévue le 23 octobre. Son résultat n'est pas connu ici.\n\nLe parcours. La ministre de l'Intérieur dit qu'ils sont arrivés en petit bateau il y a plusieurs années. L'un avait l'asile, l'autre l'attendait.\n\nLes versions. L'article ne cite pas de réponse de l'Iran à cette affaire. Il cite son démenti dans celle de la base de Fairford. La police ne voit pas de lien avec l'affaire de la base de Fairford.\n\nInconnus. Le contact à l'étranger n'est pas nommé. Source unique. Les deux hommes sont présumés innocents.",
+      "tweet": "🇬🇧🇮🇷👁️ TERRORISME | Deux Iraniens accusés de préparer un ATTENTAT contre la communauté juive de Manchester.\n\nLa police évoque un contact peut-être en Iran. Ils n'ont pas plaidé (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ac06ade6d-1790995166.jpg?resize=1920%2C1440",
+        "page": "https://www.aljazeera.com/news/2026/10/2/two-iranians-charged-over-alleged-plot-targeting-jewish-community-in-uk",
+        "media": "Al Jazeera",
+        "droits": "Getty Images",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Manchester",
+      "province": "ENG",
+      "pays": "Royaume-Uni",
+      "lat": 53.48,
+      "lon": -2.24,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Tiers à l'étranger, peut-être en Iran, selon la police"
+      ],
+      "cibles": [
+        "Communauté juive de Manchester"
+      ],
+      "statut": "accusations",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "La police évoque l'Iran sans l'accuser directement."
+      ],
+      "hypotheses": [
+        "Un service iranien guidait les suspects.",
+        "Les suspects ont parlé à un proche à l'étranger, sans État."
+      ],
+      "dossier": null,
+      "tags": [
+        "Manchester",
+        "attentat déjoué"
+      ],
+      "sources": [
+        {
+          "titre": "Two Iranians charged over alleged plot targeting Jewish community in UK",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/2/two-iranians-charged-over-alleged-plot-targeting-jewish-community-in-uk",
+          "date": "2026-10-02"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.796Z",
+      "maj": "2026-12-04T00:45:09.153Z"
     },
     {
       "id": "2026-10-02-ndatuje-acquitte-rwanda",
@@ -57357,6 +58874,67 @@
       "origine": "import",
       "cree": "2026-12-04T00:33:35.237Z",
       "maj": "2026-12-04T00:34:32.246Z"
+    },
+    {
+      "id": "2026-10-13-mi5-mccallum-menaces-etats-quadruplent",
+      "date": "2026-10-13",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le chef du MI5 dit que les dossiers liés à des États ont quadruplé en dix ans",
+      "resume": "Le 13 octobre 2026, Ken McCallum, chef du renseignement intérieur britannique (MI5), a présenté son bilan annuel. Il dit que les dossiers liés à des États ont quadruplé en dix ans. Il place la Russie au premier rang des agresseurs.",
+      "details": "Les États. Le MI5 dit consacrer plus de moyens à ces menaces que pendant la guerre froide. Il accuse la Russie de passer davantage par des réseaux criminels.\n\nL'Iran. Plus de 50 arrestations au Royaume-Uni en douze mois seraient liées à des opérations iraniennes.\n\nLa Chine. Le MI5 cite l'espionnage, l'ingérence politique et l'accès à la recherche sensible.\n\nLes mineurs. Le service a enquêté sur un jeune de 13 ans. Il dit que ce dossier a aidé à empêcher une attaque mortelle.\n\nInconnus. Le nombre exact de dossiers et les réponses des États cités ne figurent pas dans l'article.",
+      "tweet": "🇬🇧👁️ ESPIONNAGE | Le MI5 dit que ses dossiers liés à des États ont QUADRUPLÉ en dix ans.\n\nPlus de 50 arrestations en un an seraient liées à l'Iran (Law Society Gazette).",
+      "image": null,
+      "apercu": null,
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.51,
+      "lon": -0.13,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Russie",
+        "Iran",
+        "Chine"
+      ],
+      "cibles": [
+        "Royaume-Uni"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le chiffre de départ n'est pas donné. La hausse est donc difficile à mesurer."
+      ],
+      "hypotheses": [
+        "Les opérations étrangères ont vraiment augmenté.",
+        "Le MI5 trouve plus de cas, car il y met plus de moyens."
+      ],
+      "dossier": null,
+      "tags": [
+        "MI5",
+        "menaces d'État"
+      ],
+      "sources": [
+        {
+          "titre": "Russia is now waging hybrid warfare – MI5 chief",
+          "media": "Law Society Gazette Ireland",
+          "url": "https://www.lawsociety.ie/gazette/top-stories/2026/october/russia-is-now-waging-hybrid-warfare--mi5-chief/",
+          "date": "2026-10-22"
+        },
+        {
+          "titre": "2026 in the United Kingdom",
+          "media": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_Kingdom",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:44:43.797Z"
     },
     {
       "id": "2026-10-13-yuan-asfc-renvoi-crimes-contre-humanite",
@@ -60986,6 +62564,67 @@
       "maj": "2026-12-03T23:53:02.891Z"
     },
     {
+      "id": "2026-10-26-uk-sanctions-quinze-soudan",
+      "date": "2026-10-26",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Londres sanctionne 15 responsables des deux camps au Soudan pour des crimes à El Facher",
+      "resume": "Le 26 octobre 2026, le Royaume-Uni a sanctionné 15 commandants et responsables soudanais des deux camps. Ils sont accusés de crimes de guerre lors de la chute d'El Facher. Leurs voyages sont interdits et leurs biens gelés.",
+      "details": "Les accusations. Elles portent sur des violences sexuelles, des tortures et des attaques contre des civils.\n\nLes preuves citées. La décision suit des travaux du Centre for Information Resilience, payés par Londres.\n\nLe message politique. Le ministre Ed Miliband demande aux soutiens étrangers des deux camps d'arrêter leur aide.\n\nL'aide. Londres annonce 5 millions de livres pour les victimes de violences sexuelles et 10 millions d'aide humanitaire.\n\nInconnus. L'article lu ne donne pas de réponse des personnes visées. Source unique.",
+      "tweet": "🇬🇧🇸🇩👁️ SANCTIONS | Londres sanctionne 15 RESPONSABLES des deux camps au Soudan, accusés de crimes de guerre à El Facher.\n\nVoyages interdits et biens gelés (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/reuters_6adf61a4-1793024420.jpg?resize=1920%2C1440",
+        "page": "https://www.aljazeera.com/news/2026/10/26/britain-sanctions-sudanese-commanders-over-weaponised-rape",
+        "media": "Al Jazeera",
+        "droits": "Reuters",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "etranger",
+      "lieu": "Soudan",
+      "province": null,
+      "pays": "Soudan",
+      "lat": 15.5,
+      "lon": 32.5,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Forces de soutien rapide",
+        "Armée soudanaise",
+        "Royaume-Uni"
+      ],
+      "cibles": [
+        "Civils du Soudan"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Londres finance aussi l'organisme dont les travaux précèdent la décision."
+      ],
+      "hypotheses": [
+        "Londres veut punir des crimes documentés.",
+        "La mesure sert surtout de message aux pays qui aident les deux camps."
+      ],
+      "dossier": null,
+      "tags": [
+        "Soudan",
+        "El Facher"
+      ],
+      "sources": [
+        {
+          "titre": "Britain sanctions Sudanese commanders over weaponised rape",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/10/26/britain-sanctions-sudanese-commanders-over-weaponised-rape",
+          "date": "2026-10-26"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:09.097Z"
+    },
+    {
       "id": "2026-10-27-benevole-canadien-tue-ukraine-drone",
       "date": "2026-10-27",
       "date_precision": "jour",
@@ -61398,6 +63037,146 @@
       "origine": "import",
       "cree": "2026-12-04T00:33:35.232Z",
       "maj": "2026-12-04T00:34:32.779Z"
+    },
+    {
+      "id": "2026-10-27-uk-fairford-deux-inculpes-iran",
+      "date": "2026-10-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Base de Fairford : deux hommes accusés dans une affaire que la police lie à l'Iran",
+      "resume": "Le 27 octobre 2026, deux hommes ont été accusés après un incident à la base de Fairford, utilisée par les États-Unis. L'un aurait aidé un service étranger. La police croit qu'il s'agit de l'Iran, dont l'ambassadeur nie. Les deux hommes plaideront non coupable.",
+      "details": "L'incident. Cinq hommes ont été arrêtés près de la base le 27 septembre. Des dizaines d'habitants ont été évacués. Des bombardiers B-1 américains ont ensuite été retirés.\n\nLes accusations. Selon le parquet, un contact nommé « Ali » agissait pour l'Iran. Un des accusés aurait reçu 65 300 livres et acheté du matériel, dont cinq fourgonnettes. L'autre est accusé d'être entré dans un lieu interdit.\n\nLa procédure. Le procès doit commencer le 22 novembre 2027. Six autres hommes restent sous enquête, en liberté.\n\nInconnus. Al Jazeera et The National ne s'accordent pas sur l'accusé qui a aussi la nationalité iranienne. Les deux hommes sont présumés innocents.",
+      "tweet": "🇬🇧🇮🇷👁️ SABOTAGE | Deux hommes ACCUSÉS après un incident à la base de Fairford, d'où des B-1 américains sont partis.\n\nLa police croit à un lien avec l'Iran. Son ambassadeur nie (Al Jazeera).",
+      "image": null,
+      "apercu": {
+        "url": "https://www.aljazeera.com/wp-content/uploads/2026/10/getty_6ac4f953a5-1791293779.jpg?resize=1920%2C1440",
+        "page": "https://aljazeera.com/news/2026/10/27/uk-prosecutors-charge-two-after-raf-fairford-incident",
+        "media": "Al Jazeera",
+        "droits": "Getty Images",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "royaume-uni",
+      "territoire": "interieur",
+      "lieu": "Fairford",
+      "province": "ENG",
+      "pays": "Royaume-Uni",
+      "lat": 51.68,
+      "lon": -1.79,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Iran, selon la police"
+      ],
+      "cibles": [
+        "Base aérienne de Fairford"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le parquet décrit 65 300 livres prises dans des bureaux de change.",
+        "Un seul des cinq hommes arrêtés près de la base est accusé."
+      ],
+      "hypotheses": [
+        "L'Iran préparait une attaque par des exécutants payés.",
+        "Le groupe faisait seulement des repérages pour de l'argent.",
+        "Les accusés ignoraient qui payait."
+      ],
+      "dossier": null,
+      "tags": [
+        "Fairford",
+        "Iran",
+        "B-1"
+      ],
+      "sources": [
+        {
+          "titre": "UK prosecutors charge two after RAF Fairford incident",
+          "media": "Al Jazeera",
+          "url": "https://aljazeera.com/news/2026/10/27/uk-prosecutors-charge-two-after-raf-fairford-incident",
+          "date": "2026-10-27"
+        },
+        {
+          "titre": "Two men to stand trial for alleged Iran-linked plot at RAF Fairford",
+          "media": "The National",
+          "url": "https://www.thenationalnews.com/news/uk/2026/11/20/two-men-to-stand-trial-for-alleged-iran-linked-plot-at-raf-fairford/",
+          "date": "2026-11-20"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:09.546Z"
+    },
+    {
+      "id": "2026-10-28-abou-dhabi-perpetuite-armes-soudan",
+      "date": "2026-10-28",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Abou Dhabi : huit accusés condamnés à la prison à vie pour un trafic d'armes vers l'armée du Soudan",
+      "resume": "Le 28 octobre 2026, selon Wikipédia, un tribunal d'Abou Dhabi a condamné huit Soudanais à la prison à vie pour un trafic d'armes. Les armes étaient destinées à l'armée du Soudan. Parmi eux figure Yasser al-Atta, adjoint du chef de cette armée.",
+      "details": "Les accusations. La justice parle de deux livraisons sans permis. Des munitions devaient partir vers Port-Soudan sous de faux papiers de matériel médical.\n\nLes autres peines. Sept accusés ont reçu trois ans pour blanchiment. Six entreprises ont été condamnées à un million de dirhams d'amende chacune. Deux accusés ont été acquittés.\n\nLe contexte. Le Soudan accuse les Émirats d'aider ses adversaires, les Forces de soutien rapide. Les Émirats nient.\n\nInconnus. L'article lu ne donne pas la position des condamnés. Il a paru le 29 octobre et ne donne pas la date exacte du jugement.",
+      "tweet": "🇦🇪🇸🇩👁️ GUERRE | Un tribunal d'Abou Dhabi condamne huit accusés À VIE pour un trafic d'armes vers l'armée du Soudan.\n\nDes papiers parlaient de matériel médical, dit la justice (Asharq Al-Awsat).",
+      "image": null,
+      "apercu": {
+        "url": "https://static.srpcdigital.com/styles/1200x600/public/2026-10/1854139_0.jpeg.webp?VersionId=RinjCj3qfwo.Btujvg7e0nuwwFeYwEKp",
+        "page": "https://english.aawsat.com/node/5335224",
+        "media": "Asharq Al-Awsat",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Abou Dhabi",
+      "province": "ABU",
+      "pays": "Émirats arabes unis",
+      "lat": 24.45,
+      "lon": 54.38,
+      "categorie": "crime-organise",
+      "acteurs": [
+        "Responsables soudanais, selon la justice émirienne"
+      ],
+      "cibles": [
+        "Émirats arabes unis"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Un haut gradé soudanais est condamné par un pays que le Soudan accuse d'aider son adversaire."
+      ],
+      "hypotheses": [
+        "Un vrai trafic passait par les Émirats.",
+        "Le procès sert aussi de réponse politique au Soudan."
+      ],
+      "dossier": null,
+      "tags": [
+        "Soudan",
+        "armes",
+        "procès"
+      ],
+      "sources": [
+        {
+          "titre": "UAE Sentences 8 Sudanese Defendants to Life in Prison over Arms Trafficking",
+          "media": "Asharq Al-Awsat",
+          "url": "https://english.aawsat.com/node/5335224",
+          "date": "2026-10-29"
+        },
+        {
+          "titre": "2026 in the United Arab Emirates",
+          "media": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_Arab_Emirates",
+          "date": "2026-12-03"
+        },
+        {
+          "titre": "Algeria cuts diplomatic ties with UAE: What we know",
+          "media": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/9/10/algeria-cuts-diplomatic-ties-with-uae-what-we-know",
+          "date": "2026-09-10"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:45:09.385Z"
     },
     {
       "id": "2026-10-28-onu-embargo-cuba-vote-canada",
@@ -66949,6 +68728,61 @@
       "maj": "2026-12-03T23:07:44.063Z"
     },
     {
+      "id": "2026-11-16-hrw-emirats-cinq-chiites-detenus",
+      "date": "2026-11-16",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "HRW : cinq résidents chiites détenus aux Émirats sans accusation connue depuis le printemps",
+      "resume": "Le 16 novembre 2026, Human Rights Watch a dit que les Émirats ont arrêté au moins cinq résidents chiites étrangers entre mars et mai. Selon trois sources, aucun n'a vu un juge ni reçu d'accusation. Le communiqué ne cite aucune réponse des autorités.",
+      "details": "Les arrestations. Un homme de 44 ans et un autre de 38 ans ont été pris à Charjah. Ils auraient ensuite été conduits à la prison d'al-Sadr, à Abou Dhabi.\n\nLes conditions. Plusieurs sont restés sans contact pendant des jours ou des semaines. Les appels sont coupés s'ils parlent de leur affaire, selon HRW.\n\nLe motif. HRW pense que la religion est en cause. L'épouse d'un détenu a été interrogée sur les idées religieuses de son mari.\n\nLe contexte. Les Émirats ont subi des attaques iraniennes depuis février.\n\nInconnus. Les faits reprochés ne sont pas publics. Source unique.",
+      "tweet": "🇦🇪👁️ RÉPRESSION | Cinq résidents chiites détenus aux Émirats SANS accusation connue, selon l'ONG HRW.\n\nLeurs appels seraient coupés s'ils parlent de leur affaire. Aucune réponse officielle citée.",
+      "image": null,
+      "apercu": null,
+      "veille": "emirats",
+      "territoire": "interieur",
+      "lieu": "Charjah",
+      "province": "SHA",
+      "pays": "Émirats arabes unis",
+      "lat": 25.35,
+      "lon": 55.4,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Émirats arabes unis, selon HRW"
+      ],
+      "cibles": [
+        "Résidents chiites étrangers"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "L'épouse d'un détenu a été questionnée sur la foi de son mari.",
+        "Des caméras montreraient des agents manipulant du matériel informatique, selon HRW."
+      ],
+      "hypotheses": [
+        "La détention vise une religion en temps de guerre.",
+        "Les autorités soupçonnent des liens avec l'Iran et gardent l'enquête secrète."
+      ],
+      "dossier": null,
+      "tags": [
+        "HRW",
+        "détention",
+        "chiites"
+      ],
+      "sources": [
+        {
+          "titre": "UAE: 5 Shia Residents Arrested Arbitrarily",
+          "media": "Human Rights Watch",
+          "url": "https://www.hrw.org/news/2026/11/16/uae-5-shia-residents-arrested-arbitrarily",
+          "date": "2026-11-16"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:44:43.798Z"
+    },
+    {
       "id": "2026-11-17-manuchekhri-coupable-soutien-ei-brooklyn",
       "date": "2026-11-17",
       "date_precision": "jour",
@@ -67804,6 +69638,65 @@
       "origine": "import",
       "cree": "2026-12-04T00:33:35.239Z",
       "maj": "2026-12-04T00:34:33.625Z"
+    },
+    {
+      "id": "2026-11-19-somalie-expulse-ambassadeur-emirats",
+      "date": "2026-11-19",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "La Somalie donne 72 heures à l'ambassadeur des Émirats pour partir",
+      "resume": "Le 19 novembre 2026, la Somalie a donné 72 heures à l'ambassadeur des Émirats pour quitter le pays. Son président accuse les Émirats de soutenir des forces armées hors du contrôle fédéral. Un conseiller émirien l'accuse de servir ses intérêts personnels.",
+      "details": "La décision. La Somalie rappelle aussi son propre ambassadeur. Elle parle d'agression émirienne et menace de mesures ceux qui ne la suivent pas.\n\nLa réponse. Anwar Gargash dit que le président somalien fait passer ses intérêts avant ceux de son pays.\n\nLe contexte. La crise a commencé en janvier, quand la Somalie a annulé ses accords. En novembre, la Cour suprême a jugé que le mandat du président était fini.\n\nInconnus. L'article ne montre pas de preuve du soutien militaire allégué. Source unique.",
+      "tweet": "🇸🇴🇦🇪👁️ INGÉRENCE | La Somalie donne 72 HEURES à l'ambassadeur des Émirats pour partir.\n\nElle les accuse d'aider des forces hors de son contrôle. Un conseiller émirien critique son président (AP).",
+      "image": null,
+      "apercu": {
+        "url": "https://s.abcnews.com/images/US/weekday_headlines_hpMain_16x9_992.jpg",
+        "page": "https://abcnews.com/amp/International/wireStory/somalia-orders-uae-ambassador-leave-diplomatic-dispute-escalates-138288436",
+        "media": "AP / ABC News",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "emirats",
+      "territoire": "etranger",
+      "lieu": "Mogadiscio",
+      "province": null,
+      "pays": "Somalie",
+      "lat": 2.05,
+      "lon": 45.32,
+      "categorie": "ingerence-politique",
+      "acteurs": [
+        "Émirats arabes unis, selon la Somalie"
+      ],
+      "cibles": [
+        "Somalie"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "La Cour suprême venait de juger fini le mandat du président somalien."
+      ],
+      "hypotheses": [
+        "Les Émirats arment vraiment des régions.",
+        "Le président cherche un ennemi extérieur pendant une crise politique."
+      ],
+      "dossier": null,
+      "tags": [
+        "Somalie",
+        "expulsion"
+      ],
+      "sources": [
+        {
+          "titre": "Somalia orders the UAE ambassador to leave as a diplomatic dispute escalates",
+          "media": "AP / ABC News",
+          "url": "https://abcnews.com/amp/International/wireStory/somalia-orders-uae-ambassador-leave-diplomatic-dispute-escalates-138288436",
+          "date": "2026-11-19"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.798Z",
+      "maj": "2026-12-04T00:45:09.242Z"
     },
     {
       "id": "2026-11-19-tresor-americain-ndrangheta-toronto",
@@ -70583,6 +72476,72 @@
       "origine": "recherche",
       "cree": "2026-12-03T22:01:41.602Z",
       "maj": "2026-12-03T23:19:47.104Z"
+    },
+    {
+      "id": "2026-11-27-uk-dwp-cyberattaque-ia",
+      "date": "2026-11-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Une cyberattaque coupe des services sociaux en ligne britanniques; Londres pense que l'IA a servi",
+      "resume": "Le 27 novembre 2026, le ministère britannique du Travail et des Retraites a suspendu la plupart de ses services en ligne après une cyberattaque, selon Wikipédia. Le premier ministre Andy Burnham dit que l'intelligence artificielle a probablement servi. L'auteur est inconnu.",
+      "details": "Les effets. Les nouvelles demandes d'aide sont gênées. Le ministère dit que les paiements habituels continuent.\n\nLe mot « attaque ». Le ministère parlait d'abord d'un incident. Il dit maintenant que ce n'était pas un accident.\n\nLes données. Il dit n'avoir aucune preuve de perte de données de clients. L'enquête cherche encore si des informations ont été vues ou prises.\n\nL'enquête. Le centre national de cybersécurité y participe.\n\nInconnus. L'auteur, l'usage exact de l'IA et la date de retour complet ne sont pas connus dans l'article lu. Aucun lien avec un État n'est établi.",
+      "tweet": "🇬🇧👁️ CYBERATTAQUE | Une attaque coupe des services sociaux EN LIGNE britanniques. L'IA a probablement servi, selon Andy Burnham.\n\nL'auteur est inconnu (The Cyber Express).",
+      "image": null,
+      "apercu": {
+        "url": "https://thecyberexpress.com/wp-content/uploads/DWP-cyberattack.webp",
+        "page": "https://thecyberexpress.com/dwp-cyberattack-likely-ai-enabled/",
+        "media": "The Cyber Express",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "royaume-uni",
+      "territoire": "cyber",
+      "lieu": "Londres",
+      "province": "LND",
+      "pays": "Royaume-Uni",
+      "lat": 51.51,
+      "lon": -0.13,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Ministère britannique du Travail et des Retraites"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le gouvernement parle d'IA sans dire comment elle a servi."
+      ],
+      "hypotheses": [
+        "Des criminels voulaient une rançon.",
+        "Un État a testé la défense des services publics.",
+        "Une faille ordinaire a été trouvée plus vite avec l'IA."
+      ],
+      "dossier": null,
+      "tags": [
+        "cyberattaque",
+        "IA"
+      ],
+      "sources": [
+        {
+          "titre": "DWP Cyberattack Likely AI-Enabled, UK Prime Minister Says",
+          "media": "The Cyber Express",
+          "url": "https://thecyberexpress.com/dwp-cyberattack-likely-ai-enabled/",
+          "date": "2026-12-01"
+        },
+        {
+          "titre": "2026 in the United Kingdom",
+          "media": "Wikipédia",
+          "url": "https://en.wikipedia.org/wiki/2026_in_the_United_Kingdom",
+          "date": "2026-12-03"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-04T00:44:43.797Z",
+      "maj": "2026-12-04T00:45:09.502Z"
     },
     {
       "id": "2026-11-27-us-air-force-cloud-one-intrusion",
