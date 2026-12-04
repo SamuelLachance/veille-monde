@@ -37962,6 +37962,78 @@
    "texteComplet": false,
    "minutes": 20,
    "media": true
+  },
+  {
+   "id": "tunisie-m9b-lapresseact",
+   "nom": "La Presse actualités",
+   "famille": "agence",
+   "pays": "tunisie",
+   "region": null,
+   "type": "rss",
+   "url": "https://lapresse.tn/category/actualites/feed/",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "tunisie-m9b-kapipol",
+   "nom": "Kapitalis politique",
+   "famille": "agence",
+   "pays": "tunisie",
+   "region": null,
+   "type": "rss",
+   "url": "https://kapitalis.com/tunisie/category/politique/feed/",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "qatar-m9b-qnaqatar",
+   "nom": "QNA Qatar",
+   "famille": "agence",
+   "pays": "qatar",
+   "region": null,
+   "type": "rss",
+   "url": "https://qna.org.qa/en/Pages/RSS-Feeds/Qatar",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "qatar-m9b-qnageneral",
+   "nom": "QNA General",
+   "famille": "agence",
+   "pays": "qatar",
+   "region": null,
+   "type": "rss",
+   "url": "https://qna.org.qa/en/Pages/RSS-Feeds/General",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "qatar-m9b-qnaar",
+   "nom": "QNA arabe Qatar",
+   "famille": "agence",
+   "pays": "qatar",
+   "region": null,
+   "type": "rss",
+   "url": "https://www.qna.org.qa/ar-QA/Pages/RSS-Feeds/Qatar",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
+  },
+  {
+   "id": "qatar-m9b-qnamisc",
+   "nom": "QNA Divers local",
+   "famille": "agence",
+   "pays": "qatar",
+   "region": null,
+   "type": "rss",
+   "url": "https://qna.org.qa/en/Pages/RSS-Feeds/Miscellaneous-Local",
+   "texteComplet": false,
+   "minutes": 20,
+   "media": true
   }
  ]
 }
