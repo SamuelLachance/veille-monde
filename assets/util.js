@@ -114,6 +114,35 @@
     return `${d.getFullYear()}-${p(d.getMonth() + 1)}-${p(d.getDate())}`;
   };
 
+  V.copierTexte = function (texte) {
+    texte = String(texte == null ? '' : texte);
+    // 1. Méthode classique, synchrone : la seule qui marche dans bien des navigateurs de téléphone.
+    let ok = false;
+    try {
+      const zone = document.createElement('textarea');
+      zone.value = texte;
+      zone.setAttribute('readonly', '');
+      zone.style.cssText = 'position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;font-size:16px';
+      document.body.appendChild(zone);
+      zone.focus();
+      zone.select();
+      zone.setSelectionRange(0, texte.length);
+      ok = document.execCommand('copy');
+      document.body.removeChild(zone);
+    } catch {
+      ok = false;
+    }
+    if (ok) return Promise.resolve(true);
+    // 2. API moderne (ordinateur, navigateurs récents).
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(texte).then(() => true, () => V.copieManuelle(texte));
+    return Promise.resolve(V.copieManuelle(texte));
+  };
+  // 3. Dernier recours : le texte s'affiche, déjà sélectionné, pour un appui long « Copier ».
+  V.copieManuelle = function (texte) {
+    window.prompt('Copiez ce texte (appui long, puis Copier) :', texte);
+    return false;
+  };
+
   V.simplifier = function (s) {
     return String(s == null ? '' : s)
       .normalize('NFD')

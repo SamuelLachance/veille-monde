@@ -169,8 +169,7 @@
               type: 'button',
               async onclick() {
                 try {
-                  await navigator.clipboard.writeText(e.tweet);
-                  V.avis('Tweet copié.');
+                  if (await V.copierTexte(e.tweet)) V.avis('Tweet copié.');
                 } catch {
                   V.avis('Copie impossible : sélectionnez le texte à la main.', true);
                 }
@@ -271,8 +270,7 @@
             type: 'button',
             async onclick() {
               try {
-                await navigator.clipboard.writeText(location.href);
-                V.avis('Lien copié.');
+                if (await V.copierTexte(location.href)) V.avis('Lien copié.');
               } catch {
                 V.avis('Copie impossible : copiez l’adresse dans la barre du navigateur.', true);
               }

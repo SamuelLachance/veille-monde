@@ -173,7 +173,7 @@ ${u}`;
       h('strong', null, 'Réponse à mettre sous le tweet'),
       h('p', null, texte),
       h('div', { class: 'pub-actions' },
-        h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(texte); V.avis('Réponse copiée.'); } catch { V.avis('Copie impossible : sélectionnez le texte.', true); } } }, 'Copier la réponse'),
+        h('button', { class: 'bouton', type: 'button', async onclick() { try { if (await V.copierTexte(texte)) V.avis('Réponse copiée.'); } catch { V.avis('Copie impossible : sélectionnez le texte.', true); } } }, 'Copier la réponse'),
         adresse,
         h('button', { class: 'bouton', type: 'button', onclick() {
           const m = /^https:[/][/](?:www[.])?(?:x|twitter)[.]com[/][^/]+[/]status[/]([0-9]+)/.exec(adresse.value.trim());
@@ -346,7 +346,7 @@ ${u}`;
       c.type === 'fiche' ? (photo ? null : V.blocApercu(c.x.apercu, () => zone.value)) : V.blocApercu(c.x.image ? { url: c.x.image, page: c.x.lien, media: c.x.service, droits: 'non indiqué' } : null, () => zone.value),
       zone,
       h('div', { class: 'pub-actions' }, compte, bPublier,
-        h('button', { class: 'bouton', type: 'button', async onclick() { try { await navigator.clipboard.writeText(zone.value); V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
+        h('button', { class: 'bouton', type: 'button', async onclick() { try { if (await V.copierTexte(zone.value)) V.avis('Tweet copié.'); } catch { zone.select(); V.avis('Appuyez sur Ctrl+C.', true); } } }, 'Copier'),
         c.etat === 'publie' ? null : h('button', { class: 'bouton', type: 'button', onclick: () => marquer(c, 'publie') }, 'C’est publié'),
         c.etat ? h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, '') }, 'Remettre') : [h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, 'garde') }, 'Plus tard'), h('button', { class: 'bouton discret', type: 'button', onclick: () => marquer(c, 'ecarte') }, 'Écarter')]),
       V.blocReponse(sourceDe(c), c.type === 'fiche' ? c.x.image : null),
