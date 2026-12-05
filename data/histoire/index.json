@@ -1,5 +1,85 @@
 [
  {
+  "id": "antoine-galland-mille-et-une-nuits",
+  "titre": "Antoine Galland, le Picard qui fit connaître les Mille et une nuits",
+  "chapeau": "Orphelin picard devenu secrétaire d'ambassade chez le sultan, enseveli par un séisme à Smyrne, Antoine Galland publie en 1704 la première traduction européenne des Mille et une nuits. Voici sa vie, racontée par son journal, ses préfaces et l'éloge de ses collègues, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/David-Coster-Mille-et-Une-Nuit.jpg",
+  "date": "2026-12-05",
+  "annee": 1704,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "erreur-grouchy-waterloo",
+  "titre": "L'erreur de Grouchy : le maréchal qui n'a pas marché au canon de Waterloo",
+  "chapeau": "Le 18 juin 1815, le maréchal Grouchy entend le canon de Waterloo et choisit de poursuivre les Prussiens. Napoléon est vaincu le soir même, et Grouchy devient le coupable de la défaite. Ses propres écrits, et ceux de ses accusateurs, racontent une histoire de lettres perdues, d'ordres flous et de kilomètres de boue.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Rouillard_-_Emmanuel_de_Grouchy_%281766-1847%29_-_MV_1175.jpg",
+  "date": "2026-12-05",
+  "annee": 1815,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "felix-feneon",
+  "titre": "Félix Fénéon, le critique d'art jugé comme anarchiste",
+  "chapeau": "En 1894, un employé du ministère de la Guerre, défenseur de Seurat et ami des poètes, est arrêté avec des détonateurs dans son bureau. Jugé au « procès des Trente », il est acquitté, puis donne au fait divers sa forme en trois lignes. Voici l'histoire de Félix Fénéon, racontée par la presse de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Feneon._Felix._Clerk_of_the_Galerie_Berheim_Jeune._MET_DP289837.jpg",
+  "date": "2026-12-05",
+  "annee": 1894,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "harding-kerrigan-1994",
+  "titre": "L'affaire Harding-Kerrigan : le coup de matraque qui a fait du patinage un feuilleton judiciaire",
+  "chapeau": "Le 6 janvier 1994, à Detroit, la favorite du patinage américain est frappée à la jambe à la veille de sa qualification olympique. L'enquête mène à l'entourage de sa rivale, Tonya Harding. Voici l'affaire racontée par les dépêches de l'époque, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Tonya_harding_mac_club_1994_crop.jpg",
+  "date": "2026-12-05",
+  "annee": 1994,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "hypatie-alexandrie",
+  "titre": "Hypatie d'Alexandrie, la savante tuée par la foule",
+  "chapeau": "En mars 415, dans la plus grande ville d'Égypte, une femme qui enseigne les mathématiques et la philosophie est arrachée à sa voiture et tuée par des chrétiens en colère. Qui était Hypatie, pourquoi l'a-t-on assassinée, et que disent vraiment les textes de son temps ? Voici son histoire, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Hypatia_portrait.png",
+  "date": "2026-12-05",
+  "annee": 415,
+  "epoque": "antiquite",
+  "minutes": 7
+ },
+ {
+  "id": "pompidou-1969-1972",
+  "titre": "Pompidou avant la maladie : la « nouvelle société », l'Europe et le renvoi de Chaban (1969-1972)",
+  "chapeau": "En juin 1969, Georges Pompidou succède au général de Gaulle. Son Premier ministre promet une « nouvelle société », lui ouvre l'Europe aux Britanniques. Trois ans plus tard, malgré un vote de confiance massif des députés, Chaban-Delmas est renvoyé. Récit des années où le président était en pleine force, d'après les documents officiels de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Arrival_Ceremony_for_President_Pompidou_of_France_-_NARA_-_194307.tif/lossy-page1-1280px-Arrival_Ceremony_for_President_Pompidou_of_France_-_NARA_-_194307.tif.jpg",
+  "date": "2026-12-05",
+  "annee": 1970,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "sissi-geneve-1898",
+  "titre": "Les dernières heures de Sissi : l'impératrice poignardée sur un quai de Genève",
+  "chapeau": "Le 10 septembre 1898, l'impératrice Élisabeth d'Autriche, voyageant presque sans escorte, est frappée par un inconnu au bord du lac Léman. Elle croit à un coup de poing, monte sur son bateau et meurt moins d'une heure plus tard. Le récit de cette journée, d'après la presse de l'époque, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Assassination_of_Empress_Elisabeth_of_Austria_by_Luigi_Lucheni%2C_1898.jpg",
+  "date": "2026-12-05",
+  "annee": 1898,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "trahison-biron",
+  "titre": "La trahison de Biron (1602) : le héros d'Henri IV décapité à la Bastille",
+  "chapeau": "En 1602, Henri IV fait juger et décapiter le duc de Biron, maréchal de France et son compagnon de toutes les batailles, accusé d'avoir comploté avec l'Espagne et la Savoie. Voici l'histoire de cette trahison, racontée par les témoins de l'époque, et la France qui l'explique.",
+  "image": "data/histoire/images/trahison-biron.jpg",
+  "date": "2026-12-05",
+  "annee": 1602,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
   "id": "affaire-petlioura",
   "titre": "L'affaire Petlioura : un exilé ukrainien abattu à Paris, son meurtrier acquitté",
   "chapeau": "Le 25 mai 1926, en plein Quartier latin, un horloger juif abat Simon Petlioura, ancien chef de l'Ukraine indépendante, qu'il accuse des massacres de Juifs de 1919. Dix-sept mois plus tard, un jury parisien l'acquitte sous les applaudissements. Voici l'affaire, racontée par la presse de l'époque, et le monde déchiré qui l'explique.",
