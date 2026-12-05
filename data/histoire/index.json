@@ -1,5 +1,85 @@
 [
  {
+  "id": "arthur-miller",
+  "titre": "Arthur Miller, le dramaturge qui refusa de donner des noms",
+  "chapeau": "Le 21 juin 1956, l'auteur de Mort d'un commis voyageur est interrogé par une commission du Congrès américain qui traque les communistes. Il raconte tout de son passé, mais refuse de nommer qui que ce soit, et annonce le même jour son mariage avec Marilyn Monroe. Voici ce matin-là, d'après le compte rendu officiel et la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Arthur_Miller%2C_Bestanddeelnr_912-9998.jpg",
+  "date": "2026-12-05",
+  "annee": 1956,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "avicenne",
+  "titre": "Avicenne, le prodige de Boukhara devenu « prince des médecins »",
+  "chapeau": "Né près de Boukhara en 980, Ibn Sina soigne un émir avant ses dix-huit ans, devient ministre, échappe à des soldats qui veulent sa mort et écrit un livre de médecine que l'Europe étudiera pendant cinq siècles. Voici sa vie errante, racontée par ses biographes, et le monde de l'an mil qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Avicenna_canon_1597.jpg",
+  "date": "2026-12-05",
+  "annee": 1020,
+  "epoque": "moyen-age",
+  "minutes": 7
+ },
+ {
+  "id": "bal-beistegui-venise-1951",
+  "titre": "1951, le « bal du siècle » : la nuit où Beistegui a reçu le monde à Venise",
+  "chapeau": "Le 3 septembre 1951, un millionnaire réunit l'élite de trois continents en costumes du XVIIIe siècle dans un palais vénitien couvert de fresques. Dehors, des milliers de Vénitiens et un millier de policiers. Voici l'histoire du bal Beistegui, racontée par les journaux de l'époque, qui ne voient pas tous la même fête.",
+  "image": "https://upload.wikimedia.org/wikipedia/en/8/84/Palazzo_Labia_and_San_Geremia_Venice.jpg",
+  "date": "2026-12-05",
+  "annee": 1951,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "beausoleil-broussard",
+  "titre": "Beausoleil Broussard, l'Acadien qui n'a jamais plié",
+  "chapeau": "En 1755, la Grande-Bretagne déporte les Acadiens, ces paysans d'origine française installés au bord de l'Atlantique. Un homme refuse de se soumettre : Joseph Broussard, dit Beausoleil. Guérilla, prison, puis exil en Louisiane, où il meurt en 1765. Voici ce que disent vraiment les documents de l'époque.",
+  "image": "data/histoire/images/beausoleil-broussard.jpg",
+  "date": "2026-12-05",
+  "annee": 1755,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "josephine-malmaison",
+  "titre": "Joséphine à la Malmaison : le jardin d'une impératrice",
+  "chapeau": "En 1799, Joséphine achète une maison de campagne près de Paris pendant que son mari conquiert l'Égypte. Elle en fait l'un des plus beaux jardins d'Europe, avec serres chauffées, plantes de Chine et cygnes noirs d'Australie, puis le refuge d'une impératrice répudiée. Récit d'après les lettres de Napoléon, les livres de ses botanistes et les souvenirs d'une jeune femme de sa suite.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Interieur_de_la_galerie_de_musique_de_la_Malmaison_%28Auguste_Garneray_et_Pauline_Garneray%29.jpg/960px-Interieur_de_la_galerie_de_musique_de_la_Malmaison_%28Auguste_Garneray_et_Pauline_Garneray%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1806,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "michel-debre",
+  "titre": "Michel Debré, le baron du gaullisme qui a écrit la Ve République",
+  "chapeau": "En 1958, un juriste obstiné rédige en quelques semaines la Constitution qui régit toujours la France, puis devient le premier Premier ministre de la Ve République. Fidèle à de Gaulle jusqu'à appliquer en Algérie le contraire de ce qu'il promettait, Michel Debré a laissé à l'État une empreinte plus durable que bien des présidents. Voici son histoire, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Michel_Debr%C3%A9.jpg",
+  "date": "2026-12-05",
+  "annee": 1958,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "mort-de-seneque",
+  "titre": "La mort de Sénèque : quand Néron ordonna à son maître de mourir",
+  "chapeau": "En avril 65, l'empereur Néron envoie des soldats chez l'homme qui l'a élevé, le philosophe Sénèque, avec un ordre de mort. Le vieil homme s'ouvre les veines devant ses amis et sa femme. Voici cette nuit, racontée par les historiens romains, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Rubens-_Der_sterbende_Seneca.jpg",
+  "date": "2026-12-05",
+  "annee": 65,
+  "epoque": "antiquite",
+  "minutes": 8
+ },
+ {
+  "id": "vies-eric-tabarly",
+  "titre": "Les vies d'Éric Tabarly, l'officier qui a appris la mer aux Français",
+  "chapeau": "Pilote dans la marine, officier, vainqueur surprise de la Transat en 1964, inventeur de bateaux, recordman de l'Atlantique, puis marin disparu en mer à 66 ans à bord du voilier de son enfance : Éric Tabarly a eu plusieurs vies. Voici son histoire, racontée par le journal de la Marine qui l'a suivi pendant trente-quatre ans.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Eric_Tabarly.JPG",
+  "date": "2026-12-05",
+  "annee": 1964,
+  "epoque": "xxe",
+  "minutes": 11
+ },
+ {
   "id": "bataille-de-platees",
   "titre": "La bataille de Platées : le jour où la Grèce a arrêté l'Empire perse",
   "chapeau": "En 479 av. J.-C., près d'une petite cité de Béotie, les Spartiates, les Athéniens et leurs alliés battent l'armée que Xerxès a laissée en Grèce. Une retraite de nuit ratée, une prière sous les flèches, un général perse tué au combat : récit d'une bataille qui a mis fin aux invasions perses, d'après Hérodote et les auteurs antiques.",
