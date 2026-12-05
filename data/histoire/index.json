@@ -1,5 +1,85 @@
 [
  {
+  "id": "antonin-careme",
+  "titre": "Antonin Carême, l'enfant abandonné devenu le roi des cuisiniers",
+  "chapeau": "Jeté à la rue par son père, un petit pâtissier parisien apprend seul le dessin, invente des monuments en sucre, cuisine pour Talleyrand, le tsar Alexandre Ier, le futur George IV et les Rothschild, puis écrit les livres qui fixent la grande cuisine française. Voici sa vie, racontée surtout par lui-même, et le monde qui l'a rendue possible.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Le_P%C3%A2tissier_pittoresque_%2C_compos%C3%A9_et_dessin%C3%A9_par_M._A._Car%C3%AAme..._pr%C3%A9c%C3%A9d%C3%A9_d%27un_trait%C3%A9_des_cinq_ordres_d%27architecture%2C_selon_Vignole%2C_auquel_on_a_joint_des_d%C3%A9tails_des_ordres_cariatides..._tir%C3%A9s..._-_btv1b8541000q_%28027_of_166%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1815,
+  "epoque": "xixe",
+  "minutes": 10
+ },
+ {
+  "id": "elvire-popesco",
+  "titre": "Elvire Popesco, la comédienne roumaine qui a conquis Paris avec son accent",
+  "chapeau": "En décembre 1923, une vedette de Bucarest inconnue des Parisiens joue pour la première fois en français. Trois semaines de répétitions, une première repoussée, puis un triomphe. Le récit des débuts d'Elvire Popesco, d'après le journal de théâtre qui les a suivis jour après jour.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg/960px-Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg",
+  "date": "2026-12-05",
+  "annee": 1923,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "imperatrice-eugenie",
+  "titre": "L'impératrice Eugénie, de Notre-Dame à la fuite par le Louvre",
+  "chapeau": "En janvier 1853, Napoléon III épouse en une semaine une comtesse espagnole, Eugénie de Montijo. Dix-sept ans plus tard, régente d'un empire qui s'écroule, elle fuit Paris cachée par son dentiste américain. Voici son histoire, racontée par les documents de son temps, et le monde qui l'explique.",
+  "image": "data/histoire/images/imperatrice-eugenie.jpg",
+  "date": "2026-12-05",
+  "annee": 1870,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "kissinger-chine-1971",
+  "titre": "Kissinger en Chine : les quarante-huit heures secrètes qui ont changé la guerre froide",
+  "chapeau": "En juillet 1971, le conseiller de Richard Nixon disparaît au Pakistan et réapparaît à Pékin, face à Zhou Enlai. Les États-Unis et la Chine communiste ne se parlaient plus depuis vingt-deux ans. Les comptes rendus américains de ces trois jours, aujourd'hui publics, racontent comment tout a basculé.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Kissinger_Mao.jpg",
+  "date": "2026-12-05",
+  "annee": 1971,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "magellan-elcano-tour-du-monde",
+  "titre": "Magellan et Elcano : le premier tour du monde, cinq navires au départ, un seul au retour",
+  "chapeau": "En 1519, cinq navires quittent Séville pour atteindre les îles aux épices par l'ouest. Trois ans plus tard, un seul revient, avec dix-huit hommes. Entre-temps, une mutinerie, un détroit glacé, un océan sans fin et la mort du capitaine. Voici le premier tour du monde, raconté par ceux qui l'ont vécu.",
+  "image": "data/histoire/images/magellan-elcano-tour-du-monde.jpg",
+  "date": "2026-12-05",
+  "annee": 1521,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "mehemet-ali",
+  "titre": "Méhémet Ali, le marchand de tabac devenu maître de l'Égypte",
+  "chapeau": "En 1805, le peuple du Caire choisit pour pacha un soldat albanais sans nom. Six ans plus tard, il fait massacrer les mamelouks dans la Citadelle, puis bâtit une Égypte nouvelle et une dynastie qui durera jusqu'en 1952. Son histoire, racontée par ceux qui l'ont vu.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Interview_with_Mehemet_Ali_in_his_Palace_at_Alexandria%2C_by_David_Roberts_and_Louis_Hague.jpg",
+  "date": "2026-12-05",
+  "annee": 1811,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "rabelais-rieur-et-sage",
+  "titre": "Rabelais, le rieur et le sage",
+  "chapeau": "Vers 1532, un médecin de l'hôpital de Lyon publie sous un faux nom les aventures d'un géant. François Rabelais fera rire la France, sera censuré par les théologiens, protégé par deux rois, et laissera une devise : « Fay ce que vouldras ». Voici son histoire, racontée à partir de ses propres textes et de ceux de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pantagruel_1532_tp.jpg",
+  "date": "2026-12-05",
+  "annee": 1532,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "vote-des-femmes-1944",
+  "titre": "1944 : les Françaises obtiennent enfin le droit de vote",
+  "chapeau": "Il a fallu près d'un siècle de refus, une guerre mondiale et un gouvernement en exil à Alger pour qu'une ligne de loi l'écrive enfin : « Les femmes sont électrices et éligibles dans les mêmes conditions que les hommes. » Voici comment les Françaises ont obtenu le droit de vote en 1944, raconté à partir des textes et des journaux de l'époque.",
+  "image": "data/histoire/images/vote-des-femmes-1944.jpg",
+  "date": "2026-12-05",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
   "id": "de-gaulle-fille-anne",
   "titre": "Anne de Gaulle, la fille que le Général protégeait du monde",
   "chapeau": "En février 1948, Charles de Gaulle annule une tournée politique et la presse se moque de lui. Le lendemain, elle s'excuse : sa fille Anne, née trisomique, vient de mourir à vingt ans. Voici l'histoire d'une enfant tenue à l'écart des regards, racontée par les journaux de l'époque, et le monde qui l'explique.",
