@@ -1,5 +1,85 @@
 [
  {
+  "id": "cinquieme-symphonie-beethoven",
+  "titre": "La Cinquième Symphonie de Beethoven, créée dans un théâtre glacé en 1808",
+  "chapeau": "Le 22 décembre 1808, à Vienne, Beethoven fait jouer pour la première fois sa symphonie en ut mineur, au milieu d'un concert de quatre heures, dans un froid glacial. Un témoin la trouve trop longue. Deux ans plus tard, une critique de journal en fait le modèle d'une nouvelle façon d'écouter la musique. Voici cette histoire, racontée par les textes de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/BeethovenSinfonia5autografo.jpg",
+  "date": "2026-12-05",
+  "annee": 1808,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "depouille-saint-louis",
+  "titre": "Le dernier voyage de Saint Louis : un roi bouilli, partagé et porté à dos d'homme",
+  "chapeau": "En août 1270, Louis IX meurt de maladie devant Tunis. Pour rapporter son corps en France, on le fait bouillir pour en séparer les os. Son cœur et ses entrailles restent en Sicile ; ses os traversent la Méditerranée, l'Italie et les Alpes, avant que son fils ne les porte sur ses épaules jusqu'à Saint-Denis. Récit d'après les témoins de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mort_de_Louis_IX_le_Saint.jpg",
+  "date": "2026-12-05",
+  "annee": 1270,
+  "epoque": "moyen-age",
+  "minutes": 9
+ },
+ {
+  "id": "eau-lourde-norvege-1943",
+  "titre": "La bataille de l'eau lourde : dix skieurs norvégiens contre la bombe d'Hitler",
+  "chapeau": "En février 1943, une poignée de Norvégiens descend de nuit une gorge enneigée pour faire sauter une usine perchée sur une falaise. Sa cible : un liquide rare dont les savants allemands ont besoin pour leurs recherches atomiques. Voici la bataille de l'eau lourde, racontée par la presse de l'époque, qui n'a d'abord rien compris à ce qui se passait.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Vemork_Hydroelectric_Plant_1935.jpg",
+  "date": "2026-12-05",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "imperatrice-des-indes-1877",
+  "titre": "1877 : la reine Victoria proclamée impératrice des Indes devant les maharajas",
+  "chapeau": "Le 1er janvier 1877, près de Delhi, soixante-trois princes indiens et un millier d'éléphants assistent à la proclamation de la reine Victoria comme impératrice des Indes. Derrière la fête se lit tout le système du Raj britannique : une Inde tenue avec l'appui des maharajas, au moment même où le sud meurt de faim.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_Imperial_Assemblage_at_Delhi%2C_1877.jpg",
+  "date": "2026-12-05",
+  "annee": 1877,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "petain-senile-proces-1945",
+  "titre": "Le maréchal Pétain était-il sénile ? Ce que montre le procès de 1945",
+  "chapeau": "À l'été 1945, un maréchal de 89 ans est jugé pour avoir gouverné la France sous l'occupation allemande. Il se tait, entend mal, semble parfois absent. Vieillard dépassé, ou accusé qui joue son rôle ? Les journaux de l'époque racontent un procès où l'âge de Pétain occupait tous les esprits.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Marshal_Petain_LCCN2014708508.jpg",
+  "date": "2026-12-05",
+  "annee": 1945,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "preparatifs-debarquement-1944",
+  "titre": "Les préparatifs du débarquement de Normandie : six mois de secret avant le 6 juin 1944",
+  "chapeau": "Au début de 1944, tout le monde sait que les Alliés vont traverser la Manche. Personne ne sait où ni quand. Comment prépare-t-on en secret la plus grande invasion par mer de l'histoire, avec des ports en béton, une île coupée du monde et une météo capricieuse ? Récit à partir des journaux de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Eisenhower_d-day.jpg",
+  "date": "2026-12-05",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "robert-merle-goncourt-1949",
+  "titre": "Robert Merle, prix Goncourt 1949 : le week-end de Dunkerque d'un inconnu",
+  "chapeau": "Le 5 décembre 1949, un professeur d'anglais de quarante et un ans, ancien prisonnier de guerre, reçoit le prix Goncourt pour son premier roman, « Week-end à Zuydcoote ». Il y raconte la débâcle de juin 1940 sur les plages de Dunkerque, un sujet que la France voulait oublier. Récit de cette journée par les journaux du lendemain, et du monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dunkirk_26-29_May_1940_C1718.jpg",
+  "date": "2026-12-05",
+  "annee": 1949,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "velocipede-1868",
+  "titre": "La folie du vélocipède : quand Paris apprit à rouler sur deux roues (1867-1869)",
+  "chapeau": "Entre 1867 et 1869, une machine à pédales d'abord jugée ridicule devient la passion de Paris. Première course à Saint-Cloud, premier Paris-Rouen, premiers fabricants : la naissance du cyclisme, racontée par les passionnés et les journaux de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/La_premi%C3%A8re_course_de_v%C3%A9locip%C3%A8des_%C3%A0_Saint-Cloud%2C_le_31_mai_1868_%28%27L%27Illustration%27%2C_6_juin_1868%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1868,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
   "id": "amelia-earhart",
   "titre": "Amelia Earhart, la passagère devenue icône de l'aviation",
   "chapeau": "En 1928, une travailleuse sociale de Boston traverse l'Atlantique en avion comme simple passagère et devient célèbre du jour au lendemain. Il lui faudra quatre ans pour prouver qu'elle mérite sa gloire, et neuf pour disparaître dans le Pacifique. Voici l'histoire d'Amelia Earhart, racontée par les journaux de son temps et par ses propres souvenirs.",
