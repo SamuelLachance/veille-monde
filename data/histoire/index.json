@@ -1,5 +1,85 @@
 [
  {
+  "id": "affaire-laconia",
+  "titre": "L'affaire du Laconia : quand un sous-marin allemand sauva ses victimes, puis reçut l'ordre de ne plus jamais le faire",
+  "chapeau": "En septembre 1942, au large de l'Afrique, un sous-marin allemand coule un paquebot britannique chargé de prisonniers italiens. Son capitaine tente alors de sauver les naufragés, jusqu'à ce qu'un avion américain les bombarde. L'ordre que l'amiral Dönitz donne ensuite le suivra jusqu'à Nuremberg.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/6_inch_gun_Laconia_March_1942_AWM_028101.jpg",
+  "date": "2026-12-05",
+  "annee": 1942,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "bailly-premier-maire-paris",
+  "titre": "Bailly, l'astronome devenu premier maire de Paris en 1789",
+  "chapeau": "Le 15 juillet 1789, au lendemain de la Bastille, une salle en effervescence fait d'un savant timide le premier maire de Paris. Il tend au roi les clés de la ville, lutte pour le pain, voit lyncher des hommes sous ses fenêtres, fait lever le drapeau rouge en 1791 et finit guillotiné en 1793. Son histoire, racontée par ses propres Mémoires et par le jugement qui l'a condamné.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Jean_Silvain_Bailly_Garneray_David_Alix_BNF_Gallica.jpg/960px-Jean_Silvain_Bailly_Garneray_David_Alix_BNF_Gallica.jpg",
+  "date": "2026-12-05",
+  "annee": 1789,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "conclave-viterbe",
+  "titre": "Viterbe, 1268-1271 : le conclave qui a duré presque trois ans",
+  "chapeau": "À la mort du pape Clément IV, en novembre 1268, une vingtaine de cardinaux réunis à Viterbe, au nord de Rome, n'arrivent pas à s'entendre. L'Église reste sans chef près de trois ans. De cette crise sont nées les règles qui enferment encore les cardinaux à clé pour élire un pape.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/NoccoloAndMaffeoPoloWithGregoryX.JPG",
+  "date": "2026-12-05",
+  "annee": 1270,
+  "epoque": "moyen-age",
+  "minutes": 8
+ },
+ {
+  "id": "duchesse-de-chateauroux",
+  "titre": "La duchesse de Châteauroux, la favorite que Louis XV chassa puis pleura",
+  "chapeau": "En 1742, une jeune veuve prend la place de sa propre sœur dans le cœur de Louis XV. Deux ans plus tard, à Metz, le roi qu'on croit mourant doit la chasser publiquement pour recevoir la communion. Il la rappelle en novembre ; elle meurt en décembre, à vingt-sept ans. Voici l'histoire de Marie-Anne de Mailly-Nesle, racontée par ceux qui l'ont vue vivre.",
+  "image": "data/histoire/images/duchesse-de-chateauroux.jpg",
+  "date": "2026-12-05",
+  "annee": 1744,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "genie-de-raphael",
+  "titre": "Raphaël, le jeune homme qui peignait la grâce",
+  "chapeau": "Fils d'un peintre d'Urbino, Raphaël arrive à Rome à vingt-cinq ans, décore les appartements du pape, dirige le chantier de Saint-Pierre, défend les ruines antiques et meurt à trente-sept ans, au sommet de sa gloire. Son histoire, racontée par ses propres lettres et par le biographe Vasari.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+  "date": "2026-12-05",
+  "annee": 1510,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "guerre-apollinaire",
+  "titre": "La guerre d'Apollinaire : le poète étranger qui s'engagea pour la France (1914-1918)",
+  "chapeau": "En 1914, Guillaume Apollinaire, poète vedette de Paris, n'est même pas Français. Il s'engage pourtant, part au front, reçoit un éclat d'obus dans le crâne en 1916, puis meurt de la grippe deux jours avant l'armistice. Son histoire, racontée par ses propres poèmes et par les journaux de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Apollinaire%2C_1916.jpg",
+  "date": "2026-12-05",
+  "annee": 1916,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "heroines-de-stalingrad",
+  "titre": "Les héroïnes de Stalingrad : les filles de la DCA, l'ouvrière Olga Kovaleva et une ville de femmes",
+  "chapeau": "En 1942, la plus grande bataille de la Seconde Guerre mondiale se joue dans une ville d'usines au bord de la Volga. Parmi ses défenseurs, des jeunes filles de la défense antiaérienne, des ouvrières, des habitantes restées sous les bombes. Voici ce qu'en disent les reporters et les journaux de l'époque, et ce qu'ils taisent.",
+  "image": "data/histoire/images/heroines-de-stalingrad.jpg",
+  "date": "2026-12-05",
+  "annee": 1942,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "prosper-merimee",
+  "titre": "Prosper Mérimée, le faussaire qui sauva les monuments de France",
+  "chapeau": "Il a commencé par se déguiser en comédienne espagnole et par tromper Pouchkine avec de faux chants slaves. Il a fini sénateur, ami d'une impératrice, après avoir passé vingt ans à sauver les églises de France. Voici Prosper Mérimée, l'auteur de Carmen, raconté par ses propres rapports et par ceux qui l'ont connu.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Prosper_M%C3%A9rim%C3%A9e_par_Simon-Jacques_Rochard.jpg",
+  "date": "2026-12-05",
+  "annee": 1834,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
   "id": "cinquieme-symphonie-beethoven",
   "titre": "La Cinquième Symphonie de Beethoven, créée dans un théâtre glacé en 1808",
   "chapeau": "Le 22 décembre 1808, à Vienne, Beethoven fait jouer pour la première fois sa symphonie en ut mineur, au milieu d'un concert de quatre heures, dans un froid glacial. Un témoin la trouve trop longue. Deux ans plus tard, une critique de journal en fait le modèle d'une nouvelle façon d'écouter la musique. Voici cette histoire, racontée par les textes de l'époque.",
