@@ -1,5 +1,85 @@
 [
  {
+  "id": "enrico-dandolo-1204",
+  "titre": "Enrico Dandolo, le doge aveugle qui mena la croisade à Constantinople",
+  "chapeau": "En 1202, une armée de croisés partie pour Jérusalem ne peut pas payer ses navires. Le doge de Venise, un vieillard aveugle, lui propose un autre chemin. Deux ans plus tard, elle pille Constantinople. Voici l'histoire d'Enrico Dandolo et de la quatrième croisade, racontée par trois témoins de l'époque.",
+  "image": "data/histoire/images/enrico-dandolo-1204.jpg",
+  "date": "2026-12-05",
+  "annee": 1204,
+  "epoque": "moyen-age",
+  "minutes": 11
+ },
+ {
+  "id": "la-castiglione",
+  "titre": "La Castiglione, la beauté que Cavour envoya séduire Napoléon III",
+  "chapeau": "En 1856, le chef du gouvernement piémontais écrit qu'il a « enrôlé » une jeune comtesse pour séduire l'empereur des Français. Elle devient sa favorite, puis disparaît dans la légende et devant l'objectif d'un photographe. Ce que disent vraiment les documents de l'époque, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Scherzo_di_Follia_MET_DT10271.jpg",
+  "date": "2026-12-05",
+  "annee": 1856,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "lincoln-en-guerre",
+  "titre": "Lincoln en guerre : quatre ans pour sauver l'Union et abolir l'esclavage (1861-1865)",
+  "chapeau": "En 1861, un avocat de l'Illinois devient président d'un pays qui se coupe en deux. Il promet de ne pas toucher à l'esclavage, puis l'abolit en pleine guerre, avant d'être assassiné cinq jours après la victoire. Voici les quatre années de guerre d'Abraham Lincoln, racontées à partir de ses propres mots et de la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Lincoln_and_McClellan_1862-10-03.jpg",
+  "date": "2026-12-05",
+  "annee": 1863,
+  "epoque": "xixe",
+  "minutes": 11
+ },
+ {
+  "id": "livingstone-je-presume",
+  "titre": "« Dr. Livingstone, I presume? » : la rencontre d'Ujiji, 1871",
+  "chapeau": "Fin 1871, au bord du lac Tanganyika, un reporter envoyé par un journal new-yorkais retrouve le missionnaire David Livingstone, que l'on croyait mort. Quatre mots, une gravure et un best-seller ont fait de cette rencontre une légende. Voici ce que racontent les deux hommes, et ce sur quoi ils divergent.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Stanley_meets_Livingstone%29_-_H.H_LCCN2008678860.jpg",
+  "date": "2026-12-05",
+  "annee": 1871,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "louis-xiv-fontainebleau",
+  "titre": "Louis XIV à Fontainebleau : un meurtre, un amour, une révocation et un testament",
+  "chapeau": "Chaque automne, Louis XIV quittait Paris puis Versailles pour chasser à Fontainebleau. Dans ce vieux château de la forêt, il a vu une reine faire tuer son écuyer, il est tombé amoureux, il a fait sceller la révocation de l'édit de Nantes et décidé de donner l'Espagne à son petit-fils. Récit d'après les témoins de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Isra%C3%ABl_Silvestre%2C_Veue_de_la_cour_des_Fontaines_de_Fontaine_Beleau%2C_1666%2C_NGA_91872.jpg",
+  "date": "2026-12-05",
+  "annee": 1685,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "stanislas-dantzig-1734",
+  "titre": "Stanislas Leszczynski à Dantzig : la fuite d'un roi déguisé en paysan (1734)",
+  "chapeau": "En 1734, le beau-père de Louis XV, élu roi de Pologne, est assiégé dans Dantzig par l'armée russe. Les secours français échouent, la ville va se rendre, et l'ennemi exige qu'on lui livre le roi. Il s'enfuit de nuit, en barque, à travers les marais. Voici cette évasion, racontée par Stanislas lui-même et par ses contemporains, et le monde qui l'explique.",
+  "image": "data/histoire/images/stanislas-dantzig-1734.jpg",
+  "date": "2026-12-05",
+  "annee": 1734,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "trahison-connetable-bourbon",
+  "titre": "1523 : le connétable de Bourbon, chef des armées de France, passe à l'ennemi",
+  "chapeau": "En septembre 1523, le premier soldat du royaume s'enfuit déguisé en valet, avec la tête mise à prix. Ruiné par un procès que lui intente la mère du roi, Charles de Bourbon a traité en secret avec Charles Quint. Voici l'histoire de cette trahison, racontée par des témoins de l'époque, et le monde qui l'explique.",
+  "image": "data/histoire/images/trahison-connetable-bourbon.jpg",
+  "date": "2026-12-05",
+  "annee": 1523,
+  "epoque": "temps-modernes",
+  "minutes": 13
+ },
+ {
+  "id": "tristan-et-iseut",
+  "titre": "Tristan et Iseut : ce que racontent vraiment les premiers poèmes de la légende",
+  "chapeau": "Un philtre bu par erreur, un saut dans le vide, un serment truqué, une voile noire : l'histoire de Tristan et Iseut est une légende, mais les poèmes du XIIe siècle qui la racontent sont bien réels. Voici ce qu'ils disent, et le monde qui les a fait naître.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tristan-Isolde-boot-schaakspel-miniatuur-1470.jpg",
+  "date": "2026-12-05",
+  "annee": 1170,
+  "epoque": "moyen-age",
+  "minutes": 7
+ },
+ {
   "id": "antonin-careme",
   "titre": "Antonin Carême, l'enfant abandonné devenu le roi des cuisiniers",
   "chapeau": "Jeté à la rue par son père, un petit pâtissier parisien apprend seul le dessin, invente des monuments en sucre, cuisine pour Talleyrand, le tsar Alexandre Ier, le futur George IV et les Rothschild, puis écrit les livres qui fixent la grande cuisine française. Voici sa vie, racontée surtout par lui-même, et le monde qui l'a rendue possible.",
