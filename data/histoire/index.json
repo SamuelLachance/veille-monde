@@ -1,5 +1,85 @@
 [
  {
+  "id": "anne-de-kiev",
+  "titre": "Anne de Kiev, la princesse venue de l'Est qui devint reine de France",
+  "chapeau": "Vers 1051, le roi Henri Ier envoie des évêques jusqu'à Kiev chercher une épouse. La fille du grand-prince Iaroslav devient reine des Francs, donne un héritier au trône, puis scandalise le royaume en épousant un comte déjà marié. Son histoire, racontée par les rares textes de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Anne_de_Kiev_autograph_2.jpg",
+  "date": "2026-12-05",
+  "annee": 1051,
+  "epoque": "moyen-age",
+  "minutes": 8
+ },
+ {
+  "id": "assassinat-sadi-carnot",
+  "titre": "Lyon, 1894 : le coup de poignard qui a tué le président Sadi Carnot",
+  "chapeau": "Le 24 juin 1894, au milieu d'une ville en fête, un garçon boulanger italien de vingt ans poignarde le président de la République. Qui était Sadi Carnot, qui était Caserio, et pourquoi la peur des anarchistes hantait-elle alors la France ? Le récit, d'après les documents de l'époque.",
+  "image": "data/histoire/images/assassinat-sadi-carnot.jpg",
+  "date": "2026-12-05",
+  "annee": 1894,
+  "epoque": "xixe",
+  "minutes": 10
+ },
+ {
+  "id": "cartouche-1721",
+  "titre": "Cartouche, le voleur que Paris est venu voir mourir (1721)",
+  "chapeau": "En octobre 1721, le chef de bande le plus recherché de France est arrêté dans un cabaret. Six semaines plus tard, il est roué vif place de Grève devant une foule immense. Entre-temps, deux théâtres ont joué sa vie. Un journal intime, l'arrêt du Parlement et un récit de 1722 racontent comment est née la légende de Cartouche.",
+  "image": "data/histoire/images/cartouche-1721.jpg",
+  "date": "2026-12-05",
+  "annee": 1721,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "kahina-reine-berbere",
+  "titre": "La Kahina, la reine-devineresse berbère qui défia l'empire des califes",
+  "chapeau": "Vers l'an 700, dans les montagnes de l'Aurès, une reine berbère que les Arabes surnomment « la devineresse » écrase l'armée du calife et règne cinq ans sur le Maghreb. Puis un prisonnier qu'elle a adopté la trahit. Voici son histoire, racontée par les chroniqueurs arabes, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dihya_Berber_Queen_of_the_Aur%C3%A8s_by_Vernet-Lecomte.jpg",
+  "date": "2026-12-05",
+  "annee": 698,
+  "epoque": "moyen-age",
+  "minutes": 9
+ },
+ {
+  "id": "marie-henry-pouldu",
+  "titre": "Marie Henry, l'aubergiste du Pouldu qui logea Gauguin et ses amis",
+  "chapeau": "En 1889 et 1890, dans une auberge isolée au bord de la mer bretonne, Paul Gauguin et une poignée de jeunes peintres inventent une nouvelle manière de peindre et couvrent les murs de leurs œuvres. Leur hôtesse s'appelle Marie Henry. Voici son histoire, telle que la racontent les documents de l'époque, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Meyer_de_Haan%2C_Marie_Henry_allaitant_son_enfant..jpg",
+  "date": "2026-12-05",
+  "annee": 1890,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "mort-albert-ier",
+  "titre": "La mort d'Albert Ier : le roi-chevalier tombé seul d'un rocher belge",
+  "chapeau": "Le 17 février 1934, le roi des Belges, héros de la Grande Guerre, part grimper seul au bord de la Meuse. On le retrouve dans la nuit, au bout de sa corde. Voici l'histoire de sa mort, racontée par les journaux du lendemain, et le monde qui explique l'émotion de deux pays.",
+  "image": "data/histoire/images/mort-albert-ier.jpg",
+  "date": "2026-12-05",
+  "annee": 1934,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "offenbach-gai-paris",
+  "titre": "Le gai Paris d'Offenbach : quand l'Empire riait de lui-même",
+  "chapeau": "Fils d'un modeste musicien de Cologne, Jacques Offenbach devient sous Napoléon III le roi du rire parisien. Ses opérettes moquent les dieux, les rois et les généraux, et la capitale en redemande, jusqu'à la chute brutale de 1870. Voici son histoire, racontée par les journaux et les témoins de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Orph%C3%A9e_aux_enfers_Bouffes_Parisiens_Musique_de_J._Offenbach_affiche%2C_Jules_Ch%C3%A9ret.jpg",
+  "date": "2026-12-05",
+  "annee": 1867,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "princes-de-la-tour",
+  "titre": "L'énigme des Princes de la Tour : deux enfants disparus en 1483",
+  "chapeau": "Au printemps 1483, un roi d'Angleterre de douze ans et son petit frère entrent dans la Tour de Londres. Leur oncle prend la couronne, et les deux garçons ne reparaissent jamais. Voici ce que racontent les textes de l'époque, leurs silences, et le monde qui permet de comprendre l'un des plus vieux mystères de l'histoire anglaise.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Edward_V._Royal_Window_Canterbury_Cathedral.jpg",
+  "date": "2026-12-05",
+  "annee": 1483,
+  "epoque": "moyen-age",
+  "minutes": 11
+ },
+ {
   "id": "arrestation-jean-moulin-caluire",
   "titre": "L'arrestation de Jean Moulin à Caluire, le 21 juin 1943",
   "chapeau": "Le 21 juin 1943, la police allemande arrête dans une maison de Caluire, près de Lyon, Jean Moulin, l'homme chargé par de Gaulle d'unir la Résistance. Un seul participant s'enfuit, René Hardy. Jugé deux fois pour trahison, deux fois acquitté, il restera jusqu'à sa mort le suspect numéro un d'une énigme jamais résolue.",
