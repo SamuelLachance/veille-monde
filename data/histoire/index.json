@@ -1,5 +1,85 @@
 [
  {
+  "id": "andree-viollis-indochine-1931",
+  "titre": "Andrée Viollis en Indochine (1931) : ce que la reporter a imprimé, et ce qu'elle a tu",
+  "chapeau": "À l'automne 1931, une grande reporter du Petit Parisien suit le ministre des Colonies à travers l'Indochine, un an après des révoltes réprimées dans le sang. Ses articles racontent rizières, tombeaux et banquets. Voici ce voyage tel que Paris l'a lu, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Andr%C3%A9e_Viollis.jpg",
+  "date": "2026-12-05",
+  "annee": 1931,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "anna-pavlova-cygne",
+  "titre": "Anna Pavlova, le cygne en chaussons",
+  "chapeau": "Née pauvre à Saint-Pétersbourg en 1881, formée dans l'école de ballet du tsar, Anna Pavlova a fait du ballet un spectacle mondial grâce à un solo de trois minutes, « la Mort du cygne ». Des files d'attente de la Nouvelle-Zélande à sa mort brutale à La Haye en 1931, voici son histoire d'après les journaux de son temps.",
+  "image": "data/histoire/images/anna-pavlova-cygne.jpg",
+  "date": "2026-12-05",
+  "annee": 1907,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "derniers-jours-henri-iv",
+  "titre": "Les derniers jours d'Henri IV : mai 1610, de la fête du sacre à la rue de la Ferronnerie",
+  "chapeau": "Le 13 mai 1610, Paris acclame sa reine, couronnée à Saint-Denis. Le lendemain, vers quatre heures de l'après-midi, le roi Henri IV meurt poignardé dans son carrosse, coincé dans une rue étroite. Voici ces deux semaines racontées par deux Parisiens qui les ont vécues, et le monde qui les explique.",
+  "image": "data/histoire/images/derniers-jours-henri-iv.jpg",
+  "date": "2026-12-05",
+  "annee": 1610,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "duc-du-maine",
+  "titre": "Le duc du Maine, le fils légitimé que Louis XIV voulut rendre roi",
+  "chapeau": "Né d'une liaison interdite entre Louis XIV et Mme de Montespan, le duc du Maine fut caché, légitimé, couvert d'honneurs, puis déclaré en 1714 capable d'hériter de la couronne. Quatre ans plus tard, il était dégradé puis arrêté. Son histoire, racontée par les textes de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Portrait_du_duc_du_Maine_en_costume_de_prince_souverain_de_Dombes.jpg",
+  "date": "2026-12-05",
+  "annee": 1714,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "hayworth-welles",
+  "titre": "Rita Hayworth et Orson Welles, le génie et la star sous l'œil de Hollywood",
+  "chapeau": "En 1943, la vedette la plus désirée d'Amérique épouse le prodige qui a réalisé Citizen Kane, pour défier son patron de studio. Quatre ans, une fille, une rupture, une réconciliation et un film plus tard, tout est fini. Voici leur histoire, telle que la presse de cinéma de l'époque l'a racontée.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Orson_Welles_%26_Rita_Hayworth_The_Lady_from_Shanghai.jpg/960px-Orson_Welles_%26_Rita_Hayworth_The_Lady_from_Shanghai.jpg",
+  "date": "2026-12-05",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "mere-claire-carmel-cavaillon",
+  "titre": "Mère Claire, la carmélite qui fonda un couvent à Cavaillon pour délivrer un mort",
+  "chapeau": "En 1668, une religieuse d'Avignon part fonder un couvent à Cavaillon, en terre du pape, avec 6 000 francs et une petite maison. Son bienfaiteur est mort avant l'ouverture, et ses sœurs croient qu'il attend au purgatoire la première messe. Voici l'histoire de Mère Claire du Très-Saint-Sacrement, racontée par les religieuses de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Peter_Paul_Rubens_-_Heilige_Theresia_van_%C3%81vila_bemiddelt_voor_Bernardino_de_Mendoza_de_verlossing_uit_het_vagevuur_-_299_-_Royal_Museum_of_Fine_Arts_Antwerp.jpg",
+  "date": "2026-12-05",
+  "annee": 1668,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "reine-mere-elizabeth",
+  "titre": "Elizabeth Bowes-Lyon, la grand-mère de Charles III qui ne voulait pas être reine",
+  "chapeau": "En 1923, une jeune Écossaise refuse d'abord d'épouser le fils du roi par peur des responsabilités. Treize ans plus tard, une abdication la fait reine, puis la guerre la met sous les bombes. Voici l'histoire de la future reine mère, racontée par les journaux de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Wedding_portrait_of_Duke_and_Duchess_of_York.jpg",
+  "date": "2026-12-05",
+  "annee": 1937,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "reines-angkor-thom",
+  "titre": "Le mystère des reines d'Angkor Thom",
+  "chapeau": "Au XIIe siècle, deux sœurs épousent tour à tour Jayavarman VII, le roi qui bâtit Angkor Thom. L'une attend son mari parti à la guerre, l'autre écrit leur histoire dans un poème gravé dans la pierre. Un siècle plus tard, un voyageur chinois aperçoit une reine à la fenêtre d'or. Voici ce que disent les textes de ces femmes dont on a perdu les visages.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cambogia%2C_prajnaparamita_o_tara%2C_da_preah_khan%2C_stile_di_bayon%2C_1190-1210_ca..JPG",
+  "date": "2026-12-05",
+  "annee": 1190,
+  "epoque": "moyen-age",
+  "minutes": 9
+ },
+ {
   "id": "dernier-exil-charles-x",
   "titre": "Le dernier exil de Charles X : six ans d'errance pour le dernier roi sacré (1830-1836)",
   "chapeau": "Le 16 août 1830, Charles X, chassé du trône par trois jours d'émeute à Paris, s'embarque à Cherbourg. Il ne reverra jamais la France. D'Édimbourg à Prague puis à Goritz, voici les six dernières années du dernier roi sacré, racontées par ceux qui l'ont vu partir, l'ont visité ou l'ont enterré.",
