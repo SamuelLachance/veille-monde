@@ -1,5 +1,85 @@
 [
  {
+  "id": "alexandre-farnese",
+  "titre": "Alexandre Farnèse, le pont d'Anvers",
+  "chapeau": "Neveu de Philippe II, Alexandre Farnèse saute dans un fossé à Gembloux, ferme l'Escaut avec un pont de bateaux, résiste aux navires explosifs d'un ingénieur vengeur et sauve Paris de la faim en 1590. Le général qui a, sans le vouloir, tracé la frontière entre la Belgique et les Pays-Bas.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Alessandro_Farnese%2C_Duke_of_Parma_by_Jean_I_de_Saive.jpg",
+  "date": "2026-12-05",
+  "annee": 1585,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "bernard-herrmann",
+  "titre": "Bernard Herrmann, le cri des violons",
+  "chapeau": "Il a fait parler la radio des années 1930, signé la musique de Citizen Kane, puis inventé avec Hitchcock les violons de Psychose. Hollywood l'a ensuite cru fini. Voici Bernard Herrmann, le compositeur qui refusait d'écrire des chansons, raconté par les journaux et les témoins de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Mercury-Theatre-Radio-Rehearsal-1938.jpg",
+  "date": "2026-12-05",
+  "annee": 1960,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "boece",
+  "titre": "Boèce, le philosophe et le roi goth",
+  "chapeau": "Vers 524, près de Pavie, un ancien consul attend son exécution et écrit l'un des livres les plus lus du Moyen Âge. Boèce, savant romain au service du roi goth Théodoric, a été condamné pour avoir défendu le Sénat. Voici son histoire, racontée par lui-même et par les chroniqueurs de son siècle.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Consolation_of_philosophy_1385_boethius_images.jpg",
+  "date": "2026-12-05",
+  "annee": 524,
+  "epoque": "moyen-age",
+  "minutes": 8
+ },
+ {
+  "id": "docteur-gachet",
+  "titre": "Le docteur Gachet, ami de Van Gogh",
+  "chapeau": "En mai 1890, Vincent van Gogh sort d'un asile et s'installe à Auvers-sur-Oise, près de Paris, sous l'œil d'un médecin qui a écrit sa thèse sur la mélancolie. En deux mois naissent une amitié, un portrait devenu célèbre, puis un drame. L'histoire du docteur Gachet, racontée par les lettres de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Portrait_of_Dr._Gachet.jpg",
+  "date": "2026-12-05",
+  "annee": 1890,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "emmanuel-chabrier",
+  "titre": "España, le tube d'un fonctionnaire",
+  "chapeau": "Employé au ministère de l'Intérieur pendant des années, Emmanuel Chabrier rêvait de musique. En 1883, sa pièce España fait bisser une salle parisienne et part à la conquête du monde. Mais le théâtre se refuse à lui, un incendie fauche son opéra, et la maladie l'emporte au moment où Paris l'acclame enfin. Son histoire, racontée par la presse de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Edouard_Manet_-_Emmanuel_Chabrier_%281841-1894%29_-_1943.259_-_Fogg_Museum.jpg",
+  "date": "2026-12-05",
+  "annee": 1883,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "fausse-imperatrice-elbe",
+  "titre": "La fausse impératrice de l'île d'Elbe",
+  "chapeau": "Fin de l'été 1814, sur l'île d'Elbe : toute la population croit que l'impératrice Marie-Louise vient rejoindre Napoléon exilé. La visiteuse est une autre femme. Trois témoins de l'époque racontent cette méprise, faute de trace d'époque de la « comtesse Miniaci ».",
+  "image": "data/histoire/images/fausse-imperatrice-elbe.jpg",
+  "date": "2026-12-05",
+  "annee": 1814,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "menchikov-favori-pierre-le-grand",
+  "titre": "Menchikov, l'ombre de Pierre le Grand",
+  "chapeau": "Parti de rien, peut-être vendeur de petits pâtés dans les rues de Moscou, Alexandre Menchikov devient le compagnon, le général et le bras droit de Pierre le Grand. Après la mort du tsar, il gouverne la Russie et fiance sa fille au jeune empereur. Quelques mois plus tard, il part pour la Sibérie. Récit à partir de témoins de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/33/Aleksander_Danilovich_Menshikov_%281698%29_01.jpg",
+  "date": "2026-12-05",
+  "annee": 1709,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "sainte-blandine-lyon",
+  "titre": "Blandine, l'esclave qui épuisa ses bourreaux",
+  "chapeau": "En 177, à Lyon, capitale romaine des Gaules, une foule s'acharne contre une petite communauté chrétienne. Parmi les victimes, une esclave que tout le monde croyait trop fragile tient tête pendant des semaines aux tortionnaires, aux bêtes et au gouverneur. Voici l'histoire de Blandine, telle que l'ont écrite les survivants, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/BlandineCallot.jpg",
+  "date": "2026-12-05",
+  "annee": 177,
+  "epoque": "antiquite",
+  "minutes": 8
+ },
+ {
   "id": "kennedy-gene-tierney",
   "titre": "Kennedy et Gene Tierney, l’amour caché",
   "chapeau": "En 1946, une star de Hollywood séparée de son mari vit une liaison avec un jeune héros de guerre tout juste élu au Congrès : John Kennedy. Aucun journal n'en parle. Voici ce que montrent les documents de l'époque, ce que l'actrice a raconté plus tard, et le monde qui rendait cet amour impossible.",
@@ -31,7 +111,7 @@
  },
  {
   "id": "fuite-ile-d-elbe-campbell",
-  "titre": "L'énigme de la comtesse Miniaci : où était le gardien de Napoléon quand il quitta l'île d'Elbe ?",
+  "titre": "Où était le gardien de Napoléon ?",
   "chapeau": "Le 26 février 1815, Napoléon s'échappe de l'île d'Elbe pendant que le colonel anglais chargé de le surveiller se trouve à Florence. Des récits modernes accusent une maîtresse italienne, la comtesse Miniaci. Les documents de l'époque ne la nomment jamais, mais racontent une absence tout aussi troublante.",
   "image": "data/histoire/images/fuite-ile-d-elbe-campbell.jpg",
   "date": "2026-12-05",
