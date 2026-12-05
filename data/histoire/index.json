@@ -1,5 +1,85 @@
 [
  {
+  "id": "claude-des-armoises",
+  "titre": "Claude des Armoises, la fausse Jeanne d'Arc",
+  "chapeau": "Cinq ans après le bûcher de Rouen, une jeune femme se présente près de Metz comme Jeanne d'Arc. Ses frères la reconnaissent, un chevalier l'épouse, Orléans la couvre d'argent. De 1436 à 1440, elle tient son rôle, jusqu'à être exposée devant le peuple de Paris. Voici son histoire, telle que la racontent les documents de son temps.",
+  "image": "data/histoire/images/claude-des-armoises.jpg",
+  "date": "2026-12-05",
+  "annee": 1436,
+  "epoque": "moyen-age",
+  "minutes": 10
+ },
+ {
+  "id": "duc-duchesse-bourgogne",
+  "titre": "Le duc et la duchesse de Bourgogne, le couple qui devait régner après Louis XIV",
+  "chapeau": "En 1696, une fillette de dix ans quitte Turin pour épouser le petit-fils de Louis XIV. Quinze ans plus tard, elle est la joie de Versailles et son mari l'héritier du trône. En février 1712, une maladie foudroyante les emporte tous deux à six jours d'écart. Voici leur histoire, racontée par deux courtisans qui les ont vus vivre et mourir.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Marie_Ad%C3%A9la%C3%AFde_de_Savoie_%281685%E2%80%931712%29%2C_Duchesse_de_Bourgogne_MET_DP317663.jpg",
+  "date": "2026-12-05",
+  "annee": 1712,
+  "epoque": "temps-modernes",
+  "minutes": 11
+ },
+ {
+  "id": "fragonard",
+  "titre": "Fragonard, le peintre du bonheur",
+  "chapeau": "Promis aux honneurs de l'Académie après un triomphe au Salon de 1765, Jean-Honoré Fragonard choisit de peindre des balançoires, des baisers volés et des jardins pour de riches particuliers. Voici sa vie racontée par trois témoins de son temps, et le monde qui l'a porté puis oublié.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Fragonard%2C_The_Swing.jpg",
+  "date": "2026-12-05",
+  "annee": 1767,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "helie-de-saint-marc",
+  "titre": "Hélie de Saint Marc, du camp de Buchenwald au putsch d'Alger",
+  "chapeau": "Résistant à 19 ans, déporté, officier de la Légion en Indochine et en Algérie, il engage son régiment dans le putsch des généraux en avril 1961. Condamné à dix ans de réclusion, gracié, il finira grand-croix de la Légion d'honneur. Voici son parcours, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Buchenwald_Slave_Laborers_Liberation.jpg",
+  "date": "2026-12-05",
+  "annee": 1961,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "jacquerie-des-pitauds",
+  "titre": "La jacquerie des Pitauds : quand le sud-ouest se souleva contre l'impôt sur le sel (1548)",
+  "chapeau": "En 1548, des dizaines de milliers de paysans de Saintonge et d'Angoumois prennent les armes contre les agents de la gabelle, l'impôt sur le sel. La révolte gagne Bordeaux, où le représentant du roi est tué. La réponse royale sera terrible. Voici cette histoire, racontée par les documents de l'époque, et le monde qui l'explique.",
+  "image": "data/histoire/images/jacquerie-des-pitauds.jpg",
+  "date": "2026-12-05",
+  "annee": 1548,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "messie-haendel-dublin",
+  "titre": "Le Messie de Haendel, né à Dublin pour libérer des prisonniers",
+  "chapeau": "En 1741, Haendel, dont les opéras ne font plus recette à Londres, écrit en trois semaines un oratorio sur des versets de la Bible. Il le crée à Dublin le 13 avril 1742, devant plus de sept cents personnes, au profit des prisonniers pour dettes et des hôpitaux. Voici cette première, racontée par les journaux et les lettres de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Messiah-titlepage.jpg",
+  "date": "2026-12-05",
+  "annee": 1742,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "mort-josephine-malmaison",
+  "titre": "La mort de Joséphine : six jours à la Malmaison, au printemps 1814",
+  "chapeau": "Deux mois après la chute de Napoléon, son ancienne épouse reçoit le tsar et le roi de Prusse dans son château près de Paris. Une semaine plus tard, elle est morte. Voici les derniers jours de Joséphine, racontés par sa femme de chambre et par les journaux de 1814, et le monde bouleversé qui les explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Pierre-Paul_Prud%27hon_001.jpg/960px-Pierre-Paul_Prud%27hon_001.jpg",
+  "date": "2026-12-05",
+  "annee": 1814,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "mort-marilyn-monroe-1962",
+  "titre": "La mort de Marilyn Monroe : ce que disaient les journaux de 1962",
+  "chapeau": "Le 5 août 1962, Marilyn Monroe est retrouvée morte dans sa maison de Los Angeles. Accident, suicide ? Les dépêches de l'époque suivent l'enquête jour après jour jusqu'au verdict du coroner, puis la justice rouvre le dossier vingt ans plus tard. Récit des faits établis, et de la légende qui a poussé autour.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Marilyn_Monroe_sings_several_songs_for_an_estimated_13%2C000_men_of_the_First_Marine_Division_HD-SN-99-03126.jpg",
+  "date": "2026-12-05",
+  "annee": 1962,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
   "id": "cite-interdite-1420",
   "titre": "Aux origines de la Cité interdite : le palais d'un usurpateur (Pékin, 1406-1420)",
   "chapeau": "En 1406, un empereur chinois qui a pris le trône par la force envoie chercher des arbres géants à l'autre bout du pays. Quinze ans plus tard, un ambassadeur venu d'Afghanistan entre dans son « Nouveau Palais » et n'en revient pas. Quelques mois après, la foudre l'incendie. Voici la naissance de la Cité interdite, racontée par les annales de la cour et par ce témoin étranger.",
