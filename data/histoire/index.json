@@ -1,5 +1,85 @@
 [
  {
+  "id": "festival-salzbourg-1920",
+  "titre": "Jedermann sur le parvis de Salzbourg",
+  "chapeau": "Le 22 août 1920, devant la cathédrale de Salzbourg, on joue l'histoire d'un homme riche que la Mort vient chercher. C'est la première du festival de Salzbourg, né dans une Autriche ruinée par la guerre, de l'idée d'un poète, Hugo von Hofmannsthal, et d'un metteur en scène, Max Reinhardt. Récit d'après la presse de l'époque et le texte de la pièce.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/1920_Jedermann_DagnyServaes_AlexanderMoissi_LuisRainer_Tischgesellschaft_Archiv_SF_Foto_Ellinger_%28cropped%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1920,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "gustave-eiffel",
+  "titre": "Gustave Eiffel contre les artistes",
+  "chapeau": "En 1887, les plus grands noms des arts et des lettres signent un texte contre une tour de fer qui n'existe encore que sur le papier. Son constructeur leur répond le jour même. Deux ans plus tard, il plante le drapeau au sommet ; quatre ans plus tard, un tribunal le condamne dans l'affaire de Panama. Voici Gustave Eiffel, raconté par les journaux de son temps.",
+  "image": "data/histoire/images/gustave-eiffel.jpg",
+  "date": "2026-12-05",
+  "annee": 1889,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "madeleine-malraux",
+  "titre": "Madeleine Malraux, pianiste entre deux frères",
+  "chapeau": "Premier prix de piano à Paris, veuve à trente et un ans d'un résistant mort en déportation, elle épouse en 1948 le demi-frère de son mari, André Malraux. Voici l'histoire de Madeleine Lioux, racontée par les journaux de son temps, et le siècle tourmenté qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Malraux_Dinner_-_President_and_First_Lady%2C_Mme._Malraux%2C_and_Isaac_Stern%2C_11_May_1962.jpg",
+  "date": "2026-12-05",
+  "annee": 1948,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "mort-de-napoleon",
+  "titre": "Napoléon, six heures moins onze",
+  "chapeau": "Le 5 mai 1821, sur une île perdue de l'Atlantique Sud, Napoléon meurt prisonnier des Anglais. Son médecin note l'heure, l'autopsie ouvre une querelle, et la nouvelle met deux mois à atteindre Paris. Voici ses derniers jours, racontés par ceux qui étaient là.",
+  "image": "data/histoire/images/mort-de-napoleon.jpg",
+  "date": "2026-12-05",
+  "annee": 1821,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "pour-madame-de-grignan",
+  "titre": "« L'unique passion de mon cœur »",
+  "chapeau": "En février 1671, la fille de la marquise de Sévigné part rejoindre son mari en Provence. À Paris, sa mère pleure, suit son carrosse sur une carte et lui écrit plusieurs fois par semaine. Ce que racontent ces lettres d'une mère à sa fille : l'absence, l'inquiétude, les disputes et un amour qui fait peur à leur entourage.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Pierre_Mignard_-_Fran%C3%A7oise-Marguerite_de_S%C3%A9vign%C3%A9%2C_comtesse_de_Grignan_%281648-1705%29%2C_vers_1669_-_P234_-_Mus%C3%A9e_Carnavalet.jpg",
+  "date": "2026-12-05",
+  "annee": 1671,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "ronsard-amours",
+  "titre": "Ronsard, trois femmes et une rose",
+  "chapeau": "Cassandre, Marie, Hélène : le plus grand poète de la Renaissance française a consacré sa vie à chanter trois femmes. L'une vue un seul jour, l'autre fille de village, la dernière choisie sur le conseil de la reine. Que sait-on vraiment de ces amours, derrière la rose de « Mignonne » ?",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Chantilly_%2860%29%2C_biblioth%C3%A8que_Cond%C3%A9%2C_Pierre_de_Ronsard%2C_Les_Amours..._nouvellement_augment%C3%A9es_par_lui%2C_Paris%2C_veuve_de_Maurice_de_La_Porte%2C_1553_%282e_%C3%A9tat%29.jpg/960px-thumbnail.jpg",
+  "date": "2026-12-05",
+  "annee": 1552,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "sevigne-enfance",
+  "titre": "La petite orpheline de la place Royale",
+  "chapeau": "Née en 1626 place Royale, à Paris, Marie de Rabutin-Chantal perd son père à dix-huit mois, sa mère à sept ans, ses grands-parents à huit et dix ans. Une famille entière se relaie pour l'élever. Voici l'enfance de la future Mme de Sévigné, racontée par les registres, les lettres et les mémoires de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/41/Beleg_van_Saint_Martin_op_het_%C3%8Ele_de_R%C3%A9%2C_juli-november_1627_%28centrale_kaart%2C_deel_rechtsonder%29%2C_RP-P-OB-56.873.jpg/960px-Beleg_van_Saint_Martin_op_het_%C3%8Ele_de_R%C3%A9%2C_juli-november_1627_%28centrale_kaart%2C_deel_rechtsonder%29%2C_RP-P-OB-56.873.jpg",
+  "date": "2026-12-05",
+  "annee": 1633,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "sevigne-maisons",
+  "titre": "Sévigné, de la Carnavalette aux Rochers",
+  "chapeau": "Une marquise du temps de Louis XIV entre deux maisons : un château breton près de Vitré, où elle fait faner ses domestiques, et un hôtel du Marais loué en 1677, sans parquets mais avec « un beau jardin ». L'histoire racontée par les lettres de Madame de Sévigné elle-même.",
+  "image": "data/histoire/images/sevigne-maisons.jpg",
+  "date": "2026-12-05",
+  "annee": 1677,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
   "id": "bertrade-de-montfort",
   "titre": "Bertrade, la reine excommuniée",
   "chapeau": "En 1092, la comtesse d'Anjou quitte son mari pour le roi de France Philippe Ier. Le pape excommunie le couple, un évêque préfère la prison à la bénédiction, et un moine accuse la nouvelle reine d'avoir voulu empoisonner l'héritier du trône. Voici l'histoire de Bertrade de Montfort, racontée par les textes de son temps, et le monde qui l'explique.",
