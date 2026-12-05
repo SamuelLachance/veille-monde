@@ -1,7 +1,77 @@
 [
  {
+  "id": "chopin-george-sand",
+  "titre": "Chopin et George Sand, neuf ans d’amour entre Majorque et Nohant",
+  "chapeau": "En 1836, un pianiste polonais exilé à Paris rencontre la romancière la plus scandaleuse de France. Il la trouve antipathique. Deux ans plus tard, ils fuient ensemble à Majorque. Voici l’histoire de Frédéric Chopin et George Sand, de la chartreuse de Valldemossa à la rupture de 1847, racontée par leurs propres lettres.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg/960px-Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg",
+  "date": "2026-12-05",
+  "annee": 1838,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "couple-straus-titanic",
+  "titre": "Isidor et Ida Straus, le couple qui refusa d'être séparé sur le Titanic",
+  "chapeau": "Dans la nuit du 14 au 15 avril 1912, une New-Yorkaise de 63 ans refuse de monter dans un canot sans son mari. Le couple Straus devient aussitôt le symbole du naufrage du Titanic. Ce que disent les témoins, ce qu'a ajouté la légende, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ida_and_Isidor_Straus.jpg",
+  "date": "2026-12-05",
+  "annee": 1912,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "fuite-ile-d-elbe-campbell",
+  "titre": "L'énigme de la comtesse Miniaci : où était le gardien de Napoléon quand il quitta l'île d'Elbe ?",
+  "chapeau": "Le 26 février 1815, Napoléon s'échappe de l'île d'Elbe pendant que le colonel anglais chargé de le surveiller se trouve à Florence. Des récits modernes accusent une maîtresse italienne, la comtesse Miniaci. Les documents de l'époque ne la nomment jamais, mais racontent une absence tout aussi troublante.",
+  "image": "data/histoire/images/fuite-ile-d-elbe-campbell.jpg",
+  "date": "2026-12-05",
+  "annee": 1815,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "heinrich-von-kleist",
+  "titre": "Heinrich von Kleist, le poète prussien qui ne croyait plus à la vérité",
+  "chapeau": "Officier devenu écrivain, ruiné, humilié par la défaite de la Prusse face à Napoléon, Heinrich von Kleist se donne la mort au bord du Wannsee le 21 novembre 1811, avec Henriette Vogel. Ses lettres permettent de suivre, presque jour après jour, la vie d'un des plus grands auteurs allemands, inconnu de son vivant.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Heinrich_von_Kleist_%28Miniature%2C_Peter_Friedel%2C_1801%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1811,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "jeune-franz-liszt",
+  "titre": "Le jeune Franz Liszt, de l'enfant prodige à l'artiste",
+  "chapeau": "En 1824, un garçon hongrois de douze ans enflamme Paris au piano et la presse le compare à Mozart. Un an plus tard, son opéra est jugé « froid ». Puis son père meurt. Voici comment l'enfant prodige est devenu Franz Liszt.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Liszt%2C_Membre_correspondant_de_la_Soci%C3%A9t%C3%A9_acad%C3%A9mique_des_Enfans_d%27Apollon_-_lithogr._de_Villain%2C_d%27apr%C3%A8s_un_dessin_de_A._X._Leprince_-_btv1b8421989s.jpg",
+  "date": "2026-12-05",
+  "annee": 1825,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "premier-vendee-globe",
+  "titre": "Le premier Vendée Globe : treize marins seuls autour du monde, sans escale",
+  "chapeau": "Le 26 novembre 1989, treize voiliers quittent les Sables-d'Olonne pour faire le tour du monde en solitaire, sans s'arrêter et sans aide. Quatre mois plus tard, Titouan Lamazou gagne la première édition d'une course que son inventeur surnommait « l'Everest des mers ». Voici l'histoire, racontée par la revue de la Marine de l'époque.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1989,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "veronique-fusee",
+  "titre": "Véronique, la fusée qui a appris l'espace à la France",
+  "chapeau": "Au lendemain de la guerre, une France ruinée recrute des ingénieurs allemands du V2 et construit à Vernon une fusée de recherche. Lancée dans le Sahara de 1952 au milieu des années 1960, Véronique mesure le ciel, emporte un rat et une chatte, et prépare le premier satellite français.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1959,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
   "id": "arthur-miller",
-  "titre": "Arthur Miller, le dramaturge qui refusa de donner des noms",
+  "titre": "Arthur Miller ne donnera aucun nom",
   "chapeau": "Le 21 juin 1956, l'auteur de Mort d'un commis voyageur est interrogé par une commission du Congrès américain qui traque les communistes. Il raconte tout de son passé, mais refuse de nommer qui que ce soit, et annonce le même jour son mariage avec Marilyn Monroe. Voici ce matin-là, d'après le compte rendu officiel et la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Arthur_Miller%2C_Bestanddeelnr_912-9998.jpg",
   "date": "2026-12-05",
@@ -11,7 +81,7 @@
  },
  {
   "id": "avicenne",
-  "titre": "Avicenne, le prodige de Boukhara devenu « prince des médecins »",
+  "titre": "Avicenne, le prince des médecins",
   "chapeau": "Né près de Boukhara en 980, Ibn Sina soigne un émir avant ses dix-huit ans, devient ministre, échappe à des soldats qui veulent sa mort et écrit un livre de médecine que l'Europe étudiera pendant cinq siècles. Voici sa vie errante, racontée par ses biographes, et le monde de l'an mil qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Avicenna_canon_1597.jpg",
   "date": "2026-12-05",
@@ -21,7 +91,7 @@
  },
  {
   "id": "bal-beistegui-venise-1951",
-  "titre": "1951, le « bal du siècle » : la nuit où Beistegui a reçu le monde à Venise",
+  "titre": "Le « bal du siècle » à Venise",
   "chapeau": "Le 3 septembre 1951, un millionnaire réunit l'élite de trois continents en costumes du XVIIIe siècle dans un palais vénitien couvert de fresques. Dehors, des milliers de Vénitiens et un millier de policiers. Voici l'histoire du bal Beistegui, racontée par les journaux de l'époque, qui ne voient pas tous la même fête.",
   "image": "https://upload.wikimedia.org/wikipedia/en/8/84/Palazzo_Labia_and_San_Geremia_Venice.jpg",
   "date": "2026-12-05",
@@ -31,7 +101,7 @@
  },
  {
   "id": "beausoleil-broussard",
-  "titre": "Beausoleil Broussard, l'Acadien qui n'a jamais plié",
+  "titre": "Beausoleil, l'Acadien qui n'a jamais plié",
   "chapeau": "En 1755, la Grande-Bretagne déporte les Acadiens, ces paysans d'origine française installés au bord de l'Atlantique. Un homme refuse de se soumettre : Joseph Broussard, dit Beausoleil. Guérilla, prison, puis exil en Louisiane, où il meurt en 1765. Voici ce que disent vraiment les documents de l'époque.",
   "image": "data/histoire/images/beausoleil-broussard.jpg",
   "date": "2026-12-05",
@@ -41,7 +111,7 @@
  },
  {
   "id": "josephine-malmaison",
-  "titre": "Joséphine à la Malmaison : le jardin d'une impératrice",
+  "titre": "Les cygnes noirs de Joséphine",
   "chapeau": "En 1799, Joséphine achète une maison de campagne près de Paris pendant que son mari conquiert l'Égypte. Elle en fait l'un des plus beaux jardins d'Europe, avec serres chauffées, plantes de Chine et cygnes noirs d'Australie, puis le refuge d'une impératrice répudiée. Récit d'après les lettres de Napoléon, les livres de ses botanistes et les souvenirs d'une jeune femme de sa suite.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Interieur_de_la_galerie_de_musique_de_la_Malmaison_%28Auguste_Garneray_et_Pauline_Garneray%29.jpg/960px-Interieur_de_la_galerie_de_musique_de_la_Malmaison_%28Auguste_Garneray_et_Pauline_Garneray%29.jpg",
   "date": "2026-12-05",
@@ -51,7 +121,7 @@
  },
  {
   "id": "michel-debre",
-  "titre": "Michel Debré, le baron du gaullisme qui a écrit la Ve République",
+  "titre": "Michel Debré, la plume de la Ve",
   "chapeau": "En 1958, un juriste obstiné rédige en quelques semaines la Constitution qui régit toujours la France, puis devient le premier Premier ministre de la Ve République. Fidèle à de Gaulle jusqu'à appliquer en Algérie le contraire de ce qu'il promettait, Michel Debré a laissé à l'État une empreinte plus durable que bien des présidents. Voici son histoire, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Michel_Debr%C3%A9.jpg",
   "date": "2026-12-05",
@@ -61,7 +131,7 @@
  },
  {
   "id": "mort-de-seneque",
-  "titre": "La mort de Sénèque : quand Néron ordonna à son maître de mourir",
+  "titre": "Sénèque, condamné par son élève",
   "chapeau": "En avril 65, l'empereur Néron envoie des soldats chez l'homme qui l'a élevé, le philosophe Sénèque, avec un ordre de mort. Le vieil homme s'ouvre les veines devant ses amis et sa femme. Voici cette nuit, racontée par les historiens romains, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Rubens-_Der_sterbende_Seneca.jpg",
   "date": "2026-12-05",
@@ -71,7 +141,7 @@
  },
  {
   "id": "vies-eric-tabarly",
-  "titre": "Les vies d'Éric Tabarly, l'officier qui a appris la mer aux Français",
+  "titre": "Les sept vies d'Éric Tabarly",
   "chapeau": "Pilote dans la marine, officier, vainqueur surprise de la Transat en 1964, inventeur de bateaux, recordman de l'Atlantique, puis marin disparu en mer à 66 ans à bord du voilier de son enfance : Éric Tabarly a eu plusieurs vies. Voici son histoire, racontée par le journal de la Marine qui l'a suivi pendant trente-quatre ans.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/00/Eric_Tabarly.JPG",
   "date": "2026-12-05",
@@ -81,7 +151,7 @@
  },
  {
   "id": "bataille-de-platees",
-  "titre": "La bataille de Platées : le jour où la Grèce a arrêté l'Empire perse",
+  "titre": "Platées, la fin des invasions perses",
   "chapeau": "En 479 av. J.-C., près d'une petite cité de Béotie, les Spartiates, les Athéniens et leurs alliés battent l'armée que Xerxès a laissée en Grèce. Une retraite de nuit ratée, une prière sous les flèches, un général perse tué au combat : récit d'une bataille qui a mis fin aux invasions perses, d'après Hérodote et les auteurs antiques.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Serpent_Column_Istanbul.jpg",
   "date": "2026-12-05",
@@ -91,7 +161,7 @@
  },
  {
   "id": "bonaparte-fbi",
-  "titre": "Charles Joseph Bonaparte, le petit-neveu de Napoléon qui a créé le FBI",
+  "titre": "Un Bonaparte à l’origine du FBI",
   "chapeau": "En 1908, le Congrès américain prive le ministère de la Justice de ses détectives. Le ministre, un avocat de Baltimore qui descend du frère de Napoléon, recrute alors ses propres agents. C'est la naissance discrète du futur FBI, racontée par les documents de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Theodore_Roosevelt_outgoing_cabinet.jpg",
   "date": "2026-12-05",
@@ -101,7 +171,7 @@
  },
  {
   "id": "lorenzaccio-assassinat-alexandre-de-medicis",
-  "titre": "Lorenzaccio : la nuit où un Médicis égorgea le duc de Florence (1537)",
+  "titre": "Lorenzaccio, le Médicis tueur de Médicis",
   "chapeau": "Dans la nuit du 5 au 6 janvier 1537, Lorenzino de Médicis attire son cousin, le duc Alexandre, dans un piège galant et le tue pour rendre Florence à la liberté. Le meurtre réussit, le projet échoue : un autre Médicis prend la place. Voici l'histoire racontée par ceux qui ont parlé aux assassins, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jacopo_Pontormo_056.jpg",
   "date": "2026-12-05",
@@ -111,7 +181,7 @@
  },
  {
   "id": "marechal-lyautey",
-  "titre": "Lyautey, le soldat qui voulait conquérir le Maroc en bâtissant",
+  "titre": "Lyautey, conquérir en bâtissant",
   "chapeau": "En 1912, un général lorrain arrive à Fès pour gouverner le Maroc au nom de la France et s'y retrouve assiégé dès le lendemain. Pendant treize ans, Hubert Lyautey va appliquer une méthode apprise au Tonkin et à Madagascar : avancer « en tache d'huile », avec des routes, des marchés et le sultan à ses côtés. Voici son histoire, racontée par ses propres écrits, et ses limites.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Marshal_Hubert_Lyautey%2C_May_1927.jpg",
   "date": "2026-12-05",
@@ -121,7 +191,7 @@
  },
  {
   "id": "mort-tchaikovski",
-  "titre": "La mort de Tchaïkovski : quinze jours entre une symphonie et un verre d'eau",
+  "titre": "Tchaïkovski, choléra ou suicide ?",
   "chapeau": "Fin octobre 1893, Tchaïkovski dirige à Saint-Pétersbourg la création de sa Sixième Symphonie, la « Pathétique ». Neuf jours plus tard, il est mort. Choléra, disent son frère et ses médecins ; suicide, murmurera la rumeur. Voici ses derniers jours, racontés par les témoins et la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_%281840-1893%29.jpg",
   "date": "2026-12-05",
@@ -131,7 +201,7 @@
  },
  {
   "id": "olivia-de-havilland",
-  "titre": "Olivia de Havilland contre Warner Bros. : le procès qui a libéré les acteurs d'Hollywood",
+  "titre": "Olivia de Havilland contre Hollywood",
   "chapeau": "En 1943, l'actrice d'« Autant en emporte le vent » attaque son propre studio. Warner Bros. affirme qu'elle lui doit encore six mois de travail, à cause des rôles qu'elle a refusés. Elle risque sa carrière sur une question simple : un contrat de sept ans peut-il durer plus de sept ans ? Voici ce procès, raconté par l'arrêt de la cour et la presse de cinéma de l'époque.",
   "image": null,
   "date": "2026-12-05",
@@ -141,7 +211,7 @@
  },
  {
   "id": "thomas-more-henri-viii",
-  "titre": "Thomas More et Henri VIII : l'ami du roi qui refusa un serment",
+  "titre": "Thomas More, l'ami qui refusa de jurer",
   "chapeau": "Il était le premier personnage d'Angleterre après le roi, et le roi venait dîner chez lui. En 1535, Thomas More meurt décapité pour avoir refusé de jurer. Voici comment le remariage d'Henri VIII a brisé une amitié, raconté par le gendre de More, ses propres lettres et un chroniqueur hostile.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg",
   "date": "2026-12-05",
@@ -151,7 +221,7 @@
  },
  {
   "id": "vauban-dime-royale",
-  "titre": "La Dîme royale : le livre qui a brisé Vauban",
+  "titre": "Le livre qui a brisé Vauban",
   "chapeau": "En 1707, le plus célèbre ingénieur militaire de Louis XIV publie sans permission un projet d'impôt unique, payé par tous, nobles et clergé compris. Le roi fait saisir le livre et le condamne au pilon. Six semaines plus tard, Vauban est mort. L'histoire d'un soldat devenu économiste, racontée par son livre, les arrêts qui l'ont condamné et les témoins de son temps.",
   "image": "data/histoire/images/vauban-dime-royale.jpg",
   "date": "2026-12-05",
@@ -161,7 +231,7 @@
  },
  {
   "id": "andree-viollis-indochine-1931",
-  "titre": "Andrée Viollis en Indochine (1931) : ce que la reporter a imprimé, et ce qu'elle a tu",
+  "titre": "Ce qu’Andrée Viollis n’a pas écrit",
   "chapeau": "À l'automne 1931, une grande reporter du Petit Parisien suit le ministre des Colonies à travers l'Indochine, un an après des révoltes réprimées dans le sang. Ses articles racontent rizières, tombeaux et banquets. Voici ce voyage tel que Paris l'a lu, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Andr%C3%A9e_Viollis.jpg",
   "date": "2026-12-05",
@@ -181,7 +251,7 @@
  },
  {
   "id": "derniers-jours-henri-iv",
-  "titre": "Les derniers jours d'Henri IV : mai 1610, de la fête du sacre à la rue de la Ferronnerie",
+  "titre": "Henri IV, la dernière semaine",
   "chapeau": "Le 13 mai 1610, Paris acclame sa reine, couronnée à Saint-Denis. Le lendemain, vers quatre heures de l'après-midi, le roi Henri IV meurt poignardé dans son carrosse, coincé dans une rue étroite. Voici ces deux semaines racontées par deux Parisiens qui les ont vécues, et le monde qui les explique.",
   "image": "data/histoire/images/derniers-jours-henri-iv.jpg",
   "date": "2026-12-05",
@@ -191,7 +261,7 @@
  },
  {
   "id": "duc-du-maine",
-  "titre": "Le duc du Maine, le fils légitimé que Louis XIV voulut rendre roi",
+  "titre": "Le bâtard que Louis XIV voulut faire roi",
   "chapeau": "Né d'une liaison interdite entre Louis XIV et Mme de Montespan, le duc du Maine fut caché, légitimé, couvert d'honneurs, puis déclaré en 1714 capable d'hériter de la couronne. Quatre ans plus tard, il était dégradé puis arrêté. Son histoire, racontée par les textes de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Portrait_du_duc_du_Maine_en_costume_de_prince_souverain_de_Dombes.jpg",
   "date": "2026-12-05",
@@ -201,7 +271,7 @@
  },
  {
   "id": "hayworth-welles",
-  "titre": "Rita Hayworth et Orson Welles, le génie et la star sous l'œil de Hollywood",
+  "titre": "Rita Hayworth épouse Orson Welles",
   "chapeau": "En 1943, la vedette la plus désirée d'Amérique épouse le prodige qui a réalisé Citizen Kane, pour défier son patron de studio. Quatre ans, une fille, une rupture, une réconciliation et un film plus tard, tout est fini. Voici leur histoire, telle que la presse de cinéma de l'époque l'a racontée.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/Orson_Welles_%26_Rita_Hayworth_The_Lady_from_Shanghai.jpg/960px-Orson_Welles_%26_Rita_Hayworth_The_Lady_from_Shanghai.jpg",
   "date": "2026-12-05",
@@ -211,7 +281,7 @@
  },
  {
   "id": "mere-claire-carmel-cavaillon",
-  "titre": "Mère Claire, la carmélite qui fonda un couvent à Cavaillon pour délivrer un mort",
+  "titre": "Un couvent pour délivrer un mort",
   "chapeau": "En 1668, une religieuse d'Avignon part fonder un couvent à Cavaillon, en terre du pape, avec 6 000 francs et une petite maison. Son bienfaiteur est mort avant l'ouverture, et ses sœurs croient qu'il attend au purgatoire la première messe. Voici l'histoire de Mère Claire du Très-Saint-Sacrement, racontée par les religieuses de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/88/Peter_Paul_Rubens_-_Heilige_Theresia_van_%C3%81vila_bemiddelt_voor_Bernardino_de_Mendoza_de_verlossing_uit_het_vagevuur_-_299_-_Royal_Museum_of_Fine_Arts_Antwerp.jpg",
   "date": "2026-12-05",
@@ -221,7 +291,7 @@
  },
  {
   "id": "reine-mere-elizabeth",
-  "titre": "Elizabeth Bowes-Lyon, la grand-mère de Charles III qui ne voulait pas être reine",
+  "titre": "La reine qui ne voulait pas l'être",
   "chapeau": "En 1923, une jeune Écossaise refuse d'abord d'épouser le fils du roi par peur des responsabilités. Treize ans plus tard, une abdication la fait reine, puis la guerre la met sous les bombes. Voici l'histoire de la future reine mère, racontée par les journaux de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Wedding_portrait_of_Duke_and_Duchess_of_York.jpg",
   "date": "2026-12-05",
@@ -231,7 +301,7 @@
  },
  {
   "id": "reines-angkor-thom",
-  "titre": "Le mystère des reines d'Angkor Thom",
+  "titre": "Les reines oubliées d'Angkor",
   "chapeau": "Au XIIe siècle, deux sœurs épousent tour à tour Jayavarman VII, le roi qui bâtit Angkor Thom. L'une attend son mari parti à la guerre, l'autre écrit leur histoire dans un poème gravé dans la pierre. Un siècle plus tard, un voyageur chinois aperçoit une reine à la fenêtre d'or. Voici ce que disent les textes de ces femmes dont on a perdu les visages.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cambogia%2C_prajnaparamita_o_tara%2C_da_preah_khan%2C_stile_di_bayon%2C_1190-1210_ca..JPG",
   "date": "2026-12-05",
@@ -241,7 +311,7 @@
  },
  {
   "id": "dernier-exil-charles-x",
-  "titre": "Le dernier exil de Charles X : six ans d'errance pour le dernier roi sacré (1830-1836)",
+  "titre": "Charles X, le roi qui ne revint jamais",
   "chapeau": "Le 16 août 1830, Charles X, chassé du trône par trois jours d'émeute à Paris, s'embarque à Cherbourg. Il ne reverra jamais la France. D'Édimbourg à Prague puis à Goritz, voici les six dernières années du dernier roi sacré, racontées par ceux qui l'ont vu partir, l'ont visité ou l'ont enterré.",
   "image": "data/histoire/images/dernier-exil-charles-x.jpg",
   "date": "2026-12-05",
@@ -251,7 +321,7 @@
  },
  {
   "id": "herzog-annapurna",
-  "titre": "Maurice Herzog et l'Annapurna : le premier sommet de 8 000 mètres, payé au prix fort",
+  "titre": "Annapurna, la victoire qui coûta cher",
   "chapeau": "Le 3 juin 1950, deux Français atteignent le sommet de l'Annapurna, au Népal. Personne n'avait encore posé le pied sur une montagne de plus de 8 000 mètres. La descente manque de les tuer. Voici l'histoire de cette expédition, racontée par ses membres et par les revues de montagne de l'époque, et le monde qui l'explique.",
   "image": null,
   "date": "2026-12-05",
@@ -261,7 +331,7 @@
  },
  {
   "id": "houdini",
-  "titre": "Houdini, roi de l'évasion",
+  "titre": "Houdini, aucune serrure ne le retenait",
   "chapeau": "Fils d'un rabbin hongrois émigré dans le Wisconsin, Harry Houdini s'est libéré de toutes les menottes d'Europe et d'Amérique, a piloté l'un des premiers avions d'Australie, puis a consacré ses dernières années à démasquer les faux médiums. Son histoire, racontée par la presse de son temps et par son propre livre.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Special_starring_record_engagement_of_the_world%27s_famous_jail_breaker%2C_Houdini_the_only_and_original_handcuff_king._LCCN2014635603.jpg",
   "date": "2026-12-05",
@@ -271,7 +341,7 @@
  },
  {
   "id": "moshe-dayan-naissance-chef",
-  "titre": "Moshe Dayan, naissance d'un chef : de Degania à l'œil perdu",
+  "titre": "Comment Moshe Dayan perdit un œil",
   "chapeau": "Né en 1915 dans le premier kibboutz, entré à quatorze ans dans une armée clandestine, emprisonné par les Britanniques en 1939, éborgné au Liban en 1941 : voici les années de formation de Moshe Dayan, futur chef de l'armée israélienne, et le monde qui les explique.",
   "image": null,
   "date": "2026-12-05",
@@ -281,7 +351,7 @@
  },
  {
   "id": "raid-gothas-le-havre-1918",
-  "titre": "La nuit où la guerre est tombée sur Le Havre : le raid allemand de l'été 1918",
+  "titre": "La nuit où les bombes ont frappé Le Havre",
   "chapeau": "Pendant presque quatre ans, Le Havre a vécu la Grande Guerre de loin, à l'abri derrière le front. Dans la nuit du 31 juillet au 1er août 1918, des avions allemands survolent la Normandie et lâchent leurs bombes. Bilan officiel : un mort, un médecin du Havre. Voici cette nuit, telle que la racontent les journaux de l'époque, et le monde qui l'explique.",
   "image": "data/histoire/images/raid-gothas-le-havre-1918.jpg",
   "date": "2026-12-05",
@@ -291,7 +361,7 @@
  },
  {
   "id": "saint-simon-ecrit-ses-memoires",
-  "titre": "Saint-Simon écrit ses Mémoires : un demi-siècle de secret à la cour de Louis XIV",
+  "titre": "Saint-Simon, la mémoire de Versailles",
   "chapeau": "En 1694, un officier de dix-neuf ans commence à noter en cachette ce qu'il voit à la cour. Cinquante ans plus tard, devenu un vieux duc écarté du pouvoir, il achève l'un des plus grands livres de la langue française, avec une consigne : qu'on attende une ou deux générations avant de le lire. Voici l'histoire des Mémoires de Saint-Simon, racontée par lui-même.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Louis_de_Rouvroy%2C_duc_de_Saint-Simon%2C_half-length_portrait%2C_facing_slightly_left_LCCN99404621.jpg",
   "date": "2026-12-05",
@@ -301,7 +371,7 @@
  },
  {
   "id": "soeurs-mirabal",
-  "titre": "Les sœurs Mirabal, trois femmes contre la dictature de Trujillo (1960)",
+  "titre": "Les sœurs Mirabal contre Trujillo",
   "chapeau": "Le 25 novembre 1960, trois sœurs opposées au dictateur dominicain Rafael Trujillo meurent sur une route de montagne. Le régime parle d'accident ; les exilés crient à l'assassinat. Voici leur histoire, racontée par les documents de l'époque, et pourquoi le 25 novembre est devenu une journée mondiale.",
   "image": null,
   "date": "2026-12-05",
@@ -311,7 +381,7 @@
  },
  {
   "id": "theodose-christianisme-religion-etat",
-  "titre": "Théodose impose le christianisme : comment Rome a changé de religion (380-392)",
+  "titre": "Le jour où Rome changea de dieux",
   "chapeau": "En 380, un empereur romain décrète quelle est la seule vraie foi. Douze ans plus tard, il est interdit de brûler de l'encens devant ses dieux, même chez soi. Voici comment Théodose a fait du christianisme la religion de l'État romain, racontée par ses lois et les témoins de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Disco_de_Teodosio.jpg",
   "date": "2026-12-05",
@@ -321,7 +391,7 @@
  },
  {
   "id": "alienor-d-aquitaine",
-  "titre": "Aliénor d'Aquitaine, reine de France puis d'Angleterre",
+  "titre": "Aliénor, reine de France et d’Angleterre",
   "chapeau": "Héritière à quinze ans du plus vaste duché du royaume, Aliénor épouse le roi de France, le quitte, se remarie deux mois plus tard avec le futur roi d'Angleterre, se révolte, passe quinze ans sous surveillance et, à soixante-dix ans, va libérer son fils Richard Cœur de Lion. Sa vie, racontée par les chroniqueurs de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Donor_portrait_-_A_noble_lady_kneeling_-_Psalter_of_Eleanor_of_Aquitaine_%28ca._1185%29_-_KB_76_F_13%2C_folium_028v.jpg",
   "date": "2026-12-05",
@@ -331,7 +401,7 @@
  },
  {
   "id": "anne-de-beaujeu",
-  "titre": "Anne de Beaujeu, la sœur qui tint la France pendant la minorité de Charles VIII",
+  "titre": "Anne de Beaujeu, roi sans couronne",
   "chapeau": "En 1483, Louis XI meurt et laisse un roi de treize ans. Pendant huit ans, sa fille aînée Anne et son mari Pierre de Beaujeu tiennent le jeune Charles VIII face aux princes révoltés. Voici son destin, raconté par un témoin du lit de mort royal, un député des États généraux, le secrétaire de son mari et ses propres écrits.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hey_Moulins_Triptych.jpg/1280px-Hey_Moulins_Triptych.jpg",
   "date": "2026-12-05",
@@ -341,7 +411,7 @@
  },
  {
   "id": "cresus-roi-de-lydie",
-  "titre": "Riche comme Crésus : l'or du roi de Lydie et le bûcher de Sardes",
+  "titre": "Riche comme Crésus, ruiné en quatorze jours",
   "chapeau": "Vers 560 avant notre ère, un roi d'Asie Mineure tire de l'or d'une rivière, invente presque la monnaie et couvre d'or les temples grecs. En quatorze jours de siège, il perd tout. Voici l'histoire de Crésus, racontée par les plus anciens textes grecs, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kroisos_stake_Louvre_G197.jpg",
   "date": "2026-12-05",
@@ -351,7 +421,7 @@
  },
  {
   "id": "jeune-aragon",
-  "titre": "Le jeune Aragon, du secret de famille au procès de Dada",
+  "titre": "Aragon avant Aragon",
   "chapeau": "Avant d'être le poète des chansons de Ferrat, Louis Aragon a été un enfant élevé dans un mensonge, un médecin auxiliaire de 1918 et un jeune provocateur qui miaulait dans les vernissages. Voici ses débuts, de 1897 au tournant communiste, racontés à partir des revues et des journaux de l'époque.",
   "image": null,
   "date": "2026-12-05",
@@ -361,7 +431,7 @@
  },
  {
   "id": "mary-baker-eddy",
-  "titre": "Mary Baker Eddy, la femme qui voulait guérir sans médecin",
+  "titre": "Mary Baker Eddy, guérir par la pensée",
   "chapeau": "En 1866, une femme malade glisse sur la glace près de Boston. Neuf ans plus tard, elle publie un livre qui affirme que la maladie est une erreur de la pensée. De là naît la Science chrétienne, une Église américaine qui soigne par la prière. Mais le récit de sa guérison miraculeuse a été contesté par son propre médecin.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mary_Baker_Eddy.jpg",
   "date": "2026-12-05",
@@ -371,7 +441,7 @@
  },
  {
   "id": "nuage-tchernobyl-1986",
-  "titre": "Le nuage de Tchernobyl : le printemps 1986 où l'Europe a regardé le ciel",
+  "titre": "Tchernobyl, le nuage sur l’Europe",
   "chapeau": "Fin avril 1986, un réacteur explose en Ukraine soviétique. Pendant dix jours, des poussières radioactives voyagent au gré des vents au-dessus de l'Europe. La Suède donne l'alerte avant Moscou, l'Allemagne et l'Italie restreignent certains aliments, la France rassure. Voici le voyage du nuage, raconté avec les documents de l'époque.",
   "image": null,
   "date": "2026-12-05",
@@ -381,7 +451,7 @@
  },
  {
   "id": "salieri",
-  "titre": "Qui était Salieri ? L'homme derrière la légende du rival de Mozart",
+  "titre": "Salieri a-t-il tué Mozart ?",
   "chapeau": "Pour le grand public, Antonio Salieri est le jaloux qui aurait empoisonné Mozart. Les documents de son temps racontent autre chose : un orphelin vénitien devenu maître de la musique de l'empereur, un rival de Mozart parfois redouté, souvent respectueux, et une rumeur née au chevet d'un vieillard mourant.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Antonio_Salieri_painted_by_Joseph_Willibrord_M%C3%A4hler.jpg",
   "date": "2026-12-05",
@@ -391,7 +461,7 @@
  },
  {
   "id": "vie-paysans-ancien-regime",
-  "titre": "Comment vivaient nos ancêtres paysans sous l'Ancien Régime",
+  "titre": "Pain noir et famines avant 1789",
   "chapeau": "Pain noir, soupe, impôts et famines : avant 1789, plus de huit Français sur dix vivaient de la terre. Un écrivain de cour, un maréchal de Louis XIV et un agronome anglais ont décrit leur quotidien. Voici ce qu'ils ont vu, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Le_Nain_Brothers_-_Peasant_Family_-_WGA12580.jpg",
   "date": "2026-12-05",
@@ -401,7 +471,7 @@
  },
  {
   "id": "chute-des-ming-1644",
-  "titre": "La chute des Ming : l'empereur pendu et les Mandchous à Pékin (1644)",
+  "titre": "Le dernier empereur Ming se pend",
   "chapeau": "En avril 1644, une armée rebelle entre dans Pékin par des portes ouvertes de l'intérieur, et le dernier empereur Ming se pend sur la colline de son palais. Six semaines plus tard, ce sont les Mandchous, appelés à l'aide par un général chinois, qui prennent la capitale et fondent la dernière dynastie impériale. Le récit de ces semaines, tel que l'ont raconté des Européens présents en Chine.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/De-bello-tartarico-Chonghen-Emperor-kills-his-daughter.jpg",
   "date": "2026-12-05",
@@ -411,7 +481,7 @@
  },
  {
   "id": "debat-kennedy-nixon-1960",
-  "titre": "Kennedy-Nixon, 1960 : le premier débat présidentiel télévisé",
+  "titre": "Kennedy-Nixon, le duel télévisé",
   "chapeau": "Le 26 septembre 1960, à Chicago, le vice-président Richard Nixon et le sénateur John F. Kennedy débattent pour la première fois devant les caméras. Près de 75 millions d'Américains regardent. Voici l'histoire de cette heure de télévision, racontée par la transcription et la presse professionnelle de l'époque.",
   "image": null,
   "date": "2026-12-05",
@@ -421,7 +491,7 @@
  },
  {
   "id": "destin-jean-jacques-rousseau",
-  "titre": "L'étonnant destin de Jean-Jacques Rousseau, de l'apprenti fugueur au Panthéon",
+  "titre": "Rousseau, du fugueur au Panthéon",
   "chapeau": "À quinze ans, il trouve les portes de Genève fermées et part sur les routes. À cinquante ans, il voit son livre brûlé par le bourreau et doit fuir. Seize ans après sa mort, la Révolution le porte au Panthéon. Voici la vie de Jean-Jacques Rousseau, racontée d'après ses Confessions et les documents de son temps.",
   "image": "data/histoire/images/destin-jean-jacques-rousseau.jpg",
   "date": "2026-12-05",
@@ -431,7 +501,7 @@
  },
  {
   "id": "disraeli-diplomatie-empire",
-  "titre": "Disraeli, le canal de Suez et Chypre : la diplomatie d'un Premier ministre pressé",
+  "titre": "Disraeli achète le canal de Suez",
   "chapeau": "En 1875, Benjamin Disraeli achète en quelques jours près de la moitié du canal de Suez avec un prêt des Rothschild. Trois ans plus tard, au congrès de Berlin, il redessine les Balkans et rapporte Chypre. Voici comment le chef du gouvernement britannique a joué la carte de l'Empire, raconté par la presse et les discours de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Berliner_kongress.jpg/960px-Berliner_kongress.jpg",
   "date": "2026-12-05",
@@ -441,7 +511,7 @@
  },
  {
   "id": "intimite-richelieu",
-  "titre": "Dans l'intimité du cardinal de Richelieu : farces, vers et derniers jours",
+  "titre": "Richelieu en privé, farceur et poète",
   "chapeau": "Il a gouverné la France de Louis XIII pendant dix-huit ans et fait trembler les grands. Ses proches racontent un autre homme : farceur, rimailleur, sujet à des mélancolies, rongé par la maladie jusqu'à ses six derniers jours de décembre 1642. Voici ce que disent ceux qui ont recueilli ces souvenirs, et le monde qui les explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Philippe_de_Champaigne_-_Triple_Portrait_of_Richelieu_-_WGA4724.jpg/960px-Philippe_de_Champaigne_-_Triple_Portrait_of_Richelieu_-_WGA4724.jpg",
   "date": "2026-12-05",
@@ -451,7 +521,7 @@
  },
  {
   "id": "maria-casares",
-  "titre": "Maria Casarès, la réfugiée espagnole qui fit brûler Le Malentendu",
+  "titre": "Maria Casarès, l’exilée de Camus",
   "chapeau": "Fille du chef du gouvernement espagnol renversé en 1936, Maria Casarès arrive à Paris à treize ans sans parler français. Huit ans plus tard, sous l'Occupation, elle porte la première pièce d'Albert Camus. Voici son histoire, racontée par la presse de 1944 et par son professeur.",
   "image": null,
   "date": "2026-12-05",
@@ -461,7 +531,7 @@
  },
  {
   "id": "mozart-genie",
-  "titre": "Mozart, de l'enfant prodige au Requiem inachevé",
+  "titre": "Mozart et son Requiem inachevé",
   "chapeau": "À huit ans, il déchiffre à vue des partitions que des musiciens adultes peinent à jouer. À vingt-cinq, il se fait mettre à la porte par son patron, un archevêque. À trente-cinq, il meurt en laissant une messe des morts inachevée. Voici la vie de Wolfgang Amadeus Mozart, racontée par ses propres lettres et par ceux qui l'ont vu.",
   "image": "data/histoire/images/mozart-genie.jpg",
   "date": "2026-12-05",
@@ -471,7 +541,7 @@
  },
  {
   "id": "rembrandt-clair-obscur",
-  "titre": "Rembrandt en clair-obscur : la gloire et la faillite du maître de l'ombre",
+  "titre": "Rembrandt, de la gloire à la faillite",
   "chapeau": "Fils d'un meunier de Leyde, Rembrandt a fait de la lumière jaillie de l'ombre sa signature, peint la Ronde de nuit, puis tout perdu dans une faillite. Voici son histoire, racontée par un de ses élèves, par deux biographes du XVIIe et du XVIIIe siècle et par les actes d'Amsterdam, avec le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/960px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
   "date": "2026-12-05",
@@ -481,7 +551,7 @@
  },
  {
   "id": "enrico-dandolo-1204",
-  "titre": "Enrico Dandolo, le doge aveugle qui mena la croisade à Constantinople",
+  "titre": "Le doge aveugle et la quatrième croisade",
   "chapeau": "En 1202, une armée de croisés partie pour Jérusalem ne peut pas payer ses navires. Le doge de Venise, un vieillard aveugle, lui propose un autre chemin. Deux ans plus tard, elle pille Constantinople. Voici l'histoire d'Enrico Dandolo et de la quatrième croisade, racontée par trois témoins de l'époque.",
   "image": "data/histoire/images/enrico-dandolo-1204.jpg",
   "date": "2026-12-05",
@@ -491,7 +561,7 @@
  },
  {
   "id": "la-castiglione",
-  "titre": "La Castiglione, la beauté que Cavour envoya séduire Napoléon III",
+  "titre": "La Castiglione, espionne de l’alcôve ?",
   "chapeau": "En 1856, le chef du gouvernement piémontais écrit qu'il a « enrôlé » une jeune comtesse pour séduire l'empereur des Français. Elle devient sa favorite, puis disparaît dans la légende et devant l'objectif d'un photographe. Ce que disent vraiment les documents de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Scherzo_di_Follia_MET_DT10271.jpg",
   "date": "2026-12-05",
@@ -501,7 +571,7 @@
  },
  {
   "id": "lincoln-en-guerre",
-  "titre": "Lincoln en guerre : quatre ans pour sauver l'Union et abolir l'esclavage (1861-1865)",
+  "titre": "Lincoln, président d'un pays coupé en deux",
   "chapeau": "En 1861, un avocat de l'Illinois devient président d'un pays qui se coupe en deux. Il promet de ne pas toucher à l'esclavage, puis l'abolit en pleine guerre, avant d'être assassiné cinq jours après la victoire. Voici les quatre années de guerre d'Abraham Lincoln, racontées à partir de ses propres mots et de la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Lincoln_and_McClellan_1862-10-03.jpg",
   "date": "2026-12-05",
@@ -511,7 +581,7 @@
  },
  {
   "id": "livingstone-je-presume",
-  "titre": "« Dr. Livingstone, I presume? » : la rencontre d'Ujiji, 1871",
+  "titre": "« Dr. Livingstone, I presume? »",
   "chapeau": "Fin 1871, au bord du lac Tanganyika, un reporter envoyé par un journal new-yorkais retrouve le missionnaire David Livingstone, que l'on croyait mort. Quatre mots, une gravure et un best-seller ont fait de cette rencontre une légende. Voici ce que racontent les deux hommes, et ce sur quoi ils divergent.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Stanley_meets_Livingstone%29_-_H.H_LCCN2008678860.jpg",
   "date": "2026-12-05",
@@ -521,7 +591,7 @@
  },
  {
   "id": "louis-xiv-fontainebleau",
-  "titre": "Louis XIV à Fontainebleau : un meurtre, un amour, une révocation et un testament",
+  "titre": "Les automnes de Louis XIV à Fontainebleau",
   "chapeau": "Chaque automne, Louis XIV quittait Paris puis Versailles pour chasser à Fontainebleau. Dans ce vieux château de la forêt, il a vu une reine faire tuer son écuyer, il est tombé amoureux, il a fait sceller la révocation de l'édit de Nantes et décidé de donner l'Espagne à son petit-fils. Récit d'après les témoins de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Isra%C3%ABl_Silvestre%2C_Veue_de_la_cour_des_Fontaines_de_Fontaine_Beleau%2C_1666%2C_NGA_91872.jpg",
   "date": "2026-12-05",
@@ -531,7 +601,7 @@
  },
  {
   "id": "stanislas-dantzig-1734",
-  "titre": "Stanislas Leszczynski à Dantzig : la fuite d'un roi déguisé en paysan (1734)",
+  "titre": "Un roi en fuite dans les marais",
   "chapeau": "En 1734, le beau-père de Louis XV, élu roi de Pologne, est assiégé dans Dantzig par l'armée russe. Les secours français échouent, la ville va se rendre, et l'ennemi exige qu'on lui livre le roi. Il s'enfuit de nuit, en barque, à travers les marais. Voici cette évasion, racontée par Stanislas lui-même et par ses contemporains, et le monde qui l'explique.",
   "image": "data/histoire/images/stanislas-dantzig-1734.jpg",
   "date": "2026-12-05",
@@ -541,7 +611,7 @@
  },
  {
   "id": "trahison-connetable-bourbon",
-  "titre": "1523 : le connétable de Bourbon, chef des armées de France, passe à l'ennemi",
+  "titre": "Le connétable qui trahit François Ier",
   "chapeau": "En septembre 1523, le premier soldat du royaume s'enfuit déguisé en valet, avec la tête mise à prix. Ruiné par un procès que lui intente la mère du roi, Charles de Bourbon a traité en secret avec Charles Quint. Voici l'histoire de cette trahison, racontée par des témoins de l'époque, et le monde qui l'explique.",
   "image": "data/histoire/images/trahison-connetable-bourbon.jpg",
   "date": "2026-12-05",
@@ -551,7 +621,7 @@
  },
  {
   "id": "tristan-et-iseut",
-  "titre": "Tristan et Iseut : ce que racontent vraiment les premiers poèmes de la légende",
+  "titre": "Tristan et Iseut, le philtre fatal",
   "chapeau": "Un philtre bu par erreur, un saut dans le vide, un serment truqué, une voile noire : l'histoire de Tristan et Iseut est une légende, mais les poèmes du XIIe siècle qui la racontent sont bien réels. Voici ce qu'ils disent, et le monde qui les a fait naître.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Tristan-Isolde-boot-schaakspel-miniatuur-1470.jpg",
   "date": "2026-12-05",
@@ -561,7 +631,7 @@
  },
  {
   "id": "antonin-careme",
-  "titre": "Antonin Carême, l'enfant abandonné devenu le roi des cuisiniers",
+  "titre": "Antonin Carême, roi des cuisiniers",
   "chapeau": "Jeté à la rue par son père, un petit pâtissier parisien apprend seul le dessin, invente des monuments en sucre, cuisine pour Talleyrand, le tsar Alexandre Ier, le futur George IV et les Rothschild, puis écrit les livres qui fixent la grande cuisine française. Voici sa vie, racontée surtout par lui-même, et le monde qui l'a rendue possible.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Le_P%C3%A2tissier_pittoresque_%2C_compos%C3%A9_et_dessin%C3%A9_par_M._A._Car%C3%AAme..._pr%C3%A9c%C3%A9d%C3%A9_d%27un_trait%C3%A9_des_cinq_ordres_d%27architecture%2C_selon_Vignole%2C_auquel_on_a_joint_des_d%C3%A9tails_des_ordres_cariatides..._tir%C3%A9s..._-_btv1b8541000q_%28027_of_166%29.jpg",
   "date": "2026-12-05",
@@ -571,7 +641,7 @@
  },
  {
   "id": "elvire-popesco",
-  "titre": "Elvire Popesco, la comédienne roumaine qui a conquis Paris avec son accent",
+  "titre": "Elvire Popesco, l’accent qui conquit Paris",
   "chapeau": "En décembre 1923, une vedette de Bucarest inconnue des Parisiens joue pour la première fois en français. Trois semaines de répétitions, une première repoussée, puis un triomphe. Le récit des débuts d'Elvire Popesco, d'après le journal de théâtre qui les a suivis jour après jour.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg/960px-Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg",
   "date": "2026-12-05",
@@ -581,7 +651,7 @@
  },
  {
   "id": "imperatrice-eugenie",
-  "titre": "L'impératrice Eugénie, de Notre-Dame à la fuite par le Louvre",
+  "titre": "Eugénie, une impératrice en fuite",
   "chapeau": "En janvier 1853, Napoléon III épouse en une semaine une comtesse espagnole, Eugénie de Montijo. Dix-sept ans plus tard, régente d'un empire qui s'écroule, elle fuit Paris cachée par son dentiste américain. Voici son histoire, racontée par les documents de son temps, et le monde qui l'explique.",
   "image": "data/histoire/images/imperatrice-eugenie.jpg",
   "date": "2026-12-05",
@@ -591,7 +661,7 @@
  },
  {
   "id": "kissinger-chine-1971",
-  "titre": "Kissinger en Chine : les quarante-huit heures secrètes qui ont changé la guerre froide",
+  "titre": "Kissinger à Pékin, le voyage secret",
   "chapeau": "En juillet 1971, le conseiller de Richard Nixon disparaît au Pakistan et réapparaît à Pékin, face à Zhou Enlai. Les États-Unis et la Chine communiste ne se parlaient plus depuis vingt-deux ans. Les comptes rendus américains de ces trois jours, aujourd'hui publics, racontent comment tout a basculé.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Kissinger_Mao.jpg",
   "date": "2026-12-05",
@@ -601,7 +671,7 @@
  },
  {
   "id": "magellan-elcano-tour-du-monde",
-  "titre": "Magellan et Elcano : le premier tour du monde, cinq navires au départ, un seul au retour",
+  "titre": "Cinq navires partis, un seul revenu",
   "chapeau": "En 1519, cinq navires quittent Séville pour atteindre les îles aux épices par l'ouest. Trois ans plus tard, un seul revient, avec dix-huit hommes. Entre-temps, une mutinerie, un détroit glacé, un océan sans fin et la mort du capitaine. Voici le premier tour du monde, raconté par ceux qui l'ont vécu.",
   "image": "data/histoire/images/magellan-elcano-tour-du-monde.jpg",
   "date": "2026-12-05",
@@ -611,7 +681,7 @@
  },
  {
   "id": "mehemet-ali",
-  "titre": "Méhémet Ali, le marchand de tabac devenu maître de l'Égypte",
+  "titre": "Méhémet Ali, maître de l’Égypte",
   "chapeau": "En 1805, le peuple du Caire choisit pour pacha un soldat albanais sans nom. Six ans plus tard, il fait massacrer les mamelouks dans la Citadelle, puis bâtit une Égypte nouvelle et une dynastie qui durera jusqu'en 1952. Son histoire, racontée par ceux qui l'ont vu.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/21/Interview_with_Mehemet_Ali_in_his_Palace_at_Alexandria%2C_by_David_Roberts_and_Louis_Hague.jpg",
   "date": "2026-12-05",
@@ -621,7 +691,7 @@
  },
  {
   "id": "rabelais-rieur-et-sage",
-  "titre": "Rabelais, le rieur et le sage",
+  "titre": "Rabelais : « Fay ce que vouldras »",
   "chapeau": "Vers 1532, un médecin de l'hôpital de Lyon publie sous un faux nom les aventures d'un géant. François Rabelais fera rire la France, sera censuré par les théologiens, protégé par deux rois, et laissera une devise : « Fay ce que vouldras ». Voici son histoire, racontée à partir de ses propres textes et de ceux de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pantagruel_1532_tp.jpg",
   "date": "2026-12-05",
@@ -631,7 +701,7 @@
  },
  {
   "id": "vote-des-femmes-1944",
-  "titre": "1944 : les Françaises obtiennent enfin le droit de vote",
+  "titre": "Les Françaises enfin électrices",
   "chapeau": "Il a fallu près d'un siècle de refus, une guerre mondiale et un gouvernement en exil à Alger pour qu'une ligne de loi l'écrive enfin : « Les femmes sont électrices et éligibles dans les mêmes conditions que les hommes. » Voici comment les Françaises ont obtenu le droit de vote en 1944, raconté à partir des textes et des journaux de l'époque.",
   "image": "data/histoire/images/vote-des-femmes-1944.jpg",
   "date": "2026-12-05",
@@ -641,7 +711,7 @@
  },
  {
   "id": "de-gaulle-fille-anne",
-  "titre": "Anne de Gaulle, la fille que le Général protégeait du monde",
+  "titre": "Anne, la fille cachée du Général",
   "chapeau": "En février 1948, Charles de Gaulle annule une tournée politique et la presse se moque de lui. Le lendemain, elle s'excuse : sa fille Anne, née trisomique, vient de mourir à vingt ans. Voici l'histoire d'une enfant tenue à l'écart des regards, racontée par les journaux de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Cimeti%C3%A8re_-_tombe_du_g%C3%A9n%C3%A9ral_de_Gaulle_et_de_sa_famille_-_Anne.jpg",
   "date": "2026-12-05",
@@ -651,7 +721,7 @@
  },
  {
   "id": "dernier-ete-coligny",
-  "titre": "Le dernier été de Coligny : de la faveur du roi à la nuit de la Saint-Barthélemy",
+  "titre": "Le dernier été de Coligny",
   "chapeau": "En août 1572, l'amiral de Coligny, chef des protestants, est l'homme le plus écouté du jeune Charles IX. Quatre jours après les noces qui devaient réconcilier catholiques et protestants, on lui tire dessus. Deux jours plus tard, il est tué, et Paris bascule dans le massacre de la Saint-Barthélemy. Récit d'après les documents de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/44/Frans_Hogenberg%2C_The_St._Bartholomew%27s_Day_massacre%2C_circa_1572.jpg",
   "date": "2026-12-05",
@@ -661,7 +731,7 @@
  },
  {
   "id": "dictature-primo-de-rivera",
-  "titre": "La dictature de Primo de Rivera : le général qui gouverna l'Espagne au nom du roi (1923-1930)",
+  "titre": "Primo de Rivera, dictateur du roi",
   "chapeau": "En septembre 1923, un général de Barcelone se soulève et le roi Alphonse XIII lui confie le pouvoir. Pendant plus de six ans, Miguel Primo de Rivera gouverne l'Espagne sans Parlement, applaudi puis lâché. Son départ, en janvier 1930, ouvre la voie à la chute de la monarchie. Le récit, d'après la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Miguel_Primo_de_Rivera%2C_Kaulak.jpg",
   "date": "2026-12-05",
@@ -671,7 +741,7 @@
  },
  {
   "id": "julie-victoire-daubie",
-  "titre": "Julie-Victoire Daubié, la première bachelière de France",
+  "titre": "La première bachelière de France",
   "chapeau": "En 1861, une institutrice vosgienne de trente-sept ans, sans fortune ni mari, passe le baccalauréat à Lyon au milieu des garçons. Aucune Française ne l'avait fait avant elle. Voici le monde qui fermait les études aux femmes, et le combat de celle qui a poussé la porte.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/J.V_Daubi%C3%A9.jpg",
   "date": "2026-12-05",
@@ -681,7 +751,7 @@
  },
  {
   "id": "manuel-de-falla",
-  "titre": "Manuel de Falla, le compositeur qui a fait entendre l'Andalousie au monde",
+  "titre": "Manuel de Falla, l’Andalousie en musique",
   "chapeau": "Né à Cadix en 1876, Manuel de Falla part pour Paris avec un opéra que Madrid refuse de jouer. Debussy lui montre comment rendre l'esprit de la musique andalouse sans la copier. Suivent La Vie brève, L'Amour sorcier, Le Tricorne avec Picasso et les marionnettes de Don Quichotte. Son histoire, racontée par les documents de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/1928-05-04%2C_El_Sol%2C_El_maestro_Falla%2C_Bagar%C3%ADa.jpg/960px-1928-05-04%2C_El_Sol%2C_El_maestro_Falla%2C_Bagar%C3%ADa.jpg",
   "date": "2026-12-05",
@@ -691,7 +761,7 @@
  },
  {
   "id": "naufrage-pourquoi-pas",
-  "titre": "Le naufrage du Pourquoi-Pas ? : la dernière nuit du commandant Charcot (1936)",
+  "titre": "La dernière nuit du Pourquoi-Pas ?",
   "chapeau": "Le 16 septembre 1936, le navire polaire de Jean Charcot se brise sur les récifs de l'Islande en pleine tempête. Un seul marin survit. Voici comment le plus célèbre explorateur français a disparu avec ses hommes, raconté par la presse de l'époque, et pourquoi la France lui a offert des funérailles nationales.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Le_Pourquoi_Pas_au_Havre%2C_mission_Charcot%2C_15_ao%C3%BBt_1908_-_btv1b6910834p.jpg",
   "date": "2026-12-05",
@@ -701,7 +771,7 @@
  },
  {
   "id": "prokofiev-retour-urss",
-  "titre": "Prokofiev, le compositeur qui est rentré chez Staline",
+  "titre": "Prokofiev rentre chez Staline",
   "chapeau": "En 1936, Sergueï Prokofiev, célèbre à Paris et à New York, s'installe pour de bon à Moscou avec sa famille. Quelques semaines plus tôt, la Pravda vient de foudroyer Chostakovitch. Voici l'histoire de ce retour à contre-courant, racontée par les mots du compositeur et les journaux de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg",
   "date": "2026-12-05",
@@ -711,7 +781,7 @@
  },
  {
   "id": "tolstoi-iasnaia-poliana",
-  "titre": "Tolstoï en son domaine : Iasnaïa Poliana, la maison qu'il a fini par fuir",
+  "titre": "Pourquoi Tolstoï a fui sa maison",
   "chapeau": "Il y est né, il y a enseigné aux enfants du village, il y a écrit Guerre et Paix. Puis, devenu prophète d'une vie sans propriété, Léon Tolstoï a vécu des années en désaccord avec les siens dans sa propre maison, jusqu'à la quitter une nuit de 1910. L'histoire de Iasnaïa Poliana, racontée par ceux qui l'ont vue.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/L.N.Tolstoy_Prokudin-Gorsky.jpg/960px-L.N.Tolstoy_Prokudin-Gorsky.jpg",
   "date": "2026-12-05",
@@ -721,7 +791,7 @@
  },
  {
   "id": "affaire-laconia",
-  "titre": "L'affaire du Laconia : quand un sous-marin allemand sauva ses victimes, puis reçut l'ordre de ne plus jamais le faire",
+  "titre": "Le Laconia, ou l’ordre de ne plus sauver",
   "chapeau": "En septembre 1942, au large de l'Afrique, un sous-marin allemand coule un paquebot britannique chargé de prisonniers italiens. Son capitaine tente alors de sauver les naufragés, jusqu'à ce qu'un avion américain les bombarde. L'ordre que l'amiral Dönitz donne ensuite le suivra jusqu'à Nuremberg.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/6_inch_gun_Laconia_March_1942_AWM_028101.jpg",
   "date": "2026-12-05",
@@ -731,7 +801,7 @@
  },
  {
   "id": "bailly-premier-maire-paris",
-  "titre": "Bailly, l'astronome devenu premier maire de Paris en 1789",
+  "titre": "Bailly, un savant à l’Hôtel de Ville",
   "chapeau": "Le 15 juillet 1789, au lendemain de la Bastille, une salle en effervescence fait d'un savant timide le premier maire de Paris. Il tend au roi les clés de la ville, lutte pour le pain, voit lyncher des hommes sous ses fenêtres, fait lever le drapeau rouge en 1791 et finit guillotiné en 1793. Son histoire, racontée par ses propres Mémoires et par le jugement qui l'a condamné.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Jean_Silvain_Bailly_Garneray_David_Alix_BNF_Gallica.jpg/960px-Jean_Silvain_Bailly_Garneray_David_Alix_BNF_Gallica.jpg",
   "date": "2026-12-05",
@@ -741,7 +811,7 @@
  },
  {
   "id": "conclave-viterbe",
-  "titre": "Viterbe, 1268-1271 : le conclave qui a duré presque trois ans",
+  "titre": "Trois ans sans pape",
   "chapeau": "À la mort du pape Clément IV, en novembre 1268, une vingtaine de cardinaux réunis à Viterbe, au nord de Rome, n'arrivent pas à s'entendre. L'Église reste sans chef près de trois ans. De cette crise sont nées les règles qui enferment encore les cardinaux à clé pour élire un pape.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/NoccoloAndMaffeoPoloWithGregoryX.JPG",
   "date": "2026-12-05",
@@ -751,7 +821,7 @@
  },
  {
   "id": "duchesse-de-chateauroux",
-  "titre": "La duchesse de Châteauroux, la favorite que Louis XV chassa puis pleura",
+  "titre": "Chassée puis pleurée par Louis XV",
   "chapeau": "En 1742, une jeune veuve prend la place de sa propre sœur dans le cœur de Louis XV. Deux ans plus tard, à Metz, le roi qu'on croit mourant doit la chasser publiquement pour recevoir la communion. Il la rappelle en novembre ; elle meurt en décembre, à vingt-sept ans. Voici l'histoire de Marie-Anne de Mailly-Nesle, racontée par ceux qui l'ont vue vivre.",
   "image": "data/histoire/images/duchesse-de-chateauroux.jpg",
   "date": "2026-12-05",
@@ -761,7 +831,7 @@
  },
  {
   "id": "genie-de-raphael",
-  "titre": "Raphaël, le jeune homme qui peignait la grâce",
+  "titre": "Raphaël, la gloire à trente-sept ans",
   "chapeau": "Fils d'un peintre d'Urbino, Raphaël arrive à Rome à vingt-cinq ans, décore les appartements du pape, dirige le chantier de Saint-Pierre, défend les ruines antiques et meurt à trente-sept ans, au sommet de sa gloire. Son histoire, racontée par ses propres lettres et par le biographe Vasari.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
   "date": "2026-12-05",
@@ -771,7 +841,7 @@
  },
  {
   "id": "guerre-apollinaire",
-  "titre": "La guerre d'Apollinaire : le poète étranger qui s'engagea pour la France (1914-1918)",
+  "titre": "Apollinaire, poète sous les obus",
   "chapeau": "En 1914, Guillaume Apollinaire, poète vedette de Paris, n'est même pas Français. Il s'engage pourtant, part au front, reçoit un éclat d'obus dans le crâne en 1916, puis meurt de la grippe deux jours avant l'armistice. Son histoire, racontée par ses propres poèmes et par les journaux de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/Apollinaire%2C_1916.jpg",
   "date": "2026-12-05",
@@ -781,7 +851,7 @@
  },
  {
   "id": "heroines-de-stalingrad",
-  "titre": "Les héroïnes de Stalingrad : les filles de la DCA, l'ouvrière Olga Kovaleva et une ville de femmes",
+  "titre": "Stalingrad, une ville de femmes",
   "chapeau": "En 1942, la plus grande bataille de la Seconde Guerre mondiale se joue dans une ville d'usines au bord de la Volga. Parmi ses défenseurs, des jeunes filles de la défense antiaérienne, des ouvrières, des habitantes restées sous les bombes. Voici ce qu'en disent les reporters et les journaux de l'époque, et ce qu'ils taisent.",
   "image": "data/histoire/images/heroines-de-stalingrad.jpg",
   "date": "2026-12-05",
@@ -791,7 +861,7 @@
  },
  {
   "id": "prosper-merimee",
-  "titre": "Prosper Mérimée, le faussaire qui sauva les monuments de France",
+  "titre": "Mérimée, faussaire et sauveur",
   "chapeau": "Il a commencé par se déguiser en comédienne espagnole et par tromper Pouchkine avec de faux chants slaves. Il a fini sénateur, ami d'une impératrice, après avoir passé vingt ans à sauver les églises de France. Voici Prosper Mérimée, l'auteur de Carmen, raconté par ses propres rapports et par ceux qui l'ont connu.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Prosper_M%C3%A9rim%C3%A9e_par_Simon-Jacques_Rochard.jpg",
   "date": "2026-12-05",
@@ -801,7 +871,7 @@
  },
  {
   "id": "cinquieme-symphonie-beethoven",
-  "titre": "La Cinquième Symphonie de Beethoven, créée dans un théâtre glacé en 1808",
+  "titre": "Beethoven, la Cinquième dans le froid",
   "chapeau": "Le 22 décembre 1808, à Vienne, Beethoven fait jouer pour la première fois sa symphonie en ut mineur, au milieu d'un concert de quatre heures, dans un froid glacial. Un témoin la trouve trop longue. Deux ans plus tard, une critique de journal en fait le modèle d'une nouvelle façon d'écouter la musique. Voici cette histoire, racontée par les textes de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/49/BeethovenSinfonia5autografo.jpg",
   "date": "2026-12-05",
@@ -811,7 +881,7 @@
  },
  {
   "id": "depouille-saint-louis",
-  "titre": "Le dernier voyage de Saint Louis : un roi bouilli, partagé et porté à dos d'homme",
+  "titre": "Le dernier voyage de Saint Louis",
   "chapeau": "En août 1270, Louis IX meurt de maladie devant Tunis. Pour rapporter son corps en France, on le fait bouillir pour en séparer les os. Son cœur et ses entrailles restent en Sicile ; ses os traversent la Méditerranée, l'Italie et les Alpes, avant que son fils ne les porte sur ses épaules jusqu'à Saint-Denis. Récit d'après les témoins de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Mort_de_Louis_IX_le_Saint.jpg",
   "date": "2026-12-05",
@@ -821,7 +891,7 @@
  },
  {
   "id": "eau-lourde-norvege-1943",
-  "titre": "La bataille de l'eau lourde : dix skieurs norvégiens contre la bombe d'Hitler",
+  "titre": "Des skieurs contre la bombe d'Hitler",
   "chapeau": "En février 1943, une poignée de Norvégiens descend de nuit une gorge enneigée pour faire sauter une usine perchée sur une falaise. Sa cible : un liquide rare dont les savants allemands ont besoin pour leurs recherches atomiques. Voici la bataille de l'eau lourde, racontée par la presse de l'époque, qui n'a d'abord rien compris à ce qui se passait.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Vemork_Hydroelectric_Plant_1935.jpg",
   "date": "2026-12-05",
@@ -831,7 +901,7 @@
  },
  {
   "id": "imperatrice-des-indes-1877",
-  "titre": "1877 : la reine Victoria proclamée impératrice des Indes devant les maharajas",
+  "titre": "Victoria, impératrice des Indes",
   "chapeau": "Le 1er janvier 1877, près de Delhi, soixante-trois princes indiens et un millier d'éléphants assistent à la proclamation de la reine Victoria comme impératrice des Indes. Derrière la fête se lit tout le système du Raj britannique : une Inde tenue avec l'appui des maharajas, au moment même où le sud meurt de faim.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/The_Imperial_Assemblage_at_Delhi%2C_1877.jpg",
   "date": "2026-12-05",
@@ -841,7 +911,7 @@
  },
  {
   "id": "petain-senile-proces-1945",
-  "titre": "Le maréchal Pétain était-il sénile ? Ce que montre le procès de 1945",
+  "titre": "Pétain jouait-il au vieillard ?",
   "chapeau": "À l'été 1945, un maréchal de 89 ans est jugé pour avoir gouverné la France sous l'occupation allemande. Il se tait, entend mal, semble parfois absent. Vieillard dépassé, ou accusé qui joue son rôle ? Les journaux de l'époque racontent un procès où l'âge de Pétain occupait tous les esprits.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Marshal_Petain_LCCN2014708508.jpg",
   "date": "2026-12-05",
@@ -851,7 +921,7 @@
  },
  {
   "id": "preparatifs-debarquement-1944",
-  "titre": "Les préparatifs du débarquement de Normandie : six mois de secret avant le 6 juin 1944",
+  "titre": "Où et quand débarquer ?",
   "chapeau": "Au début de 1944, tout le monde sait que les Alliés vont traverser la Manche. Personne ne sait où ni quand. Comment prépare-t-on en secret la plus grande invasion par mer de l'histoire, avec des ports en béton, une île coupée du monde et une météo capricieuse ? Récit à partir des journaux de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Eisenhower_d-day.jpg",
   "date": "2026-12-05",
@@ -861,7 +931,7 @@
  },
  {
   "id": "robert-merle-goncourt-1949",
-  "titre": "Robert Merle, prix Goncourt 1949 : le week-end de Dunkerque d'un inconnu",
+  "titre": "Robert Merle, le Goncourt de Dunkerque",
   "chapeau": "Le 5 décembre 1949, un professeur d'anglais de quarante et un ans, ancien prisonnier de guerre, reçoit le prix Goncourt pour son premier roman, « Week-end à Zuydcoote ». Il y raconte la débâcle de juin 1940 sur les plages de Dunkerque, un sujet que la France voulait oublier. Récit de cette journée par les journaux du lendemain, et du monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dunkirk_26-29_May_1940_C1718.jpg",
   "date": "2026-12-05",
@@ -871,7 +941,7 @@
  },
  {
   "id": "velocipede-1868",
-  "titre": "La folie du vélocipède : quand Paris apprit à rouler sur deux roues (1867-1869)",
+  "titre": "La folie du vélocipède",
   "chapeau": "Entre 1867 et 1869, une machine à pédales d'abord jugée ridicule devient la passion de Paris. Première course à Saint-Cloud, premier Paris-Rouen, premiers fabricants : la naissance du cyclisme, racontée par les passionnés et les journaux de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/La_premi%C3%A8re_course_de_v%C3%A9locip%C3%A8des_%C3%A0_Saint-Cloud%2C_le_31_mai_1868_%28%27L%27Illustration%27%2C_6_juin_1868%29.jpg",
   "date": "2026-12-05",
@@ -881,7 +951,7 @@
  },
  {
   "id": "amelia-earhart",
-  "titre": "Amelia Earhart, la passagère devenue icône de l'aviation",
+  "titre": "Amelia Earhart, de passagère à pilote",
   "chapeau": "En 1928, une travailleuse sociale de Boston traverse l'Atlantique en avion comme simple passagère et devient célèbre du jour au lendemain. Il lui faudra quatre ans pour prouver qu'elle mérite sa gloire, et neuf pour disparaître dans le Pacifique. Voici l'histoire d'Amelia Earhart, racontée par les journaux de son temps et par ses propres souvenirs.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Amelia_Earhart_awaits_transatlantic_flight_1928.jpg",
   "date": "2026-12-05",
@@ -891,7 +961,7 @@
  },
  {
   "id": "balzac-visionnaire",
-  "titre": "Honoré de Balzac, le visionnaire qui a fait concurrence à l'état civil",
+  "titre": "Balzac contre l’état civil",
   "chapeau": "Imprimeur ruiné, chasseur de trésors malchanceux, buveur de café acharné : Honoré de Balzac a raté presque toutes ses affaires, sauf une. En faisant revenir ses personnages d'un roman à l'autre, il a bâti une société entière sur le papier. Voici son histoire, racontée par sa sœur, ses amis et lui-même.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Balzac_by_Bisson_daguerrotype_original.jpg",
   "date": "2026-12-05",
@@ -901,7 +971,7 @@
  },
  {
   "id": "brazzaville-1940",
-  "titre": "Brazzaville, 1940 : quand une ville d'Afrique centrale devient la capitale de la France libre",
+  "titre": "Brazzaville, capitale de la France libre",
   "chapeau": "À l'automne 1940, la France est vaincue et occupée. Le général de Gaulle, qui refuse la défaite, n'a qu'un bureau à Londres. Il lui faut un morceau de France à lui. Il le trouve au cœur de l'Afrique, sur les bords du fleuve Congo. Voici comment Brazzaville est devenue, pendant quelques années, la capitale de la France qui continuait la guerre, racontée par les journaux officiels et la presse de l'époque.",
   "image": "data/histoire/images/brazzaville-1940.jpg",
   "date": "2026-12-05",
@@ -911,7 +981,7 @@
  },
  {
   "id": "gaekwar-baroda-durbar-1911",
-  "titre": "L'Inde des maharajas : le salut du gaekwar de Baroda au durbar de Delhi",
+  "titre": "Le maharaja qui tourna le dos au roi",
   "chapeau": "Le 12 décembre 1911, à Delhi, 165 princes indiens couverts de joyaux défilent devant George V, roi d'Angleterre et empereur des Indes. L'un d'eux s'incline une seule fois, puis tourne le dos. Toute l'Inde des maharajas tient dans ce geste : leur splendeur, leur pouvoir réel, et la laisse britannique qu'ils portent au cou.",
   "image": "data/histoire/images/gaekwar-baroda-durbar-1911.jpg",
   "date": "2026-12-05",
@@ -921,7 +991,7 @@
  },
  {
   "id": "mesmer-magnetisme-animal",
-  "titre": "Mesmer, illuminé ou précurseur ? Le magnétiseur que Franklin et Lavoisier ont mis à l'épreuve",
+  "titre": "Mesmer face à Franklin et Lavoisier",
   "chapeau": "À Paris, dans les années 1780, un médecin venu de Vienne fait tomber des foules en convulsions autour d'une cuve de bois. Il dit manier un fluide invisible. En 1784, Louis XVI charge les plus grands savants du royaume de vérifier. Leur enquête invente au passage une méthode que la médecine utilise encore.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/%22Le_Baquet_de_Mesmer%22_Wellcome_M0006352.jpg/960px-%22Le_Baquet_de_Mesmer%22_Wellcome_M0006352.jpg",
   "date": "2026-12-05",
@@ -931,7 +1001,7 @@
  },
  {
   "id": "michele-sindona",
-  "titre": "Michele Sindona, le banquier de la mafia qui faisait chanter l'Italie",
+  "titre": "Sindona, le banquier de la mafia",
   "chapeau": "Dans les années 1970, un financier sicilien gère l'argent du Vatican, finance le parti au pouvoir et possède une banque à New York. Quand son empire s'écroule, il menace, fait abattre l'avocat qui fouille ses comptes et simule son propre enlèvement. Son histoire, racontée par les documents de l'époque, ouvre la porte de l'Italie secrète.",
   "image": null,
   "date": "2026-12-05",
@@ -941,7 +1011,7 @@
  },
  {
   "id": "tsutomu-yamaguchi",
-  "titre": "Tsutomu Yamaguchi, l'homme qui a survécu à Hiroshima puis à Nagasaki",
+  "titre": "Survivant d'Hiroshima, puis de Nagasaki",
   "chapeau": "Le 6 août 1945, un ingénieur de Nagasaki en mission à Hiroshima est brûlé par la première bombe atomique. Trois jours plus tard, rentré chez lui, il voit tomber la seconde. Voici l'histoire de Tsutomu Yamaguchi, longtemps silencieux, reconnu officiellement en 2009 comme survivant des deux bombes, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Nagasakibomb.jpg",
   "date": "2026-12-05",
@@ -951,7 +1021,7 @@
  },
  {
   "id": "verdi-risorgimento",
-  "titre": "Giuseppe Verdi et le Risorgimento : « VIVA VERDI », ou comment un compositeur devint le cri d'une nation",
+  "titre": "« Viva Verdi », un cri de ralliement",
   "chapeau": "En 1859, les Italiens écrivent sur les murs le nom de leur compositeur favori pour acclamer, en code, un roi d'Italie qui n'existe pas encore. Derrière la légende de Nabucco, les lettres de Giuseppe Verdi racontent un patriote méfiant, témoin de la révolution de 1848, admirateur de Cavour et député malgré lui.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/V_E_R_D_I.jpg",
   "date": "2026-12-05",
@@ -961,7 +1031,7 @@
  },
  {
   "id": "abbe-dubois",
-  "titre": "L'abbé Dubois, du collège de Brive au chapeau de cardinal",
+  "titre": "L’abbé Dubois, de valet à cardinal",
   "chapeau": "Fils d'un chirurgien de province, ancien domestique de collège, Guillaume Dubois devient le précepteur du futur régent, puis son ministre, archevêque, cardinal et premier ministre de France. Son ascension, racontée par ses contemporains, admirateurs comme ennemis, éclaire le monde de la Régence.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Hyacinthe_Rigaud_-_Portrait_of_Cardinal_Guillaume_Dubois_-_1967.17_-_Cleveland_Museum_of_Art.jpg",
   "date": "2026-12-05",
@@ -971,7 +1041,7 @@
  },
  {
   "id": "coup-etat-chili-1973",
-  "titre": "Chili, 11 septembre 1973 : le jour où les avions ont bombardé le palais présidentiel",
+  "titre": "Chili, l’autre 11 Septembre",
   "chapeau": "Le 11 septembre 1973, l'armée chilienne renverse le président élu Salvador Allende. Avant midi, des avions de chasse visent le palais de La Moneda à Santiago ; le soir, Allende est mort et quatre généraux gouvernent. Dix-sept ans de régime militaire commencent, sous le général Augusto Pinochet. Voici ce que disent les textes signés ce jour-là, et le monde qui les explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Golpe_de_Estado_1973.jpg",
   "date": "2026-12-05",
@@ -981,7 +1051,7 @@
  },
  {
   "id": "domaine-de-trianon",
-  "titre": "Trianon, le refuge des rois au fond du parc de Versailles",
+  "titre": "Trianon, l'échappée des rois",
   "chapeau": "En 1668, Louis XIV rase un village pour y bâtir une maison de repos. En un siècle, Trianon devient un palais de faïence, puis de marbre, une maison des serres et enfin le domaine privé de Marie-Antoinette. Voici l'histoire de ce lieu, racontée par ceux qui l'ont vu, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Vue_en_perspective_du_Trianon_de_Porcelaine%2C_du_c%C3%B4t%C3%A9_de_l%27entr%C3%A9e_par_une_membre_du_Famille_des_Perelle.jpg",
   "date": "2026-12-05",
@@ -991,7 +1061,7 @@
  },
  {
   "id": "duel-pouchkine",
-  "titre": "Le duel de Pouchkine : la mort du plus grand poète russe dans la neige de 1837",
+  "titre": "Le dernier duel de Pouchkine",
   "chapeau": "En février 1837, Alexandre Pouchkine, le poète le plus célèbre de Russie, est blessé à mort dans un duel contre un jeune officier français, Georges d'Anthès. Rumeurs, lettres anonymes, honneur blessé : voici l'histoire racontée à partir du dossier du procès militaire et de la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg",
   "date": "2026-12-05",
@@ -1001,7 +1071,7 @@
  },
  {
   "id": "gudrid-exploratrice-viking",
-  "titre": "Gudrid, l'Islandaise qui a accouché en Amérique cinq siècles avant Colomb",
+  "titre": "Gudrid, mère en Amérique avant Colomb",
   "chapeau": "Vers l'an 1000, une jeune Islandaise survit à une traversée meurtrière, perd un mari au Groenland, part s'installer en Amérique du Nord avec le second et y met au monde un fils. Elle finira religieuse en Islande après un pèlerinage vers Rome. Voici l'histoire de Gudrid, d'après les sagas islandaises, avec leurs contradictions.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Eir%C3%ADks_Saga_manuscript.jpg",
   "date": "2026-12-05",
@@ -1011,7 +1081,7 @@
  },
  {
   "id": "kamikazes-1944-1945",
-  "titre": "Les kamikazes : dix mois de « vent divin » dans le Pacifique (1944-1945)",
+  "titre": "Kamikazes, le « vent divin »",
   "chapeau": "À l'automne 1944, le Japon perd la guerre du Pacifique. Sa marine invente alors une arme désespérée : des pilotes qui s'écrasent volontairement sur les navires ennemis. Voici l'histoire des kamikazes, racontée par l'officier japonais qui les a organisés, par le bilan américain d'après-guerre et par la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/USS_Bunker_Hill_hit_by_two_Kamikazes.jpg",
   "date": "2026-12-05",
@@ -1021,7 +1091,7 @@
  },
  {
   "id": "kessel-druon-chant-des-partisans",
-  "titre": "Joseph Kessel et Maurice Druon : comment deux exilés de Londres ont écrit le Chant des partisans",
+  "titre": "Qui a écrit le Chant des partisans ?",
   "chapeau": "En 1943, dans une Angleterre en guerre, un romancier célèbre et son neveu de vingt-quatre ans écrivent en quelques heures les paroles d'une chanson destinée à la France occupée. Quelques mois plus tard, elle circule déjà, imprimée sans nom d'auteur, dans une revue clandestine. Voici l'histoire du Chant des partisans, de ses deux auteurs, et du monde qui l'a rendu nécessaire.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Joseph_Kessel_prix_du_roman_-_Photo_BNF_prov_Meurisse_1927.jpg",
   "date": "2026-12-05",
@@ -1031,7 +1101,7 @@
  },
  {
   "id": "marie-de-medicis",
-  "titre": "Marie de Médicis, la reine mère qui s'évada par la fenêtre",
+  "titre": "La reine qui s'évada par la fenêtre",
   "chapeau": "Florentine devenue reine de France, régente après l'assassinat d'Henri IV, Marie de Médicis a gouverné le royaume sept ans avant d'être chassée par son propre fils. Évasion nocturne, guerres familiales, journée des Dupes : voici son histoire, racontée par ceux qui l'ont vue, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Peter_Paul_Rubens_-_Marie_de_M%C3%A9dici%2C_Queen_of_France_-_WGA20364.jpg",
   "date": "2026-12-05",
@@ -1041,7 +1111,7 @@
  },
  {
   "id": "alain-poher-interim",
-  "titre": "Alain Poher, le sénateur qui a gouverné deux fois la France par intérim (1969 et 1974)",
+  "titre": "Alain Poher, deux fois président par intérim",
   "chapeau": "En 1969, de Gaulle démissionne ; en 1974, Pompidou meurt. Les deux fois, c'est le président du Sénat, Alain Poher, qui prend la tête de l'État en attendant une élection. La première fois, ce centriste inconnu a même failli rester. Voici son histoire, racontée par les documents de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c9/23.04.1969._A_Poher._G._Monnerville._L._Eckoute._%281969%29_-_53Fi3441.jpg/960px-23.04.1969._A_Poher._G._Monnerville._L._Eckoute._%281969%29_-_53Fi3441.jpg",
   "date": "2026-12-05",
@@ -1051,7 +1121,7 @@
  },
  {
   "id": "castrats-frasques-legendes",
-  "titre": "Frasques et légendes des castrats, les stars mutilées de l'opéra",
+  "titre": "Castrats, les stars mutilées",
   "chapeau": "Au XVIIIe siècle, l'Europe se passionne pour des chanteurs castrés enfants, payés des fortunes, moqués et soupçonnés de toutes les aventures. De Farinelli, qui chanta dix ans les mêmes airs pour un roi d'Espagne, au pape qui aurait répondu « qu'on le castre mieux », voici ce que les témoins de l'époque racontent vraiment.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Jacopo_Amigoni_%E2%80%93_Ritratto_di_Farinelli.jpg",
   "date": "2026-12-05",
@@ -1061,7 +1131,7 @@
  },
  {
   "id": "faux-eveque-agra",
-  "titre": "Le faux évêque d'Agra, le curé breton qui a trompé l'armée vendéenne",
+  "titre": "Le faux évêque de la Vendée",
   "chapeau": "En mai 1793, un inconnu se présente aux insurgés vendéens comme évêque envoyé par Rome. Ils l'accueillent au son des cloches et en font le président de leur gouvernement. C'était un simple curé de Dol. Voici l'histoire de Guillot de Folleville, racontée par ceux qui l'ont côtoyé, et le monde qui l'explique.",
   "image": "data/histoire/images/faux-eveque-agra.jpg",
   "date": "2026-12-05",
@@ -1071,7 +1141,7 @@
  },
  {
   "id": "grand-smog-londres-1952",
-  "titre": "Le grand smog de Londres : quatre jours de brouillard, des milliers de morts",
+  "titre": "Quand l'air de Londres a tué",
   "chapeau": "En décembre 1952, un brouillard chargé de fumée de charbon recouvre Londres pendant quatre jours. Sur le moment, on parle de trains bloqués et de rues invisibles. Quelques semaines plus tard, les registres révèlent des milliers de morts. Voici comment la capitale britannique a découvert que son air pouvait tuer, raconté par les dépêches et les débats parlementaires de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg",
   "date": "2026-12-05",
@@ -1081,7 +1151,7 @@
  },
  {
   "id": "la-condamine-amazone-1743",
-  "titre": "La Condamine sur l'Amazone : le savant qui rentra de l'équateur par le fleuve (1743)",
+  "titre": "La Condamine descend l’Amazone",
   "chapeau": "En 1743, après huit ans passés dans les Andes à mesurer la forme de la Terre, l'académicien Charles-Marie de La Condamine rentre en France en descendant l'Amazone sur plus de quatre mille kilomètres. Gorges, pirogues, caoutchouc, curare, légende des Amazones et épidémie de variole : voici son voyage, raconté par lui-même, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/58/Carte_du_D%C3%A9troit_appel%C3%A9_Pongo_de_Mans%C3%A9rich%C3%A9_dans_le_Maragnon_ou_la_Rivi%C3%A8re_des_Amazones_entre_Sant-Yago_et_Borja_o%C3%B9_le_lit_du_fleuve_se_r%C3%A9tr%C3%A9cit_de_250_toises_%C3%A0_25_toises_-_btv1b8596519g.jpg/1280px-thumbnail.jpg",
   "date": "2026-12-05",
@@ -1091,7 +1161,7 @@
  },
  {
   "id": "laetitia-toureaux",
-  "titre": "Laetitia Toureaux, le meurtre sans témoin du métro de Paris (1937)",
+  "titre": "Meurtre en première classe",
   "chapeau": "Le 16 mai 1937, une veuve de trente ans est poignardée dans une voiture de première classe du métro, entre deux stations, sous les yeux de personne. L'enquête bute en huit jours, puis le nom de la victime est associé à la Cagoule. Voici l'affaire racontée par la presse de l'époque, et le Paris qui l'explique.",
   "image": null,
   "date": "2026-12-05",
@@ -1101,7 +1171,7 @@
  },
  {
   "id": "schubert-ami-franz",
-  "titre": "Schubert, « l'ami Franz » : le compositeur que ses copains ont porté jusqu'au bout",
+  "titre": "Schubert, sauvé par ses amis",
   "chapeau": "Petit, myope, sans argent, Franz Schubert a écrit plus de six cents chansons dans la Vienne surveillée de Metternich. Il a vécu chez ses amis, joué pour eux, et c'est par eux que son œuvre a survécu. Son histoire, de l'internat impérial à la tombe voisine de Beethoven, racontée par ses lettres et les souvenirs de ses proches.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gesellschaftsspiel_in_Atzenbrugg.jpg",
   "date": "2026-12-05",
@@ -1111,7 +1181,7 @@
  },
  {
   "id": "vigee-le-brun",
-  "titre": "Élisabeth Vigée Le Brun, la peintre de la reine qui dut fuir la Révolution",
+  "titre": "Vigée Le Brun, la peintre en fuite",
   "chapeau": "Orpheline de père à douze ans, elle gagne sa vie avec ses pinceaux à seize, force les portes de l'Académie royale en 1783 et devient la portraitiste de Marie-Antoinette. En octobre 1789, elle fuit Paris en diligence. Son histoire, racontée par elle-même, par son mari et par le catalogue du Salon.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/Self-portrait_in_a_Straw_Hat_by_Elisabeth-Louise_Vig%C3%A9e-Lebrun.jpg",
   "date": "2026-12-05",
@@ -1121,7 +1191,7 @@
  },
  {
   "id": "andre-tardieu",
-  "titre": "André Tardieu, l'homme qui voulait réparer la République",
+  "titre": "André Tardieu contre la République des crises",
   "chapeau": "Au début des années 1930, la France change de gouvernement tous les neuf mois. Un ancien chef du gouvernement, André Tardieu, accuse le système et ses propres électeurs, et propose dissolution, référendum et vote des femmes. Rejeté de son vivant, il annonçait plusieurs règles d'aujourd'hui.",
   "image": "data/histoire/images/andre-tardieu.jpg",
   "date": "2026-12-05",
@@ -1131,7 +1201,7 @@
  },
  {
   "id": "chevalier-bayard",
-  "titre": "Le chevalier Bayard, l'homme qui refusait de tourner le dos",
+  "titre": "Bayard, sans peur et sans reproche",
   "chapeau": "Au printemps 1524, sur une route du Piémont, un capitaine français tombe de cheval, la colonne brisée par une balle d'arquebuse. Ses ennemis eux-mêmes viennent pleurer sur son corps. Voici Bayard, le « chevalier sans peur et sans reproche », raconté par ceux qui l'ont connu, avec ce que leurs récits embellissent.",
   "image": "data/histoire/images/chevalier-bayard.jpg",
   "date": "2026-12-05",
@@ -1141,7 +1211,7 @@
  },
  {
   "id": "jeunesse-proust",
-  "titre": "La jeunesse de Marcel Proust : l'enfant malade, le mondain moqué et le duel de 1897",
+  "titre": "Proust avant Proust",
   "chapeau": "Né en 1871 dans un Paris tout juste sorti de la guerre, asthmatique dès l'enfance, Marcel Proust passe pour un snob de salon. Son premier livre, en 1896, est raillé ; un an plus tard, il se bat en duel au pistolet. Récit d'une jeunesse qui annonce À la recherche du temps perdu.",
   "image": "data/histoire/images/jeunesse-proust.jpg",
   "date": "2026-12-05",
@@ -1151,7 +1221,7 @@
  },
  {
   "id": "natalie-wood",
-  "titre": "Natalie Wood, de l'enfant star à la nuit de Catalina",
+  "titre": "Qu'est-il arrivé à Natalie Wood ?",
   "chapeau": "Elle tourne depuis l'âge de cinq ans. Rebelle aux côtés de James Dean, Maria de West Side Story, elle est l'une des rares enfants stars devenues grandes actrices. En novembre 1981, on la retrouve noyée au large d'une île de Californie. Voici sa vie, le Hollywood qui l'a fabriquée, et une mort toujours classée « indéterminée ».",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Natalie_Wood_reviewing_contract_approval.jpg",
   "date": "2026-12-05",
@@ -1161,7 +1231,7 @@
  },
  {
   "id": "naufrage-semillante",
-  "titre": "La Sémillante, la frégate qui a disparu avec 700 hommes entre la Corse et la Sardaigne",
+  "titre": "La Sémillante, aucun survivant",
   "chapeau": "Le 15 février 1855, une frégate qui emmène des soldats vers la guerre de Crimée s'écrase sur les îlots Lavezzi, au sud de la Corse, en pleine tempête. Aucun survivant. Voici ce que racontent les rapports des sauveteurs, et comment Alphonse Daudet en a fait une légende.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Monument_comm%C3%A9moratif_%C3%A0_la_S%C3%A9millante-gravure.jpg",
   "date": "2026-12-05",
@@ -1171,7 +1241,7 @@
  },
  {
   "id": "princesse-palatine",
-  "titre": "La Princesse Palatine, l'Allemande qui épousa le frère de Louis XIV",
+  "titre": "La Palatine, une Allemande à Versailles",
   "chapeau": "En 1671, une princesse allemande de dix-neuf ans épouse Monsieur, le frère unique de Louis XIV, un homme qui préfère les bijoux et les jeunes gens. Trente ans de cour, une gifle restée célèbre, des milliers de lettres d'une franchise rare : voici l'histoire de la Princesse Palatine, racontée avec ses propres mots et ceux de Saint-Simon.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Elisabeth_Charlotte_of_the_Palatinate%2C_Duchess_of_Orl%C3%A9ans_%28Rigaud%2C_1713%29.jpg",
   "date": "2026-12-05",
@@ -1181,7 +1251,7 @@
  },
  {
   "id": "revolte-cabochiens-1413",
-  "titre": "La révolte des Cabochiens : quand les bouchers ont tenu Paris (1413)",
+  "titre": "Quand les bouchers tenaient Paris",
   "chapeau": "Au printemps 1413, sous un roi fou, des bouchers et des écorcheurs prennent le contrôle de Paris, arrêtent des princes chez le dauphin et imposent une grande réforme du royaume. En août, la même foule les chasse. Voici leur histoire, racontée par trois témoins de l'époque.",
   "image": "data/histoire/images/revolte-cabochiens-1413.jpg",
   "date": "2026-12-05",
@@ -1191,7 +1261,7 @@
  },
  {
   "id": "tresor-tubantia",
-  "titre": "Le trésor du Tubantia : le paquebot neutre torpillé en 1916 et la rumeur d'or dans les fromages",
+  "titre": "De l'or caché dans des fromages ?",
   "chapeau": "En mars 1916, un paquebot hollandais, pays neutre, saute en pleine nuit dans la mer du Nord. Mine ou torpille ? Des débris de laiton finissent par accuser l'Allemagne. Puis, après la guerre, des chasseurs de trésor affirment qu'il emportait un million de livres en or caché dans des fromages. Voici l'histoire, et ce que les journaux de l'époque permettent vraiment d'affirmer.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gelria_Tubantia_colour_postcard.jpg",
   "date": "2026-12-05",
@@ -1201,7 +1271,7 @@
  },
  {
   "id": "augustus-earle-tristan-da-cunha",
-  "titre": "Tristan da Cunha : le peintre oublié huit mois sur l'île la plus isolée du monde",
+  "titre": "Oublié sur Tristan da Cunha",
   "chapeau": "En 1824, le peintre anglais Augustus Earle descend à terre quelques heures sur Tristan da Cunha, en plein Atlantique Sud. Son navire repart sans lui. Huit mois durant, il partage la vie d'une poignée de colons et guette des voiles qui ne s'arrêtent pas. Son journal raconte aussi le naufrage du Blenden Hall sur l'île voisine, l'Inaccessible.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Augustus_Earle%2C_%28Self_Portrait%29_Solitude%2C_Tristan_da_Cunha%2C_1824.jpg",
   "date": "2026-12-05",
@@ -1211,7 +1281,7 @@
  },
  {
   "id": "derniers-mois-churchill",
-  "titre": "Les derniers mois de Churchill : du dernier siège aux Communes à l'église de Bladon",
+  "titre": "Les derniers mois de Churchill",
   "chapeau": "Juillet 1964 : à 89 ans, Winston Churchill quitte la Chambre des communes, où il siège depuis 1900. Six mois plus tard, après ses 90 ans et une dernière maladie, il meurt, et le monde entier suit ses funérailles. Voici ces derniers mois, racontés par les documents de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Vlaggen_halfstok_voor_Churchill_in_Amsterdam_op_Churchilllaan%2C_Bestanddeelnr_917-3693.jpg",
   "date": "2026-12-05",
@@ -1221,7 +1291,7 @@
  },
  {
   "id": "gengis-khan-horde-d-or",
-  "titre": "Gengis Khan et la Horde d'or, vus par les moines qui sont allés chez Batu",
+  "titre": "Deux moines chez les Mongols",
   "chapeau": "Au XIIIe siècle, un chef de clan de la steppe, Gengis Khan, forge la plus grande armée de cavaliers du monde. Son petit-fils Batu ravage la Russie, fait trembler l'Europe et s'installe sur la Volga, où naît la Horde d'or. Deux moines envoyés par le pape et par Saint Louis sont allés le voir : voici ce qu'ils ont raconté.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/35/YuanEmperorAlbumGenghisPortrait.jpg",
   "date": "2026-12-05",
@@ -1231,7 +1301,7 @@
  },
  {
   "id": "grimod-de-la-reyniere",
-  "titre": "Grimod de La Reynière, l'inventeur de la critique gastronomique",
+  "titre": "L'homme qui inventa la critique culinaire",
   "chapeau": "Dans le Paris de Napoléon, un fils de financier excentrique publie un petit guide des bonnes adresses, puis réunit chaque mardi un jury qui juge pâtés et liqueurs à table. Voici comment Grimod de La Reynière a inventé la critique gastronomique, racontée par ses propres livres et par une contemporaine, et le monde qui l'explique.",
   "image": "data/histoire/images/grimod-de-la-reyniere.jpg",
   "date": "2026-12-05",
@@ -1241,7 +1311,7 @@
  },
  {
   "id": "naissance-de-venus-botticelli",
-  "titre": "La Naissance de Vénus : comment Botticelli a fait sortir une déesse nue de l'écume",
+  "titre": "Qui a commandé la Vénus de Botticelli ?",
   "chapeau": "Vers 1485, à Florence, Sandro Botticelli peint une déesse nue, grandeur nature, debout sur un coquillage. Aucun contrat, aucune lettre ne nous dit qui l'a commandée. Mais deux vieux textes grecs et un poème florentin inachevé racontent d'où vient cette image, devenue l'une des plus célèbres du monde.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg/960px-Sandro_Botticelli_-_La_nascita_di_Venere_-_Google_Art_Project_-_edited.jpg",
   "date": "2026-12-05",
@@ -1251,7 +1321,7 @@
  },
  {
   "id": "pari-lenine-1917",
-  "titre": "Le pari insensé de Lénine : de l'exil au pouvoir en sept mois (1917)",
+  "titre": "Le pari insensé de Lénine",
   "chapeau": "En avril 1917, un exilé traverse l'Allemagne ennemie pour rentrer en Russie. La presse le moque, ses propres camarades doutent de lui. En novembre, il gouverne le plus grand pays du monde. Voici le pari de Lénine, raconté par des témoins de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Manifestation_of_war_veterans_and_invalids_in_Petrograd_on_Apr_17_1917_against_Lenin_arrival.jpg",
   "date": "2026-12-05",
@@ -1261,7 +1331,7 @@
  },
  {
   "id": "prince-de-ligne",
-  "titre": "Le prince de Ligne, l'homme le plus charmant d'une Europe qui s'écroulait",
+  "titre": "Le prince de Ligne, charmeur d'Europe",
   "chapeau": "Soldat à vingt ans, ami de Marie-Antoinette, compagnon de voyage de Catherine II, ruiné par la Révolution, il meurt à Vienne en plein congrès des rois. Voici la vie du prince de Ligne, racontée par ses propres lettres et par deux amis qui l'ont vu vivre et mourir.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Josef_Grassi_%281758-1838%29_-_Charles_Joseph%2C_prince_de_Ligne_-_P599_-_The_Wallace_Collection.jpg",
   "date": "2026-12-05",
@@ -1271,7 +1341,7 @@
  },
  {
   "id": "shakespeare-retraite",
-  "titre": "Shakespeare à la retraite : les dernières années du dramaturge à Stratford",
+  "titre": "Shakespeare et son deuxième meilleur lit",
   "chapeau": "Vers quarante-sept ans, l'auteur le plus joué de Londres s'éloigne de la scène et rentre dans sa petite ville natale. Maison à Londres, querelle de clôtures, testament au « deuxième meilleur lit » : voici ses dernières années, d'après les rares documents de l'époque, et le monde qui les explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Shakespeare_signature_6.JPG",
   "date": "2026-12-05",
@@ -1281,7 +1351,7 @@
  },
  {
   "id": "claude-des-armoises",
-  "titre": "Claude des Armoises, la fausse Jeanne d'Arc",
+  "titre": "La femme qui se disait Jeanne d’Arc",
   "chapeau": "Cinq ans après le bûcher de Rouen, une jeune femme se présente près de Metz comme Jeanne d'Arc. Ses frères la reconnaissent, un chevalier l'épouse, Orléans la couvre d'argent. De 1436 à 1440, elle tient son rôle, jusqu'à être exposée devant le peuple de Paris. Voici son histoire, telle que la racontent les documents de son temps.",
   "image": "data/histoire/images/claude-des-armoises.jpg",
   "date": "2026-12-05",
@@ -1291,7 +1361,7 @@
  },
  {
   "id": "duc-duchesse-bourgogne",
-  "titre": "Le duc et la duchesse de Bourgogne, le couple qui devait régner après Louis XIV",
+  "titre": "Bourgogne, le couple qui ne régna pas",
   "chapeau": "En 1696, une fillette de dix ans quitte Turin pour épouser le petit-fils de Louis XIV. Quinze ans plus tard, elle est la joie de Versailles et son mari l'héritier du trône. En février 1712, une maladie foudroyante les emporte tous deux à six jours d'écart. Voici leur histoire, racontée par deux courtisans qui les ont vus vivre et mourir.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Marie_Ad%C3%A9la%C3%AFde_de_Savoie_%281685%E2%80%931712%29%2C_Duchesse_de_Bourgogne_MET_DP317663.jpg",
   "date": "2026-12-05",
@@ -1301,7 +1371,7 @@
  },
  {
   "id": "fragonard",
-  "titre": "Fragonard, le peintre du bonheur",
+  "titre": "Fragonard, le peintre du baiser volé",
   "chapeau": "Promis aux honneurs de l'Académie après un triomphe au Salon de 1765, Jean-Honoré Fragonard choisit de peindre des balançoires, des baisers volés et des jardins pour de riches particuliers. Voici sa vie racontée par trois témoins de son temps, et le monde qui l'a porté puis oublié.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Fragonard%2C_The_Swing.jpg",
   "date": "2026-12-05",
@@ -1311,7 +1381,7 @@
  },
  {
   "id": "helie-de-saint-marc",
-  "titre": "Hélie de Saint Marc, du camp de Buchenwald au putsch d'Alger",
+  "titre": "Hélie de Saint Marc, de Buchenwald au putsch",
   "chapeau": "Résistant à 19 ans, déporté, officier de la Légion en Indochine et en Algérie, il engage son régiment dans le putsch des généraux en avril 1961. Condamné à dix ans de réclusion, gracié, il finira grand-croix de la Légion d'honneur. Voici son parcours, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Buchenwald_Slave_Laborers_Liberation.jpg",
   "date": "2026-12-05",
@@ -1321,7 +1391,7 @@
  },
  {
   "id": "jacquerie-des-pitauds",
-  "titre": "La jacquerie des Pitauds : quand le sud-ouest se souleva contre l'impôt sur le sel (1548)",
+  "titre": "Les Pitauds, révoltés du sel",
   "chapeau": "En 1548, des dizaines de milliers de paysans de Saintonge et d'Angoumois prennent les armes contre les agents de la gabelle, l'impôt sur le sel. La révolte gagne Bordeaux, où le représentant du roi est tué. La réponse royale sera terrible. Voici cette histoire, racontée par les documents de l'époque, et le monde qui l'explique.",
   "image": "data/histoire/images/jacquerie-des-pitauds.jpg",
   "date": "2026-12-05",
@@ -1331,7 +1401,7 @@
  },
  {
   "id": "messie-haendel-dublin",
-  "titre": "Le Messie de Haendel, né à Dublin pour libérer des prisonniers",
+  "titre": "Le Messie de Haendel, né à Dublin",
   "chapeau": "En 1741, Haendel, dont les opéras ne font plus recette à Londres, écrit en trois semaines un oratorio sur des versets de la Bible. Il le crée à Dublin le 13 avril 1742, devant plus de sept cents personnes, au profit des prisonniers pour dettes et des hôpitaux. Voici cette première, racontée par les journaux et les lettres de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/71/Messiah-titlepage.jpg",
   "date": "2026-12-05",
@@ -1341,7 +1411,7 @@
  },
  {
   "id": "mort-josephine-malmaison",
-  "titre": "La mort de Joséphine : six jours à la Malmaison, au printemps 1814",
+  "titre": "Les derniers jours de Joséphine",
   "chapeau": "Deux mois après la chute de Napoléon, son ancienne épouse reçoit le tsar et le roi de Prusse dans son château près de Paris. Une semaine plus tard, elle est morte. Voici les derniers jours de Joséphine, racontés par sa femme de chambre et par les journaux de 1814, et le monde bouleversé qui les explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Pierre-Paul_Prud%27hon_001.jpg/960px-Pierre-Paul_Prud%27hon_001.jpg",
   "date": "2026-12-05",
@@ -1351,7 +1421,7 @@
  },
  {
   "id": "mort-marilyn-monroe-1962",
-  "titre": "La mort de Marilyn Monroe : ce que disaient les journaux de 1962",
+  "titre": "La dernière nuit de Marilyn Monroe",
   "chapeau": "Le 5 août 1962, Marilyn Monroe est retrouvée morte dans sa maison de Los Angeles. Accident, suicide ? Les dépêches de l'époque suivent l'enquête jour après jour jusqu'au verdict du coroner, puis la justice rouvre le dossier vingt ans plus tard. Récit des faits établis, et de la légende qui a poussé autour.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Marilyn_Monroe_sings_several_songs_for_an_estimated_13%2C000_men_of_the_First_Marine_Division_HD-SN-99-03126.jpg",
   "date": "2026-12-05",
@@ -1361,7 +1431,7 @@
  },
  {
   "id": "cite-interdite-1420",
-  "titre": "Aux origines de la Cité interdite : le palais d'un usurpateur (Pékin, 1406-1420)",
+  "titre": "La Cité interdite, palais d’un usurpateur",
   "chapeau": "En 1406, un empereur chinois qui a pris le trône par la force envoie chercher des arbres géants à l'autre bout du pays. Quinze ans plus tard, un ambassadeur venu d'Afghanistan entre dans son « Nouveau Palais » et n'en revient pas. Quelques mois après, la foudre l'incendie. Voici la naissance de la Cité interdite, racontée par les annales de la cour et par ce témoin étranger.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Forbidden_City_BM_1881%2C1210%2C0.87.CH.jpg",
   "date": "2026-12-05",
@@ -1371,7 +1441,7 @@
  },
  {
   "id": "clara-haskil",
-  "titre": "Clara Haskil, la pianiste que la gloire attendit quarante ans",
+  "titre": "Clara Haskil, la gloire à soixante ans",
   "chapeau": "Premier prix du Conservatoire de Paris à quinze ans, Clara Haskil a dû traverser la maladie, la pauvreté, la guerre et l'exil avant d'être reconnue, passé soixante ans, comme l'une des grandes interprètes de Mozart. Elle est morte en 1960 après une chute dans une gare. Voici son histoire, à travers ce que la presse musicale de son temps écrivait d'elle.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/CH-KBAR_-_Klara_Haskil_-_KB-021245.tif/lossy-page1-960px-CH-KBAR_-_Klara_Haskil_-_KB-021245.tif.jpg",
   "date": "2026-12-05",
@@ -1381,7 +1451,7 @@
  },
  {
   "id": "esther-athalie-saint-cyr",
-  "titre": "Esther et Athalie : les deux tragédies que Racine écrivit pour des pensionnaires de Saint-Cyr",
+  "titre": "Racine écrit pour des pensionnaires",
   "chapeau": "En 1689, le plus grand auteur tragique de France, qui ne travaille plus pour le théâtre depuis douze ans, écrit une pièce pour des adolescentes d'un pensionnat. Louis XIV vient la voir six fois. Deux ans plus tard, la seconde pièce, Athalie, est jouée presque en cachette, sans costumes. Voici comment un spectacle d'école est devenu l'événement de la cour, puis un scandale qu'on a étouffé.",
   "image": "data/histoire/images/esther-athalie-saint-cyr.jpg",
   "date": "2026-12-05",
@@ -1391,7 +1461,7 @@
  },
  {
   "id": "freres-lumiere-cinematographe",
-  "titre": "Les frères Lumière et le cinématographe : le soir où les photos se sont mises à bouger (1895)",
+  "titre": "Le soir où les images ont bougé",
   "chapeau": "Fin décembre 1895, dans le sous-sol d'un café parisien, deux frères lyonnais projettent sur une toile des scènes de la vie qui bougent. Le public applaudit, les journaux s'émerveillent, et en deux ans l'appareil fait le tour du monde. Voici l'histoire du cinématographe Lumière, racontée par ceux qui l'ont vu.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/74/Cin%C3%A9matographe_Lumi%C3%A8re_%281896%29_poster%2C_by_Henri_Brispot.jpg",
   "date": "2026-12-05",
@@ -1401,7 +1471,7 @@
  },
  {
   "id": "melbourne-1956-guerre-froide",
-  "titre": "Melbourne 1956, les Jeux olympiques rattrapés par la guerre froide",
+  "titre": "Melbourne 1956, des Jeux sous tension",
   "chapeau": "En novembre 1956, Melbourne accueille les premiers Jeux de l'hémisphère Sud. Au même moment, les chars soviétiques écrasent la révolution hongroise et la crise de Suez embrase le Moyen-Orient. Forfaits, équipe hongroise en exil, duel des médailles entre Américains et Soviétiques : voici comment la grande politique s'est invitée aux Jeux, racontée par la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Vergadering_Olympisch_Comite_niet_naar_Olympische_Spelen%2C_Bestanddeelnr_908-1284.jpg",
   "date": "2026-12-05",
@@ -1411,7 +1481,7 @@
  },
  {
   "id": "olympiade-populaire-barcelone-1936",
-  "titre": "Barcelone 1936 : l'Olympiade populaire, les Jeux anti-Hitler tués par un coup d'État",
+  "titre": "Les Jeux anti-Hitler de Barcelone",
   "chapeau": "En juillet 1936, des milliers de sportifs ouvriers convergent vers Barcelone pour des Jeux pensés contre ceux de Berlin. Le jour de l'ouverture, l'armée se soulève : la guerre d'Espagne commence. Voici l'histoire de ces Jeux fantômes, racontée par les journaux de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/1936_Fritz_Lewy_Plakat_Olimpiada_Popular_Barcelona_Museu_Ol%C3%ADmpic_i_de_l%E2%80%99Esport_Joan_Antoni_Samaranch.jpg",
   "date": "2026-12-05",
@@ -1421,7 +1491,7 @@
  },
  {
   "id": "racine-sensibilite",
-  "titre": "Racine, ou la sensibilité du tragédien : actrices, querelles et larmes",
+  "titre": "Racine, l'écorché de la tragédie",
   "chapeau": "Jean Racine a écrit les plus grandes tragédies d'amour du XVIIe siècle, puis il a tout arrêté à trente-sept ans. Entre une tante qui pleure, deux actrices, une cabale, une accusation d'empoisonnement et un roi agacé, voici le portrait d'un homme qui avouait souffrir d'une critique plus que de mille éloges.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Portrait_de_Marie_Desmares%2C_dame_Champmesl%C3%A9_-_Mus%C3%A9e_Pierre_Corneille%2C_Petit-Couronne.png",
   "date": "2026-12-05",
@@ -1431,7 +1501,7 @@
  },
  {
   "id": "rose-delaunay-bastille",
-  "titre": "Mlle Delaunay à la Bastille : la femme de chambre qui refusa de parler",
+  "titre": "Muette à la Bastille",
   "chapeau": "En décembre 1718, la femme de chambre de la duchesse du Maine est jetée à la Bastille pour un complot avec l'Espagne. Pendant un an et demi, elle ne livre rien aux ministres, vit une histoire d'amour par billets avec un autre prisonnier et observe tout. Devenue Mme de Staal, elle l'a raconté dans ses Mémoires.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gezicht_op_de_Bastille_en_de_Porte_Saint-Antoine_te_Parijs_Vu%C3%AB_de_la_Bastille_de_Paris%2C_de_la_Porte_St._Antoine%2C_et_d%27une_partie_du_fauxbourg_%28titel_op_object%29%2C_RP-P-1980-457.jpg",
   "date": "2026-12-05",
@@ -1441,7 +1511,7 @@
  },
  {
   "id": "antoine-galland-mille-et-une-nuits",
-  "titre": "Antoine Galland, le Picard qui fit connaître les Mille et une nuits",
+  "titre": "Galland, l’homme des Mille et une nuits",
   "chapeau": "Orphelin picard devenu secrétaire d'ambassade chez le sultan, enseveli par un séisme à Smyrne, Antoine Galland publie en 1704 la première traduction européenne des Mille et une nuits. Voici sa vie, racontée par son journal, ses préfaces et l'éloge de ses collègues, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/David-Coster-Mille-et-Une-Nuit.jpg",
   "date": "2026-12-05",
@@ -1451,7 +1521,7 @@
  },
  {
   "id": "erreur-grouchy-waterloo",
-  "titre": "L'erreur de Grouchy : le maréchal qui n'a pas marché au canon de Waterloo",
+  "titre": "Grouchy, coupable de Waterloo ?",
   "chapeau": "Le 18 juin 1815, le maréchal Grouchy entend le canon de Waterloo et choisit de poursuivre les Prussiens. Napoléon est vaincu le soir même, et Grouchy devient le coupable de la défaite. Ses propres écrits, et ceux de ses accusateurs, racontent une histoire de lettres perdues, d'ordres flous et de kilomètres de boue.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Rouillard_-_Emmanuel_de_Grouchy_%281766-1847%29_-_MV_1175.jpg",
   "date": "2026-12-05",
@@ -1461,7 +1531,7 @@
  },
  {
   "id": "felix-feneon",
-  "titre": "Félix Fénéon, le critique d'art jugé comme anarchiste",
+  "titre": "Fénéon, critique d'art ou anarchiste ?",
   "chapeau": "En 1894, un employé du ministère de la Guerre, défenseur de Seurat et ami des poètes, est arrêté avec des détonateurs dans son bureau. Jugé au « procès des Trente », il est acquitté, puis donne au fait divers sa forme en trois lignes. Voici l'histoire de Félix Fénéon, racontée par la presse de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Feneon._Felix._Clerk_of_the_Galerie_Berheim_Jeune._MET_DP289837.jpg",
   "date": "2026-12-05",
@@ -1471,7 +1541,7 @@
  },
  {
   "id": "harding-kerrigan-1994",
-  "titre": "L'affaire Harding-Kerrigan : le coup de matraque qui a fait du patinage un feuilleton judiciaire",
+  "titre": "Tonya Harding et le coup de matraque",
   "chapeau": "Le 6 janvier 1994, à Detroit, la favorite du patinage américain est frappée à la jambe à la veille de sa qualification olympique. L'enquête mène à l'entourage de sa rivale, Tonya Harding. Voici l'affaire racontée par les dépêches de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Tonya_harding_mac_club_1994_crop.jpg",
   "date": "2026-12-05",
@@ -1481,7 +1551,7 @@
  },
  {
   "id": "hypatie-alexandrie",
-  "titre": "Hypatie d'Alexandrie, la savante tuée par la foule",
+  "titre": "Qui a tué Hypatie ?",
   "chapeau": "En mars 415, dans la plus grande ville d'Égypte, une femme qui enseigne les mathématiques et la philosophie est arrachée à sa voiture et tuée par des chrétiens en colère. Qui était Hypatie, pourquoi l'a-t-on assassinée, et que disent vraiment les textes de son temps ? Voici son histoire, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Hypatia_portrait.png",
   "date": "2026-12-05",
@@ -1491,7 +1561,7 @@
  },
  {
   "id": "pompidou-1969-1972",
-  "titre": "Pompidou avant la maladie : la « nouvelle société », l'Europe et le renvoi de Chaban (1969-1972)",
+  "titre": "Pompidou et la « nouvelle société »",
   "chapeau": "En juin 1969, Georges Pompidou succède au général de Gaulle. Son Premier ministre promet une « nouvelle société », lui ouvre l'Europe aux Britanniques. Trois ans plus tard, malgré un vote de confiance massif des députés, Chaban-Delmas est renvoyé. Récit des années où le président était en pleine force, d'après les documents officiels de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Arrival_Ceremony_for_President_Pompidou_of_France_-_NARA_-_194307.tif/lossy-page1-1280px-Arrival_Ceremony_for_President_Pompidou_of_France_-_NARA_-_194307.tif.jpg",
   "date": "2026-12-05",
@@ -1501,7 +1571,7 @@
  },
  {
   "id": "sissi-geneve-1898",
-  "titre": "Les dernières heures de Sissi : l'impératrice poignardée sur un quai de Genève",
+  "titre": "Sissi poignardée à Genève",
   "chapeau": "Le 10 septembre 1898, l'impératrice Élisabeth d'Autriche, voyageant presque sans escorte, est frappée par un inconnu au bord du lac Léman. Elle croit à un coup de poing, monte sur son bateau et meurt moins d'une heure plus tard. Le récit de cette journée, d'après la presse de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Assassination_of_Empress_Elisabeth_of_Austria_by_Luigi_Lucheni%2C_1898.jpg",
   "date": "2026-12-05",
@@ -1511,7 +1581,7 @@
  },
  {
   "id": "trahison-biron",
-  "titre": "La trahison de Biron (1602) : le héros d'Henri IV décapité à la Bastille",
+  "titre": "Biron, l'ami trahi d'Henri IV",
   "chapeau": "En 1602, Henri IV fait juger et décapiter le duc de Biron, maréchal de France et son compagnon de toutes les batailles, accusé d'avoir comploté avec l'Espagne et la Savoie. Voici l'histoire de cette trahison, racontée par les témoins de l'époque, et la France qui l'explique.",
   "image": "data/histoire/images/trahison-biron.jpg",
   "date": "2026-12-05",
@@ -1521,7 +1591,7 @@
  },
  {
   "id": "affaire-petlioura",
-  "titre": "L'affaire Petlioura : un exilé ukrainien abattu à Paris, son meurtrier acquitté",
+  "titre": "Petlioura abattu, son assassin acquitté",
   "chapeau": "Le 25 mai 1926, en plein Quartier latin, un horloger juif abat Simon Petlioura, ancien chef de l'Ukraine indépendante, qu'il accuse des massacres de Juifs de 1919. Dix-sept mois plus tard, un jury parisien l'acquitte sous les applaudissements. Voici l'affaire, racontée par la presse de l'époque, et le monde déchiré qui l'explique.",
   "image": "data/histoire/images/affaire-petlioura.jpg",
   "date": "2026-12-05",
@@ -1531,7 +1601,7 @@
  },
  {
   "id": "alexandra-david-neel",
-  "titre": "Alexandra David-Néel, la Parisienne déguisée en mendiante qui entra dans Lhassa interdite",
+  "titre": "Alexandra David-Néel à Lhassa",
   "chapeau": "En 1924, une orientaliste française de cinquante-cinq ans, le visage noirci au cacao et au charbon, entre à pied dans Lhassa, capitale d'un Tibet fermé à tous les étrangers. Elle y reste deux mois sans être reconnue. Voici son histoire, racontée par ses propres écrits et la presse de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Alexandra_David-Neel_in_Lhassa_1924.jpg",
   "date": "2026-12-05",
@@ -1541,7 +1611,7 @@
  },
  {
   "id": "chanteur-de-jazz-1927",
-  "titre": "Le Chanteur de jazz : le film presque muet qui a fait parler le cinéma",
+  "titre": "Le film muet qui fit parler le cinéma",
   "chapeau": "En octobre 1927, à New York, Al Jolson chante à l'écran et la salle l'entend. Le Chanteur de jazz passe pour le premier film parlant. La presse de 1927 et de 1929 raconte autre chose : un film surtout muet, un producteur mort la veille de la première, et quelques minutes de voix qui ont tout changé.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/May_McAvoy_and_Al_Jolson_in_The_Jazz_Singer.jpg",
   "date": "2026-12-05",
@@ -1551,7 +1621,7 @@
  },
  {
   "id": "corneille-sous-estime",
-  "titre": "Pierre Corneille, sous-estimé ? Ce que son siècle pensait vraiment de lui",
+  "titre": "Et si l'on avait mal lu Corneille ?",
   "chapeau": "En 1637, Le Cid fait de Pierre Corneille l'auteur le plus célèbre de France, et l'Académie juge son héroïne scandaleuse. Trente-cinq ans plus tard, Mme de Sévigné le préfère encore à Racine, et Racine lui-même le compare aux tragiques grecs. Comment est-il devenu l'auteur « scolaire » qu'on croit connaître ?",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Gravure_Pierre_Corneille.jpg",
   "date": "2026-12-05",
@@ -1561,7 +1631,7 @@
  },
  {
   "id": "diego-velazquez",
-  "titre": "Diego Velázquez, le fils de Séville qui s'est peint à côté du roi",
+  "titre": "Velázquez, peintre à côté du roi",
   "chapeau": "En 1623, un jeune peintre de Séville conquiert en une heure le palais de Madrid. Trente ans plus tard, il se peint au milieu de la famille royale dans Les Ménines. Voici l'histoire de Diego Velázquez, racontée par son maître et beau-père et par ses premiers biographes, et l'Espagne qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/960px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
   "date": "2026-12-05",
@@ -1571,7 +1641,7 @@
  },
  {
   "id": "isadora-duncan",
-  "titre": "Isadora Duncan, la danseuse aux pieds nus que le malheur poursuivait",
+  "titre": "Isadora Duncan, la danseuse pieds nus",
   "chapeau": "Née pauvre à San Francisco, Isadora Duncan a bouleversé la danse en Europe en dansant pieds nus, en tunique, sur Gluck et Wagner. En 1913, ses deux enfants meurent noyés dans la Seine ; en 1927, son écharpe l'étrangle à Nice. Voici sa vie, racontée par ses Mémoires et par la presse de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rodin%2C_Isadora_Duncan_%28I%29.jpg",
   "date": "2026-12-05",
@@ -1581,7 +1651,7 @@
  },
  {
   "id": "menuhin-reconciliateur",
-  "titre": "Yehudi Menuhin, le réconciliateur boycotté par les rescapés",
+  "titre": "Menuhin, le violon de la discorde",
   "chapeau": "Au lendemain de la Shoah, un violoniste juif américain, star mondiale, décide de rejouer en Allemagne et de défendre Wilhelm Furtwängler, le grand chef resté sous Hitler. En 1947 à Berlin, les rescapés juifs boycottent son concert. Voici l'histoire de ce pari, racontée par la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Yehundi_Memhin%2C_Bestanddeelnr_902-1031.jpg",
   "date": "2026-12-05",
@@ -1591,7 +1661,7 @@
  },
  {
   "id": "quatre-sergents-la-rochelle",
-  "titre": "Les quatre sergents de La Rochelle, guillotinés pour un complot qui n'a jamais éclaté",
+  "titre": "Les quatre sergents de La Rochelle",
   "chapeau": "En 1822, sous le roi Louis XVIII, quatre jeunes sous-officiers affiliés à une société secrète sont condamnés à mort pour avoir préparé un soulèvement de leur régiment. Ils refusent de dénoncer leurs complices jusqu'à l'échafaud. Récit, d'après un coaccusé, l'accusateur et la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/4_sergents_de_La_Rochelle.jpg",
   "date": "2026-12-05",
@@ -1601,7 +1671,7 @@
  },
  {
   "id": "bresil-coup-1964",
-  "titre": "1964, coup d'État au Brésil : trois jours pour renverser un président",
+  "titre": "Brésil, trois jours pour un coup d’État",
   "chapeau": "Le 31 mars 1964, l'armée brésilienne se soulève contre le président João Goulart. Trois jours plus tard, il fuit vers l'Uruguay, et les militaires garderont le pouvoir vingt et un ans. Voici comment c'est arrivé, suivi jour après jour dans les notes secrètes de la CIA pour la Maison-Blanche et dans les décrets des vainqueurs.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/War_tanks_in_Brasilia%2C_1964.jpg",
   "date": "2026-12-05",
@@ -1611,7 +1681,7 @@
  },
  {
   "id": "figures-vieux-montmartre",
-  "titre": "Le baron du Chat-Noir, Bruant l'insulteur et le dernier moulin : figures du vieux Montmartre",
+  "titre": "Les figures du vieux Montmartre",
   "chapeau": "À la fin du XIXe siècle, une colline de vignes et de moulins devient le lieu de fête le plus célèbre du monde. Un cabaretier qui se dit baron, un chansonnier qui insulte ses clients, des danseuses aux surnoms de gamines et un vieux moulin racontent cette transformation, vue par les journaux et les livres de leur temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Tourn%C3%A9e_du_Chat_noir_avec_Rodolphe_Salis%2C_RP-P-1969-78.jpg",
   "date": "2026-12-05",
@@ -1621,7 +1691,7 @@
  },
  {
   "id": "gaudi-sagrada-familia",
-  "titre": "Gaudí, le génie de la Sagrada Família",
+  "titre": "Gaudí, mort à l'hôpital des pauvres",
   "chapeau": "En juin 1926, un vieil homme en haillons meurt à l'hôpital des pauvres de Barcelone après avoir été renversé par un tramway. C'était Antoni Gaudí, qui venait de passer quarante-trois ans sur une église toujours inachevée. Voici son histoire, racontée par des témoins de son temps, et le monde qui l'explique.",
   "image": null,
   "date": "2026-12-05",
@@ -1631,7 +1701,7 @@
  },
  {
   "id": "helena-rubinstein",
-  "titre": "L'incroyable destin d'Helena Rubinstein, la fille de Cracovie qui inventa sa propre légende",
+  "titre": "Helena Rubinstein, sa propre légende",
   "chapeau": "Partie de Pologne sans métier vers 1896, Helena Rubinstein vend une crème au fond des pharmacies d'Australie et de Nouvelle-Zélande. Trente ans plus tard, elle règne sur la beauté de Londres à New York. Son secret : de bons produits, une méthode neuve et une histoire soigneusement arrangée, qu'on peut suivre dans ses propres réclames.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Helena_Rubinstein_and_her_husband_Prince_Gurielli-Tchkonia_in_Sydney%2C_Australia%2C_31_October_1938_-_photographer_Sam_Hood_%285548831162%29.jpg",
   "date": "2026-12-05",
@@ -1641,7 +1711,7 @@
  },
  {
   "id": "louis-viii",
-  "titre": "Louis VIII, le père de Saint Louis qui faillit être roi d'Angleterre",
+  "titre": "Louis VIII, un roi de France à Londres",
   "chapeau": "En 1216, un prince français entre dans Londres, appelé par les barons anglais contre leur roi. Dix ans plus tard, devenu Louis VIII, il a chassé les Anglais de l'Ouest et atteint la Méditerranée, avant de mourir à trente-neuf ans. Voici le roi oublié entre Philippe Auguste et Saint Louis, raconté par les chroniqueurs de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Louis_VIII_a_londres_02.jpg",
   "date": "2026-12-05",
@@ -1651,7 +1721,7 @@
  },
  {
   "id": "perkin-warbeck",
-  "titre": "Perkin Warbeck, le garçon de Tournai qui se disait Richard IV",
+  "titre": "Perkin Warbeck, le faux prince",
   "chapeau": "Pendant huit ans, un jeune homme a juré être Richard, l'un des princes disparus dans la Tour de Londres. La duchesse de Bourgogne l'a appelé « mon neveu », le roi d'Écosse lui a donné une épouse, des paysans de Cornouailles l'ont proclamé roi. Puis il a avoué être né à Tournai. Voici son histoire, d'après les lettres et les chroniques de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Perkin_Warbeck.jpg",
   "date": "2026-12-05",
@@ -1661,7 +1731,7 @@
  },
  {
   "id": "saint-just-archange",
-  "titre": "Saint-Just, l'« archange » de la Révolution, guillotiné à 26 ans",
+  "titre": "Saint-Just, l'archange de la Terreur",
   "chapeau": "Élu député à vingt-cinq ans, Saint-Just réclame la mort du roi, entre au gouvernement de la Terreur, fait tomber Danton et rêve de « bonheur » pour l'Europe. Le 27 juillet 1794, on l'empêche de parler. Voici son histoire, racontée par ses discours et le journal officiel de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_%281767-1794%29%2C_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg/960px-Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_%281767-1794%29%2C_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg",
   "date": "2026-12-05",
@@ -1671,7 +1741,7 @@
  },
  {
   "id": "stortebeker-freres-vitailliers",
-  "titre": "Klaus Störtebeker et les frères vitailliers, le vrai visage du « Robin des Bois des mers »",
+  "titre": "Störtebeker, pirate ou Robin des Bois ?",
   "chapeau": "En 1401, Hambourg décapite environ soixante-dix pirates et plante leurs têtes au bord de l'Elbe. Parmi leurs chefs, Klaus Störtebeker, devenu depuis un héros populaire. Que disent les chroniques et les comptes de son temps ? L'histoire d'une guerre entre royaumes du Nord qui a lâché des pillards sur la Baltique, et de la ligue de marchands qui les a écrasés.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Stadtrecht_seefahrt.jpg",
   "date": "2026-12-05",
@@ -1681,7 +1751,7 @@
  },
  {
   "id": "anne-de-kiev",
-  "titre": "Anne de Kiev, la princesse venue de l'Est qui devint reine de France",
+  "titre": "Anne de Kiev, reine des Francs",
   "chapeau": "Vers 1051, le roi Henri Ier envoie des évêques jusqu'à Kiev chercher une épouse. La fille du grand-prince Iaroslav devient reine des Francs, donne un héritier au trône, puis scandalise le royaume en épousant un comte déjà marié. Son histoire, racontée par les rares textes de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/Anne_de_Kiev_autograph_2.jpg",
   "date": "2026-12-05",
@@ -1691,7 +1761,7 @@
  },
  {
   "id": "assassinat-sadi-carnot",
-  "titre": "Lyon, 1894 : le coup de poignard qui a tué le président Sadi Carnot",
+  "titre": "Qui a tué le président Carnot ?",
   "chapeau": "Le 24 juin 1894, au milieu d'une ville en fête, un garçon boulanger italien de vingt ans poignarde le président de la République. Qui était Sadi Carnot, qui était Caserio, et pourquoi la peur des anarchistes hantait-elle alors la France ? Le récit, d'après les documents de l'époque.",
   "image": "data/histoire/images/assassinat-sadi-carnot.jpg",
   "date": "2026-12-05",
@@ -1701,7 +1771,7 @@
  },
  {
   "id": "cartouche-1721",
-  "titre": "Cartouche, le voleur que Paris est venu voir mourir (1721)",
+  "titre": "Cartouche, la mort d'un voleur",
   "chapeau": "En octobre 1721, le chef de bande le plus recherché de France est arrêté dans un cabaret. Six semaines plus tard, il est roué vif place de Grève devant une foule immense. Entre-temps, deux théâtres ont joué sa vie. Un journal intime, l'arrêt du Parlement et un récit de 1722 racontent comment est née la légende de Cartouche.",
   "image": "data/histoire/images/cartouche-1721.jpg",
   "date": "2026-12-05",
@@ -1711,7 +1781,7 @@
  },
  {
   "id": "kahina-reine-berbere",
-  "titre": "La Kahina, la reine-devineresse berbère qui défia l'empire des califes",
+  "titre": "La Kahina, la reine qui défia les califes",
   "chapeau": "Vers l'an 700, dans les montagnes de l'Aurès, une reine berbère que les Arabes surnomment « la devineresse » écrase l'armée du calife et règne cinq ans sur le Maghreb. Puis un prisonnier qu'elle a adopté la trahit. Voici son histoire, racontée par les chroniqueurs arabes, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dihya_Berber_Queen_of_the_Aur%C3%A8s_by_Vernet-Lecomte.jpg",
   "date": "2026-12-05",
@@ -1721,7 +1791,7 @@
  },
  {
   "id": "marie-henry-pouldu",
-  "titre": "Marie Henry, l'aubergiste du Pouldu qui logea Gauguin et ses amis",
+  "titre": "L’auberge de Marie Henry et Gauguin",
   "chapeau": "En 1889 et 1890, dans une auberge isolée au bord de la mer bretonne, Paul Gauguin et une poignée de jeunes peintres inventent une nouvelle manière de peindre et couvrent les murs de leurs œuvres. Leur hôtesse s'appelle Marie Henry. Voici son histoire, telle que la racontent les documents de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Meyer_de_Haan%2C_Marie_Henry_allaitant_son_enfant..jpg",
   "date": "2026-12-05",
@@ -1731,7 +1801,7 @@
  },
  {
   "id": "mort-albert-ier",
-  "titre": "La mort d'Albert Ier : le roi-chevalier tombé seul d'un rocher belge",
+  "titre": "La chute du roi Albert Ier",
   "chapeau": "Le 17 février 1934, le roi des Belges, héros de la Grande Guerre, part grimper seul au bord de la Meuse. On le retrouve dans la nuit, au bout de sa corde. Voici l'histoire de sa mort, racontée par les journaux du lendemain, et le monde qui explique l'émotion de deux pays.",
   "image": "data/histoire/images/mort-albert-ier.jpg",
   "date": "2026-12-05",
@@ -1741,7 +1811,7 @@
  },
  {
   "id": "offenbach-gai-paris",
-  "titre": "Le gai Paris d'Offenbach : quand l'Empire riait de lui-même",
+  "titre": "Offenbach fait rire l'Empire",
   "chapeau": "Fils d'un modeste musicien de Cologne, Jacques Offenbach devient sous Napoléon III le roi du rire parisien. Ses opérettes moquent les dieux, les rois et les généraux, et la capitale en redemande, jusqu'à la chute brutale de 1870. Voici son histoire, racontée par les journaux et les témoins de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Orph%C3%A9e_aux_enfers_Bouffes_Parisiens_Musique_de_J._Offenbach_affiche%2C_Jules_Ch%C3%A9ret.jpg",
   "date": "2026-12-05",
@@ -1751,7 +1821,7 @@
  },
  {
   "id": "princes-de-la-tour",
-  "titre": "L'énigme des Princes de la Tour : deux enfants disparus en 1483",
+  "titre": "Qui a tué les princes de la Tour ?",
   "chapeau": "Au printemps 1483, un roi d'Angleterre de douze ans et son petit frère entrent dans la Tour de Londres. Leur oncle prend la couronne, et les deux garçons ne reparaissent jamais. Voici ce que racontent les textes de l'époque, leurs silences, et le monde qui permet de comprendre l'un des plus vieux mystères de l'histoire anglaise.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Edward_V._Royal_Window_Canterbury_Cathedral.jpg",
   "date": "2026-12-05",
@@ -1761,7 +1831,7 @@
  },
  {
   "id": "arrestation-jean-moulin-caluire",
-  "titre": "L'arrestation de Jean Moulin à Caluire, le 21 juin 1943",
+  "titre": "Qui a trahi Jean Moulin ?",
   "chapeau": "Le 21 juin 1943, la police allemande arrête dans une maison de Caluire, près de Lyon, Jean Moulin, l'homme chargé par de Gaulle d'unir la Résistance. Un seul participant s'enfuit, René Hardy. Jugé deux fois pour trahison, deux fois acquitté, il restera jusqu'à sa mort le suspect numéro un d'une énigme jamais résolue.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moulin_Harcourt_1937.jpg",
   "date": "2026-12-05",
@@ -1771,7 +1841,7 @@
  },
  {
   "id": "carrier-noyades-nantes",
-  "titre": "Carrier, l'homme des noyades de la Loire (Nantes, 1793-1794)",
+  "titre": "Carrier, les noyades de Nantes",
   "chapeau": "Pendant l'hiver 1793-1794, à Nantes, des milliers de prisonniers sont noyés dans la Loire, sans jugement, sur des barges que l'on fait couler. Un an plus tard, le député qui commandait sur place, Jean-Baptiste Carrier, est jugé à Paris. Les pièces de son procès racontent comment la Terreur a fabriqué une machine à tuer.",
   "image": "data/histoire/images/carrier-noyades-nantes.jpg",
   "date": "2026-12-05",
@@ -1781,7 +1851,7 @@
  },
  {
   "id": "charles-peguy",
-  "titre": "Charles Péguy, le poète tombé la veille de la Marne",
+  "titre": "Péguy, tombé la veille de la Marne",
   "chapeau": "Fils de vignerons, dreyfusard enragé, imprimeur de sa propre revue, chrétien sans messe et poète de Jeanne d'Arc : Charles Péguy meurt d'une balle au front le 5 septembre 1914, près de Meaux, la veille de la bataille de la Marne. Son parcours raconte la France d'avant la Grande Guerre, ses déchirements et ses passions.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Jean-Pierre_Laurens-P%C3%A9guy.jpg",
   "date": "2026-12-05",
@@ -1791,7 +1861,7 @@
  },
  {
   "id": "delphes-pythie",
-  "titre": "Delphes et sa Pythie : l'oracle qui fit tomber Crésus et sauva Athènes",
+  "titre": "La Pythie, l'oracle qui ruina Crésus",
   "chapeau": "Pendant plus de mille ans, rois, cités et paysans grecs sont venus demander l'avenir à une femme assise sur un trépied, au flanc du mont Parnasse. Ses réponses à double sens ont ruiné le richissime Crésus et poussé Athènes vers la victoire de Salamine. Voici comment fonctionnait l'oracle de Delphes, raconté par les auteurs antiques.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Themis_Aigeus_Antikensammlung_Berlin_F2538.jpg",
   "date": "2026-12-05",
@@ -1801,7 +1871,7 @@
  },
  {
   "id": "edvard-grieg",
-  "titre": "Edvard Grieg, le compositeur de Peer Gynt qui a tenu tête à la France",
+  "titre": "Edvard Grieg, sifflé pour Dreyfus",
   "chapeau": "On le croit gentil peintre de fjords. Edvard Grieg fut un écolier rebelle, un rescapé qui vécut avec un seul poumon, un Norvégien formé en Allemagne qui choisit d'être norvégien, et un musicien sifflé à Paris pour avoir défendu Dreyfus. Voici l'homme derrière « Au matin », raconté par ses lettres et les journaux de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Edvard_and_Nina_Grieg_by_the_piano_%285831783197%29.jpg",
   "date": "2026-12-05",
@@ -1811,7 +1881,7 @@
  },
  {
   "id": "jacquemart-andre",
-  "titre": "Les époux Jacquemart-André, le banquier et la portraitiste qui ont légué leur maison au public",
+  "titre": "Les Jacquemart-André, un musée pour tous",
   "chapeau": "En 1881, la portraitiste Nélie Jacquemart épouse le banquier collectionneur Édouard André. Pendant trente ans, ils remplissent un hôtel du boulevard Haussmann de chefs-d'œuvre. En 1912, le testament de la veuve donne tout à l'Institut de France. Voici leur histoire, racontée par les journaux et les textes de leur temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Edouard-Andre--Nelie-Jacquemart.jpg",
   "date": "2026-12-05",
@@ -1821,7 +1891,7 @@
  },
  {
   "id": "noor-inayat-khan",
-  "titre": "Noor Inayat Khan, la fille du musicien soufi qui n'a rien dit à la Gestapo",
+  "titre": "Noor Inayat Khan, l'espionne muette",
   "chapeau": "En 1943, une fille de musicien indien élevée près de Paris devient la première opératrice radio envoyée par Londres en France occupée. Seule après une rafle, trahie, elle se tait jusqu'à Dachau. Voici son histoire, racontée par les documents publiés après la guerre, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Photograph_of_Noor_Inayat_Khan.jpg",
   "date": "2026-12-05",
@@ -1831,7 +1901,7 @@
  },
  {
   "id": "sophie-arnould",
-  "titre": "Sophie Arnould, la voix de l'Opéra que le roi enrôla de force",
+  "titre": "Sophie Arnould, chanteuse par ordre du roi",
   "chapeau": "Fille d'hôtelier engagée à l'Opéra par un ordre du roi, enlevée par un comte déguisé en poète, reine de la scène et des bons mots sous Louis XV, ruinée par la Révolution : voici la vie de Sophie Arnould, racontée par ses propres écrits et par ceux qui l'ont connue.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/WLC_WLC_P413.jpg",
   "date": "2026-12-05",
@@ -1841,7 +1911,7 @@
  },
  {
   "id": "bessie-coleman",
-  "titre": "Bessie Coleman, l'aviatrice noire qui a dû traverser l'Atlantique pour apprendre à voler",
+  "titre": "Bessie Coleman, brevet de pilote en France",
   "chapeau": "Aucune école de pilotage américaine ne voulait d'une femme noire. En 1921, une manucure de Chicago, fille de cueilleurs de coton du Texas, obtient son brevet en France. Cinq ans plus tard, elle meurt en Floride, au cours d'un vol d'entraînement. Voici l'histoire de Bessie Coleman, d'après les documents de son temps, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bessie_Coleman_and_her_plane_%281922%29.jpg",
   "date": "2026-12-05",
@@ -1851,7 +1921,7 @@
  },
  {
   "id": "debarquement-normandie-1944",
-  "titre": "6 juin 1944 : le Débarquement en Normandie, raconté par les journaux du jour",
+  "titre": "Le 6 juin à la une",
   "chapeau": "Au matin du 6 juin 1944, des armées alliées débarquent sur les plages normandes pour libérer l'Europe occupée. Pourquoi là, qui les commande, ce qui se passe sur les plages, et comment Londres, la presse parisienne sous censure et le maréchal Pétain ont raconté la journée à chaud.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg",
   "date": "2026-12-05",
@@ -1861,7 +1931,7 @@
  },
  {
   "id": "deux-18-juin",
-  "titre": "Un 18 juin peut en cacher un autre : Waterloo (1815) et l'appel de De Gaulle (1940)",
+  "titre": "Un 18 juin peut en cacher un autre",
   "chapeau": "Le 18 juin 1815, l'armée de Napoléon s'effondre à Waterloo aux cris de « tout est perdu ». Le 18 juin 1940, un général inconnu affirme à la radio de Londres que « rien n'est perdu pour la France ». Deux soirs, la même date, racontés par les journaux et les rapports écrits sur le moment.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Battle_of_Waterloo_1815.PNG",
   "date": "2026-12-05",
@@ -1881,7 +1951,7 @@
  },
  {
   "id": "racine-uzes",
-  "titre": "Racine à Uzès : huit mois pour devenir prêtre, et le théâtre au bout",
+  "titre": "Racine, presque prêtre à Uzès",
   "chapeau": "En 1661, Jean Racine a vingt et un ans, des dettes et aucun métier. Sa famille l'envoie chez un oncle chanoine, au fond du Languedoc, pour y décrocher un poste d'Église. Huit mois plus tard, le plan a échoué. Voici cette histoire, racontée par les lettres qu'il écrivait de là-bas, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jean_Racine_%28G%C3%A9rard_Edelinck%29.jpg",
   "date": "2026-12-05",
@@ -1891,7 +1961,7 @@
  },
  {
   "id": "scipion-hannibal-zama",
-  "titre": "Scipion contre Hannibal : la bataille de Zama, le jour où Carthage a perdu le monde",
+  "titre": "Zama, Scipion contre Hannibal",
   "chapeau": "En 202 avant notre ère, dans une plaine de l'actuelle Tunisie, le plus célèbre général de l'Antiquité affronte un Romain de trente-trois ans dont le père et l'oncle sont morts en combattant Carthage. Le soir, Rome n'a plus de rival en Méditerranée occidentale. Voici la bataille de Zama, racontée d'après les historiens antiques, et le monde qui l'explique.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelis_Cort_-_The_Battle_of_Zama_-_1990.563_-_Art_Institute_of_Chicago.jpg",
   "date": "2026-12-05",
@@ -1901,7 +1971,7 @@
  },
  {
   "id": "saint-exupery-new-york",
-  "titre": "Saint-Exupéry à New York (1941-1943) : quand les Français exilés jugeaient l'écrivain-aviateur",
+  "titre": "Saint-Exupéry, exilé à New York",
   "chapeau": "Pendant la Seconde Guerre mondiale, l'auteur de Terre des hommes passe plus de deux ans à New York. En France occupée, on le lit dans les théâtres et dans les camps de prisonniers. À New York, un journal des Français exilés lui fait un procès en règle. Voici cette histoire, racontée par les journaux de l'époque, avec le contexte pour la comprendre.",
   "image": "data/histoire/images/saint-exupery-new-york.jpg",
   "date": "2026-12-05",
@@ -1911,7 +1981,7 @@
  },
  {
   "id": "piratage-telegraphe-chappe",
-  "titre": "Des gants contre la Bourse : les jumeaux qui ont piraté le télégraphe de l'État (1834-1836)",
+  "titre": "Les jumeaux qui piratèrent le télégraphe",
   "chapeau": "Sous le roi Louis-Philippe, bien avant le téléphone et Internet, la France possède un réseau de tours qui fait voyager les messages du gouvernement à travers le pays en quelques heures. Pendant deux ans, deux banquiers jumeaux de Bordeaux l'ont détourné pour connaître avant tout le monde les cours de la Bourse de Paris. Leur code voyageait par la poste, dans des paquets de gants et de bas. Voici leur histoire, racontée par les pièces de leur procès, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/T%C3%A9l%C3%A9graphe_Chappe_-_btv1b9022509x.jpg",
   "date": "2026-12-05",
@@ -1921,7 +1991,7 @@
  },
  {
   "id": "montoire-1940",
-  "titre": "Montoire, 1940 : le jour où Pétain alla serrer la main d'Hitler",
+  "titre": "Montoire, la poignée de main",
   "chapeau": "Octobre 1940. La France a perdu la guerre en six semaines, elle est coupée en deux et occupée. Dans une petite gare de campagne, son chef, le maréchal Pétain, rencontre Adolf Hitler. Six jours plus tard, il annonce à la radio entrer « dans la voie de la collaboration ». Voici cette journée racontée par les journaux de l'époque, et le monde qui l'explique.",
   "image": "data/histoire/images/montoire-1940.jpg",
   "date": "2026-12-05",
@@ -1931,7 +2001,7 @@
  },
  {
   "id": "louis-de-funes",
-  "titre": "Louis de Funès avant la gloire : le second rôle que la presse a repéré quinze ans trop tôt",
+  "titre": "Louis de Funès avant la gloire",
   "chapeau": "En 1950, un journal parisien doit encore expliquer à ses lecteurs qui est « de Funès ». Il a 36 ans, joue des silhouettes au cinéma et des sketches de cabaret. Pendant cinq ans, les critiques le couvrent d'éloges sans que le public suive. Voici ces années d'attente, racontées par les journaux de l'époque, et le Paris d'après-guerre qui les explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/SansCeremonie-theatre-1952.png",
   "date": "2026-12-05",
@@ -1941,7 +2011,7 @@
  },
  {
   "id": "croix-anjou-lorraine",
-  "titre": "La croix de Lorraine, un symbole né en Anjou : de la relique des moines à la France libre",
+  "titre": "La croix de Lorraine venait d'Anjou",
   "chapeau": "La croix à deux traverses de la France libre n'est pas née en Lorraine. Elle vient d'une relique gardée par des moines d'Anjou, devenue l'emblème d'un duc au XIVe siècle, puis le signe de ralliement d'un duc de Lorraine contre Charles le Téméraire en 1477. Voici ce voyage de cinq siècles, raconté par les documents de chaque époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/This_truck%2C_proudly_displaying_the_symbols_of_Free_France%2C_aroused_great_interest_in_Beirut.jpg",
   "date": "2026-12-05",
@@ -1951,7 +2021,7 @@
  },
  {
   "id": "constance-robert-pieux",
-  "titre": "Constance, la reine de l'an mil qui tint tête au roi Robert le Pieux et à ses propres fils",
+  "titre": "Constance, la reine de l'an mil",
   "chapeau": "Vers l'an 1000, le deuxième roi de la nouvelle dynastie capétienne épouse une princesse du Sud. Pendant trente ans, elle impose un fils, combat les deux autres et, selon un moine, crève l'œil d'un hérétique à la porte d'une église. Voici l'histoire de la reine Constance, le monde où elle a vécu et ce qu'en disent les moines qui l'ont décrite.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Robert_le_Pieux_-_Grandes_Chroniques_de_France_-_BNF_Fr2609_f144v.jpg",
   "date": "2026-12-05",
@@ -1961,7 +2031,7 @@
  },
  {
   "id": "place-des-vosges",
-  "titre": "La place des Vosges, de la fête royale de 1612 au nom gagné par l'impôt",
+  "titre": "La place des Vosges, nommée par l’impôt",
   "chapeau": "Au cœur de Paris, un carré de pavillons de brique a été inauguré en 1612 par trois jours de joutes et des milliers de fusées, a servi de décor à un duel qui a fini sur l'échafaud, puis a changé de nom au gré des régimes. Son nom actuel, il le doit à un concours de contribuables organisé en 1800. Voici son histoire racontée par les textes de chaque époque, avec le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Anonymous_-_Le_%22Roman_des_chevaliers_de_la_gloire%22%2C_grand_carrousel_donn%C3%A9_du_5_au_7_avril_1612%2C_%C3%A0_l%27occasion_du_mariage_de_Louis_XIII_avec_Anne_d%27Autriche%2C_place_Royale_-_P50_-_Mus%C3%A9e_Carnavalet.jpg",
   "date": "2026-12-05",
@@ -1971,7 +2041,7 @@
  },
  {
   "id": "marianne-icone-republicaine",
-  "titre": "Comment la République française est devenue une femme appelée Marianne",
+  "titre": "Pourquoi « Marianne » ?",
   "chapeau": "En 1792, la toute jeune République française grave une femme sur ses cachets officiels, sans lui donner de nom. Soixante ans plus tard, « Marianne » est le mot de passe chuchoté par des républicains traqués. Voici comment une allégorie administrative est devenue un prénom, racontée par les décrets et les dictionnaires de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Daumier_R%C3%A9publique.jpg",
   "date": "2026-12-05",
@@ -1981,7 +2051,7 @@
  },
  {
   "id": "marguerite-des-marguerites",
-  "titre": "Marguerite de Navarre, la sœur de François Ier qui écrivait sur les routes",
+  "titre": "Marguerite des marguerites",
   "chapeau": "Au XVIe siècle, la sœur du roi de France écrit des poèmes religieux qui inquiètent les théologiens et des nouvelles qu'elle n'achèvera jamais, souvent ballottée dans une litière. Qui était Marguerite de Navarre, que racontent ses livres, et d'où vient le surnom de « Marguerite des marguerites » ? Récit d'après les imprimés de 1547 et 1559 et les souvenirs de Brantôme.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jean_Clouet_%28Attributed%29_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg",
   "date": "2026-12-05",
@@ -1991,7 +2061,7 @@
  },
  {
   "id": "deschanel-1920",
-  "titre": "Paul Deschanel, le président de la République tombé d'un train en 1920",
+  "titre": "Le président tombé du train",
   "chapeau": "En janvier 1920, Paul Deschanel est élu président de la République avec un score record. En mai, il tombe d'un train de nuit et marche en pyjama le long des rails. En septembre, il démissionne. On parle souvent de « destitution » : voici ce que racontent les journaux et les comptes rendus de 1920, et le monde qui permet de les comprendre.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Investiture_Deschanel_f%C3%A9v._1920.jpg",
   "date": "2026-12-05",
@@ -2001,7 +2071,7 @@
  },
  {
   "id": "cristeros",
-  "titre": "La guerre des Cristeros : quand les évêques du Mexique ont arrêté les messes (1926-1929)",
+  "titre": "Le jour où le Mexique n’eut plus de messe",
   "chapeau": "Le 31 juillet 1926, plus aucune messe n'est dite au Mexique. Le gouvernement n'a fermé aucune église : les évêques ont rappelé leurs prêtres, pour protester contre une loi. Trois ans de crise suivent, puis une guerre et une paix négociée en coulisses par un ambassadeur américain. Voici cette histoire, le pays qui l'explique, et ce qu'en disent les documents du temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cristero-leaders-and-their-banner.jpg",
   "date": "2026-12-05",
@@ -2011,7 +2081,7 @@
  },
  {
   "id": "agatha-christie-tour-du-monde-1922",
-  "titre": "1922 : Agatha Christie fait le tour du monde, et les journaux ne la voient pas",
+  "titre": "Agatha Christie, la passagère inconnue",
   "chapeau": "En 1922, une mission britannique fait le tour de l'Empire pour convaincre les colonies de participer à une immense exposition à Londres. Parmi les passagers, une jeune femme que la presse appelle seulement « Mrs. Christie ». Elle a déjà publié un roman policier, mais personne ne le sait. Voici ce voyage tel que les journaux de 1922 l'ont raconté, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/NIAGARA_of_London_leaving_Sydney_for_Vancouver.jpg",
   "date": "2026-12-05",
@@ -2021,7 +2091,7 @@
  },
  {
   "id": "raymonde-de-laroche",
-  "titre": "Raymonde de Laroche, la première femme à obtenir un brevet de pilote d'avion",
+  "titre": "Raymonde de Laroche, première pilote",
   "chapeau": "En 1909, six ans à peine après le premier vol des frères Wright, une Française prend seule les commandes d'un aéroplane au camp de Châlons. En mars 1910, l'Aéro-Club de France lui délivre le brevet de pilote. Voici l'histoire de Raymonde de Laroche, racontée par la presse aéronautique de son temps, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Les_Maitres_de_l%27aviation._Mme._la_Baronne_de_Laroche%2C_aviatrice%2C_au_poste_de_direction_d%27un_biplan_Voisin._cph.3c07402.jpg",
   "date": "2026-12-05",
@@ -2031,7 +2101,7 @@
  },
  {
   "id": "normands-en-resistance",
-  "titre": "Normandie, été 1944 : quand les journaux de la Libération ont révélé les noms des résistants",
+  "titre": "Normandie 1944, les résistants nommés",
   "chapeau": "Juin 1944. Les Alliés ont débarqué, la bataille fait rage, et dans Bayeux puis Caen libérées, des journaux naissent au milieu des ruines. Pour la première fois depuis quatre ans, ils impriment les noms de ceux qui ont résisté à l'occupant allemand. Voici ce qu'ils racontent, et le monde qui permet de les comprendre.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/General_de_Gaulle_addressing_the_citizens_of_Bayeux%2C_14_June_1944._A24136.jpg",
   "date": "2026-12-05",
@@ -2041,7 +2111,7 @@
  },
  {
   "id": "franco-guerre-rif",
-  "titre": "Comment la guerre du Maroc a fait de Franco un général (1923-1926)",
+  "titre": "Franco, un général né au Maroc",
   "chapeau": "Dix ans avant la guerre civile espagnole, Francisco Franco est un jeune officier qui se bat dans les montagnes du Rif, au nord du Maroc, à la tête de la Légion espagnole. Les journaux de l'époque le montrent tour à tour menaçant, critique, en échec, puis promu général en février 1926. Voici cette histoire, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/ALHUCEMAS_FRANCO_PRIMO_SANJURJO.jpg",
   "date": "2026-12-05",
@@ -2051,7 +2121,7 @@
  },
  {
   "id": "ella-fitzgerald",
-  "titre": "Ella Fitzgerald à 20 ans : la chanteuse qui hérita d'un orchestre en deuil",
+  "titre": "Ella Fitzgerald, cheffe d’orchestre",
   "chapeau": "Dans le Harlem des années 1930, une orpheline perd concours sur concours avant qu'un batteur la remarque. Quelques années plus tard, il meurt, et elle se retrouve à la tête de son orchestre. Voici ce que la presse musicale de 1938 et 1939 racontait vraiment d'Ella Fitzgerald, avant qu'on la surnomme « First Lady ».",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ella_Fitzgerald%2C_Dizzy_Gillespie%2C_Ray_Brown%2C_Milt_Jackson%2C_and_Timmie_Rosenkrantz%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Sept._1947_%28William_P._Gottlieb%29.jpg",
   "date": "2026-12-05",
@@ -2061,7 +2131,7 @@
  },
  {
   "id": "dickens-lectures-publiques",
-  "titre": "Charles Dickens sur scène : quand le romancier le plus célèbre d'Angleterre jouait ses livres en public",
+  "titre": "Dickens monte sur scène",
   "chapeau": "De 1853 à 1870, Charles Dickens, l'auteur d'« Oliver Twist » et du « Christmas Carol », a lu ses romans à voix haute devant des milliers de spectateurs, en Grande-Bretagne puis aux États-Unis. Il finit par jouer chaque soir un meurtre, au point d'inquiéter son médecin. Voici ces soirées, le monde victorien qui les explique, et ce qu'elles lui ont coûté, d'après ses lettres et deux témoins qui étaient là.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Charles_Dickens_as_he_appears_when_reading_-_sketched_by_C.A._Barry._LCCN2002713195.jpg",
   "date": "2026-12-05",
@@ -2071,7 +2141,7 @@
  },
  {
   "id": "clostermann-duels",
-  "titre": "Pierre Clostermann, l'as français de 1944 : ce que prouvent les archives de la RAF",
+  "titre": "Clostermann, l'as à l'épreuve des archives",
   "chapeau": "Été 1944, en Normandie, quelques semaines après le Débarquement. Un jeune pilote de la France libre et son camarade britannique rentrent d'un combat aérien, chacun avec un avion allemand abattu. Ce Français deviendra le pilote de chasse le plus célèbre du pays. Voici son été de guerre tel que le racontent les documents de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Royal_Air_Force-_2nd_Tactical_Air_Force%2C_1943-1945._CL552.jpg",
   "date": "2026-12-05",
@@ -2081,7 +2151,7 @@
  },
  {
   "id": "yakovlev-ombre-gorbatchev",
-  "titre": "Alexandre Yakovlev, l'homme qui soufflait la liberté à Gorbatchev",
+  "titre": "Yakovlev, l’ombre de Gorbatchev",
   "chapeau": "Le jour de Noël 1985, au cœur du pouvoir soviétique, un responsable de la propagande remet à Mikhaïl Gorbatchev une note qui réclame des élections libres, des juges indépendants et le droit de voyager. Qui était Alexandre Yakovlev, et que disent ses propres papiers de la fin de la guerre froide ?",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/President_Ronald_Reagan_During_The_Washington_Summit_and_The_State_Visit_of_General_Secretary_Mikhail_Gorbachev_of_Union_of_Soviet_Socialist_Republics_USSR_During_The_Morning_Plenar_-_DPLA_-_72798fec357fd7ca1f3405e62758b7ec.jpg",
   "date": "2026-12-05",
@@ -2091,7 +2161,7 @@
  },
  {
   "id": "pompidou-giscard-1974",
-  "titre": "1974 : le président Pompidou meurt, et la France choisit Giscard d'Estaing en sept semaines",
+  "titre": "Sept semaines pour succéder à Pompidou",
   "chapeau": "Le 2 avril 1974 au soir, le président de la République Georges Pompidou meurt en plein mandat. Il faut élire son successeur en quelques semaines. Le 19 mai, Valéry Giscard d'Estaing bat François Mitterrand de 424 599 voix sur plus de 26 millions. Voici cette succession racontée par les comptes rendus de l'Assemblée et les proclamations de l'époque, avec le décor qu'il faut pour la comprendre.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/President_Gerald_R._Ford_and_French_President_Valery_Giscard_d%27Estaing_Touring_the_Grounds_of_the_Leyritz_Plantation_Hotel_in_Martinique_-_NARA_-_23869133.jpg",
   "date": "2026-12-05",
@@ -2101,7 +2171,7 @@
  },
  {
   "id": "macha-ravine",
-  "titre": "Macha Ravine, rescapée d'Auschwitz, traînée dans la boue par un négationniste et défendue par ses codétenues (1965)",
+  "titre": "Macha Ravine, rescapée et calomniée",
   "chapeau": "Vingt ans après la libération des camps nazis, un hebdomadaire d'extrême droite accuse deux anciennes déportées d'avoir causé la mort de leurs compagnes à Auschwitz. L'une d'elles, Macha Ravine, avait travaillé à l'infirmerie des femmes de Birkenau. Elle porte plainte. En 1965, à Paris, quinze rescapés viennent témoigner pour elle. Voici cette histoire, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jewish_women_selected_for_labor_at_Auschwitz.jpg",
   "date": "2026-12-05",
@@ -2111,7 +2181,7 @@
  },
  {
   "id": "isabelle-de-hainaut",
-  "titre": "Isabelle de Hainaut, la reine-enfant que Philippe Auguste a failli répudier",
+  "titre": "Isabelle de Hainaut, une reine à renvoyer",
   "chapeau": "En 1180, un roi de France de quinze ans épouse une fillette d'une dizaine d'années pour mettre la main sur les riches villes du Nord. Quatre ans plus tard, faute d'alliance et d'héritier, on veut la renvoyer. Voici l'histoire d'Isabelle de Hainaut, racontée par les chroniqueurs de son temps, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mariage_de_Philippe_II_et_Isabelle_de_Hainaut_-_Ms._5090.jpg",
   "date": "2026-12-05",
@@ -2121,7 +2191,7 @@
  },
  {
   "id": "don-quichotte",
-  "titre": "Don Quichotte : comment Cervantès a voulu tuer les romans de chevalerie et créé un héros immortel",
+  "titre": "Don Quichotte, fou de romans",
   "chapeau": "En 1605, un vieux soldat espagnol pauvre publie un livre censé ridiculiser les romans de chevaliers, les best-sellers de son temps. Son héros, un petit noble rendu fou par la lecture, conquiert l'Europe, se fait voler par un imitateur anonyme et finit enterré devant notaire. Voici cette histoire, racontée par les textes de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/El_ingenioso_hidalgo_don_Quijote_de_la_Mancha.jpg",
   "date": "2026-12-05",
@@ -2131,7 +2201,7 @@
  },
  {
   "id": "albert-londres-chine-1922",
-  "titre": "Albert Londres dans la guerre des maréchaux : un reporter français en Chine, 1922",
+  "titre": "Albert Londres chez les seigneurs de guerre",
   "chapeau": "Au printemps 1922, la Chine n'a plus d'empereur et plus vraiment de gouvernement : des généraux se disputent le pays. Le plus célèbre reporter français, Albert Londres, part y voir une guerre pour Pékin. Il rencontre un ancien bandit devenu maréchal, voit les étrangers danser pendant que la capitale tremble et assiste à une déroute au bord d'une voie ferrée. Voici son récit, replacé dans son monde et vérifié avec les dépêches de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Albert_Londres_en_1923.jpg",
   "date": "2026-12-05",
@@ -2141,7 +2211,7 @@
  },
  {
   "id": "la-perouse",
-  "titre": "La Pérouse, l'explorateur de Louis XVI disparu dans le Pacifique, et la cloche qui révéla son sort",
+  "titre": "Où a disparu La Pérouse ?",
   "chapeau": "En 1785, Louis XVI envoie deux navires faire le tour du monde pour la science. En février 1788, leur chef, La Pérouse, poste ses dernières lettres depuis l'Australie. Puis plus rien. Il faudra près de quarante ans et une garde d'épée en argent pour retrouver la piste. Voici l'histoire, racontée par les documents de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Massacre_de_MM._de_Langle%2C_Lamanon_et_de_dix_autres_individus_des_deux_equipages._Dessine_par_N._Ozanne._Grave_par_%28IA_dr_massacre-de-mm-de-langle-lamanon-et-de-dix-autres-individus-des-deux-equi-00554066%29.jpg",
   "date": "2026-12-05",
@@ -2151,7 +2221,7 @@
  },
  {
   "id": "martin-guerre",
-  "titre": "Martin Guerre, l'imposteur qui a pris la place d'un mari pendant des années",
+  "titre": "Le faux Martin Guerre",
   "chapeau": "Au milieu du XVIe siècle, dans un village du pied des Pyrénées, un homme revient après huit ans d'absence. Sa femme, ses sœurs et la moitié du village le reconnaissent. Ce n'est pas lui. Voici l'affaire Martin Guerre, racontée par le juge qui l'a jugée et par les textes de son temps, avec le monde qui permet de la comprendre.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Arrest_Memmorable_title_page.jpg",
   "date": "2026-12-05",
@@ -2161,7 +2231,7 @@
  },
  {
   "id": "rollon",
-  "titre": "Rollon, le chef viking devenu maître de la Normandie : la légende et les preuves",
+  "titre": "Rollon, le Viking de Normandie",
   "chapeau": "Au début du Xe siècle, un chef viking installé à Rouen obtient du roi des Francs une terre qui deviendra la Normandie. Ses descendants conquerront l'Angleterre. Mais que sait-on vraiment de Rollon ? Voici son histoire, le monde qui l'explique, et la frontière entre le témoin de son temps et le conteur de cour.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gui%2C_archev%C3%AAque_de_Rouen%2C_traitant_avec_Rollon%2C_chef_des_Normands_-_btv1b105757011_%281_of_2%29.jpg",
   "date": "2026-12-05",
@@ -2171,7 +2241,7 @@
  },
  {
   "id": "chute-constantinople-1453",
-  "titre": "1453 : la chute de Constantinople, dernier jour de l'Empire romain",
+  "titre": "La chute de Constantinople",
   "chapeau": "Au printemps 1453, un sultan de vingt et un ans assiège la ville la plus célèbre de la chrétienté avec des canons géants. En face, un empereur sans argent, quelques milliers de défenseurs et des marchands italiens. Voici comment est tombée Constantinople, racontée par trois hommes de l'époque, et le monde qui permet de comprendre pourquoi cette chute a tant compté.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg",
   "date": "2026-12-05",
@@ -2181,7 +2251,7 @@
  },
  {
   "id": "juifs-de-blois-1171",
-  "titre": "Blois, 1171 : comment une rumeur a envoyé trente et un Juifs au bûcher",
+  "titre": "Blois, 1171, la rumeur et le bûcher",
   "chapeau": "Au printemps 1171, dans une petite ville de la Loire, un cheval recule devant une tache blanche. Quelques jours plus tard, une communauté juive entière brûle sur ordre du comte. Voici l'affaire de Blois, racontée par ceux qui l'ont vécue, et le monde qui permet de la comprendre.",
   "image": null,
   "date": "2026-12-05",
@@ -2191,7 +2261,7 @@
  },
  {
   "id": "rhinoceros-durer",
-  "titre": "Le rhinocéros de 1515 : l'animal venu d'Inde que Dürer a gravé sans jamais le voir",
+  "titre": "Le rhinocéros que Dürer n'a jamais vu",
   "chapeau": "En 1515, un rhinocéros vivant débarque à Lisbonne, cadeau d'un souverain indien au roi de Portugal. Il fait fuir un éléphant, part en cadeau pour le pape et se noie en route. À Nuremberg, le peintre Albrecht Dürer le grave sans l'avoir vu, et son image fausse fera le tour de l'Europe. Voici cette histoire, racontée par les textes de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg",
   "date": "2026-12-05",
@@ -2201,7 +2271,7 @@
  },
  {
   "id": "feu-gregeois",
-  "titre": "Le feu grégeois, l'arme secrète qui brûlait sur l'eau et défendait Constantinople",
+  "titre": "Le feu qui brûlait sur l’eau",
   "chapeau": "Au VIIe siècle, un réfugié syrien offre à l'Empire byzantin un feu que la mer n'éteint pas. Pendant des siècles, cette arme incendie les flottes qui menacent Constantinople, et sa recette reste un secret d'État. Voici son histoire, le monde qui l'a vue naître et ce que les textes de l'époque en disent vraiment.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Greekfire-madridskylitzes1.jpg",
   "date": "2026-12-04",
