@@ -1,5 +1,85 @@
 [
  {
+  "id": "debuts-paul-newman",
+  "titre": "Paul Newman, vendeur d'articles de sport",
+  "chapeau": "En 1949, Paul Newman, ancien marin, reprend le magasin d'articles de sport de son père à Cleveland. Sept ans plus tard, il est la nouvelle vedette de Hollywood. Entre les deux : Yale, une audition qui n'était pas la sienne, une nuit de terreur à Broadway et un premier film raté. Ses débuts, racontés par la presse de l'époque.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1954,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "ecole-de-fontainebleau",
+  "titre": "Fontainebleau, l'autre Rome de François Ier",
+  "chapeau": "Dans les années 1530, François Ier fait venir d'Italie deux peintres, le Florentin Rosso et le Bolonais Primatice, pour transformer un vieux château de chasse en palais à l'italienne. Avec des dizaines d'artisans français et flamands, ils inventent un style qu'on appellera plus tard l'« école de Fontainebleau ». Voici leur histoire, d'après les livres de comptes du roi et les biographies de Vasari.",
+  "image": "data/histoire/images/ecole-de-fontainebleau.jpg",
+  "date": "2026-12-05",
+  "annee": 1540,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "gustave-moreau",
+  "titre": "Gustave Moreau, le cauchemar d'un joaillier",
+  "chapeau": "Peu de Parisiens avaient vu ses tableaux, et pourtant les écrivains en rêvaient. Gustave Moreau, peintre des sphinx et des Salomé couvertes de bijoux, vivait retiré rue de La Rochefoucauld. En 1898, il laisse à l'État sa maison et des milliers d'œuvres, à condition qu'on les garde ensemble. Voici son histoire, racontée par ceux qui l'ont vu.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Oedipus_and_the_Sphinx_MET_DT2132.jpg",
+  "date": "2026-12-05",
+  "annee": 1876,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "huysmans-vieux-paris",
+  "titre": "Huysmans et la rivière qu'on enterre",
+  "chapeau": "Pendant trente ans, un écrivain employé de ministère arpente les coins pauvres de Paris que les démolisseurs vont faire disparaître : la Bièvre, petite rivière des tanneurs, et les ruelles médiévales de Saint-Séverin. Voici ce qu'il a vu, dans ses propres mots, et le Paris qui changeait sous ses pieds.",
+  "image": "data/histoire/images/huysmans-vieux-paris.jpg",
+  "date": "2026-12-05",
+  "annee": 1890,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "josephine-avant-bonaparte",
+  "titre": "Rose, avant de devenir Joséphine",
+  "chapeau": "Avant d'être Joséphine, l'impératrice s'appelait Rose. Née à la Martinique en 1763, mariée à seize ans à un vicomte qui l'accuse bientôt de tout, elle passe par un procès en séparation, la prison de la Terreur et le veuvage, avant de rencontrer un général de vingt-six ans. Son histoire, racontée par les lettres de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Alexandre_Beauharnais_-_commandant_en_chef_l%27arm%C3%A9e_de_la_Moselle_l%27an_2.me_de_la_R%C3%A9publique_fran%C3%A7aise_-_estampe_-_F._Bonneville_del._%3B_B._Gautier_sculp._-_btv1b84122865.jpg/960px-Alexandre_Beauharnais_-_commandant_en_chef_l%27arm%C3%A9e_de_la_Moselle_l%27an_2.me_de_la_R%C3%A9publique_fran%C3%A7aise_-_estampe_-_F._Bonneville_del._%3B_B._Gautier_sculp._-_btv1b84122865.jpg",
+  "date": "2026-12-05",
+  "annee": 1794,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "lady-mary-montagu-variole",
+  "titre": "Lady Mary contre la petite vérole",
+  "chapeau": "En 1717, à Constantinople, une aristocrate anglaise défigurée par la variole découvre que des vieilles femmes turques protègent les enfants avec une aiguille. Elle fait opérer son fils, puis rapporte la méthode à Londres, où médecins et prédicateurs s'en méfient. Voici l'histoire de Lady Mary Wortley Montagu, racontée par ses lettres, par son chirurgien, par ses adversaires et par Voltaire.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Lady_Mary_Wortley_Montagu_with_her_son_Edward_by_Jean_Baptiste_Vanmour.jpg",
+  "date": "2026-12-05",
+  "annee": 1721,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "louise-de-marillac",
+  "titre": "Louise de Marillac, la mère des pauvres",
+  "chapeau": "En 1633, une veuve de la bonne société parisienne réunit chez elle quelques filles de la campagne pour soigner les pauvres à domicile. Avec Vincent de Paul, Louise de Marillac fonde les Filles de la Charité, des femmes consacrées qui ne vivent pas cloîtrées. Son histoire, racontée par sa première biographie et par les lettres de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Anonymous_-_Portrait_de_Louise_Legras%2C_n%C3%A9e_de_Marillac_%281591-1622%29._-_P849_-_Mus%C3%A9e_Carnavalet.jpg/800px-Anonymous_-_Portrait_de_Louise_Legras%2C_n%C3%A9e_de_Marillac_%281591-1622%29._-_P849_-_Mus%C3%A9e_Carnavalet.jpg",
+  "date": "2026-12-05",
+  "annee": 1633,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "regent-philippe-orleans",
+  "titre": "Philippe d'Orléans, le Régent mal aimé",
+  "chapeau": "De 1715 à 1723, pendant l'enfance de Louis XV, la France est gouvernée par le neveu de Louis XIV, un prince brillant, noceur et soupçonné de tout. Il casse le testament du Roi-Soleil, mise sur le papier-monnaie de John Law et meurt foudroyé à Versailles. Son histoire, racontée par deux témoins de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Santerre%2C_after_-_Philippe_of_Orl%C3%A9ans%2C_Regent_of_France_-_Versailles%2C_MV7920.jpg",
+  "date": "2026-12-05",
+  "annee": 1715,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
   "id": "cargo-marseille-martinique-1941",
   "titre": "Le cargo de Breton et Lévi-Strauss",
   "chapeau": "Au printemps 1941, un vieux cargo emmène loin de la France de Vichy un ethnologue, un poète et un révolutionnaire. À l'arrivée, la Martinique les reçoit en suspects. De cette escale naît pourtant une rencontre décisive entre André Breton et Aimé Césaire.",
