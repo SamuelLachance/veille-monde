@@ -1,5 +1,85 @@
 [
  {
+  "id": "dernier-exil-charles-x",
+  "titre": "Le dernier exil de Charles X : six ans d'errance pour le dernier roi sacré (1830-1836)",
+  "chapeau": "Le 16 août 1830, Charles X, chassé du trône par trois jours d'émeute à Paris, s'embarque à Cherbourg. Il ne reverra jamais la France. D'Édimbourg à Prague puis à Goritz, voici les six dernières années du dernier roi sacré, racontées par ceux qui l'ont vu partir, l'ont visité ou l'ont enterré.",
+  "image": "data/histoire/images/dernier-exil-charles-x.jpg",
+  "date": "2026-12-05",
+  "annee": 1833,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "herzog-annapurna",
+  "titre": "Maurice Herzog et l'Annapurna : le premier sommet de 8 000 mètres, payé au prix fort",
+  "chapeau": "Le 3 juin 1950, deux Français atteignent le sommet de l'Annapurna, au Népal. Personne n'avait encore posé le pied sur une montagne de plus de 8 000 mètres. La descente manque de les tuer. Voici l'histoire de cette expédition, racontée par ses membres et par les revues de montagne de l'époque, et le monde qui l'explique.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1950,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "houdini",
+  "titre": "Houdini, roi de l'évasion",
+  "chapeau": "Fils d'un rabbin hongrois émigré dans le Wisconsin, Harry Houdini s'est libéré de toutes les menottes d'Europe et d'Amérique, a piloté l'un des premiers avions d'Australie, puis a consacré ses dernières années à démasquer les faux médiums. Son histoire, racontée par la presse de son temps et par son propre livre.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/82/Special_starring_record_engagement_of_the_world%27s_famous_jail_breaker%2C_Houdini_the_only_and_original_handcuff_king._LCCN2014635603.jpg",
+  "date": "2026-12-05",
+  "annee": 1904,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "moshe-dayan-naissance-chef",
+  "titre": "Moshe Dayan, naissance d'un chef : de Degania à l'œil perdu",
+  "chapeau": "Né en 1915 dans le premier kibboutz, entré à quatorze ans dans une armée clandestine, emprisonné par les Britanniques en 1939, éborgné au Liban en 1941 : voici les années de formation de Moshe Dayan, futur chef de l'armée israélienne, et le monde qui les explique.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1941,
+  "epoque": "xxe",
+  "minutes": 10
+ },
+ {
+  "id": "raid-gothas-le-havre-1918",
+  "titre": "La nuit où la guerre est tombée sur Le Havre : le raid allemand de l'été 1918",
+  "chapeau": "Pendant presque quatre ans, Le Havre a vécu la Grande Guerre de loin, à l'abri derrière le front. Dans la nuit du 31 juillet au 1er août 1918, des avions allemands survolent la Normandie et lâchent leurs bombes. Bilan officiel : un mort, un médecin du Havre. Voici cette nuit, telle que la racontent les journaux de l'époque, et le monde qui l'explique.",
+  "image": "data/histoire/images/raid-gothas-le-havre-1918.jpg",
+  "date": "2026-12-05",
+  "annee": 1918,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "saint-simon-ecrit-ses-memoires",
+  "titre": "Saint-Simon écrit ses Mémoires : un demi-siècle de secret à la cour de Louis XIV",
+  "chapeau": "En 1694, un officier de dix-neuf ans commence à noter en cachette ce qu'il voit à la cour. Cinquante ans plus tard, devenu un vieux duc écarté du pouvoir, il achève l'un des plus grands livres de la langue française, avec une consigne : qu'on attende une ou deux générations avant de le lire. Voici l'histoire des Mémoires de Saint-Simon, racontée par lui-même.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/Louis_de_Rouvroy%2C_duc_de_Saint-Simon%2C_half-length_portrait%2C_facing_slightly_left_LCCN99404621.jpg",
+  "date": "2026-12-05",
+  "annee": 1743,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "soeurs-mirabal",
+  "titre": "Les sœurs Mirabal, trois femmes contre la dictature de Trujillo (1960)",
+  "chapeau": "Le 25 novembre 1960, trois sœurs opposées au dictateur dominicain Rafael Trujillo meurent sur une route de montagne. Le régime parle d'accident ; les exilés crient à l'assassinat. Voici leur histoire, racontée par les documents de l'époque, et pourquoi le 25 novembre est devenu une journée mondiale.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1960,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "theodose-christianisme-religion-etat",
+  "titre": "Théodose impose le christianisme : comment Rome a changé de religion (380-392)",
+  "chapeau": "En 380, un empereur romain décrète quelle est la seule vraie foi. Douze ans plus tard, il est interdit de brûler de l'encens devant ses dieux, même chez soi. Voici comment Théodose a fait du christianisme la religion de l'État romain, racontée par ses lois et les témoins de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Disco_de_Teodosio.jpg",
+  "date": "2026-12-05",
+  "annee": 380,
+  "epoque": "antiquite",
+  "minutes": 8
+ },
+ {
   "id": "alienor-d-aquitaine",
   "titre": "Aliénor d'Aquitaine, reine de France puis d'Angleterre",
   "chapeau": "Héritière à quinze ans du plus vaste duché du royaume, Aliénor épouse le roi de France, le quitte, se remarie deux mois plus tard avec le futur roi d'Angleterre, se révolte, passe quinze ans sous surveillance et, à soixante-dix ans, va libérer son fils Richard Cœur de Lion. Sa vie, racontée par les chroniqueurs de son temps.",
