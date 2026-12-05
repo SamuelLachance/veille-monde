@@ -1,5 +1,47 @@
 [
  {
+  "id": "la-perouse",
+  "titre": "L'énigme de La Pérouse : deux frégates disparues et une cloche signée Bazin",
+  "date": "2026-12-05",
+  "chapeau": "En février 1788, La Pérouse envoie ses dernières lettres d'Australie. Puis plus rien. Il faudra près de quarante ans pour qu'une garde d'épée en argent, échangée sur une petite île du Pacifique, mène à Vanikoro. Nous avons lu les documents de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Massacre_de_MM._de_Langle%2C_Lamanon_et_de_dix_autres_individus_des_deux_equipages._Dessine_par_N._Ozanne._Grave_par_%28IA_dr_massacre-de-mm-de-langle-lamanon-et-de-dix-autres-individus-des-deux-equi-00554066%29.jpg"
+ },
+ {
+  "id": "martin-guerre",
+  "titre": "Le retour de Martin Guerre : l'imposteur qui a failli gagner son procès",
+  "date": "2026-12-05",
+  "chapeau": "En 1560, à Artigat, un homme vit depuis des années dans la maison et le lit d'un mari disparu. Sa femme, ses sœurs, tout le village l'ont reconnu. Au procès, le vrai Martin Guerre revient sur une jambe de bois. Nous avons lu le récit du juge et les textes de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Arrest_Memmorable_title_page.jpg"
+ },
+ {
+  "id": "rollon",
+  "titre": "Rollon, le premier Normand : ce que disent vraiment les textes",
+  "date": "2026-12-05",
+  "chapeau": "Un chef viking qui refuse de baiser le pied du roi, épouse une princesse et fonde la Normandie. La légende est belle. Nous avons relu les chroniques des Xe et XIe siècles pour séparer le témoin de l'époque du conteur de cour.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gui%2C_archev%C3%AAque_de_Rouen%2C_traitant_avec_Rollon%2C_chef_des_Normands_-_btv1b105757011_%281_of_2%29.jpg"
+ },
+ {
+  "id": "chute-constantinople-1453",
+  "titre": "1453, la chute de Constantinople racontée par ceux qui l'ont vécue",
+  "date": "2026-12-05",
+  "chapeau": "Une lune qui se lève en croissant, des navires tirés sur une colline, un chef qui quitte la muraille au pire moment. Trois hommes de l'époque ont raconté les derniers jours de Byzance. Nous avons relu leurs textes, et ils ne disent pas tous la même chose.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg"
+ },
+ {
+  "id": "juifs-de-blois-1171",
+  "titre": "Blois, 1171 : un cheval qui refuse de boire et trente et un Juifs sur le bûcher",
+  "date": "2026-12-05",
+  "chapeau": "Un soir de mai, au bord de la Loire, un cheval fait un écart. Quelques jours plus tard, une communauté entière brûle. Lettres envoyées dans l'urgence, mémorial d'un rabbin rhénan, chronique d'un abbé normand : nous avons lu ce que les contemporains ont écrit de l'affaire de Blois.",
+  "image": null
+ },
+ {
+  "id": "rhinoceros-durer",
+  "titre": "Le rhinocéros de Dürer : la bête que l'artiste n'a jamais vue",
+  "date": "2026-12-05",
+  "chapeau": "En 1515, un rhinocéros vivant débarque à Lisbonne. Il fait fuir un éléphant, part en cadeau pour le pape et se noie en route. À Nuremberg, Albrecht Dürer le grave sans l'avoir vu. Nous avons lu les lettres, le poème et les chroniques de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg"
+ },
+ {
   "id": "feu-gregeois",
   "titre": "Le feu grégeois, l'arme secrète qui défendait Constantinople",
   "date": "2026-12-04",
