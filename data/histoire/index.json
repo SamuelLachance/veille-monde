@@ -1,5 +1,85 @@
 [
  {
+  "id": "abbe-dubois",
+  "titre": "L'abbé Dubois, du collège de Brive au chapeau de cardinal",
+  "chapeau": "Fils d'un chirurgien de province, ancien domestique de collège, Guillaume Dubois devient le précepteur du futur régent, puis son ministre, archevêque, cardinal et premier ministre de France. Son ascension, racontée par ses contemporains, admirateurs comme ennemis, éclaire le monde de la Régence.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Hyacinthe_Rigaud_-_Portrait_of_Cardinal_Guillaume_Dubois_-_1967.17_-_Cleveland_Museum_of_Art.jpg",
+  "date": "2026-12-05",
+  "annee": 1720,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "coup-etat-chili-1973",
+  "titre": "Chili, 11 septembre 1973 : le jour où les avions ont bombardé le palais présidentiel",
+  "chapeau": "Le 11 septembre 1973, l'armée chilienne renverse le président élu Salvador Allende. Avant midi, des avions de chasse visent le palais de La Moneda à Santiago ; le soir, Allende est mort et quatre généraux gouvernent. Dix-sept ans de régime militaire commencent, sous le général Augusto Pinochet. Voici ce que disent les textes signés ce jour-là, et le monde qui les explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Golpe_de_Estado_1973.jpg",
+  "date": "2026-12-05",
+  "annee": 1973,
+  "epoque": "xxe",
+  "minutes": 10
+ },
+ {
+  "id": "domaine-de-trianon",
+  "titre": "Trianon, le refuge des rois au fond du parc de Versailles",
+  "chapeau": "En 1668, Louis XIV rase un village pour y bâtir une maison de repos. En un siècle, Trianon devient un palais de faïence, puis de marbre, une maison des serres et enfin le domaine privé de Marie-Antoinette. Voici l'histoire de ce lieu, racontée par ceux qui l'ont vu, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Vue_en_perspective_du_Trianon_de_Porcelaine%2C_du_c%C3%B4t%C3%A9_de_l%27entr%C3%A9e_par_une_membre_du_Famille_des_Perelle.jpg",
+  "date": "2026-12-05",
+  "annee": 1774,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "duel-pouchkine",
+  "titre": "Le duel de Pouchkine : la mort du plus grand poète russe dans la neige de 1837",
+  "chapeau": "En février 1837, Alexandre Pouchkine, le poète le plus célèbre de Russie, est blessé à mort dans un duel contre un jeune officier français, Georges d'Anthès. Rumeurs, lettres anonymes, honneur blessé : voici l'histoire racontée à partir du dossier du procès militaire et de la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg",
+  "date": "2026-12-05",
+  "annee": 1837,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "gudrid-exploratrice-viking",
+  "titre": "Gudrid, l'Islandaise qui a accouché en Amérique cinq siècles avant Colomb",
+  "chapeau": "Vers l'an 1000, une jeune Islandaise survit à une traversée meurtrière, perd un mari au Groenland, part s'installer en Amérique du Nord avec le second et y met au monde un fils. Elle finira religieuse en Islande après un pèlerinage vers Rome. Voici l'histoire de Gudrid, d'après les sagas islandaises, avec leurs contradictions.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Eir%C3%ADks_Saga_manuscript.jpg",
+  "date": "2026-12-05",
+  "annee": 1005,
+  "epoque": "moyen-age",
+  "minutes": 9
+ },
+ {
+  "id": "kamikazes-1944-1945",
+  "titre": "Les kamikazes : dix mois de « vent divin » dans le Pacifique (1944-1945)",
+  "chapeau": "À l'automne 1944, le Japon perd la guerre du Pacifique. Sa marine invente alors une arme désespérée : des pilotes qui s'écrasent volontairement sur les navires ennemis. Voici l'histoire des kamikazes, racontée par l'officier japonais qui les a organisés, par le bilan américain d'après-guerre et par la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/USS_Bunker_Hill_hit_by_two_Kamikazes.jpg",
+  "date": "2026-12-05",
+  "annee": 1945,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "kessel-druon-chant-des-partisans",
+  "titre": "Joseph Kessel et Maurice Druon : comment deux exilés de Londres ont écrit le Chant des partisans",
+  "chapeau": "En 1943, dans une Angleterre en guerre, un romancier célèbre et son neveu de vingt-quatre ans écrivent en quelques heures les paroles d'une chanson destinée à la France occupée. Quelques mois plus tard, elle circule déjà, imprimée sans nom d'auteur, dans une revue clandestine. Voici l'histoire du Chant des partisans, de ses deux auteurs, et du monde qui l'a rendu nécessaire.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Joseph_Kessel_prix_du_roman_-_Photo_BNF_prov_Meurisse_1927.jpg",
+  "date": "2026-12-05",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "marie-de-medicis",
+  "titre": "Marie de Médicis, la reine mère qui s'évada par la fenêtre",
+  "chapeau": "Florentine devenue reine de France, régente après l'assassinat d'Henri IV, Marie de Médicis a gouverné le royaume sept ans avant d'être chassée par son propre fils. Évasion nocturne, guerres familiales, journée des Dupes : voici son histoire, racontée par ceux qui l'ont vue, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Peter_Paul_Rubens_-_Marie_de_M%C3%A9dici%2C_Queen_of_France_-_WGA20364.jpg",
+  "date": "2026-12-05",
+  "annee": 1617,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
   "id": "alain-poher-interim",
   "titre": "Alain Poher, le sénateur qui a gouverné deux fois la France par intérim (1969 et 1974)",
   "chapeau": "En 1969, de Gaulle démissionne ; en 1974, Pompidou meurt. Les deux fois, c'est le président du Sénat, Alain Poher, qui prend la tête de l'État en attendant une élection. La première fois, ce centriste inconnu a même failli rester. Voici son histoire, racontée par les documents de l'époque.",
