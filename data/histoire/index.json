@@ -1,219 +1,372 @@
 [
  {
+  "id": "bessie-coleman",
+  "titre": "Bessie Coleman, l'aviatrice noire qui a dû traverser l'Atlantique pour apprendre à voler",
+  "chapeau": "Aucune école de pilotage américaine ne voulait d'une femme noire. En 1921, une manucure de Chicago, fille de cueilleurs de coton du Texas, obtient son brevet en France. Cinq ans plus tard, elle meurt en Floride, au cours d'un vol d'entraînement. Voici l'histoire de Bessie Coleman, d'après les documents de son temps, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/95/Bessie_Coleman_and_her_plane_%281922%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1921,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "debarquement-normandie-1944",
+  "titre": "6 juin 1944 : le Débarquement en Normandie, raconté par les journaux du jour",
+  "chapeau": "Au matin du 6 juin 1944, des armées alliées débarquent sur les plages normandes pour libérer l'Europe occupée. Pourquoi là, qui les commande, ce qui se passe sur les plages, et comment Londres, la presse parisienne sous censure et le maréchal Pétain ont raconté la journée à chaud.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Into_the_Jaws_of_Death_23-0455M_edit.jpg",
+  "date": "2026-12-05",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "deux-18-juin",
+  "titre": "Un 18 juin peut en cacher un autre : Waterloo (1815) et l'appel de De Gaulle (1940)",
+  "chapeau": "Le 18 juin 1815, l'armée de Napoléon s'effondre à Waterloo aux cris de « tout est perdu ». Le 18 juin 1940, un général inconnu affirme à la radio de Londres que « rien n'est perdu pour la France ». Deux soirs, la même date, racontés par les journaux et les rapports écrits sur le moment.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/72/Battle_of_Waterloo_1815.PNG",
+  "date": "2026-12-05",
+  "annee": 1815,
+  "epoque": "xixe",
+  "minutes": 12
+ },
+ {
+  "id": "marie-stuart-trois-maris",
+  "titre": "Marie Stuart, reine aux trois maris",
+  "chapeau": "Reine d'Écosse à six jours, reine de France à seize ans, veuve à dix-huit, Marie Stuart a épousé trois hommes : un roi malade, un cousin assassiné, un comte accusé du meurtre. Ses lettres et les souvenirs d'un témoin racontent cette vie, du Louvre à l'échafaud.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mary_Queen_of_Scots_with_her_husband_Henry_Stuart_Lord_Darnley%2C_engraved_by_Renold_Elstracke_in_1603.jpg",
+  "date": "2026-12-05",
+  "annee": 1567,
+  "epoque": "temps-modernes",
+  "minutes": 11
+ },
+ {
+  "id": "racine-uzes",
+  "titre": "Racine à Uzès : huit mois pour devenir prêtre, et le théâtre au bout",
+  "chapeau": "En 1661, Jean Racine a vingt et un ans, des dettes et aucun métier. Sa famille l'envoie chez un oncle chanoine, au fond du Languedoc, pour y décrocher un poste d'Église. Huit mois plus tard, le plan a échoué. Voici cette histoire, racontée par les lettres qu'il écrivait de là-bas, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jean_Racine_%28G%C3%A9rard_Edelinck%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1661,
+  "epoque": "temps-modernes",
+  "minutes": 14
+ },
+ {
+  "id": "scipion-hannibal-zama",
+  "titre": "Scipion contre Hannibal : la bataille de Zama, le jour où Carthage a perdu le monde",
+  "chapeau": "En 202 avant notre ère, dans une plaine de l'actuelle Tunisie, le plus célèbre général de l'Antiquité affronte un Romain de trente-trois ans dont le père et l'oncle sont morts en combattant Carthage. Le soir, Rome n'a plus de rival en Méditerranée occidentale. Voici la bataille de Zama, racontée d'après les historiens antiques, et le monde qui l'explique.",
+  "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelis_Cort_-_The_Battle_of_Zama_-_1990.563_-_Art_Institute_of_Chicago.jpg",
+  "date": "2026-12-05",
+  "annee": -202,
+  "epoque": "antiquite",
+  "minutes": 9
+ },
+ {
   "id": "saint-exupery-new-york",
   "titre": "Saint-Exupéry à New York (1941-1943) : quand les Français exilés jugeaient l'écrivain-aviateur",
-  "date": "2026-12-05",
   "chapeau": "Pendant la Seconde Guerre mondiale, l'auteur de Terre des hommes passe plus de deux ans à New York. En France occupée, on le lit dans les théâtres et dans les camps de prisonniers. À New York, un journal des Français exilés lui fait un procès en règle. Voici cette histoire, racontée par les journaux de l'époque, avec le contexte pour la comprendre.",
-  "image": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k2786869w/f6/full/full/0/native.jpg"
+  "image": "data/histoire/images/saint-exupery-new-york.jpg",
+  "date": "2026-12-05",
+  "annee": 1941,
+  "epoque": "xxe",
+  "minutes": 8
  },
  {
   "id": "piratage-telegraphe-chappe",
   "titre": "Des gants contre la Bourse : les jumeaux qui ont piraté le télégraphe de l'État (1834-1836)",
-  "date": "2026-12-05",
   "chapeau": "Sous le roi Louis-Philippe, bien avant le téléphone et Internet, la France possède un réseau de tours qui fait voyager les messages du gouvernement à travers le pays en quelques heures. Pendant deux ans, deux banquiers jumeaux de Bordeaux l'ont détourné pour connaître avant tout le monde les cours de la Bourse de Paris. Leur code voyageait par la poste, dans des paquets de gants et de bas. Voici leur histoire, racontée par les pièces de leur procès, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/T%C3%A9l%C3%A9graphe_Chappe_-_btv1b9022509x.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/T%C3%A9l%C3%A9graphe_Chappe_-_btv1b9022509x.jpg",
+  "date": "2026-12-05",
+  "annee": 1834,
+  "epoque": "xixe",
+  "minutes": 9
  },
  {
   "id": "montoire-1940",
   "titre": "Montoire, 1940 : le jour où Pétain alla serrer la main d'Hitler",
-  "date": "2026-12-05",
   "chapeau": "Octobre 1940. La France a perdu la guerre en six semaines, elle est coupée en deux et occupée. Dans une petite gare de campagne, son chef, le maréchal Pétain, rencontre Adolf Hitler. Six jours plus tard, il annonce à la radio entrer « dans la voie de la collaboration ». Voici cette journée racontée par les journaux de l'époque, et le monde qui l'explique.",
-  "image": "https://gallica.bnf.fr/iiif/ark:/12148/bpt6k684171b/f1/full/full/0/native.jpg"
+  "image": "data/histoire/images/montoire-1940.jpg",
+  "date": "2026-12-05",
+  "annee": 1940,
+  "epoque": "xxe",
+  "minutes": 8
  },
  {
   "id": "louis-de-funes",
   "titre": "Louis de Funès avant la gloire : le second rôle que la presse a repéré quinze ans trop tôt",
-  "date": "2026-12-05",
   "chapeau": "En 1950, un journal parisien doit encore expliquer à ses lecteurs qui est « de Funès ». Il a 36 ans, joue des silhouettes au cinéma et des sketches de cabaret. Pendant cinq ans, les critiques le couvrent d'éloges sans que le public suive. Voici ces années d'attente, racontées par les journaux de l'époque, et le Paris d'après-guerre qui les explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/SansCeremonie-theatre-1952.png"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/SansCeremonie-theatre-1952.png",
+  "date": "2026-12-05",
+  "annee": 1950,
+  "epoque": "xxe",
+  "minutes": 8
  },
  {
   "id": "croix-anjou-lorraine",
   "titre": "La croix de Lorraine, un symbole né en Anjou : de la relique des moines à la France libre",
-  "date": "2026-12-05",
   "chapeau": "La croix à deux traverses de la France libre n'est pas née en Lorraine. Elle vient d'une relique gardée par des moines d'Anjou, devenue l'emblème d'un duc au XIVe siècle, puis le signe de ralliement d'un duc de Lorraine contre Charles le Téméraire en 1477. Voici ce voyage de cinq siècles, raconté par les documents de chaque époque, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/This_truck%2C_proudly_displaying_the_symbols_of_Free_France%2C_aroused_great_interest_in_Beirut.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/This_truck%2C_proudly_displaying_the_symbols_of_Free_France%2C_aroused_great_interest_in_Beirut.jpg",
+  "date": "2026-12-05",
+  "annee": 1477,
+  "epoque": "moyen-age",
+  "minutes": 8
  },
  {
   "id": "constance-robert-pieux",
   "titre": "Constance, la reine de l'an mil qui tint tête au roi Robert le Pieux et à ses propres fils",
-  "date": "2026-12-05",
   "chapeau": "Vers l'an 1000, le deuxième roi de la nouvelle dynastie capétienne épouse une princesse du Sud. Pendant trente ans, elle impose un fils, combat les deux autres et, selon un moine, crève l'œil d'un hérétique à la porte d'une église. Voici l'histoire de la reine Constance, le monde où elle a vécu et ce qu'en disent les moines qui l'ont décrite.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Robert_le_Pieux_-_Grandes_Chroniques_de_France_-_BNF_Fr2609_f144v.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Robert_le_Pieux_-_Grandes_Chroniques_de_France_-_BNF_Fr2609_f144v.jpg",
+  "date": "2026-12-05",
+  "annee": 1000,
+  "epoque": "moyen-age",
+  "minutes": 9
  },
  {
   "id": "place-des-vosges",
   "titre": "La place des Vosges, de la fête royale de 1612 au nom gagné par l'impôt",
-  "date": "2026-12-05",
   "chapeau": "Au cœur de Paris, un carré de pavillons de brique a été inauguré en 1612 par trois jours de joutes et des milliers de fusées, a servi de décor à un duel qui a fini sur l'échafaud, puis a changé de nom au gré des régimes. Son nom actuel, il le doit à un concours de contribuables organisé en 1800. Voici son histoire racontée par les textes de chaque époque, avec le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Anonymous_-_Le_%22Roman_des_chevaliers_de_la_gloire%22%2C_grand_carrousel_donn%C3%A9_du_5_au_7_avril_1612%2C_%C3%A0_l%27occasion_du_mariage_de_Louis_XIII_avec_Anne_d%27Autriche%2C_place_Royale_-_P50_-_Mus%C3%A9e_Carnavalet.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Anonymous_-_Le_%22Roman_des_chevaliers_de_la_gloire%22%2C_grand_carrousel_donn%C3%A9_du_5_au_7_avril_1612%2C_%C3%A0_l%27occasion_du_mariage_de_Louis_XIII_avec_Anne_d%27Autriche%2C_place_Royale_-_P50_-_Mus%C3%A9e_Carnavalet.jpg",
+  "date": "2026-12-05",
+  "annee": 1612,
+  "epoque": "temps-modernes",
+  "minutes": 10
  },
  {
   "id": "marianne-icone-republicaine",
   "titre": "Comment la République française est devenue une femme appelée Marianne",
-  "date": "2026-12-05",
   "chapeau": "En 1792, la toute jeune République française grave une femme sur ses cachets officiels, sans lui donner de nom. Soixante ans plus tard, « Marianne » est le mot de passe chuchoté par des républicains traqués. Voici comment une allégorie administrative est devenue un prénom, racontée par les décrets et les dictionnaires de l'époque.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Daumier_R%C3%A9publique.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Daumier_R%C3%A9publique.jpg",
+  "date": "2026-12-05",
+  "annee": 1792,
+  "epoque": "xixe",
+  "minutes": 9
  },
  {
   "id": "marguerite-des-marguerites",
   "titre": "Marguerite de Navarre, la sœur de François Ier qui écrivait sur les routes",
-  "date": "2026-12-05",
   "chapeau": "Au XVIe siècle, la sœur du roi de France écrit des poèmes religieux qui inquiètent les théologiens et des nouvelles qu'elle n'achèvera jamais, souvent ballottée dans une litière. Qui était Marguerite de Navarre, que racontent ses livres, et d'où vient le surnom de « Marguerite des marguerites » ? Récit d'après les imprimés de 1547 et 1559 et les souvenirs de Brantôme.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jean_Clouet_%28Attributed%29_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jean_Clouet_%28Attributed%29_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg",
+  "date": "2026-12-05",
+  "annee": 1547,
+  "epoque": "temps-modernes",
+  "minutes": 9
  },
  {
   "id": "deschanel-1920",
   "titre": "Paul Deschanel, le président de la République tombé d'un train en 1920",
-  "date": "2026-12-05",
   "chapeau": "En janvier 1920, Paul Deschanel est élu président de la République avec un score record. En mai, il tombe d'un train de nuit et marche en pyjama le long des rails. En septembre, il démissionne. On parle souvent de « destitution » : voici ce que racontent les journaux et les comptes rendus de 1920, et le monde qui permet de les comprendre.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Investiture_Deschanel_f%C3%A9v._1920.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Investiture_Deschanel_f%C3%A9v._1920.jpg",
+  "date": "2026-12-05",
+  "annee": 1920,
+  "epoque": "xxe",
+  "minutes": 8
  },
  {
   "id": "cristeros",
   "titre": "La guerre des Cristeros : quand les évêques du Mexique ont arrêté les messes (1926-1929)",
-  "date": "2026-12-05",
   "chapeau": "Le 31 juillet 1926, plus aucune messe n'est dite au Mexique. Le gouvernement n'a fermé aucune église : les évêques ont rappelé leurs prêtres, pour protester contre une loi. Trois ans de crise suivent, puis une guerre et une paix négociée en coulisses par un ambassadeur américain. Voici cette histoire, le pays qui l'explique, et ce qu'en disent les documents du temps.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cristero-leaders-and-their-banner.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cristero-leaders-and-their-banner.jpg",
+  "date": "2026-12-05",
+  "annee": 1926,
+  "epoque": "xxe",
+  "minutes": 8
  },
  {
   "id": "agatha-christie-tour-du-monde-1922",
   "titre": "1922 : Agatha Christie fait le tour du monde, et les journaux ne la voient pas",
-  "date": "2026-12-05",
   "chapeau": "En 1922, une mission britannique fait le tour de l'Empire pour convaincre les colonies de participer à une immense exposition à Londres. Parmi les passagers, une jeune femme que la presse appelle seulement « Mrs. Christie ». Elle a déjà publié un roman policier, mais personne ne le sait. Voici ce voyage tel que les journaux de 1922 l'ont raconté, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/NIAGARA_of_London_leaving_Sydney_for_Vancouver.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/NIAGARA_of_London_leaving_Sydney_for_Vancouver.jpg",
+  "date": "2026-12-05",
+  "annee": 1922,
+  "epoque": "xxe",
+  "minutes": 8
  },
  {
   "id": "raymonde-de-laroche",
   "titre": "Raymonde de Laroche, la première femme à obtenir un brevet de pilote d'avion",
-  "date": "2026-12-05",
   "chapeau": "En 1909, six ans à peine après le premier vol des frères Wright, une Française prend seule les commandes d'un aéroplane au camp de Châlons. En mars 1910, l'Aéro-Club de France lui délivre le brevet de pilote. Voici l'histoire de Raymonde de Laroche, racontée par la presse aéronautique de son temps, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Les_Maitres_de_l%27aviation._Mme._la_Baronne_de_Laroche%2C_aviatrice%2C_au_poste_de_direction_d%27un_biplan_Voisin._cph.3c07402.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Les_Maitres_de_l%27aviation._Mme._la_Baronne_de_Laroche%2C_aviatrice%2C_au_poste_de_direction_d%27un_biplan_Voisin._cph.3c07402.jpg",
+  "date": "2026-12-05",
+  "annee": 1909,
+  "epoque": "xixe",
+  "minutes": 8
  },
  {
   "id": "normands-en-resistance",
   "titre": "Normandie, été 1944 : quand les journaux de la Libération ont révélé les noms des résistants",
-  "date": "2026-12-05",
   "chapeau": "Juin 1944. Les Alliés ont débarqué, la bataille fait rage, et dans Bayeux puis Caen libérées, des journaux naissent au milieu des ruines. Pour la première fois depuis quatre ans, ils impriment les noms de ceux qui ont résisté à l'occupant allemand. Voici ce qu'ils racontent, et le monde qui permet de les comprendre.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/General_de_Gaulle_addressing_the_citizens_of_Bayeux%2C_14_June_1944._A24136.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/92/General_de_Gaulle_addressing_the_citizens_of_Bayeux%2C_14_June_1944._A24136.jpg",
+  "date": "2026-12-05",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 9
  },
  {
   "id": "franco-guerre-rif",
   "titre": "Comment la guerre du Maroc a fait de Franco un général (1923-1926)",
-  "date": "2026-12-05",
   "chapeau": "Dix ans avant la guerre civile espagnole, Francisco Franco est un jeune officier qui se bat dans les montagnes du Rif, au nord du Maroc, à la tête de la Légion espagnole. Les journaux de l'époque le montrent tour à tour menaçant, critique, en échec, puis promu général en février 1926. Voici cette histoire, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/ALHUCEMAS_FRANCO_PRIMO_SANJURJO.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/81/ALHUCEMAS_FRANCO_PRIMO_SANJURJO.jpg",
+  "date": "2026-12-05",
+  "annee": 1923,
+  "epoque": "xxe",
+  "minutes": 9
  },
  {
   "id": "ella-fitzgerald",
   "titre": "Ella Fitzgerald à 20 ans : la chanteuse qui hérita d'un orchestre en deuil",
-  "date": "2026-12-05",
   "chapeau": "Dans le Harlem des années 1930, une orpheline perd concours sur concours avant qu'un batteur la remarque. Quelques années plus tard, il meurt, et elle se retrouve à la tête de son orchestre. Voici ce que la presse musicale de 1938 et 1939 racontait vraiment d'Ella Fitzgerald, avant qu'on la surnomme « First Lady ».",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ella_Fitzgerald%2C_Dizzy_Gillespie%2C_Ray_Brown%2C_Milt_Jackson%2C_and_Timmie_Rosenkrantz%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Sept._1947_%28William_P._Gottlieb%29.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ella_Fitzgerald%2C_Dizzy_Gillespie%2C_Ray_Brown%2C_Milt_Jackson%2C_and_Timmie_Rosenkrantz%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Sept._1947_%28William_P._Gottlieb%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1930,
+  "epoque": "xxe",
+  "minutes": 7
  },
  {
   "id": "dickens-lectures-publiques",
   "titre": "Charles Dickens sur scène : quand le romancier le plus célèbre d'Angleterre jouait ses livres en public",
-  "date": "2026-12-05",
   "chapeau": "De 1853 à 1870, Charles Dickens, l'auteur d'« Oliver Twist » et du « Christmas Carol », a lu ses romans à voix haute devant des milliers de spectateurs, en Grande-Bretagne puis aux États-Unis. Il finit par jouer chaque soir un meurtre, au point d'inquiéter son médecin. Voici ces soirées, le monde victorien qui les explique, et ce qu'elles lui ont coûté, d'après ses lettres et deux témoins qui étaient là.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Charles_Dickens_as_he_appears_when_reading_-_sketched_by_C.A._Barry._LCCN2002713195.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Charles_Dickens_as_he_appears_when_reading_-_sketched_by_C.A._Barry._LCCN2002713195.jpg",
+  "date": "2026-12-05",
+  "annee": 1853,
+  "epoque": "xixe",
+  "minutes": 9
  },
  {
   "id": "clostermann-duels",
   "titre": "Pierre Clostermann, l'as français de 1944 : ce que prouvent les archives de la RAF",
-  "date": "2026-12-05",
   "chapeau": "Été 1944, en Normandie, quelques semaines après le Débarquement. Un jeune pilote de la France libre et son camarade britannique rentrent d'un combat aérien, chacun avec un avion allemand abattu. Ce Français deviendra le pilote de chasse le plus célèbre du pays. Voici son été de guerre tel que le racontent les documents de l'époque, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Royal_Air_Force-_2nd_Tactical_Air_Force%2C_1943-1945._CL552.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Royal_Air_Force-_2nd_Tactical_Air_Force%2C_1943-1945._CL552.jpg",
+  "date": "2026-12-05",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 7
  },
  {
   "id": "yakovlev-ombre-gorbatchev",
   "titre": "Alexandre Yakovlev, l'homme qui soufflait la liberté à Gorbatchev",
-  "date": "2026-12-05",
   "chapeau": "Le jour de Noël 1985, au cœur du pouvoir soviétique, un responsable de la propagande remet à Mikhaïl Gorbatchev une note qui réclame des élections libres, des juges indépendants et le droit de voyager. Qui était Alexandre Yakovlev, et que disent ses propres papiers de la fin de la guerre froide ?",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/President_Ronald_Reagan_During_The_Washington_Summit_and_The_State_Visit_of_General_Secretary_Mikhail_Gorbachev_of_Union_of_Soviet_Socialist_Republics_USSR_During_The_Morning_Plenar_-_DPLA_-_72798fec357fd7ca1f3405e62758b7ec.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/President_Ronald_Reagan_During_The_Washington_Summit_and_The_State_Visit_of_General_Secretary_Mikhail_Gorbachev_of_Union_of_Soviet_Socialist_Republics_USSR_During_The_Morning_Plenar_-_DPLA_-_72798fec357fd7ca1f3405e62758b7ec.jpg",
+  "date": "2026-12-05",
+  "annee": 1985,
+  "epoque": "xxe",
+  "minutes": 9
  },
  {
   "id": "pompidou-giscard-1974",
   "titre": "1974 : le président Pompidou meurt, et la France choisit Giscard d'Estaing en sept semaines",
-  "date": "2026-12-05",
   "chapeau": "Le 2 avril 1974 au soir, le président de la République Georges Pompidou meurt en plein mandat. Il faut élire son successeur en quelques semaines. Le 19 mai, Valéry Giscard d'Estaing bat François Mitterrand de 424 599 voix sur plus de 26 millions. Voici cette succession racontée par les comptes rendus de l'Assemblée et les proclamations de l'époque, avec le décor qu'il faut pour la comprendre.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/President_Gerald_R._Ford_and_French_President_Valery_Giscard_d%27Estaing_Touring_the_Grounds_of_the_Leyritz_Plantation_Hotel_in_Martinique_-_NARA_-_23869133.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/President_Gerald_R._Ford_and_French_President_Valery_Giscard_d%27Estaing_Touring_the_Grounds_of_the_Leyritz_Plantation_Hotel_in_Martinique_-_NARA_-_23869133.jpg",
+  "date": "2026-12-05",
+  "annee": 1974,
+  "epoque": "xxe",
+  "minutes": 8
  },
  {
   "id": "macha-ravine",
   "titre": "Macha Ravine, rescapée d'Auschwitz, traînée dans la boue par un négationniste et défendue par ses codétenues (1965)",
-  "date": "2026-12-05",
   "chapeau": "Vingt ans après la libération des camps nazis, un hebdomadaire d'extrême droite accuse deux anciennes déportées d'avoir causé la mort de leurs compagnes à Auschwitz. L'une d'elles, Macha Ravine, avait travaillé à l'infirmerie des femmes de Birkenau. Elle porte plainte. En 1965, à Paris, quinze rescapés viennent témoigner pour elle. Voici cette histoire, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jewish_women_selected_for_labor_at_Auschwitz.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/04/Jewish_women_selected_for_labor_at_Auschwitz.jpg",
+  "date": "2026-12-05",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 7
  },
  {
   "id": "isabelle-de-hainaut",
   "titre": "Isabelle de Hainaut, la reine-enfant que Philippe Auguste a failli répudier",
-  "date": "2026-12-05",
   "chapeau": "En 1180, un roi de France de quinze ans épouse une fillette d'une dizaine d'années pour mettre la main sur les riches villes du Nord. Quatre ans plus tard, faute d'alliance et d'héritier, on veut la renvoyer. Voici l'histoire d'Isabelle de Hainaut, racontée par les chroniqueurs de son temps, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mariage_de_Philippe_II_et_Isabelle_de_Hainaut_-_Ms._5090.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Mariage_de_Philippe_II_et_Isabelle_de_Hainaut_-_Ms._5090.jpg",
+  "date": "2026-12-05",
+  "annee": 1180,
+  "epoque": "moyen-age",
+  "minutes": 9
  },
  {
   "id": "don-quichotte",
   "titre": "Don Quichotte : comment Cervantès a voulu tuer les romans de chevalerie et créé un héros immortel",
-  "date": "2026-12-05",
   "chapeau": "En 1605, un vieux soldat espagnol pauvre publie un livre censé ridiculiser les romans de chevaliers, les best-sellers de son temps. Son héros, un petit noble rendu fou par la lecture, conquiert l'Europe, se fait voler par un imitateur anonyme et finit enterré devant notaire. Voici cette histoire, racontée par les textes de l'époque, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/El_ingenioso_hidalgo_don_Quijote_de_la_Mancha.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/El_ingenioso_hidalgo_don_Quijote_de_la_Mancha.jpg",
+  "date": "2026-12-05",
+  "annee": 1605,
+  "epoque": "temps-modernes",
+  "minutes": 7
  },
  {
   "id": "albert-londres-chine-1922",
   "titre": "Albert Londres dans la guerre des maréchaux : un reporter français en Chine, 1922",
-  "date": "2026-12-05",
   "chapeau": "Au printemps 1922, la Chine n'a plus d'empereur et plus vraiment de gouvernement : des généraux se disputent le pays. Le plus célèbre reporter français, Albert Londres, part y voir une guerre pour Pékin. Il rencontre un ancien bandit devenu maréchal, voit les étrangers danser pendant que la capitale tremble et assiste à une déroute au bord d'une voie ferrée. Voici son récit, replacé dans son monde et vérifié avec les dépêches de l'époque.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Albert_Londres_en_1923.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Albert_Londres_en_1923.jpg",
+  "date": "2026-12-05",
+  "annee": 1922,
+  "epoque": "xxe",
+  "minutes": 8
  },
  {
   "id": "la-perouse",
   "titre": "La Pérouse, l'explorateur de Louis XVI disparu dans le Pacifique, et la cloche qui révéla son sort",
-  "date": "2026-12-05",
   "chapeau": "En 1785, Louis XVI envoie deux navires faire le tour du monde pour la science. En février 1788, leur chef, La Pérouse, poste ses dernières lettres depuis l'Australie. Puis plus rien. Il faudra près de quarante ans et une garde d'épée en argent pour retrouver la piste. Voici l'histoire, racontée par les documents de l'époque, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Massacre_de_MM._de_Langle%2C_Lamanon_et_de_dix_autres_individus_des_deux_equipages._Dessine_par_N._Ozanne._Grave_par_%28IA_dr_massacre-de-mm-de-langle-lamanon-et-de-dix-autres-individus-des-deux-equi-00554066%29.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Massacre_de_MM._de_Langle%2C_Lamanon_et_de_dix_autres_individus_des_deux_equipages._Dessine_par_N._Ozanne._Grave_par_%28IA_dr_massacre-de-mm-de-langle-lamanon-et-de-dix-autres-individus-des-deux-equi-00554066%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1785,
+  "epoque": "temps-modernes",
+  "minutes": 10
  },
  {
   "id": "martin-guerre",
   "titre": "Martin Guerre, l'imposteur qui a pris la place d'un mari pendant des années",
-  "date": "2026-12-05",
   "chapeau": "Au milieu du XVIe siècle, dans un village du pied des Pyrénées, un homme revient après huit ans d'absence. Sa femme, ses sœurs et la moitié du village le reconnaissent. Ce n'est pas lui. Voici l'affaire Martin Guerre, racontée par le juge qui l'a jugée et par les textes de son temps, avec le monde qui permet de la comprendre.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Arrest_Memmorable_title_page.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Arrest_Memmorable_title_page.jpg",
+  "date": "2026-12-05",
+  "annee": 1560,
+  "epoque": "temps-modernes",
+  "minutes": 12
  },
  {
   "id": "rollon",
   "titre": "Rollon, le chef viking devenu maître de la Normandie : la légende et les preuves",
-  "date": "2026-12-05",
   "chapeau": "Au début du Xe siècle, un chef viking installé à Rouen obtient du roi des Francs une terre qui deviendra la Normandie. Ses descendants conquerront l'Angleterre. Mais que sait-on vraiment de Rollon ? Voici son histoire, le monde qui l'explique, et la frontière entre le témoin de son temps et le conteur de cour.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gui%2C_archev%C3%AAque_de_Rouen%2C_traitant_avec_Rollon%2C_chef_des_Normands_-_btv1b105757011_%281_of_2%29.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Gui%2C_archev%C3%AAque_de_Rouen%2C_traitant_avec_Rollon%2C_chef_des_Normands_-_btv1b105757011_%281_of_2%29.jpg",
+  "date": "2026-12-05",
+  "annee": 911,
+  "epoque": "moyen-age",
+  "minutes": 8
  },
  {
   "id": "chute-constantinople-1453",
   "titre": "1453 : la chute de Constantinople, dernier jour de l'Empire romain",
-  "date": "2026-12-05",
   "chapeau": "Au printemps 1453, un sultan de vingt et un ans assiège la ville la plus célèbre de la chrétienté avec des canons géants. En face, un empereur sans argent, quelques milliers de défenseurs et des marchands italiens. Voici comment est tombée Constantinople, racontée par trois hommes de l'époque, et le monde qui permet de comprendre pourquoi cette chute a tant compté.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg",
+  "date": "2026-12-05",
+  "annee": 1453,
+  "epoque": "moyen-age",
+  "minutes": 12
  },
  {
   "id": "juifs-de-blois-1171",
   "titre": "Blois, 1171 : comment une rumeur a envoyé trente et un Juifs au bûcher",
-  "date": "2026-12-05",
   "chapeau": "Au printemps 1171, dans une petite ville de la Loire, un cheval recule devant une tache blanche. Quelques jours plus tard, une communauté juive entière brûle sur ordre du comte. Voici l'affaire de Blois, racontée par ceux qui l'ont vécue, et le monde qui permet de la comprendre.",
-  "image": null
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1171,
+  "epoque": "moyen-age",
+  "minutes": 9
  },
  {
   "id": "rhinoceros-durer",
   "titre": "Le rhinocéros de 1515 : l'animal venu d'Inde que Dürer a gravé sans jamais le voir",
-  "date": "2026-12-05",
   "chapeau": "En 1515, un rhinocéros vivant débarque à Lisbonne, cadeau d'un souverain indien au roi de Portugal. Il fait fuir un éléphant, part en cadeau pour le pape et se noie en route. À Nuremberg, le peintre Albrecht Dürer le grave sans l'avoir vu, et son image fausse fera le tour de l'Europe. Voici cette histoire, racontée par les textes de l'époque, et le monde qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/D%C3%BCrer%27s_Rhinoceros%2C_1515.jpg",
+  "date": "2026-12-05",
+  "annee": 1515,
+  "epoque": "temps-modernes",
+  "minutes": 8
  },
  {
   "id": "feu-gregeois",
   "titre": "Le feu grégeois, l'arme secrète qui brûlait sur l'eau et défendait Constantinople",
-  "date": "2026-12-04",
   "chapeau": "Au VIIe siècle, un réfugié syrien offre à l'Empire byzantin un feu que la mer n'éteint pas. Pendant des siècles, cette arme incendie les flottes qui menacent Constantinople, et sa recette reste un secret d'État. Voici son histoire, le monde qui l'a vue naître et ce que les textes de l'époque en disent vraiment.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Greekfire-madridskylitzes1.jpg"
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Greekfire-madridskylitzes1.jpg",
+  "date": "2026-12-04",
+  "annee": 672,
+  "epoque": "moyen-age",
+  "minutes": 8
  }
 ]

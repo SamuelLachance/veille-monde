@@ -1,0 +1,333 @@
+/* Source d'époque — site d'histoire. Aucune dépendance, aucun suivi : la mémoire de lecture reste dans le navigateur. */
+(function () {
+  'use strict';
+
+  const EPOQUES = [
+    { id: 'antiquite', nom: 'Antiquité', bornes: 'jusqu’en 476', accroche: 'Rome, la Grèce, Carthage…' },
+    { id: 'moyen-age', nom: 'Moyen Âge', bornes: '476 – 1492', accroche: 'Rois, chroniqueurs et croisades' },
+    { id: 'temps-modernes', nom: 'Temps modernes', bornes: '1492 – 1789', accroche: 'Renaissance, explorations, Versailles' },
+    { id: 'xixe', nom: 'Le XIXe siècle', bornes: '1789 – 1914', accroche: 'Révolutions, empires, inventions' },
+    { id: 'xxe', nom: 'Le XXe siècle', bornes: 'depuis 1914', accroche: 'Guerres mondiales, exils, icônes' }
+  ];
+  const nomEpoque = (id) => (EPOQUES.find((e) => e.id === id) || {}).nom || '';
+  const D = { index: null, articles: {} };
+  const main = document.getElementById('contenu');
+
+  /* ---------- outils ---------- */
+  function h(tag, attrs, ...enfants) {
+    const el = document.createElement(tag);
+    for (const [k, v] of Object.entries(attrs || {})) {
+      if (v == null || v === false) continue;
+      if (k === 'class') el.className = v;
+      else if (k === 'style' && typeof v === 'object') Object.assign(el.style, v);
+      else if (k.startsWith('on')) el.addEventListener(k.slice(2), v);
+      else el.setAttribute(k, v === true ? '' : v);
+    }
+    for (const e of enfants.flat(9)) if (e != null && e !== false) el.append(e.nodeType ? e : String(e));
+    return el;
+  }
+  const urlSure = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
+  const imageSure = (u) => urlSure(u) || /^data\/histoire\/images\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(u || '');
+  const fond = (u) => (imageSure(u) ? { backgroundImage: `url("${u.replace(/"/g, '%22')}")` } : null);
+  const annee = (a) => (typeof a !== 'number' ? '' : a < 0 ? `${-a} av. J.-C.` : String(a));
+  const melange = (l) => l.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
+  function avis(t) {
+    const a = document.getElementById('avis');
+    a.textContent = t;
+    a.classList.add('vu');
+    clearTimeout(avis.t);
+    avis.t = setTimeout(() => a.classList.remove('vu'), 2200);
+  }
+  async function lireJson(u) {
+    const r = await fetch(u + '?t=' + Math.floor(Date.now() / 600000), { cache: 'no-store' });
+    if (!r.ok) throw new Error('réponse ' + r.status);
+    return r.json();
+  }
+  function copier(texte) {
+    let ok = false;
+    try {
+      const z = h('textarea', { readonly: true, style: { position: 'fixed', top: '0', opacity: '0', fontSize: '16px' } });
+      z.value = texte;
+      document.body.append(z);
+      z.select();
+      z.setSelectionRange(0, texte.length);
+      ok = document.execCommand('copy');
+      z.remove();
+    } catch { ok = false; }
+    if (ok) return Promise.resolve(true);
+    if (navigator.clipboard && window.isSecureContext) return navigator.clipboard.writeText(texte).then(() => true, () => false);
+    window.prompt('Copiez ce texte :', texte);
+    return Promise.resolve(false);
+  }
+
+  /* ---------- mémoire de lecture (dans ce navigateur seulement) ---------- */
+  const M = {
+    lire() { try { return JSON.parse(localStorage.getItem('sde-lecture') || '{}'); } catch { return {}; } },
+    ecrire(m) { try { localStorage.setItem('sde-lecture', JSON.stringify(m)); } catch { /* navigation privée */ } },
+    progres(id, p) {
+      const m = M.lire();
+      const e = m[id] || {};
+      e.p = Math.max(e.p || 0, Math.round(p));
+      e.t = Date.now();
+      if (e.p >= 92) e.lu = true;
+      m[id] = e;
+      M.ecrire(m);
+    },
+    estLu: (id) => !!(M.lire()[id] || {}).lu,
+    enCours() {
+      const m = M.lire();
+      return Object.entries(m).filter(([, e]) => !e.lu && e.p >= 8).sort((a, b) => b[1].t - a[1].t).map(([id, e]) => ({ id, p: e.p }));
+    },
+    nbLus: () => Object.values(M.lire()).filter((e) => e.lu).length
+  };
+
+  /* ---------- thème ---------- */
+  const themeSauve = localStorage.getItem('sde-theme');
+  if (themeSauve) document.documentElement.dataset.theme = themeSauve;
+  else if (matchMedia('(prefers-color-scheme: dark)').matches) document.documentElement.dataset.theme = 'sombre';
+  document.getElementById('theme').onclick = () => {
+    const t = document.documentElement.dataset.theme === 'sombre' ? 'clair' : 'sombre';
+    document.documentElement.dataset.theme = t;
+    localStorage.setItem('sde-theme', t);
+  };
+
+  /* ---------- composants ---------- */
+  function carte(e, grande) {
+    const lu = M.estLu(e.id);
+    return h('a', { class: 'carte' + (grande ? ' grande' : ''), href: '#/a/' + e.id },
+      lu ? h('span', { class: 'lu' }, '✓ Lu') : null,
+      e.image ? h('div', { class: 'carte-img', style: fond(e.image), role: 'img', 'aria-label': '' }) : h('div', { class: 'carte-img sans' }, '❦'),
+      h('div', { class: 'carte-corps' },
+        h('span', { class: 'surtitre' }, [nomEpoque(e.epoque), annee(e.annee)].filter(Boolean).join(' · ')),
+        h('h3', null, e.titre),
+        h('p', null, e.chapeau),
+        h('span', { class: 'meta' }, `${e.minutes} min de lecture`)));
+  }
+  function teteSection(titre, lien, texteLien) {
+    return h('div', { class: 'section-tete' }, h('h2', null, titre), lien ? h('a', { href: lien }, texteLien) : null);
+  }
+  const imageEpoque = (id) => (D.index.find((e) => e.epoque === id && e.image) || {}).image;
+
+  /* ---------- pages ---------- */
+  function accueil() {
+    const l = D.index;
+    const une = l[0];
+    const enCours = M.enCours().map((x) => ({ ...x, a: l.find((e) => e.id === x.id) })).filter((x) => x.a);
+    const recents = l.slice(1, 10);
+    const parAnnee = l.filter((e) => typeof e.annee === 'number').slice().sort((a, b) => a.annee - b.annee);
+    return [
+      h('section', { class: 'une' },
+        h('div', { class: 'une-img', style: fond(une.image) }),
+        h('div', { class: 'une-texte' },
+          h('span', { class: 'surtitre' }, 'À la une · ' + [nomEpoque(une.epoque), annee(une.annee)].filter(Boolean).join(' · ')),
+          h('h1', null, une.titre),
+          h('p', null, une.chapeau),
+          h('div', { class: 'une-actions' },
+            h('a', { class: 'bouton', href: '#/a/' + une.id }, 'Lire l’histoire →'),
+            h('a', { class: 'bouton clair', href: '#/hasard' }, 'Une histoire au hasard'),
+            h('span', { class: 'meta' }, `${une.minutes} min de lecture`)))),
+      enCours.length
+        ? h('div', { class: 'bloc section' }, teteSection('Reprendre votre lecture'),
+            h('div', { class: 'grille' }, enCours.slice(0, 3).map((x) => h('a', { class: 'reprendre', href: '#/a/' + x.id },
+              x.a.image ? h('img', { src: x.a.image, alt: '', loading: 'lazy' }) : null,
+              h('div', { style: { flex: '1' } }, h('strong', null, x.a.titre), h('span', { class: 'meta' }, `Lu à ${x.p} %`), h('div', { class: 'jauge' }, h('span', { style: { width: x.p + '%' } })))))))
+        : null,
+      h('div', { class: 'bloc section' }, teteSection('Les dernières histoires', '#/epoques', 'Toutes les histoires →'),
+        h('div', { class: 'grille' }, recents.map((e, i) => carte(e, i === 0)))),
+      h('div', { class: 'bloc section' }, teteSection('Voyager par époque', '#/epoques', 'Explorer →'),
+        h('div', { class: 'epoques' }, EPOQUES.map((ep) => {
+          const n = l.filter((e) => e.epoque === ep.id).length;
+          return h('a', { class: 'epoque', href: '#/epoques/' + ep.id, style: fond(imageEpoque(ep.id)) },
+            h('span', null, ep.bornes), h('strong', null, ep.nom), h('span', null, n ? `${n} histoire${n > 1 ? 's' : ''} · ${ep.accroche}` : 'Bientôt'));
+        }))),
+      h('div', { class: 'bloc section' },
+        h('div', { class: 'hasard' },
+          h('div', null, h('h2', null, 'Laissez le hasard choisir'), h('p', null, `${l.length} histoires, d’un rhinocéros venu d’Inde à un président tombé d’un train. Vous en avez lu ${M.nbLus()}.`)),
+          h('a', { class: 'bouton', href: '#/hasard' }, 'Surprenez-moi ⟳'))),
+      h('div', { class: 'bloc section' }, teteSection('Le fil du temps', '#/frise', 'Voir la frise →'),
+        h('div', { class: 'mini-frise' }, parAnnee.map((e) => h('a', { href: '#/a/' + e.id }, h('b', null, annee(e.annee)), h('span', null, e.titre)))))
+    ];
+  }
+
+  function epoques(choix) {
+    const l = choix ? D.index.filter((e) => e.epoque === choix) : D.index;
+    const ep = EPOQUES.find((e) => e.id === choix);
+    return h('div', { class: 'bloc', style: { paddingTop: '40px' } },
+      h('span', { class: 'surtitre' }, ep ? ep.bornes : 'Toutes les époques'),
+      h('h1', { style: { font: '600 44px/1.1 var(--serif)', margin: '6px 0 18px' } }, ep ? ep.nom : 'Toutes les histoires'),
+      h('div', { class: 'filtre-epoques' },
+        h('a', { href: '#/epoques', class: !choix ? 'actif' : null }, `Toutes (${D.index.length})`),
+        EPOQUES.map((e) => h('a', { href: '#/epoques/' + e.id, class: choix === e.id ? 'actif' : null }, `${e.nom} (${D.index.filter((x) => x.epoque === e.id).length})`))),
+      l.length ? h('div', { class: 'grille' }, l.map((e) => carte(e))) : h('p', { class: 'compteur' }, 'Les premières histoires de cette époque arrivent bientôt.'));
+  }
+
+  function frise() {
+    const l = D.index.filter((e) => typeof e.annee === 'number').slice().sort((a, b) => a.annee - b.annee);
+    const items = [];
+    let ep = null;
+    for (const e of l) {
+      if (e.epoque !== ep) { ep = e.epoque; items.push(h('div', { class: 'frise-epoque' }, nomEpoque(ep))); }
+      items.push(h('a', { class: 'frise-item', href: '#/a/' + e.id }, h('span', { class: 'frise-annee' }, annee(e.annee)),
+        h('div', null, h('strong', null, e.titre), h('span', { class: 'meta' }, `${e.minutes} min${M.estLu(e.id) ? ' · ✓ lu' : ''}`))));
+    }
+    return h('div', { class: 'page', style: { maxWidth: '860px' } }, h('span', { class: 'surtitre' }, 'Frise chronologique'),
+      h('h1', null, 'Toutes nos histoires, dans l’ordre du temps'), h('div', { class: 'frise' }, items));
+  }
+
+  function aPropos() {
+    return h('div', { class: 'page' }, h('span', { class: 'surtitre' }, 'À propos'), h('h1', null, 'L’histoire racontée par ses documents'),
+      h('p', null, 'Source d’époque raconte l’histoire à partir de ce qu’ont écrit les gens de l’époque : chroniques, lettres, journaux, procès-verbaux, archives. Nous lisons ces documents nous-mêmes, dans leurs numérisations publiques (Gallica, Internet Archive, Wikisource, Papers Past, Europeana…).'),
+      h('p', null, 'Chaque histoire est écrite pour tout le monde, sans rien supposer connu : on pose d’abord le décor, on présente les personnages, puis on raconte. Les faits précis viennent des documents d’époque ; le contexte général vient d’ouvrages de référence, et nous le signalons.'),
+      h('p', null, 'Quand les textes se contredisent ou se taisent, nous le disons. À la fin de chaque histoire, la section « Comment on le sait » présente les documents lus et leurs limites.'),
+      h('p', null, 'Suivez-nous sur X : ', h('a', { href: 'https://x.com/SourceDEpoque', target: '_blank', rel: 'noopener noreferrer' }, '@SourceDEpoque'), '.'));
+  }
+
+  function suggestions(a) {
+    const l = D.index.filter((e) => e.id !== a.id);
+    const non = l.filter((e) => !M.estLu(e.id));
+    const base = non.length >= 3 ? non : l;
+    const meme = melange(base.filter((e) => e.epoque === a.epoque)).slice(0, 2);
+    const autres = melange(base.filter((e) => !meme.includes(e))).slice(0, 3 - meme.length);
+    return [...meme, ...autres];
+  }
+
+  function article(id) {
+    const e = D.index.find((x) => x.id === id);
+    const a = D.articles[id];
+    if (!a) {
+      lireJson('data/histoire/' + encodeURIComponent(id) + '.json').then((x) => { D.articles[id] = x; if (location.hash === '#/a/' + id) rendre(); }, () => { main.replaceChildren(h('p', { class: 'chargement' }, 'Histoire introuvable.')); });
+      return h('p', { class: 'chargement' }, 'Chargement de l’histoire…');
+    }
+    document.title = a.titre + ' — Source d’époque';
+    const ep = (e && e.epoque) || '';
+    const secs = a.sections || [];
+    const finale = secs.findIndex((s) => /comment on le sait/i.test(s.titre));
+    const recit = finale >= 0 ? secs.slice(0, finale) : secs;
+    const sources = finale >= 0 ? secs.slice(finale) : [];
+    const ancre = (i) => 'p' + (i + 1);
+    const parAnnee = D.index.filter((x) => typeof x.annee === 'number').slice().sort((x, y) => x.annee - y.annee);
+    const pos = parAnnee.findIndex((x) => x.id === id);
+    const avant = pos > 0 ? parAnnee[pos - 1] : null;
+    const apres = pos >= 0 && pos < parAnnee.length - 1 ? parAnnee[pos + 1] : null;
+    const img = a.image && imageSure(a.image.url) ? a.image : null;
+    const minutes = e ? e.minutes : '';
+    const pourX = (titre, t) => (t ? h('details', null, h('summary', null, `${titre} · ${t.length.toLocaleString('fr-CA')} caractères`), h('pre', null, t),
+      h('button', { class: 'bouton', type: 'button', onclick: async () => { if (await copier(t)) avis('Copié.'); } }, 'Copier')) : null);
+
+    return [
+      h('header', { class: 'art-une' + (img ? '' : ' sans-image') },
+        img ? h('div', { class: 'une-img', style: fond(img.url), role: 'img', 'aria-label': img.alt || '' }) : null,
+        h('div', { class: 'art-tete' },
+          h('a', { class: 'surtitre', href: ep ? '#/epoques/' + ep : '#/epoques', style: { textDecoration: 'none' } }, [nomEpoque(ep), annee(a.annee)].filter(Boolean).join(' · ')),
+          h('h1', null, a.titre),
+          h('span', { class: 'meta' }, `${minutes} min de lecture · ${(a.documents || []).length} documents d’époque`))),
+      img ? h('p', { class: 'credit' }, [img.alt, img.credit, img.licence].filter(Boolean).join(' — ')) : null,
+      h('div', { class: 'art-corps' },
+        h('article', { class: 'texte' },
+          h('p', { class: 'chapeau' }, a.chapeau),
+          recit.map((s, i) => h('section', { id: ancre(i) }, h('h2', null, s.titre), (s.paragraphes || []).map((p) => h('p', null, p)))),
+          h('div', { class: 'ornement', 'aria-hidden': 'true' }, '❦ ❦ ❦'),
+          sources.length || (a.documents || []).length
+            ? h('aside', { class: 'sources', id: 'sources' },
+                sources.map((s) => [h('h2', null, s.titre), (s.paragraphes || []).map((p) => h('p', null, p))]),
+                !sources.length ? h('h2', null, 'Comment on le sait') : null,
+                (a.documents || []).length ? [h('p', null, h('strong', null, 'Les documents d’époque lus')),
+                  h('ul', null, a.documents.map((d) => h('li', null, urlSure(d.url) ? h('a', { href: d.url, target: '_blank', rel: 'noopener noreferrer' }, d.titre) : d.titre,
+                    ' — ', [d.auteur, d.date, d.bibliotheque, d.cote].filter(Boolean).join(' · '))))] : null,
+                (a.inconnus || []).length ? h('details', null, h('summary', null, 'Ce que les documents ne disent pas'), h('ul', null, a.inconnus.map((x) => h('li', null, x)))) : null)
+            : null),
+        h('nav', { class: 'sommaire', 'aria-label': 'Sommaire' }, h('strong', null, 'Dans cette histoire'),
+          recit.map((s, i) => h('a', { href: '#' + ancre(i), 'data-ancre': ancre(i), onclick: (ev) => { ev.preventDefault(); document.getElementById(ancre(i)).scrollIntoView({ behavior: 'smooth' }); } }, s.titre)),
+          h('a', { href: '#sources', onclick: (ev) => { ev.preventDefault(); const s = document.getElementById('sources'); if (s) s.scrollIntoView({ behavior: 'smooth' }); } }, 'Comment on le sait'),
+          h('p', { class: 'temps', id: 'temps-restant' }, `${minutes} min de lecture`))),
+      h('div', { class: 'fin' },
+        h('img', { class: 'sceau-fin', src: 'assets/plume.svg', alt: '' }),
+        h('h2', null, 'Et ensuite ?'),
+        h('p', { class: 'meta' }, 'D’autres histoires pour continuer le voyage.')),
+      h('div', { class: 'bloc section', style: { marginTop: '24px' } },
+        h('div', { class: 'grille' }, suggestions(a).map((x) => carte(x))),
+        avant || apres ? h('div', { class: 'suite-temps', style: { marginTop: '28px' } },
+          avant ? h('a', { href: '#/a/' + avant.id }, h('small', null, '← Avant, en ' + annee(avant.annee)), h('strong', null, avant.titre)) : h('span'),
+          apres ? h('a', { href: '#/a/' + apres.id }, h('small', null, 'Après, en ' + annee(apres.annee) + ' →'), h('strong', null, apres.titre)) : h('span')) : null),
+      a.tweetLong || a.tweet
+        ? h('div', { class: 'pour-x' }, h('p', { class: 'surtitre' }, 'Partager sur X'),
+            pourX('Récit complet en français', a.tweetLong), pourX('Full story in English', a.tweetLongEn), pourX('Tweet court', a.tweet), pourX('Short tweet (English)', a.tweetEn))
+        : null
+    ];
+  }
+
+  /* ---------- suivi de lecture ---------- */
+  let suivi = null;
+  function suivreLecture(id) {
+    const barre = document.getElementById('progression');
+    const art = main.querySelector('.texte');
+    const liens = [...main.querySelectorAll('.sommaire a[data-ancre]')];
+    const temps = document.getElementById('temps-restant');
+    const total = (D.index.find((x) => x.id === id) || {}).minutes || 0;
+    const maj = () => {
+      if (!art) return;
+      const r = art.getBoundingClientRect();
+      const p = Math.min(100, Math.max(0, ((innerHeight - r.top) / r.height) * 100));
+      barre.style.width = p + '%';
+      if (p > 3) M.progres(id, p);
+      if (temps) temps.textContent = p >= 98 ? 'Histoire terminée ✓' : `Encore ${Math.max(1, Math.round(total * (1 - p / 100)))} min`;
+      let actif = null;
+      for (const l of liens) { const s = document.getElementById(l.dataset.ancre); if (s && s.getBoundingClientRect().top < 140) actif = l; }
+      liens.forEach((l) => l.classList.toggle('actif', l === actif));
+    };
+    let attente = false;
+    suivi = () => { if (!attente) { attente = true; requestAnimationFrame(() => { attente = false; maj(); }); } };
+    addEventListener('scroll', suivi, { passive: true });
+    maj();
+  }
+
+  /* ---------- routage ---------- */
+  function rendre() {
+    if (suivi) { removeEventListener('scroll', suivi); suivi = null; }
+    document.getElementById('progression').style.width = '0';
+    const r = (location.hash || '#/').slice(1).split('/').filter(Boolean);
+    let vue;
+    let nav = 'accueil';
+    document.title = 'Source d’époque — l’histoire racontée par ses documents';
+    if (!D.index) return;
+    if (!D.index.length) vue = h('p', { class: 'chargement' }, 'Les premières histoires arrivent bientôt.');
+    else if (r[0] === 'a' && r[1]) { vue = article(r[1]); nav = ''; }
+    else if (r[0] === 'epoques') { vue = epoques(r[1]); nav = 'epoques'; }
+    else if (r[0] === 'frise') { vue = frise(); nav = 'frise'; }
+    else if (r[0] === 'a-propos') { vue = aPropos(); nav = 'a-propos'; }
+    else if (r[0] === 'hasard') {
+      const non = D.index.filter((e) => !M.estLu(e.id));
+      const l = non.length ? non : D.index;
+      location.replace('#/a/' + l[Math.floor(Math.random() * l.length)].id);
+      return;
+    } else vue = accueil();
+    main.replaceChildren(...[].concat(vue).filter(Boolean));
+    document.querySelectorAll('.menu a').forEach((a) => a.classList.toggle('actif', a.dataset.nav === nav));
+    if (r[0] === 'a' && D.articles[r[1]]) suivreLecture(r[1]);
+  }
+  addEventListener('hashchange', () => { rendre(); scrollTo(0, 0); });
+
+  /* ---------- recherche ---------- */
+  const boite = document.getElementById('recherche');
+  const champ = document.getElementById('recherche-champ');
+  const res = document.getElementById('recherche-res');
+  const simple = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+  function ouvrir() { boite.hidden = false; champ.value = ''; chercher(); champ.focus(); }
+  function fermer() { boite.hidden = true; }
+  function chercher() {
+    const q = simple(champ.value).trim();
+    const l = (D.index || []).filter((e) => !q || simple(e.titre + ' ' + e.chapeau + ' ' + annee(e.annee) + ' ' + nomEpoque(e.epoque)).includes(q)).slice(0, 12);
+    res.replaceChildren(...(l.length ? l.map((e) => h('a', { href: '#/a/' + e.id, onclick: fermer }, h('div', null, e.titre), h('small', null, [nomEpoque(e.epoque), annee(e.annee), e.minutes + ' min'].filter(Boolean).join(' · ')))) : [h('p', { class: 'meta' }, 'Aucune histoire ne correspond… pour l’instant.')]));
+  }
+  document.getElementById('chercher-ouvrir').onclick = ouvrir;
+  document.getElementById('chercher-fermer').onclick = fermer;
+  boite.addEventListener('click', (ev) => { if (ev.target === boite) fermer(); });
+  champ.addEventListener('input', chercher);
+  addEventListener('keydown', (ev) => {
+    if (ev.key === 'Escape' && !boite.hidden) fermer();
+    if (ev.key === '/' && boite.hidden && !/input|textarea/i.test(document.activeElement.tagName)) { ev.preventDefault(); ouvrir(); }
+  });
+
+  /* ---------- démarrage ---------- */
+  lireJson('data/histoire/index.json').then((l) => { D.index = l; rendre(); }, () => { D.index = []; main.replaceChildren(h('p', { class: 'chargement' }, 'Impossible de charger les histoires. Réessayez dans un instant.')); });
+})();

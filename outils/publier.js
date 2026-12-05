@@ -24,6 +24,7 @@ instantane.public = true;
 fs.rmSync(sortie, { recursive: true, force: true });
 fs.mkdirSync(path.join(sortie, 'data'), { recursive: true });
 fs.copyFileSync(path.join(racine, 'index.html'), path.join(sortie, 'index.html'));
+fs.copyFileSync(path.join(racine, 'veille.html'), path.join(sortie, 'veille.html'));
 fs.cpSync(path.join(racine, 'assets'), path.join(sortie, 'assets'), { recursive: true });
 fs.copyFileSync(path.join(racine, 'data', 'videos-fr.json'), path.join(sortie, 'data', 'videos-fr.json'));
 // Articles d'histoire : publiés tels quels.
@@ -44,8 +45,10 @@ fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.
 const version = Date.now().toString(36);
-const page = path.join(sortie, 'index.html');
-fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replace(/(assets[/][a-z-]+[.](?:js|css))"/g, '$1?v=' + version + '"'));
+for (const nom of ['index.html', 'veille.html']) {
+  const page = path.join(sortie, nom);
+  fs.writeFileSync(page, fs.readFileSync(page, 'utf8').replace(/(assets[/][a-z-]+[.](?:js|css))"/g, '$1?v=' + version + '"'));
+}
 
 console.log(
   `Version publique construite dans ${path.relative(racine, sortie) || sortie} : ` +

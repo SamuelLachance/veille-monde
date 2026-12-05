@@ -1,197 +1,198 @@
 {
-  "id": "cristeros",
-  "titre": "La guerre des Cristeros : quand les évêques du Mexique ont arrêté les messes (1926-1929)",
-  "chapeau": "Le 31 juillet 1926, plus aucune messe n'est dite au Mexique. Le gouvernement n'a fermé aucune église : les évêques ont rappelé leurs prêtres, pour protester contre une loi. Trois ans de crise suivent, puis une guerre et une paix négociée en coulisses par un ambassadeur américain. Voici cette histoire, le pays qui l'explique, et ce qu'en disent les documents du temps.",
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cristero-leaders-and-their-banner.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Cristero-leaders-and-their-banner.jpg",
-    "credit": "Photographie anonyme, officiers d'un régiment cristero, datée 1926 sur Wikimedia Commons",
-    "licence": "Domaine public",
-    "alt": "Photographie en noir et blanc : des hommes armés, cartouchières en bandoulière, entourent une femme voilée de noir et deux enfants devant une grande bannière ornée d'une image religieuse."
+ "id": "cristeros",
+ "titre": "La guerre des Cristeros : quand les évêques du Mexique ont arrêté les messes (1926-1929)",
+ "chapeau": "Le 31 juillet 1926, plus aucune messe n'est dite au Mexique. Le gouvernement n'a fermé aucune église : les évêques ont rappelé leurs prêtres, pour protester contre une loi. Trois ans de crise suivent, puis une guerre et une paix négociée en coulisses par un ambassadeur américain. Voici cette histoire, le pays qui l'explique, et ce qu'en disent les documents du temps.",
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cristero-leaders-and-their-banner.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Cristero-leaders-and-their-banner.jpg",
+  "credit": "Photographie anonyme, officiers d'un régiment cristero, datée 1926 sur Wikimedia Commons",
+  "licence": "Domaine public",
+  "alt": "Photographie en noir et blanc : des hommes armés, cartouchières en bandoulière, entourent une femme voilée de noir et deux enfants devant une grande bannière ornée d'une image religieuse."
+ },
+ "methode": "Les faits du récit viennent de documents de l'époque lus dans leurs versions numérisées : la lettre collective des évêques mexicains du 25 juillet 1926, deux encycliques du pape Pie XI (1926 et 1932) et quatre dépêches de la diplomatie américaine publiées par le gouvernement des États-Unis. Le contexte général (révolution mexicaine, Constitution de 1917, présidents successifs) s'appuie sur des connaissances de référence bien établies. Ces sources viennent de l'Église et de Washington : le gouvernement mexicain et les combattants n'y parlent qu'à travers elles, et l'article le signale.",
+ "sections": [
+  {
+   "titre": "Des églises ouvertes, mais sans prêtres",
+   "paragraphes": [
+    "Mexique, dimanche 1er août 1926. Les cloches restent muettes. Les portes des églises sont ouvertes, des femmes viennent prier devant l'autel, des hommes montent la garde à l'entrée. Personne ne dit la messe : depuis la veille, les prêtres sont partis.",
+    "Dans un pays où presque tout le monde est catholique, c'est un choc. On répète alors, et on répète encore aujourd'hui, que le président a fermé les églises. La lettre qui a déclenché tout cela raconte autre chose.",
+    "Voici l'histoire de la crise religieuse mexicaine de 1926 à 1929, que l'on appelle la guerre des Cristeros : comment une querelle entre un État et une Église a tourné à la guerre civile, et comment elle s'est terminée par un coup de téléphone."
+   ]
   },
-  "methode": "Les faits du récit viennent de documents de l'époque lus dans leurs versions numérisées : la lettre collective des évêques mexicains du 25 juillet 1926, deux encycliques du pape Pie XI (1926 et 1932) et quatre dépêches de la diplomatie américaine publiées par le gouvernement des États-Unis. Le contexte général (révolution mexicaine, Constitution de 1917, présidents successifs) s'appuie sur des connaissances de référence bien établies. Ces sources viennent de l'Église et de Washington : le gouvernement mexicain et les combattants n'y parlent qu'à travers elles, et l'article le signale.",
-  "sections": [
-    {
-      "titre": "Des églises ouvertes, mais sans prêtres",
-      "paragraphes": [
-        "Mexique, dimanche 1er août 1926. Les cloches restent muettes. Les portes des églises sont ouvertes, des femmes viennent prier devant l'autel, des hommes montent la garde à l'entrée. Personne ne dit la messe : depuis la veille, les prêtres sont partis.",
-        "Dans un pays où presque tout le monde est catholique, c'est un choc. On répète alors, et on répète encore aujourd'hui, que le président a fermé les églises. La lettre qui a déclenché tout cela raconte autre chose.",
-        "Voici l'histoire de la crise religieuse mexicaine de 1926 à 1929, que l'on appelle la guerre des Cristeros : comment une querelle entre un État et une Église a tourné à la guerre civile, et comment elle s'est terminée par un coup de téléphone."
-      ]
-    },
-    {
-      "titre": "Le décor : un pays qui sort d'une révolution",
-      "paragraphes": [
-        "Nous sommes au milieu des années 1920, entre les deux guerres mondiales, à l'époque de Charlie Chaplin et des premières radios. Le Mexique compte environ 15 millions d'habitants, en majorité des paysans, et l'immense majorité d'entre eux est catholique.",
-        "Le pays sort d'une décennie de guerre civile, la révolution mexicaine, commencée en 1910. Elle a renversé un vieux dictateur, fait des centaines de milliers de morts et porté au pouvoir des généraux venus du nord du pays.",
-        "Ces vainqueurs se méfient de l'Église catholique. Ils la voient comme l'alliée des grands propriétaires et de l'ancien régime. Depuis le XIXe siècle déjà, des lois avaient séparé l'Église de l'État et saisi une partie de ses biens.",
-        "En 1917, la nouvelle Constitution, le texte fondamental qui fixe les règles du pays, va beaucoup plus loin. Sur le papier, elle place l'Église sous un contrôle très strict. Pendant près de dix ans pourtant, ces articles restent largement inappliqués. Jusqu'en 1926."
-      ]
-    },
-    {
-      "titre": "Les personnages : un président, des évêques, un pape et un ambassadeur",
-      "paragraphes": [
-        "Plutarco Elías Calles est président du Mexique depuis 1924. Ancien instituteur devenu général de la révolution, il est décidé à faire appliquer la Constitution à la lettre, y compris contre l'Église.",
-        "En face, il y a l'épiscopat, c'est-à-dire l'ensemble des évêques du pays, chacun responsable d'une région appelée diocèse. Leur chef de file est José Mora y del Río, archevêque de Mexico. Un autre archevêque, Leopoldo Ruiz, jouera plus tard le rôle de négociateur.",
-        "À Rome, le pape Pie XI suit l'affaire de près. Il s'exprime par des encycliques, de longues lettres solennelles adressées au monde catholique.",
-        "Enfin, les États-Unis, le grand voisin, regardent avec inquiétude. Leurs diplomates, dont l'ambassadeur Dwight Morrow, en poste à Mexico à partir de 1927, vont devenir des acteurs de l'histoire."
-      ]
-    },
-    {
-      "titre": "La loi du 2 juillet 1926",
-      "paragraphes": [
-        "Tout commence par une loi fédérale « promulgada el dos de julio » 1926, comme l'écrivent les évêques. On l'appellera la loi Calles. Elle transforme en délits, punis de prison, des actes religieux que la Constitution interdisait déjà sur le papier.",
-        "Que dit cette Constitution ? Pie XI la résume dans son encyclique du 18 novembre 1926. L'Église n'a plus d'existence légale. Ses églises, ses évêchés et ses séminaires, les écoles où l'on forme les prêtres, appartiennent à l'État. Les prêtres n'ont pas de droits politiques, les vœux religieux sont interdits, l'enseignement religieux est banni des écoles primaires, même privées.",
-        "Selon le pape, les prêtres doivent maintenant s'enregistrer auprès des autorités civiles, et leur nombre est plafonné. Dans un État du pays, un seul évêque a le droit de résider ; deux autres ont dû partir en exil. Trois délégués apostoliques successifs, les représentants du pape, ont été expulsés ou empêchés de revenir.",
-        "Les évêques écrivent que pendant des années, ils ont gardé un « prudente silencio », parce que ces articles n'étaient pas appliqués jusqu'au bout. Cette fois, disent-ils, la loi cherche à « descatolizar a México », à faire du Mexique un pays qui ne soit plus catholique."
-      ]
-    },
-    {
-      "titre": "25 juillet 1926 : la grève du culte",
-      "paragraphes": [
-        "Leur réponse prend la forme d'une lettre pastorale collective, un texte officiel destiné aux fidèles, signée le 25 juillet 1926, jour de la fête de saint Jacques, par 37 archevêques et évêques. En tête de liste : José, archevêque de Mexico.",
-        "La décision est nette. À partir du 31 juillet, « hasta que dispongamos otra cosa », jusqu'à nouvel ordre, le culte public qui exige un prêtre est suspendu dans toutes les églises du pays.",
-        "Mais « no se cerrarán los templos » : les églises ne seront pas fermées. Les fidèles pourront y prier, et elles sont confiées à leur garde. Ce sont les prêtres qui se retirent, pour échapper aux peines de la nouvelle loi. Les messes s'arrêtent donc sur l'ordre des évêques, avec l'accord de Rome.",
-        "La lettre écarte l'idée d'un interdit, la sanction de l'Église qui punit toute une population de fidèles. Les évêques présentent la suspension comme le seul moyen dont ils disposent pour montrer leur désaccord. Une sorte de grève."
-      ]
-    },
-    {
-      "titre": "Un plan de résistance et des excommunications",
-      "paragraphes": [
-        "La lettre organise aussi une résistance. Les parents doivent retirer leurs enfants des écoles où la foi serait en danger. Les catholiques sont invités au deuil public : plus de divertissements, des jeûnes, des aumônes pour les prêtres privés de ressources.",
-        "Ils doivent chercher l'abrogation des lois « por todos los medios lícitos y pacíficos », par tous les moyens légaux et pacifiques. Retenez ces mots : la suite sera tout sauf pacifique.",
-        "Vient ensuite une liste d'excommunications. L'excommunication est la plus lourde peine de l'Église : le coupable est exclu des sacrements et de la communauté des fidèles. La première frappe ceux qui font des lois contre la liberté de l'Église. Aucun nom n'est écrit, mais chacun comprend qui est visé. Celui qui dénoncerait un prêtre ou un bien d'Église est un « traidor a su religión ».",
-        "La lettre se termine sur une image forte : l'Église mexicaine, livrée à ses ennemis, est réduite à un état semblable à la mort, mais elle ressuscitera. Le 1er août, annoncent les évêques, Pie XI priera pour le Mexique avec le monde catholique."
-      ]
-    },
-    {
-      "titre": "Washington s'inquiète, Rome s'indigne",
-      "paragraphes": [
-        "L'affaire franchit vite la frontière. Le 13 août 1926, l'ambassadeur du Mexique aux États-Unis, Manuel Téllez, vient en parler au département d'État, le ministère américain des Affaires étrangères.",
-        "Le secrétaire d'État, c'est-à-dire le ministre, Frank Kellogg, lui explique avoir reçu de nombreuses lettres de catholiques américains. Les règlements religieux de Calles, dit-il, créent « a very unfortunate sentiment in this country ». Il ajoute que les États-Unis ne prétendent pas dicter au Mexique sa politique intérieure. Téllez répond que la question finira par s'arranger.",
-        "Elle ne s'arrange pas. En novembre 1926, l'encyclique de Pie XI décrit des chanoines, des prêtres attachés à une cathédrale, emmenés en prison couchés dans leur lit, des prêtres et des laïcs tués en pleine rue. Le pape ne donne aucun chiffre. Une pétition signée par de nombreux citoyens a été rejetée par le Congrès mexicain « almost unanimously », selon la version anglaise du Vatican."
-      ]
-    },
-    {
-      "titre": "Les laïcs prennent le relais",
-      "paragraphes": [
-        "Sans prêtres à l'autel, ce sont les laïcs, les fidèles qui ne font pas partie du clergé, qui s'organisent. Pie XI cite les Chevaliers de Colomb, l'Association catholique de la jeunesse mexicaine, l'Union des dames catholiques et une fédération pour la défense de la liberté religieuse. Ils aident les prêtres, enseignent le catéchisme et gardent les églises.",
-        "Le pape avance un chiffre : sur environ 4 000 prêtres mexicains, un ou deux seulement auraient trahi leur charge. Rien ne permet de vérifier ce chiffre venu de Rome.",
-        "Ce que l'encyclique tait compte aussi. En novembre 1926, elle ne parle d'aucun soulèvement armé. Pourtant, dans les campagnes du centre-ouest du pays, des paysans prennent déjà les armes. On les appellera les cristeros, d'après leur cri de ralliement, « ¡Viva Cristo Rey! », vive le Christ roi."
-      ]
-    },
-    {
-      "titre": "1928 : la guerre vue depuis l'ambassade américaine",
-      "paragraphes": [
-        "Le meilleur témoin de la guerre dont on dispose ici est un diplomate. Le 23 juillet 1928, l'ambassadeur américain Dwight Morrow envoie un long rapport à Washington. Il confirme qu'« actual military operations are now going on in the field » : on se bat bel et bien.",
-        "Le gouvernement mexicain, rapporte Morrow, est convaincu que l'Église encourage, finance et dirige ces opérations. Un bulletin anonyme attribué à la « Ligue », l'organisation catholique de défense religieuse, revendique des déraillements de trains, ce qui renforce la méfiance du pouvoir envers les évêques. Morrow rapporte cette conviction ; il ne dit pas qu'elle est prouvée.",
-        "Le même rapport révèle des négociations secrètes. Le 4 avril 1928, le père John J. Burke, de la Conférence nationale catholique américaine, rencontre Calles à Veracruz, grand port du golfe du Mexique. Du 17 au 19 mai, Morrow accueille à Mexico des discussions entre Burke et l'archevêque Leopoldo Ruiz. Ruiz part ensuite pour Rome, où le Vatican hésite.",
-        "Le 7 juillet, Calles dit à Morrow qu'il préférerait que l'Église ne revienne pas si ses anciens adversaires la dirigent. Dix jours plus tard, le 17 juillet, Álvaro Obregón, ancien président tout juste réélu pour succéder à Calles, est assassiné. Morrow conclut qu'il est « absolutely futile » d'en discuter pour le moment."
-      ]
-    },
-    {
-      "titre": "21 juin 1929, 17 h 15 : un coup de téléphone",
-      "paragraphes": [
-        "Après la mort d'Obregón, un président provisoire, Emilio Portes Gil, prend la tête du pays. Les discussions reprennent. Le dénouement tient dans une note de quelques lignes.",
-        "Le 22 juin 1929, Arthur Bliss Lane, chef de la division des affaires mexicaines au département d'État, écrit au secrétaire d'État. La veille, à 17 h 15, Morrow l'a appelé de Mexico : la question religieuse est « settled », réglée.",
-        "Des déclarations du président Portes Gil et de l'archevêque Ruiz doivent paraître dans la presse le 22 juin. Le même jour, le secrétaire d'État Henry Stimson envoie ses félicitations à Morrow et parle d'une grande réussite de la diplomatie américaine."
-      ]
-    },
-    {
-      "titre": "Les conséquences : une paix qui déçoit Rome",
-      "paragraphes": [
-        "Ce qui a suivi, on le sait surtout par une autre encyclique de Pie XI, Acerba animi, du 29 septembre 1932. Le pape y raconte qu'après la déclaration du président mexicain en 1929, le Saint-Siège, le gouvernement de l'Église, a accepté la reprise du culte public, sans pour autant approuver les lois.",
-        "Trois ans plus tard, il juge que la paix promise n'est pas venue. Tous les évêques exilés n'ont pas pu rentrer. Des églises, des séminaires et des évêchés n'ont pas été rendus. Chaque État fixe un plafond de prêtres : un pour 33 000 fidèles au Michoacán, un pour 45 000 au Chihuahua, un pour 60 000 au Chiapas, un pour 100 000 à Veracruz. Un seul prêtre pour l'équivalent d'une ville moyenne.",
-        "La crise a montré qu'au Mexique, ni l'État ni l'Église ne pouvaient écraser l'autre. Elle a aussi montré le poids des États-Unis dans les affaires de leur voisin : c'est un ambassadeur américain qui a servi d'intermédiaire. La guerre des Cristeros reste l'un des épisodes les plus douloureux de l'histoire mexicaine du XXe siècle."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Le texte central est la lettre pastorale des évêques du 25 juillet 1926, reproduite intégralement par une revue d'histoire mexicaine (Historias, INAH, 2010). C'est un document de première main, mais c'est la voix d'une des deux parties.",
-        "Les deux encycliques de Pie XI (1926 et 1932) viennent aussi du camp catholique. Elles décrivent les lois, les violences et le règlement de 1929, sans chiffres vérifiables. Le texte même de la loi du 2 juillet 1926 n'a pas été lu : on le connaît ici par ces deux sources hostiles.",
-        "Les dépêches américaines (25 août 1926, 23 juillet 1928, deux pièces du 22 juin 1929) sont publiées dans les Foreign Relations of the United States, la collection officielle des archives diplomatiques des États-Unis. Elles rapportent les positions du gouvernement mexicain de seconde main.",
-        "Les combats eux-mêmes, leurs chefs, leurs effectifs et leurs morts ne figurent dans aucun des documents lus, pas plus que le mot « cristeros ». Le texte des déclarations du 22 juin 1929 n'a pas été lu non plus. La date et les personnes de la photographie ne sont pas vérifiées. Quant aux combattants, aucun de ces documents ne leur donne la parole."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "Carta pastoral colectiva del Episcopado mexicano decretando la suspensión del culto público en toda la Nación",
-      "auteur": "José Mora y del Río, archevêque de Mexico, et 36 autres archevêques et évêques",
-      "date": "1926-07-25",
-      "bibliotheque": "Biblioteca Manuel Orozco y Berra (exemplaire imprimé) ; reproduction intégrale dans Historias, INAH, n° 74, 2010, p. 105-111",
-      "cote": "Revista Historias, n° 74, rubrique « Cartones y cosas vistas »",
-      "langue": "espagnol",
-      "url": "https://revistas.inah.gob.mx/index.php/historias/article/download/3122/3023/4950"
-    },
-    {
-      "titre": "Iniquis afflictisque, encyclique sur la persécution de l'Église au Mexique",
-      "auteur": "Pie XI",
-      "date": "1926-11-18",
-      "bibliotheque": "Saint-Siège, vatican.va",
-      "cote": "hf_p-xi_enc_18111926",
-      "langue": "anglais (traduction officielle)",
-      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_18111926_iniquis-afflictisque.html"
-    },
-    {
-      "titre": "The Secretary of State to the Chargé in Mexico (Lane), No. 995",
-      "auteur": "Département d'État des États-Unis (Frank B. Kellogg, signé pour Joseph C. Grew)",
-      "date": "1926-08-25",
-      "bibliotheque": "Office of the Historian, Foreign Relations of the United States",
-      "cote": "FRUS 1926, vol. II, doc. 411",
-      "langue": "anglais",
-      "url": "https://history.state.gov/historicaldocuments/frus1926v02/d411"
-    },
-    {
-      "titre": "The Ambassador in Mexico (Morrow) to the Secretary of State",
-      "auteur": "Dwight W. Morrow",
-      "date": "1928-07-23",
-      "bibliotheque": "Office of the Historian, Foreign Relations of the United States",
-      "cote": "FRUS 1928, vol. III, doc. 266",
-      "langue": "anglais",
-      "url": "https://history.state.gov/historicaldocuments/frus1928v03/d266"
-    },
-    {
-      "titre": "Memorandum by the Chief of the Division of Mexican Affairs (Lane) to the Secretary of State",
-      "auteur": "Arthur Bliss Lane",
-      "date": "1929-06-22",
-      "bibliotheque": "Office of the Historian, Foreign Relations of the United States",
-      "cote": "FRUS 1929, vol. III, doc. 564, fichier 812.404/1012",
-      "langue": "anglais",
-      "url": "https://history.state.gov/historicaldocuments/frus1929v03/d564"
-    },
-    {
-      "titre": "The Secretary of State to the Ambassador in Mexico (Morrow)",
-      "auteur": "Henry L. Stimson",
-      "date": "1929-06-22",
-      "bibliotheque": "Office of the Historian, Foreign Relations of the United States",
-      "cote": "FRUS 1929, vol. III, doc. 565",
-      "langue": "anglais",
-      "url": "https://history.state.gov/historicaldocuments/frus1929v03/d565"
-    },
-    {
-      "titre": "Acerba animi, encyclique sur la persécution de l'Église au Mexique",
-      "auteur": "Pie XI",
-      "date": "1932-09-29",
-      "bibliotheque": "Wikisource en espagnol (texte du Saint-Siège)",
-      "cote": "Acerba animi",
-      "langue": "espagnol",
-      "url": "https://es.wikisource.org/wiki/Acerba_animi"
-    }
-  ],
-  "inconnus": [
-    "Les combats eux-mêmes (batailles, chefs, effectifs, nombre de morts) : aucun document d'époque lisible trouvé. Chronicling America, la Library of Congress et Papers Past ont bloqué l'accès automatisé ; le rapport de Morrow (1928) confirme seulement des opérations militaires en cours.",
-    "Le texte exact des déclarations du président Portes Gil et de l'archevêque Ruiz du 21-22 juin 1929 : non lu. Leur contenu n'est connu ici que par le résumé qu'en donne Pie XI en 1932.",
-    "Le mot « cristeros » n'apparaît dans aucun des documents lus ; nous ne pouvons pas dater son apparition.",
-    "Le texte de la loi du 2 juillet 1926 (dite loi Calles) n'a pas été lu directement : son contenu vient de la pastorale des évêques et de l'encyclique de Pie XI, deux sources hostiles à la loi.",
-    "La date de la photographie (indiquée 1926 sur Wikimedia Commons) et l'identité des personnes : non vérifiées.",
-    "Le point de vue du gouvernement mexicain n'est connu ici que par des intermédiaires (Morrow, le département d'État, le pape)."
-  ],
-  "tweet": "🏛️ HISTOIRE | 31 juillet 1926 : plus aucune messe au Mexique. Le président n'a fermé aucune église. 37 évêques ont rappelé leurs prêtres pour protester contre une loi, en laissant les églises ouvertes aux fidèles. Trois ans de crise et une guerre suivront.",
-  "tweetEn": "🏛️ HISTORY | July 31, 1926: Mass stopped across Mexico. The government did not shut the churches. Thirty-seven bishops pulled their priests out in protest against a new law, leaving the doors open to the faithful. Three years of crisis, and a war, followed.",
-  "tweetLong": "🏛️ HISTOIRE | Le 1er août 1926, les églises du Mexique sont ouvertes. Des femmes y prient, des hommes gardent les portes.\n\nMais aucun prêtre ne dit la messe. Les autorités ne l'ont pas interdite. Les évêques, si.\n\nVoici comment une querelle entre un État et une Église a tourné à la guerre, puis s'est terminée par un coup de téléphone.\n\n━━━━━━━━━━\n\nLE DÉCOR\n\nNous sommes au milieu des années 1920, entre les deux guerres mondiales, à l'époque de Charlie Chaplin.\n\nLe Mexique compte environ 15 millions d'habitants. Surtout des paysans. Presque tous catholiques.\n\nLe pays sort d'une décennie de guerre civile, la révolution mexicaine, commencée en 1910. Elle a porté au pouvoir des généraux qui se méfient de l'Église, vue comme l'alliée des grands propriétaires et de l'ancien régime.\n\nEn 1917, la nouvelle Constitution place l'Église sous un contrôle très strict. Sur le papier seulement : pendant près de dix ans, ces articles restent peu appliqués.\n\nJusqu'en 1926.\n\n━━━━━━━━━━\n\nLES PERSONNAGES\n\nPlutarco Elías Calles, président depuis 1924. Ancien instituteur devenu général de la révolution, il veut appliquer la Constitution à la lettre.\n\nEn face, les évêques mexicains, chacun responsable d'une région. Leur chef de file : José Mora y del Río, archevêque de Mexico. Un autre archevêque, Leopoldo Ruiz, deviendra le négociateur.\n\nÀ Rome, le pape Pie XI. Il s'exprime par des encycliques, de longues lettres solennelles adressées aux catholiques du monde.\n\nEt au nord, les États-Unis. Leur ambassadeur à Mexico à partir de 1927, Dwight Morrow, va jouer un rôle décisif.\n\n━━━━━━━━━━\n\nLA LOI DU 2 JUILLET 1926\n\nTout part d'une loi fédérale du 2 juillet 1926, la future « loi Calles ». Elle rend punissables de prison des actes que la Constitution interdisait déjà.\n\nPie XI résume la situation en novembre 1926. L'Église n'a plus d'existence légale. Ses églises et ses séminaires appartiennent à l'État. Les prêtres n'ont pas de droits politiques. Les vœux religieux sont interdits, l'enseignement religieux banni des écoles primaires, même privées.\n\nLes prêtres doivent désormais s'enregistrer, et leur nombre est plafonné. Dans un État, un seul évêque peut rester. Trois représentants successifs du pape ont été expulsés ou bloqués.\n\nLes évêques disent avoir longtemps gardé un « prudente silencio ». Plus maintenant : selon eux, la loi veut « descatolizar a México ».\n\n━━━━━━━━━━\n\nLA GRÈVE DU CULTE\n\nLe 25 juillet 1926, 37 archevêques et évêques signent une lettre collective destinée aux fidèles.\n\nÀ partir du 31 juillet, et jusqu'à nouvel ordre, tout culte public qui exige un prêtre est suspendu dans le pays.\n\nMais « no se cerrarán los templos » : les églises ne seront pas fermées. Les fidèles en assurent la garde. Ce sont les prêtres qui se retirent, pour échapper aux peines de la loi.\n\nLes messes s'arrêtent donc sur l'ordre des évêques, avec l'accord de Rome. Ils précisent qu'ils ne punissent pas les fidèles : c'est le seul moyen de protester qu'il leur reste.\n\n━━━━━━━━━━\n\nRÉSISTER, MAIS EN PAIX\n\nLa lettre trace un plan. Retirer les enfants des écoles jugées dangereuses pour la foi. Porter le deuil : plus de divertissements, des jeûnes, des aumônes pour les prêtres sans ressources.\n\nCombattre les lois par des moyens « lícitos y pacíficos ». Légaux et pacifiques. Retenez ces mots.\n\nPuis tombe une liste d'excommunications, la plus lourde peine de l'Église : l'exclusion de la communauté des fidèles. La première vise ceux qui font des lois contre la liberté de l'Église. Pas de nom, mais tout le monde comprend.\n\nCelui qui dénoncerait un prêtre est un « traidor a su religión ».\n\nDernière image : l'Église mexicaine est presque morte, mais elle ressuscitera.\n\n━━━━━━━━━━\n\nWASHINGTON S'INQUIÈTE\n\nLe 13 août 1926, l'ambassadeur mexicain Manuel Téllez se rend au département d'État, le ministère américain des Affaires étrangères.\n\nLe ministre, Frank Kellogg, dit avoir reçu une foule de lettres de catholiques américains. Les règlements de Calles créent « a very unfortunate sentiment in this country ». Mais Washington ne prétend pas dicter sa politique au Mexique.\n\nTéllez assure que tout s'arrangera.\n\nRien ne s'arrange. En novembre, Pie XI décrit des chanoines emmenés en prison dans leur lit, des prêtres et des laïcs tués dans la rue. Sans chiffres. Une pétition catholique a été rejetée par le Congrès presque à l'unanimité.\n\n━━━━━━━━━━\n\nLES LAÏCS PRENNENT LE RELAIS\n\nSans prêtres, les simples fidèles s'organisent. Le pape cite les Chevaliers de Colomb, la jeunesse catholique, l'Union des dames catholiques, une fédération pour la défense de la liberté religieuse. Ils gardent les églises et enseignent le catéchisme.\n\nSur environ 4 000 prêtres, écrit Pie XI, un ou deux seulement auraient trahi. Un chiffre de Rome, invérifiable.\n\nEn novembre 1926, l'encyclique ne parle d'aucune révolte armée. Pourtant, dans les campagnes du centre-ouest, des paysans prennent déjà les armes au cri de « ¡Viva Cristo Rey! ».\n\nOn les appellera les cristeros.\n\n━━━━━━━━━━\n\nLA GUERRE VUE PAR UN AMBASSADEUR\n\nLe 23 juillet 1928, l'ambassadeur Morrow écrit à Washington : « actual military operations are now going on in the field ». On se bat.\n\nLe gouvernement mexicain, explique-t-il, croit que l'Église encourage, finance et dirige les insurgés. Un bulletin anonyme de la « Ligue », l'organisation catholique de défense religieuse, revendique des déraillements de trains. Morrow rapporte cette conviction sans la dire prouvée.\n\nSon rapport dévoile aussi des négociations secrètes. Le 4 avril 1928, un prêtre américain, John J. Burke, rencontre Calles à Veracruz. En mai, Morrow réunit Burke et l'archevêque Ruiz à Mexico. Ruiz part pour Rome. Le Vatican hésite.\n\nLe 7 juillet, Calles confie qu'il préfère voir l'Église rester dehors si ses anciens adversaires la dirigent.\n\nDix jours plus tard, Álvaro Obregón, ancien président tout juste réélu, est assassiné. Morrow juge toute discussion « absolutely futile ».\n\n━━━━━━━━━━\n\n21 JUIN 1929, 17 H 15\n\nUn président provisoire, Emilio Portes Gil, remplace le mort. Les discussions reprennent.\n\nLe 21 juin 1929 à 17 h 15, Morrow téléphone de Mexico au département d'État : la question religieuse est « settled ». Réglée.\n\nLe lendemain, Portes Gil et l'archevêque Ruiz publient des déclarations dans la presse. Le ministre Henry Stimson félicite Morrow pour ce succès de la diplomatie américaine.\n\n━━━━━━━━━━\n\nUNE PAIX AMÈRE\n\nEn 1932, dans l'encyclique Acerba animi, Pie XI raconte la suite. Rome a accepté la reprise du culte après la déclaration du président, sans approuver les lois.\n\nTrois ans plus tard, le pape ne voit pas la paix promise. Des évêques exilés n'ont pas pu rentrer. Des églises et des séminaires n'ont pas été rendus.\n\nEt chaque État fixe son quota de prêtres : un pour 33 000 fidèles au Michoacán, un pour 100 000 à Veracruz. Un prêtre pour toute une ville.\n\nNi l'État ni l'Église n'avaient pu écraser l'autre. Et c'est un ambassadeur américain qui avait servi d'intermédiaire.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLa lettre des évêques, les deux encycliques et les dépêches américaines viennent de l'Église ou de Washington. Le gouvernement mexicain n'y parle que par la bouche des autres. Les combattants n'y parlent jamais.\n\nAucun récit d'époque lisible des batailles, aucun bilan des morts n'a été trouvé.\n\nUne chose est écrite noir sur blanc, de la main des évêques : en juillet 1926, les églises du Mexique sont restées ouvertes. Ce sont les prêtres qui en sont sortis.\n\n━━━━━━━━━━\n\nSources : lettre pastorale collective de l'épiscopat mexicain, 25 juillet 1926 (revue Historias, INAH) ; Pie XI, Iniquis afflictisque (18 novembre 1926) et Acerba animi (29 septembre 1932) ; Foreign Relations of the United States, 1926, 1928 et 1929.\n\nImage : officiers cristeros, une femme et deux enfants devant une bannière, photographie anonyme datée 1926 sur Wikimedia Commons, domaine public.",
-  "tweetLongEn": "🏛️ HISTORY | On August 1, 1926, Mexico's churches stood open. Women prayed inside. Men guarded the doors.\n\nBut no priest said Mass. The government hadn't banned it. The bishops had.\n\nThis is how a feud between a state and a church turned into a war, and how it ended with a phone call.\n\n━━━━━━━━━━\n\nTHE SETTING\n\nIt is the mid-1920s, between the two world wars, the age of Charlie Chaplin.\n\nMexico has about 15 million people, most of them farmers, nearly all of them Catholic.\n\nThe country is coming out of a decade of civil war, the Mexican Revolution, which began in 1910. It brought to power generals who distrusted the Church, seeing it as the ally of big landowners and the old order.\n\nThe 1917 Constitution put the Church under tight control. On paper, anyway: for almost ten years those articles were barely enforced.\n\nUntil 1926.\n\n━━━━━━━━━━\n\nTHE CAST\n\nPlutarco Elías Calles, president since 1924. A former schoolteacher turned revolutionary general, determined to apply the Constitution to the letter.\n\nAgainst him, Mexico's bishops, led by José Mora y del Río, Archbishop of Mexico. Another archbishop, Leopoldo Ruiz, would become the negotiator.\n\nIn Rome, Pope Pius XI, who spoke through encyclicals, formal letters to Catholics worldwide.\n\nAnd to the north, the United States. Its ambassador in Mexico City from 1927, Dwight Morrow, would turn out to matter a great deal.\n\n━━━━━━━━━━\n\nTHE LAW OF JULY 2, 1926\n\nIt starts with a federal law of July 2, 1926, later known as the Calles Law. It made jailable offenses of religious acts the Constitution already banned.\n\nPius XI laid it out that November. The Church had no legal existence. Its churches and seminaries belonged to the state. Priests had no political rights. Religious vows were banned, and religious teaching barred from primary schools, private ones included.\n\nPriests now had to register, and their numbers were capped. One state allowed a single bishop to stay. Three papal envoys in a row had been expelled or kept out.\n\nThe bishops wrote that they had long kept a \"prudente silencio.\" No more. The law, they said, aimed to \"descatolizar a México\": to de-Catholicize the country.\n\n━━━━━━━━━━\n\nA STRIKE AT THE ALTAR\n\nOn July 25, 1926, 37 archbishops and bishops signed a joint letter addressed to the faithful.\n\nFrom July 31, until further notice, all public worship requiring a priest would stop nationwide.\n\nBut \"no se cerrarán los templos\": the churches would not be closed. Parishioners would keep watch over them. It was the priests who would withdraw, to avoid the law's penalties.\n\nSo it was the bishops, with Rome's approval, who stopped the Mass. They insisted they were not punishing the faithful. It was simply the only protest they had left.\n\n━━━━━━━━━━\n\nRESIST, BUT PEACEFULLY\n\nThe letter laid out a plan. Pull children from schools seen as a threat to the faith. Go into mourning: no entertainment, fasting, alms for priests with no income.\n\nFight the laws by \"lícitos y pacíficos\" means. Lawful and peaceful. Remember those words.\n\nThen came a list of excommunications, the Church's harshest penalty: being cut off from the community of believers. The first targeted anyone who made laws against the Church's freedom. No names. Everyone knew.\n\nAnyone who informed on a priest was a \"traidor a su religión.\"\n\nThe closing image: the Mexican Church was nearly dead, but it would rise again.\n\n━━━━━━━━━━\n\nWASHINGTON GETS NERVOUS\n\nOn August 13, 1926, Mexican Ambassador Manuel Téllez called at the State Department.\n\nSecretary of State Frank Kellogg said he had been flooded with letters from American Catholics. Calles's rules were creating \"a very unfortunate sentiment in this country.\" Still, Washington claimed no right to dictate Mexico's domestic policy.\n\nTéllez said it would all be worked out.\n\nIt wasn't. That November, Pius XI described canons hauled off to jail in their beds, and priests and laymen killed in the street. No numbers. A Catholic petition, he wrote, had been rejected by Congress almost unanimously.\n\n━━━━━━━━━━\n\nLAY CATHOLICS STEP IN\n\nWith the priests gone, ordinary believers organized. The pope named the Knights of Columbus, the Catholic youth association, the Union of Catholic Women and a federation for the defense of religious liberty. They guarded churches and taught catechism.\n\nOut of some 4,000 priests, Pius XI wrote, only one or two had betrayed their office. Rome's number, impossible to check.\n\nIn November 1926 the encyclical said nothing about armed revolt. Yet in the countryside of west-central Mexico, peasants were already taking up arms, shouting \"¡Viva Cristo Rey!\" (Long live Christ the King).\n\nThey would be called the Cristeros.\n\n━━━━━━━━━━\n\nTHE WAR, FROM THE EMBASSY\n\nOn July 23, 1928, Ambassador Morrow wrote to Washington that \"actual military operations are now going on in the field.\"\n\nThe Mexican government, he explained, believed the Church was inciting, funding and directing the rebels. An anonymous bulletin from \"the League,\" the Catholic religious-defense group, claimed credit for train derailments. Morrow passed on that belief without calling it proven.\n\nHis dispatch also revealed secret talks. On April 4, 1928, an American priest, John J. Burke, met Calles in Veracruz. In May, Morrow brought Burke and Archbishop Ruiz together in Mexico City. Ruiz went on to Rome. The Vatican hesitated.\n\nOn July 7, Calles said he would rather the Church stay out than come back under its old opponents.\n\nTen days later, Álvaro Obregón, the former president just elected to a new term, was assassinated. Morrow judged further talk \"absolutely futile.\"\n\n━━━━━━━━━━\n\nJUNE 21, 1929, 5:15 P.M.\n\nAn interim president, Emilio Portes Gil, took over. The talks resumed.\n\nAt 5:15 p.m. on June 21, 1929, Morrow phoned the State Department from Mexico City: the religious question was \"settled.\"\n\nThe next day Portes Gil and Archbishop Ruiz issued statements to the press. Secretary of State Henry Stimson congratulated Morrow on a triumph of American diplomacy.\n\n━━━━━━━━━━\n\nA BITTER PEACE\n\nIn 1932, in the encyclical Acerba animi, Pius XI told what came next. Rome had agreed to resume worship after the president's declaration, without endorsing the laws.\n\nThree years on, the pope saw no promised peace. Some exiled bishops had not been allowed home. Churches and seminaries had not been returned.\n\nAnd each state set its own quota of priests: one per 33,000 faithful in Michoacán, one per 100,000 in Veracruz. One priest for an entire town.\n\nNeither state nor Church had been able to crush the other. And it was an American ambassador who had brokered the truce.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe bishops' letter, the two encyclicals and the American dispatches all come from the Church or from Washington. The Mexican government speaks only through others. The fighters never speak at all.\n\nNo readable period account of the battles, and no death toll, turned up.\n\nOne thing is in black and white, in the bishops' own words: in July 1926, Mexico's churches stayed open. It was the priests who walked out.\n\n━━━━━━━━━━\n\nSources: joint pastoral letter of the Mexican bishops, July 25, 1926 (Historias journal, INAH); Pius XI, Iniquis afflictisque (Nov. 18, 1926) and Acerba animi (Sept. 29, 1932); Foreign Relations of the United States, 1926, 1928 and 1929.\n\nImage: Cristero officers, a woman and two children before a banner, anonymous photograph dated 1926 on Wikimedia Commons, public domain."
+  {
+   "titre": "Le décor : un pays qui sort d'une révolution",
+   "paragraphes": [
+    "Nous sommes au milieu des années 1920, entre les deux guerres mondiales, à l'époque de Charlie Chaplin et des premières radios. Le Mexique compte environ 15 millions d'habitants, en majorité des paysans, et l'immense majorité d'entre eux est catholique.",
+    "Le pays sort d'une décennie de guerre civile, la révolution mexicaine, commencée en 1910. Elle a renversé un vieux dictateur, fait des centaines de milliers de morts et porté au pouvoir des généraux venus du nord du pays.",
+    "Ces vainqueurs se méfient de l'Église catholique. Ils la voient comme l'alliée des grands propriétaires et de l'ancien régime. Depuis le XIXe siècle déjà, des lois avaient séparé l'Église de l'État et saisi une partie de ses biens.",
+    "En 1917, la nouvelle Constitution, le texte fondamental qui fixe les règles du pays, va beaucoup plus loin. Sur le papier, elle place l'Église sous un contrôle très strict. Pendant près de dix ans pourtant, ces articles restent largement inappliqués. Jusqu'en 1926."
+   ]
+  },
+  {
+   "titre": "Les personnages : un président, des évêques, un pape et un ambassadeur",
+   "paragraphes": [
+    "Plutarco Elías Calles est président du Mexique depuis 1924. Ancien instituteur devenu général de la révolution, il est décidé à faire appliquer la Constitution à la lettre, y compris contre l'Église.",
+    "En face, il y a l'épiscopat, c'est-à-dire l'ensemble des évêques du pays, chacun responsable d'une région appelée diocèse. Leur chef de file est José Mora y del Río, archevêque de Mexico. Un autre archevêque, Leopoldo Ruiz, jouera plus tard le rôle de négociateur.",
+    "À Rome, le pape Pie XI suit l'affaire de près. Il s'exprime par des encycliques, de longues lettres solennelles adressées au monde catholique.",
+    "Enfin, les États-Unis, le grand voisin, regardent avec inquiétude. Leurs diplomates, dont l'ambassadeur Dwight Morrow, en poste à Mexico à partir de 1927, vont devenir des acteurs de l'histoire."
+   ]
+  },
+  {
+   "titre": "La loi du 2 juillet 1926",
+   "paragraphes": [
+    "Tout commence par une loi fédérale « promulgada el dos de julio » 1926, comme l'écrivent les évêques. On l'appellera la loi Calles. Elle transforme en délits, punis de prison, des actes religieux que la Constitution interdisait déjà sur le papier.",
+    "Que dit cette Constitution ? Pie XI la résume dans son encyclique du 18 novembre 1926. L'Église n'a plus d'existence légale. Ses églises, ses évêchés et ses séminaires, les écoles où l'on forme les prêtres, appartiennent à l'État. Les prêtres n'ont pas de droits politiques, les vœux religieux sont interdits, l'enseignement religieux est banni des écoles primaires, même privées.",
+    "Selon le pape, les prêtres doivent maintenant s'enregistrer auprès des autorités civiles, et leur nombre est plafonné. Dans un État du pays, un seul évêque a le droit de résider ; deux autres ont dû partir en exil. Trois délégués apostoliques successifs, les représentants du pape, ont été expulsés ou empêchés de revenir.",
+    "Les évêques écrivent que pendant des années, ils ont gardé un « prudente silencio », parce que ces articles n'étaient pas appliqués jusqu'au bout. Cette fois, disent-ils, la loi cherche à « descatolizar a México », à faire du Mexique un pays qui ne soit plus catholique."
+   ]
+  },
+  {
+   "titre": "25 juillet 1926 : la grève du culte",
+   "paragraphes": [
+    "Leur réponse prend la forme d'une lettre pastorale collective, un texte officiel destiné aux fidèles, signée le 25 juillet 1926, jour de la fête de saint Jacques, par 37 archevêques et évêques. En tête de liste : José, archevêque de Mexico.",
+    "La décision est nette. À partir du 31 juillet, « hasta que dispongamos otra cosa », jusqu'à nouvel ordre, le culte public qui exige un prêtre est suspendu dans toutes les églises du pays.",
+    "Mais « no se cerrarán los templos » : les églises ne seront pas fermées. Les fidèles pourront y prier, et elles sont confiées à leur garde. Ce sont les prêtres qui se retirent, pour échapper aux peines de la nouvelle loi. Les messes s'arrêtent donc sur l'ordre des évêques, avec l'accord de Rome.",
+    "La lettre écarte l'idée d'un interdit, la sanction de l'Église qui punit toute une population de fidèles. Les évêques présentent la suspension comme le seul moyen dont ils disposent pour montrer leur désaccord. Une sorte de grève."
+   ]
+  },
+  {
+   "titre": "Un plan de résistance et des excommunications",
+   "paragraphes": [
+    "La lettre organise aussi une résistance. Les parents doivent retirer leurs enfants des écoles où la foi serait en danger. Les catholiques sont invités au deuil public : plus de divertissements, des jeûnes, des aumônes pour les prêtres privés de ressources.",
+    "Ils doivent chercher l'abrogation des lois « por todos los medios lícitos y pacíficos », par tous les moyens légaux et pacifiques. Retenez ces mots : la suite sera tout sauf pacifique.",
+    "Vient ensuite une liste d'excommunications. L'excommunication est la plus lourde peine de l'Église : le coupable est exclu des sacrements et de la communauté des fidèles. La première frappe ceux qui font des lois contre la liberté de l'Église. Aucun nom n'est écrit, mais chacun comprend qui est visé. Celui qui dénoncerait un prêtre ou un bien d'Église est un « traidor a su religión ».",
+    "La lettre se termine sur une image forte : l'Église mexicaine, livrée à ses ennemis, est réduite à un état semblable à la mort, mais elle ressuscitera. Le 1er août, annoncent les évêques, Pie XI priera pour le Mexique avec le monde catholique."
+   ]
+  },
+  {
+   "titre": "Washington s'inquiète, Rome s'indigne",
+   "paragraphes": [
+    "L'affaire franchit vite la frontière. Le 13 août 1926, l'ambassadeur du Mexique aux États-Unis, Manuel Téllez, vient en parler au département d'État, le ministère américain des Affaires étrangères.",
+    "Le secrétaire d'État, c'est-à-dire le ministre, Frank Kellogg, lui explique avoir reçu de nombreuses lettres de catholiques américains. Les règlements religieux de Calles, dit-il, créent « a very unfortunate sentiment in this country ». Il ajoute que les États-Unis ne prétendent pas dicter au Mexique sa politique intérieure. Téllez répond que la question finira par s'arranger.",
+    "Elle ne s'arrange pas. En novembre 1926, l'encyclique de Pie XI décrit des chanoines, des prêtres attachés à une cathédrale, emmenés en prison couchés dans leur lit, des prêtres et des laïcs tués en pleine rue. Le pape ne donne aucun chiffre. Une pétition signée par de nombreux citoyens a été rejetée par le Congrès mexicain « almost unanimously », selon la version anglaise du Vatican."
+   ]
+  },
+  {
+   "titre": "Les laïcs prennent le relais",
+   "paragraphes": [
+    "Sans prêtres à l'autel, ce sont les laïcs, les fidèles qui ne font pas partie du clergé, qui s'organisent. Pie XI cite les Chevaliers de Colomb, l'Association catholique de la jeunesse mexicaine, l'Union des dames catholiques et une fédération pour la défense de la liberté religieuse. Ils aident les prêtres, enseignent le catéchisme et gardent les églises.",
+    "Le pape avance un chiffre : sur environ 4 000 prêtres mexicains, un ou deux seulement auraient trahi leur charge. Rien ne permet de vérifier ce chiffre venu de Rome.",
+    "Ce que l'encyclique tait compte aussi. En novembre 1926, elle ne parle d'aucun soulèvement armé. Pourtant, dans les campagnes du centre-ouest du pays, des paysans prennent déjà les armes. On les appellera les cristeros, d'après leur cri de ralliement, « ¡Viva Cristo Rey! », vive le Christ roi."
+   ]
+  },
+  {
+   "titre": "1928 : la guerre vue depuis l'ambassade américaine",
+   "paragraphes": [
+    "Le meilleur témoin de la guerre dont on dispose ici est un diplomate. Le 23 juillet 1928, l'ambassadeur américain Dwight Morrow envoie un long rapport à Washington. Il confirme qu'« actual military operations are now going on in the field » : on se bat bel et bien.",
+    "Le gouvernement mexicain, rapporte Morrow, est convaincu que l'Église encourage, finance et dirige ces opérations. Un bulletin anonyme attribué à la « Ligue », l'organisation catholique de défense religieuse, revendique des déraillements de trains, ce qui renforce la méfiance du pouvoir envers les évêques. Morrow rapporte cette conviction ; il ne dit pas qu'elle est prouvée.",
+    "Le même rapport révèle des négociations secrètes. Le 4 avril 1928, le père John J. Burke, de la Conférence nationale catholique américaine, rencontre Calles à Veracruz, grand port du golfe du Mexique. Du 17 au 19 mai, Morrow accueille à Mexico des discussions entre Burke et l'archevêque Leopoldo Ruiz. Ruiz part ensuite pour Rome, où le Vatican hésite.",
+    "Le 7 juillet, Calles dit à Morrow qu'il préférerait que l'Église ne revienne pas si ses anciens adversaires la dirigent. Dix jours plus tard, le 17 juillet, Álvaro Obregón, ancien président tout juste réélu pour succéder à Calles, est assassiné. Morrow conclut qu'il est « absolutely futile » d'en discuter pour le moment."
+   ]
+  },
+  {
+   "titre": "21 juin 1929, 17 h 15 : un coup de téléphone",
+   "paragraphes": [
+    "Après la mort d'Obregón, un président provisoire, Emilio Portes Gil, prend la tête du pays. Les discussions reprennent. Le dénouement tient dans une note de quelques lignes.",
+    "Le 22 juin 1929, Arthur Bliss Lane, chef de la division des affaires mexicaines au département d'État, écrit au secrétaire d'État. La veille, à 17 h 15, Morrow l'a appelé de Mexico : la question religieuse est « settled », réglée.",
+    "Des déclarations du président Portes Gil et de l'archevêque Ruiz doivent paraître dans la presse le 22 juin. Le même jour, le secrétaire d'État Henry Stimson envoie ses félicitations à Morrow et parle d'une grande réussite de la diplomatie américaine."
+   ]
+  },
+  {
+   "titre": "Les conséquences : une paix qui déçoit Rome",
+   "paragraphes": [
+    "Ce qui a suivi, on le sait surtout par une autre encyclique de Pie XI, Acerba animi, du 29 septembre 1932. Le pape y raconte qu'après la déclaration du président mexicain en 1929, le Saint-Siège, le gouvernement de l'Église, a accepté la reprise du culte public, sans pour autant approuver les lois.",
+    "Trois ans plus tard, il juge que la paix promise n'est pas venue. Tous les évêques exilés n'ont pas pu rentrer. Des églises, des séminaires et des évêchés n'ont pas été rendus. Chaque État fixe un plafond de prêtres : un pour 33 000 fidèles au Michoacán, un pour 45 000 au Chihuahua, un pour 60 000 au Chiapas, un pour 100 000 à Veracruz. Un seul prêtre pour l'équivalent d'une ville moyenne.",
+    "La crise a montré qu'au Mexique, ni l'État ni l'Église ne pouvaient écraser l'autre. Elle a aussi montré le poids des États-Unis dans les affaires de leur voisin : c'est un ambassadeur américain qui a servi d'intermédiaire. La guerre des Cristeros reste l'un des épisodes les plus douloureux de l'histoire mexicaine du XXe siècle."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Le texte central est la lettre pastorale des évêques du 25 juillet 1926, reproduite intégralement par une revue d'histoire mexicaine (Historias, INAH, 2010). C'est un document de première main, mais c'est la voix d'une des deux parties.",
+    "Les deux encycliques de Pie XI (1926 et 1932) viennent aussi du camp catholique. Elles décrivent les lois, les violences et le règlement de 1929, sans chiffres vérifiables. Le texte même de la loi du 2 juillet 1926 n'a pas été lu : on le connaît ici par ces deux sources hostiles.",
+    "Les dépêches américaines (25 août 1926, 23 juillet 1928, deux pièces du 22 juin 1929) sont publiées dans les Foreign Relations of the United States, la collection officielle des archives diplomatiques des États-Unis. Elles rapportent les positions du gouvernement mexicain de seconde main.",
+    "Les combats eux-mêmes, leurs chefs, leurs effectifs et leurs morts ne figurent dans aucun des documents lus, pas plus que le mot « cristeros ». Le texte des déclarations du 22 juin 1929 n'a pas été lu non plus. La date et les personnes de la photographie ne sont pas vérifiées. Quant aux combattants, aucun de ces documents ne leur donne la parole."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Carta pastoral colectiva del Episcopado mexicano decretando la suspensión del culto público en toda la Nación",
+   "auteur": "José Mora y del Río, archevêque de Mexico, et 36 autres archevêques et évêques",
+   "date": "1926-07-25",
+   "bibliotheque": "Biblioteca Manuel Orozco y Berra (exemplaire imprimé) ; reproduction intégrale dans Historias, INAH, n° 74, 2010, p. 105-111",
+   "cote": "Revista Historias, n° 74, rubrique « Cartones y cosas vistas »",
+   "langue": "espagnol",
+   "url": "https://revistas.inah.gob.mx/index.php/historias/article/download/3122/3023/4950"
+  },
+  {
+   "titre": "Iniquis afflictisque, encyclique sur la persécution de l'Église au Mexique",
+   "auteur": "Pie XI",
+   "date": "1926-11-18",
+   "bibliotheque": "Saint-Siège, vatican.va",
+   "cote": "hf_p-xi_enc_18111926",
+   "langue": "anglais (traduction officielle)",
+   "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_18111926_iniquis-afflictisque.html"
+  },
+  {
+   "titre": "The Secretary of State to the Chargé in Mexico (Lane), No. 995",
+   "auteur": "Département d'État des États-Unis (Frank B. Kellogg, signé pour Joseph C. Grew)",
+   "date": "1926-08-25",
+   "bibliotheque": "Office of the Historian, Foreign Relations of the United States",
+   "cote": "FRUS 1926, vol. II, doc. 411",
+   "langue": "anglais",
+   "url": "https://history.state.gov/historicaldocuments/frus1926v02/d411"
+  },
+  {
+   "titre": "The Ambassador in Mexico (Morrow) to the Secretary of State",
+   "auteur": "Dwight W. Morrow",
+   "date": "1928-07-23",
+   "bibliotheque": "Office of the Historian, Foreign Relations of the United States",
+   "cote": "FRUS 1928, vol. III, doc. 266",
+   "langue": "anglais",
+   "url": "https://history.state.gov/historicaldocuments/frus1928v03/d266"
+  },
+  {
+   "titre": "Memorandum by the Chief of the Division of Mexican Affairs (Lane) to the Secretary of State",
+   "auteur": "Arthur Bliss Lane",
+   "date": "1929-06-22",
+   "bibliotheque": "Office of the Historian, Foreign Relations of the United States",
+   "cote": "FRUS 1929, vol. III, doc. 564, fichier 812.404/1012",
+   "langue": "anglais",
+   "url": "https://history.state.gov/historicaldocuments/frus1929v03/d564"
+  },
+  {
+   "titre": "The Secretary of State to the Ambassador in Mexico (Morrow)",
+   "auteur": "Henry L. Stimson",
+   "date": "1929-06-22",
+   "bibliotheque": "Office of the Historian, Foreign Relations of the United States",
+   "cote": "FRUS 1929, vol. III, doc. 565",
+   "langue": "anglais",
+   "url": "https://history.state.gov/historicaldocuments/frus1929v03/d565"
+  },
+  {
+   "titre": "Acerba animi, encyclique sur la persécution de l'Église au Mexique",
+   "auteur": "Pie XI",
+   "date": "1932-09-29",
+   "bibliotheque": "Wikisource en espagnol (texte du Saint-Siège)",
+   "cote": "Acerba animi",
+   "langue": "espagnol",
+   "url": "https://es.wikisource.org/wiki/Acerba_animi"
+  }
+ ],
+ "inconnus": [
+  "Les combats eux-mêmes (batailles, chefs, effectifs, nombre de morts) : aucun document d'époque lisible trouvé. Chronicling America, la Library of Congress et Papers Past ont bloqué l'accès automatisé ; le rapport de Morrow (1928) confirme seulement des opérations militaires en cours.",
+  "Le texte exact des déclarations du président Portes Gil et de l'archevêque Ruiz du 21-22 juin 1929 : non lu. Leur contenu n'est connu ici que par le résumé qu'en donne Pie XI en 1932.",
+  "Le mot « cristeros » n'apparaît dans aucun des documents lus ; nous ne pouvons pas dater son apparition.",
+  "Le texte de la loi du 2 juillet 1926 (dite loi Calles) n'a pas été lu directement : son contenu vient de la pastorale des évêques et de l'encyclique de Pie XI, deux sources hostiles à la loi.",
+  "La date de la photographie (indiquée 1926 sur Wikimedia Commons) et l'identité des personnes : non vérifiées.",
+  "Le point de vue du gouvernement mexicain n'est connu ici que par des intermédiaires (Morrow, le département d'État, le pape)."
+ ],
+ "tweet": "🏛️ HISTOIRE | 31 juillet 1926 : plus aucune messe au Mexique. Le président n'a fermé aucune église. 37 évêques ont rappelé leurs prêtres pour protester contre une loi, en laissant les églises ouvertes aux fidèles. Trois ans de crise et une guerre suivront.",
+ "tweetEn": "🏛️ HISTORY | July 31, 1926: Mass stopped across Mexico. The government did not shut the churches. Thirty-seven bishops pulled their priests out in protest against a new law, leaving the doors open to the faithful. Three years of crisis, and a war, followed.",
+ "tweetLong": "🏛️ HISTOIRE | Le 1er août 1926, les églises du Mexique sont ouvertes. Des femmes y prient, des hommes gardent les portes.\n\nMais aucun prêtre ne dit la messe. Les autorités ne l'ont pas interdite. Les évêques, si.\n\nVoici comment une querelle entre un État et une Église a tourné à la guerre, puis s'est terminée par un coup de téléphone.\n\n━━━━━━━━━━\n\nLE DÉCOR\n\nNous sommes au milieu des années 1920, entre les deux guerres mondiales, à l'époque de Charlie Chaplin.\n\nLe Mexique compte environ 15 millions d'habitants. Surtout des paysans. Presque tous catholiques.\n\nLe pays sort d'une décennie de guerre civile, la révolution mexicaine, commencée en 1910. Elle a porté au pouvoir des généraux qui se méfient de l'Église, vue comme l'alliée des grands propriétaires et de l'ancien régime.\n\nEn 1917, la nouvelle Constitution place l'Église sous un contrôle très strict. Sur le papier seulement : pendant près de dix ans, ces articles restent peu appliqués.\n\nJusqu'en 1926.\n\n━━━━━━━━━━\n\nLES PERSONNAGES\n\nPlutarco Elías Calles, président depuis 1924. Ancien instituteur devenu général de la révolution, il veut appliquer la Constitution à la lettre.\n\nEn face, les évêques mexicains, chacun responsable d'une région. Leur chef de file : José Mora y del Río, archevêque de Mexico. Un autre archevêque, Leopoldo Ruiz, deviendra le négociateur.\n\nÀ Rome, le pape Pie XI. Il s'exprime par des encycliques, de longues lettres solennelles adressées aux catholiques du monde.\n\nEt au nord, les États-Unis. Leur ambassadeur à Mexico à partir de 1927, Dwight Morrow, va jouer un rôle décisif.\n\n━━━━━━━━━━\n\nLA LOI DU 2 JUILLET 1926\n\nTout part d'une loi fédérale du 2 juillet 1926, la future « loi Calles ». Elle rend punissables de prison des actes que la Constitution interdisait déjà.\n\nPie XI résume la situation en novembre 1926. L'Église n'a plus d'existence légale. Ses églises et ses séminaires appartiennent à l'État. Les prêtres n'ont pas de droits politiques. Les vœux religieux sont interdits, l'enseignement religieux banni des écoles primaires, même privées.\n\nLes prêtres doivent désormais s'enregistrer, et leur nombre est plafonné. Dans un État, un seul évêque peut rester. Trois représentants successifs du pape ont été expulsés ou bloqués.\n\nLes évêques disent avoir longtemps gardé un « prudente silencio ». Plus maintenant : selon eux, la loi veut « descatolizar a México ».\n\n━━━━━━━━━━\n\nLA GRÈVE DU CULTE\n\nLe 25 juillet 1926, 37 archevêques et évêques signent une lettre collective destinée aux fidèles.\n\nÀ partir du 31 juillet, et jusqu'à nouvel ordre, tout culte public qui exige un prêtre est suspendu dans le pays.\n\nMais « no se cerrarán los templos » : les églises ne seront pas fermées. Les fidèles en assurent la garde. Ce sont les prêtres qui se retirent, pour échapper aux peines de la loi.\n\nLes messes s'arrêtent donc sur l'ordre des évêques, avec l'accord de Rome. Ils précisent qu'ils ne punissent pas les fidèles : c'est le seul moyen de protester qu'il leur reste.\n\n━━━━━━━━━━\n\nRÉSISTER, MAIS EN PAIX\n\nLa lettre trace un plan. Retirer les enfants des écoles jugées dangereuses pour la foi. Porter le deuil : plus de divertissements, des jeûnes, des aumônes pour les prêtres sans ressources.\n\nCombattre les lois par des moyens « lícitos y pacíficos ». Légaux et pacifiques. Retenez ces mots.\n\nPuis tombe une liste d'excommunications, la plus lourde peine de l'Église : l'exclusion de la communauté des fidèles. La première vise ceux qui font des lois contre la liberté de l'Église. Pas de nom, mais tout le monde comprend.\n\nCelui qui dénoncerait un prêtre est un « traidor a su religión ».\n\nDernière image : l'Église mexicaine est presque morte, mais elle ressuscitera.\n\n━━━━━━━━━━\n\nWASHINGTON S'INQUIÈTE\n\nLe 13 août 1926, l'ambassadeur mexicain Manuel Téllez se rend au département d'État, le ministère américain des Affaires étrangères.\n\nLe ministre, Frank Kellogg, dit avoir reçu une foule de lettres de catholiques américains. Les règlements de Calles créent « a very unfortunate sentiment in this country ». Mais Washington ne prétend pas dicter sa politique au Mexique.\n\nTéllez assure que tout s'arrangera.\n\nRien ne s'arrange. En novembre, Pie XI décrit des chanoines emmenés en prison dans leur lit, des prêtres et des laïcs tués dans la rue. Sans chiffres. Une pétition catholique a été rejetée par le Congrès presque à l'unanimité.\n\n━━━━━━━━━━\n\nLES LAÏCS PRENNENT LE RELAIS\n\nSans prêtres, les simples fidèles s'organisent. Le pape cite les Chevaliers de Colomb, la jeunesse catholique, l'Union des dames catholiques, une fédération pour la défense de la liberté religieuse. Ils gardent les églises et enseignent le catéchisme.\n\nSur environ 4 000 prêtres, écrit Pie XI, un ou deux seulement auraient trahi. Un chiffre de Rome, invérifiable.\n\nEn novembre 1926, l'encyclique ne parle d'aucune révolte armée. Pourtant, dans les campagnes du centre-ouest, des paysans prennent déjà les armes au cri de « ¡Viva Cristo Rey! ».\n\nOn les appellera les cristeros.\n\n━━━━━━━━━━\n\nLA GUERRE VUE PAR UN AMBASSADEUR\n\nLe 23 juillet 1928, l'ambassadeur Morrow écrit à Washington : « actual military operations are now going on in the field ». On se bat.\n\nLe gouvernement mexicain, explique-t-il, croit que l'Église encourage, finance et dirige les insurgés. Un bulletin anonyme de la « Ligue », l'organisation catholique de défense religieuse, revendique des déraillements de trains. Morrow rapporte cette conviction sans la dire prouvée.\n\nSon rapport dévoile aussi des négociations secrètes. Le 4 avril 1928, un prêtre américain, John J. Burke, rencontre Calles à Veracruz. En mai, Morrow réunit Burke et l'archevêque Ruiz à Mexico. Ruiz part pour Rome. Le Vatican hésite.\n\nLe 7 juillet, Calles confie qu'il préfère voir l'Église rester dehors si ses anciens adversaires la dirigent.\n\nDix jours plus tard, Álvaro Obregón, ancien président tout juste réélu, est assassiné. Morrow juge toute discussion « absolutely futile ».\n\n━━━━━━━━━━\n\n21 JUIN 1929, 17 H 15\n\nUn président provisoire, Emilio Portes Gil, remplace le mort. Les discussions reprennent.\n\nLe 21 juin 1929 à 17 h 15, Morrow téléphone de Mexico au département d'État : la question religieuse est « settled ». Réglée.\n\nLe lendemain, Portes Gil et l'archevêque Ruiz publient des déclarations dans la presse. Le ministre Henry Stimson félicite Morrow pour ce succès de la diplomatie américaine.\n\n━━━━━━━━━━\n\nUNE PAIX AMÈRE\n\nEn 1932, dans l'encyclique Acerba animi, Pie XI raconte la suite. Rome a accepté la reprise du culte après la déclaration du président, sans approuver les lois.\n\nTrois ans plus tard, le pape ne voit pas la paix promise. Des évêques exilés n'ont pas pu rentrer. Des églises et des séminaires n'ont pas été rendus.\n\nEt chaque État fixe son quota de prêtres : un pour 33 000 fidèles au Michoacán, un pour 100 000 à Veracruz. Un prêtre pour toute une ville.\n\nNi l'État ni l'Église n'avaient pu écraser l'autre. Et c'est un ambassadeur américain qui avait servi d'intermédiaire.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLa lettre des évêques, les deux encycliques et les dépêches américaines viennent de l'Église ou de Washington. Le gouvernement mexicain n'y parle que par la bouche des autres. Les combattants n'y parlent jamais.\n\nAucun récit d'époque lisible des batailles, aucun bilan des morts n'a été trouvé.\n\nUne chose est écrite noir sur blanc, de la main des évêques : en juillet 1926, les églises du Mexique sont restées ouvertes. Ce sont les prêtres qui en sont sortis.\n\n━━━━━━━━━━\n\nSources : lettre pastorale collective de l'épiscopat mexicain, 25 juillet 1926 (revue Historias, INAH) ; Pie XI, Iniquis afflictisque (18 novembre 1926) et Acerba animi (29 septembre 1932) ; Foreign Relations of the United States, 1926, 1928 et 1929.\n\nImage : officiers cristeros, une femme et deux enfants devant une bannière, photographie anonyme datée 1926 sur Wikimedia Commons, domaine public.",
+ "tweetLongEn": "🏛️ HISTORY | On August 1, 1926, Mexico's churches stood open. Women prayed inside. Men guarded the doors.\n\nBut no priest said Mass. The government hadn't banned it. The bishops had.\n\nThis is how a feud between a state and a church turned into a war, and how it ended with a phone call.\n\n━━━━━━━━━━\n\nTHE SETTING\n\nIt is the mid-1920s, between the two world wars, the age of Charlie Chaplin.\n\nMexico has about 15 million people, most of them farmers, nearly all of them Catholic.\n\nThe country is coming out of a decade of civil war, the Mexican Revolution, which began in 1910. It brought to power generals who distrusted the Church, seeing it as the ally of big landowners and the old order.\n\nThe 1917 Constitution put the Church under tight control. On paper, anyway: for almost ten years those articles were barely enforced.\n\nUntil 1926.\n\n━━━━━━━━━━\n\nTHE CAST\n\nPlutarco Elías Calles, president since 1924. A former schoolteacher turned revolutionary general, determined to apply the Constitution to the letter.\n\nAgainst him, Mexico's bishops, led by José Mora y del Río, Archbishop of Mexico. Another archbishop, Leopoldo Ruiz, would become the negotiator.\n\nIn Rome, Pope Pius XI, who spoke through encyclicals, formal letters to Catholics worldwide.\n\nAnd to the north, the United States. Its ambassador in Mexico City from 1927, Dwight Morrow, would turn out to matter a great deal.\n\n━━━━━━━━━━\n\nTHE LAW OF JULY 2, 1926\n\nIt starts with a federal law of July 2, 1926, later known as the Calles Law. It made jailable offenses of religious acts the Constitution already banned.\n\nPius XI laid it out that November. The Church had no legal existence. Its churches and seminaries belonged to the state. Priests had no political rights. Religious vows were banned, and religious teaching barred from primary schools, private ones included.\n\nPriests now had to register, and their numbers were capped. One state allowed a single bishop to stay. Three papal envoys in a row had been expelled or kept out.\n\nThe bishops wrote that they had long kept a \"prudente silencio.\" No more. The law, they said, aimed to \"descatolizar a México\": to de-Catholicize the country.\n\n━━━━━━━━━━\n\nA STRIKE AT THE ALTAR\n\nOn July 25, 1926, 37 archbishops and bishops signed a joint letter addressed to the faithful.\n\nFrom July 31, until further notice, all public worship requiring a priest would stop nationwide.\n\nBut \"no se cerrarán los templos\": the churches would not be closed. Parishioners would keep watch over them. It was the priests who would withdraw, to avoid the law's penalties.\n\nSo it was the bishops, with Rome's approval, who stopped the Mass. They insisted they were not punishing the faithful. It was simply the only protest they had left.\n\n━━━━━━━━━━\n\nRESIST, BUT PEACEFULLY\n\nThe letter laid out a plan. Pull children from schools seen as a threat to the faith. Go into mourning: no entertainment, fasting, alms for priests with no income.\n\nFight the laws by \"lícitos y pacíficos\" means. Lawful and peaceful. Remember those words.\n\nThen came a list of excommunications, the Church's harshest penalty: being cut off from the community of believers. The first targeted anyone who made laws against the Church's freedom. No names. Everyone knew.\n\nAnyone who informed on a priest was a \"traidor a su religión.\"\n\nThe closing image: the Mexican Church was nearly dead, but it would rise again.\n\n━━━━━━━━━━\n\nWASHINGTON GETS NERVOUS\n\nOn August 13, 1926, Mexican Ambassador Manuel Téllez called at the State Department.\n\nSecretary of State Frank Kellogg said he had been flooded with letters from American Catholics. Calles's rules were creating \"a very unfortunate sentiment in this country.\" Still, Washington claimed no right to dictate Mexico's domestic policy.\n\nTéllez said it would all be worked out.\n\nIt wasn't. That November, Pius XI described canons hauled off to jail in their beds, and priests and laymen killed in the street. No numbers. A Catholic petition, he wrote, had been rejected by Congress almost unanimously.\n\n━━━━━━━━━━\n\nLAY CATHOLICS STEP IN\n\nWith the priests gone, ordinary believers organized. The pope named the Knights of Columbus, the Catholic youth association, the Union of Catholic Women and a federation for the defense of religious liberty. They guarded churches and taught catechism.\n\nOut of some 4,000 priests, Pius XI wrote, only one or two had betrayed their office. Rome's number, impossible to check.\n\nIn November 1926 the encyclical said nothing about armed revolt. Yet in the countryside of west-central Mexico, peasants were already taking up arms, shouting \"¡Viva Cristo Rey!\" (Long live Christ the King).\n\nThey would be called the Cristeros.\n\n━━━━━━━━━━\n\nTHE WAR, FROM THE EMBASSY\n\nOn July 23, 1928, Ambassador Morrow wrote to Washington that \"actual military operations are now going on in the field.\"\n\nThe Mexican government, he explained, believed the Church was inciting, funding and directing the rebels. An anonymous bulletin from \"the League,\" the Catholic religious-defense group, claimed credit for train derailments. Morrow passed on that belief without calling it proven.\n\nHis dispatch also revealed secret talks. On April 4, 1928, an American priest, John J. Burke, met Calles in Veracruz. In May, Morrow brought Burke and Archbishop Ruiz together in Mexico City. Ruiz went on to Rome. The Vatican hesitated.\n\nOn July 7, Calles said he would rather the Church stay out than come back under its old opponents.\n\nTen days later, Álvaro Obregón, the former president just elected to a new term, was assassinated. Morrow judged further talk \"absolutely futile.\"\n\n━━━━━━━━━━\n\nJUNE 21, 1929, 5:15 P.M.\n\nAn interim president, Emilio Portes Gil, took over. The talks resumed.\n\nAt 5:15 p.m. on June 21, 1929, Morrow phoned the State Department from Mexico City: the religious question was \"settled.\"\n\nThe next day Portes Gil and Archbishop Ruiz issued statements to the press. Secretary of State Henry Stimson congratulated Morrow on a triumph of American diplomacy.\n\n━━━━━━━━━━\n\nA BITTER PEACE\n\nIn 1932, in the encyclical Acerba animi, Pius XI told what came next. Rome had agreed to resume worship after the president's declaration, without endorsing the laws.\n\nThree years on, the pope saw no promised peace. Some exiled bishops had not been allowed home. Churches and seminaries had not been returned.\n\nAnd each state set its own quota of priests: one per 33,000 faithful in Michoacán, one per 100,000 in Veracruz. One priest for an entire town.\n\nNeither state nor Church had been able to crush the other. And it was an American ambassador who had brokered the truce.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe bishops' letter, the two encyclicals and the American dispatches all come from the Church or from Washington. The Mexican government speaks only through others. The fighters never speak at all.\n\nNo readable period account of the battles, and no death toll, turned up.\n\nOne thing is in black and white, in the bishops' own words: in July 1926, Mexico's churches stayed open. It was the priests who walked out.\n\n━━━━━━━━━━\n\nSources: joint pastoral letter of the Mexican bishops, July 25, 1926 (Historias journal, INAH); Pius XI, Iniquis afflictisque (Nov. 18, 1926) and Acerba animi (Sept. 29, 1932); Foreign Relations of the United States, 1926, 1928 and 1929.\n\nImage: Cristero officers, a woman and two children before a banner, anonymous photograph dated 1926 on Wikimedia Commons, public domain.",
+ "annee": 1926
 }

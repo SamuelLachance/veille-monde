@@ -304,14 +304,14 @@ function statique(req, res, url) {
   } catch {
     chemin = '\0';
   }
-  if (chemin === '/') chemin = '/index.html';
+  if (chemin === '/') chemin = '/veille.html'; // le serveur local ouvre le registre de veille
   // La liste d'autorisation s'applique au chemin une fois résolu : « /assets/../data/perso.json »
   // ne doit pas donner accès aux données ni au code du serveur. La copie data/data.js n'est
   // pas servie non plus : un script inclus par un autre site pourrait la lire. Elle ne sert
   // qu'à l'ouverture directe d'index.html, sans serveur.
   const fichier = path.normalize(path.join(RACINE, chemin));
   const relatif = path.relative(RACINE, fichier).split(path.sep).join('/');
-  const autorise = !chemin.includes('\0') && (relatif === 'index.html' || /^assets\/[^/]+$/.test(relatif));
+  const autorise = !chemin.includes('\0') && (relatif === 'index.html' || relatif === 'veille.html' || /^data\/histoire\/[a-z0-9-]+\.json$/.test(relatif) || /^assets\/[^/]+$/.test(relatif));
   if (!autorise) {
     res.writeHead(404, entetes('text/plain; charset=utf-8'));
     return res.end('Introuvable');

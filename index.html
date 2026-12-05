@@ -4,49 +4,59 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="referrer" content="no-referrer" />
-    <title>Veille Monde</title>
-    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
-    <link rel="stylesheet" href="assets/app.css" />
+    <meta name="description" content="Source d'époque : l'histoire racontée à partir des documents d'époque. Des récits complets, clairs et sourcés, pour tous les curieux." />
+    <meta name="theme-color" content="#2B2118" />
+    <title>Source d'époque — l'histoire racontée par ses documents</title>
+    <link rel="icon" href="assets/plume.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/sde.css" />
   </head>
   <body>
+    <div class="progression" id="progression" aria-hidden="true"></div>
     <a class="evitement" href="#contenu">Aller au contenu</a>
+    <header class="tete">
+      <div class="tete-in">
+        <a class="marque" href="#/" aria-label="Source d'époque, accueil">
+          <img src="assets/plume.svg" alt="" width="34" height="34" />
+          <span>Source d'époque</span>
+        </a>
+        <nav class="menu" aria-label="Navigation principale">
+          <a href="#/" data-nav="accueil">Accueil</a>
+          <a href="#/epoques" data-nav="epoques">Époques</a>
+          <a href="#/frise" data-nav="frise">Frise</a>
+          <a href="#/hasard" data-nav="hasard">Au hasard</a>
+          <a href="#/a-propos" data-nav="a-propos">À propos</a>
+        </nav>
+        <div class="tete-outils">
+          <button class="icone" id="chercher-ouvrir" type="button" aria-label="Chercher une histoire">⌕</button>
+          <button class="icone" id="theme" type="button" aria-label="Changer de thème">◐</button>
+        </div>
+      </div>
+    </header>
 
-    <header class="entete" id="entete"></header>
-    <nav class="onglets" id="onglets" aria-label="Sections"></nav>
-    <section class="filtres" id="filtres" aria-label="Filtres"></section>
+    <div class="recherche" id="recherche" hidden>
+      <div class="recherche-in">
+        <input id="recherche-champ" type="search" placeholder="Une personne, un lieu, un siècle…" aria-label="Chercher une histoire" autocomplete="off" />
+        <button class="icone" id="chercher-fermer" type="button" aria-label="Fermer la recherche">✕</button>
+        <div id="recherche-res" class="recherche-res"></div>
+      </div>
+    </div>
 
-    <main id="contenu">
-      <div class="cadre"><p style="color: var(--encre-2); padding: 40px 0">Chargement du registre…</p></div>
-    </main>
+    <main id="contenu" tabindex="-1"><p class="chargement">Chargement des histoires…</p></main>
 
-    <footer class="pied-page">
-      <div class="cadre">
-        Registre personnel de sources ouvertes. Une allégation n'est pas un fait établi; la présomption d'innocence vaut pour toute personne nommée.
+    <footer class="pied">
+      <div class="pied-in">
+        <div>
+          <a class="marque petite" href="#/"><img src="assets/plume.svg" alt="" width="26" height="26" /><span>Source d'époque</span></a>
+          <p>L'histoire racontée à partir des documents d'époque : chroniques, lettres, journaux, archives. Des récits complets et clairs, pour tous les curieux.</p>
+        </div>
+        <div class="pied-liens">
+          <a href="#/a-propos">Notre méthode</a>
+          <a href="https://x.com/SourceDEpoque" target="_blank" rel="noopener noreferrer">Sur X : @SourceDEpoque</a>
+          <a href="veille.html">Veille Monde (actualité)</a>
+        </div>
       </div>
     </footer>
-
-    <div class="voile" id="voile"></div>
-    <aside class="tiroir" id="tiroir" role="dialog" aria-modal="true" aria-labelledby="tiroir-titre" aria-hidden="true" inert>
-      <header>
-        <strong>Fiche d'événement</strong>
-        <button class="bouton discret" id="tiroir-fermer" type="button">Fermer ✕</button>
-      </header>
-      <div class="corps" id="tiroir-corps"></div>
-    </aside>
-
-    <div class="modale" id="modale"></div>
-    <div id="infobulle" role="tooltip"></div>
-    <div id="avis"></div>
-
-    <script src="assets/util.js"></script>
-    <script src="assets/graphiques.js"></script>
-    <script src="assets/app.js"></script>
-    <script src="assets/vues.js"></script>
-    <script src="assets/direct.js"></script>
-    <script src="assets/publier.js"></script>
-    <script src="assets/videos.js"></script>
-    <script src="assets/demandes.js"></script>
-    <script src="assets/histoire.js"></script>
-    <script src="assets/fiches.js"></script>
+    <div id="avis" class="avis" role="status" aria-live="polite"></div>
+    <script src="assets/sde.js"></script>
   </body>
 </html>

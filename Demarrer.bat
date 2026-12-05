@@ -13,7 +13,7 @@ where node >nul 2>nul
 if errorlevel 1 (
   echo Node.js est introuvable sur cet ordinateur.
   echo Ouverture du registre en lecture seule...
-  start "" "%~dp0index.html"
+  start "" "%~dp0veille.html"
   timeout /t 6 >nul
   exit /b 0
 )
