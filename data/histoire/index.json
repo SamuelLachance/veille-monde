@@ -1,5 +1,85 @@
 [
  {
+  "id": "andre-tardieu",
+  "titre": "André Tardieu, l'homme qui voulait réparer la République",
+  "chapeau": "Au début des années 1930, la France change de gouvernement tous les neuf mois. Un ancien chef du gouvernement, André Tardieu, accuse le système et ses propres électeurs, et propose dissolution, référendum et vote des femmes. Rejeté de son vivant, il annonçait plusieurs règles d'aujourd'hui.",
+  "image": "data/histoire/images/andre-tardieu.jpg",
+  "date": "2026-12-05",
+  "annee": 1933,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "chevalier-bayard",
+  "titre": "Le chevalier Bayard, l'homme qui refusait de tourner le dos",
+  "chapeau": "Au printemps 1524, sur une route du Piémont, un capitaine français tombe de cheval, la colonne brisée par une balle d'arquebuse. Ses ennemis eux-mêmes viennent pleurer sur son corps. Voici Bayard, le « chevalier sans peur et sans reproche », raconté par ceux qui l'ont connu, avec ce que leurs récits embellissent.",
+  "image": "data/histoire/images/chevalier-bayard.jpg",
+  "date": "2026-12-05",
+  "annee": 1515,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "jeunesse-proust",
+  "titre": "La jeunesse de Marcel Proust : l'enfant malade, le mondain moqué et le duel de 1897",
+  "chapeau": "Né en 1871 dans un Paris tout juste sorti de la guerre, asthmatique dès l'enfance, Marcel Proust passe pour un snob de salon. Son premier livre, en 1896, est raillé ; un an plus tard, il se bat en duel au pistolet. Récit d'une jeunesse qui annonce À la recherche du temps perdu.",
+  "image": "data/histoire/images/jeunesse-proust.jpg",
+  "date": "2026-12-05",
+  "annee": 1896,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "natalie-wood",
+  "titre": "Natalie Wood, de l'enfant star à la nuit de Catalina",
+  "chapeau": "Elle tourne depuis l'âge de cinq ans. Rebelle aux côtés de James Dean, Maria de West Side Story, elle est l'une des rares enfants stars devenues grandes actrices. En novembre 1981, on la retrouve noyée au large d'une île de Californie. Voici sa vie, le Hollywood qui l'a fabriquée, et une mort toujours classée « indéterminée ».",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Natalie_Wood_reviewing_contract_approval.jpg",
+  "date": "2026-12-05",
+  "annee": 1981,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "naufrage-semillante",
+  "titre": "La Sémillante, la frégate qui a disparu avec 700 hommes entre la Corse et la Sardaigne",
+  "chapeau": "Le 15 février 1855, une frégate qui emmène des soldats vers la guerre de Crimée s'écrase sur les îlots Lavezzi, au sud de la Corse, en pleine tempête. Aucun survivant. Voici ce que racontent les rapports des sauveteurs, et comment Alphonse Daudet en a fait une légende.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Monument_comm%C3%A9moratif_%C3%A0_la_S%C3%A9millante-gravure.jpg",
+  "date": "2026-12-05",
+  "annee": 1855,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "princesse-palatine",
+  "titre": "La Princesse Palatine, l'Allemande qui épousa le frère de Louis XIV",
+  "chapeau": "En 1671, une princesse allemande de dix-neuf ans épouse Monsieur, le frère unique de Louis XIV, un homme qui préfère les bijoux et les jeunes gens. Trente ans de cour, une gifle restée célèbre, des milliers de lettres d'une franchise rare : voici l'histoire de la Princesse Palatine, racontée avec ses propres mots et ceux de Saint-Simon.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Elisabeth_Charlotte_of_the_Palatinate%2C_Duchess_of_Orl%C3%A9ans_%28Rigaud%2C_1713%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1671,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "revolte-cabochiens-1413",
+  "titre": "La révolte des Cabochiens : quand les bouchers ont tenu Paris (1413)",
+  "chapeau": "Au printemps 1413, sous un roi fou, des bouchers et des écorcheurs prennent le contrôle de Paris, arrêtent des princes chez le dauphin et imposent une grande réforme du royaume. En août, la même foule les chasse. Voici leur histoire, racontée par trois témoins de l'époque.",
+  "image": "data/histoire/images/revolte-cabochiens-1413.jpg",
+  "date": "2026-12-05",
+  "annee": 1413,
+  "epoque": "moyen-age",
+  "minutes": 10
+ },
+ {
+  "id": "tresor-tubantia",
+  "titre": "Le trésor du Tubantia : le paquebot neutre torpillé en 1916 et la rumeur d'or dans les fromages",
+  "chapeau": "En mars 1916, un paquebot hollandais, pays neutre, saute en pleine nuit dans la mer du Nord. Mine ou torpille ? Des débris de laiton finissent par accuser l'Allemagne. Puis, après la guerre, des chasseurs de trésor affirment qu'il emportait un million de livres en or caché dans des fromages. Voici l'histoire, et ce que les journaux de l'époque permettent vraiment d'affirmer.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Gelria_Tubantia_colour_postcard.jpg",
+  "date": "2026-12-05",
+  "annee": 1916,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
   "id": "augustus-earle-tristan-da-cunha",
   "titre": "Tristan da Cunha : le peintre oublié huit mois sur l'île la plus isolée du monde",
   "chapeau": "En 1824, le peintre anglais Augustus Earle descend à terre quelques heures sur Tristan da Cunha, en plein Atlantique Sud. Son navire repart sans lui. Huit mois durant, il partage la vie d'une poignée de colons et guette des voiles qui ne s'arrêtent pas. Son journal raconte aussi le naufrage du Blenden Hall sur l'île voisine, l'Inaccessible.",
