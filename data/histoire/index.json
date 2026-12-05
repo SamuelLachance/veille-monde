@@ -1,5 +1,85 @@
 [
  {
+  "id": "arrestation-jean-moulin-caluire",
+  "titre": "L'arrestation de Jean Moulin à Caluire, le 21 juin 1943",
+  "chapeau": "Le 21 juin 1943, la police allemande arrête dans une maison de Caluire, près de Lyon, Jean Moulin, l'homme chargé par de Gaulle d'unir la Résistance. Un seul participant s'enfuit, René Hardy. Jugé deux fois pour trahison, deux fois acquitté, il restera jusqu'à sa mort le suspect numéro un d'une énigme jamais résolue.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moulin_Harcourt_1937.jpg",
+  "date": "2026-12-05",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "carrier-noyades-nantes",
+  "titre": "Carrier, l'homme des noyades de la Loire (Nantes, 1793-1794)",
+  "chapeau": "Pendant l'hiver 1793-1794, à Nantes, des milliers de prisonniers sont noyés dans la Loire, sans jugement, sur des barges que l'on fait couler. Un an plus tard, le député qui commandait sur place, Jean-Baptiste Carrier, est jugé à Paris. Les pièces de son procès racontent comment la Terreur a fabriqué une machine à tuer.",
+  "image": "data/histoire/images/carrier-noyades-nantes.jpg",
+  "date": "2026-12-05",
+  "annee": 1793,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "charles-peguy",
+  "titre": "Charles Péguy, le poète tombé la veille de la Marne",
+  "chapeau": "Fils de vignerons, dreyfusard enragé, imprimeur de sa propre revue, chrétien sans messe et poète de Jeanne d'Arc : Charles Péguy meurt d'une balle au front le 5 septembre 1914, près de Meaux, la veille de la bataille de la Marne. Son parcours raconte la France d'avant la Grande Guerre, ses déchirements et ses passions.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Jean-Pierre_Laurens-P%C3%A9guy.jpg",
+  "date": "2026-12-05",
+  "annee": 1914,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "delphes-pythie",
+  "titre": "Delphes et sa Pythie : l'oracle qui fit tomber Crésus et sauva Athènes",
+  "chapeau": "Pendant plus de mille ans, rois, cités et paysans grecs sont venus demander l'avenir à une femme assise sur un trépied, au flanc du mont Parnasse. Ses réponses à double sens ont ruiné le richissime Crésus et poussé Athènes vers la victoire de Salamine. Voici comment fonctionnait l'oracle de Delphes, raconté par les auteurs antiques.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/79/Themis_Aigeus_Antikensammlung_Berlin_F2538.jpg",
+  "date": "2026-12-05",
+  "annee": -480,
+  "epoque": "antiquite",
+  "minutes": 10
+ },
+ {
+  "id": "edvard-grieg",
+  "titre": "Edvard Grieg, le compositeur de Peer Gynt qui a tenu tête à la France",
+  "chapeau": "On le croit gentil peintre de fjords. Edvard Grieg fut un écolier rebelle, un rescapé qui vécut avec un seul poumon, un Norvégien formé en Allemagne qui choisit d'être norvégien, et un musicien sifflé à Paris pour avoir défendu Dreyfus. Voici l'homme derrière « Au matin », raconté par ses lettres et les journaux de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Edvard_and_Nina_Grieg_by_the_piano_%285831783197%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1876,
+  "epoque": "xixe",
+  "minutes": 11
+ },
+ {
+  "id": "jacquemart-andre",
+  "titre": "Les époux Jacquemart-André, le banquier et la portraitiste qui ont légué leur maison au public",
+  "chapeau": "En 1881, la portraitiste Nélie Jacquemart épouse le banquier collectionneur Édouard André. Pendant trente ans, ils remplissent un hôtel du boulevard Haussmann de chefs-d'œuvre. En 1912, le testament de la veuve donne tout à l'Institut de France. Voici leur histoire, racontée par les journaux et les textes de leur temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Edouard-Andre--Nelie-Jacquemart.jpg",
+  "date": "2026-12-05",
+  "annee": 1881,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "noor-inayat-khan",
+  "titre": "Noor Inayat Khan, la fille du musicien soufi qui n'a rien dit à la Gestapo",
+  "chapeau": "En 1943, une fille de musicien indien élevée près de Paris devient la première opératrice radio envoyée par Londres en France occupée. Seule après une rafle, trahie, elle se tait jusqu'à Dachau. Voici son histoire, racontée par les documents publiés après la guerre, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Photograph_of_Noor_Inayat_Khan.jpg",
+  "date": "2026-12-05",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "sophie-arnould",
+  "titre": "Sophie Arnould, la voix de l'Opéra que le roi enrôla de force",
+  "chapeau": "Fille d'hôtelier engagée à l'Opéra par un ordre du roi, enlevée par un comte déguisé en poète, reine de la scène et des bons mots sous Louis XV, ruinée par la Révolution : voici la vie de Sophie Arnould, racontée par ses propres écrits et par ceux qui l'ont connue.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/80/WLC_WLC_P413.jpg",
+  "date": "2026-12-05",
+  "annee": 1774,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
   "id": "bessie-coleman",
   "titre": "Bessie Coleman, l'aviatrice noire qui a dû traverser l'Atlantique pour apprendre à voler",
   "chapeau": "Aucune école de pilotage américaine ne voulait d'une femme noire. En 1921, une manucure de Chicago, fille de cueilleurs de coton du Texas, obtient son brevet en France. Cinq ans plus tard, elle meurt en Floride, au cours d'un vol d'entraînement. Voici l'histoire de Bessie Coleman, d'après les documents de son temps, et le monde qui l'explique.",
