@@ -1,5 +1,85 @@
 [
  {
+  "id": "cargo-marseille-martinique-1941",
+  "titre": "Le cargo de Breton et Lévi-Strauss",
+  "chapeau": "Au printemps 1941, un vieux cargo emmène loin de la France de Vichy un ethnologue, un poète et un révolutionnaire. À l'arrivée, la Martinique les reçoit en suspects. De cette escale naît pourtant une rencontre décisive entre André Breton et Aimé Césaire.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1941,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "crise-de-suez-1956",
+  "titre": "Suez, la dernière expédition des empires",
+  "chapeau": "Le 26 juillet 1956, le colonel Nasser nationalise le canal de Suez. Trois mois plus tard, la France et le Royaume-Uni, alliés en secret à Israël, attaquent l'Égypte. En une semaine, l'ONU, Washington et Moscou les forcent à reculer. Récit d'une crise qui a sonné la fin des empires européens, raconté à partir de documents de 1956.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Kwestie_Suezkanaal._Slagschip_Jean_Bart_van_de_Franse_marine%2C_Bestanddeelnr_907-9214.jpg",
+  "date": "2026-12-05",
+  "annee": 1956,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "errances-de-lindbergh",
+  "titre": "Lindbergh, le héros en fuite",
+  "chapeau": "En décembre 1935, l'aviateur le plus célèbre du monde quitte les États-Unis en cachette sur un cargo, pour protéger son fils des menaces. Trois ans d'errance suivent : un manoir anglais, une île bretonne, Berlin, Moscou, et une médaille nazie. Voici l'histoire de cet exil, racontée par les journaux de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/59/Charles_Lindbergh_and_the_Spirit_of_Saint_Louis_%28Crisco_restoration%2C_with_wings%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1938,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "grand-dauphin",
+  "titre": "« Le roi mon père et le roi mon fils »",
+  "chapeau": "Pendant cinquante ans, Louis de France, fils unique de Louis XIV, a attendu un trône qui ne lui est jamais revenu. Les Parisiens l'aimaient, la cour le jugeait terne, son père le tenait à distance. Voici l'histoire du « Grand Dauphin », racontée par trois témoins de son temps, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Hyacinthe_Rigaud_-_Louis_de_France%2C_Dauphin_%281661-1711%29%2C_dit_le_Grand_Dauphin_-_Google_Art_Project.jpg",
+  "date": "2026-12-05",
+  "annee": 1700,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "louis-ii-de-baviere",
+  "titre": "Louis II de Bavière, le roi des nuits",
+  "chapeau": "En 1864, un roi de dix-huit ans monte sur le trône de Bavière et appelle à lui Richard Wagner. Vingt-deux ans plus tard, ruiné par ses châteaux de conte de fées, déclaré fou par ses ministres, il meurt noyé dans un lac avec son médecin. Voici son histoire, racontée par une lettre de Wagner et par la presse de 1886.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/K%C3%B6nig_Ludwig_II._von_Bayern_in_Generalsuniform_mit_dem_Kr%C3%B6nungsmantel.jpg",
+  "date": "2026-12-05",
+  "annee": 1886,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "maitresse-de-morny",
+  "titre": "La maîtresse de Morny",
+  "chapeau": "Pendant vingt ans, la comtesse Fanny Le Hon a tenu l'un des salons les plus puissants de Paris et partagé la vie et la fortune de Morny, demi-frère de Napoléon III. En 1857, il épouse une princesse russe de dix-huit ans. Elle menace d'un procès, l'empereur arbitre, des millions changent de main. Récit d'après les témoins de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Fanny_Le_Hon_%C3%A0_vingt-trois_ans.jpg",
+  "date": "2026-12-05",
+  "annee": 1857,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "siege-de-paris-885",
+  "titre": "Paris contre sept cents navires vikings",
+  "chapeau": "En novembre 885, une flotte viking se présente devant Paris et demande le passage. L'évêque refuse. Commence un siège de près d'un an, raconté par un moine qui l'a vécu, au terme duquel le comte de Paris deviendra roi et l'empereur sortira humilié.",
+  "image": "data/histoire/images/siege-de-paris-885.jpg",
+  "date": "2026-12-05",
+  "annee": 885,
+  "epoque": "moyen-age",
+  "minutes": 8
+ },
+ {
+  "id": "tour-de-france-charles-ix",
+  "titre": "902 lieues pour un roi de treize ans",
+  "chapeau": "De janvier 1564 à mai 1566, Catherine de Médicis promène son fils Charles IX à travers la France pour montrer le jeune roi à un royaume déchiré par les guerres de Religion. Fêtes, peste, neige, rencontre secrète avec l'Espagne et naissance de notre 1er janvier : voici ce voyage, raconté par un serviteur qui l'a suivi.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Francois_Clouet_-_K%C3%B6nig_Karl_IX._von_Frankreich_%281550-1574%29%2C_Brustbild_-_GG_5638_-_Kunsthistorisches_Museum.jpg",
+  "date": "2026-12-05",
+  "annee": 1565,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
   "id": "antonio-gramsci",
   "titre": "Gramsci, penser derrière les barreaux",
   "chapeau": "En 1926, le régime de Mussolini arrête un député communiste sarde, petit, bossu et malade. Condamné à plus de vingt ans, il remplit en prison des cahiers qui deviendront célèbres dans le monde entier. Voici l'histoire d'Antonio Gramsci, racontée par les journaux et les brochures de son temps, et l'Italie qui l'explique.",
