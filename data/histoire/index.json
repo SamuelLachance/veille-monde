@@ -1,5 +1,85 @@
 [
  {
+  "id": "bataille-de-platees",
+  "titre": "La bataille de Platées : le jour où la Grèce a arrêté l'Empire perse",
+  "chapeau": "En 479 av. J.-C., près d'une petite cité de Béotie, les Spartiates, les Athéniens et leurs alliés battent l'armée que Xerxès a laissée en Grèce. Une retraite de nuit ratée, une prière sous les flèches, un général perse tué au combat : récit d'une bataille qui a mis fin aux invasions perses, d'après Hérodote et les auteurs antiques.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Serpent_Column_Istanbul.jpg",
+  "date": "2026-12-05",
+  "annee": -479,
+  "epoque": "antiquite",
+  "minutes": 10
+ },
+ {
+  "id": "bonaparte-fbi",
+  "titre": "Charles Joseph Bonaparte, le petit-neveu de Napoléon qui a créé le FBI",
+  "chapeau": "En 1908, le Congrès américain prive le ministère de la Justice de ses détectives. Le ministre, un avocat de Baltimore qui descend du frère de Napoléon, recrute alors ses propres agents. C'est la naissance discrète du futur FBI, racontée par les documents de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Theodore_Roosevelt_outgoing_cabinet.jpg",
+  "date": "2026-12-05",
+  "annee": 1908,
+  "epoque": "xixe",
+  "minutes": 10
+ },
+ {
+  "id": "lorenzaccio-assassinat-alexandre-de-medicis",
+  "titre": "Lorenzaccio : la nuit où un Médicis égorgea le duc de Florence (1537)",
+  "chapeau": "Dans la nuit du 5 au 6 janvier 1537, Lorenzino de Médicis attire son cousin, le duc Alexandre, dans un piège galant et le tue pour rendre Florence à la liberté. Le meurtre réussit, le projet échoue : un autre Médicis prend la place. Voici l'histoire racontée par ceux qui ont parlé aux assassins, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Jacopo_Pontormo_056.jpg",
+  "date": "2026-12-05",
+  "annee": 1537,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "marechal-lyautey",
+  "titre": "Lyautey, le soldat qui voulait conquérir le Maroc en bâtissant",
+  "chapeau": "En 1912, un général lorrain arrive à Fès pour gouverner le Maroc au nom de la France et s'y retrouve assiégé dès le lendemain. Pendant treize ans, Hubert Lyautey va appliquer une méthode apprise au Tonkin et à Madagascar : avancer « en tache d'huile », avec des routes, des marchés et le sultan à ses côtés. Voici son histoire, racontée par ses propres écrits, et ses limites.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Marshal_Hubert_Lyautey%2C_May_1927.jpg",
+  "date": "2026-12-05",
+  "annee": 1912,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "mort-tchaikovski",
+  "titre": "La mort de Tchaïkovski : quinze jours entre une symphonie et un verre d'eau",
+  "chapeau": "Fin octobre 1893, Tchaïkovski dirige à Saint-Pétersbourg la création de sa Sixième Symphonie, la « Pathétique ». Neuf jours plus tard, il est mort. Choléra, disent son frère et ses médecins ; suicide, murmurera la rumeur. Voici ses derniers jours, racontés par les témoins et la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_%281840-1893%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1893,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "olivia-de-havilland",
+  "titre": "Olivia de Havilland contre Warner Bros. : le procès qui a libéré les acteurs d'Hollywood",
+  "chapeau": "En 1943, l'actrice d'« Autant en emporte le vent » attaque son propre studio. Warner Bros. affirme qu'elle lui doit encore six mois de travail, à cause des rôles qu'elle a refusés. Elle risque sa carrière sur une question simple : un contrat de sept ans peut-il durer plus de sept ans ? Voici ce procès, raconté par l'arrêt de la cour et la presse de cinéma de l'époque.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "thomas-more-henri-viii",
+  "titre": "Thomas More et Henri VIII : l'ami du roi qui refusa un serment",
+  "chapeau": "Il était le premier personnage d'Angleterre après le roi, et le roi venait dîner chez lui. En 1535, Thomas More meurt décapité pour avoir refusé de jurer. Voici comment le remariage d'Henri VIII a brisé une amitié, raconté par le gendre de More, ses propres lettres et un chroniqueur hostile.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg",
+  "date": "2026-12-05",
+  "annee": 1535,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "vauban-dime-royale",
+  "titre": "La Dîme royale : le livre qui a brisé Vauban",
+  "chapeau": "En 1707, le plus célèbre ingénieur militaire de Louis XIV publie sans permission un projet d'impôt unique, payé par tous, nobles et clergé compris. Le roi fait saisir le livre et le condamne au pilon. Six semaines plus tard, Vauban est mort. L'histoire d'un soldat devenu économiste, racontée par son livre, les arrêts qui l'ont condamné et les témoins de son temps.",
+  "image": "data/histoire/images/vauban-dime-royale.jpg",
+  "date": "2026-12-05",
+  "annee": 1707,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
   "id": "andree-viollis-indochine-1931",
   "titre": "Andrée Viollis en Indochine (1931) : ce que la reporter a imprimé, et ce qu'elle a tu",
   "chapeau": "À l'automne 1931, une grande reporter du Petit Parisien suit le ministre des Colonies à travers l'Indochine, un an après des révoltes réprimées dans le sang. Ses articles racontent rizières, tombeaux et banquets. Voici ce voyage tel que Paris l'a lu, et le monde qui l'explique.",
