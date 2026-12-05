@@ -1,5 +1,85 @@
 [
  {
+  "id": "chute-des-ming-1644",
+  "titre": "La chute des Ming : l'empereur pendu et les Mandchous à Pékin (1644)",
+  "chapeau": "En avril 1644, une armée rebelle entre dans Pékin par des portes ouvertes de l'intérieur, et le dernier empereur Ming se pend sur la colline de son palais. Six semaines plus tard, ce sont les Mandchous, appelés à l'aide par un général chinois, qui prennent la capitale et fondent la dernière dynastie impériale. Le récit de ces semaines, tel que l'ont raconté des Européens présents en Chine.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/De-bello-tartarico-Chonghen-Emperor-kills-his-daughter.jpg",
+  "date": "2026-12-05",
+  "annee": 1644,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "debat-kennedy-nixon-1960",
+  "titre": "Kennedy-Nixon, 1960 : le premier débat présidentiel télévisé",
+  "chapeau": "Le 26 septembre 1960, à Chicago, le vice-président Richard Nixon et le sénateur John F. Kennedy débattent pour la première fois devant les caméras. Près de 75 millions d'Américains regardent. Voici l'histoire de cette heure de télévision, racontée par la transcription et la presse professionnelle de l'époque.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1960,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "destin-jean-jacques-rousseau",
+  "titre": "L'étonnant destin de Jean-Jacques Rousseau, de l'apprenti fugueur au Panthéon",
+  "chapeau": "À quinze ans, il trouve les portes de Genève fermées et part sur les routes. À cinquante ans, il voit son livre brûlé par le bourreau et doit fuir. Seize ans après sa mort, la Révolution le porte au Panthéon. Voici la vie de Jean-Jacques Rousseau, racontée d'après ses Confessions et les documents de son temps.",
+  "image": "data/histoire/images/destin-jean-jacques-rousseau.jpg",
+  "date": "2026-12-05",
+  "annee": 1762,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "disraeli-diplomatie-empire",
+  "titre": "Disraeli, le canal de Suez et Chypre : la diplomatie d'un Premier ministre pressé",
+  "chapeau": "En 1875, Benjamin Disraeli achète en quelques jours près de la moitié du canal de Suez avec un prêt des Rothschild. Trois ans plus tard, au congrès de Berlin, il redessine les Balkans et rapporte Chypre. Voici comment le chef du gouvernement britannique a joué la carte de l'Empire, raconté par la presse et les discours de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Berliner_kongress.jpg/960px-Berliner_kongress.jpg",
+  "date": "2026-12-05",
+  "annee": 1878,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "intimite-richelieu",
+  "titre": "Dans l'intimité du cardinal de Richelieu : farces, vers et derniers jours",
+  "chapeau": "Il a gouverné la France de Louis XIII pendant dix-huit ans et fait trembler les grands. Ses proches racontent un autre homme : farceur, rimailleur, sujet à des mélancolies, rongé par la maladie jusqu'à ses six derniers jours de décembre 1642. Voici ce que disent ceux qui ont recueilli ces souvenirs, et le monde qui les explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c6/Philippe_de_Champaigne_-_Triple_Portrait_of_Richelieu_-_WGA4724.jpg/960px-Philippe_de_Champaigne_-_Triple_Portrait_of_Richelieu_-_WGA4724.jpg",
+  "date": "2026-12-05",
+  "annee": 1642,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "maria-casares",
+  "titre": "Maria Casarès, la réfugiée espagnole qui fit brûler Le Malentendu",
+  "chapeau": "Fille du chef du gouvernement espagnol renversé en 1936, Maria Casarès arrive à Paris à treize ans sans parler français. Huit ans plus tard, sous l'Occupation, elle porte la première pièce d'Albert Camus. Voici son histoire, racontée par la presse de 1944 et par son professeur.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "mozart-genie",
+  "titre": "Mozart, de l'enfant prodige au Requiem inachevé",
+  "chapeau": "À huit ans, il déchiffre à vue des partitions que des musiciens adultes peinent à jouer. À vingt-cinq, il se fait mettre à la porte par son patron, un archevêque. À trente-cinq, il meurt en laissant une messe des morts inachevée. Voici la vie de Wolfgang Amadeus Mozart, racontée par ses propres lettres et par ceux qui l'ont vu.",
+  "image": "data/histoire/images/mozart-genie.jpg",
+  "date": "2026-12-05",
+  "annee": 1781,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "rembrandt-clair-obscur",
+  "titre": "Rembrandt en clair-obscur : la gloire et la faillite du maître de l'ombre",
+  "chapeau": "Fils d'un meunier de Leyde, Rembrandt a fait de la lumière jaillie de l'ombre sa signature, peint la Ronde de nuit, puis tout perdu dans une faillite. Voici son histoire, racontée par un de ses élèves, par deux biographes du XVIIe et du XVIIIe siècle et par les actes d'Amsterdam, avec le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/960px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
+  "date": "2026-12-05",
+  "annee": 1642,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
   "id": "enrico-dandolo-1204",
   "titre": "Enrico Dandolo, le doge aveugle qui mena la croisade à Constantinople",
   "chapeau": "En 1202, une armée de croisés partie pour Jérusalem ne peut pas payer ses navires. Le doge de Venise, un vieillard aveugle, lui propose un autre chemin. Deux ans plus tard, elle pille Constantinople. Voici l'histoire d'Enrico Dandolo et de la quatrième croisade, racontée par trois témoins de l'époque.",
