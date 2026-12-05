@@ -1,5 +1,85 @@
 [
  {
+  "id": "affaire-petlioura",
+  "titre": "L'affaire Petlioura : un exilé ukrainien abattu à Paris, son meurtrier acquitté",
+  "chapeau": "Le 25 mai 1926, en plein Quartier latin, un horloger juif abat Simon Petlioura, ancien chef de l'Ukraine indépendante, qu'il accuse des massacres de Juifs de 1919. Dix-sept mois plus tard, un jury parisien l'acquitte sous les applaudissements. Voici l'affaire, racontée par la presse de l'époque, et le monde déchiré qui l'explique.",
+  "image": "data/histoire/images/affaire-petlioura.jpg",
+  "date": "2026-12-05",
+  "annee": 1926,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "alexandra-david-neel",
+  "titre": "Alexandra David-Néel, la Parisienne déguisée en mendiante qui entra dans Lhassa interdite",
+  "chapeau": "En 1924, une orientaliste française de cinquante-cinq ans, le visage noirci au cacao et au charbon, entre à pied dans Lhassa, capitale d'un Tibet fermé à tous les étrangers. Elle y reste deux mois sans être reconnue. Voici son histoire, racontée par ses propres écrits et la presse de l'époque, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Alexandra_David-Neel_in_Lhassa_1924.jpg",
+  "date": "2026-12-05",
+  "annee": 1924,
+  "epoque": "xxe",
+  "minutes": 10
+ },
+ {
+  "id": "chanteur-de-jazz-1927",
+  "titre": "Le Chanteur de jazz : le film presque muet qui a fait parler le cinéma",
+  "chapeau": "En octobre 1927, à New York, Al Jolson chante à l'écran et la salle l'entend. Le Chanteur de jazz passe pour le premier film parlant. La presse de 1927 et de 1929 raconte autre chose : un film surtout muet, un producteur mort la veille de la première, et quelques minutes de voix qui ont tout changé.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e5/May_McAvoy_and_Al_Jolson_in_The_Jazz_Singer.jpg",
+  "date": "2026-12-05",
+  "annee": 1927,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "corneille-sous-estime",
+  "titre": "Pierre Corneille, sous-estimé ? Ce que son siècle pensait vraiment de lui",
+  "chapeau": "En 1637, Le Cid fait de Pierre Corneille l'auteur le plus célèbre de France, et l'Académie juge son héroïne scandaleuse. Trente-cinq ans plus tard, Mme de Sévigné le préfère encore à Racine, et Racine lui-même le compare aux tragiques grecs. Comment est-il devenu l'auteur « scolaire » qu'on croit connaître ?",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Gravure_Pierre_Corneille.jpg",
+  "date": "2026-12-05",
+  "annee": 1637,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "diego-velazquez",
+  "titre": "Diego Velázquez, le fils de Séville qui s'est peint à côté du roi",
+  "chapeau": "En 1623, un jeune peintre de Séville conquiert en une heure le palais de Madrid. Trente ans plus tard, il se peint au milieu de la famille royale dans Les Ménines. Voici l'histoire de Diego Velázquez, racontée par son maître et beau-père et par ses premiers biographes, et l'Espagne qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/960px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
+  "date": "2026-12-05",
+  "annee": 1656,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "isadora-duncan",
+  "titre": "Isadora Duncan, la danseuse aux pieds nus que le malheur poursuivait",
+  "chapeau": "Née pauvre à San Francisco, Isadora Duncan a bouleversé la danse en Europe en dansant pieds nus, en tunique, sur Gluck et Wagner. En 1913, ses deux enfants meurent noyés dans la Seine ; en 1927, son écharpe l'étrangle à Nice. Voici sa vie, racontée par ses Mémoires et par la presse de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Rodin%2C_Isadora_Duncan_%28I%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1913,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "menuhin-reconciliateur",
+  "titre": "Yehudi Menuhin, le réconciliateur boycotté par les rescapés",
+  "chapeau": "Au lendemain de la Shoah, un violoniste juif américain, star mondiale, décide de rejouer en Allemagne et de défendre Wilhelm Furtwängler, le grand chef resté sous Hitler. En 1947 à Berlin, les rescapés juifs boycottent son concert. Voici l'histoire de ce pari, racontée par la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Yehundi_Memhin%2C_Bestanddeelnr_902-1031.jpg",
+  "date": "2026-12-05",
+  "annee": 1947,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "quatre-sergents-la-rochelle",
+  "titre": "Les quatre sergents de La Rochelle, guillotinés pour un complot qui n'a jamais éclaté",
+  "chapeau": "En 1822, sous le roi Louis XVIII, quatre jeunes sous-officiers affiliés à une société secrète sont condamnés à mort pour avoir préparé un soulèvement de leur régiment. Ils refusent de dénoncer leurs complices jusqu'à l'échafaud. Récit, d'après un coaccusé, l'accusateur et la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/4_sergents_de_La_Rochelle.jpg",
+  "date": "2026-12-05",
+  "annee": 1822,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
   "id": "bresil-coup-1964",
   "titre": "1964, coup d'État au Brésil : trois jours pour renverser un président",
   "chapeau": "Le 31 mars 1964, l'armée brésilienne se soulève contre le président João Goulart. Trois jours plus tard, il fuit vers l'Uruguay, et les militaires garderont le pouvoir vingt et un ans. Voici comment c'est arrivé, suivi jour après jour dans les notes secrètes de la CIA pour la Maison-Blanche et dans les décrets des vainqueurs.",
