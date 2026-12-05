@@ -1,5 +1,85 @@
 [
  {
+  "id": "alienor-d-aquitaine",
+  "titre": "Aliénor d'Aquitaine, reine de France puis d'Angleterre",
+  "chapeau": "Héritière à quinze ans du plus vaste duché du royaume, Aliénor épouse le roi de France, le quitte, se remarie deux mois plus tard avec le futur roi d'Angleterre, se révolte, passe quinze ans sous surveillance et, à soixante-dix ans, va libérer son fils Richard Cœur de Lion. Sa vie, racontée par les chroniqueurs de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Donor_portrait_-_A_noble_lady_kneeling_-_Psalter_of_Eleanor_of_Aquitaine_%28ca._1185%29_-_KB_76_F_13%2C_folium_028v.jpg",
+  "date": "2026-12-05",
+  "annee": 1152,
+  "epoque": "moyen-age",
+  "minutes": 9
+ },
+ {
+  "id": "anne-de-beaujeu",
+  "titre": "Anne de Beaujeu, la sœur qui tint la France pendant la minorité de Charles VIII",
+  "chapeau": "En 1483, Louis XI meurt et laisse un roi de treize ans. Pendant huit ans, sa fille aînée Anne et son mari Pierre de Beaujeu tiennent le jeune Charles VIII face aux princes révoltés. Voici son destin, raconté par un témoin du lit de mort royal, un député des États généraux, le secrétaire de son mari et ses propres écrits.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/Hey_Moulins_Triptych.jpg/1280px-Hey_Moulins_Triptych.jpg",
+  "date": "2026-12-05",
+  "annee": 1484,
+  "epoque": "moyen-age",
+  "minutes": 8
+ },
+ {
+  "id": "cresus-roi-de-lydie",
+  "titre": "Riche comme Crésus : l'or du roi de Lydie et le bûcher de Sardes",
+  "chapeau": "Vers 560 avant notre ère, un roi d'Asie Mineure tire de l'or d'une rivière, invente presque la monnaie et couvre d'or les temples grecs. En quatorze jours de siège, il perd tout. Voici l'histoire de Crésus, racontée par les plus anciens textes grecs, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kroisos_stake_Louvre_G197.jpg",
+  "date": "2026-12-05",
+  "annee": -547,
+  "epoque": "antiquite",
+  "minutes": 8
+ },
+ {
+  "id": "jeune-aragon",
+  "titre": "Le jeune Aragon, du secret de famille au procès de Dada",
+  "chapeau": "Avant d'être le poète des chansons de Ferrat, Louis Aragon a été un enfant élevé dans un mensonge, un médecin auxiliaire de 1918 et un jeune provocateur qui miaulait dans les vernissages. Voici ses débuts, de 1897 au tournant communiste, racontés à partir des revues et des journaux de l'époque.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1921,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "mary-baker-eddy",
+  "titre": "Mary Baker Eddy, la femme qui voulait guérir sans médecin",
+  "chapeau": "En 1866, une femme malade glisse sur la glace près de Boston. Neuf ans plus tard, elle publie un livre qui affirme que la maladie est une erreur de la pensée. De là naît la Science chrétienne, une Église américaine qui soigne par la prière. Mais le récit de sa guérison miraculeuse a été contesté par son propre médecin.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mary_Baker_Eddy.jpg",
+  "date": "2026-12-05",
+  "annee": 1866,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "nuage-tchernobyl-1986",
+  "titre": "Le nuage de Tchernobyl : le printemps 1986 où l'Europe a regardé le ciel",
+  "chapeau": "Fin avril 1986, un réacteur explose en Ukraine soviétique. Pendant dix jours, des poussières radioactives voyagent au gré des vents au-dessus de l'Europe. La Suède donne l'alerte avant Moscou, l'Allemagne et l'Italie restreignent certains aliments, la France rassure. Voici le voyage du nuage, raconté avec les documents de l'époque.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1986,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "salieri",
+  "titre": "Qui était Salieri ? L'homme derrière la légende du rival de Mozart",
+  "chapeau": "Pour le grand public, Antonio Salieri est le jaloux qui aurait empoisonné Mozart. Les documents de son temps racontent autre chose : un orphelin vénitien devenu maître de la musique de l'empereur, un rival de Mozart parfois redouté, souvent respectueux, et une rumeur née au chevet d'un vieillard mourant.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Antonio_Salieri_painted_by_Joseph_Willibrord_M%C3%A4hler.jpg",
+  "date": "2026-12-05",
+  "annee": 1788,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "vie-paysans-ancien-regime",
+  "titre": "Comment vivaient nos ancêtres paysans sous l'Ancien Régime",
+  "chapeau": "Pain noir, soupe, impôts et famines : avant 1789, plus de huit Français sur dix vivaient de la terre. Un écrivain de cour, un maréchal de Louis XIV et un agronome anglais ont décrit leur quotidien. Voici ce qu'ils ont vu, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/0/0c/Le_Nain_Brothers_-_Peasant_Family_-_WGA12580.jpg",
+  "date": "2026-12-05",
+  "annee": 1700,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
   "id": "chute-des-ming-1644",
   "titre": "La chute des Ming : l'empereur pendu et les Mandchous à Pékin (1644)",
   "chapeau": "En avril 1644, une armée rebelle entre dans Pékin par des portes ouvertes de l'intérieur, et le dernier empereur Ming se pend sur la colline de son palais. Six semaines plus tard, ce sont les Mandchous, appelés à l'aide par un général chinois, qui prennent la capitale et fondent la dernière dynastie impériale. Le récit de ces semaines, tel que l'ont raconté des Européens présents en Chine.",
