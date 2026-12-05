@@ -1,5 +1,85 @@
 [
  {
+  "id": "bertrade-de-montfort",
+  "titre": "Bertrade, la reine excommuniée",
+  "chapeau": "En 1092, la comtesse d'Anjou quitte son mari pour le roi de France Philippe Ier. Le pape excommunie le couple, un évêque préfère la prison à la bénédiction, et un moine accuse la nouvelle reine d'avoir voulu empoisonner l'héritier du trône. Voici l'histoire de Bertrade de Montfort, racontée par les textes de son temps, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Filip1_bertradaMOntfort_exkomunikace.jpg",
+  "date": "2026-12-05",
+  "annee": 1092,
+  "epoque": "moyen-age",
+  "minutes": 7
+ },
+ {
+  "id": "christian-berard",
+  "titre": "Christian Bérard, mort comme Molière",
+  "chapeau": "Dans la nuit du 11 au 12 février 1949, le décorateur le plus célèbre de Paris s'effondre sur la scène du théâtre Marigny, en préparant une pièce de Molière. On l'appelait « Bébé ». Peintre, magicien des décors et des costumes, il avait habillé le théâtre, le ballet et le cinéma de son temps. Voici son histoire, racontée par les journaux de l'époque.",
+  "image": "data/histoire/images/christian-berard.jpg",
+  "date": "2026-12-05",
+  "annee": 1949,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "francis-garnier-hanoi",
+  "titre": "Francis Garnier, 180 hommes contre Hanoï",
+  "chapeau": "En novembre 1873, un officier de marine français de trente-quatre ans prend d'assaut la citadelle de Hanoï avec moins de deux cents hommes, puis conquiert le delta du fleuve Rouge en trois semaines. Un mois plus tard, il est mort, et la France rend tout. Récit d'un coup d'audace qui annonçait la conquête de l'Indochine.",
+  "image": "data/histoire/images/francis-garnier-hanoi.jpg",
+  "date": "2026-12-05",
+  "annee": 1873,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "ile-de-montecristo",
+  "titre": "Montecristo, l'île qui a nommé un comte",
+  "chapeau": "Un rocher de granit perdu entre la Corse et la Toscane, déserté par ses moines à cause des pirates, que Dumas n'a fait que contourner en barque en 1842. Il en a tiré le titre de son plus célèbre roman. Voici l'histoire de l'île réelle, d'après les documents de l'époque.",
+  "image": "data/histoire/images/ile-de-montecristo.jpg",
+  "date": "2026-12-05",
+  "annee": 1842,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "mort-ramses-iii",
+  "titre": "Qui a égorgé Ramsès III ?",
+  "chapeau": "Vers 1155 avant notre ère, une épouse du pharaon Ramsès III, des serviteurs du palais et un général préparent un coup d'État depuis le harem royal. Le complot échoue, le roi meurt, un tribunal juge des dizaines d'accusés. Trois mille ans plus tard, un scanner de sa momie relance la question : le pharaon a-t-il été assassiné ? Voici ce que disent les papyrus du procès.",
+  "image": "data/histoire/images/mort-ramses-iii.jpg",
+  "date": "2026-12-05",
+  "annee": -1155,
+  "epoque": "antiquite",
+  "minutes": 7
+ },
+ {
+  "id": "prince-imperial-zoulouland",
+  "titre": "Un Napoléon tombé chez les Zoulous",
+  "chapeau": "Le 1er juin 1879, le fils unique de Napoléon III, héritier des Bonaparte, meurt dans une embuscade au Zoulouland, sous l'uniforme anglais, abandonné par son escorte. Comment un prince exilé s'est-il retrouvé au fond de l'Afrique australe ? Réponse avec le lieutenant qui l'accompagnait, les rapports militaires et ceux qui l'ont connu.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mort_du_prince_imperial.jpg/960px-Mort_du_prince_imperial.jpg",
+  "date": "2026-12-05",
+  "annee": 1879,
+  "epoque": "xixe",
+  "minutes": 10
+ },
+ {
+  "id": "sevigne-lettres",
+  "titre": "Madame de Sévigné, publiée malgré elle",
+  "chapeau": "La marquise de Sévigné n'a jamais rien publié. Trente ans après sa mort, des éditions pirates révèlent ses lettres à sa fille ; la famille riposte par une édition officielle, mais retouchée. Comment une correspondance privée est devenue un classique, d'après les livres de l'époque.",
+  "image": "data/histoire/images/sevigne-lettres.jpg",
+  "date": "2026-12-05",
+  "annee": 1726,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "simone-signoret-oscar-1960",
+  "titre": "L'Oscar de Simone Signoret",
+  "chapeau": "En mai 1959, Cannes acclame une actrice française qui joue en anglais une femme abandonnée. En avril 1960, Hollywood, qui se méfiait de ses engagements, lui remet l'Oscar de la meilleure actrice. Voici comment Simone Signoret a conquis l'Amérique avec un film anglais, racontée par la presse du cinéma de l'époque.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1960,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
   "id": "alexandre-le-grand",
   "titre": "Alexandre, le roi qui ne s'arrêtait pas",
   "chapeau": "En douze ans, un jeune roi de Macédoine traverse le monde connu, de la Grèce jusqu'à l'Indus, et abat le plus grand empire de son temps. Il meurt à Babylone à trente-deux ans sans laisser d'héritier adulte. Voici l'histoire d'Alexandre le Grand, telle que la racontent les auteurs anciens, et le monde qui l'explique.",
