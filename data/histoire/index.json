@@ -1,7 +1,17 @@
 [
  {
+  "id": "kennedy-gene-tierney",
+  "titre": "Kennedy et Gene Tierney, l’amour caché",
+  "chapeau": "En 1946, une star de Hollywood séparée de son mari vit une liaison avec un jeune héros de guerre tout juste élu au Congrès : John Kennedy. Aucun journal n'en parle. Voici ce que montrent les documents de l'époque, ce que l'actrice a raconté plus tard, et le monde qui rendait cet amour impossible.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Oleg_Cassini_and_Gene_Tierney_at_the_Stork_Club.jpg",
+  "date": "2026-12-05",
+  "annee": 1946,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
   "id": "chopin-george-sand",
-  "titre": "Chopin et George Sand, neuf ans d’amour entre Majorque et Nohant",
+  "titre": "Chopin et Sand, neuf ans d’orage",
   "chapeau": "En 1836, un pianiste polonais exilé à Paris rencontre la romancière la plus scandaleuse de France. Il la trouve antipathique. Deux ans plus tard, ils fuient ensemble à Majorque. Voici l’histoire de Frédéric Chopin et George Sand, de la chartreuse de Valldemossa à la rupture de 1847, racontée par leurs propres lettres.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg/960px-Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg",
   "date": "2026-12-05",
@@ -11,7 +21,7 @@
  },
  {
   "id": "couple-straus-titanic",
-  "titre": "Isidor et Ida Straus, le couple qui refusa d'être séparé sur le Titanic",
+  "titre": "Les Straus, ensemble jusqu’au bout",
   "chapeau": "Dans la nuit du 14 au 15 avril 1912, une New-Yorkaise de 63 ans refuse de monter dans un canot sans son mari. Le couple Straus devient aussitôt le symbole du naufrage du Titanic. Ce que disent les témoins, ce qu'a ajouté la légende, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Ida_and_Isidor_Straus.jpg",
   "date": "2026-12-05",
@@ -31,7 +41,7 @@
  },
  {
   "id": "heinrich-von-kleist",
-  "titre": "Heinrich von Kleist, le poète prussien qui ne croyait plus à la vérité",
+  "titre": "Kleist, le poète qui ne croyait plus",
   "chapeau": "Officier devenu écrivain, ruiné, humilié par la défaite de la Prusse face à Napoléon, Heinrich von Kleist se donne la mort au bord du Wannsee le 21 novembre 1811, avec Henriette Vogel. Ses lettres permettent de suivre, presque jour après jour, la vie d'un des plus grands auteurs allemands, inconnu de son vivant.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Heinrich_von_Kleist_%28Miniature%2C_Peter_Friedel%2C_1801%29.jpg",
   "date": "2026-12-05",
@@ -41,7 +51,7 @@
  },
  {
   "id": "jeune-franz-liszt",
-  "titre": "Le jeune Franz Liszt, de l'enfant prodige à l'artiste",
+  "titre": "Liszt, l’enfant que Paris adora",
   "chapeau": "En 1824, un garçon hongrois de douze ans enflamme Paris au piano et la presse le compare à Mozart. Un an plus tard, son opéra est jugé « froid ». Puis son père meurt. Voici comment l'enfant prodige est devenu Franz Liszt.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Liszt%2C_Membre_correspondant_de_la_Soci%C3%A9t%C3%A9_acad%C3%A9mique_des_Enfans_d%27Apollon_-_lithogr._de_Villain%2C_d%27apr%C3%A8s_un_dessin_de_A._X._Leprince_-_btv1b8421989s.jpg",
   "date": "2026-12-05",
@@ -51,7 +61,7 @@
  },
  {
   "id": "premier-vendee-globe",
-  "titre": "Le premier Vendée Globe : treize marins seuls autour du monde, sans escale",
+  "titre": "Le premier Vendée Globe",
   "chapeau": "Le 26 novembre 1989, treize voiliers quittent les Sables-d'Olonne pour faire le tour du monde en solitaire, sans s'arrêter et sans aide. Quatre mois plus tard, Titouan Lamazou gagne la première édition d'une course que son inventeur surnommait « l'Everest des mers ». Voici l'histoire, racontée par la revue de la Marine de l'époque.",
   "image": null,
   "date": "2026-12-05",
@@ -61,7 +71,7 @@
  },
  {
   "id": "veronique-fusee",
-  "titre": "Véronique, la fusée qui a appris l'espace à la France",
+  "titre": "Véronique, la fusée oubliée",
   "chapeau": "Au lendemain de la guerre, une France ruinée recrute des ingénieurs allemands du V2 et construit à Vernon une fusée de recherche. Lancée dans le Sahara de 1952 au milieu des années 1960, Véronique mesure le ciel, emporte un rat et une chatte, et prépare le premier satellite français.",
   "image": null,
   "date": "2026-12-05",
