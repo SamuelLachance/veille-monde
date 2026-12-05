@@ -68,7 +68,7 @@
       a.tweetLong || a.tweetLongEn
         ? h('section', null, h('h3', null, 'Long tweet complet (X Premium, 25 000 caractères max)'),
             [[a.tweetLong, 'Long tweet', 'Français'], [a.tweetLongEn, 'Long tweet anglais', 'English']].filter((x) => x[0]).map(([t, quoi, langue]) =>
-              h('details', { style: { margin: '8px 0' } },
+              h('details', { open: langue === 'Français', style: { margin: '8px 0' } },
                 h('summary', null, `${langue} · ${t.length.toLocaleString('fr-CA')} caractères`),
                 h('p', { style: { whiteSpace: 'pre-line' } }, t),
                 copier(t, quoi))))
