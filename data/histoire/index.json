@@ -1,5 +1,85 @@
 [
  {
+  "id": "antonio-gramsci",
+  "titre": "Gramsci, penser derrière les barreaux",
+  "chapeau": "En 1926, le régime de Mussolini arrête un député communiste sarde, petit, bossu et malade. Condamné à plus de vingt ans, il remplit en prison des cahiers qui deviendront célèbres dans le monde entier. Voici l'histoire d'Antonio Gramsci, racontée par les journaux et les brochures de son temps, et l'Italie qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/L%27Ordine_Nuovo_1920.jpg",
+  "date": "2026-12-05",
+  "annee": 1926,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "entree-etats-unis-guerre-1917",
+  "titre": "Quand l'Amérique renonça à la neutralité",
+  "chapeau": "En avril 1917, le président Wilson, réélu pour avoir tenu son pays hors de la guerre, demande au Congrès de la déclarer à l'Allemagne. Entre-temps, il y a eu des sous-marins, un télégramme intercepté qui promettait le Texas au Mexique et une révolution en Russie. Récit, à partir des documents de l'époque, des semaines qui ont fait basculer l'Amérique.",
+  "image": "data/histoire/images/entree-etats-unis-guerre-1917.jpg",
+  "date": "2026-12-05",
+  "annee": 1917,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "gide-bambio",
+  "titre": "Gide et le « bal » de Bambio",
+  "chapeau": "En 1925, André Gide part en Afrique centrale chasser les papillons. Il en revient avec le récit d'un supplice infligé à des récolteurs de caoutchouc, et un livre, Voyage au Congo, qui fait scandale jusqu'à la Chambre des députés.",
+  "image": "data/histoire/images/gide-bambio.jpg",
+  "date": "2026-12-05",
+  "annee": 1926,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "journal-anne-frank",
+  "titre": "Le carnet de l'Annexe",
+  "chapeau": "Amsterdam, 1942. Une adolescente juive reçoit un carnet pour ses treize ans, puis se cache avec sa famille dans une arrière-maison. Elle écrit pendant deux ans. Arrêtée en 1944, elle meurt à Bergen-Belsen. Son père, seul survivant, fera de ses pages un livre lu dans le monde entier.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "liancourt-nuit-4-aout",
+  "titre": "Le duc, la médaille et la nuit du 4 août",
+  "chapeau": "Dans la nuit du 4 au 5 août 1789, à Versailles, nobles et prêtres renoncent un à un à leurs privilèges. Au milieu de la fièvre, le duc de Liancourt, président de l'Assemblée deux semaines plus tôt, demande une médaille pour que personne n'oublie. Voici cette nuit racontée par les procès-verbaux de l'époque, et le monde qui l'explique.",
+  "image": "data/histoire/images/liancourt-nuit-4-aout.jpg",
+  "date": "2026-12-05",
+  "annee": 1789,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "livre-de-la-jungle",
+  "titre": "Mowgli, l'enfant né sous la neige",
+  "chapeau": "Mowgli, Baloo et Bagheera ne sont pas nés en Inde, mais dans une cabane du Vermont ensevelie sous la neige, pendant l'hiver 1892-1893. Comment un jeune écrivain anglais, ruiné en plein voyage de noces, a inventé Le Livre de la jungle, publié en 1894, et ce que ce livre dit de son époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3e/The_jungle_book_%281894%29_%2814598455877%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1894,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "reine-margot",
+  "titre": "La reine Margot et la corde en feu",
+  "chapeau": "Fille d'Henri II, sœur de trois rois, mariée de force au chef des protestants en 1572, Marguerite de Valois a aidé son frère à s'enfuir du Louvre, été chassée de la cour, enfermée dix-neuf ans en Auvergne, puis démariée. Bien avant le roman de Dumas, voici sa vie racontée par ses propres Mémoires et par les témoins de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Marguerite_de_Valois%2C_seconde_reine_de_Navarre_-_dessin_-_Fran%C3%A7ois_Clouet_-_btv1b10544180b.jpg",
+  "date": "2026-12-05",
+  "annee": 1572,
+  "epoque": "temps-modernes",
+  "minutes": 10
+ },
+ {
+  "id": "zita-de-bourbon-parme",
+  "titre": "Zita, dernière impératrice d'Autriche",
+  "chapeau": "Mariée en 1911 à l'héritier en second des Habsbourg, couronnée à Budapest en pleine guerre mondiale, chassée en 1918, veuve à vingt-neuf ans sur l'île de Madère : Zita de Bourbon-Parme a vu mourir un empire et vécu jusqu'en 1989. Son histoire, racontée par la presse de son temps, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Felix_Schwormst%C3%A4dt_Kr%C3%B6nung_1916.jpg/1280px-Felix_Schwormst%C3%A4dt_Kr%C3%B6nung_1916.jpg",
+  "date": "2026-12-05",
+  "annee": 1918,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
   "id": "festival-salzbourg-1920",
   "titre": "Jedermann sur le parvis de Salzbourg",
   "chapeau": "Le 22 août 1920, devant la cathédrale de Salzbourg, on joue l'histoire d'un homme riche que la Mort vient chercher. C'est la première du festival de Salzbourg, né dans une Autriche ruinée par la guerre, de l'idée d'un poète, Hugo von Hofmannsthal, et d'un metteur en scène, Max Reinhardt. Récit d'après la presse de l'époque et le texte de la pièce.",
