@@ -36,8 +36,13 @@
   // Les documents d'époque viennent de l'enquête « Sur demande » liée à l'article.
   function blocDocuments(a) {
     if (!a.documents) return null;
-    charger(a.documents, 'data/demandes/' + encodeURIComponent(a.documents) + '.json', D.documents);
-    const r = D.documents[a.documents];
+    // Soit la liste est dans l'article, soit elle vient d'une enquête « Sur demande ».
+    let r;
+    if (Array.isArray(a.documents)) r = { documents: a.documents, inconnus: a.inconnus };
+    else {
+      charger(a.documents, 'data/demandes/' + encodeURIComponent(a.documents) + '.json', D.documents);
+      r = D.documents[a.documents];
+    }
     if (!r || r === 'chargement' || r.erreur || !r.documents) return null;
     return h('section', { class: 'histoire-docs' },
       h('h3', null, `Les documents d’époque que nous avons lus (${r.documents.length})`),
