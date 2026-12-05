@@ -1,5 +1,85 @@
 [
  {
+  "id": "bresil-coup-1964",
+  "titre": "1964, coup d'État au Brésil : trois jours pour renverser un président",
+  "chapeau": "Le 31 mars 1964, l'armée brésilienne se soulève contre le président João Goulart. Trois jours plus tard, il fuit vers l'Uruguay, et les militaires garderont le pouvoir vingt et un ans. Voici comment c'est arrivé, suivi jour après jour dans les notes secrètes de la CIA pour la Maison-Blanche et dans les décrets des vainqueurs.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/89/War_tanks_in_Brasilia%2C_1964.jpg",
+  "date": "2026-12-05",
+  "annee": 1964,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "figures-vieux-montmartre",
+  "titre": "Le baron du Chat-Noir, Bruant l'insulteur et le dernier moulin : figures du vieux Montmartre",
+  "chapeau": "À la fin du XIXe siècle, une colline de vignes et de moulins devient le lieu de fête le plus célèbre du monde. Un cabaretier qui se dit baron, un chansonnier qui insulte ses clients, des danseuses aux surnoms de gamines et un vieux moulin racontent cette transformation, vue par les journaux et les livres de leur temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/46/Tourn%C3%A9e_du_Chat_noir_avec_Rodolphe_Salis%2C_RP-P-1969-78.jpg",
+  "date": "2026-12-05",
+  "annee": 1889,
+  "epoque": "xixe",
+  "minutes": 10
+ },
+ {
+  "id": "gaudi-sagrada-familia",
+  "titre": "Gaudí, le génie de la Sagrada Família",
+  "chapeau": "En juin 1926, un vieil homme en haillons meurt à l'hôpital des pauvres de Barcelone après avoir été renversé par un tramway. C'était Antoni Gaudí, qui venait de passer quarante-trois ans sur une église toujours inachevée. Voici son histoire, racontée par des témoins de son temps, et le monde qui l'explique.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1926,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "helena-rubinstein",
+  "titre": "L'incroyable destin d'Helena Rubinstein, la fille de Cracovie qui inventa sa propre légende",
+  "chapeau": "Partie de Pologne sans métier vers 1896, Helena Rubinstein vend une crème au fond des pharmacies d'Australie et de Nouvelle-Zélande. Trente ans plus tard, elle règne sur la beauté de Londres à New York. Son secret : de bons produits, une méthode neuve et une histoire soigneusement arrangée, qu'on peut suivre dans ses propres réclames.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/73/Helena_Rubinstein_and_her_husband_Prince_Gurielli-Tchkonia_in_Sydney%2C_Australia%2C_31_October_1938_-_photographer_Sam_Hood_%285548831162%29.jpg",
+  "date": "2026-12-05",
+  "annee": 1906,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "louis-viii",
+  "titre": "Louis VIII, le père de Saint Louis qui faillit être roi d'Angleterre",
+  "chapeau": "En 1216, un prince français entre dans Londres, appelé par les barons anglais contre leur roi. Dix ans plus tard, devenu Louis VIII, il a chassé les Anglais de l'Ouest et atteint la Méditerranée, avant de mourir à trente-neuf ans. Voici le roi oublié entre Philippe Auguste et Saint Louis, raconté par les chroniqueurs de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Louis_VIII_a_londres_02.jpg",
+  "date": "2026-12-05",
+  "annee": 1223,
+  "epoque": "moyen-age",
+  "minutes": 13
+ },
+ {
+  "id": "perkin-warbeck",
+  "titre": "Perkin Warbeck, le garçon de Tournai qui se disait Richard IV",
+  "chapeau": "Pendant huit ans, un jeune homme a juré être Richard, l'un des princes disparus dans la Tour de Londres. La duchesse de Bourgogne l'a appelé « mon neveu », le roi d'Écosse lui a donné une épouse, des paysans de Cornouailles l'ont proclamé roi. Puis il a avoué être né à Tournai. Voici son histoire, d'après les lettres et les chroniques de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Perkin_Warbeck.jpg",
+  "date": "2026-12-05",
+  "annee": 1497,
+  "epoque": "temps-modernes",
+  "minutes": 11
+ },
+ {
+  "id": "saint-just-archange",
+  "titre": "Saint-Just, l'« archange » de la Révolution, guillotiné à 26 ans",
+  "chapeau": "Élu député à vingt-cinq ans, Saint-Just réclame la mort du roi, entre au gouvernement de la Terreur, fait tomber Danton et rêve de « bonheur » pour l'Europe. Le 27 juillet 1794, on l'empêche de parler. Voici son histoire, racontée par ses discours et le journal officiel de l'époque, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_%281767-1794%29%2C_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg/960px-Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_%281767-1794%29%2C_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg",
+  "date": "2026-12-05",
+  "annee": 1794,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "stortebeker-freres-vitailliers",
+  "titre": "Klaus Störtebeker et les frères vitailliers, le vrai visage du « Robin des Bois des mers »",
+  "chapeau": "En 1401, Hambourg décapite environ soixante-dix pirates et plante leurs têtes au bord de l'Elbe. Parmi leurs chefs, Klaus Störtebeker, devenu depuis un héros populaire. Que disent les chroniques et les comptes de son temps ? L'histoire d'une guerre entre royaumes du Nord qui a lâché des pillards sur la Baltique, et de la ligue de marchands qui les a écrasés.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Stadtrecht_seefahrt.jpg",
+  "date": "2026-12-05",
+  "annee": 1401,
+  "epoque": "moyen-age",
+  "minutes": 9
+ },
+ {
   "id": "anne-de-kiev",
   "titre": "Anne de Kiev, la princesse venue de l'Est qui devint reine de France",
   "chapeau": "Vers 1051, le roi Henri Ier envoie des évêques jusqu'à Kiev chercher une épouse. La fille du grand-prince Iaroslav devient reine des Francs, donne un héritier au trône, puis scandalise le royaume en épousant un comte déjà marié. Son histoire, racontée par les rares textes de son temps.",
