@@ -38711,6 +38711,75 @@
       "tweetEn": "🇬🇧🇮🇷👁️ REPRESSION | Two Iranians have been found guilty in London of spying on journalists and a lawyer on behalf of the Iranian state.\n\nOne of them asked for £150,000 to “deal with” a target, the Crown Prosecution Service said."
     },
     {
+      "id": "2026-11-13-ua-ivano-frankivsk-incendies-vehicules-commande-telegram",
+      "date": "2026-11-13",
+      "date_precision": "jour",
+      "date_fin": "2026-11-15",
+      "titre": "Ukraine : un jeune homme d'Ivano-Frankivsk accusé d'avoir incendié quatre véhicules après une offre d'argent sur Telegram",
+      "resume": "Selon le parquet régional d'Ivano-Frankivsk, un homme de 20 ans a incendié quatre véhicules entre le 13 et le 15 novembre 2026, après qu'un interlocuteur sur Telegram lui a proposé une rémunération pour s'en prendre à des véhicules de militaires, de policiers et de civils, ainsi qu'à des objets d'infrastructure critique. Le 28 novembre, le parquet a notifié une nouvelle suspicion; le 30 novembre, un juge l'a placé en détention sans possibilité de caution.",
+      "details": "Chronologie. En novembre 2026, le suspect, en recherche de revenus, échange sur Telegram avec un utilisateur au pseudonyme « STRANGER », qui lui propose une rémunération pour incendier des véhicules. Selon le parquet, les conditions imposent de filmer chaque acte et de placer sur le capot un feuillet portant des phrases de code, envoyées juste avant l'incendie. Le suspect repère des voitures qui semblent militaires (camouflage, croix, autocollants « ZSU », plaques militaires ou noires) et envoie leurs photos au commanditaire pour validation. Après chaque incendie, il envoie une vidéo.\n\nLes faits. Entre le 13 et le 15 novembre, il incendie quatre véhicules. Le 14 novembre, il incendie un Volkswagen Transporter T4 dans le secteur du boulevard Pivdennyi, avec un emblème de l'Ukraine sur le capot; ce véhicule est utilisé par un militaire qui se trouvait en permission chez lui. Parmi les propriétaires des véhicules détruits figurent aussi un journaliste et une personne déplacée à l'intérieur du pays.\n\nQui dit quoi. Le parquet régional d'Ivano-Frankivsk décrit les faits et parle d'un « commanditaire » sans l'identifier. L'enquête est menée par des enquêteurs du SBU dans la région d'Ivano-Frankivsk.\n\nÉtat judiciaire. Le 15 novembre, le suspect reçoit une première suspicion; le tribunal le place alors en détention avec possibilité de caution d'environ 500 000 hryvnias, qu'il verse. Le 28 novembre, le parquet notifie une suspicion supplémentaire pour entrave à l'activité légale des forces armées (article 114-1 du Code pénal) et destruction intentionnelle de biens d'autrui (article 194 du Code pénal); les faits sont passibles de jusqu'à 10 ans de prison. Le 30 novembre, le juge d'instruction le place en détention sans possibilité de caution. Il est présumé innocent.\n\nCe qui reste inconnu. Le communiqué ne dit pas qui se cache derrière « STRANGER », ni s'il existe un lien avec un service étranger. Il ne chiffre pas la rémunération ni son mode de paiement, et ne dit pas combien d'autres personnes ont reçu la même offre.",
+      "tweet": "🇺🇦👁️ SABOTAGE | Un jeune homme d'Ivano-Frankivsk est accusé d'avoir incendié quatre véhicules après une offre d'argent sur Telegram.\n\nSelon le parquet, il filmait chaque incendie pour son commanditaire. Détenu sans caution depuis le 30 novembre.",
+      "tweetEn": "🇺🇦👁️ SABOTAGE | A 20-year-old from Ivano-Frankivsk is accused of setting fire to four vehicles after being offered money on Telegram.\n\nAccording to prosecutors, he filmed each fire for the person who ordered it. Held without bail since November 30.",
+      "image": null,
+      "apercu": {
+        "url": "https://ifr.gp.gov.ua/img/gpu_gerb_100x100px.jpg",
+        "page": "https://ifr.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436482",
+        "media": "Parquet régional d'Ivano-Frankivsk (communiqué)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Ivano-Frankivsk",
+      "province": "IF",
+      "pays": "Ukraine",
+      "lat": 48.92,
+      "lon": 24.71,
+      "categorie": "violence-ciblee",
+      "acteurs": [
+        "Inconnu (compte Telegram « STRANGER »)"
+      ],
+      "cibles": [
+        "Véhicules de militaires, de policiers et de civils",
+        "Objets d'infrastructure critique (mentionnés dans l'offre, non réalisés selon le communiqué)"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le mode opératoire (offre payée sur Telegram, codes, photos de cibles validées à distance, vidéo après chaque incendie) ressemble à un recrutement à distance pour des actes de sabotage, mais le communiqué n'attribue pas l'opération à un État.",
+        "Les propriétaires des véhicules brûlés incluent un journaliste et une personne déplacée, ce qui n'indique pas un ciblage strictement militaire.",
+        "Le montant de la rémunération et le mode de paiement ne sont pas précisés."
+      ],
+      "hypotheses": [
+        "Un délit rémunéré commis par un particulier, sans commanditaire étranger; le communiqué ne le contredit pas.",
+        "Une opération de recrutement à distance par un service étranger, dirigée par messages et payée à des exécutants peu informés; le parquet ne le dit pas.",
+        "Une arnaque ou un piège : l'offre pourrait viser à faire commettre un acte pour faire chanter son auteur, sans commanditaire réel."
+      ],
+      "dossier": null,
+      "tags": [
+        "Ukraine",
+        "Ivano-Frankivsk",
+        "incendies",
+        "Telegram",
+        "recrutement",
+        "véhicules militaires"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué du parquet régional d'Ivano-Frankivsk : nouvelle suspicion et détention sans possibilité de caution",
+          "media": "Parquet régional d'Ivano-Frankivsk (communiqué)",
+          "url": "https://ifr.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436482",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:18.997Z"
+    },
+    {
       "id": "2026-11-13-ukraine-starshield-restrictions-congres",
       "date": "2026-11-13",
       "date_precision": "jour",
@@ -40430,6 +40499,74 @@
       "tweetEn": "🇺🇸🇮🇳👁️ REPRESSION | An Indian man has been sentenced to more than 19 years in prison in the US. The hitman he hired to target a Sikh activist was an undercover agent.\n\nNew Delhi denies any involvement (US Justice Department, Al Jazeera)."
     },
     {
+      "id": "2026-11-20-no-nsm-azure-api-management-jetons-secrets",
+      "date": "2026-11-20",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Norvège : un acteur inconnu cible des jetons et secrets d'entreprises via Azure API Management, selon le NSM",
+      "resume": "Selon l'agence norvégienne de sécurité nationale (NSM), un acteur inconnu a activement visé les jetons d'accès, secrets et named values d'instances Azure API Management (APIM) de plusieurs entreprises norvégiennes. Publié le 20 novembre 2026 et mis à jour le 23 novembre, le texte indique que la vulnérabilité est désormais corrigée, mais demande des mesures de précaution. L'article ne désigne qu'un acteur inconnu : aucune attribution n'est faite.",
+      "details": "Le communiqué. La NSM publie le 20 novembre 2026 un texte sur une vulnérabilité d'Azure API Management qui touche plusieurs organisations norvégiennes. L'agence indique avoir eu connaissance de la faille plus tôt dans la semaine et avoir cherché à en mesurer l'ampleur et les autres victimes possibles. Selon le texte, un acteur inconnu a activement ciblé les jetons d'accès, les secrets et les named values d'APIM. La mise à jour du 23 novembre indique que la faille est désormais corrigée.\n\nMesures demandées. La NSM demande de considérer tous les secrets et named values comme compromis et de les renouveler, d'inventorier les informations stockées derrière l'instance APIM, et de vérifier la version de la passerelle (valeur RuntimeVersion). Selon le texte, les instances V2 ou Consumption ne sont pas vulnérables. Une organisation qui constate des signes de compromission doit contacter la NSM.\n\nContexte. La NSM dit n'avoir, à ce jour, aucun élément indiquant qu'une compromission ait affecté des livraisons. Elle a relevé le niveau national de cyberrisque à « élevé ». Le texte souligne que l'usage de l'IA dans les attaques aggrave la situation.\n\nInconnus. Le nombre et l'identité des organisations touchées; l'identité de l'acteur; l'ampleur réelle de l'exploitation, que la NSM dit toujours incertaine; la manière dont l'accès a été obtenu.",
+      "tweet": "🇳🇴👁️ CYBERATTAQUE | Un acteur inconnu cible les jetons d'accès et les secrets d'Azure API Management chez plusieurs entreprises norvégiennes.\n\nSelon le NSM, la faille est corrigée, mais les entreprises doivent renouveler leurs secrets.",
+      "tweetEn": "🇳🇴👁️ CYBERATTACK | An unknown actor has actively targeted access tokens and secrets in Azure API Management at several Norwegian companies.\n\nNorway's National Security Authority (NSM) says the flaw is now closed, but companies should renew all their secrets.",
+      "image": null,
+      "apercu": {
+        "url": "https://nsm.no/getfile.php/1314195-1734438946/nsm/filer/bildegalleri/ledere-og-talspersoner/martin-albert-hoff-ntb-jpg-extra-large.webp",
+        "page": "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management",
+        "media": "NSM - Nasjonal sikkerhetsmyndighet (nouvelles)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "norvege",
+      "territoire": "cyber",
+      "lieu": "Norvège (entreprises utilisant Azure API Management)",
+      "province": null,
+      "pays": "Norvège",
+      "lat": null,
+      "lon": null,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Entreprises norvégiennes utilisant Azure API Management"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "La faille est dite corrigée, mais la NSM demande de considérer tous les secrets comme compromis : l'étendue réelle de l'exposition reste inconnue.",
+        "L'acteur reste désigné comme inconnu, alors que le texte décrit une activité ciblée en cours au moment de la publication.",
+        "Le texte ne donne aucun chiffre sur les organisations touchées; il parle de « plusieurs » entreprises norvégiennes."
+      ],
+      "hypotheses": [
+        "Exploitation opportuniste d'une faille de configuration répandue, sans ciblage particulier de la Norvège.",
+        "Campagne visant délibérément des organisations norvégiennes, sans que le texte le dise.",
+        "Incident sans vol de données avéré : la NSM dit n'avoir aucune preuve de compromission à ce stade."
+      ],
+      "dossier": null,
+      "tags": [
+        "norvege",
+        "nsm",
+        "azure",
+        "api-management",
+        "cyber",
+        "jetons-acces"
+      ],
+      "sources": [
+        {
+          "titre": "NSM deler tiltak mot sårbarhet i Azure API Management",
+          "media": "NSM - Nasjonal sikkerhetsmyndighet (nouvelles)",
+          "url": "https://nsm.no/aktuelt/nsm-deler-tiltak-mot-sarbarhet-i-azure-api-management",
+          "date": "2026-11-20",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:19.947Z"
+    },
+    {
       "id": "2026-11-20-pl-trois-missiles-russes-sud-est",
       "date": "2026-11-20",
       "date_precision": "jour",
@@ -40913,6 +41050,78 @@
       "cree": "2026-12-03T22:08:21.316Z",
       "maj": "2026-12-04T18:25:21.963Z",
       "tweetEn": "🇵🇸🇮🇱👁️ REPRESSION | An AFP contributor has been detained by Israel since 15 November. He is accused of links to Hamas, with no public evidence.\n\nAccording to the Committee to Protect Journalists (CPJ), he was placed in arbitrary detention on 22 November."
+    },
+    {
+      "id": "2026-11-22-se-gotland-intrusion-usine-eau-police",
+      "date": "2026-11-22",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Suède : la région de Gotland signale à la police une intrusion illicite dans une usine de traitement d'eau",
+      "resume": "Le dimanche 22 novembre 2026, à 4 h 40, la région de Gotland a signalé à la police une intrusion illicite dans une usine de traitement d'eau, selon son communiqué. La région indique que l'eau potable n'a pas été affectée et reste propre à la consommation. Elle collabore avec la police, qui mène l'enquête, et ne divulgue aucun détail sur l'installation ni sur les circonstances techniques.",
+      "details": "Chronologie. Le communiqué publié sur le site de la région indique que la plainte a été déposée le 22 novembre 2026 à 4 h 40. Il ne précise pas à quel moment l'intrusion a eu lieu.\n\nCe que dit la région. Leif Thomsson, chef d'unité de l'entretien des réseaux d'eau et d'assainissement à l'administration technique et d'aménagement, s'exprime au nom de la région. Il indique que la région renvoie les questions sur l'enquête vers la police. Pour des raisons de confidentialité et de protection d'informations sensibles, aucun détail n'est donné sur l'installation visée ni sur les circonstances techniques.\n\nEau potable. Selon la région, l'événement n'a pas affecté l'eau potable, qui reste propre à la consommation.\n\nCe qui reste inconnu. Le communiqué ne dit pas qui est entré, par quel moyen, ni s'il a touché des équipements de commande. Il ne désigne aucun auteur et ne mentionne aucun État ni groupe. Le signalement publié par Krisinformation, service officiel suédois d'information de crise, reprend la même information sans détail supplémentaire.",
+      "tweet": "🇸🇪👁️ SÉCURITÉ | Une intrusion illicite a été signalée à la police dans une usine de traitement d'eau de l'île de Gotland, en Suède.\n\nSelon la région, l'eau potable n'a pas été touchée. La région ne précise ni l'auteur ni le moment de l'intrusion.",
+      "tweetEn": "🇸🇪👁️ SECURITY | An unlawful intrusion at a water treatment plant on the Swedish island of Gotland has been reported to police, the regional government said.\n\nIt said drinking water was not affected and gave no details on the plant or who entered.",
+      "image": null,
+      "apercu": {
+        "url": "https://gotland.se/images/18.4e99bee318d872d07486adc8/1708511321654/standardbild_rg1.jpg",
+        "page": "https://gotland.se/arkiv/nyheter/bygga-bo-och-miljo/2026-11-22-olaga-intrang-vid-vattenverk-polisanmalt",
+        "media": "Région de Gotland",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "suede",
+      "territoire": "interieur",
+      "lieu": "Gotland (île, Suède)",
+      "province": null,
+      "pays": "Suède",
+      "lat": 57.5,
+      "lon": 18.5,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Installation de traitement d'eau de Gotland (non identifiée publiquement)"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le communiqué qualifie l'événement d'intrusion illicite sans dire s'il s'agit d'un acte de malveillance, d'un accès non autorisé ou d'une dégradation.",
+        "Aucune information sur le moment, l'installation touchée ou le mode d'accès : le dossier ne peut pas être évalué à partir des sources publiques."
+      ],
+      "hypotheses": [
+        "Accès non autorisé sans portée politique, par exemple une personne sans droit d'accès ou un acte de vandalisme local.",
+        "Acte visant l'installation elle-même; à titre de simple comparaison, des effractions d'usines d'eau déjà recensées dans le registre (Manitoba, avril 2026)."
+      ],
+      "dossier": null,
+      "tags": [
+        "usine d'eau",
+        "intrusion",
+        "Gotland",
+        "infrastructure critique",
+        "police"
+      ],
+      "sources": [
+        {
+          "titre": "Olaga intrång vid vattenverk polisanmält",
+          "media": "Région de Gotland",
+          "url": "https://gotland.se/arkiv/nyheter/bygga-bo-och-miljo/2026-11-22-olaga-intrang-vid-vattenverk-polisanmalt",
+          "date": "2026-11-22",
+          "nature": "origine"
+        },
+        {
+          "titre": "Region Gotland polisanmäler olaga intrång vid vattenverk",
+          "media": "Krisinformation.se",
+          "url": "https://www.krisinformation.se/aktuellt/nyheter/region-gotland-polisanmaler-olaga-intrang-vid-vattenverk/",
+          "date": "2026-11-22",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:49:18.894Z"
     },
     {
       "id": "2026-11-22-ua-corvette-merkury-benghazi",
@@ -41694,6 +41903,71 @@
       "tweetEn": "🇸🇦🇧🇬👁️ REPRESSION | Bulgaria's Supreme Administrative Court has issued a final ruling rejecting asylum for a Saudi national whom 21 rights groups describe as a human rights defender.\n\nThe groups urge Bulgaria not to send him back to Saudi Arabia."
     },
     {
+      "id": "2026-11-24-ca-juge-longueuil-fraude-faux",
+      "date": "2026-11-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Un ex-juge de la Cour municipale de Longueuil reconnu coupable de fraude et de production de faux",
+      "resume": "Le 24 novembre 2026, le Commissaire à la lutte contre la corruption du Québec annonce que Jean Herbert, ancien juge de la Cour municipale de Longueuil, a été reconnu coupable de fraude et de production de faux. Selon le communiqué, il a produit de faux relevés de temps pour facturer à la Ville des heures non travaillées, pour près de 40 000 $ selon la preuve juricomptable.",
+      "details": "Chronologie. Les infractions sont liées à 162 séances de cour et auraient été commises entre 2016 et 2019. Le verdict a été rendu le 24 novembre 2026 au palais de justice de Longueuil; le communiqué ne précise pas quel tribunal a entendu l'affaire. Le Commissaire, qui a mené l'enquête, dirige les équipes de l'Unité permanente anticorruption.\n\nÉtat judiciaire. Déclaration de culpabilité. La peine n'est pas encore prononcée. Le communiqué ne mentionne pas d'appel.\n\nQui dit quoi. Le Commissaire à la lutte contre la corruption est la seule source lue, dans un communiqué publié sur Québec.ca.\n\nInconnus. La peine, un éventuel appel, et le détail des séances et des sommes. Le communiqué ne dit pas comment la fraude a été découverte ni si d'autres personnes ont été mises en cause.",
+      "tweet": "🇨🇦👁️ CORRUPTION | Un ancien juge de la Cour municipale de Longueuil est reconnu coupable de fraude et de production de faux.\n\nSelon le Commissaire à la lutte contre la corruption, il a facturé à la Ville près de 40 000 $ d'heures non travaillées.",
+      "tweetEn": "🇨🇦👁️ CORRUPTION | A former Longueuil municipal court judge has been found guilty of fraud and forgery.\n\nThe Anti-Corruption Commissioner says he billed the city for hours not worked, for nearly $40,000, using false time sheets.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn-contenu.quebec.ca/cdn-contenu/medias_sociaux/OG_2024_FR.png",
+        "page": "https://www.quebec.ca/nouvelles/actualites/details/un-ex-juge-de-la-cour-municipale-de-longueuil-jean-herbert-coupable-de-fraude-et-de-production-de-faux-73173",
+        "media": "Commissaire à la lutte contre la corruption (Gouvernement du Québec), communiqué publié sur Québec.ca",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "canada",
+      "territoire": "interieur",
+      "lieu": "Longueuil",
+      "province": "QC",
+      "pays": "Canada",
+      "lat": 45.53,
+      "lon": -73.52,
+      "categorie": "corruption",
+      "acteurs": [
+        "Jean Herbert, ancien juge de la Cour municipale de Longueuil"
+      ],
+      "cibles": [
+        "Ville de Longueuil"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Les infractions datent de 2016 à 2019, et le verdict n'intervient qu'en novembre 2026.",
+        "Le communiqué ne dit pas comment la fraude a été découverte ni si d'autres personnes ont été mises en cause."
+      ],
+      "hypotheses": [
+        "Affaire individuelle : aucun élément du communiqué ne la relie à d'autres dossiers de corruption.",
+        "Un appel pourrait modifier le verdict; le communiqué n'en mentionne aucun."
+      ],
+      "dossier": null,
+      "tags": [
+        "Longueuil",
+        "corruption",
+        "fraude",
+        "juge municipal",
+        "Commissaire à la lutte contre la corruption"
+      ],
+      "sources": [
+        {
+          "titre": "Un ex-juge de la Cour municipale de Longueuil, Jean Herbert, coupable de fraude et de production de faux",
+          "media": "Commissaire à la lutte contre la corruption (Gouvernement du Québec), communiqué publié sur Québec.ca",
+          "url": "https://www.quebec.ca/nouvelles/actualites/details/un-ex-juge-de-la-cour-municipale-de-longueuil-jean-herbert-coupable-de-fraude-et-de-production-de-faux-73173",
+          "date": "2026-11-24",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:18.626Z"
+    },
+    {
       "id": "2026-11-24-it-ministere-culture-cyberattaque",
       "date": "2026-11-24",
       "date_precision": "jour",
@@ -42120,6 +42394,86 @@
       "cree": "2026-12-03T19:01:57.034Z",
       "maj": "2026-12-03T23:07:44.400Z",
       "tweetEn": "🇨🇳🇺🇸👁️ ESPIONAGE | Huawei has been found guilty in New York of conspiracy to steal trade secrets, fraud and violating sanctions on Iran.\n\nIt was found guilty on 10 of 12 counts and will appeal (US Justice Department, AP)."
+    },
+    {
+      "id": "2026-11-24-us-slcm-n-missile-croisiere-nucleaire-marine",
+      "date": "2026-11-24",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Raytheon passe au développement du missile de croisière nucléaire SLCM-N pour la Marine américaine",
+      "resume": "Le 24 novembre 2026, Raytheon, une entreprise de RTX, annonce avoir reçu de la Marine américaine un accord OTA (Other Transaction Authority) pour faire passer le missile de croisière à tête nucléaire tiré depuis des sous-marins (SLCM-N) de la conception initiale au développement, selon son communiqué. Le communiqué ne précise pas le montant du contrat, ni le calendrier, ni le nombre de prototypes.",
+      "details": "Chronologie. Le communiqué est daté de Tucson (Arizona), le 24 novembre 2026. Il annonce un accord accordé par la Marine américaine à Raytheon pour faire progresser le développement du SLCM-N.\n\nCe que dit l'entreprise. Selon le communiqué, l'équipe technologies avancées de Raytheon fera passer le programme d'un travail de conception initiale à une phase de développement ciblée. Elle doit mûrir la conception, intégrer les sous-systèmes clés et préparer de futures démonstrations de prototypes. Raytheon dit appliquer son approche d'« armes composables », fondée sur des briques modulaires éprouvées, pour réduire les délais de développement. Anduril Rocket Motor Systems, Divergent et Williams International contribueraient aux travaux, selon le même texte.\n\nQui dit quoi. Colin Whelan, président de l'activité technologies avancées de Raytheon, déclare que ce contrat « reflète l'importance critique » du renforcement de la dissuasion nationale et des options de réponse à des menaces émergentes.\n\nCe qui reste inconnu. Le communiqué ne chiffre pas le contrat, ne donne ni calendrier ni nombre de prototypes, et ne dit pas si l'accord prolonge un travail antérieur. Defence Industry Europe rapporte la même annonce le 4 décembre 2026. Ni le communiqué ni cet article ne décrivent l'usage prévu de l'arme ni sa place dans la posture de dissuasion américaine.",
+      "tweet": "🇺🇸👁️ GUERRE | Un missile de croisière à tête nucléaire, tiré depuis des sous-marins, passe en phase de développement, selon Raytheon.\n\nLa Marine américaine a accordé ce contrat, dit l'entreprise. Ni le montant ni le calendrier ne sont précisés.",
+      "tweetEn": "🇺🇸👁️ WAR | Raytheon says it has moved development of a new nuclear-armed cruise missile fired from submarines into a focused phase under a US Navy contract.\n\nThe company did not disclose the value of the award or a timeline for the program.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Tomahawk_Missle_Launch_DVIDS379867.jpg/1280px-Tomahawk_Missle_Launch_DVIDS379867.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Tomahawk_Missle_Launch_DVIDS379867.jpg",
+        "licence": "Public domain",
+        "credit": "Petty Officer 3rd Class Jeramy Spivey, U.S. Navy",
+        "alt": "Lancement d'un missile Tomahawk depuis un navire de la marine américaine, de nuit, dans un nuage de fumée."
+      },
+      "apercu": {
+        "url": "https://prd-sc102-cdn.rtx.com/-/media/rtx/news-images/2026/11/slcm.jpg?rev=2c2127bfcc9e42c7958e1c15cfd0201b&rid=b07712ad28b94b93a524d8bd29ca9d8d",
+        "page": "https://www.rtx.com/news/news-center/2026/11/24/rtxs-raytheon-selected-to-advance-development-of-new-submarine-launched-missile",
+        "media": "RTX (communiqué de Raytheon)",
+        "droits": ": U",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Tucson (Arizona)",
+      "province": "AZ",
+      "pays": "États-Unis",
+      "lat": 32.22,
+      "lon": -110.97,
+      "categorie": "guerre",
+      "acteurs": [
+        "Raytheon (RTX)",
+        "Marine américaine"
+      ],
+      "cibles": [
+        "Programme de dissuasion nucléaire américain"
+      ],
+      "statut": "confirme",
+      "fiabilite": "moyenne",
+      "suspicion": 1,
+      "anomalies": [
+        "Le communiqué ne chiffre ni le contrat, ni le calendrier, ni le nombre de prototypes, ce qui limite la vérification des moyens engagés.",
+        "Le programme porte sur une arme nucléaire, mais la source ne précise ni son usage prévu ni sa place dans la posture de dissuasion."
+      ],
+      "hypotheses": [
+        "Étape routinière d'un programme de conception déjà engagé, comme le laisse entendre la formule « passer de la conception initiale au développement ».",
+        "Attribution d'un contrat à un stade préliminaire, sans décision de déploiement annoncée dans le communiqué."
+      ],
+      "dossier": null,
+      "tags": [
+        "SLCM-N",
+        "missile de croisière",
+        "dissuasion nucléaire",
+        "Marine américaine",
+        "Raytheon",
+        "RTX"
+      ],
+      "sources": [
+        {
+          "titre": "RTX's Raytheon selected to advance development of new submarine-launched missile for U.S. Navy",
+          "media": "RTX (communiqué de Raytheon)",
+          "url": "https://www.rtx.com/news/news-center/2026/11/24/rtxs-raytheon-selected-to-advance-development-of-new-submarine-launched-missile",
+          "date": "2026-11-24",
+          "nature": "origine"
+        },
+        {
+          "titre": "Raytheon delivers 10,000th Tomahawk to U.S. Navy, speeds up production and develops new nuclear cruise missile",
+          "media": "Defence Industry Europe",
+          "url": "https://defence-industry.eu/raytheon-delivers-10000th-tomahawk-to-u-s-navy-speeds-up-production-and-develops-new-nuclear-cruise-missile/",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.372Z",
+      "maj": "2026-12-05T01:49:18.793Z"
     },
     {
       "id": "2026-11-24-zyuzev-peine-portee-a-douze-ans",
@@ -42637,6 +42991,81 @@
       "tweetEn": "🇸🇦🇾🇪👁️ WAR | A projectile hit a Saudi refinery in Jazan with a capacity of 400,000 barrels a day, killing a Nepali worker, the Saudi Energy Ministry said.\n\nThe Saudi-led coalition blames the Houthis, who did not immediately react (Al Jazeera)."
     },
     {
+      "id": "2026-11-26-ua-ex-juge-berdiansk-fsb-trahison-appel",
+      "date": "2026-11-26",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : une ancienne juge condamnée à 15 ans de prison pour trahison au profit du FSB, peine confirmée en appel",
+      "resume": "Le 26 novembre 2026, la cour d'appel de Zaporijjia a confirmé la condamnation d'une ancienne juge pour trahison d'État, selon le parquet régional de Zaporijjia. Selon ce parquet, la femme a transmis au FSB, depuis Berdiansk occupée, des informations sur des militaires ukrainiens, dont trois membres du détachement spécial Azov. La peine est de 15 ans de prison avec confiscation de tous ses biens; le jugement est définitif.",
+      "details": "Chronologie. Au printemps 2022, après l'occupation de Berdiansk, la juge, alors en fonction, établit un contact avec un représentant du FSB. Selon le parquet, elle lui transmet des informations sur les déplacements de militaires ukrainiens dans l'oblast de Donetsk, dont des données sur trois combattants du détachement spécial Azov. Elle recueille aussi des données sur des employés de tribunaux et d'établissements médicaux de Berdiansk qui soutenaient l'Ukraine, et aide les occupants à recruter du personnel pour une unité du ministère russe des Situations d'urgence créée dans la ville.\n\nAprès son départ de Berdiansk, elle prend la présidence d'un tribunal de district de l'oblast de Poltava. En mai 2023, elle est arrêtée et soupçonnée de trahison d'État. Le Haut Conseil de la justice la révoque ensuite de ses fonctions de juge.\n\nQui dit quoi. Le parquet régional de Zaporijjia décrit ces faits dans un communiqué publié le 3 décembre 2026. Les investigations sont menées par des enquêteurs du SBU dans l'oblast de Zaporijjia. Le communiqué ne reprend ni déclaration de la personne condamnée, ni argument de sa défense.\n\nÉtat judiciaire. Le 3 juin 2026, le tribunal de district Khortytskyi de Zaporijjia la déclare coupable de trahison commise sous la loi martiale (article 111, partie 2, du Code pénal) et la condamne à 15 ans de prison avec confiscation de tous ses biens. Elle fait appel. Le 26 novembre 2026, la cour d'appel de Zaporijjia rejette son recours et laisse la peine inchangée. Le jugement est entré en vigueur.\n\nCe qui reste inconnu. Le communiqué ne nomme ni la juge ni les trois combattants. Il ne dit pas à quelle date commence la transmission d'informations, ni si une contrepartie a été versée, ni comment le FSB a utilisé les données. Il ne précise pas si les personnes visées ont subi des conséquences.",
+      "tweet": "🇺🇦🇷🇺👁️ ESPIONNAGE | Une ex-juge ukrainienne condamnée à 15 ans de prison pour trahison au profit du FSB.\n\nSelon le parquet de Zaporijjia, elle a transmis des données sur trois membres du détachement Azov. Peine confirmée en appel.",
+      "tweetEn": "🇺🇦🇷🇺👁️ ESPIONAGE | A former Ukrainian judge has been sentenced to 15 years in prison for treason on behalf of the FSB.\n\nAccording to the Zaporizhzhia prosecutor's office, she passed information on three members of the Azov detachment. An appeals court upheld the sentence.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Berdyansk2021.jpg/1280px-Berdyansk2021.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Berdyansk2021.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Smirnovxmax",
+        "alt": "Le front de mer de Berdiansk, avec un kiosque blanc, la plage et les grues du port en arrière-plan."
+      },
+      "apercu": {
+        "url": "https://zap.gp.gov.ua/img/gpu_gerb_100x100px.jpg",
+        "page": "https://zap.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436480",
+        "media": "Parquet régional de Zaporijjia (communiqué)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Berdiansk (occupée), puis Zaporijjia",
+      "province": "ZP",
+      "pays": "Ukraine",
+      "lat": 46.75,
+      "lon": 36.8,
+      "categorie": "espionnage",
+      "acteurs": [
+        "FSB",
+        "Ancienne juge (non nommée)"
+      ],
+      "cibles": [
+        "Militaires ukrainiens, dont trois membres du détachement spécial Azov",
+        "Personnels de tribunaux et d'établissements médicaux de Berdiansk"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 5,
+      "anomalies": [
+        "Le communiqué ne dit pas comment une ancienne juge accusée d'avoir collaboré avec le FSB a pu prendre la présidence d'un tribunal de district en Poltavie après son départ de Berdiansk occupée.",
+        "Plus de trois ans séparent l'arrestation de mai 2023 du jugement de première instance de juin 2026."
+      ],
+      "hypotheses": [
+        "Une collaboration sous pression pendant l'occupation, la personne ayant pu être menacée ou contrainte; le communiqué ne décrit ni la défense ni une éventuelle contrainte.",
+        "Une affaire individuelle de trahison, sans réseau plus large : le communiqué ne mentionne aucun complice.",
+        "Une condamnation qui repose surtout sur les éléments de l'enquête du SBU; les pièces ne sont pas publiées, donc leur solidité ne peut pas être évaluée à partir du communiqué."
+      ],
+      "dossier": null,
+      "tags": [
+        "Ukraine",
+        "trahison",
+        "FSB",
+        "Azov",
+        "Berdiansk",
+        "justice"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué du parquet régional de Zaporijjia : l'appel rejette le recours d'une ex-juge condamnée pour trahison",
+          "media": "Parquet régional de Zaporijjia (communiqué)",
+          "url": "https://zap.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436480",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "clos",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:19.055Z"
+    },
+    {
       "id": "2026-11-26-ua-odessa-avocat-dispenses-militaires",
       "date": "2026-11-26",
       "date_precision": "jour",
@@ -42878,6 +43307,80 @@
       "cree": "2026-12-03T19:13:15.731Z",
       "maj": "2026-12-04T18:25:14.516Z",
       "tweetEn": "🇺🇸👁️ DRONES | According to FBI documents, a guard at Wright-Patterson Air Force Base saw four diamond-shaped drones in December 2024.\n\nHis radios stopped working while they were present. No operator has been identified."
+    },
+    {
+      "id": "2026-11-27-pl-smolensk-avis-experts-catastrophe-2010",
+      "date": "2026-11-27",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Pologne : le parquet publie l'avis d'experts sur la cause de la catastrophe aérienne de Smolensk en 2010",
+      "resume": "Le 27 novembre 2026, le parquet national polonais publie les avis de l'équipe internationale d'experts (MZB) sur la catastrophe du Tu-154M du 10 avril 2010 près de Smolensk. Selon les experts, l'avion a heurté le sol lors d'une approche instable : mauvaise appréciation de l'altitude, descente sous 120 m sans visibilité et remise de gaz décidée trop tard. Ils écartent une panne technique et une explosion.",
+      "details": "Chronologie. Selon le parquet, l'avis initial du MZB date du 1er août 2024 et l'avis complémentaire du 1er mai 2026. Le parquet publie l'ensemble le 27 novembre 2026.\n\nLes experts. Le MZB compte 22 experts originaires des États-Unis, du Royaume-Uni, de Hongrie, du Danemark, d'Irlande et de Pologne. Un procureur de l'équipe d'enquête l'a nommé le 27 mars 2019 et lui a adressé 66 questions complémentaires. Selon le parquet, ces avis sont des preuves évaluées par les procureurs du Zespół Śledczy nr 1.\n\nLes causes retenues. Selon les experts, il s'agit d'un impact contre le relief sans perte de contrôle (CFIT). Ils citent comme facteurs favorisants les contrôleurs aériens russes, le choix de l'aéroport, le 36e régiment spécial de transport aérien polonais, et le non-respect du cockpit stérile et de la coordination d'équipage (CRM).\n\nLa Russie. Les experts mentionnent les contrôleurs russes, leur interprétation des règles russes et l'évaluation russe de l'aéroport. Ils ne partagent pas cette évaluation.\n\nCe qui reste incertain. Les experts n'ont pas eu accès à l'épave ni au lieu de l'accident. Des traces explosives faibles relevées par le DSTL (Royaume-Uni) et le RaCIS (Pologne) n'ont pas été confirmées par le laboratoire central de la police (CLKP) après des analyses complémentaires; une contamination est évoquée. Selon le parquet, aucune preuve ne place le président Lech Kaczyński ni le général Andrzej Błasik dans le cockpit. Le rapport n'évalue pas la responsabilité pénale des individus.",
+      "tweet": "🇵🇱👁️ HISTOIRE | Le parquet polonais publie l'avis d'experts sur la catastrophe de Smolensk, en 2010.\n\nSelon les experts, l'avion a heurté le sol après une approche instable. Ils écartent une panne technique ou une explosion.",
+      "tweetEn": "🇵🇱👁️ HISTORY | Poland's National Prosecutor's Office publishes expert findings on the 2010 Smolensk air crash.\n\nAccording to the experts, the plane hit the ground after an unstable approach. They rule out a technical failure or an explosion.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Polish_Air_Force_Tupolev_Tu-154_Dmitry_Karpezo-2.jpg/1280px-Polish_Air_Force_Tupolev_Tu-154_Dmitry_Karpezo-2.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Polish_Air_Force_Tupolev_Tu-154_Dmitry_Karpezo-2.jpg",
+        "licence": "CC BY-SA 3.0",
+        "credit": "Dmitry Karpezo",
+        "alt": "Tupolev Tu-154 de l'armée de l'air polonaise en vol, photo d'illustration prise en 2008 à Kiev-Boryspil (pas une image de l'accident)."
+      },
+      "apercu": {
+        "url": "https://www.gov.pl/photo/format/7d627d84-a4ed-410f-8d6a-212afee95ddb/resolution/1328x560",
+        "page": "https://www.gov.pl/web/prokuratura-krajowa/opinia-bieglych-o-przyczynach-katastrofy-smolenskiej",
+        "media": "Prokuratura Krajowa (parquet national, Pologne)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "pologne",
+      "territoire": "etranger",
+      "lieu": "Smolensk (aéroport Nord)",
+      "province": null,
+      "pays": "Russie",
+      "lat": 54.78,
+      "lon": 32.05,
+      "categorie": "histoire",
+      "acteurs": [
+        "Contrôleurs aériens russes (facteur cité par les experts)",
+        "Équipage du Tu-154M (facteurs cités par les experts)"
+      ],
+      "cibles": [
+        "Sans objet : accident aérien du 10 avril 2010 et passagers de l'appareil"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Sans accès à l'épave ni au site, les conclusions des experts ne peuvent pas être vérifiées sur place.",
+        "Les laboratoires ne concordent pas : les traces explosives relevées par le DSTL et le RaCIS n'ont pas été confirmées par le CLKP après analyses complémentaires.",
+        "Le rapport retient les contrôleurs russes comme facteur, alors que la partie russe a une autre lecture des règles et de l'aéroport."
+      ],
+      "hypotheses": [
+        "Erreur de pilotage et de procédure sans intervention extérieure, telle que retenue par les experts (ni panne ni explosion).",
+        "Traces explosives liées à une contamination, hypothèse évoquée dans le rapport pour expliquer les résultats divergents.",
+        "Rôle russe limité à des questions de procédure et de contrôle aérien, sans opération clandestine : aucun élément publié ne le démontre ni ne l'écarte."
+      ],
+      "dossier": null,
+      "tags": [
+        "Smolensk",
+        "Tu-154M",
+        "parquet national",
+        "rapport d'experts",
+        "2010"
+      ],
+      "sources": [
+        {
+          "titre": "Opinia biegłych o przyczynach katastrofy smoleńskiej (avis d'experts sur les causes de la catastrophe de Smolensk)",
+          "media": "Prokuratura Krajowa (parquet national, Pologne)",
+          "url": "https://www.gov.pl/web/prokuratura-krajowa/opinia-bieglych-o-przyczynach-katastrofy-smolenskiej",
+          "date": "2026-11-27",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:18.684Z"
     },
     {
       "id": "2026-11-27-ru-donetsk-fsb-drones-trahison",
@@ -44033,6 +44536,66 @@
       "cree": "2026-12-04T15:33:56.959Z",
       "maj": "2026-12-04T15:33:56.959Z",
       "tweetEn": "🇺🇸👁️ HISTORY | JFK assassination records are still not fully public, according to a House report.\n\nFigures from the 1990s put the number of unreleased FBI pages at 260,000."
+    },
+    {
+      "id": "2026-11-30-us-megaspeed-projet-de-loi-s5830",
+      "date": "2026-11-30",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "États-Unis : un projet de loi demande un examen accéléré pour inscrire Megaspeed sur la liste des entités",
+      "resume": "Le 30 novembre 2026, le sénateur Pete Ricketts a déposé au Sénat le projet de loi S. 5830, « Megaspeed Export Governance and Accountability Act », selon la page du texte publiée sur GovInfo. Selon son objet, le texte demande une décision accélérée sur l'inscription de Megaspeed International sur la liste des entités (Entity List). Il prévoit aussi, selon le même énoncé, des contrôles temporaires à l'exportation. Renvoyé à la commission des banques du Sénat, il n'a pas d'autre action inscrite sur la page consultée.",
+      "details": "Le texte. Le projet S. 5830 (119e Congrès, 2e session) est intitulé Megaspeed Export Governance and Accountability Act. Il a été présenté par le sénateur Pete Ricketts, du Nebraska, le 30 novembre 2026, puis renvoyé à la commission des banques, du logement et des affaires urbaines (Banking, Housing, and Urban Affairs).\n\nL'objet. Selon l'énoncé du texte sur GovInfo, le projet vise à exiger une décision accélérée sur l'inscription de Megaspeed International sur la liste des entités (Entity List). Il prévoit aussi, selon le même énoncé, la mise en place de contrôles temporaires à l'exportation et d'autres dispositions.\n\nInconnus. La page consultée ne reproduit pas le texte opérationnel du projet : les dispositions précises, les critères et les délais ne sont pas lisibles ici. Aucune action après le dépôt n'est inscrite à la date de consultation.\n\nLe registre. Deux fiches déjà publiées concernent Megaspeed : une liste de restrictions américaine rapportée le 23 novembre 2026, et des affirmations d'une commission de la Chambre des représentants du 3 décembre 2026, qui mettent en cause une dirigeante de Megaspeed liée au patron de Nvidia.",
+      "tweet": "🇺🇸👁️ INNOVATION | Un projet de loi déposé au Sénat américain demande un examen accéléré pour inscrire Megaspeed sur la liste des entités.\n\nSelon le texte publié sur GovInfo, il prévoit aussi des contrôles temporaires à l'exportation.",
+      "tweetEn": "🇺🇸👁️ INNOVATION | A bill introduced in the U.S. Senate calls for an expedited decision on adding Megaspeed to the Entity List.\n\nAccording to the bill text published on GovInfo, it also sets out temporary export controls.",
+      "image": null,
+      "apercu": null,
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "innovation",
+      "acteurs": [
+        "Pete Ricketts, sénateur (auteur du projet)"
+      ],
+      "cibles": [
+        "Megaspeed International"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "La fiche du 23 novembre 2026 rapporte que Megaspeed a été placée sur une liste noire américaine avec six autres entités. Le projet demande, lui, un examen accéléré de l'inscription de Megaspeed sur la liste des entités : les deux informations ne concordent pas à première vue et restent à vérifier.",
+        "Le texte lisible ne dit pas quelles preuves justifieraient l'inscription demandée."
+      ],
+      "hypotheses": [
+        "Un simple dépôt : beaucoup de projets de loi déposés au Sénat restent en commission sans suite.",
+        "Une pression du Congrès sur l'exécutif pour accélérer une décision déjà envisagée sur Megaspeed.",
+        "Une réaction aux enquêtes sur des puces d'IA parvenues en Chine, rapportées dans le registre à la même période."
+      ],
+      "dossier": null,
+      "tags": [
+        "Megaspeed",
+        "contrôle des exportations",
+        "Entity List",
+        "Sénat américain",
+        "puces d'IA"
+      ],
+      "sources": [
+        {
+          "titre": "S. 5830 (IS) - Megaspeed Export Governance and Accountability Act",
+          "media": "GovInfo, texte du projet de loi (Congrès américain)",
+          "url": "https://www.govinfo.gov/app/details/BILLS-119s5830is",
+          "date": "2026-11-30",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:48:56.373Z"
     },
     {
       "id": "2026-11-30-us-resolution-desapprobation-accord-nucleaire-arabie",
@@ -45914,6 +46477,74 @@
       "tweetEn": "🇦🇪👁️ WAR | The United Arab Emirates is withdrawing from the Quadrilateral group on Sudan, with immediate effect.\n\nIts foreign ministry says the disagreement is over method, not goals."
     },
     {
+      "id": "2026-12-02-ca-peel-consulat-toronto-arme-fusillades",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Peel : dix personnes accusées, une même arme liée à 11 fusillades et à l'attaque contre le consulat américain de Toronto",
+      "resume": "Selon un communiqué de la police régionale de Peel daté du 2 décembre 2026, dix personnes ont été arrêtées et accusées, pour un total de 68 infractions criminelles, dans l'enquête Project Nexus. Cette enquête relie une même arme à feu à 11 fusillades dans la région de Peel, à l'attaque contre le consulat général des États-Unis à Toronto et à l'homicide d'un policier de Toronto. Le communiqué n'identifie aucun commanditaire ni aucun lien avec un État étranger.",
+      "details": "Chronologie. L'enquête Project Nexus a été lancée en février 2026 par le bureau des enquêtes criminelles de la 21e division de la police de Peel; la période visée va de novembre 2025 à mars 2026. Le communiqué indique que l'arme récupérée après le meurtre du policier est liée à l'attaque contre le consulat, puis à 11 fusillades. Un homme déjà détenu en attente de procès pour ce meurtre fait l'objet d'accusations supplémentaires, dont la nature n'est pas précisée.\n\nModes opératoires. Selon le communiqué, des accusés auraient été recrutés par applications chiffrées pour commettre des infractions violentes « au nom d'autres personnes, contre paiement ». Ces autres personnes ne sont pas identifiées. La police parle d'un « réseau présumé » sans en désigner les dirigeants.\n\nQui dit quoi. La police régionale de Peel est la seule source lue, dans son communiqué.\n\nÉtat judiciaire. Accusations déposées; aucune condamnation n'est mentionnée. Présomption d'innocence.\n\nInconnus. L'identité des dix personnes n'est pas détaillée, ni le rôle de chacune. Le communiqué ne dit pas quels accusés sont liés à chaque incident, ni les dates des fusillades. Le ou les donneurs d'ordres et le motif de l'attaque contre le consulat ne sont pas indiqués.",
+      "tweet": "🇨🇦🇺🇸👁️ SÉCURITÉ | Dix personnes sont arrêtées et accusées dans une enquête qui lie une même arme à 11 fusillades et à l'attaque contre le consulat américain de Toronto.\n\nLa police régionale de Peel parle de 68 infractions criminelles.",
+      "tweetEn": "🇨🇦🇺🇸👁️ SECURITY | Ten people have been arrested and charged in an investigation that links one firearm to 11 shootings and to an attack on the US consulate in Toronto.\n\nPeel Regional Police say the accused face 68 criminal charges in total.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Consulate-General_of_the_USA%2C_Toronto.jpg/1280px-Consulate-General_of_the_USA%2C_Toronto.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Consulate-General_of_the_USA,_Toronto.jpg",
+        "licence": "CC0",
+        "credit": "Aquintero82",
+        "alt": "Le bâtiment du consulat général des États-Unis à Toronto, vu depuis un carrefour."
+      },
+      "apercu": null,
+      "veille": "canada",
+      "territoire": "interieur",
+      "lieu": "Région de Peel et Toronto (Ontario)",
+      "province": "ON",
+      "pays": "Canada",
+      "lat": 43.65,
+      "lon": -79.38,
+      "categorie": "crime-organise",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Consulat général des États-Unis à Toronto",
+        "Policiers de Toronto"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 3,
+      "anomalies": [
+        "Le lien avec le consulat repose sur la seule arme : le communiqué ne dit pas quels accusés sont associés à l'attaque ni à chaque fusillade.",
+        "Une attaque contre une mission diplomatique américaine est exécutée par des personnes recrutées à distance, mais le communiqué n'identifie ni le donneur d'ordres ni son mobile.",
+        "Le communiqué évoque un réseau présumé sans le décrire et sans établir de lien avec un État étranger."
+      ],
+      "hypotheses": [
+        "Criminalité organisée locale : des tueurs à gages recrutés en ligne pour des fusillades, sans commanditaire étranger.",
+        "Un donneur d'ordres étranger reste possible, mais le communiqué ne le mentionne pas et aucune preuve de ce type n'est donnée dans les sources lues.",
+        "Un donneur d'ordres privé, pour un règlement de comptes ou un paiement, explique aussi les faits décrits."
+      ],
+      "dossier": "fusillades-toronto-tireurs-a-gages",
+      "tags": [
+        "Toronto",
+        "Peel",
+        "fusillades",
+        "consulat américain",
+        "tireurs à gages"
+      ],
+      "sources": [
+        {
+          "titre": "Project Nexus: Peel Police Arrest 10 After Investigation Links Firearm to 11 Shootings, U.S. Consulate Attack and Toronto Police Officer's Homicide",
+          "media": "Police régionale de Peel, communiqué",
+          "url": "https://www.peelpolice.ca/news-feed/posts/project-nexus-peel-police-arrest-10-after-investigation-links-firearm-to-11-shootings-us-consulate-attack-and-toronto-police-officers-homicide/",
+          "date": "2026-12-02",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:48:56.374Z"
+    },
+    {
       "id": "2026-12-02-de-arrestation-com-eterssa-1414",
       "date": "2026-12-02",
       "date_precision": "jour",
@@ -46058,6 +46689,73 @@
       "cree": "2026-12-04T02:17:00.187Z",
       "maj": "2026-12-04T18:24:51.801Z",
       "tweetEn": "🇩🇪👁️ CYBERATTACK | German web hosting provider IONOS confirms unauthorized access to its public cloud.\n\nIt has restricted some services as a precaution. The scope is unclear, according to its security advisory of December 3."
+    },
+    {
+      "id": "2026-12-02-efai-initiative-europeenne-intelligence-artificielle",
+      "date": "2026-12-02",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Sept pays européens, dont la Pologne, lancent l'European Future AI Initiative",
+      "resume": "Le 2 décembre 2026, lors du Tech Creators Summit à Paris, la Pologne et six autres pays européens annoncent l'European Future AI Initiative (EFAI), en coopération avec la Commission européenne. Selon le communiqué du ministère polonais du Numérique, la première phase dispose de plus d'un milliard d'euros de ressources, et le projet vise un laboratoire de recherche non lucratif et ouvert. Le début des activités opérationnelles est prévu en 2027.",
+      "details": "Chronologie : annonce le 2 décembre 2026 au Tech Creators Summit, à Paris, selon le communiqué du ministère polonais du Numérique, daté du 3 décembre 2026. Le ministère est représenté par le vice-ministre Dariusz Standerski. Les sept pays participants sont la Pologne, la Finlande, la France, l'Allemagne, l'Italie, le Luxembourg et les Pays-Bas; la Commission européenne coopère avec eux.\n\nFinancement annoncé : plus d'un milliard d'euros de ressources pour la première phase. Les partenaires privés, dont AMD et Schwarz Digits, s'engagent à plus de 800 millions d'euros sur cinq ans. Une infrastructure publique de calcul de 100 millions d'heures de GPU par an est à l'étude.\n\nObjectif : créer un laboratoire de recherche non lucratif et ouvert, axé sur des technologies qui dépassent les grands modèles de langage, et attirer des spécialistes. Selon le communiqué, il s'agit de renforcer la place de l'Europe dans la course mondiale à l'intelligence artificielle.\n\nInconnu à ce stade, dans le communiqué consulté : le lieu du laboratoire, sa gouvernance, la répartition du financement entre les pays et les partenaires privés, et le montant éventuel de l'infrastructure de calcul, qui n'est qu'à l'étude.",
+      "tweet": "🇵🇱🇪🇺👁️ INNOVATION | La Pologne et six autres pays européens lancent une initiative d'intelligence artificielle dotée de plus d'un milliard d'euros.\n\nSelon le ministère polonais du Numérique, le laboratoire doit être opérationnel en 2027.",
+      "tweetEn": "🇵🇱🇪🇺👁️ INNOVATION | Poland and six other European countries are launching an artificial intelligence initiative with more than €1 billion for its first phase.\n\nAccording to Poland's Ministry of Digital Affairs, the research lab is due to be operational in 2027.",
+      "image": null,
+      "apercu": {
+        "url": "https://www.gov.pl/photo/format/0e1075cd-e768-4fcc-b4cf-b60b21878c83/resolution/1328x560",
+        "page": "https://www.gov.pl/web/cyfryzacja/polska-wsrod-liderow-europejskiej-ai-powstaje-european-future-ai-initiative",
+        "media": "Ministère polonais du Numérique (gov.pl), communiqué",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "pologne",
+      "territoire": "etranger",
+      "lieu": "Paris (Tech Creators Summit)",
+      "province": null,
+      "pays": "France",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "categorie": "innovation",
+      "acteurs": [
+        "Ministère polonais du Numérique",
+        "Commission européenne",
+        "AMD",
+        "Schwarz Digits"
+      ],
+      "cibles": [
+        "Recherche en intelligence artificielle en Europe"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le communiqué consulté ne précise ni le lieu du laboratoire ni la répartition du milliard d'euros entre les pays et l'Union.",
+        "L'infrastructure de calcul de 100 millions d'heures de GPU par an n'est qu'à l'étude, sans montant précisé dans le communiqué consulté."
+      ],
+      "hypotheses": [
+        "Politique industrielle ordinaire : soutien public à la recherche et à la souveraineté technologique, sans menace étrangère désignée dans le texte.",
+        "Annonce de principe : le calendrier de 2027 et les montants pourraient évoluer avant la mise en place effective du laboratoire."
+      ],
+      "dossier": null,
+      "tags": [
+        "intelligence artificielle",
+        "Europe",
+        "recherche",
+        "EFAI"
+      ],
+      "sources": [
+        {
+          "titre": "Polska wśród liderów europejskiej AI. Powstaje European Future AI Initiative (communiqué, en polonais)",
+          "media": "Ministère polonais du Numérique (gov.pl), communiqué",
+          "url": "https://www.gov.pl/web/cyfryzacja/polska-wsrod-liderow-europejskiej-ai-powstaje-european-future-ai-initiative",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.370Z",
+      "maj": "2026-12-05T01:49:18.741Z"
     },
     {
       "id": "2026-12-02-etats-unis-audience-congres-cyberincidents-ia-openai-hugging-face",
@@ -48051,6 +48749,75 @@
       "tweetEn": "🇬🇧👁️ SECURITY | According to the PSNI, a viable explosive device sent through the post was aimed at a serving police officer in Derry.\n\nAt least 14 homes were evacuated.\n\nThe PSNI says a strong line of inquiry points to dissident republicans."
     },
     {
+      "id": "2026-12-03-il-tsahal-ordres-restriction-zones-fermees",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Israël : des ordres de restriction seront signés contre des violations de zones militaires fermées",
+      "resume": "Le 3 décembre 2026, le porte-parole de Tsahal, la police et le Shin Bet publient un communiqué commun : des ordres de restriction seront signés contre les personnes qui violent des ordres de zone militaire fermée imposés à des foyers de violence. Selon le communiqué, 11 ordres ont été signés et remis à 9 suspects. Le texte ne précise ni les zones ni la durée des mesures.",
+      "details": "Le communiqué. Le message est publié le 3 décembre 2026 à 10 h 44 (UTC) sur le canal Telegram officiel de Tsahal, au nom du porte-parole, de la police et du Shin Bet. Il annonce qu'à partir de ce jeudi des ordres de restriction sanctionneront les violations d'un ordre de zone militaire fermée imposé à des foyers de violence.\n\nLa mesure. Selon le communiqué, la procédure a été préparée ces dernières semaines par le commandant du Commandement central, le commandant du district de Samarie-Judée et le Shin Bet, avec un avis juridique. Les ordres éloignent les suspects de ces foyers, parfois de plusieurs zones de Judée-Samarie, voire de toute la région, pour des durées variables.\n\nLes suspects. Neuf personnes ont reçu les 11 ordres signés. Selon le communiqué, elles avaient été arrêtées la semaine précédente sur renseignement du Shin Bet, puis libérées par la justice sous des conditions restrictives.\n\nLes motifs. Le communiqué cite le risque pour la sécurité, les atteintes à l'ordre public et des incidents violents. Il inscrit la mesure dans l'extension des actions contre la criminalité nationaliste et la violence extrême, et la présente comme un élargissement des outils disponibles.\n\nInconnus. Le communiqué ne nomme pas les zones précises, ne donne pas la durée des ordres et ne détaille pas les conditions imposées aux suspects libérés. Il ne chiffre pas les incidents.",
+      "tweet": "🇮🇱👁️ SÉCURITÉ | Tsahal, la police et le Shin Bet annoncent des ordres de restriction pour violation de zones militaires fermées, dans des foyers de violence.\n\nSelon leur communiqué commun, 11 ordres ont été signés et remis à 9 suspects.",
+      "tweetEn": "🇮🇱👁️ SECURITY | The IDF, police and the Shin Bet announced restriction orders against people who violate closed military zone orders at violent hotspots.\n\nA joint statement said 11 orders had been signed and handed to 9 suspects.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/a2TgDUrsPedW9713ocmwbwChnvY-rxSVmVniIG9x-1XzOc-gWpG0wSahDblBoH72tsrg0_xJK79UcotQrlC0iPr2Cw-ImH1iQ1lUqNsJic2VrajkXk18LoHVs77XlrAfykTisBJxsymjurOeKJLefa9Q1aLOGqeI-mfw6wE69mnFVtqnJopw1NzrFK7iVqvStkQ_eiTXdl72-7SVJh_WOPGhSUPd4BFZNRj9UzORaN1HR1lmQY6qX9TBsg62PyabhjlVF1nHdB_7zFdKMNfCiz3ACONqd2Mmx4P7FNdHWCwfj6pgesicMyhvdEcUgZ9IWK5ZVDkgY_PgceHzZpIxqQ.jpg",
+        "page": "https://t.me/idf_telegram/25767",
+        "media": "Tsahal, Telegram officiel",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "israel",
+      "territoire": "interieur",
+      "lieu": "Judée-Samarie (Cisjordanie)",
+      "province": null,
+      "pays": "Israël",
+      "lat": 32,
+      "lon": 35.3,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Tsahal",
+        "Police israélienne",
+        "Shin Bet"
+      ],
+      "cibles": [
+        "Foyers de violence en Judée-Samarie",
+        "Suspects visés par les ordres"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le communiqué ne précise pas comment les ordres s'articulent avec les conditions que la justice a déjà imposées aux suspects libérés.",
+        "Les zones et la durée restent floues : les mesures sont décrites en termes généraux, sans liste.",
+        "Le communiqué ne chiffre ni les incidents ni le nombre de foyers visés."
+      ],
+      "hypotheses": [
+        "Un outil administratif complémentaire aux poursuites pénales, qui éloigne sans procès pour chaque suspect.",
+        "Une réponse à une hausse d'incidents violents que le communiqué ne détaille pas."
+      ],
+      "dossier": null,
+      "tags": [
+        "Tsahal",
+        "Shin Bet",
+        "ordres de restriction",
+        "Judée-Samarie",
+        "violence extrémiste"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué conjoint du porte-parole de Tsahal, de la police et du Shin Bet (message Telegram)",
+          "media": "Tsahal, Telegram officiel",
+          "url": "https://t.me/idf_telegram/25767",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:49:18.940Z"
+    },
+    {
       "id": "2026-12-03-iran-germano-iranien-prison-visite-famille",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -48490,6 +49257,78 @@
       "tweetEn": "🇲🇽🇷🇺👁️ WAR | A citizen council in Mexico City says more than 80 Mexicans were recruited for military roles in the Russia-Ukraine war after responding to fake job offers.\n\nThe council relies on reports and testimony."
     },
     {
+      "id": "2026-12-03-no-nsm-cryptographie-post-quantique-niveau-cyber-eleve",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Norvège : l'autorité de sécurité nationale demande une transition rapide vers la cryptographie post-quantique",
+      "resume": "Le 3 décembre 2026, l'autorité norvégienne de sécurité nationale (NSM) recommande à toutes les entreprises de commencer immédiatement à remplacer leurs solutions de cryptographie par une version post-quantique, qu'elle relie aux progrès récents de l'intelligence artificielle. Elle indique avoir porté le niveau national de cyberrisque à « élevé ». Elle estime toutefois qu'il n'existe pas de menace immédiate pour les algorithmes cryptographiques couramment utilisés.",
+      "details": "Chronologie. La page de l'autorité est publiée le 3 décembre 2026 et mise à jour le 4 décembre 2026.\n\nLe constat. Selon la NSM, des modèles d'intelligence artificielle ont récemment résolu des problèmes complexes en mathématiques et en informatique. Elle juge que ces progrès touchent la cryptographie qui protège les systèmes numériques, et que le délai de migration vers une cryptographie post-quantique est nettement plus court qu'on ne le supposait. Son directeur, Arne Christian Haugstøyl, le dit dans le communiqué.\n\nLes mesures demandées. La NSM recommande quatre étapes : évaluer le risque pour l'organisation; inventorier ses systèmes et son usage de la cryptographie; établir une stratégie de migration; migrer en priorité les systèmes critiques, en isolant ceux qui sont difficiles à mettre à jour. Elle insiste sur les signatures et l'authentification des logiciels : des algorithmes vulnérables empêcheraient de se fier à l'origine des mises à jour, et une faille durable pourrait exiger le remplacement manuel de matériels.\n\nLe niveau de cyberrisque. La NSM indique avoir relevé le niveau national de cyberrisque à « élevé » pour pousser à la mise à jour des systèmes informatiques.\n\nLes autres autorités. Selon la NSM, l'Agence de sécurité nationale américaine (NSA) et le Centre national de cybersécurité britannique (NCSC) ont récemment recommandé avec insistance une action immédiate, en s'appuyant sur des découvertes faites par les principaux modèles d'IA. La page ne décrit pas ces découvertes.\n\nCe qui reste inconnu. La NSM annonce une feuille de route nationale pour la transition, avec des échéances recommandées, « dans un court délai ». Le texte ne décrit pas les découvertes évoquées et ne cite aucune faille précise.",
+      "tweet": "🇳🇴👁️ INNOVATION | L'autorité norvégienne de sécurité nationale demande de passer dès maintenant à la cryptographie post-quantique.\n\nElle invoque les progrès de l'IA et estime qu'aucune menace immédiate ne pèse sur les algorithmes actuels.",
+      "tweetEn": "🇳🇴👁️ INNOVATION | Norway's National Security Authority urges businesses to move to post-quantum cryptography now, citing advances in AI.\n\nIt raised the national cyber risk level to 'high' but says there is no immediate threat to algorithms in common use.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/IQM_Quantum_Computer_Espoo_Finland.jpg/1280px-IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:IQM_Quantum_Computer_Espoo_Finland.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Ragsxl",
+        "alt": "Ordinateur quantique de la société IQM installé à Espoo, en Finlande : cryostat doré et câbles, sur fond sombre."
+      },
+      "apercu": {
+        "url": "https://nsm.no/getfile.php/136722-1631778849/nsm/filer/bildegalleri/bilder-fra-fotograf-september-2021/nsm-880-jpg-optimized-original.jpg",
+        "page": "https://nsm.no/aktuelt/nsm-anbefaler-en-rask-overgang-til-kvantesikker-kryptografi",
+        "media": "NSM (Autorité norvégienne de sécurité nationale)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "norvege",
+      "territoire": "interieur",
+      "lieu": "Norvège",
+      "province": null,
+      "pays": "Norvège",
+      "lat": null,
+      "lon": null,
+      "categorie": "innovation",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Entreprises et administrations norvégiennes",
+        "Logiciels signés et systèmes d'authentification"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "La NSM relève le niveau de cyberrisque sans nommer de menace précise ni d'auteur, tout en estimant qu'il n'existe pas de menace immédiate contre les algorithmes en usage.",
+        "L'urgence repose sur des découvertes d'IA décrites seulement de façon générale; la page ne donne ni leur nature ni leur source."
+      ],
+      "hypotheses": [
+        "Avis préventif, dans le prolongement d'une recommandation coordonnée avec des partenaires (NSA, NCSC), sans incident constaté en Norvège dans la page.",
+        "Relèvement de niveau utilisé pour mobiliser les organisations sur la migration, plutôt que pour signaler une attaque en cours."
+      ],
+      "dossier": null,
+      "tags": [
+        "cryptographie post-quantique",
+        "intelligence artificielle",
+        "cyberrisque",
+        "NSM",
+        "Norvège"
+      ],
+      "sources": [
+        {
+          "titre": "NSM anbefaler en rask overgang til kvantesikker kryptografi",
+          "media": "NSM (Autorité norvégienne de sécurité nationale)",
+          "url": "https://nsm.no/aktuelt/nsm-anbefaler-en-rask-overgang-til-kvantesikker-kryptografi",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.372Z",
+      "maj": "2026-12-05T01:49:19.899Z"
+    },
+    {
       "id": "2026-12-03-no-pst-storskog-avertissement",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -48629,6 +49468,69 @@
       "cree": "2026-12-04T19:44:08.823Z",
       "maj": "2026-12-04T19:44:08.823Z",
       "tweetEn": "🇺🇸🇮🇷👁️ WAR | The US military says it destroyed a second Iranian sea drone that was attempting to lay mines in the Strait of Hormuz.\n\nThe statement attributes the drone to the Islamic Revolutionary Guard Corps. The first one was destroyed on November 29."
+    },
+    {
+      "id": "2026-12-03-pl-plan-national-cryptographie-postquantique",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Pologne : le gouvernement publie un plan national de migration vers la cryptographie post-quantique",
+      "resume": "Le 3 décembre 2026, le plénipotentiaire du gouvernement pour la cybersécurité (Pełnomocnik Rządu ds. Cyberbezpieczeństwa) a publié une recommandation intitulée « Krajowy plan migracji do kryptografii postkwantowej » (plan national de migration vers la cryptographie post-quantique), selon la page officielle du ministère de la Numérisation. Le texte fixe des mesures techniques et organisationnelles pour renforcer la sécurité des systèmes d'information des entités du système national de cybersécurité face aux menaces liées aux ordinateurs quantiques.",
+      "details": "Chronologie. La page officielle porte la date du 3 décembre 2026. Elle présente la recommandation comme un outil pour aider les entités du système national de cybersécurité à remplir les obligations de la loi sur ce système. Elle la rattache à la stratégie polonaise de cybersécurité et aux orientations européennes sur un déploiement coordonné de la cryptographie post-quantique.\n\nContenu. Selon la page, le plan vise d'abord à se prémunir contre la mise hors d'usage des algorithmes classiques de cryptographie asymétrique, en particulier contre la collecte de données chiffrées aujourd'hui pour être déchiffrées plus tard (« harvest now, decrypt later »). Il oriente le déploiement de mécanismes de cryptographie post-quantique et quantique, et recommande de concevoir les nouveaux systèmes selon le principe de crypto-agilité, c'est-à-dire la capacité de changer facilement d'algorithme.\n\nQui dit quoi. L'émetteur est le plénipotentiaire du gouvernement pour la cybersécurité. La page est diffusée par le ministère de la Numérisation. Le document est qualifié de recommandation.\n\nÉtat. Aucune procédure judiciaire ni sanction n'est en jeu : il s'agit d'un document de politique publique.\n\nInconnus. La page ne donne aucune échéance. Le document PDF joint à la page, qui contient le détail des mesures, n'a pas été examiné pour cette fiche : la liste précise des entités visées et les délais restent à vérifier.",
+      "tweet": "🇵🇱👁️ INNOVATION | La Pologne publie un plan pour passer à une cryptographie résistante aux ordinateurs quantiques.\n\nDaté du 3 décembre, il vise les entités du système national de cybersécurité, selon la page officielle.",
+      "tweetEn": "🇵🇱👁️ INNOVATION | Poland has published a national plan to move to post-quantum cryptography. According to the official page of the Ministry of Digital Affairs, the document dated 3 December 2026 targets entities in the national cybersecurity system.",
+      "image": null,
+      "apercu": {
+        "url": "https://www.gov.pl/photo/format/8cb92c66-9e82-418f-b6d9-b29e5d23f53f/resolution/1328x560",
+        "page": "https://www.gov.pl/web/cyfryzacja/krajowy-plan-migracji-do-kryptografii-postkwantowej",
+        "media": "gov.pl, ministère de la Numérisation",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "pologne",
+      "territoire": "interieur",
+      "lieu": "",
+      "province": null,
+      "pays": "Pologne",
+      "lat": null,
+      "lon": null,
+      "categorie": "innovation",
+      "acteurs": [
+        "Gouvernement polonais (plénipotentiaire pour la cybersécurité)"
+      ],
+      "cibles": [
+        "Entités du système national de cybersécurité"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "La page ne fixe pas d'échéance de migration ; les délais figurent peut-être dans le PDF, non examiné."
+      ],
+      "hypotheses": [
+        "Une préparation de long terme, dans le même mouvement que l'appel de la NSA américaine du 2 décembre 2026 à accélérer la transition post-quantique.",
+        "Une mise à jour de doctrine courante, qui n'annonce aucun incident ni menace précise visant la Pologne."
+      ],
+      "dossier": null,
+      "tags": [
+        "cryptographie post-quantique",
+        "cybersécurité",
+        "crypto-agilité",
+        "système national de cybersécurité"
+      ],
+      "sources": [
+        {
+          "titre": "Krajowy plan migracji do kryptografii postkwantowej : recommandation du plénipotentiaire du gouvernement pour la cybersécurité, 3 décembre 2026",
+          "media": "gov.pl, ministère de la Numérisation",
+          "url": "https://www.gov.pl/web/cyfryzacja/krajowy-plan-migracji-do-kryptografii-postkwantowej",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:49:18.849Z"
     },
     {
       "id": "2026-12-03-pl-starlink-suspects-turcs-extrades",
@@ -49574,6 +50476,73 @@
       "tweetEn": "🇺🇦🇺🇸👁️ INTERFERENCE | A Ukrainian center says Marco Rubio voiced concern about the war spreading. It adds that RT's Spanish-language version presents his remarks as a condemnation of Kyiv's strikes.\n\nThe center counted 388 similar posts in a single day."
     },
     {
+      "id": "2026-12-03-ua-sabotage-voies-ferrees-condamnation-15-ans",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : 15 ans de prison pour des incendies de signalisation ferroviaire que le parquet attribue aux services russes",
+      "resume": "Le 3 décembre 2026, le parquet régional de Tcherkassy annonce la condamnation d'un homme à 15 ans de détention, avec confiscation de biens. Selon le parquet, il a mis le feu à deux armoires de signalisation ferroviaire en décembre 2023 et en janvier 2024, pour un représentant des services spéciaux russes contacté via Telegram, contre rémunération. Le jugement n'est pas définitif.",
+      "details": "Les faits reprochés. Selon le communiqué, deux incendies d'armoires de relais de la signalisation ferroviaire ont eu lieu, en décembre 2023 et en janvier 2024. Le lieu précis n'est pas indiqué. L'homme aurait filmé ses actes et envoyé les vidéos à son donneur d'ordres.\n\nLa qualification. Le parquet retient le sabotage commis sous loi martiale (article 113, partie 2, du Code pénal ukrainien). Il aurait accepté, contre rémunération, des missions confiées par un représentant des services spéciaux russes, contacté via Telegram.\n\nLa procédure. Le communiqué ne nomme ni l'accusé ni le tribunal. Il indique que le parquet régional de Tcherkassy a soutenu l'accusation. Le jugement peut faire l'objet d'un recours.\n\nCe qui reste inconnu. Le lieu des incendies, l'identité de l'accusé, la date du jugement et celle du représentant des services russes ne sont pas donnés. Le lien avec la Russie repose sur ce que dit le parquet; le texte du jugement n'a pas été consulté.",
+      "tweet": "🇺🇦👁️ SABOTAGE | Un homme est condamné à 15 ans de prison pour l'incendie de deux armoires de signalisation ferroviaire, selon le parquet de Tcherkassy.\n\nIl aurait agi contre paiement pour des services russes. Le jugement n'est pas définitif.",
+      "tweetEn": "🇺🇦👁️ SABOTAGE | A man has been sentenced to 15 years in prison for setting fire to two railway signalling cabinets, according to the Cherkasy prosecutor's office.\n\nHe allegedly acted for pay on behalf of Russian special services. The verdict is not final.",
+      "image": null,
+      "apercu": {
+        "url": "https://chk.gp.gov.ua/img/gpu_gerb_100x100px.jpg",
+        "page": "https://chk.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436555",
+        "media": "Parquet régional de Tcherkassy (Ukraine)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Ukraine (lieu non précisé)",
+      "province": null,
+      "pays": "Ukraine",
+      "lat": null,
+      "lon": null,
+      "categorie": "sabotage-infrastructure",
+      "acteurs": [
+        "Services spéciaux russes (selon le parquet)",
+        "Homme condamné, identité non publiée"
+      ],
+      "cibles": [
+        "Signalisation ferroviaire (armoires de relais)"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le communiqué ne localise pas les incendies et ne nomme pas l'accusé : impossible de les rattacher à d'autres affaires de sabotage ferroviaire sans le texte du jugement.",
+        "Le lien avec les services russes repose sur ce que dit le parquet et sur des échanges via Telegram, sans détail publié au-delà de ces éléments.",
+        "Le jugement n'est pas définitif : la qualification et le lien russe peuvent être contestés en appel."
+      ],
+      "hypotheses": [
+        "Acte isolé de vandalisme ou de vol, sans commanditaire : le communiqué ne détaille pas ce qui écarte cette hypothèse.",
+        "Rémunération versée par un intermédiaire sans lien avec les services russes, lien que le parquet ne retient pas."
+      ],
+      "dossier": null,
+      "tags": [
+        "sabotage",
+        "signalisation ferroviaire",
+        "loi martiale",
+        "Telegram",
+        "Tcherkassy"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué du parquet régional de Tcherkassy : condamnation à 15 ans pour incendie de matériel ferroviaire (titre original en ukrainien)",
+          "media": "Parquet régional de Tcherkassy (Ukraine)",
+          "url": "https://chk.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436555",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:19.271Z"
+    },
+    {
       "id": "2026-12-03-ua-sbu-blogueur-kramatorsk-frappes",
       "date": "2026-12-03",
       "date_precision": "jour",
@@ -49636,6 +50605,71 @@
       "cree": "2026-12-04T05:18:09.068Z",
       "maj": "2026-12-04T05:18:19.883Z",
       "tweetEn": "🇺🇦🇷🇺👁️ ESPIONAGE | Ukraine's SBU security service says the administrator of a Kramatorsk Telegram channel is accused of posting Ukrainian army positions to guide Russian strikes.\n\nThe charge carries up to eight years in prison. The SBU is the only source."
+    },
+    {
+      "id": "2026-12-03-ua-taneco-nijnekamsk-frappe-drones",
+      "date": "2026-12-03",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Russie : les forces ukrainiennes de drones disent avoir frappé la raffinerie Taneco au Tatarstan",
+      "resume": "Le 3 décembre 2026, les forces ukrainiennes de systèmes sans pilote annoncent sur Telegram avoir frappé la raffinerie Taneco, à Nijnekamsk, au Tatarstan. Selon leur message, l'opération a été menée par un centre de drones avec les forces d'opérations spéciales. Le message ne précise ni le nombre ni le type de drones, et l'ampleur des dégâts reste à établir.",
+      "details": "Ce que dit le message. Publié le 3 décembre 2026 sur le canal officiel de l'unité, sous le mot-clé #DeepStrike. Il décrit Taneco comme une raffinerie du groupe Tatneft, qui produit du carburant et d'autres produits pétroliers, située à plus de 1 000 km de la frontière ukrainienne.\n\nCe qui manque. Aucun bilan, aucun chiffre sur les dégâts, aucune image de la frappe. Aucune confirmation des autorités russes ou de l'entreprise n'est citée, et le message ne renvoie à aucune source extérieure.\n\nSource retenue. Le message lui-même est la seule source d'origine de cette fiche; aucun autre rapport sur cette frappe n'a été recoupé.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | Les forces ukrainiennes de systèmes sans pilote disent avoir frappé la raffinerie Taneco, à Nijnekamsk (Tatarstan), le 3 décembre.\n\nLeur message ne précise pas l'ampleur des dégâts. Aucune confirmation indépendante.",
+      "tweetEn": "🇺🇦🇷🇺👁️ WAR | Ukraine's unmanned systems forces say they struck the Taneco refinery in Nizhnekamsk, Tatarstan, on December 3.\n\nAccording to their Telegram post, the extent of the damage is still being assessed. No independent confirmation is cited.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/KtQ5Qmhng9PzMCBjLF3_DMSwLQKS708mcIr21nmM5KNdI5cG9A0iip5yQBkrPQ4GfNF8gq-SqVsrGnXZr-iMavPiqyH-Hv8SPoyxjMwMIexprfAzglhoHoQine-KRGj3pVn4HGIXq6xZuz3vw-3Rymc2hmAcXR7NiUG2CUe8UNkH8nYoNTlhf9zIRGy3jwm-12afOzMD_vrVrDqBNp0eeJILl-jX7xP-FmtlRvxWo-VmwHps0oHSbz4FkTQFt1B2SbFdpV8ex1MdL1_1NzmiJVgZTcxiCbg6cn_tRRUWNn5cES92CLb-FalLfuha53SAmDiQXH_KJ6I6aEA1SvUwag.jpg",
+        "page": "https://t.me/usf_army/2675",
+        "media": "Forces de systèmes sans pilote (Ukraine), Telegram",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "interieur",
+      "lieu": "Nijnekamsk (Tatarstan)",
+      "province": null,
+      "pays": "Russie",
+      "lat": 55.63,
+      "lon": 51.82,
+      "categorie": "guerre",
+      "acteurs": [
+        "Forces ukrainiennes de systèmes sans pilote (revendication)"
+      ],
+      "cibles": [
+        "Raffinerie Taneco (groupe Tatneft), Nijnekamsk"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Le message ne donne ni bilan, ni nombre ni type de drones, ni image de la frappe.",
+        "La frappe n'est attestée que par l'unité qui la revendique; aucune autre source n'est citée."
+      ],
+      "hypotheses": [
+        "Les dégâts peuvent être limités, l'unité ne donnant que des premières informations.",
+        "Une confirmation de l'entreprise ou des autorités russes peut venir plus tard; aucune n'est connue à la date de la fiche."
+      ],
+      "dossier": null,
+      "tags": [
+        "raffinerie",
+        "drones",
+        "Tatarstan",
+        "Tatneft",
+        "frappe en profondeur"
+      ],
+      "sources": [
+        {
+          "titre": "Message n° 2675 du canal Telegram des forces de systèmes sans pilote (usf_army)",
+          "media": "Forces de systèmes sans pilote (Ukraine), Telegram",
+          "url": "https://t.me/usf_army/2675",
+          "date": "2026-12-03",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.371Z",
+      "maj": "2026-12-05T01:49:19.175Z"
     },
     {
       "id": "2026-12-03-uk-interdiction-rancons",
@@ -51408,6 +52442,66 @@
       "tweetEn": "🇷🇺👁️ WAR | According to an OSINT analysis by Astra, drones hit the Sverdlov plant in Dzerzhinsk and the 53rd arsenal of Russia's Defence Ministry.\n\nThe source reviewed gives no official toll."
     },
     {
+      "id": "2026-12-04-fi-intrusions-agents-ia-traficom",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Finlande : des intrusions informatiques menées avec des agents d'IA ont aussi été constatées, selon Traficom",
+      "resume": "Le 4 décembre 2026, l'agence finlandaise des transports et des communications, Traficom, indique que des violations de données ont été constatées en Finlande et que des attaquants y ont utilisé des agents d'intelligence artificielle. Elle parle de quelques intrusions, sans chiffre précis, et ne nomme aucun auteur pour la Finlande. Selon l'agence, ces agents peuvent automatiser plusieurs étapes d'une attaque, ce qui réduit le temps dont disposent les organisations pour détecter l'intrusion et y réagir.",
+      "details": "Le fait. Selon le communiqué de Traficom publié le 4 décembre 2026, quelques intrusions de ce type ont été relevées en Finlande. Le texte ne décrit aucun cas précis : ni secteur touché, ni date, ni données concernées, ni mode opératoire détaillé.\n\nL'outil cité. Traficom mentionne ARTEX, un outil conçu à l'origine pour des tests d'intrusion autorisés. Selon l'agence, les attaquants s'en servent pour la reconnaissance, l'exploitation de vulnérabilités, le craquage de mots de passe et le vol de données. Elle s'appuie sur Microsoft, selon qui cet outil sert à la fois à des acteurs soutenus par des États et à des groupes criminels. Le texte ne dit pas que cet outil est en cause dans les intrusions finlandaises.\n\nRecommandations. Traficom conseille de réduire la surface d'attaque en supprimant les services inutiles exposés sur Internet, de mettre rapidement les systèmes à jour, et de ne pas laisser d'identifiants ou de clés dans des dépôts de code accessibles au public. Un expert de l'agence, Roni Kokkola, estime que la défense doit aller aussi vite que les attaques.\n\nCe qui reste inconnu. Le nombre exact d'intrusions, leur nature, les auteurs, les organisations visées, le rôle précis des agents d'IA dans chaque cas. Le communiqué renvoie aussi à un bulletin hebdomadaire du centre national de cybersécurité finlandais, qui n'a pas été lu pour cette fiche.",
+      "tweet": "🇫🇮👁️ CYBER | Des intrusions informatiques menées avec des agents d'IA ont été constatées en Finlande, selon Traficom.\n\nCes outils automatisent plusieurs étapes d'une attaque, dit l'agence. Elle ne précise ni le nombre de cas ni les auteurs.",
+      "tweetEn": "🇫🇮👁️ CYBER | Cyber intrusions carried out with AI agents have been observed in Finland, the Traficom agency said.\n\nThe agency says such tools automate several stages of an attack. It did not give the number of cases or name any perpetrators.",
+      "image": null,
+      "apercu": null,
+      "veille": "finlande",
+      "territoire": "cyber",
+      "lieu": "Finlande (lieu non précisé)",
+      "province": null,
+      "pays": "Finlande",
+      "lat": 61.92,
+      "lon": 25.75,
+      "categorie": "cyber",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Organisations en Finlande (non précisées)"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le communiqué parle de quelques intrusions sans chiffre, sans date et sans cas décrit : le fait finlandais repose sur l'affirmation de l'agence seule.",
+        "Aucun auteur n'est nommé pour la Finlande. Les exemples d'acteurs étatiques et criminels viennent d'un rapport de Microsoft cité, non d'un constat finlandais détaillé."
+      ],
+      "hypotheses": [
+        "Un message de prévention : l'agence signale une tendance générale plutôt qu'un incident précis, ce qui explique le peu de détails publiés.",
+        "Des intrusions de cybercriminalité ordinaire, où l'agent d'IA ne serait qu'un outil parmi d'autres.",
+        "Des acteurs étrangers ou criminels non identifiés; rien dans le communiqué n'indique un acteur étatique en Finlande."
+      ],
+      "dossier": null,
+      "tags": [
+        "cyber",
+        "intelligence artificielle",
+        "Traficom",
+        "violation de données",
+        "Finlande"
+      ],
+      "sources": [
+        {
+          "titre": "Des intrusions réalisées avec des agents d'IA ont aussi été observées en Finlande (Traficom, actualités, en finnois)",
+          "media": "Traficom (agence finlandaise des transports et des communications), actualités",
+          "url": "https://www.traficom.fi/fi/uutiset/tekoalyagenttien-avulla-tehtyja-tietomurtoja-havaittu-myos-suomessa",
+          "date": "2026-12-04",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.372Z",
+      "maj": "2026-12-05T01:48:56.372Z"
+    },
+    {
       "id": "2026-12-04-floride-soutien-cartel-jalisco-vehicules-voles",
       "date": "2026-12-04",
       "date_precision": "jour",
@@ -51477,6 +52571,105 @@
       "cree": "2026-12-04T19:44:08.826Z",
       "maj": "2026-12-04T19:44:08.826Z",
       "tweetEn": "🇺🇸🇲🇽👁️ TERRORISM | A Florida man is accused of supplying stolen vehicles to a Mexican cartel designated as a terrorist organization.\n\nAccording to the indictment, he allegedly delivered three vehicles to accomplices in Mexico in exchange for cash."
+    },
+    {
+      "id": "2026-12-04-fr-convocation-charge-affaires-russe-fausse-conversation",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "La France convoque le chargé d'affaires de Russie après une fausse conversation attribuée à Macron et Burnham",
+      "resume": "Le 4 décembre 2026, le ministère des Affaires étrangères a convoqué le chargé d'affaires de l'ambassade de Russie à Paris, à la demande du ministre Jean-Noël Barrot. Selon le communiqué du ministère, la Russie a exploité « un faux grossier » relatif à une prétendue conversation entre le président de la République et le premier ministre britannique Andy Burnham. Paris et Londres démentent que cet appel ait eu lieu.",
+      "details": "La convocation. Le communiqué du ministère, daté du 4 décembre 2026, reproche à la Russie d'avoir exploité une fausse conversation. Il y voit une manœuvre destinée à affaiblir le soutien français à l'Ukraine. Il ne nomme ni Emmanuel Macron ni Andy Burnham.\n\nLe même jour. Dans une déclaration conjointe, l'Élysée et Downing Street démentent l'existence de cet appel. Moscou avait convoqué la veille, le 3 décembre, les ambassadeurs de France et du Royaume-Uni au sujet du même document.\n\nLa position russe. Le 4 décembre, le porte-parole du Kremlin, Dmitri Peskov, a déclaré lors d'un point de presse ne pas douter de la véracité de cette conversation. Ses propos sont relayés par l'ambassade de Russie aux États-Unis sur Telegram.\n\nLe document. Les communiqués lus ne présentent ni enregistrement ni original. Le texte attribué au président et au premier ministre britannique n'est pas repris ici.\n\nInconnus. Les sources lues ne disent pas qui a fabriqué le document, ni quand il a circulé pour la première fois. Elles ne permettent pas de trancher entre la version russe et le démenti franco-britannique.",
+      "tweet": "🇫🇷🇷🇺👁️ INGÉRENCE | Paris convoque le chargé d'affaires russe après une fausse conversation attribuée à Macron et Burnham.\n\nSelon le ministère des Affaires étrangères, la Russie a exploité « un faux grossier ». Paris et Londres démentent l'appel.",
+      "tweetEn": "🇫🇷🇷🇺👁️ INTERFERENCE | France summons Russia's chargé d'affaires over a fake conversation attributed to Macron and Burnham.\n\nThe foreign ministry says Russia exploited \"a gross fake.\" Paris and London deny the call took place.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Minist%C3%A8re_fran%C3%A7ais_des_Affaires_Etrang%C3%A8res_et_Europ%C3%A9ennes_Quai_d%27Orsay_Paris.jpg/1280px-Minist%C3%A8re_fran%C3%A7ais_des_Affaires_Etrang%C3%A8res_et_Europ%C3%A9ennes_Quai_d%27Orsay_Paris.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Minist%C3%A8re_fran%C3%A7ais_des_Affaires_Etrang%C3%A8res_et_Europ%C3%A9ennes_Quai_d%27Orsay_Paris.jpg",
+        "licence": "CC0",
+        "credit": "Jebulon",
+        "alt": "Façade du ministère des Affaires étrangères, quai d'Orsay, à Paris."
+      },
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/XaacM38kNyjpFkClRHXJv9NBAU9ggxPP3NlRl67e4yuLeA8qhepiVnzsp8Mn9JoKcGI-246nNbXwtchxwRXINsn2WLfSciSiTs4DgUgYMrOdOU74e3bGXWxn4DdFYY7ZiAqtIDJaQd3SfQi1LXOZFTxsLwW9iivscFhFGzLhfMGe9aO_eOCgAbREJnKujuMwQT2Fn5t08LmCt8wiYHqpukrAOrkw6YTR8m0KI8u121lgg4RAhMl5_HBe7eVVaaJC9dk8PRpNLpxFU1cV1KSW3ha3Y2ZaxA9awTmvFg0w8MIMRoJd-mm_NlOpwB1LRHlHoo_Qz8bw7tJaN2e1qaGu0g.jpg",
+        "page": "https://t.me/EmbUSA/11502",
+        "media": "Ambassade de Russie aux États-Unis (Telegram)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "france",
+      "territoire": "mixte",
+      "lieu": "Paris",
+      "province": null,
+      "pays": "France",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie (exploitation présumée de la fausse conversation, selon le communiqué du ministère français)",
+        "Inconnu (auteur de la fausse conversation)"
+      ],
+      "cibles": [
+        "Emmanuel Macron",
+        "Andy Burnham",
+        "Soutien européen à l'Ukraine"
+      ],
+      "statut": "dementi",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Moscou a convoqué deux ambassadeurs le 3 décembre sur la base d'une conversation que Paris et Londres démentent.",
+        "La Russie affirme ne pas douter de l'authenticité de cette conversation, alors que Paris et Londres la démentent.",
+        "Aucune pièce authentifiée n'est citée dans les communiqués lus, ni par Paris, ni par Moscou."
+      ],
+      "hypotheses": [
+        "Le document est un faux destiné à peser sur le soutien européen à l'Ukraine, selon le ministère français des Affaires étrangères.",
+        "Moscou a pu reprendre de bonne foi un document venu d'un tiers, sans l'avoir fabriqué.",
+        "La convocation peut n'être qu'un geste de protestation, sans suite au-delà de cette réponse."
+      ],
+      "dossier": null,
+      "tags": [
+        "Macron",
+        "Burnham",
+        "chargé d'affaires",
+        "convocation",
+        "fausse conversation",
+        "Russie",
+        "Ukraine"
+      ],
+      "sources": [
+        {
+          "titre": "Convocation du chargé d'affaires de l'ambassade de Russie (communiqué)",
+          "media": "Ministère de l'Europe et des Affaires étrangères (site officiel)",
+          "url": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/convocation-charge-d-affaires",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Déclaration conjointe de Downing Street et du Palais de l'Élysée",
+          "media": "Élysée (site officiel)",
+          "url": "https://www.elysee.fr/emmanuel-macron/2026/12/04/declaration-conjointe-de-downing-street-et-du-palais-de-lelysee",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Point de presse de Dmitri Peskov relayé par l'ambassade de Russie aux États-Unis",
+          "media": "Ambassade de Russie aux États-Unis (Telegram)",
+          "url": "https://t.me/EmbUSA/11502",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Ukraine : Paris convoque le chargé d'affaires russe à Paris",
+          "media": "Agence Anadolu",
+          "url": "https://www.aa.com.tr/fr/politique/la-france-convoque-le-charg%C3%A9-d-affaires-russe-%C3%A0-paris/4148446",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:19.110Z"
     },
     {
       "id": "2026-12-04-il-sud-syrie-tirs-zone-securite-helicopteres",
@@ -51579,6 +52772,96 @@
       "cree": "2026-12-04T15:33:56.958Z",
       "maj": "2026-12-04T18:24:58.320Z",
       "tweetEn": "🇮🇱🇸🇾👁️ WAR | The Israeli military says it struck armed suspects approaching its security zone in southern Syria.\n\nAccording to its official Telegram channel, six suspects had been identified. No casualty figures have been given."
+    },
+    {
+      "id": "2026-12-04-liban-armee-saisit-roquettes-wadi-khaled",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Liban : l'armée saisit neuf projectiles de roquettes introduits depuis la Syrie à Wadi Khaled",
+      "resume": "Selon le communiqué du commandement de l'armée libanaise daté du 4 décembre 2026, une unité de l'armée a saisi neuf projectiles de roquettes, introduits depuis le territoire syrien, dans le secteur de Chiba (Al-Shiba), à Wadi Khaled, dans le nord du pays. L'armée indique que la contrebande a eu lieu par un passage non officiel et que les recherches se poursuivent pour arrêter les personnes impliquées. Aucune arrestation n'est annoncée.",
+      "details": "Le communiqué. Le commandement de l'armée libanaise, Direction d'orientation, publie le 4 décembre 2026 un communiqué sur cette saisie. Le titre publié sur le site officiel de l'armée mentionne des obus de roquettes dans la région de Chebaa - Wadi Khaled. Le texte du communiqué, repris par l'agence Al-Markazia le même jour à 21 h 21, précise : neuf projectiles, dont deux de type Fagot et sept de type OG9, saisis dans la région de Chiba - Wadi Khaled, introduits depuis la Syrie. Les pièces ont été remises aux autorités compétentes. Le communiqué ne nomme pas le passage utilisé.\n\nCe que rapportent les médias. La chaîne LBCI, reprise par IMLebanon, décrit une seconde saisie dans une maison de Wadi Khaled : deux roquettes de type Konkurs et des obus de RPG, dont le nombre n'est pas précisé. Selon LBCI, ces armes auraient été déposées pour être remises à une autre partie, non identifiée. Al Jadeed, citant des sources militaires, écrit que des roquettes Konkurs ont été trouvées à la frontière syrienne et qu'aucune personne n'a été arrêtée. Une source de sécurité syrienne anonyme, citée par MTV, estime que les roquettes Konkurs étaient destinées à Akkar; ce point n'est pas confirmé.\n\nStatut. Saisie annoncée par l'armée libanaise. Le transfert depuis la Syrie et la destination des armes restent des affirmations, sans personne identifiée ni poursuite publiée à ce stade.\n\nInconnus. Le type et le nombre exacts des projectiles de la seconde saisie; l'identité des personnes recherchées; le passage utilisé; la destination finale des armes.",
+      "tweet": "🇱🇧👁️ GUERRE | L'armée libanaise dit avoir saisi neuf projectiles de roquettes venus de Syrie, dans le nord du pays.\n\nSelon son communiqué, les recherches se poursuivent. Aucune arrestation n'est annoncée.",
+      "tweetEn": "🇱🇧👁️ WAR | Lebanon's army says it seized nine rocket projectiles smuggled into the north of the country from Syria.\n\nIts statement says the search for those involved is ongoing. No arrests have been announced.",
+      "image": null,
+      "apercu": {
+        "url": "https://almarkazia.com/uploads/453687/kaza2ef-wadi-khaled.webp",
+        "page": "https://almarkazia.com/ar/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%85%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%88%D9%82%D9%81-%D8%B4%D8%AD%D9%86%D8%A9-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-1",
+        "media": "Al-Markazia (agence privée, arabe)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "liban",
+      "territoire": "interieur",
+      "lieu": "Chiba (Al-Shiba), Wadi Khaled, nord du Liban",
+      "province": null,
+      "pays": "Liban",
+      "lat": null,
+      "lon": null,
+      "categorie": "guerre",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Non précisé"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le communiqué repris par Al-Markazia ne mentionne que des projectiles Fagot et OG9, alors que des médias parlent de roquettes Konkurs.",
+        "La seconde saisie décrite par LBCI, dans une maison de Wadi Khaled, n'apparaît pas dans le communiqué, qui ne décrit qu'une saisie.",
+        "La page officielle consultée donne le titre et la date du communiqué, mais ni les types de projectiles ni la localité de Chiba; ces détails viennent de la reproduction par Al-Markazia."
+      ],
+      "hypotheses": [
+        "Contrebande ordinaire d'armes le long de la frontière nord-est, sans lien avec une opération organisée.",
+        "Armes destinées à une partie armée au Liban, comme le rapporte LBCI, sans identification publique.",
+        "Destination dans la région d'Akkar, avancée par une source anonyme syrienne citée par MTV, non vérifiée."
+      ],
+      "dossier": null,
+      "tags": [
+        "liban",
+        "syrie",
+        "armes",
+        "roquettes",
+        "contrebande",
+        "wadi-khaled",
+        "armee-libanaise"
+      ],
+      "sources": [
+        {
+          "titre": "الجيش يضبط قذائف صاروخية في منطقة الشيبة - وادي خالد",
+          "media": "Armée libanaise, communiqué (site officiel)",
+          "url": "https://www.lebarmy.gov.lb/ar/content/%D8%A7%D9%84%D8%AC%D9%8A%D8%B4-%D9%8A%D8%B6%D8%A8%D8%B7-%D9%82%D8%B0%D8%A7%D8%A6%D9%81-%D8%B5%D8%A7%D8%B1%D9%88%D8%AE%D9%8A%D8%A9-%D9%81%D9%8A-%D9%85%D9%86%D8%B7%D9%82%D8%A9-%D8%A7%D9%84%D8%B4%D9%8A%D8%A8%D8%A9-%D9%88%D8%A7%D8%AF%D9%8A-%D8%AE%D8%A7%D9%84%D8%AF",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "الجيش اللبناني يضبط شحنة صواريخ \"كونكورس\" مهرّبة إلى لبنان عبر معبر...",
+          "media": "Al-Markazia (agence privée, arabe)",
+          "url": "https://almarkazia.com/ar/%D9%85%D8%B9%D9%84%D9%88%D9%85%D8%A7%D8%AA-%D9%85%D8%AA%D8%AF%D8%A7%D9%88%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D8%AE%D8%A7%D8%A8%D8%B1%D8%A7%D8%AA-%D8%A7%D9%84%D9%84%D8%A8%D9%86%D8%A7%D9%86%D9%8A%D8%A9-%D8%AA%D9%88%D9%82%D9%81-%D8%B4%D8%AD%D9%86%D8%A9-%D8%B5%D9%88%D8%A7%D8%B1%D9%8A%D8%AE-1",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "الجيش يوقف شحنة صواريخ آتية من الأراضي السورية!",
+          "media": "IMLebanon (opposé au Hezbollah, arabe)",
+          "url": "https://www.imlebanon.org/2026/12/04/shipment-of-missiles/",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "صواريخ \"كونكورس\" عند الحدود.. ماذا قالت مصادر عسكرية للجديد؟",
+          "media": "Al Jadeed (média privé)",
+          "url": "https://www.aljadeed.tv/news/%d8%a3%d8%ae%d8%a8%d8%a7%d8%b1-%d9%84%d8%a8%d9%86%d8%a7%d9%86/598080/%d8%b5%d9%88%d8%a7%d8%b1%d9%8a%d8%ae-quot%d9%83%d9%88%d9%86%d9%83%d9%88%d8%b1%d8%b3quot-%d8%b9%d9%86%d8%af-%d8%a7%d9%84%d8%ad%d8%af%d9%88%d8%af-%d9%85%d8%a7%d8%b0%d8%a7-%d9%82%d8%a7%d9%84%d8%aa-%d9%85%d8%b5%d8%a7%d8%af%d8%b1-%d8%b9%d8%b3%d9%83%d8%b1%d9%8a%d8%a9-%d9%84%d9%84%d8%ac%d8%af%d9%8a%d8%af%d8%9f/ar?src=rss",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:19.317Z"
     },
     {
       "id": "2026-12-04-liban-hezbollah-manifestations-grand-serail",
@@ -52116,6 +53399,74 @@
       "tweetEn": "🇷🇺👁️ CORRUPTION | A Russian court has upheld the seizure of assets of former State Duma deputies, including 19 companies valued at 21.7 billion rubles.\n\nAccording to the court, Anatoly Voronovsky influenced road-related decisions through intermediaries."
     },
     {
+      "id": "2026-12-04-ru-desinfo-drone-ambassade-allemagne-kyiv",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : 174 publications sur un drone près de l'ambassade d'Allemagne à Kyiv, selon un centre ukrainien",
+      "resume": "Le 4 décembre 2026, le Centre ukrainien de communication stratégique et de sécurité de l'information (portail SPRAVDI) publie une analyse. Selon le centre, 174 publications sur le drone tombé près de l'ambassade d'Allemagne à Kyiv, le 2 décembre, figuraient le 3 décembre sur 46 sites en 12 langues. Deux versions circulaient : l'une mettait en doute la responsabilité de la Russie, l'autre passait sous silence les morts à Kyiv. L'ambassade de Russie à Berlin dit ne disposer d'aucune preuve documentaire de dégâts près de la mission allemande.",
+      "details": "Le fait. Le 2 décembre 2026, un drone a explosé près de l'ambassade d'Allemagne à Kyiv. Selon la page du centre, Berlin a convoqué l'ambassadeur de Russie, Sergueï Nechaïev, et le ministre de la Défense Boris Pistorius a qualifié les actions russes de dangereuses, provocatrices et inacceptables.\n\nL'analyse du centre. Le 3 décembre, le centre dit avoir recensé 174 publications sur ce sujet, sur 46 ressources et en 12 langues. Il décrit deux versions : l'une conteste la responsabilité russe dans l'attaque; l'autre passe sous silence les conséquences humaines. Selon lui, les deux relèvent de la manipulation, avec pour effet de réduire la responsabilité de Moscou, de minimiser les pertes civiles et d'affaiblir la pression de Berlin.\n\nLes réactions citées. L'ambassade de Russie à Berlin affirme qu'il n'existe pas de preuve documentaire de dégâts près de la mission allemande, ni que le drone russe en soit à l'origine. Selon le centre, elle n'a présenté aucune preuve contraire. Le réseau Pravda, cité par la page, décrit les frappes sur Kyiv comme un « chaos des transports », sans mentionner les civils tués.\n\nCe qui n'est pas établi. Le bilan humain de l'explosion près de l'ambassade n'est pas précisé. Le nombre de morts et de blessés civils à Kyiv n'est pas chiffré. La liste des 46 ressources et la méthode de comptage ne sont pas détaillées dans la page.\n\nConstat propre. La page est l'analyse d'un centre ukrainien. Ses chiffres n'ont pas été recoupés ici.",
+      "tweet": "🇺🇦🇷🇺👁️ INGÉRENCE | Près de l'ambassade d'Allemagne à Kyiv, un drone a explosé; des publications mettent en doute le rôle de Moscou.\n\nSelon un centre ukrainien, 174 publications ont été recensées le 3 décembre, sur 46 sites.",
+      "tweetEn": "🇺🇦🇷🇺👁️ INTERFERENCE | After a drone exploded near the German embassy in Kyiv, some posts questioned Moscow's role. Ukraine's Centre for Strategic Communication recorded 174 posts on December 3, across 46 sites in 12 languages.",
+      "image": null,
+      "apercu": {
+        "url": "https://spravdi.org/wp-content/uploads/2026/12/rosiya-zaperechuye-udar-bilya-posolstva-nimechchyny-ta-zamovchuye-zagyblyh-u-kyyevi-e1796411348206.jpg",
+        "page": "https://spravdi.org/rosiya-zaperechuye-udar-bilya-posolstva-nimechchyny-ta-zamovchuye-zagyblyh-u-kyyevi/",
+        "media": "Centre ukrainien de communication stratégique et de sécurité de l'information (portail SPRAVDI)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "cyber",
+      "lieu": "Kyiv",
+      "province": null,
+      "pays": "Ukraine",
+      "lat": 50.45,
+      "lon": 30.52,
+      "categorie": "desinformation",
+      "acteurs": [
+        "Russie"
+      ],
+      "cibles": [
+        "Opinion publique ukrainienne et internationale",
+        "Population civile de Kyiv",
+        "Gouvernement allemand"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 4,
+      "anomalies": [
+        "Les 174 publications et les 46 ressources sont un comptage du centre; la liste n'est pas publiée dans la page.",
+        "Deux versions opposées circulent en même temps, ce qui peut relever d'un brouillage plutôt que d'une seule ligne de propagande.",
+        "L'ambassade de Russie conteste un fait sans preuve publique à l'appui, selon la page."
+      ],
+      "hypotheses": [
+        "Une réaction de communication d'un État visé par un incident, sans opération coordonnée.",
+        "Une reprise spontanée par des médias et des comptes sans lien entre eux, amplifiée dans la guerre de l'information.",
+        "Une campagne coordonnée, à établir par des données sur les réseaux, non fournies dans la page."
+      ],
+      "dossier": null,
+      "tags": [
+        "désinformation",
+        "ambassade d'Allemagne",
+        "Kyiv",
+        "drone"
+      ],
+      "sources": [
+        {
+          "titre": "La Russie nie l'attaque près de l'ambassade d'Allemagne et passe sous silence les morts à Kyiv (publication originale en ukrainien)",
+          "media": "Centre ukrainien de communication stratégique et de sécurité de l'information (portail SPRAVDI)",
+          "url": "https://spravdi.org/rosiya-zaperechuye-udar-bilya-posolstva-nimechchyny-ta-zamovchuye-zagyblyh-u-kyyevi/",
+          "date": "2026-12-04",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.372Z",
+      "maj": "2026-12-05T01:49:20.000Z"
+    },
+    {
       "id": "2026-12-04-ru-koursk-maternelle-frappe-drone-declaration",
       "date": "2026-12-04",
       "date_precision": "jour",
@@ -52335,6 +53686,84 @@
       "tweetEn": "🇷🇺👁️ CORRUPTION | A former judge in Tatarstan has been sentenced to 16 years in prison for bribery, extortion and kidnapping.\n\nAccording to the republic's Supreme Court, he received more than 17 million rubles in bribes between 2016 and 2019."
     },
     {
+      "id": "2026-12-04-tr-commission-suivi-turquie-sans-terrorisme-premiere-reunion",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Turquie : la commission de suivi du processus « Turquie sans terrorisme » tient sa première réunion",
+      "resume": "Le 4 décembre 2026, la présidence de la Grande Assemblée nationale de Turquie (TBMM) a publié un communiqué sur la première réunion de la commission de suivi créée par la loi n° 7595 du 10 août 2026 sur le renforcement de la solidarité nationale et de l'intégration sociale. Selon ce communiqué, la commission doit suivre les étapes vers l'objectif « Turquie sans terrorisme », surveiller les activités menées dans le cadre de la loi et formuler des recommandations. La réunion s'est tenue au Parlement, à Ankara, sous la présidence de Numan Kurtulmuş, président de la TBMM.",
+      "details": "Chronologie. Le communiqué de la présidence de la TBMM porte la date du 4 décembre 2026. La réunion inaugurale s'est tenue dans la salle de cérémonie du Parlement. Le président de la TBMM a fait une déclaration à cette occasion, publiée le même jour.\n\nMandat et cadre. Selon le communiqué, la commission a été créée en application de l'article 7, alinéa 5, de la loi n° 7595. Son mandat déclaré est de suivre les étapes vers l'objectif « Turquie sans terrorisme », de surveiller les activités menées dans le cadre de la loi et de formuler les recommandations qu'elle juge nécessaires.\n\nFonctionnement. Des représentants des groupes parlementaires ont exprimé leurs vues sur le processus et sur les travaux de la commission. Le communiqué indique que les règles de fonctionnement ont été adoptées à l'unanimité, qu'aucun calendrier précis n'est annoncé, et que seule la présidence de la TBMM communiquera sur les travaux.\n\nQui dit quoi. Le communiqué est celui de la présidence de la TBMM. Le président a déclaré que la réalisation de l'objectif « Turquie sans terrorisme » serait un résultat commun.\n\nInconnus. Le calendrier des travaux, la composition détaillée de la commission, le nombre exact de participants à la première réunion, et les recommandations qu'elle formulera. Le communiqué ne dit pas comment la commission s'articulera avec les institutions de sécurité.",
+      "tweet": "🇹🇷👁️ GUERRE | Le Parlement turc lance une commission de suivi du processus « Turquie sans terrorisme ».\n\nSa première réunion s'est tenue le 4 décembre, selon la présidence du Parlement. Aucun calendrier n'a été annoncé.",
+      "tweetEn": "🇹🇷👁️ WAR | Turkey's parliament has started work on a commission to monitor the 'Terror-Free Turkey' process. Its first meeting was held on 4 December 2026, according to a statement from the parliament's presidency, which gave no timetable.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn.tbmm.gov.tr/TbmmWeb/Haberler/5e94691a-f0b2-45d3-aa6b-4a9d79e938d0.jpg",
+        "page": "https://www.tbmm.gov.tr/Haber/izleme-komisyonu-ilk-toplantisini-g-20261204172901",
+        "media": "TBMM (Grande Assemblée nationale de Turquie)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "turquie",
+      "territoire": "interieur",
+      "lieu": "Ankara",
+      "province": null,
+      "pays": "Turquie",
+      "lat": 39.9208,
+      "lon": 32.8541,
+      "categorie": "guerre",
+      "acteurs": [
+        "Présidence de la TBMM (Numan Kurtulmuş)"
+      ],
+      "cibles": [],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le communiqué ne donne ni le nombre de participants ni la liste des membres, ce qui limite la vérification de la représentation des partis.",
+        "Aucun calendrier n'est fixé à ce stade.",
+        "Seule la présidence de la TBMM est habilitée à communiquer sur les travaux, ce qui limite l'information publique sur les délibérations."
+      ],
+      "hypotheses": [
+        "Une étape procédurale classique, sans décision de fond à ce stade.",
+        "Un mécanisme de contrôle parlementaire sans pouvoir de décision : la commission ne peut, selon le communiqué, que formuler des recommandations."
+      ],
+      "dossier": null,
+      "tags": [
+        "Turquie sans terrorisme",
+        "Parlement",
+        "commission de suivi",
+        "loi n° 7595",
+        "processus de paix"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué de la présidence de la TBMM : la commission de suivi tient sa première réunion, 4 décembre 2026",
+          "media": "TBMM (Grande Assemblée nationale de Turquie)",
+          "url": "https://www.tbmm.gov.tr/Haber/izleme-komisyonu-ilk-toplantisini-g-20261204172901",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Déclaration du président de la TBMM lors de la première réunion de la commission, 4 décembre 2026",
+          "media": "TBMM (Grande Assemblée nationale de Turquie)",
+          "url": "https://www.tbmm.gov.tr/Haber/tbmm-baskani-kurtulmus-terorsuz-tur-20261204153533",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Arabi21, « لجنة مراقبة تركيا خالية من الإرهاب تبدأ أعمالها » (extrait lu)",
+          "media": "Arabi21",
+          "url": "https://arabi21.com/story/1807235/%D9%84%D8%AC%D9%86%D8%A9-%D9%85%D8%B1%D8%A7%D9%82%D8%A8%D8%A9-%D8%AA%D8%B1%D9%83%D9%8A%D8%A7-%D8%AE%D8%A7%D9%84%D9%8A%D8%A9-%D9%85%D9%86-%D8%A7%D9%84%D8%A5%D8%B1%D9%87%D8%A7%D8%A8-%D8%AA%D8%A8%D8%AF%D8%A3-%D8%A3%D8%B9%D9%85%D8%A7%D9%84%D9%87%D8%A7-%D9%88%D9%87%D8%B0%D9%87-%D8%A3%D9%88%D9%84%D9%88%D9%8A%D8%A7%D8%AA-%D8%A7%D9%84%D9%85%D8%B1%D8%AD%D9%84%D8%A9-%D8%A7%D9%84%D9%85%D9%82%D8%A8%D9%84%D8%A9",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:49:19.544Z"
+    },
+    {
       "id": "2026-12-04-ua-chauffeur-taxi-dnipro-frappes-15-ans",
       "date": "2026-12-04",
       "date_precision": "jour",
@@ -52417,6 +53846,155 @@
       "cree": "2026-12-04T15:33:56.956Z",
       "maj": "2026-12-04T16:30:47.073Z",
       "tweetEn": "🇺🇦🇷🇺👁️ ESPIONAGE | A taxi driver in Dnipro has been sentenced to 15 years in prison for treason, according to the SBU.\n\nThe SBU says he spotted Ukrainian positions to guide Russian strikes."
+    },
+    {
+      "id": "2026-12-04-ua-dnipro-elu-regional-55-millions-declarations",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : un élu du conseil régional de Dnipropetrovsk renvoyé en justice pour plus de 55 millions de hryvnias non déclarées",
+      "resume": "Selon un communiqué de l'Agence nationale de prévention de la corruption (NAZK) du 4 décembre 2026, le Parquet anticorruption spécialisé (SAPO) a transmis au tribunal un acte d'accusation contre un député du conseil régional de Dnipropetrovsk. Il lui est reproché d'avoir sciemment introduit des informations fausses dans ses déclarations de patrimoine de 2021 à 2023, pour un total de plus de 55 millions de hryvnias. Le communiqué ne nomme pas le député, présumé innocent jusqu'à un verdict définitif.",
+      "details": "Les faits reprochés, selon la NAZK. Le communiqué cite trois ensembles : des biens du député et de son épouse non déclarés (immobilier, droits de sociétés, une aide financière accordée, les revenus de l'épouse); un prêt de 350 000 dollars américains consenti à un tiers et non déclaré; des soldes de comptes bancaires surévalués de plus de 6,6 millions de hryvnias. Les autres biens ne sont pas chiffrés séparément.\n\nChronologie. Les déclarations visées portent sur 2021, 2022 et 2023. Selon le communiqué, le dossier s'appuie sur une vérification complète de la déclaration par la NAZK et sur des données de l'enquête préliminaire du Bureau national anticorruption (NABU). Le SAPO a transmis l'acte d'accusation à un tribunal; le communiqué ne dit pas lequel.\n\nQui dit quoi. La NAZK annonce cette transmission. Le communiqué ne cite aucune déclaration du député ni de sa défense, et rappelle la présomption d'innocence jusqu'à un verdict de culpabilité définitif.\n\nÉtat judiciaire. Affaire au stade du renvoi devant le tribunal : aucun verdict, et le communiqué ne donne aucune date d'audience.\n\nInconnus. Le nom du député, le tribunal saisi, les dates d'audience, la réponse du député aux accusations, le montant exact des biens non déclarés et la part de chaque ensemble dans le total de plus de 55 millions de hryvnias.",
+      "tweet": "🇺🇦👁️ CORRUPTION | Un élu régional de Dnipropetrovsk est renvoyé devant la justice pour plus de 55 millions de hryvnias non déclarées.\n\nSelon l'agence anticorruption ukrainienne, il est accusé de fausses déclarations de patrimoine pour 2021 à 2023.",
+      "tweetEn": "🇺🇦👁️ CORRUPTION | A Dnipropetrovsk regional councillor is sent to court over more than 55 million hryvnias in undeclared assets.\n\nUkraine's anti-corruption agency says he is accused of false asset declarations for 2021 to 2023. He is presumed innocent.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D0%BD%D0%BE%D1%97_%D1%80%D0%B0%D0%B4%D0%B8.JPG/1280px-%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D0%BD%D0%BE%D1%97_%D1%80%D0%B0%D0%B4%D0%B8.JPG",
+        "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B8%D0%BD%D0%BE%D0%BA_%D0%94%D0%BD%D1%96%D0%BF%D1%80%D0%BE%D0%BF%D0%B5%D1%82%D1%80%D0%BE%D0%B2%D1%81%D1%8C%D0%BA%D0%BE%D1%97_%D0%BE%D0%B1%D0%BB%D0%B0%D1%81%D0%BD%D0%BE%D1%97_%D1%80%D0%B0%D0%B4%D0%B8.JPG",
+        "licence": "CC BY-SA 3.0",
+        "credit": "Роман Днепр",
+        "alt": "Façade du bâtiment du conseil régional de Dnipropetrovsk, avec un drapeau ukrainien, vue depuis le parc (photo d'illustration, non datée)."
+      },
+      "apercu": {
+        "url": "https://img.epravda.com.ua/epravda/images/doc/9/d/203603/9d7318cdb2804693efa1e9cebc210818.jpeg?w=1920&q=85",
+        "page": "https://epravda.com.ua/biznes/nezadeklarovani-55-milyoniv-suditimut-deputata-oblradi-828364/",
+        "media": "Ekonomitchna Pravda (média ukrainien)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Dnipro (Dnipropetrovsk), Ukraine",
+      "province": "DP",
+      "pays": "Ukraine",
+      "lat": 48.46,
+      "lon": 35.05,
+      "categorie": "corruption",
+      "acteurs": [
+        "Député du conseil régional de Dnipropetrovsk (non nommé dans le communiqué; présumé innocent)"
+      ],
+      "cibles": [
+        "Contrôle des déclarations de patrimoine des élus",
+        "Conseil régional de Dnipropetrovsk"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Le total de plus de 55 millions de hryvnias n'est pas détaillé par bien : seuls le prêt de 350 000 dollars et les soldes surévalués (plus de 6,6 millions) sont chiffrés.",
+        "Le communiqué n'explique pas pourquoi la transmission de l'acte intervient en décembre 2026 pour des déclarations de 2021 à 2023."
+      ],
+      "hypotheses": [
+        "Un dossier de déclaration de patrimoine traité par la procédure anticorruption ordinaire, sans lien particulier avec un acteur étranger : c'est l'explication la plus simple au vu du communiqué.",
+        "Des omissions ou des erreurs d'évaluation dans les déclarations, que le tribunal devra trancher : le communiqué parle d'informations sciemment fausses, ce qui reste une accusation."
+      ],
+      "dossier": null,
+      "tags": [
+        "Ukraine",
+        "corruption",
+        "déclaration de patrimoine",
+        "NAZK",
+        "SAPO"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué de la NAZK : acte d'accusation contre un député du conseil régional de Dnipropetrovsk",
+          "media": "NAZK, Agence nationale de prévention de la corruption",
+          "url": "https://nazk.gov.ua/uk/novyny/deputata-dnipropetrovskoi-oblrady-sudytymut-za-nedostovirne-deklaruvannya-na-ponad-55-mln-grn/",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "« Незадекларовані 55 мільйонів: судитимуть депутата облради »",
+          "media": "Ekonomitchna Pravda (média ukrainien)",
+          "url": "https://epravda.com.ua/biznes/nezadeklarovani-55-milyoniv-suditimut-deputata-oblradi-828364/",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:49:19.226Z"
+    },
+    {
+      "id": "2026-12-04-ua-donetsk-collaboration-structures-judiciaires-occupees",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Donetsk : trois personnes soupçonnées de collaboration avec des structures judiciaires des territoires occupés",
+      "resume": "Le 4 décembre 2026, le parquet régional de Donetsk, en Ukraine, annonce avoir notifié à trois personnes des soupçons de collaboration, en leur absence. Selon le parquet, elles ont exercé ou exercent des fonctions dans des structures judiciaires de la « république populaire de Donetsk », que le parquet qualifie de pseudo-judiciaires et qui sont installées dans des territoires occupés. Le communiqué ne les nomme pas et retient l'article 111-1, partie 7, du Code pénal ukrainien, dont la peine maximale est de quinze ans d'emprisonnement.",
+      "details": "Le communiqué. Le parquet régional de Donetsk publie son communiqué le 4 décembre 2026, sur une affaire conduite sous sa direction. Il indique que trois personnes ont été notifiées par contumace de leur suspicion, c'est-à-dire sans comparution, et qu'elles sont recherchées.\n\nLes personnes. Le texte ne donne aucun nom. Il décrit un ancien juge d'un tribunal de district de Makiivka, nommé en 2023 à la présidence d'un tribunal interdistrict de Donetsk; une femme juge, nommée en 2023, puis présidente d'un tribunal municipal deux ans plus tard; et un ancien agent des forces de l'ordre, recherché pour désertion, devenu enquêteur auprès d'un service d'huissiers. Le communiqué ne cite aucune décision précise que ces personnes auraient rendue.\n\nLa qualification. Le parquet retient l'article 111-1, partie 7, du Code pénal ukrainien, relatif à la collaboration. La peine maximale est de quinze ans d'emprisonnement, assortie d'une interdiction d'exercer certaines fonctions pendant la même durée et de la confiscation des biens. L'enquête préliminaire est menée par le Service de sécurité d'Ukraine pour les régions de Donetsk et de Louhansk. Le communiqué ne signale aucune mesure de détention.\n\nLa présomption d'innocence. Le communiqué la rappelle, en citant l'article 62 de la Constitution d'Ukraine. Il s'agit d'allégations du parquet : aucune décision de justice n'est rendue à la date du communiqué.\n\nInconnu. Le texte ne précise ni la période des faits, ni les décisions contestées, ni si les intéressés ont un avocat.",
+      "tweet": "🇺🇦👁️ GUERRE | Trois personnes sont soupçonnées de collaboration avec des structures judiciaires des territoires occupés de Donetsk.\n\nSelon le parquet régional de Donetsk, elles ont été notifiées de ces soupçons en leur absence et sont recherchées.",
+      "tweetEn": "🇺🇦👁️ WAR | Three people are suspected of collaborating with judicial bodies in occupied Donetsk, according to the Donetsk regional prosecutor's office. The office says they were notified of the suspicion in their absence and are wanted.",
+      "image": null,
+      "apercu": {
+        "url": "https://don.gp.gov.ua/img/gpu_gerb_100x100px.jpg",
+        "page": "https://don.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436685",
+        "media": "Parquet régional de Donetsk",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Donetsk (territoire occupé)",
+      "province": "DO",
+      "pays": "Ukraine",
+      "lat": 48,
+      "lon": 37.8,
+      "categorie": "reponse-officielle",
+      "acteurs": [
+        "Parquet régional de Donetsk (Ukraine), auteur du communiqué",
+        "Service de sécurité d'Ukraine, enquête préliminaire",
+        "Trois personnes non nommées, présentées comme anciens ou actuels responsables de structures judiciaires des territoires occupés"
+      ],
+      "cibles": [
+        "Justice ukrainienne",
+        "Structures judiciaires installées dans les territoires occupés de Donetsk"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 4,
+      "anomalies": [
+        "Les fonctions décrites ne sont accompagnées d'aucune décision reprochée : ce qui peut être vérifié publiquement se limite aux nominations.",
+        "Les trois personnes sont recherchées et aucune arrestation n'est annoncée; le communiqué ne dit pas où elles se trouvent.",
+        "Le parquet qualifie de pseudo-judiciaires des structures que le texte ne décrit pas davantage; il ne documente pas leurs liens avec une autorité extérieure."
+      ],
+      "hypotheses": [
+        "Procédure pénale ordinaire : la notification de soupçon précède l'acte d'accusation et peut ne pas aboutir.",
+        "Mesure visant à dissuader les personnes qui occupent des fonctions similaires dans les territoires occupés.",
+        "Les trois personnes peuvent contester leurs fonctions ou les faits reprochés; le communiqué ne donne pas leur version."
+      ],
+      "dossier": null,
+      "tags": [
+        "collaboration",
+        "territoires occupés",
+        "justice",
+        "Donetsk",
+        "procédure pénale"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué du parquet régional de Donetsk, 4 décembre 2026 (texte en ukrainien)",
+          "media": "Parquet régional de Donetsk",
+          "url": "https://don.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436685",
+          "date": "2026-12-04",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:49:19.600Z"
     },
     {
       "id": "2026-12-04-ua-dshv-pages-facebook-bots-russes",
@@ -52671,6 +54249,159 @@
       "tweetEn": "🇺🇦👁️ CORRUPTION | Forensic experts are accused of undervaluing the apartment bought by the wife of a senior SBU official.\n\nAccording to NABU, their 2024 report valued the flat at 12.3 million hryvnias, against the 21.6 million paid for it."
     },
     {
+      "id": "2026-12-04-ua-frappe-port-temriouk-mirage",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Le renseignement militaire ukrainien affirme avoir frappé le port de Temriouk et un patrouilleur du FSB",
+      "resume": "Dans une publication du 4 décembre 2026 sur Telegram, le renseignement militaire ukrainien (GUR) affirme que des frappes à longue portée ont touché plusieurs installations du port de Temriouk, dans le kraï de Krasnodar (Russie). Selon ce service, un patrouilleur de projet 14310 « Mirage », des installations de chargement de produits pétroliers et un parc de réservoirs ont été endommagés, et le site d'un détachement de patrouilleurs de garde-frontières du FSB, dans le port, a été frappé. Le GUR présente le port comme une plate-forme logistique pour l'approvisionnement des forces russes en Crimée.",
+      "details": "Chronologie. La publication du GUR sur son canal Telegram officiel est datée du 4 décembre 2026 et porte l'heure de 15 h 42 (fuseau non indiqué). La page indique qu'elle a été modifiée après sa publication. Des médias ukrainiens reprennent le même communiqué et parlent d'une attaque nocturne, sans heure précise.\n\nCe que dit la source d'origine. Le message annonce une opération de frappe à longue portée contre plusieurs objets du port de Temriouk. Il décrit le patrouilleur de projet 14310 « Mirage » touché, le matériel de chargement de produits pétroliers et le parc de réservoirs endommagés, et la frappe sur le lieu où un détachement de patrouilleurs de garde-frontières du FSB est basé dans le port. Le même message rapporte une frappe conjointe avec les forces de défense ukrainiennes sur une usine chimique de l'oblast de Nijni Novgorod; cette frappe fait l'objet d'une piste séparée.\n\nQui dit quoi. Espreso TV, Hromadske Radio et LB.ua reprennent les mêmes éléments en les attribuant au GUR. Aucune déclaration des autorités russes sur cette attaque n'a été trouvée dans les textes lus.\n\nÉtat judiciaire. Sans objet : il s'agit d'une action militaire revendiquée dans un conflit armé, sans procédure mentionnée.\n\nInconnus. L'étendue réelle des dégâts, les éventuelles victimes, l'heure exacte de l'attaque, le moyen employé et la version russe. Aucune vérification indépendante (autre source, image) n'a été trouvée lors de la recherche.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | Le renseignement militaire ukrainien dit avoir frappé le port russe de Temriouk.\n\nIl affirme avoir endommagé un patrouilleur du FSB et des réservoirs de carburant. Selon lui, ce port ravitaille les forces russes en Crimée.",
+      "tweetEn": "🇺🇦🇷🇺👁️ WAR | Ukraine's military intelligence says it struck the Russian port of Temryuk.\n\nIt says it damaged an FSB patrol boat and fuel tanks. According to the service, the port supplies Russian forces in Crimea.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/omqkUzgzVjUSR8FwmamcagxgaPeWmj458HDycxu8lHB5_1MOInq9osTfZfAQKvw2XZH7UzBZ19aBcJEKhG3hFBnttCk_6TSbcBjIUrpXTj56NxZSovVknAHTYRuv3Fl4HdRJKapfB4r1__ZTB65izWWrkoQShDO_8Oo6uQdwT0vwuPu7QDmcmvw7QZr0cWRuBfWsmnx_IkGQgd54QsSZAqHSROziolhVxkdIIMuYf6O5cjXRsy058PSby-G3TpXjZ1h6GKYYkgQ8NP1GYmf24-szOvaG_QFdjXF53Bx9ATtPGbfAz6flqp9a7OlVn6UAFuX8YeJVk-DQPwG6jibrsQ.jpg",
+        "page": "https://t.me/DIUkraine/10087",
+        "media": "Telegram @DIUkraine (renseignement militaire ukrainien)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "russie",
+      "territoire": "interieur",
+      "lieu": "Port de Temriouk, kraï de Krasnodar",
+      "province": "KDA",
+      "pays": "Russie",
+      "lat": 45.28,
+      "lon": 37.37,
+      "categorie": "guerre",
+      "acteurs": [
+        "Renseignement militaire ukrainien (GUR), selon sa propre publication"
+      ],
+      "cibles": [
+        "Port de Temriouk (kraï de Krasnodar)",
+        "Patrouilleur de projet 14310 « Mirage »",
+        "Détachement de garde-frontières du FSB basé dans le port",
+        "Installations de chargement de produits pétroliers et parc de réservoirs"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Une seule source d'origine, le GUR, revendique l'ensemble des dégâts; les médias ukrainiens la reprennent sans vérification indépendante.",
+        "Le message ne donne ni heure précise ni bilan humain; la frappe n'est décrite comme nocturne que par Hromadske.",
+        "La page Telegram indique que le message a été modifié : la version lue peut ne pas être la première publication."
+      ],
+      "hypotheses": [
+        "Frappe réelle, mais dégâts moindres ou décrits autrement que dans le communiqué d'un service engagé dans la guerre.",
+        "Dégâts limités aux installations pétrolières et au patrouilleur, sans effet sur les approvisionnements militaires évoqués par le GUR.",
+        "Erreur d'identification des cibles ou exagération dans un communiqué de guerre."
+      ],
+      "dossier": null,
+      "tags": [
+        "Temriouk",
+        "frappe",
+        "GUR",
+        "Mirage",
+        "FSB",
+        "Crimée"
+      ],
+      "sources": [
+        {
+          "titre": "Уражено патрульний катер «Міраж» та інші об'єкти в порту «Темрюк» — деталі deepstrike операції ГУР",
+          "media": "Telegram @DIUkraine (renseignement militaire ukrainien)",
+          "url": "https://t.me/DIUkraine/10087",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Publication Telegram sur la frappe du port de Temriouk et du patrouilleur Mirage",
+          "media": "Espreso TV (Telegram)",
+          "url": "https://t.me/espresotb/171871",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "У російському порту Темрюк унаслідок нічної атаки пошкоджено патрульний катер РФ «Міраж»",
+          "media": "Hromadske Radio",
+          "url": "https://hromadske.radio/news/2026/12/04/u-rosiyskomu-portu-temriuk-unaslidok-nichnoi-ataky-poshkodzheno-patrulnyy-kater-rf-mirazh",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:19.365Z"
+    },
+    {
+      "id": "2026-12-04-ua-kherson-elu-declarations-patrimoine",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : un élu de Kherson soupçonné de fausses déclarations de patrimoine (plus de 12,44 millions de hryvnias)",
+      "resume": "Le parquet régional de Kherson annonce le 4 décembre 2026 avoir notifié par contumace un soupçon à un élu d'un conseil de district de la ville de Kherson, dont le nom n'est pas publié. Selon le parquet, il aurait sciemment fourni de fausses données dans ses déclarations de patrimoine pour 2023, 2024 et 2025, pour un montant de plus de 12,44 millions de hryvnias. L'enquête préliminaire se poursuit; le communiqué ne mentionne aucune décision de justice.",
+      "details": "Chronologie. Le 4 décembre 2026, le parquet régional de Kherson publie sur son site un communiqué : un soupçon a été notifié par contumace à un élu d'un conseil de district de la ville de Kherson. Le nom de l'élu et le conseil précis ne sont pas publiés. Selon le parquet, l'affaire repose sur des éléments de l'Agence nationale de prévention de la corruption (NAZK) et porte sur les déclarations de patrimoine de 2023, 2024 et 2025. Le parquet retient une saisie intentionnelle de données sciemment fausses dans des déclarations (article 366-2, partie 1, du Code pénal ukrainien). Il chiffre les montants en cause à plus de 12,44 millions de hryvnias sur les trois périodes : plus de 4,22 millions pour 2023, plus de 4,23 millions pour 2024 et plus de 3,99 millions pour 2025. Le communiqué cite notamment un appartement en Italie dont la valeur déclarée aurait été sous-estimée de plus de 433 000 hryvnias (contrat d'achat de 55 000 euros), un terrain et une maison non déclarés, les revenus de la vente de voitures par l'épouse, et un prêt hypothécaire auprès d'une banque italienne. Qui dit quoi : le parquet régional de Kherson est l'auteur de la publication; la NAZK n'est citée que comme source des éléments. État judiciaire : soupçon au stade de l'enquête préliminaire, confiée aux enquêteurs de la police nationale de la région de Kherson. Le communiqué ne mentionne ni acte d'accusation ni mesure préventive. Ce qui reste inconnu : le nom de l'élu, son conseil de district, sa réponse, l'endroit où il se trouve, et la suite de l'enquête. Une recherche de recoupement dans la presse et sur d'autres sites n'a rien trouvé sur cette affaire.",
+      "tweet": "🇺🇦👁️ CORRUPTION | Un élu local de Kherson est soupçonné de fausses déclarations de patrimoine.\n\nSelon le parquet régional, les montants en cause dépassent 12,44 millions de hryvnias sur trois ans. Le soupçon a été notifié par contumace.",
+      "tweetEn": "🇺🇦👁️ CORRUPTION | A local official in Kherson is suspected of knowingly filing false asset declarations.\n\nAccording to the regional prosecutor's office, the amounts involved exceed 12.44 million hryvnias over three years. The suspicion was served in absentia.",
+      "image": null,
+      "apercu": {
+        "url": "https://kherson.gp.gov.ua/img/gpu_gerb_100x100px.jpg",
+        "page": "https://kherson.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436647",
+        "media": "Parquet régional de Kherson (site officiel)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Kherson",
+      "province": "KH",
+      "pays": "Ukraine",
+      "lat": 46.6354,
+      "lon": 32.6169,
+      "categorie": "corruption",
+      "acteurs": [
+        "Élu d'un conseil de district de la ville de Kherson (non nommé)"
+      ],
+      "cibles": [
+        "Déclarations de patrimoine des élus",
+        "Conseil de district de la ville de Kherson"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le communiqué ne nomme ni l'élu ni son conseil de district, ce qui empêche de vérifier son identité et sa fonction.",
+        "Le soupçon a été notifié par contumace : la personne n'a pas été entendue en présence des enquêteurs, et le communiqué ne dit pas où elle se trouve.",
+        "Le montant de plus de 12,44 millions de hryvnias repose sur une évaluation des biens faite lors des vérifications de la NAZK; il n'a pas encore été établi devant un tribunal."
+      ],
+      "hypotheses": [
+        "Erreurs de déclaration ou de valorisation d'un bien, notamment de l'appartement en Italie, corrigibles sans intention frauduleuse.",
+        "Revenus de l'épouse et prêt bancaire pouvant justifier une partie des acquisitions, si la défense les établit.",
+        "Contestation de la méthode d'évaluation utilisée lors des vérifications, qui peut réduire le montant retenu."
+      ],
+      "dossier": null,
+      "tags": [
+        "corruption",
+        "déclaration de patrimoine",
+        "conseil de district",
+        "Kherson",
+        "parquet régional"
+      ],
+      "sources": [
+        {
+          "titre": "Communiqué du parquet régional de Kherson : soupçon notifié par contumace à un élu d'un conseil de district (4 décembre 2026)",
+          "media": "Parquet régional de Kherson (site officiel)",
+          "url": "https://kherson.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436647",
+          "date": "2026-12-04",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.372Z",
+      "maj": "2026-12-05T01:49:19.806Z"
+    },
+    {
       "id": "2026-12-04-ua-kherson-trahison-femme-65-ans",
       "date": "2026-12-04",
       "date_precision": "jour",
@@ -52816,6 +54547,73 @@
       "cree": "2026-12-04T19:55:37.351Z",
       "maj": "2026-12-04T19:55:54.650Z",
       "tweetEn": "🇺🇦🇷🇺👁️ WAR | According to Ukraine's Interior Ministry, a Russian attack in Kremenchuk killed two people and wounded ten, including four children.\n\nThe same ministry reports two residential buildings damaged and six cars set on fire."
+    },
+    {
+      "id": "2026-12-04-ua-louhansk-marche-publicitaire-detournement-tribunal",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : cinq personnes renvoyées en justice pour détournement d'un marché de services publicitaires à Louhansk",
+      "resume": "Le parquet régional de Louhansk a transmis au tribunal un acte d'accusation contre cinq personnes, dont trois agents d'un département de l'administration régionale de Louhansk et deux entrepreneurs, accusés d'avoir détourné des fonds publics dans l'achat de services publicitaires et de marketing. Selon les enquêteurs, les participants ont reçu plus de 427 000 hryvnias de fonds budgétaires entre mars et septembre 2026.",
+      "details": "Chronologie. Le communiqué du parquet régional de Louhansk, publié le 4 décembre 2026, annonce l'envoi de l'acte d'accusation au tribunal. Selon le parquet, les faits se seraient déroulés de mars à septembre 2026.\n\nLe mécanisme décrit. Selon l'accusation, la directrice d'un département de l'administration régionale aurait créé et dirigé un groupe organisé avec son adjoint, sa cheffe comptable et une entrepreneuse. Un autre entrepreneur aurait facilité le plan. Le marché portait sur des services publicitaires et marketing financés par un programme régional de rétablissement de l'espace informationnel de la région. L'appel d'offres aurait été organisé pour un gagnant désigné à l'avance, avec un concurrent contrôlé qui ne cherchait ni à gagner ni à baisser son prix. Après un contrat de plus de 3,2 millions de hryvnias, le gagnant aurait sous-traité à une entrepreneuse contrôlée par le groupe. Selon l'enquête, une partie des documents attestant de travaux non réalisés auraient été préparés par les agents eux-mêmes. Les fonds auraient ensuite été convertis en espèces et envoyés par colis postaux déguisés en envois ordinaires.\n\nLa qualification. Le parquet qualifie les actes des agents d'abus de fonctions commis par un groupe organisé, ayant causé de graves conséquences aux intérêts de l'État (articles 28, partie 3, et 364, partie 2, du code pénal ukrainien).\n\nCe qui reste inconnu. Il s'agit d'un acte d'accusation : aucune condamnation n'est établie. Le communiqué ne nomme pas les personnes, ne précise pas le tribunal saisi ni la date d'audience, et ne dit rien d'un éventuel autre marché.",
+      "tweet": "🇺🇦👁️ CORRUPTION | Cinq personnes sont renvoyées en justice à Louhansk, accusées d'avoir détourné un marché de publicité.\n\nSelon le parquet, l'appel d'offres avait un gagnant désigné d'avance. Les sommes en cause dépassent 427 000 hryvnias.",
+      "tweetEn": "🇺🇦👁️ CORRUPTION | Five people have been sent to trial in Luhansk, accused of misusing funds from an advertising services tender, prosecutors said.\n\nThe regional prosecutor's office says the tender had a winner chosen in advance. The sums involved exceed 427,000 hryvnias.",
+      "image": null,
+      "apercu": {
+        "url": "https://lug.gp.gov.ua/img/gpu_gerb_100x100px.jpg",
+        "page": "https://lug.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436632",
+        "media": "Parquet régional de Louhansk",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "interieur",
+      "lieu": "Région de Louhansk",
+      "province": "LU",
+      "pays": "Ukraine",
+      "lat": null,
+      "lon": null,
+      "categorie": "corruption",
+      "acteurs": [
+        "Agents d'un département de l'administration régionale de Louhansk (accusés)",
+        "Entrepreneurs (accusés)"
+      ],
+      "cibles": [
+        "Budget public de la région de Louhansk",
+        "Programme régional de rétablissement de l'espace informationnel"
+      ],
+      "statut": "accusations",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Selon le parquet, l'appel d'offres était arrangé à l'avance : un gagnant désigné et un concurrent sans intention de gagner, pour donner une apparence de concurrence.",
+        "Des documents décrivant des travaux non réalisés auraient été établis par les agents eux-mêmes, et non par les prestataires.",
+        "Le parquet décrit l'envoi d'argent liquide par colis postaux déguisés comme un moyen de dissimuler les paiements."
+      ],
+      "hypotheses": [
+        "Affaire de corruption locale ordinaire, sans dimension étrangère ni politique dans le communiqué.",
+        "Le dossier se limite à un marché; d'autres achats du même service pourraient être examinés plus tard, sans que le communiqué l'annonce."
+      ],
+      "dossier": null,
+      "tags": [
+        "marché public",
+        "détournement",
+        "Louhansk",
+        "parquet"
+      ],
+      "sources": [
+        {
+          "titre": "Посадовці Луганської ОДА перетворили бюджетну закупівлю на джерело незаконного збагачення: прокурори направили справу до суду",
+          "media": "Parquet régional de Louhansk",
+          "url": "https://lug.gp.gov.ua/ua/news.html?_m=publications&_t=rec&id=436632",
+          "date": "2026-12-04",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:49:19.853Z"
     },
     {
       "id": "2026-12-04-ua-operation-kit-37-localites",
@@ -53310,6 +55108,258 @@
       "tweetEn": "🇬🇧👁️ SECURITY | A 28-year-old man is accused of the murder of a former British minister.\n\nAccording to the Crown Prosecution Service, he was charged in July. Investigators are still trying to establish a motive, including any possible political or terrorist link."
     },
     {
+      "id": "2026-12-04-ukraine-consultation-paix-conseillers-visioconference",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Ukraine : réunion virtuelle de conseillers européens, ukrainiens et américains avant des pourparlers de paix avec la Russie",
+      "resume": "Le 4 décembre 2026, des conseillers à la sécurité nationale de l'Allemagne, de la France, de l'Italie, de la Pologne et du Royaume-Uni, des négociateurs ukrainiens et des représentants de l'Union européenne et de l'OTAN ont participé à une visioconférence avec l'envoyé spécial américain Steve Witkoff, Jared Kushner et le général Alexus Grynkewich, commandant du Commandement européen des États-Unis. Selon la déclaration commune publiée par la Commission européenne, les parties se disent pleinement alignées et prêtes pour des pourparlers de paix avec la Russie.",
+      "details": "Le texte. La même déclaration figure sur le site du gouvernement allemand, sous le titre « E5/US/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation », et sur le site de la Commission européenne, sous le titre « Statement by the EU, E5, NATO and Ukraine ». Les deux extraits commencent par la même phrase : la réunion virtuelle s'inscrit dans les efforts pour mettre fin à la guerre en Ukraine.\n\nLes participants. Côté européen : les conseillers à la sécurité nationale de l'Allemagne, de la France, de l'Italie, de la Pologne et du Royaume-Uni, ainsi que des représentants de l'Union européenne et de l'OTAN. Côté ukrainien : des négociateurs. Côté américain : l'envoyé spécial Steve Witkoff, Jared Kushner et le général Alexus Grynkewich.\n\nCe qui est affirmé. Le communiqué de la Commission indique que les parties sont pleinement alignées et prêtes pour des pourparlers de paix avec la Russie. Une reprise de la déclaration par la presse russe évoque aussi une relance rapide des discussions au niveau des envoyés; ce passage n'a pas été retrouvé dans le texte lu.\n\nLimites de la lecture. Les pages officielles n'ont pas pu être lues en entier : celle de la Commission ne donne que son en-tête, celle du gouvernement allemand renvoie à une page de connexion. Le contenu ci-dessus repose sur les extraits des deux textes. À revérifier sur le texte complet.\n\nInconnu. La date et le calendrier des pourparlers avec la Russie, le lieu de ceux-ci, la position de Moscou et le contenu des discussions de la réunion ne figurent pas dans les extraits.",
+      "tweet": "🇺🇦🇷🇺👁️ GUERRE | Des émissaires américains, des négociateurs ukrainiens et des conseillers européens se sont réunis en visioconférence avant des pourparlers avec la Russie.\n\nSelon la Commission européenne, les parties sont pleinement alignées.",
+      "tweetEn": "🇺🇦🇷🇺👁️ WAR | European security advisers, Ukrainian negotiators and US envoys held a video call ahead of peace talks with Russia. A joint statement published by the European Commission says the parties are fully aligned.",
+      "image": null,
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/myYjnbPBwZhYmPupn1hBmagGOlnk4Q2ehf4KJ87Q2uTtE_o-o7OClUlmmeFcKtADolJStx4XY3kdMkk3OXtHxt9Z0VHjGzeSJKlfPvS0jX9u4-1sJ8h0aVjkuzWTnTujerctnkg_S71j7OzKgSQrhdZFH1Z8VITm10fE3rox0mpo2mzrjGrfUoDvHtCpFr-WSczhTt3GSYjhY0qT72FiCF2NmWsOV1doZL_VdF4jjXSOZeh4NiuwpBE1AxJEdiZqSEUg3eltJZ_xx3ZZ1cbSDcUqQXNJC0xf8qTE0ASSH5fwfsJ8bLqR2LJMQjrh6fbg-QoRRnOLjPmt_RmtOJMM1A.jpg",
+        "page": "https://t.me/KyivIndependent_official/57407",
+        "media": "Kyiv Independent (Telegram)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "ukraine",
+      "territoire": "etranger",
+      "lieu": "Visioconférence (Europe, Ukraine, États-Unis)",
+      "province": null,
+      "pays": "Ukraine",
+      "lat": null,
+      "lon": null,
+      "categorie": "guerre",
+      "acteurs": [
+        "Union européenne",
+        "OTAN",
+        "États-Unis",
+        "Ukraine",
+        "Allemagne",
+        "France",
+        "Italie",
+        "Pologne",
+        "Royaume-Uni"
+      ],
+      "cibles": [
+        "Négociations de paix sur la guerre en Ukraine"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le texte lu ne précise pas de date pour les pourparlers avec la Russie.",
+        "La présence d'un général américain commandant du Commandement européen aux côtés de l'envoyé de paix indique un volet militaire dont le rôle n'est pas détaillé."
+      ],
+      "hypotheses": [
+        "Une coordination diplomatique de routine avant des négociations déjà annoncées.",
+        "Une tentative de présenter une position occidentale commune avant tout contact direct avec Moscou."
+      ],
+      "dossier": null,
+      "tags": [
+        "pourparlers de paix",
+        "négociations",
+        "Witkoff",
+        "guerre en Ukraine"
+      ],
+      "sources": [
+        {
+          "titre": "Statement by the EU, E5, NATO and Ukraine on today's Ukraine Peace and Security Consultation",
+          "media": "Commission européenne (communiqué, presscorner)",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/en/statement_26_2707",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "E5/US/NATO/EU/Ukraine Statement on Today's Ukraine Peace and Security Consultation",
+          "media": "Gouvernement fédéral allemand (communiqué)",
+          "url": "https://www.bundesregierung.de/breg-de/aktuelles/e5-us-nato-eu-ukraine-statement-on-today-s-ukraine-peace-and-security-consultation-2463908",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+          "media": "Kyiv Independent (Telegram)",
+          "url": "https://t.me/KyivIndependent_official/57407",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.372Z",
+      "maj": "2026-12-05T01:49:19.430Z"
+    },
+    {
+      "id": "2026-12-04-us-air-force-contrats-informatiques-plaidoyer",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Un entrepreneur du Texas plaide coupable de fraude et de corruption sur des contrats informatiques de l'US Air Force",
+      "resume": "Le 4 décembre 2026, un entrepreneur de San Antonio, au Texas, a plaidé coupable devant le tribunal fédéral de Honolulu, selon le ministère américain de la Justice. Il a admis avoir pris part à une entente de fraude électronique, de blanchiment d'argent, de corruption et de truquage d'appels d'offres portant sur des contrats informatiques de l'US Air Force pour le Pacific Air Forces (PACAF), entre octobre 2018 et octobre 2022 au minimum. Selon le ministère, le gouvernement a payé au moins 14 millions de dollars de trop.",
+      "details": "Selon le communiqué du ministère publié le 4 décembre 2026 (n° 26-1442), les coauteurs ont gonflé le coût des contrats informatiques du PACAF et utilisé le surplus pour corrompre des employés fédéraux, des membres de leur famille et d'autres coauteurs. Le communiqué identifie l'accusé comme Robert Manning, 66 ans, de San Antonio. Selon le ministère, il a transféré à la demande d'un coauteur plus de 5 millions de dollars de produits de contrats vers une société écran qui profitait à ce dernier. Le communiqué ne nomme pas l'entreprise de l'accusé.\n\nIl a renoncé à 521 920 dollars de fonds d'origine criminelle et s'est engagé à verser au moins 1 872 881 dollars de restitution au département de la Guerre, nom donné par le ministère au département de la Défense. Selon le ministère, le surcoût subi par le gouvernement est d'au moins 14 millions de dollars; dans plusieurs cas, le matériel ou les services contractés n'ont pas tous été fournis.\n\nProcédure : c'est le second plaidoyer de culpabilité dans cette enquête en cours. Alan Haywood James avait plaidé coupable le 1er avril et s'était engagé à verser plus de 1,4 million de dollars de restitution. La peine n'est pas encore prononcée; le juge tiendra compte des lignes directrices fédérales sur les peines. Le ministère cite des peines maximales allant de 10 à 20 ans de prison selon l'infraction. La poursuite est menée par la division antitrust du ministère et le bureau du procureur fédéral du district de Hawaï. L'enquête est conduite par l'inspection générale de la Défense (DCIS), le service d'enquête de l'armée de l'air (AFOSI) et l'inspection générale de l'administration des services généraux (GSA).\n\nCe qui reste inconnu : l'identité des employés fédéraux corrompus et du coauteur qui a bénéficié de la société écran, le nom de l'entreprise de l'accusé, et la date de la peine. Le communiqué ne mentionne aucun lien avec un État étranger.",
+      "tweet": "🇺🇸👁️ CORRUPTION | Un entrepreneur texan plaide coupable de fraude sur des contrats de l'armée de l'air américaine.\n\nSelon la justice américaine, un surcoût d'au moins 14 millions de dollars a servi à corrompre des fonctionnaires.",
+      "tweetEn": "🇺🇸👁️ CORRUPTION | A Texas contractor pleaded guilty to fraud on U.S. Air Force IT contracts, the Justice Department said.\n\nThe department said at least $14 million in overpayments was used to bribe federal employees.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/Prince_Jonah_Kuhio_Kalanianaole_Federal_Building.jpg/1280px-Prince_Jonah_Kuhio_Kalanianaole_Federal_Building.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Prince_Jonah_Kuhio_Kalanianaole_Federal_Building.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Coolcaesar",
+        "alt": "Façade du Prince Jonah Kuhio Kalanianaole Federal Building à Honolulu, qui abrite le tribunal fédéral de Hawaï."
+      },
+      "apercu": null,
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Tribunal fédéral de Honolulu (Hawaï); contrats du Pacific Air Forces (PACAF)",
+      "province": "HI",
+      "pays": "États-Unis",
+      "lat": 21.3069,
+      "lon": -157.8583,
+      "categorie": "corruption",
+      "acteurs": [
+        "Entrepreneur de San Antonio (Texas), plaidoyer de culpabilité (selon le ministère)",
+        "Coauteurs non nommés (selon le ministère)"
+      ],
+      "cibles": [
+        "Contrats informatiques de l'US Air Force (PACAF)",
+        "Fonds fédéraux versés au département de la Défense"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 1,
+      "anomalies": [
+        "Le surcoût d'au moins 14 millions de dollars est une estimation du ministère; le communiqué ne détaille pas son calcul.",
+        "Des employés fédéraux auraient été corrompus avec de l'argent public, mais le communiqué ne les identifie pas.",
+        "La période visée (octobre 2018 à octobre 2022) est longue, et le matériel ou les services n'ont pas tous été livrés dans plusieurs cas."
+      ],
+      "hypotheses": [
+        "Fraude et corruption dans des marchés publics de services informatiques, sans lien avec un État étranger rapporté : c'est l'explication la plus simple.",
+        "L'enquête reste ouverte : d'autres inculpations ou des éléments sur les agents corrompus pourraient suivre."
+      ],
+      "dossier": null,
+      "tags": [
+        "corruption",
+        "marchés publics",
+        "US Air Force",
+        "PACAF",
+        "fraude",
+        "blanchiment d'argent",
+        "truquage d'appels d'offres"
+      ],
+      "sources": [
+        {
+          "titre": "Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
+          "media": "Ministère américain de la Justice (communiqué n° 26-1442)",
+          "url": "https://www.justice.gov/opa/pr/contractor-pleads-guilty-conspiracy-involving-wire-fraud-money-laundering-bribery-and-bid",
+          "date": "2026-12-04",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "en-cours",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:48:56.373Z"
+    },
+    {
+      "id": "2026-12-04-us-armes-orbitales-moscou-traite",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Moscou affirme que Washington teste des armes dans l'espace et réclame un traité multilatéral",
+      "resume": "Le 4 décembre 2026, la porte-parole du ministère russe des Affaires étrangères, Maria Zakharova, a réagi à des déclarations américaines sur des essais d'armes dans l'espace. Dans son commentaire publié sur le Telegram du ministère, elle qualifie ces propos d'« auto-dénonciation » de Washington, rejette les accusations selon lesquelles la Russie voudrait placer des armes nucléaires en orbite et demande l'ouverture de négociations sur un traité multilatéral interdisant les armes dans l'espace.",
+      "details": "Chronologie. Le commentaire, daté du 4 décembre 2026, est publié sur le Telegram officiel du ministère russe des Affaires étrangères. Il réagit à une déclaration faite « au plus haut niveau à Washington » sur des essais d'armes dans l'espace, et à des commentaires de la direction militaire américaine.\n\nCe que dit la source d'origine. Selon le texte, ces commentaires militaires américains confirment la possession d'armes orbitales et des plans d'opérations de combat dans l'espace proche de la Terre et de la Lune. Le texte cite aussi le projet de défense antimissile dit « Dôme d'or » (Golden Dome), qui aurait besoin de financements supplémentaires, et un moratoire sur les essais d'armes antisatellites promu par Washington, qui, selon Moscou, ne touche pas à l'emploi des armes déjà disponibles pour les États-Unis. Moscou qualifie d'« insinuations sans preuves » les accusations selon lesquelles la Russie voudrait placer des armes nucléaires dans l'espace. Elle demande l'ouverture rapide de négociations sur un traité multilatéral juridiquement contraignant interdisant les armes dans l'espace, position qu'elle dit partagée par la grande majorité des pays à la Première Commission de la 81e session de l'Assemblée générale de l'ONU.\n\nQui dit quoi. Aucun responsable américain n'est nommé dans le commentaire russe, qui ne donne ni la date ni le document des déclarations visées. Des médias américains rapportent qu'en septembre 2026 le secrétaire de l'Armée de l'air, Troy Meink, a évoqué publiquement des armes de contrôle spatial en orbite déployées, sans en préciser la nature (NPR, 16 septembre 2026). Ce constat vient de la presse; le texte officiel américain n'a pas été lu.\n\nÉtat judiciaire. Sans objet : il s'agit de prises de position diplomatiques.\n\nInconnus. Les déclarations américaines exactes visées par Moscou, leur auteur et leur date, la nature des essais allégués, la portée du moratoire et du projet cité, et la réponse de Washington, qui n'a pas été trouvée dans les textes lus.",
+      "tweet": "🇺🇸🇷🇺👁️ INNOVATION | Moscou affirme que Washington teste des armes dans l'espace.\n\nLe ministère russe des Affaires étrangères réclame un traité d'interdiction. Il rejette l'accusation de vouloir placer des armes nucléaires en orbite.",
+      "tweetEn": "🇺🇸🇷🇺👁️ INNOVATION | Moscow says the US is testing weapons in space.\n\nThe Russian Foreign Ministry calls for a binding treaty banning them. It rejects the claim that Russia wants to put nuclear weapons in orbit.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Maria_Zakharova_%282022-10-05%29.jpg/1280px-Maria_Zakharova_%282022-10-05%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Maria_Zakharova_(2022-10-05).jpg",
+        "licence": "CC BY 4.0",
+        "credit": "Conseil de la Fédération de Russie (council.gov.ru)",
+        "alt": "Maria Zakharova, assise à une table de réunion, photographiée en octobre 2022."
+      },
+      "apercu": {
+        "url": "https://cdn4.telesco.pe/file/Ysrwjp2tmbfyw5Vs9mM0bsvJMf24I6i6BXc4Ehueda40-AayQiiKOTkbT2z7FhSNXfDM2flhLjxAGb8vhc-0shTr3oGShfl9-2FlmyXxTNArcSSyV3gDIXZ8jaXd6Giorbqhya9uFTXWoyZlcid4N7ZH9plyx6alAXZt73n1bS0_hK3JpmtD-JU87tGYjN2yecqclLn1rh1C7ay3j3POHEJvLDC-za0Ft77Dp33KpRvYYPO2AhGMP-Xcgt4sOHn0ThKKFHNs25JxvilCPpN2y5pVLnSUQzAJGU2bVaKLMogkL9n5lR189LNcd20hmZxhCz6hRxd6i8S0UK3_aU2nnQ.jpg",
+        "page": "https://t.me/MID_Russia/97566",
+        "media": "Telegram @MID_Russia (ministère des Affaires étrangères de Russie)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "etranger",
+      "lieu": "Espace (orbite terrestre et lunaire)",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "innovation",
+      "acteurs": [
+        "États-Unis (direction militaire et responsables non nommés, selon Moscou)"
+      ],
+      "cibles": [
+        "Satellites et systèmes spatiaux",
+        "Régime international limitant les armes dans l'espace"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 2,
+      "anomalies": [
+        "Le commentaire russe ne cite aucune déclaration américaine précise (auteur, date, document); les propos visés n'ont pas été retrouvés dans les textes lus.",
+        "Le texte affirme que Washington mène des essais d'armes dans l'espace sans fournir de preuve publique dans le commentaire lui-même.",
+        "Selon la presse, Washington a reconnu en septembre 2026 avoir déployé des systèmes de contrôle spatial en orbite, sans en préciser la fonction : cette reconnaissance ne prouve pas à elle seule les essais allégués par Moscou."
+      ],
+      "hypotheses": [
+        "Réponse diplomatique à une actualité américaine, sans fait nouveau côté russe.",
+        "Déclarations américaines de nature défensive (contrôle de l'espace, défense antimissile) présentées par Moscou sous un angle offensif.",
+        "Argumentaire pour appuyer la proposition russe de traité, indépendamment des essais cités."
+      ],
+      "dossier": null,
+      "tags": [
+        "armes spatiales",
+        "Dôme d'or",
+        "antisatellite",
+        "traité",
+        "ONU",
+        "Zakharova"
+      ],
+      "sources": [
+        {
+          "titre": "Комментарий официального представителя МИД России М.В.Захаровой в связи с заявлением руководства США об испытаниях оружия в космическом пространстве (4 декабря 2026 года)",
+          "media": "Telegram @MID_Russia (ministère des Affaires étrangères de Russie)",
+          "url": "https://t.me/MID_Russia/97566",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Москва призвала к переговорам о многостороннем запрете размещать оружие в космосе",
+          "media": "Interfax",
+          "url": "https://www.interfax.ru/russia/1133499",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "Russia says insinuations about its plans to launch nuclear weapons into space baseless",
+          "media": "TASS",
+          "url": "https://tass.com/politics/2229983",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "U.S. weapons in space (NPR, 16 septembre 2026)",
+          "media": "NPR",
+          "url": "https://npr.org/2026/09/16/nx-s1-5970937/us-weapons-space",
+          "date": "2026-09-16",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:19.496Z"
+    },
+    {
       "id": "2026-12-04-us-bolton-cinq-ans-requis-informations-classifiees",
       "date": "2026-12-04",
       "date_precision": "jour",
@@ -53384,6 +55434,253 @@
       "cree": "2026-12-04T15:33:56.959Z",
       "maj": "2026-12-04T16:30:46.640Z",
       "tweetEn": "🇺🇸👁️ ESPIONAGE | The Justice Department is seeking FIVE YEARS in prison for John Bolton, Trump's former national security adviser.\n\nBolton has pleaded guilty. According to the department, classified notes were sent to his wife and daughter."
+    },
+    {
+      "id": "2026-12-04-us-huang-habilitation-revoquee",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Jensen Huang, patron de Nvidia : son habilitation de sécurité révoquée à son départ, selon le secrétaire à l'Énergie",
+      "resume": "Le 4 décembre 2026, dans une interview diffusée par NBC News, le secrétaire américain à l'Énergie, Chris Wright, affirme que l'habilitation de sécurité de Jensen Huang, patron de Nvidia, a été révoquée au moment de son départ de l'entreprise. Il juge un rétablissement « assez improbable » et dit qu'aucune demande n'a été faite. Aucun document officiel sur cette révocation n'a été trouvé.",
+      "details": "Chronologie. Selon M. Wright, l'habilitation visait M. Huang en tant que dirigeant de Nvidia (« It's for Jensen as the leader of Nvidia »); elle a été révoquée à son départ de l'entreprise. Il indique qu'aucun plan de rétablissement n'existe, tout en précisant que « we don't know all the facts yet ». La date du départ n'est pas donnée dans l'interview.\n\nCe que disent les médias, non vérifié. CBS News rapporte, en citant plusieurs sources anonymes, que l'habilitation a pris fin vers la mi-novembre 2026 et que M. Huang a répondu « I'm not sure » à des sénateurs qui lui demandaient s'il la détenait encore. Le même média évoque un lien avec une personne présentée comme un agent présumé du renseignement chinois. Aucune accusation ni source officielle n'est citée à ce sujet dans les documents lus, et cette personne n'est pas nommée ici.\n\nQui dit quoi. Chris Wright, secrétaire à l'Énergie, est la seule source officielle lue, dans une interview. L'audition au Sénat du 3 décembre et sa transcription n'ont pas été lues à la source.\n\nInconnus. La date exacte et les motifs de la révocation, l'autorité qui l'a prononcée, et l'existence d'un document écrit. Aucune accusation n'est annoncée contre M. Huang.",
+      "tweet": "🇺🇸👁️ SÉCURITÉ | Le secrétaire américain à l'Énergie affirme que l'habilitation de sécurité de Jensen Huang, patron de Nvidia, a été révoquée à son départ de l'entreprise.\n\nIl juge « assez improbable » qu'elle soit rétablie.",
+      "tweetEn": "🇺🇸👁️ SECURITY | US Energy Secretary Chris Wright says Nvidia CEO Jensen Huang's security clearance was revoked when he left the company.\n\nWright called reinstatement 'quite unlikely'.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg/1280px-Jensen_Huang_Stanford_2026-04-30_010_%28cropped%29.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jensen_Huang_Stanford_2026-04-30_010_(cropped).jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Anders Eidesvik",
+        "alt": "Jensen Huang, patron de Nvidia, en gros plan, vêtu d'une veste de cuir noire."
+      },
+      "apercu": {
+        "url": "https://media-cldnry.s-nbcnews.com/image/upload/t_nbcnews-fp-1200-630,f_auto,q_auto:best/mpx/2704722219/2026_12/1796420806742_now_mtp_full_wright_261204_S3_1920x1080-5vpskb.jpg",
+        "page": "https://www.nbcnews.com/meet-the-press/video/energy-sec-wright-says-jensen-huang-lost-his-security-clearance-unlikely-to-get-it-back-274683461696",
+        "media": "NBC News, Meet the Press NOW (interview de Chris Wright, secrétaire à l'Énergie)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "États-Unis",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": null,
+      "lon": null,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Inconnu"
+      ],
+      "cibles": [
+        "Nvidia"
+      ],
+      "statut": "allegue-officiel",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Chris Wright relie la révocation au départ de Nvidia, mais aucune date ni décision écrite n'est donnée dans les sources lues.",
+        "La date de mi-novembre et les réponses devant le Sénat ne viennent que d'un média, à partir de sources anonymes; aucune source d'origine lue ne les confirme.",
+        "Le lien avec le renseignement chinois n'est évoqué que par un média, sans source officielle."
+      ],
+      "hypotheses": [
+        "Explication banale : l'habilitation était attachée au poste de dirigeant de Nvidia et prend fin avec ce poste, sans faute reprochée.",
+        "Un réexamen de sécurité lié à la vie personnelle de M. Huang, non annoncé publiquement, pourrait expliquer la révocation; aucune source officielle ne le dit.",
+        "Les dates rapportées par les médias peuvent être inexactes."
+      ],
+      "dossier": null,
+      "tags": [
+        "Nvidia",
+        "habilitation de sécurité",
+        "Jensen Huang",
+        "Chris Wright",
+        "Département de l'Énergie"
+      ],
+      "sources": [
+        {
+          "titre": "Energy Sec. Wright says Jensen Huang lost his security clearance, 'unlikely' to get it back",
+          "media": "NBC News, Meet the Press NOW (interview de Chris Wright, secrétaire à l'Énergie)",
+          "url": "https://www.nbcnews.com/meet-the-press/video/energy-sec-wright-says-jensen-huang-lost-his-security-clearance-unlikely-to-get-it-back-274683461696",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Jensen Huang lost his security clearance and is 'unlikely' to get it back, Trump official says",
+          "media": "NBC News",
+          "url": "https://www.nbcnews.com/politics/national-security/jensen-huang-lost-security-clearance-unlikely-get-back-chris-wright-rcna612905",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        },
+        {
+          "titre": "Huang lost security clearance after leaving Nvidia last month",
+          "media": "CBS News",
+          "url": "https://www.cbsnews.com/news/jensen-huang-nvidia-security-clearance-resignation/",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.374Z",
+      "maj": "2026-12-05T01:49:19.758Z"
+    },
+    {
+      "id": "2026-12-04-us-huang-memo-classifie-rubio",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Nvidia : des élus démocrates réclament un mémo classifié sur Jensen Huang et le renseignement chinois",
+      "resume": "Le 4 décembre 2026, sept élus démocrates de la commission du renseignement de la Chambre demandent à Marco Rubio de transmettre un mémorandum classifié daté de mars. Selon leur communiqué, ce document avertirait que Jensen Huang, patron de Nvidia, entretenait une relation étroite avec une dirigeante qui aurait été recrutée par le ministère chinois de la Sécurité d'État. Le communiqué présente ces éléments comme rapportés, sans les confirmer, et demande une réponse avant le 8 décembre.",
+      "details": "Chronologie. Selon le communiqué, le mémorandum est daté du 30 mars 2026. Un article du New York Times du 13 novembre 2026, cité par les élus, indique qu'il a été envoyé à quelques secrétaires du Cabinet. Un autre article du même journal, du 8 novembre, cité lui aussi, rapporte que M. Rubio aurait supervisé sa rédaction avant le voyage du président Trump en Chine en mai 2026.\n\nCe que dit le communiqué. Le document reposerait, selon les élus, sur du renseignement classifié issu de la surveillance électronique de la dirigeante. Ils demandent aussi toute évaluation complémentaire pertinente, par des canaux classifiés, au plus tard le mardi 8 décembre. Ils ne vérifient pas ces informations de manière indépendante.\n\nCalendrier. Une audition classifiée de Jensen Huang devant la commission est prévue le 10 décembre 2026 sur les menaces de contre-espionnage visant les entreprises technologiques américaines de pointe, selon l'annonce de la commission citée dans le communiqué.\n\nInconnus. Le texte du mémorandum n'est pas public et le communiqué n'en cite aucun passage. La réponse de M. Rubio ou de l'administration n'est pas connue à la date de la fiche, non plus que la position de Jensen Huang sur ce document.",
+      "tweet": "🇺🇸🇨🇳👁️ ESPIONNAGE | Des élus démocrates réclament à Marco Rubio un mémo classifié sur Jensen Huang, patron de Nvidia.\n\nSelon leur communiqué, ce mémo évoquerait une dirigeante qui aurait été recrutée par le renseignement chinois.",
+      "tweetEn": "🇺🇸🇨🇳👁️ ESPIONAGE | Democratic lawmakers ask Marco Rubio for a classified memo on Jensen Huang, Nvidia's chief executive.\n\nAccording to their statement, the memo would describe a company executive allegedly recruited by Chinese intelligence.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Jensen_huang_stanford_2026-04-30_007.jpg/1280px-Jensen_huang_stanford_2026-04-30_007.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:Jensen_huang_stanford_2026-04-30_007.jpg",
+        "licence": "CC BY 4.0",
+        "credit": "Anders Eidesvik",
+        "alt": "Jensen Huang, en veste de cuir noire, qui parle dans une salle de cours."
+      },
+      "apercu": {
+        "url": "https://krishnamoorthi.house.gov/profiles/evo/assets/images/Seal_of_the_United_States_House_of_Representatives.png",
+        "page": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-carson-castro-crow-gottheimer-houlahan-quigley-demand-rubio",
+        "media": "Représentant Raja Krishnamoorthi, communiqué (élus démocrates)",
+        "droits": "non indiqué",
+        "origineDroits": ""
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Washington",
+      "province": null,
+      "pays": "États-Unis",
+      "lat": 38.9,
+      "lon": -77.04,
+      "categorie": "espionnage",
+      "acteurs": [
+        "Ministère chinois de la Sécurité d'État (MSS), selon le communiqué"
+      ],
+      "cibles": [
+        "Nvidia",
+        "Entreprises technologiques américaines de pointe"
+      ],
+      "statut": "rapporte",
+      "fiabilite": "moyenne",
+      "suspicion": 3,
+      "anomalies": [
+        "Le mémorandum n'est pas public : son contenu n'est connu que par le communiqué des élus et par les articles de presse qu'il cite.",
+        "Le communiqué émane d'élus démocrates qui réclament le document : c'est une source partisane, non un document officiel de l'exécutif.",
+        "Le communiqué ne dit pas quelle agence a produit le renseignement, ni si le recrutement allégué a été établi."
+      ],
+      "hypotheses": [
+        "Une relation personnelle, sans activité de renseignement : c'est l'explication la plus simple, et elle n'est ni confirmée ni écartée.",
+        "Un document daté de mars peut reprendre des renseignements incomplets ou dépassés depuis.",
+        "Les élus cherchent peut-être à obtenir le document pour contrôler le dossier, sans que son contenu soit établi."
+      ],
+      "dossier": null,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "contre-espionnage",
+        "mémorandum classifié",
+        "Chine",
+        "Congrès"
+      ],
+      "sources": [
+        {
+          "titre": "Krishnamoorthi, Carson, Castro, Crow, Gottheimer, Houlahan, Quigley Demand Rubio Turn Over Classified Memo on Jensen Huang's Reported Relationship With Chinese Spy",
+          "media": "Représentant Raja Krishnamoorthi, communiqué (élus démocrates)",
+          "url": "https://krishnamoorthi.house.gov/media/press-releases/krishnamoorthi-carson-castro-crow-gottheimer-houlahan-quigley-demand-rubio",
+          "date": "2026-12-04",
+          "nature": "origine"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.372Z",
+      "maj": "2026-12-05T01:49:19.664Z"
+    },
+    {
+      "id": "2026-12-04-us-nvidia-rapport-trimestriel-retarde-enquete-conseil",
+      "date": "2026-12-04",
+      "date_precision": "jour",
+      "date_fin": null,
+      "titre": "Nvidia reporte son rapport trimestriel pendant une enquête du conseil d'administration sur son PDG",
+      "resume": "Dans un avis de retard (formulaire NT 10-Q) déposé le 4 décembre 2026 auprès de la Securities and Exchange Commission (SEC), Nvidia indique ne pas pouvoir publier dans les délais son rapport trimestriel pour la période close le 25 octobre 2026. Selon ce dépôt, le conseil d'administration a ouvert le 8 novembre 2026 une enquête indépendante sur la relation de Jensen Huang, président-directeur général, avec un ancien cadre de Megaspeed International Pte. Ltd., et sur d'éventuelles violations de la loi américaine ou des règles internes de l'entreprise. Le dépôt indique aussi que l'enquête examine d'éventuelles violations des règles de contrôle des exportations, et que le contrôle interne de l'entreprise présente des faiblesses importantes.",
+      "details": "Le dépôt. L'avis est signé le 4 décembre 2026 par la directrice financière, Colette M. Kress. Il indique que l'enquête a été ouverte à la suite de reportages de presse.\n\nL'enquête. Selon le dépôt, elle est conduite par les administrateurs indépendants, avec un cabinet d'avocats extérieur. Elle porte sur la relation de M. Huang avec un ancien cadre de Megaspeed, sur ses relations avec des employés de l'entreprise, et sur deux autres relations, l'une avec un ancien vice-président exécutif de Nvidia, l'autre avec un ancien responsable commercial d'une autre entreprise du secteur. Le dépôt ne tire aucune conclusion sur la culpabilité de quiconque.\n\nLes contrôles. Nvidia écrit que la direction n'a pas fixé le ton approprié au sommet de l'entreprise, que des dirigeants n'ont pas déclaré leurs relations comme l'exige le code de conduite, et que certaines informations n'ont pas atteint à temps les équipes chargées de l'information financière et du comité de communication. Des signalements internes antérieurs concernant l'ancien dirigeant n'ont pas été transmis aux personnes compétentes.\n\nConséquences. Selon le dépôt, ces faiblesses n'ont pas entraîné d'erreur dans les états financiers historiques déjà publiés, mais pourraient en provoquer une dans les états futurs. Le 3 décembre 2026, le conseil a déterminé que plusieurs conclusions publiées ne devaient plus être utilisées : celles de la direction sur le contrôle interne et les contrôles de communication du rapport annuel 2026, le rapport du cabinet d'audit sur le contrôle interne, et les conclusions sur les contrôles de communication des trimestres clos les 26 avril et 26 juillet 2026. Le dépôt précise que le réexamen porte aussi sur des expéditions de produits contrôlés à Taïwan, et sur les informations données après les récentes auditions au Congrès.\n\nCalendrier. Le dépôt ne donne pas de date précise. Nvidia dit avoir l'intention de déposer son rapport trimestriel dans le délai de prorogation prévu par le formulaire.\n\nInconnus. La nature exacte des relations examinées, l'issue de l'enquête, la date de dépôt du rapport trimestriel et la réponse des personnes concernées, que le dépôt ne rapporte pas. Le dépôt ne conclut à aucune violation et ne relie pas explicitement les faits à un État.",
+      "tweet": "🇺🇸👁️ INNOVATION | Nvidia ne publie pas son rapport trimestriel à temps, pendant une enquête de son conseil sur son PDG, Jensen Huang.\n\nSelon l'avis de retard déposé le 4 décembre, l'enquête porte sur une relation avec un ancien cadre de Megaspeed.",
+      "tweetEn": "🇺🇸👁️ INNOVATION | Nvidia says its board is investigating CEO Jensen Huang and that it cannot file its quarterly report on time. The company's filing cites his ties to a former Megaspeed executive.",
+      "image": {
+        "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/NVIDIA_Headquarters.jpg/1280px-NVIDIA_Headquarters.jpg",
+        "page": "https://commons.wikimedia.org/wiki/File:NVIDIA_Headquarters.jpg",
+        "licence": "CC BY-SA 4.0",
+        "credit": "Coolcaesar (Wikimedia Commons)",
+        "alt": "Façade du siège de Nvidia à Santa Clara, avec le logo de l'entreprise et le numéro 2788"
+      },
+      "apercu": {
+        "url": "https://assets-news.asharq.com/images/articles/1200x630/social-image/uWgAIH2E0Z_1796427235.jpg",
+        "page": "https://asharq.com/politics/205207/nvidia-%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D8%B9-%D9%87%D9%88%D8%A7%D9%86%D8%AC-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%B6%D8%A7%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD-%D9%88%D8%AA%D8%A4%D8%AC%D9%84-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A/",
+        "media": "Asharq News",
+        "droits": "REUTERS",
+        "origineDroits": "légende de l’article"
+      },
+      "veille": "etats-unis",
+      "territoire": "interieur",
+      "lieu": "Santa Clara (Californie)",
+      "province": "CA",
+      "pays": "États-Unis",
+      "lat": 37.3708,
+      "lon": -121.9643,
+      "categorie": "innovation",
+      "acteurs": [
+        "Nvidia",
+        "Jensen Huang, président-directeur général"
+      ],
+      "cibles": [
+        "Actionnaires et marchés financiers"
+      ],
+      "statut": "confirme",
+      "fiabilite": "elevee",
+      "suspicion": 2,
+      "anomalies": [
+        "Le rapport trimestriel n'a pas été déposé à la date prévue, et le dépôt ne fixe pas de date précise de remplacement.",
+        "Plusieurs conclusions publiées pour l'exercice 2026 et deux trimestres ne doivent plus être utilisées, selon le dépôt lui-même.",
+        "Des signalements internes antérieurs concernant l'ancien dirigeant n'ont pas été transmis aux personnes compétentes, selon le dépôt.",
+        "Le dépôt évoque un réexamen des informations données après les auditions au Congrès, sans en détailler le contenu."
+      ],
+      "hypotheses": [
+        "Un contrôle interne déclenché par les reportages de presse, sans constat de faute à ce stade : c'est ce que décrit le dépôt.",
+        "Un retard lié à l'ampleur des vérifications comptables, sans lien avec des violations de la loi.",
+        "Des manquements aux règles internes de déclaration des relations, sans lien avec les contrôles d'exportation.",
+        "Des violations des contrôles d'exportation, si l'enquête les confirme ; le dépôt ne le dit pas aujourd'hui."
+      ],
+      "dossier": null,
+      "tags": [
+        "Nvidia",
+        "Jensen Huang",
+        "rapport trimestriel",
+        "conflits d'intérêts",
+        "contrôle des exportations",
+        "Megaspeed",
+        "contrôle interne"
+      ],
+      "sources": [
+        {
+          "titre": "Nvidia, avis de retard de dépôt du rapport trimestriel (formulaire NT 10-Q), 4 décembre 2026",
+          "media": "SEC (EDGAR), dépôt de Nvidia",
+          "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000095/q3fy27nt10-q.htm",
+          "date": "2026-12-04",
+          "nature": "origine"
+        },
+        {
+          "titre": "Nvidia delays quarterly filing amid board investigation (Asharq News, extrait lu)",
+          "media": "Asharq News",
+          "url": "https://asharq.com/politics/205207/nvidia-%D8%AA%D8%AD%D9%82%D9%82-%D9%85%D8%B9-%D9%87%D9%88%D8%A7%D9%86%D8%AC-%D8%A8%D8%B4%D8%A3%D9%86-%D8%AA%D8%B6%D8%A7%D8%B1%D8%A8-%D8%A7%D9%84%D9%85%D8%B5%D8%A7%D9%84%D8%AD-%D9%88%D8%AA%D8%A4%D8%AC%D9%84-%D8%AA%D9%82%D8%B1%D9%8A%D8%B1%D9%87%D8%A7-%D8%A7%D9%84%D9%85%D8%A7%D9%84%D9%8A/",
+          "date": "2026-12-04",
+          "nature": "signalement"
+        }
+      ],
+      "suivi": "a-surveiller",
+      "origine": "import",
+      "cree": "2026-12-05T01:48:56.373Z",
+      "maj": "2026-12-05T01:49:19.720Z"
     }
   ]
 }
