@@ -1,5 +1,47 @@
 [
  {
+  "id": "place-des-vosges",
+  "titre": "De la Place Royale à la place des Vosges : un carré de briques, un duel et une feuille d'impôts",
+  "date": "2026-12-05",
+  "chapeau": "En 1612, Paris inaugure une place neuve avec trois jours de joutes et quatre mille fusées. En 1627, deux nobles s'y battent en duel au mépris du roi. En 1800, elle change de nom grâce aux contribuables d'un département lointain. Nous avons lu les documents.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Anonymous_-_Le_%22Roman_des_chevaliers_de_la_gloire%22%2C_grand_carrousel_donn%C3%A9_du_5_au_7_avril_1612%2C_%C3%A0_l%27occasion_du_mariage_de_Louis_XIII_avec_Anne_d%27Autriche%2C_place_Royale_-_P50_-_Mus%C3%A9e_Carnavalet.jpg"
+ },
+ {
+  "id": "marianne-icone-republicaine",
+  "titre": "Marianne, d'un sceau sans nom au mot de passe des conjurés",
+  "date": "2026-12-05",
+  "chapeau": "En 1792, la République reçoit un corps de femme sur ses sceaux, mais pas de nom. Soixante ans plus tard, « Marianne » est un mot de passe chuchoté par des républicains traqués. Nous avons lu les décrets et les dictionnaires de l'époque pour suivre ce trajet.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Daumier_R%C3%A9publique.jpg"
+ },
+ {
+  "id": "marguerite-des-marguerites",
+  "titre": "La « Marguerite des marguerites », les livres d'une reine écrits en litière",
+  "date": "2026-12-05",
+  "chapeau": "Sœur de François Ier, reine de Navarre, Marguerite écrivait sur les routes, une dame d'honneur tenant l'écritoire. Ses poèmes ont intrigué les théologiens, ses nouvelles sont restées inachevées, et le titre qu'on lui prête n'est pas tout à fait le bon. Nous avons lu les imprimés de 1547 et 1559.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jean_Clouet_%28Attributed%29_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg"
+ },
+ {
+  "id": "deschanel-1920",
+  "titre": "Paul Deschanel, le président tombé du train",
+  "date": "2026-12-05",
+  "chapeau": "Élu triomphalement en janvier 1920, Paul Deschanel quitte l'Élysée huit mois plus tard. Entre les deux, une chute d'un train, des rumeurs et une lettre lue devant des députés debout. On parle souvent de « destitution ». Les journaux et les comptes rendus de 1920 racontent autre chose.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Investiture_Deschanel_f%C3%A9v._1920.jpg"
+ },
+ {
+  "id": "cristeros",
+  "titre": "Les Cristeros : quand les évêques du Mexique ont arrêté les messes (1926-1929)",
+  "date": "2026-12-05",
+  "chapeau": "En juillet 1926, les messes cessent dans tout le Mexique. La légende accuse le président Calles d'avoir fermé les églises. La lettre signée par les évêques raconte autre chose. Nous avons lu les documents de l'époque, de l'Église au département d'État américain.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cristero-leaders-and-their-banner.jpg"
+ },
+ {
+  "id": "agatha-christie-tour-du-monde-1922",
+  "titre": "Le tour du monde d'Agatha Christie (1922), vu par les journaux de l'époque",
+  "date": "2026-12-05",
+  "chapeau": "En 1922, une mission britannique fait le tour de l'Empire pour vendre l'Exposition de Wembley. Dans les listes de passagers, une jeune femme sans prénom : « Mrs. Christie ». Nous avons lu les journaux de l'époque pour suivre ce voyage tel qu'on l'a vu alors.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/69/NIAGARA_of_London_leaving_Sydney_for_Vancouver.jpg"
+ },
+ {
   "id": "raymonde-de-laroche",
   "titre": "Raymonde de Laroche, la première femme brevetée pilote",
   "date": "2026-12-05",
