@@ -1,5 +1,85 @@
 [
  {
+  "id": "amelia-earhart",
+  "titre": "Amelia Earhart, la passagère devenue icône de l'aviation",
+  "chapeau": "En 1928, une travailleuse sociale de Boston traverse l'Atlantique en avion comme simple passagère et devient célèbre du jour au lendemain. Il lui faudra quatre ans pour prouver qu'elle mérite sa gloire, et neuf pour disparaître dans le Pacifique. Voici l'histoire d'Amelia Earhart, racontée par les journaux de son temps et par ses propres souvenirs.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Amelia_Earhart_awaits_transatlantic_flight_1928.jpg",
+  "date": "2026-12-05",
+  "annee": 1932,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "balzac-visionnaire",
+  "titre": "Honoré de Balzac, le visionnaire qui a fait concurrence à l'état civil",
+  "chapeau": "Imprimeur ruiné, chasseur de trésors malchanceux, buveur de café acharné : Honoré de Balzac a raté presque toutes ses affaires, sauf une. En faisant revenir ses personnages d'un roman à l'autre, il a bâti une société entière sur le papier. Voici son histoire, racontée par sa sœur, ses amis et lui-même.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Balzac_by_Bisson_daguerrotype_original.jpg",
+  "date": "2026-12-05",
+  "annee": 1842,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "brazzaville-1940",
+  "titre": "Brazzaville, 1940 : quand une ville d'Afrique centrale devient la capitale de la France libre",
+  "chapeau": "À l'automne 1940, la France est vaincue et occupée. Le général de Gaulle, qui refuse la défaite, n'a qu'un bureau à Londres. Il lui faut un morceau de France à lui. Il le trouve au cœur de l'Afrique, sur les bords du fleuve Congo. Voici comment Brazzaville est devenue, pendant quelques années, la capitale de la France qui continuait la guerre, racontée par les journaux officiels et la presse de l'époque.",
+  "image": "data/histoire/images/brazzaville-1940.jpg",
+  "date": "2026-12-05",
+  "annee": 1940,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "gaekwar-baroda-durbar-1911",
+  "titre": "L'Inde des maharajas : le salut du gaekwar de Baroda au durbar de Delhi",
+  "chapeau": "Le 12 décembre 1911, à Delhi, 165 princes indiens couverts de joyaux défilent devant George V, roi d'Angleterre et empereur des Indes. L'un d'eux s'incline une seule fois, puis tourne le dos. Toute l'Inde des maharajas tient dans ce geste : leur splendeur, leur pouvoir réel, et la laisse britannique qu'ils portent au cou.",
+  "image": "data/histoire/images/gaekwar-baroda-durbar-1911.jpg",
+  "date": "2026-12-05",
+  "annee": 1911,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "mesmer-magnetisme-animal",
+  "titre": "Mesmer, illuminé ou précurseur ? Le magnétiseur que Franklin et Lavoisier ont mis à l'épreuve",
+  "chapeau": "À Paris, dans les années 1780, un médecin venu de Vienne fait tomber des foules en convulsions autour d'une cuve de bois. Il dit manier un fluide invisible. En 1784, Louis XVI charge les plus grands savants du royaume de vérifier. Leur enquête invente au passage une méthode que la médecine utilise encore.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/%22Le_Baquet_de_Mesmer%22_Wellcome_M0006352.jpg/960px-%22Le_Baquet_de_Mesmer%22_Wellcome_M0006352.jpg",
+  "date": "2026-12-05",
+  "annee": 1784,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "michele-sindona",
+  "titre": "Michele Sindona, le banquier de la mafia qui faisait chanter l'Italie",
+  "chapeau": "Dans les années 1970, un financier sicilien gère l'argent du Vatican, finance le parti au pouvoir et possède une banque à New York. Quand son empire s'écroule, il menace, fait abattre l'avocat qui fouille ses comptes et simule son propre enlèvement. Son histoire, racontée par les documents de l'époque, ouvre la porte de l'Italie secrète.",
+  "image": null,
+  "date": "2026-12-05",
+  "annee": 1979,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "tsutomu-yamaguchi",
+  "titre": "Tsutomu Yamaguchi, l'homme qui a survécu à Hiroshima puis à Nagasaki",
+  "chapeau": "Le 6 août 1945, un ingénieur de Nagasaki en mission à Hiroshima est brûlé par la première bombe atomique. Trois jours plus tard, rentré chez lui, il voit tomber la seconde. Voici l'histoire de Tsutomu Yamaguchi, longtemps silencieux, reconnu officiellement en 2009 comme survivant des deux bombes, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Nagasakibomb.jpg",
+  "date": "2026-12-05",
+  "annee": 1945,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "verdi-risorgimento",
+  "titre": "Giuseppe Verdi et le Risorgimento : « VIVA VERDI », ou comment un compositeur devint le cri d'une nation",
+  "chapeau": "En 1859, les Italiens écrivent sur les murs le nom de leur compositeur favori pour acclamer, en code, un roi d'Italie qui n'existe pas encore. Derrière la légende de Nabucco, les lettres de Giuseppe Verdi racontent un patriote méfiant, témoin de la révolution de 1848, admirateur de Cavour et député malgré lui.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/c6/V_E_R_D_I.jpg",
+  "date": "2026-12-05",
+  "annee": 1859,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
   "id": "abbe-dubois",
   "titre": "L'abbé Dubois, du collège de Brive au chapeau de cardinal",
   "chapeau": "Fils d'un chirurgien de province, ancien domestique de collège, Guillaume Dubois devient le précepteur du futur régent, puis son ministre, archevêque, cardinal et premier ministre de France. Son ascension, racontée par ses contemporains, admirateurs comme ennemis, éclaire le monde de la Régence.",
