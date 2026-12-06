@@ -1,5 +1,85 @@
 [
  {
+  "id": "guerre-du-whisky",
+  "titre": "Tom le Chaudronnier contre Washington",
+  "chapeau": "En 1794, des fermiers de l'ouest de la Pennsylvanie prennent les armes contre un impôt sur le whisky. Washington répond en levant 15 000 hommes et en partant lui-même à leur tête. Voici la première grande révolte contre le gouvernement des États-Unis, racontée par ses témoins.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Washington_Reviewing_the_Western_Army_at_Fort_Cumberland%2C_Maryland_MET_DT2045.jpg",
+  "date": "2026-12-05",
+  "annee": 1794,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "jack-london-ecrivain",
+  "titre": "Jack London, cinq dollars pour commencer",
+  "chapeau": "Fin 1898, un jeune homme de vingt-deux ans rentre du Grand Nord sans un gramme d'or, la bouche abîmée par le scorbut. Sa machine à écrire est louée, sa bicyclette au mont-de-piété. Un an plus tard, les grandes revues américaines le publient. Voici comment Jack London est devenu écrivain, raconté par ses propres lettres de l'époque.",
+  "image": "data/histoire/images/jack-london-ecrivain.jpg",
+  "date": "2026-12-05",
+  "annee": 1899,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "joseph-mosneron-negrier",
+  "titre": "Joseph Mosneron, une fortune négrière",
+  "chapeau": "Au XVIIIe siècle, Nantes est le premier port négrier de France. Joseph Mosneron, fils d'armateur, y fait fortune dans le commerce des captifs africains. Quand la Révolution menace la traite, sa famille se bat pour la sauver. Voici cette histoire, racontée par les textes que les Mosneron ont eux-mêmes écrits ou signés.",
+  "image": "data/histoire/images/joseph-mosneron-negrier.jpg",
+  "date": "2026-12-05",
+  "annee": 1790,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "kubilai-khan-marco-polo",
+  "titre": "Kubilaï, le khan qui payait en papier",
+  "chapeau": "Petit-fils de Gengis Khan, Kubilaï devient en 1260 grand khan des Mongols, puis le premier étranger à régner sur toute la Chine. Marco Polo l'a servi dix-sept ans. Son livre, et deux autres témoins de l'époque, racontent un empereur bâtisseur, curieux de tout, et des limites qu'il n'a pas pu franchir.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/YuanEmperorAlbumKhubilaiPortrait.jpg/960px-YuanEmperorAlbumKhubilaiPortrait.jpg",
+  "date": "2026-12-05",
+  "annee": 1275,
+  "epoque": "moyen-age",
+  "minutes": 8
+ },
+ {
+  "id": "mirabeau-baionnettes",
+  "titre": "Mirabeau et la puissance des baïonnettes",
+  "chapeau": "Le 23 juin 1789, Louis XVI ordonne aux députés du tiers état de se séparer. Ils restent assis, et Mirabeau lance au messager du roi une réplique entrée dans la légende. Ce qui s'est passé ce jour-là à Versailles, et ce que les témoins ont vraiment entendu.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Etats_G%C3%A9n%C3%A9raux_-_grav%C3%A9s_par_Lamotte.jpg/1280px-Etats_G%C3%A9n%C3%A9raux_-_grav%C3%A9s_par_Lamotte.jpg",
+  "date": "2026-12-05",
+  "annee": 1789,
+  "epoque": "xixe",
+  "minutes": 10
+ },
+ {
+  "id": "traite-aix-la-chapelle",
+  "titre": "Bête comme la paix",
+  "chapeau": "En octobre 1748, à Aix-la-Chapelle, la France victorieuse signe une paix où elle rend presque toutes ses conquêtes, et les Anglais rendent Louisbourg. À Paris comme à Londres, on crie à la duperie. Voici l'histoire du traité qui a terminé la guerre de Succession d'Autriche, et préparé celle qui fera perdre le Canada à la France.",
+  "image": "data/histoire/images/traite-aix-la-chapelle.jpg",
+  "date": "2026-12-05",
+  "annee": 1748,
+  "epoque": "temps-modernes",
+  "minutes": 8
+ },
+ {
+  "id": "vermeer-thore-burger",
+  "titre": "Le sphinx de Delft",
+  "chapeau": "En 1866, un critique d'art français exilé pour ses idées républicaines publie l'enquête qui rend son nom à un peintre hollandais oublié : Johannes Vermeer. Voici comment Théophile Thoré, devenu W. Bürger, a traqué La Laitière et la Vue de Delft à travers l'Europe, avec ses trouvailles et ses erreurs.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Vermeer-view-of-delft.jpg",
+  "date": "2026-12-05",
+  "annee": 1866,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "wagner-ring-tetralogie",
+  "titre": "Le Ring, le poème de sa vie",
+  "chapeau": "De 1848 à 1874, Richard Wagner, révolutionnaire exilé et criblé de dettes, écrit L'Anneau du Nibelung, quatre opéras sur un anneau maudit. Il l'abandonne en 1857, appelle un prince à l'aide en 1863, puis bâtit son propre théâtre à Bayreuth. L'histoire d'une œuvre démesurée, racontée par les lettres du compositeur et la presse de 1876.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Bayreuth-Rheingold-1876.jpg",
+  "date": "2026-12-05",
+  "annee": 1857,
+  "epoque": "xixe",
+  "minutes": 10
+ },
+ {
   "id": "debuts-paul-newman",
   "titre": "Paul Newman, vendeur d'articles de sport",
   "chapeau": "En 1949, Paul Newman, ancien marin, reprend le magasin d'articles de sport de son père à Cleveland. Sept ans plus tard, il est la nouvelle vedette de Hollywood. Entre les deux : Yale, une audition qui n'était pas la sienne, une nuit de terreur à Broadway et un premier film raté. Ses débuts, racontés par la presse de l'époque.",
