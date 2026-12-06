@@ -1,5 +1,85 @@
 [
  {
+  "id": "alcibiade",
+  "titre": "Alcibiade, le caméléon d'Athènes",
+  "chapeau": "Pupille de Périclès, élève de Socrate, idole d'Athènes : Alcibiade avait tout. Condamné à mort en 415 avant notre ère, il passe à Sparte, puis chez les Perses, revient en triomphe et meurt criblé de flèches devant une maison en flammes. Voici son histoire, racontée par les historiens antiques, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/La_mort_d%27Alcibiade_Philippe_Ch%C3%A9ry_1791.jpg",
+  "date": "2026-12-05",
+  "annee": -415,
+  "epoque": "antiquite",
+  "minutes": 9
+ },
+ {
+  "id": "arthur-rubinstein",
+  "titre": "Arthur Rubinstein, le pianiste qui dit non",
+  "chapeau": "Né en 1887 à Łódź, dans une Pologne rayée de la carte, Arthur Rubinstein devient l'un des pianistes les plus aimés du XXe siècle. Il refuse toute sa vie de jouer en Allemagne, échappe à la Shoah qui frappe sa famille et remplit les salles jusqu'à quatre-vingt-neuf ans. Son histoire, racontée par la presse de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/76/Witkacy_-_Artur_Rubinstein%2C_1912_-_1913.jpg",
+  "date": "2026-12-05",
+  "annee": 1932,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "de-gaulle-bombe-atomique-1960",
+  "titre": "Une bombe dans le désert de la Soif",
+  "chapeau": "Le 13 février 1960, la France fait exploser sa première bombe atomique au Sahara algérien et entre dans le « club nucléaire ». Derrière cet essai, une volonté obstinée du général de Gaulle : ne plus dépendre des Américains pour sa survie. Voici l'histoire, racontée par les documents de l'époque, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/De_Gaulle-OWI.jpg",
+  "date": "2026-12-05",
+  "annee": 1960,
+  "epoque": "xxe",
+  "minutes": 8
+ },
+ {
+  "id": "draft-riots-new-york",
+  "titre": "La semaine où New York a brûlé",
+  "chapeau": "En juillet 1863, en pleine guerre de Sécession, le tirage au sort des conscrits déclenche à New York quatre jours d'émeutes. La colère contre la conscription se retourne contre les habitants noirs de la ville : lynchages, maisons incendiées, orphelinat réduit en cendres. Voici les Draft Riots, racontés par les témoins et la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/5/51/New_York_Draft_Riots_Harpers_colored_asylum.jpg",
+  "date": "2026-12-05",
+  "annee": 1863,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "dvorak-new-york",
+  "titre": "Dvořák, un Tchèque à New York",
+  "chapeau": "En 1892, le plus célèbre compositeur de Bohême traverse l'Atlantique pour diriger une école de musique à New York. Il y reste près de trois ans, écrit la Symphonie « du Nouveau Monde » et dit aux Américains une chose qui les choque : leur musique nationale viendra des chants des anciens esclaves. Voici l'histoire, racontée par les revues de l'époque et par Dvořák lui-même.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Dvorak_Antonin_rodina_USA.jpg",
+  "date": "2026-12-05",
+  "annee": 1893,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "le-verrier-neptune",
+  "titre": "Neptune, trouvée au bout d'une plume",
+  "chapeau": "En 1846, un mathématicien parisien de trente-cinq ans annonce qu'une planète invisible tourne au-delà d'Uranus, et dit où la chercher. Un astronome de Berlin pointe sa lunette au bon endroit et la trouve le soir même. Voici l'histoire d'Urbain Le Verrier et de la découverte de Neptune, racontée par les documents de 1846.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/T4-_d721_-_Fig._445_%E2%80%94_M._Le_Verrier_re%C3%A7u_par_le_roi_Louis-Philippe.png",
+  "date": "2026-12-05",
+  "annee": 1846,
+  "epoque": "xixe",
+  "minutes": 8
+ },
+ {
+  "id": "louis-xvi-chateaubriand",
+  "titre": "« Il n'a pas tenu longtemps »",
+  "chapeau": "En 1787, un jeune noble breton est présenté à Louis XVI, qui ne trouve rien à lui dire. Six ans plus tard, le roi est guillotiné. En 1815, le même homme assiste à l'exhumation de ses restes. Voici Louis XVI vu par Chateaubriand, dans ses propres Mémoires, et le monde qui l'explique.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Atelier_de_Joseph_Siffred_Duplessis_-_Louis_XVI_en_costume_de_sacre_-_P1418_-_Mus%C3%A9e_Carnavalet.jpg/960px-Atelier_de_Joseph_Siffred_Duplessis_-_Louis_XVI_en_costume_de_sacre_-_P1418_-_Mus%C3%A9e_Carnavalet.jpg",
+  "date": "2026-12-05",
+  "annee": 1787,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "turandot-inachevee",
+  "titre": "Turandot, l'opéra qui finit en silence",
+  "chapeau": "Giacomo Puccini meurt en novembre 1924 sans avoir fini Turandot. Le soir de la création, à la Scala de Milan en avril 1926, Toscanini arrête l'orchestre à l'endroit exact où le compositeur s'était interrompu. L'histoire de cette œuvre inachevée, racontée par la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Poster_Turandot.jpg",
+  "date": "2026-12-05",
+  "annee": 1926,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
   "id": "assassinat-jfk-dallas-1963",
   "titre": "Le dernier virage de Kennedy",
   "chapeau": "Le 22 novembre 1963, à Dallas, le président John F. Kennedy est tué dans sa voiture découverte. En deux jours, un policier puis le suspect meurent à leur tour, ce dernier en direct à la télévision. Voici le récit heure par heure tiré du rapport officiel, le monde de la guerre froide qui l'explique, et ce que l'enquête a établi ou laissé ouvert.",
