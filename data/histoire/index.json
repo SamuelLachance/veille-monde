@@ -1,5 +1,85 @@
 [
  {
+  "id": "assassinat-jfk-dallas-1963",
+  "titre": "Le dernier virage de Kennedy",
+  "chapeau": "Le 22 novembre 1963, à Dallas, le président John F. Kennedy est tué dans sa voiture découverte. En deux jours, un policier puis le suspect meurent à leur tour, ce dernier en direct à la télévision. Voici le récit heure par heure tiré du rapport officiel, le monde de la guerre froide qui l'explique, et ce que l'enquête a établi ou laissé ouvert.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Lyndon_B._Johnson_taking_the_oath_of_office%2C_November_1963.jpg",
+  "date": "2026-12-05",
+  "annee": 1963,
+  "epoque": "xxe",
+  "minutes": 9
+ },
+ {
+  "id": "assurbanipal",
+  "titre": "Assurbanipal, le roi qui savait lire",
+  "chapeau": "Au VIIe siècle avant notre ère, le roi d'Assyrie Assurbanipal pille Thèbes, fait décapiter un roi d'Iran, écrase la révolte de son propre frère et rase Suse. Le même homme se vante de lire les textes les plus difficiles de son temps et rassemble des milliers de tablettes à Ninive. Voici son histoire, racontée par ses propres inscriptions, et le monde qui l'explique.",
+  "image": "data/histoire/images/assurbanipal.jpg",
+  "date": "2026-12-05",
+  "annee": -650,
+  "epoque": "antiquite",
+  "minutes": 9
+ },
+ {
+  "id": "gracques",
+  "titre": "Les Gracques, la terre et le sang",
+  "chapeau": "En 133 avant notre ère, le tribun Tibérius Gracchus veut rendre des terres aux paysans pauvres de Rome. Des sénateurs l'abattent à coups de pieds de banc. Douze ans plus tard, son frère Caïus meurt à son tour, et sa tête est payée au poids de l'or. Voici comment la République romaine a appris à tuer ses réformateurs.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Topino_Lebrun_Gracchus.jpg",
+  "date": "2026-12-05",
+  "annee": -133,
+  "epoque": "antiquite",
+  "minutes": 7
+ },
+ {
+  "id": "jeune-benjamin-constant",
+  "titre": "Benjamin Constant, vingt ans et en fuite",
+  "chapeau": "Avant d'être un grand penseur de la liberté et l'auteur d'Adolphe, Benjamin Constant fut un adolescent ingouvernable : précepteurs renvoyés, dettes de jeu à Paris et à Édimbourg, faux suicide à l'opium et, en 1787, une fugue en Angleterre avec une chemise et trente louis. Son histoire, racontée par lui-même et par les lettres de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Isabelle_de_Charri%C3%A8re_-_Quentin_de_La_Tour.jpg",
+  "date": "2026-12-05",
+  "annee": 1787,
+  "epoque": "temps-modernes",
+  "minutes": 9
+ },
+ {
+  "id": "jeune-charles-quint",
+  "titre": "Charles Quint, roi à seize ans",
+  "chapeau": "Né à Gand en 1500, orphelin de père à six ans, séparé d'une mère enfermée en Espagne, Charles est élevé par sa tante à Malines. Roi d'Espagne à seize ans, il débarque dans un pays qu'il ne connaît pas, puis devient empereur à dix-neuf. Voici sa jeunesse, racontée par les lettres et les témoins de son temps.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Barend_van_Orley_-_Portrait_of_Charles_V_-_Google_Art_Project.jpg",
+  "date": "2026-12-05",
+  "annee": 1517,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "joseph-le-bon-arras",
+  "titre": "Les « formes acerbes » de Joseph Le Bon",
+  "chapeau": "En 1794, un ancien prêtre devenu député fait régner la Terreur dans sa ville natale, Arras. Guillotine devant le théâtre, jurés menacés, familles décimées : voici l'histoire de Joseph Le Bon, racontée par ses accusateurs et par le gouvernement qui le défendait. Et la vérité sur une rumeur : Arras n'a pas été rebaptisée.",
+  "image": "data/histoire/images/joseph-le-bon-arras.jpg",
+  "date": "2026-12-05",
+  "annee": 1794,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "madame-roland",
+  "titre": "Madame Roland, la plume du ministre",
+  "chapeau": "Fille d'un graveur parisien, nourrie de Plutarque et de Rousseau, Marie-Jeanne Roland n'a jamais été élue ni ministre. Elle a pourtant écrit les textes de son mari, ministre de l'Intérieur, et animé le salon des Girondins. Arrêtée en juin 1793, elle est guillotinée en novembre. Son histoire, racontée par ses propres Mémoires, par les pièces de son procès et par un codétenu.",
+  "image": "data/histoire/images/madame-roland.jpg",
+  "date": "2026-12-05",
+  "annee": 1793,
+  "epoque": "xixe",
+  "minutes": 9
+ },
+ {
+  "id": "miserables-boule-de-neige",
+  "titre": "Une boule de neige et Les Misérables",
+  "chapeau": "Une nuit de janvier 1841, Victor Hugo voit la police arrêter une prostituée agressée avec de la neige, et intervient pour la faire libérer. Vingt ans plus tard, la scène devient celle de Fantine. Aux origines des Misérables, d'après les papiers de Hugo, le roman de 1862 et la presse de l'époque.",
+  "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ebcosette.jpg",
+  "date": "2026-12-05",
+  "annee": 1862,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
   "id": "guerre-du-whisky",
   "titre": "Tom le Chaudronnier contre Washington",
   "chapeau": "En 1794, des fermiers de l'ouest de la Pennsylvanie prennent les armes contre un impôt sur le whisky. Washington répond en levant 15 000 hommes et en partant lui-même à leur tête. Voici la première grande révolte contre le gouvernement des États-Unis, racontée par ses témoins.",
