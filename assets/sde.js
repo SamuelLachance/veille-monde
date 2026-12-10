@@ -296,6 +296,7 @@
     const art = main.querySelector('.texte');
     const liens = [...main.querySelectorAll('.sommaire a[data-ancre]')];
     const temps = document.getElementById('temps-restant');
+    let dernierActif = null;
     const maj = () => {
       if (!art) return;
       const r = art.getBoundingClientRect();
@@ -305,7 +306,15 @@
       if (temps) temps.textContent = p >= 98 ? fin : `Encore ${Math.max(1, Math.round(total * (1 - p / 100)))} min`;
       let actif = null;
       for (const l of liens) { const s = document.getElementById(l.dataset.ancre); if (s && s.getBoundingClientRect().top < 140) actif = l; }
-      liens.forEach((l) => l.classList.toggle('actif', l === actif));
+      if (actif !== dernierActif) {
+        liens.forEach((l) => l.classList.toggle('actif', l === actif));
+        dernierActif = actif;
+        const som = actif && actif.closest('.sommaire');
+        if (som && som.scrollHeight > som.clientHeight) {
+          const haut = actif.getBoundingClientRect().top - som.getBoundingClientRect().top + som.scrollTop;
+          if (haut < som.scrollTop + 40 || haut > som.scrollTop + som.clientHeight - 80) som.scrollTo({ top: Math.max(0, haut - som.clientHeight / 3), behavior: 'smooth' });
+        }
+      }
     };
     let attente = false;
     suivi = () => { if (!attente) { attente = true; requestAnimationFrame(() => { attente = false; maj(); }); } };
