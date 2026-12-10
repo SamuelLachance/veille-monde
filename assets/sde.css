@@ -257,3 +257,13 @@ a.cal-jour:hover { background: var(--papier-2); }
 .texte h2{font:700 24px/1.25 var(--sans);margin:48px 0 14px;border:0}
 .texte h2::after{display:none}
 .texte section{padding-bottom:6px}
+
+/* Tableaux et listes dans les articles */
+.texte .tableau { overflow-x: auto; margin: 0 0 24px; }
+.texte table { width: 100%; border-collapse: collapse; font: 15px/1.45 var(--sans); }
+.texte th { text-align: left; font-weight: 700; border-bottom: 2px solid var(--encre-3); padding: 8px 10px; background: var(--papier-2); }
+.texte td { border-bottom: 1px solid var(--ligne); padding: 7px 10px; vertical-align: top; }
+.texte td.num { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.texte ul.liste { margin: 0 0 22px; padding-left: 1.2em; font: 400 19px/1.65 var(--serif); }
+.texte ul.liste li { margin: 0 0 6px; }
+.texte th:not(:first-child) { text-align: right; }

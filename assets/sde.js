@@ -215,6 +215,37 @@
     return [...meme, ...autres];
   }
 
+  // Un paragraphe peut contenir un tableau (lignes « | a | b | ») ou une liste (lignes « – … »).
+  function bloc(p) {
+    const lignes = String(p).split('\n');
+    const morceaux = [];
+    let i = 0;
+    const cellules = (l) => l.trim().replace(/^\|/, '').replace(/\|$/, '').split('|').map((c) => c.trim());
+    while (i < lignes.length) {
+      const l = lignes[i];
+      if (/^\s*\|/.test(l)) {
+        const t = [];
+        while (i < lignes.length && /^\s*\|/.test(lignes[i])) t.push(lignes[i++]);
+        const rangs = t.filter((x) => !/^\s*\|[\s:|-]+\|?\s*$/.test(x)).map(cellules);
+        const [tete, ...corps] = rangs;
+        const num = (c) => /^[−+-]?[\d\s\u202f\u00a0]+([,.]\d+)?\s*(%|€|\$|Md€|G\$|M\$|M€)?$/.test(c);
+        morceaux.push(h('div', { class: 'tableau' }, h('table', null,
+          h('thead', null, h('tr', null, tete.map((c) => h('th', null, c)))),
+          h('tbody', null, corps.map((r) => h('tr', null, r.map((c, k) => h('td', { class: k && num(c) ? 'num' : null }, c))))))));
+      } else if (/^\s*[–-]\s/.test(l)) {
+        const t = [];
+        while (i < lignes.length && /^\s*[–-]\s/.test(lignes[i])) t.push(lignes[i++].replace(/^\s*[–-]\s/, ''));
+        morceaux.push(h('ul', { class: 'liste' }, t.map((x) => h('li', null, x))));
+      } else {
+        const t = [];
+        while (i < lignes.length && !/^\s*\|/.test(lignes[i]) && !/^\s*[–-]\s/.test(lignes[i])) t.push(lignes[i++]);
+        const txt = t.join(' ').trim();
+        if (txt) morceaux.push(h('p', null, txt));
+      }
+    }
+    return morceaux;
+  }
+
   function article(id, actualite = false) {
     const index = actualite ? D.rub[actualite].index || [] : D.index;
     const articles = actualite ? D.rub[actualite].articles : D.articles;
@@ -261,12 +292,12 @@
         urlSure(img.licenceUrl) ? h('a', { href: img.licenceUrl, rel: 'noopener noreferrer' }, img.licence) : img.licence) : null,
       h('div', { class: 'art-corps' },
         h('article', { class: 'texte' },
-          recit.map((s, i) => h('section', { id: ancre(i) }, h('h2', null, s.titre), (s.paragraphes || []).map((p) => h('p', null, p)))),
+          recit.map((s, i) => h('section', { id: ancre(i) }, h('h2', null, s.titre), (s.paragraphes || []).map(bloc))),
           (a.voirAussi || []).filter((v) => /^#\/[a-z0-9/-]+$/.test(v.href || '')).map((v) => h('p', { class: 'voir-aussi' }, h('a', { href: v.href }, v.titre + ' →'))),
           h('div', { class: 'ornement', 'aria-hidden': 'true' }, '❦ ❦ ❦'),
           sources.length || (a.documents || []).length
             ? h('aside', { class: 'sources', id: 'sources' },
-                sources.map((s) => [h('h2', null, s.titre), (s.paragraphes || []).map((p) => h('p', null, p))]),
+                sources.map((s) => [h('h2', null, s.titre), (s.paragraphes || []).map(bloc)]),
                 !sources.length ? h('h2', null, 'Comment on le sait') : null,
                 (a.documents || []).length ? [h('p', null, h('strong', null, actualite ? RUB[actualite].docs : 'Les documents d’époque lus')),
                   h('ul', null, a.documents.map((d) => h('li', null, urlSure(d.url) ? h('a', { href: d.url, target: '_blank', rel: 'noopener noreferrer' }, d.titre) : d.titre,
