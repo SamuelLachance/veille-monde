@@ -1,8 +1,8 @@
 {
   "id": "droits-passagers-formulaires-europe",
   "titre": "En Europe, le trajet d’une demande de remboursement va changer",
-  "chapeau": "Un voyage perturbé peut se terminer par une question très concrète. À qui faut-il écrire et quel formulaire faut-il remplir ? Un règlement européen adopté en novembre s’attaque à cette étape. Le texte permet de suivre le parcours de la réforme, du vote au prochain formulaire.",
-  "date": "2026-12-09",
+  "chapeau": "Le 19 novembre 2026, les États membres de l’Union européenne ont voté un texte sur les droits des passagers. Il prévoit des formulaires communs pour demander un remboursement ou une indemnisation.",
+  "date": "2026-11-19",
   "rubrique": "Union européenne · Transports",
   "image": {
     "url": "data/actualites/images/bruxelles-midi.webp",
@@ -14,30 +14,31 @@
   },
   "sections": [
     {
-      "titre": "Le vote se joue à Bruxelles",
+      "titre": "Un vote des États membres le 19 novembre",
       "paragraphes": [
-        "Le 19 novembre 2026, les États membres se prononcent sur un texte qui touche les déplacements en avion, en train, en autocar et par bateau. La note de vote du Conseil situe la décision à Bruxelles, lors de la réunion des Affaires générales. Le Parlement avait adopté sa position le 20 octobre.",
-        "Le texte porte sur l’application de droits déjà répartis entre plusieurs règlements. Pour comprendre ce que le voyageur verra changer, il faut passer du compte rendu du vote aux articles qui organisent le remboursement, l’indemnisation et les réclamations."
+        "Le 19 novembre 2026, les États membres ont voté à Bruxelles un règlement européen sur les droits des passagers. Un règlement est une loi européenne qui s’applique directement dans chaque pays.",
+        "Le texte touche les voyages en avion, en train, en autocar et par bateau. Il porte sur des droits déjà répartis entre plusieurs règlements : remboursement, indemnisation et réclamations.",
+        "Le Parlement européen avait adopté sa position le 20 octobre. Pour le voyageur, c’est le trajet de sa demande de remboursement qui va changer."
       ]
     },
     {
-      "titre": "Le prochain formulaire reste à écrire",
+      "titre": "La Commission doit créer des formulaires communs",
       "paragraphes": [
-        "Le règlement charge la Commission européenne d’établir des formulaires communs pour les demandes de remboursement ou d’indemnisation prévues par les textes qu’il modifie. Ces formulaires devront être accessibles et disponibles dans les langues officielles de l’Union. Ce sera une possibilité de plus pour déposer une demande.",
-        "Le texte prévoit aussi que les voyageurs puissent continuer à présenter leur demande autrement. Ses motifs mentionnent notamment les personnes qui passent par le téléphone ou le courrier. Le point de départ reste le droit applicable au trajet concerné, selon le mode de transport et la situation du passager."
+        "Le règlement charge la Commission européenne d’établir des formulaires communs. Ces formulaires serviront aux demandes de remboursement ou d’indemnisation prévues par les textes qu’il modifie. Ils devront être accessibles et disponibles dans les langues officielles de l’Union. Ce sera une possibilité de plus pour déposer une demande.",
+        "Le texte prévoit aussi que les voyageurs puissent continuer à présenter leur demande autrement. Ses motifs mentionnent notamment les personnes qui passent par le téléphone ou le courrier. Le droit applicable dépend toujours du trajet, du mode de transport et de la situation du voyageur."
       ]
     },
     {
-      "titre": "Après la réclamation, une autre étape",
+      "titre": "Les organismes nationaux voient leur place renforcée",
       "paragraphes": [
-        "Le règlement traite ensuite de ce qui se passe quand le voyageur estime que ses droits n’ont pas été respectés. Il renforce la place des organismes nationaux chargés de l’application des règles et prévoit d’informer les voyageurs des possibilités de règlement extrajudiciaire d’un litige.",
-        "L’article 6 donne deux échéances. L’entrée en vigueur intervient le vingtième jour suivant la publication au Journal officiel. La date d’application inscrite dans le texte est le 23 octobre 2027. Entre les deux, la Commission doit préparer les mesures dont dépendra notamment le formulaire."
+        "Le texte traite du cas où le voyageur estime que ses droits n’ont pas été respectés. Il renforce la place des organismes nationaux chargés de faire appliquer les règles. Il prévoit aussi d’informer les voyageurs des possibilités de règlement extrajudiciaire d’un litige, c’est-à-dire de solutions hors tribunal.",
+        "Le texte fixe deux échéances. Il entre en vigueur le vingtième jour suivant sa publication au Journal officiel. Sa date d’application, inscrite dans le texte, est le 23 octobre 2027. D’ici là, la Commission doit préparer les mesures dont dépendra notamment le formulaire."
       ]
     },
     {
       "titre": "Comment on le sait",
       "paragraphes": [
-        "La note de vote du Conseil établit la date et l’objet de l’adoption. Le texte législatif du Parlement et du Conseil contient les dispositions sur les formulaires, les réclamations et les échéances. Le récit s’appuie notamment sur les motifs 22 et 23 et sur l’article 6."
+        "La note de vote du Conseil établit la date et l’objet de l’adoption. Elle situe la décision à Bruxelles, lors de la réunion des Affaires générales. Le texte législatif du Parlement et du Conseil contient les dispositions sur les formulaires, les réclamations et les échéances. Ce récit s’appuie notamment sur les motifs 22 et 23 du texte et sur son article 6."
       ]
     }
   ],
@@ -57,6 +58,8 @@
       "url": "https://data.consilium.europa.eu/doc/document/ST-16138-2026-INIT/en/pdf"
     }
   ],
-  "inconnus": ["Le contenu définitif des formulaires que la Commission doit établir."],
-  "tweet": "L’UE a adopté un texte sur la manière de faire valoir les droits des passagers. Le vote, le règlement et son calendrier montrent comment les futures demandes de remboursement sont appelées à changer."
+  "inconnus": [
+    "Le contenu définitif des formulaires que la Commission doit établir."
+  ],
+  "tweet": "Le 19 novembre, les États membres de l’UE ont voté un texte sur les droits des passagers. Il prévoit des formulaires communs pour demander un remboursement ou une indemnisation."
 }
