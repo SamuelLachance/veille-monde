@@ -202,6 +202,29 @@ main { min-height: 70vh; }
 .filtre-epoques a.actif { background: var(--encre); color: var(--papier); border-color: var(--encre); }
 .compteur { color: var(--encre-3); font-size: 15px; }
 
+/* Actualités */
+.actualites { padding-top: clamp(32px, 6vw, 74px); }
+.actualites-tete { border-bottom: 1px solid var(--ligne); padding-bottom: 24px; }
+.actualites-tete h1 { font: 600 clamp(44px, 7vw, 78px)/1.03 var(--serif); margin: 0 0 12px; }
+.actualites-tete p { max-width: 650px; margin: 0; font: 19px/1.5 var(--serif); color: var(--encre-2); }
+.actualites-commandes { display: flex; align-items: end; flex-wrap: wrap; gap: 12px 16px; margin: 22px 0; }
+.actualites-filtre { display: grid; gap: 4px; color: var(--encre-2); font-size: 14px; }
+.actualites-commandes select { font: inherit; color: var(--encre); background: var(--carte); border: 1px solid var(--ligne); border-radius: 8px; padding: 8px 12px; }
+.actualites-registre { color: var(--sceau); font-size: 15px; margin: 0 0 9px auto; }
+.actualites .grille { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); gap: 18px; }
+.actualites .carte { border-top: 3px solid var(--or); overflow-wrap: anywhere; }
+.actualites .carte.grande { background: var(--papier-2); border-top-color: var(--sceau); }
+.actualites .carte.grande .carte-corps { padding: clamp(20px, 3vw, 35px); }
+.actualites .carte h2 { font: 600 21px/1.25 var(--serif); margin: 0; text-wrap: pretty; }
+.actualites .carte.grande h2 { font-size: clamp(22px, 3vw, 28px); }
+.actualites-suite, .actualites-vide { margin-top: 24px; }
+.actualites-suite [hidden] { display: none; }
+@media (max-width: 540px) {
+  .actualites-commandes { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .actualites-commandes select { width: 100%; }
+  .actualites-registre { grid-column: 1 / -1; margin: 0; }
+}
+
 /* Pied de page */
 .pied { border-top: 1px solid var(--ligne); margin-top: 80px; background: var(--papier-2); }
 .pied-in { max-width: var(--large); margin: 0 auto; padding: 36px 20px 48px; display: grid; grid-template-columns: 1fr auto; gap: 30px; }

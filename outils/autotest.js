@@ -73,6 +73,8 @@ async function attendreServeur() {
     verifier('les données personnelles ne sont pas servies', (await fetch(BASE + '/assets/..%2Fdata%2Fmeta.json')).status === 404);
     verifier('la copie data.js n’est pas servie', (await fetch(BASE + '/data/data.js')).status === 404);
     verifier('l’inclusion par un autre site est interdite', page.headers.get('cross-origin-resource-policy') === 'same-origin');
+    const actualites = await appel('GET', '/data/actualites.json');
+    verifier('les actualités sont disponibles sans relevé local', actualites.code === 200 && actualites.donnees.fiches.length === 0 && actualites.donnees.publications.length === 0);
 
     const fiche = {
       date: '2026-01-02',

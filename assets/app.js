@@ -1423,6 +1423,7 @@
           ),
           maj ? h('span', { class: 'etat-mode', title: 'Date de la dernière modification d’une fiche' }, `Mis à jour le ${V.dateCourte(V.jourLocal(maj))}`) : null,
           boutonTheme,
+          h('a', { class: 'bouton', href: 'index.html#/actualites' }, 'Actualités'),
           etat.serveur ? h('button', { class: 'bouton', type: 'button', onclick: () => V.ouvrirImportation() }, 'Importer') : null,
           etat.serveur ? h('a', { class: 'bouton', href: '/api/export' }, 'Sauvegarde') : null,
           etat.serveur ? h('button', { class: 'bouton principal', type: 'button', onclick: () => V.ouvrirFormulaire() }, '+ Ajouter') : null

@@ -13,7 +13,7 @@ on:
         default: false
   push:
     branches: [main]
-    paths: ['data/flux/**', 'lib/flux.js', 'outils/collecter.js', '.github/workflows/releve.yml']
+    paths: ['data/flux/**', 'lib/flux*.js', 'lib/actualites.js', 'outils/collecter.js', '.github/workflows/releve.yml']
 permissions:
   contents: write
   issues: write # alertes
@@ -62,7 +62,7 @@ jobs:
               node outils/alerter.js data/flux/etat $ESSAI || echo "::warning::Alerte non envoyée"
               ESSAI=''
               timeout 240 node outils/videos.js --max 70 || echo "::warning::Vidéos non relevées"
-              tmp=$(mktemp -d); cp data/flux/etat/etat.json data/flux/etat/signaux.json "$tmp"/
+              tmp=$(mktemp -d); cp data/flux/etat/{etat,signaux,actualites}.json "$tmp"/
               if [ -f data/flux/etat/videos.json ]; then cp data/flux/etat/videos.json "$tmp"/; fi
               if [ -f data/flux/etat/videos-officielles.json ]; then cp data/flux/etat/videos-officielles.json "$tmp"/; fi
               ( set -e; cd "$tmp"; git init -q -b flux; git add .

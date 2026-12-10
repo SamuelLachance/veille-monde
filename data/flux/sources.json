@@ -333,9 +333,9 @@
    "famille": "police",
    "pays": "canada",
    "region": "QC",
-   "type": "rss",
-   "url": "https://www.sq.gouv.qc.ca/communiques/feed/",
-   "texteComplet": true
+   "type": "liens",
+   "url": "https://www.sq.gouv.qc.ca/communiques/",
+   "texteComplet": false
   },
   {
    "id": "ca-sq-nouvelles",
@@ -343,9 +343,9 @@
    "famille": "police",
    "pays": "canada",
    "region": "QC",
-   "type": "rss",
-   "url": "https://www.sq.gouv.qc.ca/feed/",
-   "texteComplet": true
+   "type": "liens",
+   "url": "https://www.sq.gouv.qc.ca/actualites/",
+   "texteComplet": false
   },
   {
    "id": "ca-durham-police",
@@ -27283,6 +27283,15 @@
    "minutes": 120
   },
   {
+   "id": "palestine-o-onu-communiques",
+   "nom": "ONU en Palestine – communiqués des agences",
+   "famille": "agence",
+   "pays": "palestine",
+   "type": "liens",
+   "url": "https://palestine.un.org/en/press-centre/press-releases",
+   "minutes": 120
+  },
+  {
    "id": "palestine-o-oms",
    "nom": "OMS – Palestine",
    "famille": "agence",
@@ -27366,7 +27375,7 @@
    "pays": "liban",
    "region": null,
    "type": "liens",
-   "url": "https://www.moph.gov.lb/",
+   "url": "https://www.moph.gov.lb/en/news",
    "texteComplet": false,
    "minutes": 120
   },
@@ -29521,9 +29530,9 @@
    "famille": "agence",
    "pays": "royaume-uni",
    "region": null,
-   "type": "rss",
-   "url": "https://obr.uk/feed/",
-   "texteComplet": true,
+   "type": "atom",
+   "url": "https://www.gov.uk/government/organisations/office-for-budget-responsibility.atom",
+   "texteComplet": false,
    "minutes": 120
   },
   {

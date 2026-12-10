@@ -12,6 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const { Depot } = require('../lib/depot');
+const { fichesActualites, publicationsActualites } = require('../lib/actualites');
 
 const racine = path.join(__dirname, '..');
 const sortie = path.resolve(process.argv[2] || path.join(racine, '_site'));
@@ -40,7 +41,12 @@ fs.writeFileSync(
 );
 // Signaux du collecteur (« En direct »), s'ils sont disponibles.
 const signaux = path.resolve(process.env.VM_FLUX || path.join(racine, 'data', 'flux', 'etat'), 'signaux.json');
-if (fs.existsSync(signaux)) fs.copyFileSync(signaux, path.join(sortie, 'data', 'flux.json'));
+const avecSignaux = fs.existsSync(signaux);
+if (avecSignaux) fs.copyFileSync(signaux, path.join(sortie, 'data', 'flux.json'));
+fs.writeFileSync(path.join(sortie, 'data', 'actualites.json'), JSON.stringify({
+  ...fichesActualites(instantane.meta, instantane.evenements),
+  ...publicationsActualites(avecSignaux ? JSON.parse(fs.readFileSync(signaux, 'utf8')) : null)
+}));
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.

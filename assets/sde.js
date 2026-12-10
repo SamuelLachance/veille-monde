@@ -1,4 +1,4 @@
-/* Source d'époque — site d'histoire. Aucune dépendance, aucun suivi : la mémoire de lecture reste dans le navigateur. */
+/* Source d'époque — la mémoire de lecture reste dans le navigateur. */
 (function () {
   'use strict';
 
@@ -10,7 +10,7 @@
     { id: 'xxe', nom: 'Le XXe siècle', bornes: 'depuis 1914', accroche: 'Guerres mondiales, exils, icônes' }
   ];
   const nomEpoque = (id) => (EPOQUES.find((e) => e.id === id) || {}).nom || '';
-  const D = { index: null, articles: {} };
+  const D = { index: null, indexErreur: false, articles: {} };
   const main = document.getElementById('contenu');
 
   /* ---------- outils ---------- */
@@ -38,8 +38,8 @@
     clearTimeout(avis.t);
     avis.t = setTimeout(() => a.classList.remove('vu'), 2200);
   }
-  async function lireJson(u) {
-    const r = await fetch(u + '?t=' + Math.floor(Date.now() / 600000), { cache: 'no-store' });
+  async function lireJson(u, options) {
+    const r = await fetch(u + '?t=' + Math.floor(Date.now() / 600000), { cache: 'no-store', ...options });
     if (!r.ok) throw new Error('réponse ' + r.status);
     return r.json();
   }
@@ -281,6 +281,110 @@
     maj();
   }
 
+  /* ---------- actualités ---------- */
+  const URL_RELEVE = 'https://raw.githubusercontent.com/SamuelLachance/veille-monde/flux/actualites.json';
+  const LOT_ACTUALITES = 12;
+  const actu = { donnees: null, charge: 0, chargement: null, echec: false, mode: 'fiches', pays: '', limite: LOT_ACTUALITES };
+  const formatDate = new Intl.DateTimeFormat('fr-CA', { dateStyle: 'long', timeZone: 'UTC' });
+  const nomPays = (id) => actu.donnees.pays[id] || id;
+  function dateActualite(iso, precision) {
+    if (precision === 'annee') return iso.slice(0, 4);
+    if (precision === 'mois') return new Intl.DateTimeFormat('fr-CA', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
+    return formatDate.format(new Date(iso));
+  }
+
+  function chargerActualites() {
+    if (actu.chargement) return;
+    actu.echec = false;
+    const url = location.protocol === 'file:' ? 'https://samuellachance.github.io/veille-monde/data/actualites.json' : 'data/actualites.json';
+    const options = { signal: AbortSignal.timeout(12000) };
+    actu.chargement = Promise.allSettled([lireJson(url, options), lireJson(URL_RELEVE, options)]).then(([site, direct]) => {
+      const base = site.value;
+      const releve = direct.value;
+      if (base && Array.isArray(base.fiches) && base.pays) actu.donnees = base;
+      if (releve && Array.isArray(releve.publications) && releve.releve && (!actu.donnees?.releve || releve.releve > actu.donnees.releve)) {
+        if (!actu.donnees) actu.mode = 'publications';
+        actu.donnees = { ...(actu.donnees || { pays: {}, fiches: [] }), releve: releve.releve, publications: releve.publications };
+      }
+      actu.echec = !actu.donnees;
+      actu.charge = Date.now();
+    }).finally(() => {
+      actu.chargement = null;
+      if (location.hash.split('/')[1] === 'actualites') {
+        const focus = document.activeElement.id;
+        rendre();
+        if (focus) document.getElementById(focus)?.focus({ preventScroll: true });
+      }
+    });
+  }
+
+  function carteActualite(item, fiche, une) {
+    const href = fiche
+      ? 'veille.html#/registre?' + new URLSearchParams({ e: item.id, v: item.pays })
+      : item.lien;
+    return h('a', { class: 'carte' + (une ? ' grande' : ''), href, lang: fiche ? 'fr' : undefined },
+      h('div', { class: 'carte-corps' },
+        h('span', { class: 'surtitre' }, [nomPays(item.pays), item.sujet].filter(Boolean).join(' · ')),
+        h('h2', { dir: 'auto' }, item.titre),
+        item.resume ? h('p', null, item.resume) : null,
+        h('div', { class: 'meta' }, item.source, item.source ? ' · ' : '',
+          h('time', { datetime: item.date }, dateActualite(item.date, item.precision)))));
+  }
+
+  function actualites() {
+    if (!actu.echec && Date.now() - actu.charge > 120000) chargerActualites();
+    const entete = h('header', { class: 'actualites-tete' },
+      h('h1', null, 'Actualités'),
+      h('p', null, 'Les derniers événements du registre Veille Monde et les publications repérées auprès des sources d’origine.'));
+    if (!actu.donnees) {
+      return h('div', { class: 'bloc actualites' }, entete,
+        actu.echec
+          ? h('div', { class: 'actualites-vide' }, h('p', { role: 'status' }, 'Les actualités sont indisponibles pour le moment.'),
+            h('button', { id: 'actualites-reessayer', class: 'bouton contour', type: 'button', onclick: chargerActualites }, 'Réessayer'))
+          : h('p', { class: 'chargement', role: 'status' }, 'Chargement des actualités…'));
+    }
+
+    const { fiches, publications, releve } = actu.donnees;
+    const grille = h('div', { class: 'grille' });
+    const statut = h('p', { class: 'meta', role: 'status' });
+    const suite = h('button', { class: 'bouton contour', type: 'button' }, 'Voir la suite');
+    const pays = h('select', { id: 'actualites-pays' });
+    const mode = h('select', { id: 'actualites-mode' },
+      h('option', { value: 'fiches' }, 'Fiches du registre'),
+      h('option', { value: 'publications' }, 'Publications d’origine'));
+    mode.value = actu.mode;
+
+    function afficher() {
+      const fiche = actu.mode === 'fiches';
+      const liste = fiche ? fiches : publications;
+      const ids = [...new Set(liste.map((item) => item.pays))].sort((a, b) => nomPays(a).localeCompare(nomPays(b), 'fr'));
+      if (!ids.includes(actu.pays)) actu.pays = '';
+      pays.replaceChildren(h('option', { value: '' }, 'Tous les pays'), ...ids.map((id) => h('option', { value: id }, nomPays(id))));
+      pays.value = actu.pays;
+      const selection = liste.filter((item) => !actu.pays || item.pays === actu.pays);
+      statut.textContent = !selection.length
+        ? (fiche ? 'Aucune fiche disponible.' : 'Aucune publication disponible.')
+        : !fiche && releve ? `Dernier relevé le ${formatDate.format(new Date(releve))}.` : '';
+      grille.replaceChildren(...selection.slice(0, actu.limite).map((item, i) => carteActualite(item, fiche, i === 0)));
+      suite.hidden = selection.length <= actu.limite;
+    }
+    mode.onchange = () => { actu.mode = mode.value; actu.limite = LOT_ACTUALITES; afficher(); };
+    pays.onchange = () => { actu.pays = pays.value; actu.limite = LOT_ACTUALITES; afficher(); };
+    suite.onclick = () => {
+      const precedent = actu.limite;
+      actu.limite += LOT_ACTUALITES;
+      afficher();
+      grille.children[precedent]?.focus();
+    };
+    afficher();
+    return h('section', { class: 'bloc actualites' }, entete,
+      h('div', { class: 'actualites-commandes' },
+        h('div', { class: 'actualites-filtre' }, h('label', { for: 'actualites-mode' }, 'Contenu'), mode),
+        h('div', { class: 'actualites-filtre' }, h('label', { for: 'actualites-pays' }, 'Pays'), pays),
+        h('a', { class: 'actualites-registre', href: 'veille.html#/direct?v=tous' }, 'Ouvrir Veille Monde →')),
+      statut, grille, h('div', { class: 'actualites-suite' }, suite));
+  }
+
   /* ---------- routage ---------- */
   function rendre() {
     if (suivi) { removeEventListener('scroll', suivi); suivi = null; }
@@ -289,8 +393,13 @@
     let vue;
     let nav = 'accueil';
     document.title = 'Source d’époque — l’histoire racontée par ses documents';
-    if (!D.index) return;
-    if (!D.index.length) vue = h('p', { class: 'chargement' }, 'Les premières histoires arrivent bientôt.');
+    if (r[0] === 'actualites') {
+      vue = actualites();
+      nav = 'actualites';
+      document.title = 'Actualités — Source d’époque';
+    }
+    else if (!D.index) vue = h('p', { class: 'chargement' }, 'Chargement des histoires…');
+    else if (!D.index.length) vue = h('p', { class: 'chargement' }, D.indexErreur ? 'Impossible de charger les histoires. Réessayez dans un instant.' : 'Les premières histoires arrivent bientôt.');
     else if (r[0] === 'a' && r[1]) { vue = article(r[1]); nav = ''; }
     else if (r[0] === 'epoques') { vue = epoques(r[1]); nav = 'epoques'; }
     else if (r[0] === 'frise') { vue = frise(); nav = 'frise'; }
@@ -302,10 +411,20 @@
       return;
     } else vue = accueil();
     main.replaceChildren(...[].concat(vue).filter(Boolean));
-    document.querySelectorAll('.menu a').forEach((a) => a.classList.toggle('actif', a.dataset.nav === nav));
+    document.querySelectorAll('.menu a').forEach((a) => {
+      const actif = a.dataset.nav === nav;
+      a.classList.toggle('actif', actif);
+      if (actif) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
     if (r[0] === 'a' && D.articles[r[1]]) suivreLecture(r[1]);
   }
   addEventListener('hashchange', () => { rendre(); scrollTo(0, 0); });
+  document.querySelector('.evitement').addEventListener('click', (ev) => {
+    ev.preventDefault();
+    main.focus();
+    main.scrollIntoView();
+  });
 
   /* ---------- recherche ---------- */
   const boite = document.getElementById('recherche');
@@ -329,5 +448,8 @@
   });
 
   /* ---------- démarrage ---------- */
-  lireJson('data/histoire/index.json').then((l) => { D.index = l; rendre(); }, () => { D.index = []; main.replaceChildren(h('p', { class: 'chargement' }, 'Impossible de charger les histoires. Réessayez dans un instant.')); });
+  rendre();
+  lireJson('data/histoire/index.json').then((l) => { D.index = l; }, () => { D.index = []; D.indexErreur = true; }).then(() => {
+    if (location.hash.split('/')[1] !== 'actualites') rendre();
+  });
 })();

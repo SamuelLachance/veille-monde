@@ -5,7 +5,7 @@
  *
  *   node outils/collecter.js                      relève tous les flux dus
  *   node outils/collecter.js --etat dossier       dossier de l'état (défaut : data/flux/etat)
- *   node outils/collecter.js --source id          une seule source, même si elle n'est pas due
+ *   node outils/collecter.js --source id          une seule source, selon le délai demandé après un refus
  *   node outils/collecter.js --max-pages 250      plafond de pages ouvertes par passage
  *   node outils/collecter.js --depuis 2026-11-13  ignore ce qui est plus ancien (1er passage)
  *
@@ -19,6 +19,7 @@ const os = require('os');
 const path = require('path');
 const { execFile } = require('child_process');
 const flux = require('../lib/flux');
+const { publicationsActualites } = require('../lib/actualites');
 const { videosDePage } = require('../lib/video-page');
 const { imageDePage } = require('../lib/image-page');
 const videosLues = new Map();
@@ -66,6 +67,14 @@ const jours = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10)
 
 const robots = new Map();
 const files = new Map();
+const pagesRefusees = new Map();
+const pagesEnCours = new Map();
+
+function dateReprise(valeur) {
+  if (!valeur) return 0;
+  const date = /^\d+$/.test(valeur) ? Date.now() + Number(valeur) * 1000 : Date.parse(valeur);
+  return Number.isFinite(date) && date < 8.64e15 ? date : 0;
+}
 
 /** Une requête à la fois par site, avec une pause entre deux. */
 function parSite(hote, travail) {
@@ -83,7 +92,15 @@ async function obtenir(url, { entetes = {}, max = 8e6, delai = 25000 } = {}) {
   try {
     const r = await fetch(url, { headers: { 'user-agent': AGENT, accept: 'text/html,application/xhtml+xml,application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.8', ...entetes }, redirect: 'follow', signal: controle.signal });
     if (r.status === 304) return { statut: 304 };
-    if (!r.ok) throw Object.assign(new Error(`HTTP ${r.status}`), { statut: r.status });
+    if (!r.ok || r.headers.get('cf-mitigated') === 'challenge') {
+      const statut = r.ok ? 403 : r.status;
+      await r.body?.cancel().catch(() => {});
+      throw Object.assign(new Error(`HTTP ${statut}`), {
+        statut,
+        reprise: dateReprise(r.headers.get('retry-after')),
+        definitif: [401, 403, 451].includes(statut)
+      });
+    }
     const morceaux = [];
     let taille = 0;
     for await (const m of r.body) {
@@ -167,6 +184,17 @@ function pdfEnTexte(brut) {
 }
 
 async function lirePage(url) {
+  if (pagesRefusees.has(url)) throw pagesRefusees.get(url);
+  if (pagesEnCours.has(url)) return pagesEnCours.get(url);
+  const lecture = lirePageEnLigne(url).catch((err) => {
+    if (err.definitif || err.statut === 429) pagesRefusees.set(url, err);
+    throw err;
+  }).finally(() => pagesEnCours.delete(url));
+  pagesEnCours.set(url, lecture);
+  return lecture;
+}
+
+async function lirePageEnLigne(url) {
   if (!(await autorise(url))) throw Object.assign(new Error('robots.txt interdit cette page'), { definitif: true });
   const r = await parSite(new URL(url).host, () => obtenir(url, { max: 2e7, delai: 30000 }));
   if (/application\/pdf/i.test(r.type) || r.brut.subarray(0, 5).toString('latin1') === '%PDF-') return pdfEnTexte(r.brut);
@@ -229,8 +257,11 @@ async function principal() {
 
   // 1. Relevé des flux dus.
   const dues = [...actives.values()].filter((s) => {
-    if (seule) return s.id === seule;
+    if (seule && s.id !== seule) return false;
     const e = eSource(s.id);
+    if (e.adresse && e.adresse !== s.url) return true;
+    if (e.reprise) return Date.now() >= Date.parse(e.reprise);
+    if (seule || (!e.adresse && e.erreur === 'HTTP 403')) return true;
     const minutes = (s.minutes || 15) * Math.min(8, 1 + (e.echecs || 0));
     return !e.essai || Date.now() - Date.parse(e.essai) > (minutes - 5) * 60000;
   });
@@ -238,14 +269,22 @@ async function principal() {
   let nouveaux = 0;
   await enParallele(dues, 24, async (s) => {
     const e = eSource(s.id);
+    if (e.adresse !== s.url) {
+      if (e.adresse) e.echecs = 0;
+      e.adresse = s.url;
+      for (const cle of ['etag', 'modifie', 'reprise', 'statutErreur']) delete e[cle];
+    }
     e.essai = new Date().toISOString();
     try {
+      const reussi = () => {
+        e.succes = e.essai;
+        e.echecs = 0;
+        for (const cle of ['erreur', 'statutErreur', 'reprise']) delete e[cle];
+      };
       if (s.type === 'telegram') {
         const l = textesTelegram[s.chaine];
         if (!l) return;
-        e.succes = e.essai;
-        e.echecs = 0;
-        delete e.erreur;
+        reussi();
         for (const x of l) {
           const id = flux.empreinte(x.lien);
           if (etat.vus[id] || x.date < new Date(Date.now() - 4 * 864e5).toISOString()) continue;
@@ -263,13 +302,11 @@ async function principal() {
       const r = await parSite(new URL(s.url).host, () => obtenir(s.url, { entetes, max: 2.5e7, delai: 40000 }));
       // Première lecture d'une source : seulement les quatre derniers jours, pour ne pas noyer les nouveautés.
       const premiere = !e.succes && !e.essaiAvant;
-      e.essaiAvant = true;
-      e.succes = e.essai;
-      e.echecs = 0;
-      delete e.erreur;
-      if (r.statut === 304) return;
-      const elements = flux.lireFlux(r.texte, s);
+      if (r.statut === 304) return reussi();
+      const elements = flux.lireFlux(r.texte, { ...s, url: r.url || s.url });
       if (!elements.length) throw new Error('aucun élément lisible dans le flux');
+      e.essaiAvant = true;
+      reussi();
       e.etag = r.etag || undefined;
       e.modifie = r.modifie || undefined;
       e.elements = elements.length;
@@ -291,6 +328,13 @@ async function principal() {
     } catch (err) {
       e.echecs = (e.echecs || 0) + 1;
       e.erreur = String(err.message).slice(0, 160);
+      e.statutErreur = err.statut;
+      delete e.reprise;
+      if ([401, 403, 429, 451].includes(err.statut)) {
+        const heures = Math.min(24, 2 ** Math.min(e.echecs - 1, 6) / 2);
+        const pause = Math.max(heures * 60, s.minutes || 15) * 60000;
+        e.reprise = new Date(Math.max(Date.now() + pause, err.reprise || 0)).toISOString();
+      }
     }
   });
 
@@ -474,17 +518,19 @@ async function principal() {
   const sante = [...actives.values()].map((s) => {
     const e = eSource(s.id);
     const la = e.erreur && lusAilleurs.get(s.id);
-    return { id: s.id, point: la ? la.succes : undefined, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', media: s.media || undefined, succes: e.succes || null, erreur: e.erreur || null, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
+    return { id: s.id, point: la ? la.succes : undefined, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', media: s.media || undefined, succes: e.succes || null, erreur: e.erreur || null, statutErreur: e.statutErreur, reprise: e.reprise, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
   });
   const depuis7 = jours(7);
   const somme = { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 };
   for (const [k, v] of Object.entries(etat.parJour)) if (k > depuis7) for (const c of Object.keys(somme)) somme[c] += v[c] || 0;
   ecrire(path.join(dossierEtat, 'etat.json'), etat, true);
-  ecrire(path.join(dossierEtat, 'signaux.json'), {
+  const releve = {
     genere: maintenant, seuils: regles.seuils, depuis: DEPUIS,
     themes: regles.themes.map((t) => ({ id: t.id, nom: t.nom })), etats: regles.etats.map((x) => ({ id: x.id, nom: x.nom })),
     sept: somme, enAttente: etat.attente.length, sources: sante, signaux: liste
-  }, true);
+  };
+  ecrire(path.join(dossierEtat, 'signaux.json'), releve, true);
+  ecrire(path.join(dossierEtat, 'actualites.json'), publicationsActualites(releve), true);
 
   const ko = sante.filter((s) => s.erreur);
   console.log(`${dues.length} flux relevés, ${nouveaux} nouveautés, ${pages} pages ouvertes, ${liste.length} signaux (${liste.filter((x) => x.niveau === 'prioritaire').length} prioritaires), ${etat.attente.length} en attente, ${ko.length} flux en erreur, ${Math.round((Date.now() - debut) / 1000)} s.`);

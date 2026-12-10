@@ -50,6 +50,14 @@
   const nombre = (n) => Number(n || 0).toLocaleString('fr-CA');
   const nomDe = (liste, id) => ((liste || []).find((x) => x.id === id) || { nom: id }).nom;
 
+  function etatSource(s) {
+    if (s.statutErreur === 403 || s.erreur === 'HTTP 403') {
+      const reprise = s.reprise ? new Date(s.reprise).toLocaleString('fr-CA', { dateStyle: 'short', timeStyle: 'short' }) : '';
+      return reprise ? `Accès refusé (HTTP 403). Nouvelle tentative à partir du ${reprise}.` : 'Accès refusé par la source (HTTP 403).';
+    }
+    return s.erreur;
+  }
+
   const CATEGORIE = { guerre: 'guerre', espionnage: 'espionnage', ingerence: 'ingerence-politique', cyber: 'cyber', sabotage: 'sabotage-infrastructure', terrorisme: 'violence-ciblee', militaire: 'militaire-arctique', sanctions: 'reponse-officielle', detention: 'canadiens-etranger', controle: 'reponse-officielle', politique: 'politique', innovation: 'innovation', corruption: 'corruption', histoire: 'histoire' };
   const ACTEUR = { russie: 'Russie', ukraine: 'Ukraine', chine: 'Chine', iran: 'Iran', 'coree-nord': 'Corée du Nord', inde: 'Inde' };
   let cache = { source: null, liste: [] };
@@ -96,7 +104,7 @@
     return [
       choixTri,
       vue,
-      h('details', { class: 'carte', style: { marginTop: '18px' } }, h('summary', null, `Sources : ${d.sources.length - pannes.length} lues sur ${d.sources.length} · ${nombre(d.enAttente)} publications en attente de lecture`), h('div', { class: 'direct-sources' }, h('table', { class: 'tableau' }, h('thead', null, h('tr', null, ['Source', 'Pays', 'Dernière lecture'].map((x) => h('th', { scope: 'col' }, x)))), h('tbody', null, d.sources.slice().sort((a, b) => (a.erreur ? 0 : 1) - (b.erreur ? 0 : 1) || a.nom.localeCompare(b.nom, 'fr')).map((s) => h('tr', null, h('td', null, s.nom, s.erreur ? h('div', { class: 'direct-alerte' }, `Panne : ${s.erreur}`) : null), h('td', null, V.nomPays(s.pays)), h('td', null, s.succes ? ilYa(s.succes) : 'jamais')))))))
+      h('details', { class: 'carte', style: { marginTop: '18px' } }, h('summary', null, `Sources : ${d.sources.length - pannes.length} lues sur ${d.sources.length} · ${nombre(d.enAttente)} publications en attente de lecture`), h('div', { class: 'direct-sources' }, h('table', { class: 'tableau' }, h('thead', null, h('tr', null, ['Source', 'Pays', 'Dernière lecture'].map((x) => h('th', { scope: 'col' }, x)))), h('tbody', null, d.sources.slice().sort((a, b) => (a.erreur ? 0 : 1) - (b.erreur ? 0 : 1) || a.nom.localeCompare(b.nom, 'fr')).map((s) => h('tr', null, h('td', null, s.nom, s.erreur ? h('div', { class: 'direct-alerte' }, etatSource(s)) : null), h('td', null, V.nomPays(s.pays)), h('td', null, s.succes ? ilYa(s.succes) : 'jamais')))))))
     ];
   }
 

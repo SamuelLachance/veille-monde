@@ -14,6 +14,7 @@ const fs = require('fs');
 const path = require('path');
 const { exec } = require('child_process');
 const { Depot, jourLocal } = require('./lib/depot');
+const { fichesActualites } = require('./lib/actualites');
 
 const args = process.argv.slice(2);
 function option(nom, defaut) {
@@ -305,6 +306,16 @@ function statique(req, res, url) {
     chemin = '\0';
   }
   if (chemin === '/') chemin = '/veille.html'; // le serveur local ouvre le registre de veille
+  if (chemin === '/data/actualites.json') {
+    try {
+      const fichier = path.join(process.env.VM_FLUX || depot.chemin('flux', 'etat'), 'actualites.json');
+      const { releve, publications } = fs.existsSync(fichier) ? JSON.parse(fs.readFileSync(fichier, 'utf8')) : { releve: null, publications: [] };
+      return json(res, 200, { ...fichesActualites(depot.meta(), depot.tousEvenements()), releve, publications });
+    } catch (err) {
+      console.error(err);
+      return json(res, 500, { erreur: 'Actualités indisponibles' });
+    }
+  }
   // La liste d'autorisation s'applique au chemin une fois résolu : « /assets/../data/perso.json »
   // ne doit pas donner accès aux données ni au code du serveur. La copie data/data.js n'est
   // pas servie non plus : un script inclus par un autre site pourrait la lire. Elle ne sert
