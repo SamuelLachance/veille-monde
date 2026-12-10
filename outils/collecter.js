@@ -82,6 +82,8 @@ const jours = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10)
 
 const robots = new Map();
 const files = new Map();
+// Le délai demandé par un site s'applique à ses flux et à ses pages.
+const pausesHTTP = new Map();
 const pagesRefusees = new Map();
 const pagesEnCours = new Map();
 
@@ -89,6 +91,16 @@ function dateReprise(valeur) {
   if (!valeur) return 0;
   const date = /^\d+$/.test(valeur) ? Date.now() + Number(valeur) * 1000 : Date.parse(valeur);
   return Number.isFinite(date) && date < 8.64e15 ? date : 0;
+}
+
+function repriseHTTP(url) {
+  if (!pausesHTTP.size) return 0;
+  try {
+    const reprise = pausesHTTP.get(new URL(url).origin);
+    return reprise > Date.now() ? reprise : 0;
+  } catch {
+    return 0;
+  }
 }
 
 /** Une requête à la fois par site, avec une pause entre deux. */
@@ -115,6 +127,8 @@ async function obtenir(url, options = {}) {
 }
 
 async function obtenirUneFois(url, { entetes = {}, format = '', max = 8e6, delai = 25000 } = {}) {
+  const repriseEnCours = repriseHTTP(url);
+  if (repriseEnCours) throw Object.assign(new Error('délai de reprise HTTP en cours'), { enPause: true, reprise: repriseEnCours });
   const controle = new AbortController();
   const minuterie = setTimeout(() => controle.abort(), delai);
   try {
@@ -132,10 +146,16 @@ async function obtenirUneFois(url, { entetes = {}, format = '', max = 8e6, delai
     const defi = r.headers.get('cf-mitigated') === 'challenge';
     if (!r.ok || defi) {
       const statut = r.ok ? 403 : r.status;
+      const reprise = dateReprise(r.headers.get('retry-after')) || (statut === 429 ? Date.now() + 30 * 60000 : 0);
+      if (reprise > Date.now()) {
+        for (const adresse of [url, r.url]) {
+          const origine = new URL(adresse).origin;
+          pausesHTTP.set(origine, Math.max(reprise, pausesHTTP.get(origine) || 0));
+        }
+      }
       await r.body?.cancel().catch(() => {});
       throw Object.assign(new Error(`HTTP ${statut}`), {
-        statut, defi,
-        reprise: dateReprise(r.headers.get('retry-after')),
+        statut, defi, reprise,
         definitif: [401, 403, 451].includes(statut)
       });
     }
@@ -281,6 +301,9 @@ async function principal() {
   }
   const regles = flux.compilerRegles({ ...lire(path.join(racine, 'data', 'flux', 'regles.json')), paires: lire(path.join(racine, 'data', 'flux', 'paires.json')) });
   const etat = lire(path.join(dossierEtat, 'etat.json'), { sources: {}, vus: {}, attente: [], parJour: {} });
+  for (const [origine, reprise] of Object.entries(etat.pausesHTTP || {})) {
+    if (reprise > Date.now()) pausesHTTP.set(origine, reprise);
+  }
   const base = lire(path.join(dossierEtat, 'signaux.json'), { signaux: [] });
   // Anciens signaux retenus sur de simples mots du texte, avant le resserrement des règles.
   base.signaux = base.signaux.filter((s) => !s.lien.includes('//example.')).filter((s) => s.regles === 2 || s.raisons.some((r) => r.ou === 'titre' && r.points > 0));
@@ -305,6 +328,7 @@ async function principal() {
   // 1. Relevé des flux dus.
   const dues = [...actives.values()].filter((s) => {
     if (seule && s.id !== seule) return false;
+    if (s.type !== 'telegram' && repriseHTTP(s.url)) return false;
     const e = eSource(s.id);
     if (e.adresse && e.adresse !== s.url) return true;
     if (e.reprise) return Date.now() >= Date.parse(e.reprise);
@@ -321,14 +345,15 @@ async function principal() {
       e.adresse = s.url;
       for (const cle of ['etag', 'modifie', 'reprise', 'statutErreur']) delete e[cle];
     }
-    e.essai = new Date().toISOString();
+    const essai = new Date().toISOString();
     try {
       const reussi = () => {
-        e.succes = e.essai;
+        e.essai = e.succes = essai;
         e.echecs = 0;
         for (const cle of ['erreur', 'statutErreur', 'reprise']) delete e[cle];
       };
       if (s.type === 'telegram') {
+        e.essai = essai;
         const l = textesTelegram[s.chaine];
         if (!l) return;
         reussi();
@@ -379,6 +404,8 @@ async function principal() {
         enAttente.set(id, { id, source: s.id, titre: x.titre.slice(0, 400), lien: x.lien, date, resume: x.resume.slice(0, 6000), texte: x.texte.slice(0, 20000), agence: x.agence, vu: e.essai, essais: 0 });
       }
     } catch (err) {
+      if (err.enPause) return;
+      e.essai = essai;
       e.echecs = (e.echecs || 0) + 1;
       e.erreur = String(err.message).slice(0, 160);
       e.statutErreur = err.statut;
@@ -414,7 +441,7 @@ async function principal() {
     // Média dont le titre suffit déjà : retenu tout de suite, sans attendre l'ouverture de la page.
     if (res.note >= (s.media ? 6 : 4.5) && res.niveau !== 'jamais') lu = true;
     if (res.niveau !== 'jamais' && !lu && !inutile) {
-      if (pages >= MAX_PAGES || Date.now() - debutExamen > LIMITE_MS) {
+      if (pages >= MAX_PAGES || Date.now() - debutExamen > LIMITE_MS || repriseHTTP(x.lien)) {
         reste.push(x);
         return;
       }
@@ -424,6 +451,10 @@ async function principal() {
         lu = true;
         res = flux.noter(element, regles, { ignorer });
       } catch (err) {
+        if (err.enPause) {
+          reste.push(x);
+          return;
+        }
         x.essais++;
         motif = String(err.message).slice(0, 120);
         if (!err.definitif && x.essais < ESSAIS_PAGE) {
@@ -466,8 +497,8 @@ async function principal() {
   await enParallele([...signaux.values()].filter((x) => x.image === undefined && x.date > imageVoulue && !imagesLues.has(x.lien) && !x.lien.startsWith('https://t.me/')).slice(0, 60), 8, async (x) => {
     try {
       await lirePage(x.lien);
-    } catch {
-      x.image = imagesLues.get(x.lien) || '';
+    } catch (err) {
+      if (!err.enPause && !(err.reprise > Date.now())) x.image = imagesLues.get(x.lien) || '';
     }
   });
   const imagesPrises = new Map();
@@ -484,8 +515,8 @@ async function principal() {
   await enParallele(aVoir, 6, async (x) => {
     try {
       await lirePage(x.lien);
-    } catch {
-      /* page illisible : pas de vidéo */
+    } catch (err) {
+      if (err.enPause || err.reprise > Date.now()) return;
     }
     x.videoCherchee = 1;
   });
@@ -576,6 +607,7 @@ async function principal() {
   const depuis7 = jours(7);
   const somme = { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 };
   for (const [k, v] of Object.entries(etat.parJour)) if (k > depuis7) for (const c of Object.keys(somme)) somme[c] += v[c] || 0;
+  etat.pausesHTTP = Object.fromEntries([...pausesHTTP].filter(([, reprise]) => reprise > Date.now()));
   ecrire(path.join(dossierEtat, 'etat.json'), etat, true);
   const releve = {
     genere: maintenant, seuils: regles.seuils, depuis: DEPUIS,
