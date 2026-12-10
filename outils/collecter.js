@@ -55,6 +55,7 @@ const ACCEPT_PAR_TYPE = {
   jsonauto: ACCEPT_JSON
 };
 const ERREURS_TRANSITOIRES = new Set(['ECONNRESET', 'EAI_AGAIN', 'ETIMEDOUT', 'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_SOCKET']);
+const STATUTS_TRANSITOIRES = new Set([408, 502, 503, 504]);
 const GARDE_JOURS = 120;
 const GARDE_VUS_JOURS = 400;
 const ESSAIS_PAGE = 4;
@@ -120,7 +121,8 @@ async function obtenir(url, options = {}) {
   try {
     return await obtenirUneFois(url, options);
   } catch (err) {
-    if (!ERREURS_TRANSITOIRES.has(err.code) || fin - Date.now() < 4000) throw err;
+    const transitoire = ERREURS_TRANSITOIRES.has(err.code) || STATUTS_TRANSITOIRES.has(err.statut);
+    if (!transitoire || err.defi || err.reprise || fin - Date.now() < 4000) throw err;
     await attendre(1500);
     return obtenirUneFois(url, { ...options, delai: Math.max(1, fin - Date.now()) });
   }

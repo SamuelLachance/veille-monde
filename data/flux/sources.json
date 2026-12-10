@@ -2660,9 +2660,9 @@
    "famille": "agence",
    "pays": "etats-unis",
    "region": null,
-   "type": "rss",
-   "url": "https://energycommerce.house.gov/api/rss",
-   "texteComplet": true,
+   "type": "liens",
+   "url": "https://energycommerce.house.gov/news/",
+   "texteComplet": false,
    "ordreDate": "mj"
   },
   {
