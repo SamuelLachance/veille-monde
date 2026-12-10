@@ -316,6 +316,19 @@ async function lirePageEnLigne(url) {
 
 /* ---------- passage ---------- */
 
+function versionsLecture(source) {
+  const entetes = entetesPour(source.type);
+  const navigateur = entetes === ENTETES_XML ? '' : AGENT_CHROME;
+  return {
+    profil: flux.empreinte([navigateur, AGENT, entetes['accept-language'] || '', entetes.accept].join('\n')),
+    lecteur: flux.empreinte(JSON.stringify([source.type, source.champs, source.ordreDate]))
+  };
+}
+
+function formatIllisible(erreur) {
+  return /^(?:aucun élément lisible dans le flux$|liste « .* absente du JSON$|Unexpected (?:token|end))/.test(erreur || '');
+}
+
 async function enParallele(liste, n, travail) {
   let i = 0;
   await Promise.all(
@@ -388,6 +401,10 @@ async function principal() {
     if (e.adresse && e.adresse !== s.url) return true;
     if (e.reprise) return Date.now() >= Date.parse(e.reprise);
     if (nouveauxIntermediaires && e.erreur === 'UNABLE_TO_VERIFY_LEAF_SIGNATURE') return true;
+    if (formatIllisible(e.erreur)) {
+      const { profil, lecteur } = versionsLecture(s);
+      if (e.profil !== profil || e.lecteur !== lecteur) return true;
+    }
     if (seule || (!e.adresse && e.erreur === 'HTTP 403')) return true;
     const minutes = (s.minutes || 15) * Math.min(8, 1 + (e.echecs || 0));
     return !e.essai || Date.now() - Date.parse(e.essai) > (minutes - 5) * 60000;
@@ -424,14 +441,13 @@ async function principal() {
         return;
       }
       if (!(await autorise(s.url))) throw new Error('robots.txt interdit ce flux');
-      const entetesFlux = entetesPour(s.type);
-      const agentNavigateur = entetesFlux === ENTETES_XML ? '' : AGENT_CHROME;
-      const profil = flux.empreinte([agentNavigateur, AGENT, entetesFlux['accept-language'] || '', entetesFlux.accept].join('\n'));
-      if (e.profil !== profil) {
-        e.profil = profil;
+      const { profil, lecteur } = versionsLecture(s);
+      if (e.profil !== profil || (e.lecteur !== lecteur && (e.lecteur || formatIllisible(e.erreur)))) {
         delete e.etag;
         delete e.modifie;
       }
+      e.profil = profil;
+      e.lecteur = lecteur;
       const entetes = {};
       if (e.etag) entetes['if-none-match'] = e.etag;
       if (e.modifie) entetes['if-modified-since'] = e.modifie;
