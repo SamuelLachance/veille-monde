@@ -204,14 +204,7 @@
       h('h1', null, 'Toutes nos histoires, dans l’ordre du temps'), h('div', { class: 'frise' }, items));
   }
 
-  function aPropos() {
-    return h('div', { class: 'page' }, h('span', { class: 'surtitre' }, 'À propos'), h('h1', null, 'L’histoire racontée par ses documents'),
-      h('p', null, 'Source d’époque raconte l’histoire à partir de ce qu’ont écrit les gens de l’époque : chroniques, lettres, journaux, procès-verbaux, archives. Nous lisons ces documents nous-mêmes, dans leurs numérisations publiques (Gallica, Internet Archive, Wikisource, Papers Past, Europeana…).'),
-      h('p', null, 'Chaque histoire est écrite pour tout le monde, sans rien supposer connu : on pose d’abord le décor, on présente les personnages, puis on raconte. Les faits précis viennent des documents d’époque ; le contexte général vient d’ouvrages de référence, et nous le signalons.'),
-      h('p', null, 'Les actualités suivent la même méthode. Chaque récit part des documents contemporains des faits, comme un communiqué, un rapport, un texte adopté ou un compte rendu de vote.'),
-      h('p', null, 'Quand les textes se contredisent ou se taisent, nous le disons. À la fin de chaque histoire, la section « Comment on le sait » présente les documents lus et leurs limites.'),
-      h('p', null, 'Suivez-nous sur X : ', h('a', { href: 'https://x.com/SourceDEpoque', target: '_blank', rel: 'noopener noreferrer' }, '@SourceDEpoque'), '.'));
-  }
+
 
   function suggestions(a, index, actualite) {
     const l = index.filter((e) => e.id !== a.id);
@@ -255,8 +248,6 @@
     const img = a.image && imageSure(a.image.url) ? a.image : null;
     const minutes = e ? e.minutes : Math.max(1, Math.round(secs.flatMap((s) => s.paragraphes || []).join(' ').trim().split(/\s+/).length / 230));
     const documents = (a.documents || []).length;
-    const pourX = (titre, t) => (t ? h('details', null, h('summary', null, `${titre} · ${t.length.toLocaleString('fr-CA')} caractères`), h('pre', null, t),
-      h('button', { class: 'bouton', type: 'button', onclick: async () => { if (await copier(t)) avis('Copié.'); } }, 'Copier')) : null);
 
     return [
       enteteLecture({
@@ -294,10 +285,6 @@
         avant || apres ? h('div', { class: 'suite-temps', style: { marginTop: '28px' } },
           avant ? h('a', { href: lienRecit(avant.id, actualite) }, h('small', null, actualite ? '← Précédent' : '← Avant, en ' + annee(avant.annee)), h('strong', null, avant.titre)) : h('span'),
           apres ? h('a', { href: lienRecit(apres.id, actualite) }, h('small', null, actualite ? 'Suivant →' : 'Après, en ' + annee(apres.annee) + ' →'), h('strong', null, apres.titre)) : h('span')) : null),
-      a.tweetLong || a.tweet
-        ? h('div', { class: 'pour-x' }, h('p', { class: 'surtitre' }, 'Partager sur X'),
-            pourX('Récit complet en français', a.tweetLong), pourX('Full story in English', a.tweetLongEn), pourX('Tweet court', a.tweet), pourX('Short tweet (English)', a.tweetEn))
-        : null
     ];
   }
 
@@ -326,10 +313,53 @@
   }
 
   /* ---------- actualités ---------- */
-  function rubrique(k) {
+  /* ---------- calendrier des actualités ---------- */
+  const isoJour = (d) => d.toISOString().slice(0, 10);
+  const plusJours = (iso, n) => { const d = new Date(iso + 'T00:00:00Z'); d.setUTCDate(d.getUTCDate() + n); return isoJour(d); };
+  const lundiDe = (iso) => { const d = new Date(String(iso).slice(0, 10) + 'T00:00:00Z'); return plusJours(isoJour(d), -((d.getUTCDay() + 6) % 7)); };
+  const fJour = new Intl.DateTimeFormat('fr-CA', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
+  const fCourt = new Intl.DateTimeFormat('fr-CA', { weekday: 'short', timeZone: 'UTC' });
+  const fMois = new Intl.DateTimeFormat('fr-CA', { day: 'numeric', month: 'long', timeZone: 'UTC' });
+  const fAn = new Intl.DateTimeFormat('fr-CA', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const dt = (iso) => new Date(iso + 'T00:00:00Z');
+  const majuscule = (t) => t.charAt(0).toUpperCase() + t.slice(1);
+  const isoValide = (x) => /^\d{4}-\d{2}-\d{2}$/.test(x || '') && !isNaN(dt(x));
+
+  function calendrier(k, l, r) {
+    const jour = r[1] === 'j' && isoValide(r[2]) ? r[2] : null;
+    const semaine = jour ? lundiDe(jour) : r[1] === 's' && isoValide(r[2]) ? lundiDe(r[2]) : lundiDe(l[0].date);
+    const fin = plusJours(semaine, 6);
+    const semaines = [...new Set(l.map((e) => lundiDe(e.date)))].sort();
+    const avant = semaines.filter((x) => x < semaine).pop();
+    const apres = semaines.find((x) => x > semaine);
+    const deLaSemaine = l.filter((e) => lundiDe(e.date) === semaine);
+    const jours = Array.from({ length: 7 }, (_, i) => plusJours(semaine, i));
+    const nb = (j) => deLaSemaine.filter((e) => e.date.slice(0, 10) === j).length;
+    const titreSemaine = 'Semaine du ' + fMois.format(dt(semaine)) + ' au ' + fAn.format(dt(fin));
+    const bandeau = h('nav', { class: 'calendrier', 'aria-label': 'Naviguer par semaine et par jour' },
+      h('div', { class: 'cal-semaine' },
+        avant ? h('a', { class: 'cal-fleche', href: '#/' + k + '/s/' + avant, 'aria-label': 'Semaine précédente' }, '←') : h('span', { class: 'cal-fleche inactif', 'aria-hidden': 'true' }, '←'),
+        h('a', { class: 'cal-titre', href: '#/' + k + '/s/' + semaine, 'aria-current': jour ? null : 'page' }, titreSemaine),
+        apres ? h('a', { class: 'cal-fleche', href: '#/' + k + '/s/' + apres, 'aria-label': 'Semaine suivante' }, '→') : h('span', { class: 'cal-fleche inactif', 'aria-hidden': 'true' }, '→')),
+      h('div', { class: 'cal-jours' }, jours.map((j) => {
+        const n = nb(j);
+        const contenu = [h('small', null, fCourt.format(dt(j)).replace('.', '')), h('strong', null, String(dt(j).getUTCDate())), h('span', { class: 'cal-nb' }, n ? n + (n > 1 ? ' articles' : ' article') : '—')];
+        return n ? h('a', { class: 'cal-jour' + (j === jour ? ' actif' : ''), href: j === jour ? '#/' + k + '/s/' + semaine : '#/' + k + '/j/' + j, 'aria-current': j === jour ? 'date' : null, title: majuscule(fJour.format(dt(j))) }, contenu)
+          : h('span', { class: 'cal-jour vide' }, contenu);
+      })));
+    const groupes = (jour ? [jour] : jours.slice().reverse()).map((j) => [j, deLaSemaine.filter((e) => e.date.slice(0, 10) === j)]).filter(([, x]) => x.length);
+    return h('section', { class: 'bloc section', id: 'fil' }, bandeau,
+      groupes.length ? groupes.map(([j, x]) => h('div', { class: 'cal-groupe' }, h('h2', { class: 'cal-date' }, majuscule(fJour.format(dt(j)))),
+        h('div', { class: 'grille' }, x.map((e) => carte(e, false, k)))))
+        : h('p', { class: 'meta' }, 'Aucun article cette semaine.'),
+      jour ? h('p', null, h('a', { href: '#/' + k + '/s/' + semaine }, '← Toute la semaine')) : null);
+  }
+
+  function rubrique(k, r = []) {
     const c = RUB[k], l = D.rub[k].index;
     if (!l) return h('p', { class: 'chargement', role: 'status' }, 'Chargement…');
     if (!l.length) return h('div', { class: 'page' }, h('h1', null, c.nom), h('p', null, D.rub[k].erreur ? 'Impossible de charger cette rubrique.' : c.vide));
+    if (c.date && r[1]) return [h('div', { class: 'page-tete' }, h('h1', null, c.nom)), calendrier(k, l, r)];
     const [une, ...recents] = l;
     const img = une.image || c.image;
     return [
@@ -342,7 +372,7 @@
           h('span', { class: 'meta' }, [c.date ? dateTexte(une.date) : null, une.minutes + ' min de lecture'].filter(Boolean).join(' · '))
         ]
       }),
-      recents.length ? h('section', { class: 'bloc section' },
+      c.date ? calendrier(k, l, r) : recents.length ? h('section', { class: 'bloc section' },
         teteSection(c.liste),
         h('div', { class: 'grille' }, recents.map((x, i) => carte(x, i === 0, k)))) : null
     ];
@@ -364,14 +394,13 @@
     if (nouvelles) {
       nav = nouvelles;
       document.title = RUB[nouvelles].nom + ' — Source d’époque';
-      vue = r[2] && r[1] === 'a' ? article(r[2], nouvelles) : rubrique(nouvelles);
+      vue = r[2] && r[1] === 'a' ? article(r[2], nouvelles) : rubrique(nouvelles, r);
     }
     else if (!D.index) vue = h('p', { class: 'chargement' }, 'Chargement des histoires…');
     else if (!D.index.length) vue = h('p', { class: 'chargement' }, D.indexErreur ? 'Impossible de charger les histoires. Réessayez dans un instant.' : 'Les premières histoires arrivent bientôt.');
     else if (r[0] === 'a' && r[1]) { vue = article(r[1]); nav = ''; }
     else if (r[0] === 'epoques') { vue = epoques(r[1]); nav = 'epoques'; }
     else if (r[0] === 'frise') { vue = frise(); nav = 'frise'; }
-    else if (r[0] === 'a-propos') { vue = aPropos(); nav = 'a-propos'; }
     else if (r[0] === 'hasard') {
       const non = D.index.filter((e) => !M.estLu(e.id));
       const l = non.length ? non : D.index;
