@@ -13,7 +13,7 @@ const flux = require('../lib/flux');
 const racine = path.join(__dirname, '..');
 const F = path.join(racine, 'data', 'flux', 'sources.json');
 const REVOIR = path.join(racine, 'data', 'flux', 'origines-a-revoir.json');
-const AGENT = 'VeilleMonde-collecteur/1.0';
+const AGENT = 'VeilleMonde-collecteur/1.0 (+https://sourcedepoque.ca)';
 const attendre = (ms) => new Promise((r) => setTimeout(r, ms));
 const lireJson = (f, d) => { try { return JSON.parse(fs.readFileSync(f, 'utf8')); } catch { return d; } };
 

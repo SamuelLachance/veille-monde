@@ -54,7 +54,7 @@ function trouver(html, urlImage) {
         const e = l[k++];
         let d = null;
         try {
-          const r = await fetch(e.apercu.page, { headers: { 'user-agent': 'VeilleMonde-collecteur/1.0' }, signal: AbortSignal.timeout(15000) });
+          const r = await fetch(e.apercu.page, { headers: { 'user-agent': 'VeilleMonde-collecteur/1.0 (+https://sourcedepoque.ca)' }, signal: AbortSignal.timeout(15000) });
           if (r.ok) d = trouver((await r.text()).slice(0, 900000), e.apercu.url);
         } catch {
           /* article illisible */

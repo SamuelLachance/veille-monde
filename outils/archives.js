@@ -17,7 +17,7 @@
  */
 'use strict';
 const fs = require('fs');
-const UA = 'VeilleMonde-collecteur/1.0';
+const UA = 'VeilleMonde-collecteur/1.0 (+https://sourcedepoque.ca)';
 const G = 'https://gallica.bnf.fr';
 
 // curl (présent sur Windows) : même nom de robot, et ses connexions sont acceptées par les services de Gallica.

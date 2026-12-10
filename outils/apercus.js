@@ -13,7 +13,7 @@ const max = i > 0 ? Number(process.argv[i + 1]) : 1000;
 const mauvais = /logo|default|placeholder|favicon|generic|social[-_]?share|fallback|avatar|icon|sprite/i;
 
 async function apercu(url) {
-  const r = await fetch(url, { headers: { 'user-agent': 'VeilleMonde-collecteur/1.0' }, signal: AbortSignal.timeout(15000) });
+  const r = await fetch(url, { headers: { 'user-agent': 'VeilleMonde-collecteur/1.0 (+https://sourcedepoque.ca)' }, signal: AbortSignal.timeout(15000) });
   if (!r.ok) return null;
   const t = (await r.text()).slice(0, 400000);
   for (const m of t.matchAll(/<meta\b[^>]*>/gi)) {

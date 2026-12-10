@@ -53,7 +53,7 @@ function lireChaine(html, c) {
     // Si Telegram nous freine, on s'arrête : le prochain passage reprendra.
     if (echecs >= 3) break;
     try {
-      const r = await fetch('https://t.me/s/' + encodeURIComponent(c.chaine), { headers: { 'user-agent': 'VeilleMonde-collecteur/1.0' }, signal: AbortSignal.timeout(20000) });
+      const r = await fetch('https://t.me/s/' + encodeURIComponent(c.chaine), { headers: { 'user-agent': 'VeilleMonde-collecteur/1.0 (+https://sourcedepoque.ca)' }, signal: AbortSignal.timeout(20000) });
       if (r.status === 429 || r.status === 403) { echecs = 3; break; }
       if (!r.ok) throw new Error('HTTP ' + r.status);
       const l = lireChaine(await r.text(), c);
