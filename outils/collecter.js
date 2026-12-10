@@ -43,17 +43,26 @@ const LIMITE_MS = Number(option('minutes', 12)) * 60000;
 const AGENT = 'VeilleMonde-collecteur/1.0';
 const AGENT_CHROME = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36';
 const LANGUE_HTTP = 'fr-CA';
-const ACCEPT_CHROME = 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7';
-const ACCEPT_XML = 'application/rss+xml,application/atom+xml,application/xml,text/xml;q=0.9,*/*;q=0.2';
-const ACCEPT_JSON = 'application/json,*/*;q=0.2';
-const ACCEPT_PAR_TYPE = {
-  robots: 'text/plain,*/*;q=0.1',
-  rss: ACCEPT_XML,
-  atom: ACCEPT_XML,
-  sitemap: ACCEPT_XML,
-  json: ACCEPT_JSON,
-  jsonauto: ACCEPT_JSON
+const ENTETES_CHROME = {
+  'user-agent': AGENT_CHROME + ' ' + AGENT,
+  'accept-language': LANGUE_HTTP,
+  accept: 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7'
 };
+// Le profil Chrome a reçu un refus sur un flux RSS que cet en-tête permet de lire.
+const ENTETES_XML = {
+  'user-agent': AGENT,
+  accept: 'text/html,application/xhtml+xml,application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.8'
+};
+const ENTETES_JSON = { ...ENTETES_CHROME, accept: 'application/json,*/*;q=0.2' };
+const ENTETES_PAR_TYPE = {
+  robots: { 'user-agent': AGENT, accept: 'text/plain,*/*;q=0.1' },
+  rss: ENTETES_XML,
+  atom: ENTETES_XML,
+  sitemap: ENTETES_XML,
+  json: ENTETES_JSON,
+  jsonauto: ENTETES_JSON
+};
+const entetesPour = (format) => ENTETES_PAR_TYPE[format] || ENTETES_CHROME;
 const ERREURS_TRANSITOIRES = new Set(['ECONNRESET', 'EAI_AGAIN', 'ETIMEDOUT', 'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_SOCKET']);
 const STATUTS_TRANSITOIRES = new Set([408, 502, 503, 504]);
 const GARDE_JOURS = 120;
@@ -135,12 +144,7 @@ async function obtenirUneFois(url, { entetes = {}, format = '', max = 8e6, delai
   const minuterie = setTimeout(() => controle.abort(), delai);
   try {
     const r = await fetch(url, {
-      headers: {
-        'user-agent': AGENT_CHROME + ' ' + AGENT,
-        'accept-language': LANGUE_HTTP,
-        accept: ACCEPT_PAR_TYPE[format] || ACCEPT_CHROME,
-        ...entetes
-      },
+      headers: { ...entetesPour(format), ...entetes },
       redirect: 'follow',
       signal: controle.signal
     });
@@ -374,7 +378,9 @@ async function principal() {
         return;
       }
       if (!(await autorise(s.url))) throw new Error('robots.txt interdit ce flux');
-      const profil = flux.empreinte([AGENT_CHROME, AGENT, LANGUE_HTTP, ACCEPT_PAR_TYPE[s.type] || ACCEPT_CHROME].join('\n'));
+      const entetesFlux = entetesPour(s.type);
+      const agentNavigateur = entetesFlux === ENTETES_XML ? '' : AGENT_CHROME;
+      const profil = flux.empreinte([agentNavigateur, AGENT, entetesFlux['accept-language'] || '', entetesFlux.accept].join('\n'));
       if (e.profil !== profil) {
         e.profil = profil;
         delete e.etag;
