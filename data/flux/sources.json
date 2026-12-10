@@ -3994,9 +3994,17 @@
    "famille": "agence",
    "pays": "canada",
    "region": null,
-   "type": "rss",
-   "url": "https://www.aecl.ca/feed/",
-   "texteComplet": true
+   "type": "json",
+   "url": "https://aecl-eacl.ca/en/wp-json/wp/v2/posts?per_page=20&_fields=link,title,date_gmt,excerpt,content",
+   "texteComplet": true,
+   "champs": {
+    "lien": "link",
+    "titre": "title.rendered",
+    "date": "date_gmt",
+    "dateUTC": true,
+    "resume": "excerpt.rendered",
+    "texte": "content.rendered"
+   }
   },
   {
    "id": "ca-sadc",
@@ -4763,10 +4771,18 @@
    "famille": "police",
    "pays": "canada",
    "region": "QC",
-   "type": "liens",
+   "type": "html",
    "url": "https://www.quebec.ca/nouvelles/rechercher",
    "texteComplet": false,
-   "minutes": 30
+   "minutes": 30,
+   "champs": {
+    "bloc": "<li\\b[^>]*\\bitemtype=\"https?://schema\\.org/Article\"[^>]*>[\\s\\S]*?</li\\s*>",
+    "titre": "<h3\\b[^>]*>\\s*<a\\b[^>]*>([\\s\\S]*?)</a\\s*>",
+    "lien": "<h3\\b[^>]*>\\s*<a\\b[^>]*\\bhref=\"([^\"]+)\"",
+    "date": "<p\\b[^>]*\\baria-hidden=\"true\"[^>]*>\\s*(\\d{1,2}(?:er)?\\s+[^\\s]+\\s+\\d{4})",
+    "resume": "<p\\b[^>]*\\bclass=\"mb-0\"[^>]*>([\\s\\S]*?)</p\\s*>",
+    "agence": "<a\\b[^>]*\\bhref=\"[^\"]*tx_solr\\[filter\\]\\[\\]=[^\"]+\"[^>]*>([\\s\\S]*?)</a\\s*>"
+   }
   },
   {
    "id": "ca-dpcp-sitemap-quebec",
