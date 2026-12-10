@@ -52,7 +52,7 @@
  {
   "id": "le-verrier-neptune",
   "titre": "Neptune, trouvée au bout d'une plume",
-  "chapeau": "En 1846, un mathématicien parisien de trente-cinq ans annonce qu'une planète invisible tourne au-delà d'Uranus, et dit où la chercher. À Berlin, un astronome pointe sa lunette au bon endroit : le soir même, il repère un point absent de sa carte. Le lendemain, il constate que ce point a bougé, et c'était bien la planète. Les documents de 1846 racontent la découverte de Neptune, d'Urbain Le Verrier à Johann Galle.",
+  "chapeau": "En 1846, un mathématicien parisien de trente-cinq ans annonce qu'une planète invisible tourne au-delà d'Uranus, et dit où la chercher. À Berlin, un astronome pointe sa lunette au bon endroit : le soir même, il repère un point absent de sa carte. Le lendemain, une nouvelle observation confirme que c'était bien la planète. Les documents de 1846 racontent la découverte de Neptune, d'Urbain Le Verrier à Johann Galle.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/T4-_d721_-_Fig._445_%E2%80%94_M._Le_Verrier_re%C3%A7u_par_le_roi_Louis-Philippe.png",
   "date": "2026-12-05",
   "annee": 1846,
@@ -122,12 +122,12 @@
  {
   "id": "jeune-charles-quint",
   "titre": "Charles Quint, roi à seize ans",
-  "chapeau": "Né à Gand en 1500, orphelin de père à six ans, séparé d'une mère enfermée en Espagne, Charles est élevé par sa tante à Malines. Roi d'Espagne à seize ans, il débarque dans un pays qu'il ne connaît pas, puis devient empereur à dix-neuf. Sa jeunesse, les lettres et les témoins de son temps la racontent.",
+  "chapeau": "Né à Gand en 1500, orphelin de père à six ans, séparé d'une mère enfermée en Espagne, Charles est élevé par sa tante à Malines. Roi d'Espagne à seize ans, il débarque dans un pays qu'il ne connaît pas, puis, à dix-neuf ans, les électeurs le choisissent pour l'Empire. Sa jeunesse, les lettres et les témoins de son temps la racontent.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Barend_van_Orley_-_Portrait_of_Charles_V_-_Google_Art_Project.jpg",
   "date": "2026-12-05",
   "annee": 1517,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "joseph-le-bon-arras",
@@ -152,7 +152,7 @@
  {
   "id": "miserables-boule-de-neige",
   "titre": "Une boule de neige et Les Misérables",
-  "chapeau": "Une nuit de janvier 1841, Victor Hugo voit la police arrêter une prostituée agressée avec de la neige, et intervient pour la faire libérer. Vingt ans plus tard, la scène devient celle de Fantine. Cette histoire remonte aux origines des Misérables : elle s'appuie sur les papiers de Hugo, le roman de 1862 et la presse de l'époque.",
+  "chapeau": "Une nuit de janvier 1841, Victor Hugo voit la police arrêter une prostituée agressée avec de la neige, et intervient pour la faire libérer. Vingt et un ans plus tard, la scène devient celle de Fantine. Cette histoire remonte aux origines des Misérables : elle s'appuie sur les papiers de Hugo, le roman de 1862 et la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/99/Ebcosette.jpg",
   "date": "2026-12-05",
   "annee": 1862,
@@ -172,7 +172,7 @@
  {
   "id": "jack-london-ecrivain",
   "titre": "Jack London, cinq dollars pour commencer",
-  "chapeau": "Fin 1898, un jeune homme de vingt-deux ans rentre du Grand Nord sans un gramme d'or, la bouche abîmée par le scorbut. Sa machine à écrire est louée, sa bicyclette au mont-de-piété. Un an plus tard, les grandes revues américaines le publient. Ses lettres de l'époque, connues par des extraits choisis par sa veuve, permettent de suivre comment Jack London est devenu écrivain.",
+  "chapeau": "Fin 1898, un jeune homme de vingt-deux ans est revenu du Grand Nord sans un gramme d'or, la bouche abîmée par le scorbut. Sa machine à écrire est louée, sa bicyclette au mont-de-piété. En janvier 1899, l'Overland Monthly, revue de San Francisco, publie sa première nouvelle du Grand Nord ; en 1899, l'Atlantic Monthly, revue de Boston, retient un long récit. Ses lettres de l'époque, connues par des extraits choisis par sa veuve, permettent de suivre comment Jack London est devenu écrivain.",
   "image": "data/histoire/images/jack-london-ecrivain.jpg",
   "date": "2026-12-05",
   "annee": 1899,
@@ -242,7 +242,7 @@
  {
   "id": "debuts-paul-newman",
   "titre": "Paul Newman, vendeur d'articles de sport",
-  "chapeau": "En 1949, Paul Newman, ancien marin, reprend le magasin d'articles de sport de son père à Cleveland. Sept ans plus tard, il est la nouvelle vedette de Hollywood. Entre les deux : Yale, une audition qui n'était pas la sienne (selon Photoplay), une nuit de terreur à Broadway et un premier film raté. Ses débuts, racontés par la presse de l'époque.",
+  "chapeau": "Peu après son mariage, Paul Newman, ancien marin, reprend le magasin d'articles de sport de son père à Cleveland. Sept ans après sa sortie de l'université, il est la nouvelle vedette de Hollywood. Entre les deux : Yale, une audition qui n'était pas la sienne (selon Photoplay), une nuit de terreur à Broadway et un premier film raté. Ses débuts, racontés par la presse de l'époque.",
   "image": null,
   "date": "2026-12-05",
   "annee": 1954,
@@ -272,7 +272,7 @@
  {
   "id": "huysmans-vieux-paris",
   "titre": "Huysmans et la rivière qu'on enterre",
-  "chapeau": "Pendant trente ans, un écrivain employé de ministère arpente les coins pauvres de Paris que les démolisseurs vont faire disparaître : la Bièvre, petite rivière des tanneurs, et les ruelles médiévales de Saint-Séverin. Voici ce qu'il a vu, dans ses propres mots, et le Paris qui changeait sous ses pieds.",
+  "chapeau": "Pendant des années, un écrivain employé de ministère arpente les coins pauvres de Paris que les démolisseurs vont faire disparaître : la Bièvre, petite rivière des tanneurs, et les ruelles médiévales de Saint-Séverin. Voici ce qu'il a vu, dans ses propres mots, et le Paris qui changeait sous ses pieds.",
   "image": "data/histoire/images/huysmans-vieux-paris.jpg",
   "date": "2026-12-05",
   "annee": 1890,
@@ -282,7 +282,7 @@
  {
   "id": "josephine-avant-bonaparte",
   "titre": "Rose, avant de devenir Joséphine",
-  "chapeau": "Avant d'être Joséphine, l'impératrice s'appelait Rose. Née à la Martinique en 1763, mariée à seize ans à un vicomte qui l'accuse bientôt d'avoir mené une vie dissolue avant le mariage, elle passe par un procès en séparation, la prison de la Terreur et le veuvage, avant de rencontrer un général de vingt-six ans. Son histoire, racontée à partir de lettres de l'époque et de souvenirs tardifs.",
+  "chapeau": "Avant d'être Joséphine, l'impératrice s'appelait Rose. Née à la Martinique en 1763, mariée à seize ans à un vicomte qui s'en prend bientôt à sa réputation, elle passe par un procès en séparation, la prison de la Terreur et le veuvage, avant de rencontrer un général de vingt-six ans. Son histoire, racontée à partir de lettres de l'époque et de souvenirs tardifs.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Alexandre_Beauharnais_-_commandant_en_chef_l%27arm%C3%A9e_de_la_Moselle_l%27an_2.me_de_la_R%C3%A9publique_fran%C3%A7aise_-_estampe_-_F._Bonneville_del._%3B_B._Gautier_sculp._-_btv1b84122865.jpg/960px-Alexandre_Beauharnais_-_commandant_en_chef_l%27arm%C3%A9e_de_la_Moselle_l%27an_2.me_de_la_R%C3%A9publique_fran%C3%A7aise_-_estampe_-_F._Bonneville_del._%3B_B._Gautier_sculp._-_btv1b84122865.jpg",
   "date": "2026-12-05",
   "annee": 1794,
@@ -362,7 +362,7 @@
  {
   "id": "louis-ii-de-baviere",
   "titre": "Louis II de Bavière, le roi des nuits",
-  "chapeau": "En 1864, un roi de dix-huit ans monte sur le trône de Bavière et appelle à lui Richard Wagner. Vingt-deux ans plus tard, ruiné par ses châteaux de conte de fées, déclaré fou par ses ministres, il meurt noyé dans un lac avec son médecin. Cette histoire est racontée par une lettre de Wagner et par la presse de 1886.",
+  "chapeau": "En 1864, un roi de dix-huit ans monte sur le trône de Bavière et appelle à lui Richard Wagner. Vingt-deux ans plus tard, ruiné par ses châteaux de conte de fées, déclaré fou par quatre médecins, il meurt noyé dans un lac avec son médecin. Cette histoire est racontée par une lettre de Wagner et par la presse de 1886.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/K%C3%B6nig_Ludwig_II._von_Bayern_in_Generalsuniform_mit_dem_Kr%C3%B6nungsmantel.jpg",
   "date": "2026-12-05",
   "annee": 1886,
@@ -397,7 +397,7 @@
   "date": "2026-12-05",
   "annee": 1565,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "antonio-gramsci",
@@ -442,7 +442,7 @@
  {
   "id": "liancourt-nuit-4-aout",
   "titre": "Le duc, la médaille et la nuit du 4 août",
-  "chapeau": "Dans la nuit du 4 au 5 août 1789, à Versailles, nobles et prêtres renoncent un à un à leurs privilèges. Au milieu de la fièvre, le duc de Liancourt, président de l'Assemblée deux semaines plus tôt, demande une médaille pour que personne n'oublie. Les procès-verbaux de l'époque racontent cette nuit, et le monde qui l'explique.",
+  "chapeau": "Dans la nuit du 4 au 5 août 1789, à Versailles, nobles et prêtres renoncent un à un à leurs privilèges. Au milieu de la fièvre, le duc de Liancourt, président de l'Assemblée jusqu'au 3 août, demande une médaille pour que personne n'oublie. Les procès-verbaux de l'époque racontent cette nuit, et le monde qui l'explique.",
   "image": "data/histoire/images/liancourt-nuit-4-aout.jpg",
   "date": "2026-12-05",
   "annee": 1789,
@@ -472,7 +472,7 @@
  {
   "id": "zita-de-bourbon-parme",
   "titre": "Zita, dernière impératrice d'Autriche",
-  "chapeau": "Mariée en 1911 à l'héritier en second des Habsbourg, couronnée à Budapest en pleine guerre mondiale, chassée en 1918, veuve à vingt-neuf ans sur l'île de Madère : Zita de Bourbon-Parme a vu mourir un empire et vécu jusqu'en 1989. Son histoire, racontée par la presse de son temps, et le monde qui l'explique.",
+  "chapeau": "Mariée en 1911 à l'héritier en second des Habsbourg, couronnée à Budapest en pleine guerre mondiale, dépossédée du trône en 1918, veuve à vingt-neuf ans sur l'île de Madère : Zita de Bourbon-Parme a vu mourir un empire et vécu jusqu'en 1989. Son histoire, racontée par la presse de son temps, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Felix_Schwormst%C3%A4dt_Kr%C3%B6nung_1916.jpg/1280px-Felix_Schwormst%C3%A4dt_Kr%C3%B6nung_1916.jpg",
   "date": "2026-12-05",
   "annee": 1918,
@@ -522,7 +522,7 @@
  {
   "id": "pour-madame-de-grignan",
   "titre": "« L'unique passion de mon cœur »",
-  "chapeau": "En février 1671, la fille de la marquise de Sévigné part rejoindre son mari en Provence. À Paris, sa mère pleure, suit son carrosse sur une carte et lui écrit plusieurs fois par semaine. Ces lettres d'une mère à sa fille racontent l'absence, l'inquiétude, un amour qui fait peur à leur entourage et des tensions qu'on ne fait que deviner.",
+  "chapeau": "En février 1671, la fille de la marquise de Sévigné part rejoindre son mari en Provence. À Paris, sa mère pleure, suit son carrosse sur une carte et lui écrit plusieurs fois par semaine. Ces lettres d'une mère à sa fille racontent l'absence, l'inquiétude, un amour qui fait peur à leur entourage et des tensions que les lettres laissent voir sans en dire la cause.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Pierre_Mignard_-_Fran%C3%A7oise-Marguerite_de_S%C3%A9vign%C3%A9%2C_comtesse_de_Grignan_%281648-1705%29%2C_vers_1669_-_P234_-_Mus%C3%A9e_Carnavalet.jpg",
   "date": "2026-12-05",
   "annee": 1671,
@@ -532,7 +532,7 @@
  {
   "id": "ronsard-amours",
   "titre": "Ronsard, trois femmes et une rose",
-  "chapeau": "Cassandre, Marie, Hélène : le plus grand poète de la Renaissance française a chanté trois femmes dans ses recueils d'amour. L'une, selon son biographe, n'a été vue qu'un jour ; l'autre est une fille de village ; la dernière, une demoiselle de la cour, a été choisie après un conseil de la reine. Que sait-on vraiment de ces amours, derrière la rose de « Mignonne » ?",
+  "chapeau": "Cassandre, Marie, Hélène : le plus grand poète de la Renaissance française a chanté trois femmes dans ses recueils d'amour. L'une, selon son biographe, n'a été vue qu'un jour ; l'autre est une fille de village ; la dernière, une demoiselle de la cour, est chantée après un conseil de la reine sur le style. Que sait-on vraiment de ces amours, derrière la rose de « Mignonne » ?",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/76/Chantilly_%2860%29%2C_biblioth%C3%A8que_Cond%C3%A9%2C_Pierre_de_Ronsard%2C_Les_Amours..._nouvellement_augment%C3%A9es_par_lui%2C_Paris%2C_veuve_de_Maurice_de_La_Porte%2C_1553_%282e_%C3%A9tat%29.jpg/960px-thumbnail.jpg",
   "date": "2026-12-05",
   "annee": 1552,
@@ -582,7 +582,7 @@
  {
   "id": "francis-garnier-hanoi",
   "titre": "Francis Garnier, 180 hommes contre Hanoï",
-  "chapeau": "En novembre 1873, un officier de marine français de trente-quatre ans prend d'assaut la citadelle de Hanoï avec moins de deux cents hommes, puis conquiert le delta du fleuve Rouge en trois semaines. Un mois plus tard, il est mort, et la France rend tout. Récit d'un coup d'audace qui annonçait la conquête de l'Indochine.",
+  "chapeau": "En novembre 1873, un officier de marine français de trente-quatre ans prend d'assaut la citadelle de Hanoï avec moins de deux cents hommes, puis, selon les récits français, prend le delta du fleuve Rouge en trois semaines. Un mois plus tard, il est mort, et la France rend tout. Récit d'un coup d'audace qui annonçait la conquête de l'Indochine.",
   "image": "data/histoire/images/francis-garnier-hanoi.jpg",
   "date": "2026-12-05",
   "annee": 1873,
@@ -652,7 +652,7 @@
  {
   "id": "lacarriere-ete-grec",
   "titre": "Jacques Lacarrière, l'errant heureux",
-  "chapeau": "En 1947, un étudiant de la Sorbonne débarque en Grèce pour jouer Eschyle. Il y reviendra pendant vingt ans, à pied et sans argent, du mont Athos aux îles, jusqu'à ce que la dictature des colonels lui ferme la porte. De ces voyages naîtra L'Été grec. Le pays qu'il découvre sort de la guerre : pauvre et rural, mais sa langue descend en droite ligne de celle d'Homère.",
+  "chapeau": "En 1947, un étudiant de la Sorbonne, selon son propre récit, débarque en Grèce pour jouer Eschyle. Il y reviendra pendant vingt ans, à pied et sans argent, du mont Athos aux îles, jusqu'à ce que la dictature des colonels lui ferme la porte. De ces voyages naîtra L'Été grec. Le pays qu'il découvre sort de la guerre : pauvre et rural, mais sa langue descend en droite ligne de celle d'Homère.",
   "image": "data/histoire/images/lacarriere-grece.jpg",
   "date": "2026-12-05",
   "annee": 1960,
@@ -712,7 +712,7 @@
  {
   "id": "renee-de-ferrare",
   "titre": "Renée de France, la duchesse hérétique",
-  "chapeau": "Fille du roi Louis XII, mariée en 1528 au futur duc de Ferrare, Renée de France protège les partisans de la Réforme, est enfermée pour hérésie en 1554, puis fait de son château de Montargis un refuge pour les protestants pendant les guerres de Religion. Calvin, Brantôme et ses propres lettres racontent son histoire.",
+  "chapeau": "Fille du roi Louis XII, mariée en 1528 au futur duc de Ferrare, Renée de France protège les partisans de la Réforme, est enfermée pour hérésie en 1554, puis fait de son château de Montargis un refuge pour les protestants pendant les guerres de Religion. Calvin, Brantôme et quelques lettres de Renée, citées par l'éditeur de Calvin, racontent son histoire.",
   "image": "data/histoire/images/renee-de-ferrare.jpg",
   "date": "2026-12-05",
   "annee": 1554,
@@ -902,7 +902,7 @@
  {
   "id": "bal-beistegui-venise-1951",
   "titre": "Le « bal du siècle » à Venise",
-  "chapeau": "Le 3 septembre 1951, un millionnaire réunit l'élite de trois continents pour un bal costumé sur le thème du XVIIIe siècle, dans un palais vénitien couvert de fresques. Dehors, des milliers de Vénitiens et un millier de policiers. Les journaux de l'époque racontent ce bal, mais ils ne voient pas tous la même fête.",
+  "chapeau": "Le 3 septembre 1951, un millionnaire réunit l'élite de trois continents pour un bal costumé, dans un palais vénitien couvert de fresques. Dehors, des milliers de Vénitiens et un millier de policiers. Les journaux de l'époque racontent ce bal, mais ils ne voient pas tous la même fête.",
   "image": "https://upload.wikimedia.org/wikipedia/en/8/84/Palazzo_Labia_and_San_Geremia_Venice.jpg",
   "date": "2026-12-05",
   "annee": 1951,
@@ -922,7 +922,7 @@
  {
   "id": "josephine-malmaison",
   "titre": "Les cygnes noirs de Joséphine",
-  "chapeau": "En 1799, Joséphine achète une maison de campagne près de Paris pendant que son mari conquiert l'Égypte. Elle en fait un jardin que ses botanistes comparent aux plus beaux d'Europe, avec serres chauffées, plantes de Chine et cygnes noirs d'Australie, puis le refuge d'une impératrice répudiée. Récit d'après les lettres de Napoléon, les livres de ses botanistes et les souvenirs d'une jeune femme de sa suite.",
+  "chapeau": "En 1799, Joséphine achète une maison de campagne près de Paris pendant que son mari conquiert l'Égypte. Elle en fait un jardin que son botaniste Ventenat dit égaler ce que l'Angleterre, l'Allemagne et l'Espagne ont de plus curieux, avec serres chauffées, plantes de Chine et cygnes noirs d'Australie, puis le refuge d'une impératrice répudiée. Récit d'après les lettres de Napoléon, les livres de ses botanistes et les souvenirs d'une jeune femme de sa suite.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Interieur_de_la_galerie_de_musique_de_la_Malmaison_%28Auguste_Garneray_et_Pauline_Garneray%29.jpg/960px-Interieur_de_la_galerie_de_musique_de_la_Malmaison_%28Auguste_Garneray_et_Pauline_Garneray%29.jpg",
   "date": "2026-12-05",
   "annee": 1806,
@@ -932,7 +932,7 @@
  {
   "id": "michel-debre",
   "titre": "Michel Debré, la plume de la Ve",
-  "chapeau": "En 1958, un juriste obstiné dirige en quelques semaines la rédaction de la Constitution qui régit toujours la France, puis devient le premier Premier ministre de la Ve République. Fidèle à de Gaulle jusqu'à appliquer en Algérie le contraire de ce qu'il promettait, Michel Debré a laissé à l'État une empreinte plus durable que bien des présidents.",
+  "chapeau": "En 1958, un juriste obstiné dirige tout l'été la rédaction de la Constitution qui régit toujours la France, puis devient le premier Premier ministre de la Ve République. Fidèle à de Gaulle jusqu'à appliquer en Algérie le contraire de ce qu'il promettait, Michel Debré a laissé à l'État une empreinte plus durable que bien des présidents.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/84/Michel_Debr%C3%A9.jpg",
   "date": "2026-12-05",
   "annee": 1958,
@@ -992,7 +992,7 @@
  {
   "id": "marechal-lyautey",
   "titre": "Lyautey, conquérir en bâtissant",
-  "chapeau": "En 1912, un général lorrain arrive à Fès pour gouverner le Maroc au nom de la France et s'y retrouve assiégé dès le lendemain. Pendant treize ans, Hubert Lyautey va appliquer une méthode apprise au Tonkin et à Madagascar : avancer « en tache d'huile », avec des routes, des marchés et le sultan à ses côtés. Son parcours est raconté à partir de ses propres écrits, avec leurs limites.",
+  "chapeau": "En 1912, un général lorrain arrive à Fès pour gouverner le Maroc au nom de la France et s'y retrouve assiégé dès son arrivée. Pendant treize ans, Hubert Lyautey va appliquer une méthode apprise au Tonkin et à Madagascar : avancer « en tache d'huile », avec des routes, des marchés et le sultan à ses côtés. Son parcours est raconté à partir de ses propres écrits, avec leurs limites.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Marshal_Hubert_Lyautey%2C_May_1927.jpg",
   "date": "2026-12-05",
   "annee": 1912,
@@ -1022,7 +1022,7 @@
  {
   "id": "thomas-more-henri-viii",
   "titre": "Thomas More, l'ami qui refusa de jurer",
-  "chapeau": "Il était le premier personnage d'Angleterre après le roi, et le roi venait dîner chez lui. En 1535, Thomas More meurt décapité : il avait refusé de jurer, et le procès repose sur le seul témoignage de Richard Rich. Voici comment le remariage d'Henri VIII a brisé une amitié, raconté par le gendre de More, ses propres lettres et un chroniqueur hostile.",
+  "chapeau": "Il était le premier personnage d'Angleterre après le roi, et le roi venait dîner chez lui. En 1535, Thomas More meurt décapité pour haute trahison : il avait refusé de jurer, et le procès repose sur le seul témoignage de Richard Rich. Voici comment le remariage d'Henri VIII a brisé une amitié, raconté par le gendre de More, ses propres lettres et un chroniqueur hostile.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Hans_Holbein%2C_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg",
   "date": "2026-12-05",
   "annee": 1535,
@@ -1037,7 +1037,7 @@
   "date": "2026-12-05",
   "annee": 1707,
   "epoque": "temps-modernes",
-  "minutes": 9
+  "minutes": 10
  },
  {
   "id": "andree-viollis-indochine-1931",
@@ -1047,12 +1047,12 @@
   "date": "2026-12-05",
   "annee": 1931,
   "epoque": "xxe",
-  "minutes": 9
+  "minutes": 8
  },
  {
   "id": "anna-pavlova-cygne",
   "titre": "Anna Pavlova, le cygne en chaussons",
-  "chapeau": "Née pauvre à Saint-Pétersbourg en 1881, formée dans l'école de ballet du tsar, Anna Pavlova a fait du ballet un spectacle mondial grâce à un solo de trois minutes, « la Mort du cygne ». Des files d'attente de la Nouvelle-Zélande à sa mort brutale à La Haye en 1931, voici son histoire d'après les journaux de son temps.",
+  "chapeau": "Née pauvre à Saint-Pétersbourg en 1881, formée dans l'école de ballet du tsar, Anna Pavlova a fait du ballet un spectacle mondial, et son nom reste lié à un solo de trois minutes, « la Mort du cygne ». Des files d'attente de la Nouvelle-Zélande à sa mort brutale à La Haye en 1931, voici son histoire d'après les journaux de son temps.",
   "image": "data/histoire/images/anna-pavlova-cygne.jpg",
   "date": "2026-12-05",
   "annee": 1907,
@@ -1302,7 +1302,7 @@
  {
   "id": "destin-jean-jacques-rousseau",
   "titre": "Rousseau, du fugueur au Panthéon",
-  "chapeau": "À quinze ans, il trouve les portes de Genève fermées et part sur les routes. À cinquante ans, il voit son livre brûlé par le bourreau et doit fuir. Seize ans après sa mort, la Révolution le porte au Panthéon. Sa vie se raconte ici d'après ses Confessions et les documents de son temps.",
+  "chapeau": "Dans ses Confessions, il raconte qu'à quinze ans il trouve les portes de Genève fermées et part sur les routes. À presque cinquante ans, son livre Émile est brûlé par le bourreau à Paris, et il doit fuir. Seize ans après sa mort, la Révolution le porte au Panthéon. Sa vie se raconte ici d'après ses Confessions et les documents de son temps.",
   "image": "data/histoire/images/destin-jean-jacques-rousseau.jpg",
   "date": "2026-12-05",
   "annee": 1762,
@@ -1332,7 +1332,7 @@
  {
   "id": "maria-casares",
   "titre": "Maria Casarès, l’exilée de Camus",
-  "chapeau": "Fille du chef du gouvernement espagnol, qui démissionne au moment du soulèvement des généraux en 1936, Maria Casarès arrive à Paris à treize ans en parlant à peine le français. Huit ans plus tard, sous l'Occupation, elle porte la première pièce d'Albert Camus. Voici son histoire, racontée par la presse de 1944 et par son professeur.",
+  "chapeau": "Fille du chef du gouvernement espagnol, qui démissionne au moment du soulèvement des généraux en 1936, Maria Casarès arrive à Paris à treize ans, selon les ouvrages de référence, en parlant à peine le français. Huit ans plus tard, sous l'Occupation, elle porte la première pièce d'Albert Camus. Voici son histoire, racontée par la presse de 1944 et par son professeur.",
   "image": null,
   "date": "2026-12-05",
   "annee": 1944,
@@ -1342,7 +1342,7 @@
  {
   "id": "mozart-genie",
   "titre": "Mozart et son Requiem inachevé",
-  "chapeau": "À huit ans, il déchiffre à vue une partition inédite. À vingt-cinq, selon son récit, il se fait mettre à la porte par son patron, un archevêque. À trente-cinq, il meurt en laissant une messe des morts inachevée. La vie de Wolfgang Amadeus Mozart, racontée par ses lettres et par ceux qui l'ont vu.",
+  "chapeau": "À neuf ans, il déchiffre à vue une partition inédite. À vingt-cinq, selon son récit, il se fait mettre à la porte par son patron, un archevêque. À trente-cinq, il meurt en laissant une messe des morts inachevée. La vie de Wolfgang Amadeus Mozart, racontée par ses lettres et par ceux qui l'ont vu.",
   "image": "data/histoire/images/mozart-genie.jpg",
   "date": "2026-12-05",
   "annee": 1781,
@@ -1372,7 +1372,7 @@
  {
   "id": "la-castiglione",
   "titre": "La Castiglione, espionne de l’alcôve ?",
-  "chapeau": "En 1856, le chef du gouvernement piémontais écrit qu'il a « enrôlé » une jeune comtesse pour séduire l'empereur des Français. Elle devient sa favorite, puis disparaît dans la légende et devant l'objectif d'un photographe. Ce que disent les documents de l'époque, et ce qu'ils ne disent pas.",
+  "chapeau": "En 1856, le chef du gouvernement piémontais écrit qu'il a « enrôlé » une jeune comtesse pour séduire l'empereur des Français. Elle passe pour sa favorite, puis disparaît dans la légende et devant l'objectif d'un photographe. Ce que disent les documents de l'époque, et ce qu'ils ne disent pas.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Scherzo_di_Follia_MET_DT10271.jpg",
   "date": "2026-12-05",
   "annee": 1856,
@@ -1427,7 +1427,7 @@
   "date": "2026-12-05",
   "annee": 1523,
   "epoque": "temps-modernes",
-  "minutes": 13
+  "minutes": 12
  },
  {
   "id": "tristan-et-iseut",
@@ -1477,7 +1477,7 @@
   "date": "2026-12-05",
   "annee": 1971,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "magellan-elcano-tour-du-monde",
@@ -1502,7 +1502,7 @@
  {
   "id": "rabelais-rieur-et-sage",
   "titre": "Rabelais : « Fay ce que vouldras »",
-  "chapeau": "Vers 1532, un médecin de l'hôpital de Lyon publie sous un faux nom les aventures d'un géant. François Rabelais fera rire la France, sera censuré par les théologiens, protégé par deux rois, et laissera une devise : « Fay ce que vouldras ». Cette histoire s'appuie sur ses propres textes et sur ceux de son temps.",
+  "chapeau": "Vers 1532, un médecin de l'hôpital de Lyon publie sous un faux nom les aventures d'un géant. François Rabelais fera rire la France, sera censuré par les théologiens, protégé par le roi Henri II, et laissera une devise : « Fay ce que vouldras ». Cette histoire s'appuie sur ses propres textes et sur ceux de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pantagruel_1532_tp.jpg",
   "date": "2026-12-05",
   "annee": 1532,
@@ -1522,7 +1522,7 @@
  {
   "id": "de-gaulle-fille-anne",
   "titre": "Anne, la fille cachée du Général",
-  "chapeau": "En février 1948, Charles de Gaulle annule une tournée politique, et un journal se moque de lui. Le lendemain, il s'excuse : sa fille Anne, née trisomique, vient de mourir à vingt ans. Voici l'histoire d'une enfant tenue à l'écart des regards, racontée par les journaux de l'époque, et le monde qui l'explique.",
+  "chapeau": "En février 1948, Charles de Gaulle annule une tournée politique, et un journal se moque de lui. Le lendemain, le journal s'excuse : sa fille Anne, née trisomique, vient de mourir à vingt ans. Voici l'histoire d'une enfant tenue à l'écart des regards, racontée par les journaux de l'époque, et le monde qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Cimeti%C3%A8re_-_tombe_du_g%C3%A9n%C3%A9ral_de_Gaulle_et_de_sa_famille_-_Anne.jpg",
   "date": "2026-12-05",
   "annee": 1948,
@@ -1612,7 +1612,7 @@
  {
   "id": "bailly-premier-maire-paris",
   "titre": "Bailly, un savant à l’Hôtel de Ville",
-  "chapeau": "Le 15 juillet 1789, au lendemain de la Bastille, une salle en effervescence fait d'un savant timide le premier maire de Paris. Il tend au roi les clés de la ville, lutte pour le pain, apprend que des hommes ont été pendus sous ses fenêtres, fait lever le drapeau rouge en 1791 et finit guillotiné en 1793. Son histoire, racontée par ses propres Mémoires et par le jugement qui l'a condamné.",
+  "chapeau": "Le 15 juillet 1789, au lendemain de la Bastille, une salle en effervescence fait d'un savant timide le premier maire de Paris. Il tend au roi les clés de la ville, lutte pour le pain, apprend que des hommes ont été pendus devant l'Hôtel de Ville, et finit guillotiné en 1793, accusé d'avoir fait massacrer des citoyens au Champ-de-Mars en 1791. Son histoire, racontée par ses propres Mémoires et par le jugement qui l'a condamné.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/97/Jean_Silvain_Bailly_Garneray_David_Alix_BNF_Gallica.jpg/960px-Jean_Silvain_Bailly_Garneray_David_Alix_BNF_Gallica.jpg",
   "date": "2026-12-05",
   "annee": 1789,
@@ -1672,7 +1672,7 @@
  {
   "id": "prosper-merimee",
   "titre": "Mérimée, faussaire et sauveur",
-  "chapeau": "Il a commencé par se déguiser en comédienne espagnole et par tromper Pouchkine avec de faux chants slaves. Il a fini sénateur, ami d'une impératrice, après avoir passé vingt ans à sauver une bonne partie des églises de France. Voici Prosper Mérimée, l'auteur de Carmen, raconté par ses propres rapports et par ceux qui l'ont connu.",
+  "chapeau": "Il a commencé par se déguiser en comédienne espagnole et par tromper Pouchkine avec de faux chants slaves. Il a fini sénateur, ami d'une impératrice, après avoir passé vingt ans à inspecter et à faire protéger les vieux monuments de France. Voici Prosper Mérimée, l'auteur de Carmen, raconté par ses propres rapports et par ceux qui l'ont connu.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Prosper_M%C3%A9rim%C3%A9e_par_Simon-Jacques_Rochard.jpg",
   "date": "2026-12-05",
   "annee": 1834,
@@ -1772,7 +1772,7 @@
  {
   "id": "balzac-visionnaire",
   "titre": "Balzac contre l’état civil",
-  "chapeau": "Imprimeur ruiné, chasseur de trésors malchanceux, buveur de café acharné : Honoré de Balzac a raté presque toutes ses affaires, sauf une. En faisant revenir ses personnages d'un roman à l'autre, il a bâti une société entière sur le papier. Son histoire est racontée par sa sœur, ses amis et lui-même.",
+  "chapeau": "Imprimeur ruiné, chasseur de trésors malchanceux, buveur de café acharné : Honoré de Balzac a raté presque toutes ses affaires, sauf une. En faisant revenir ses personnages d'un roman à l'autre, il a bâti une société entière sur le papier. Son histoire est racontée par sa sœur, par un ami, par Victor Hugo à ses funérailles et par lui-même.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Balzac_by_Bisson_daguerrotype_original.jpg",
   "date": "2026-12-05",
   "annee": 1842,
@@ -1802,7 +1802,7 @@
  {
   "id": "mesmer-magnetisme-animal",
   "titre": "Mesmer face à Franklin et Lavoisier",
-  "chapeau": "À Paris, dans les années 1780, un médecin venu de Vienne fait tomber des foules en convulsions autour d'une cuve de bois. Il dit manier un fluide invisible. En 1784, Louis XVI charge les plus grands savants du royaume de vérifier. Leur enquête invente au passage une méthode que la médecine utilise encore.",
+  "chapeau": "À Paris, dans les années 1780, un médecin venu de Vienne fait tomber des foules en convulsions autour d'une cuve de bois. Il dit manier un fluide invisible. En 1784, Louis XVI charge les plus grands savants du royaume de vérifier. Leur enquête met au point, au passage, une méthode que la médecine utilise encore.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/%22Le_Baquet_de_Mesmer%22_Wellcome_M0006352.jpg/960px-%22Le_Baquet_de_Mesmer%22_Wellcome_M0006352.jpg",
   "date": "2026-12-05",
   "annee": 1784,
@@ -1812,7 +1812,7 @@
  {
   "id": "michele-sindona",
   "titre": "Sindona, le banquier de la mafia",
-  "chapeau": "Dans les années 1970, un financier sicilien gère des placements pour la banque du Vatican, finance, selon un rapport parlementaire, le parti au pouvoir et contrôle une banque près de New York. Quand son empire s'écroule, il menace, fait abattre l'avocat qui fouille ses comptes et simule son propre enlèvement. Les documents de l'époque racontent cette histoire et ce qu'elle dit de l'Italie des réseaux secrets.",
+  "chapeau": "Dans les années 1970, selon un rapport parlementaire, un financier sicilien gère les finances du Vatican, finance le parti au pouvoir et contrôle une banque près de New York. Quand son empire s'écroule, il menace, fait abattre l'avocat qui fouille ses comptes et simule son propre enlèvement. Les documents de l'époque racontent cette histoire et ce qu'elle dit de l'Italie des réseaux secrets.",
   "image": null,
   "date": "2026-12-05",
   "annee": 1979,
@@ -1852,7 +1852,7 @@
  {
   "id": "coup-etat-chili-1973",
   "titre": "Chili, l’autre 11 Septembre",
-  "chapeau": "Le 11 septembre 1973, l'armée chilienne renverse le président élu Salvador Allende. Avant midi, des avions de chasse visent le palais de La Moneda à Santiago ; Allende y meurt, et le soir même quatre chefs militaires prennent le pouvoir. Dix-sept ans de régime militaire commencent, sous le général Augusto Pinochet. Voici ce que disent les textes de ce jour-là, et le monde qui les explique.",
+  "chapeau": "Le 11 septembre 1973, l'armée chilienne renverse le président élu Salvador Allende. Avant midi, des avions de chasse visent le palais de La Moneda à Santiago ; Allende y meurt, et le jour même quatre chefs militaires prennent le pouvoir. Dix-sept ans de régime militaire commencent, sous le général Augusto Pinochet. Voici ce que disent les textes de ce jour-là, et le monde qui les explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/Golpe_de_Estado_1973.jpg",
   "date": "2026-12-05",
   "annee": 1973,
@@ -1907,7 +1907,7 @@
   "date": "2026-12-05",
   "annee": 1943,
   "epoque": "xxe",
-  "minutes": 8
+  "minutes": 7
  },
  {
   "id": "marie-de-medicis",
@@ -1942,7 +1942,7 @@
  {
   "id": "faux-eveque-agra",
   "titre": "Le faux évêque de la Vendée",
-  "chapeau": "En mai 1793, un inconnu se présente aux insurgés vendéens comme évêque envoyé par Rome. Ils l'accueillent au son des cloches et en font le président de leur gouvernement. C'était un simple curé de Dol. L'histoire de Guillot de Folleville et le monde qui l'explique, racontée d'après le témoignage d'une marquise qui l'a vu de près et les pièces de l'affaire.",
+  "chapeau": "En mai 1793, un inconnu se présente aux insurgés vendéens comme évêque envoyé par Rome. Ils l'accueillent au son des cloches et en font le président de leur gouvernement. C'était un simple curé de Dol. L'histoire de Guillot dit de Folleville et le monde qui l'explique, racontée d'après le témoignage d'une marquise qui l'a vu de près et les pièces de l'affaire.",
   "image": "data/histoire/images/faux-eveque-agra.jpg",
   "date": "2026-12-05",
   "annee": 1793,
@@ -1982,7 +1982,7 @@
  {
   "id": "schubert-ami-franz",
   "titre": "Schubert, sauvé par ses amis",
-  "chapeau": "Petit, myope, sans argent, Franz Schubert a écrit plus de six cents chansons dans la Vienne surveillée de Metternich. Il a vécu chez ses amis, joué pour eux, et c'est en grande partie grâce à eux que son œuvre a survécu. Son histoire, de l'internat impérial à la tombe voisine de Beethoven, racontée par ses lettres et les souvenirs de ses proches.",
+  "chapeau": "Petit, myope, sans argent, Franz Schubert a écrit plus de six cents chansons dans la Vienne surveillée de Metternich. Il a vécu chez ses amis, joué pour eux, et c'est en grande partie grâce à ses proches que son œuvre a survécu. Son histoire, de l'internat impérial à la tombe voisine de Beethoven, racontée par ses lettres et les souvenirs de ses proches.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Gesellschaftsspiel_in_Atzenbrugg.jpg",
   "date": "2026-12-05",
   "annee": 1828,
@@ -2022,12 +2022,12 @@
  {
   "id": "jeunesse-proust",
   "titre": "Proust avant Proust",
-  "chapeau": "Né en 1871 dans un Paris tout juste sorti de la guerre, asthmatique dès l'enfance, Marcel Proust passe pour un snob de salon. Son premier livre, paru en 1896, se vend mal ; un an plus tard, un critique le raille et il se bat en duel au pistolet. Récit d'une jeunesse qui annonce À la recherche du temps perdu.",
+  "chapeau": "Né en 1871 dans un Paris tout juste sorti de la guerre, asthmatique dès l'enfance, Marcel Proust passe pour un snob de salon. Son premier livre, paru en 1896, se vend mal ; l'hiver suivant, un critique le raille et il se bat en duel au pistolet. Récit d'une jeunesse qui annonce À la recherche du temps perdu.",
   "image": "data/histoire/images/jeunesse-proust.jpg",
   "date": "2026-12-05",
   "annee": 1896,
   "epoque": "xixe",
-  "minutes": 8
+  "minutes": 7
  },
  {
   "id": "natalie-wood",
@@ -2052,7 +2052,7 @@
  {
   "id": "princesse-palatine",
   "titre": "La Palatine, une Allemande à Versailles",
-  "chapeau": "En 1671, une princesse allemande de dix-neuf ans épouse Monsieur, le frère unique de Louis XIV, un homme qui préfère les bijoux et les jeunes gens. Trente ans de cour, une gifle restée célèbre, des milliers de lettres d'une franchise rare : c'est l'histoire de la Princesse Palatine, racontée avec ses propres mots et ceux de Saint-Simon.",
+  "chapeau": "En 1671, une princesse allemande de dix-neuf ans épouse Monsieur, le frère unique de Louis XIV, un homme qui préfère les bijoux et les jeunes gens. Un demi-siècle de cour, une gifle restée célèbre, des milliers de lettres d'une franchise rare : c'est l'histoire de la Princesse Palatine, racontée avec ses propres mots et ceux de Saint-Simon.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Elisabeth_Charlotte_of_the_Palatinate%2C_Duchess_of_Orl%C3%A9ans_%28Rigaud%2C_1713%29.jpg",
   "date": "2026-12-05",
   "annee": 1671,
@@ -2142,7 +2142,7 @@
  {
   "id": "prince-de-ligne",
   "titre": "Le prince de Ligne, charmeur d'Europe",
-  "chapeau": "Soldat à vingt ans, familier de Marie-Antoinette, compagnon de voyage de Catherine II, privé de la plus grande partie de ses revenus par la Révolution, il meurt à Vienne en plein congrès des rois. Ce récit s'appuie sur ses propres lettres et sur les souvenirs de deux proches, dont l'un était là à sa mort.",
+  "chapeau": "Soldat à vingt ans, familier de Marie-Antoinette, compagnon de voyage de Catherine II, privé d'une grande partie de sa fortune par les révolutions de son temps, il meurt à Vienne en plein congrès des rois. Ce récit s'appuie sur ses propres lettres et sur les souvenirs de deux proches, dont l'un était là à sa mort.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Josef_Grassi_%281758-1838%29_-_Charles_Joseph%2C_prince_de_Ligne_-_P599_-_The_Wallace_Collection.jpg",
   "date": "2026-12-05",
   "annee": 1787,
@@ -2152,7 +2152,7 @@
  {
   "id": "shakespeare-retraite",
   "titre": "Shakespeare et son deuxième meilleur lit",
-  "chapeau": "Vers quarante-sept ans, l'auteur le plus joué de Londres s'éloigne de la scène et rentre dans sa petite ville natale. Maison à Londres, querelle de clôtures, testament au « deuxième meilleur lit » : ses dernières années, racontées d'après les rares documents de l'époque et replacées dans leur contexte.",
+  "chapeau": "Vers 1613, selon les historiens, l'auteur le plus joué de Londres s'éloigne de la scène à près de cinquante ans et rentre dans sa petite ville natale. Maison à Londres, querelle de clôtures, testament au « deuxième meilleur lit » : ses dernières années, racontées d'après les rares documents de l'époque et replacées dans leur contexte.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Shakespeare_signature_6.JPG",
   "date": "2026-12-05",
   "annee": 1613,
@@ -2177,7 +2177,7 @@
   "date": "2026-12-05",
   "annee": 1712,
   "epoque": "temps-modernes",
-  "minutes": 10
+  "minutes": 11
  },
  {
   "id": "fragonard",
@@ -2192,7 +2192,7 @@
  {
   "id": "helie-de-saint-marc",
   "titre": "Hélie de Saint Marc, de Buchenwald au putsch",
-  "chapeau": "Résistant à 19 ans, déporté, officier de la Légion en Indochine et en Algérie, il engage son régiment dans le putsch des généraux en avril 1961. Condamné à dix ans de réclusion, gracié, il finira grand-croix de la Légion d'honneur.",
+  "chapeau": "Résistant à 19 ans, déporté, officier de la Légion en Indochine et en Algérie, il engage dans le putsch des généraux, en avril 1961, le 1er REP qu'il commande alors par intérim. Condamné à dix ans de réclusion, gracié, il finira grand-croix de la Légion d'honneur.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Buchenwald_Slave_Laborers_Liberation.jpg",
   "date": "2026-12-05",
   "annee": 1961,
@@ -2282,7 +2282,7 @@
  {
   "id": "melbourne-1956-guerre-froide",
   "titre": "Melbourne 1956, des Jeux sous tension",
-  "chapeau": "En novembre 1956, Melbourne accueille les premiers Jeux de l'hémisphère Sud. Au même moment, les chars soviétiques écrasent la révolution hongroise et la crise de Suez embrase le Moyen-Orient. Forfaits, équipe hongroise bloquée près de Prague, duel des médailles entre Américains et Soviétiques : la grande politique s'est invitée aux Jeux, racontée par la presse de l'époque.",
+  "chapeau": "En novembre 1956, Melbourne accueille les premiers Jeux de l'hémisphère Sud. Au même moment, les chars soviétiques écrasent la révolution hongroise et la crise de Suez embrase le Moyen-Orient. Forfaits, équipe hongroise en attente près de Prague, duel des médailles entre Américains et Soviétiques : la grande politique s'est invitée aux Jeux, racontée par la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Vergadering_Olympisch_Comite_niet_naar_Olympische_Spelen%2C_Bestanddeelnr_908-1284.jpg",
   "date": "2026-12-05",
   "annee": 1956,
@@ -2292,7 +2292,7 @@
  {
   "id": "olympiade-populaire-barcelone-1936",
   "titre": "Les Jeux anti-Hitler de Barcelone",
-  "chapeau": "En juillet 1936, des centaines de sportifs ouvriers convergent vers Barcelone pour des Jeux pensés contre ceux de Berlin. Le jour de l'ouverture, une partie de l'armée se soulève : la guerre d'Espagne commence. Voici l'histoire de ces Jeux fantômes, racontée par les journaux de l'époque.",
+  "chapeau": "En juillet 1936, de nombreux sportifs ouvriers convergent vers Barcelone pour des Jeux pensés contre ceux de Berlin. Le jour de l'ouverture, une partie de l'armée se soulève : la guerre d'Espagne commence. Voici l'histoire de ces Jeux fantômes, racontée par les journaux de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/1936_Fritz_Lewy_Plakat_Olimpiada_Popular_Barcelona_Museu_Ol%C3%ADmpic_i_de_l%E2%80%99Esport_Joan_Antoni_Samaranch.jpg",
   "date": "2026-12-05",
   "annee": 1936,
@@ -2302,7 +2302,7 @@
  {
   "id": "racine-sensibilite",
   "titre": "Racine, l'écorché de la tragédie",
-  "chapeau": "Jean Racine a écrit les plus grandes tragédies d'amour du XVIIe siècle, puis il a tout arrêté à trente-sept ans. Entre une tante qui pleure, deux actrices, une cabale, une accusation d'empoisonnement et un roi agacé, voici le portrait d'un homme qui avouait souffrir d'une critique plus que de mille éloges.",
+  "chapeau": "Jean Racine a écrit les plus grandes tragédies d'amour du XVIIe siècle, puis il a tout arrêté à trente-sept ans. Entre une tante qui pleure, deux actrices, une cabale, une accusation d'empoisonnement et un roi agacé, voici le portrait d'un homme qui avouait qu'une mauvaise critique le faisait plus souffrir que les applaudissements ne le réjouissaient.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Portrait_de_Marie_Desmares%2C_dame_Champmesl%C3%A9_-_Mus%C3%A9e_Pierre_Corneille%2C_Petit-Couronne.png",
   "date": "2026-12-05",
   "annee": 1677,
@@ -2372,7 +2372,7 @@
  {
   "id": "pompidou-1969-1972",
   "titre": "Pompidou et la « nouvelle société »",
-  "chapeau": "En juin 1969, Georges Pompidou succède au général de Gaulle. Son Premier ministre promet une « nouvelle société ». Pompidou, lui, ouvre l'Europe aux Britanniques. Trois ans plus tard, malgré un vote de confiance massif des députés, Chaban-Delmas est renvoyé. Récit des années où le président était en pleine force, d'après les documents officiels de l'époque.",
+  "chapeau": "En juin 1969, Georges Pompidou succède au général de Gaulle. Son Premier ministre promet une « nouvelle société ». Pompidou, lui, ouvre l'Europe aux Britanniques. Trois ans plus tard, malgré un vote de confiance massif des députés, Chaban-Delmas démissionne. Récit des années où le président était en pleine force, d'après les documents officiels de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dc/Arrival_Ceremony_for_President_Pompidou_of_France_-_NARA_-_194307.tif/lossy-page1-1280px-Arrival_Ceremony_for_President_Pompidou_of_France_-_NARA_-_194307.tif.jpg",
   "date": "2026-12-05",
   "annee": 1970,
@@ -2442,7 +2442,7 @@
  {
   "id": "diego-velazquez",
   "titre": "Velázquez, peintre à côté du roi",
-  "chapeau": "En 1623, un jeune peintre de Séville conquiert, selon son maître, le palais de Madrid en une heure. Trente ans plus tard, il se peint au milieu de la famille royale dans Les Ménines. Son maître et beau-père, puis ses premiers biographes, racontent la vie de Diego Velázquez, et l'Espagne qui l'explique.",
+  "chapeau": "En 1623, un jeune peintre de Séville conquiert, selon son maître, le palais de Madrid en une heure. Plus de trente ans plus tard, il se peint au milieu de la famille royale dans Les Ménines. Son maître et beau-père, puis ses premiers biographes, racontent la vie de Diego Velázquez, et l'Espagne qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/960px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
   "date": "2026-12-05",
   "annee": 1656,
@@ -2472,7 +2472,7 @@
  {
   "id": "quatre-sergents-la-rochelle",
   "titre": "Les quatre sergents de La Rochelle",
-  "chapeau": "En 1822, sous le roi Louis XVIII, quatre jeunes sous-officiers affiliés à une société secrète sont condamnés à mort pour avoir préparé un soulèvement de leur régiment. Ils refusent de dénoncer leurs complices jusqu'à l'échafaud. Récit, d'après un coaccusé, l'accusateur et la presse de l'époque.",
+  "chapeau": "En 1822, sous le roi Louis XVIII, quatre jeunes sous-officiers affiliés à une société secrète sont condamnés à mort pour avoir préparé un soulèvement de leur régiment. Ils refusent de parler jusqu'à l'échafaud, selon un coaccusé ; le Journal des débats dit au contraire qu'ils ont demandé à faire des déclarations. Récit d'après ce coaccusé, l'accusateur et la presse de l'époque.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/4_sergents_de_La_Rochelle.jpg",
   "date": "2026-12-05",
   "annee": 1822,
@@ -2507,7 +2507,7 @@
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "helena-rubinstein",
@@ -2532,7 +2532,7 @@
  {
   "id": "perkin-warbeck",
   "titre": "Perkin Warbeck, le faux prince",
-  "chapeau": "Pendant huit ans, un jeune homme a juré être Richard, l'un des princes disparus dans la Tour de Londres. La duchesse de Bourgogne l'a appelé « mon neveu », le roi d'Écosse lui a donné une épouse, des paysans de Cornouailles l'ont proclamé roi. Puis il a avoué être né à Tournai. Voici son histoire, d'après les lettres et les chroniques de son temps.",
+  "chapeau": "Pendant huit ans, un jeune homme a juré être Richard, l'un des princes disparus dans la Tour de Londres. La duchesse de Bourgogne l'a appelé « mon neveu », le roi d'Écosse lui a donné une épouse, des milliers de Cornouaillais se rangent derrière lui. Puis il a avoué être né à Tournai. Voici son histoire, d'après les lettres et les chroniques de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/3/3c/Perkin_Warbeck.jpg",
   "date": "2026-12-05",
   "annee": 1497,
@@ -2552,7 +2552,7 @@
  {
   "id": "stortebeker-freres-vitailliers",
   "titre": "Störtebeker, pirate ou Robin des Bois ?",
-  "chapeau": "Selon la chronique de Rufus, en 1401, Hambourg décapite environ soixante-dix pirates et plante leurs têtes au bord de l'Elbe. Parmi leurs chefs, Klaus Störtebeker, devenu depuis un héros populaire. Que disent les chroniques et les comptes de son temps ? L'histoire d'une guerre entre royaumes du Nord qui a lâché des pillards sur la Baltique, et de la ligue de marchands qui les a écrasés.",
+  "chapeau": "Selon la chronique de Rufus, Hambourg décapite environ soixante-dix pirates et plante leurs têtes au bord de l'Elbe, vers 1400 ou 1401. Parmi leurs chefs, Klaus Störtebeker, devenu depuis un héros populaire. Que disent les chroniques et les comptes de son temps ? L'histoire d'une guerre entre royaumes du Nord qui a lâché des pillards sur la Baltique, et de la ligue de marchands qui les a écrasés.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Stadtrecht_seefahrt.jpg",
   "date": "2026-12-05",
   "annee": 1401,
@@ -2602,7 +2602,7 @@
  {
   "id": "marie-henry-pouldu",
   "titre": "L’auberge de Marie Henry et Gauguin",
-  "chapeau": "En 1889 et 1890, dans une auberge isolée au bord de la mer bretonne, Paul Gauguin et une poignée de jeunes peintres inventent une nouvelle manière de peindre et couvrent les murs de leurs œuvres. Leur hôtesse s'appelle Marie Henry. Voici son histoire, telle que la racontent les documents de l'époque, et le contexte qui l'explique.",
+  "chapeau": "En 1889 et 1890, dans une auberge isolée au bord de la mer bretonne, Paul Gauguin et une poignée de jeunes peintres cherchent une nouvelle manière de peindre et couvrent les murs de leurs œuvres. Leur hôtesse s'appelle Marie Henry. Voici son histoire, telle que la racontent les documents de l'époque, et le contexte qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Meyer_de_Haan%2C_Marie_Henry_allaitant_son_enfant..jpg",
   "date": "2026-12-05",
   "annee": 1890,
@@ -2642,7 +2642,7 @@
  {
   "id": "arrestation-jean-moulin-caluire",
   "titre": "Qui a trahi Jean Moulin ?",
-  "chapeau": "Le 21 juin 1943, la police allemande arrête dans une maison de Caluire, près de Lyon, Jean Moulin, l'homme chargé par de Gaulle d'unir la Résistance. Un seul participant s'enfuit, René Hardy. Jugé deux fois pour trahison, deux fois acquitté, il restera jusqu'à sa mort le suspect numéro un d'une énigme jamais résolue.",
+  "chapeau": "Le 21 juin 1943, la police allemande arrête dans une maison de Caluire, près de Lyon, Jean Moulin, l'homme chargé par de Gaulle d'unir la Résistance. Un seul participant s'enfuit, René Hardy. Jugé deux fois pour trahison, deux fois acquitté, il reste aux yeux des rescapés de Caluire le principal suspect d'une énigme jamais résolue.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moulin_Harcourt_1937.jpg",
   "date": "2026-12-05",
   "annee": 1943,
@@ -2682,7 +2682,7 @@
  {
   "id": "edvard-grieg",
   "titre": "Edvard Grieg, sifflé pour Dreyfus",
-  "chapeau": "On le croit gentil peintre de fjords. Edvard Grieg fut pourtant un écolier rebelle, puis un rescapé qui vécut avec un seul poumon. Formé en Allemagne, il choisit d'être norvégien. Il fut aussi sifflé à Paris par des nationalistes qui lui reprochaient d'avoir défendu Dreyfus. L'homme derrière « Au matin » se raconte dans ses lettres et dans les journaux de son temps.",
+  "chapeau": "On le croit gentil peintre de fjords. Edvard Grieg fut pourtant un écolier rebelle, puis un rescapé qui vécut avec un seul poumon. Formé en Allemagne, il choisit d'être norvégien. Il fut aussi sifflé à Paris par des nationalistes qui lui reprochaient d'avoir refusé de venir en France tant que le procès Dreyfus ne serait pas révisé. L'homme derrière « Au matin » se raconte dans ses lettres et dans les journaux de son temps.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Edvard_and_Nina_Grieg_by_the_piano_%285831783197%29.jpg",
   "date": "2026-12-05",
   "annee": 1876,
@@ -2772,7 +2772,7 @@
  {
   "id": "scipion-hannibal-zama",
   "titre": "Zama, Scipion contre Hannibal",
-  "chapeau": "En 202 avant notre ère, dans une plaine de l'actuelle Tunisie, le plus célèbre général de l'Antiquité affronte un Romain de trente-trois ans dont le père et l'oncle sont morts en combattant Carthage. Le soir, Rome n'a plus de rival en Méditerranée occidentale. La bataille de Zama est racontée ici d'après les historiens antiques, avec le monde qui l'explique.",
+  "chapeau": "En 202 avant notre ère, dans une plaine de l'actuelle Tunisie, le plus célèbre général de l'Antiquité affronte un Romain de trente-trois ans dont le père et l'oncle sont morts en combattant Carthage. Après la bataille, Rome n'a plus de rival en Méditerranée occidentale. La bataille de Zama est racontée ici d'après les historiens antiques, avec le monde qui l'explique.",
   "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Cornelis_Cort_-_The_Battle_of_Zama_-_1990.563_-_Art_Institute_of_Chicago.jpg",
   "date": "2026-12-05",
   "annee": -202,
@@ -2852,7 +2852,7 @@
  {
   "id": "marianne-icone-republicaine",
   "titre": "Pourquoi « Marianne » ?",
-  "chapeau": "En 1792, la toute jeune République française grave une femme sur ses cachets officiels, sans lui donner de nom. Soixante ans plus tard, « Marianne » est le mot de passe chuchoté par des républicains traqués. Voici comment une allégorie administrative est devenue un prénom, racontée par les décrets de la Convention et par les dictionnaires du XIXe siècle.",
+  "chapeau": "En 1792, la toute jeune République française grave une femme sur ses cachets officiels, sans lui donner de nom. Soixante ans plus tard, « Marianne » est le mot de passe chuchoté par des républicains traqués. Voici comment une allégorie administrative est devenue un prénom, racontée par les décrets de la Convention et par le Grand dictionnaire universel du XIXe siècle de Pierre Larousse.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Daumier_R%C3%A9publique.jpg",
   "date": "2026-12-05",
   "annee": 1792,
@@ -2862,7 +2862,7 @@
  {
   "id": "marguerite-des-marguerites",
   "titre": "Marguerite des marguerites",
-  "chapeau": "Au XVIe siècle, la sœur du roi de France écrit des poèmes religieux qui inquiètent les théologiens et des nouvelles qu'elle n'achèvera jamais, composées, dit Brantôme, souvent en litière. Qui était Marguerite de Navarre, que racontent ses livres, et d'où vient le surnom de « Marguerite des marguerites » ? Récit d'après les imprimés de 1547 et 1559 et les souvenirs de Brantôme.",
+  "chapeau": "Au XVIe siècle, la sœur du roi de France écrit des poèmes religieux que l'Université de Paris fit censurer, selon l'éditeur de 1873, et des nouvelles qu'elle n'achèvera jamais, composées, dit Brantôme, souvent en litière. Qui était Marguerite de Navarre, que racontent ses livres, et d'où vient le surnom de « Marguerite des marguerites » ? Récit d'après les imprimés de 1547 et 1559 et les souvenirs de Brantôme.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jean_Clouet_%28Attributed%29_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg",
   "date": "2026-12-05",
   "annee": 1547,
@@ -2952,7 +2952,7 @@
  {
   "id": "clostermann-duels",
   "titre": "Clostermann, l'as à l'épreuve des archives",
-  "chapeau": "Été 1944, en Normandie, quelques semaines après le Débarquement. Un jeune pilote de la France libre et son camarade britannique rentrent d'un combat aérien, chacun avec un avion allemand abattu. Ce Français deviendra le pilote de chasse le plus célèbre du pays. Les documents de l'époque racontent son été de guerre, et le contexte aide à les lire.",
+  "chapeau": "Été 1944, en Normandie, quelques semaines après le Débarquement. Un jeune pilote de la France libre et son camarade britannique rentrent d'une sortie du soir : selon la légende officielle de la RAF, chacun a abattu un avion allemand. Ce Français sera présenté plus tard, dans une actualité norvégienne, comme le plus grand pilote de chasse du pays. Les documents de l'époque racontent son été de guerre, et le contexte aide à les lire.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Royal_Air_Force-_2nd_Tactical_Air_Force%2C_1943-1945._CL552.jpg",
   "date": "2026-12-05",
   "annee": 1944,
@@ -2977,7 +2977,7 @@
   "date": "2026-12-05",
   "annee": 1974,
   "epoque": "xxe",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "macha-ravine",
@@ -3032,7 +3032,7 @@
  {
   "id": "martin-guerre",
   "titre": "Le faux Martin Guerre",
-  "chapeau": "Au milieu du XVIe siècle, dans un village du pied des Pyrénées, un homme revient après huit ans d'absence. Sa femme, ses sœurs et la moitié du village le reconnaissent. Ce n'est pas lui. Voici l'affaire Martin Guerre, racontée par le juge qui l'a jugée et par les textes de son temps, avec le contexte qui permet de la comprendre.",
+  "chapeau": "Au milieu du XVIe siècle, dans un village du pied des Pyrénées, un homme revient après huit ans d'absence. Sa femme, ses sœurs et une partie du village le reconnaissent. Ce n'est pas lui. Voici l'affaire Martin Guerre, racontée par le juge qui l'a jugée et par les textes de son temps, avec le contexte qui permet de la comprendre.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Arrest_Memmorable_title_page.jpg",
   "date": "2026-12-05",
   "annee": 1560,
@@ -3052,7 +3052,7 @@
  {
   "id": "chute-constantinople-1453",
   "titre": "La chute de Constantinople",
-  "chapeau": "Au printemps 1453, un sultan de vingt et un ans assiège la ville la plus célèbre de la chrétienté avec des canons géants. En face, un empereur sans argent, quelques milliers de défenseurs et des marchands italiens. Trois hommes de l'époque racontent comment Constantinople est tombée. Le monde qui l'entoure permet de comprendre pourquoi cette chute a tant compté.",
+  "chapeau": "Au printemps 1453, un sultan de vingt et un ans assiège Constantinople, capitale de l'Empire byzantin, avec des canons géants. En face, un empereur sans argent, quelques milliers de défenseurs et des marchands italiens. Trois hommes de l'époque racontent comment Constantinople est tombée. Le monde qui l'entoure permet de comprendre pourquoi cette chute a tant compté.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Le_si%C3%A8ge_de_Constantinople_%281453%29_by_Jean_Le_Tavernier_after_1455.jpg",
   "date": "2026-12-05",
   "annee": 1453,
@@ -3082,7 +3082,7 @@
  {
   "id": "feu-gregeois",
   "titre": "Le feu qui brûlait sur l’eau",
-  "chapeau": "Au VIIe siècle, un architecte syrien offre à l'Empire byzantin un feu que la mer n'éteint pas. Pendant des siècles, cette arme incendie les flottes qui menacent Constantinople, et sa recette reste un secret d'État. Son histoire, le monde qui l'a vue naître et ce que les textes de l'époque en disent vraiment.",
+  "chapeau": "Au VIIe siècle, un architecte syrien offre à l'Empire byzantin un feu lancé sur les navires ennemis. Pendant des siècles, cette arme incendie les flottes qui menacent Constantinople, et sa recette reste un secret d'État. Son histoire, le monde qui l'a vue naître et ce que les textes de l'époque en disent vraiment.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Greekfire-madridskylitzes1.jpg",
   "date": "2026-12-04",
   "annee": 672,
