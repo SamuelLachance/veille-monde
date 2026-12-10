@@ -49,6 +49,13 @@ fs.mkdirSync(dossierActualites, { recursive: true });
 const actualites = indexActualites(redaction);
 if (fs.existsSync(redaction)) fs.cpSync(redaction, dossierActualites, { recursive: true });
 fs.writeFileSync(path.join(dossierActualites, 'index.json'), JSON.stringify(actualites));
+// Dossiers politiques : même format que les actualités.
+const redactionPolitique = path.join(racine, 'data', 'politique');
+const dossierPolitique = path.join(sortie, 'data', 'politique');
+fs.mkdirSync(dossierPolitique, { recursive: true });
+const politique = indexActualites(redactionPolitique);
+if (fs.existsSync(redactionPolitique)) fs.cpSync(redactionPolitique, dossierPolitique, { recursive: true });
+fs.writeFileSync(path.join(dossierPolitique, 'index.json'), JSON.stringify(politique));
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.
