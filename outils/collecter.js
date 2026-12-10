@@ -284,11 +284,13 @@ async function enParallele(liste, n, travail) {
 }
 
 async function principal() {
+  let versionTLS;
   if (typeof tls.setDefaultCACertificates === 'function') {
     // Certains serveurs omettent leurs intermédiaires. La validation du certificat et du nom d'hôte reste active.
     const pem = fs.readFileSync(path.join(racine, 'data', 'flux', 'intermediaires-tls.pem'), 'utf8');
     const intermediaires = pem.match(/-----BEGIN CERTIFICATE-----[\s\S]+?-----END CERTIFICATE-----/g) || [];
     tls.setDefaultCACertificates([...tls.getCACertificates('default'), ...intermediaires]);
+    versionTLS = flux.empreinte(intermediaires.join('\n'));
   }
   const config = lire(path.join(racine, 'data', 'flux', 'sources.json'));
   if (!config) throw new Error('data/flux/sources.json absent');
@@ -303,6 +305,7 @@ async function principal() {
   }
   const regles = flux.compilerRegles({ ...lire(path.join(racine, 'data', 'flux', 'regles.json')), paires: lire(path.join(racine, 'data', 'flux', 'paires.json')) });
   const etat = lire(path.join(dossierEtat, 'etat.json'), { sources: {}, vus: {}, attente: [], parJour: {} });
+  const nouveauxIntermediaires = versionTLS && etat.versionTLS !== versionTLS;
   for (const [origine, reprise] of Object.entries(etat.pausesHTTP || {})) {
     if (reprise > Date.now()) pausesHTTP.set(origine, reprise);
   }
@@ -334,6 +337,7 @@ async function principal() {
     const e = eSource(s.id);
     if (e.adresse && e.adresse !== s.url) return true;
     if (e.reprise) return Date.now() >= Date.parse(e.reprise);
+    if (nouveauxIntermediaires && e.erreur === 'UNABLE_TO_VERIFY_LEAF_SIGNATURE') return true;
     if (seule || (!e.adresse && e.erreur === 'HTTP 403')) return true;
     const minutes = (s.minutes || 15) * Math.min(8, 1 + (e.echecs || 0));
     return !e.essai || Date.now() - Date.parse(e.essai) > (minutes - 5) * 60000;
@@ -610,6 +614,7 @@ async function principal() {
   const somme = { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 };
   for (const [k, v] of Object.entries(etat.parJour)) if (k > depuis7) for (const c of Object.keys(somme)) somme[c] += v[c] || 0;
   etat.pausesHTTP = Object.fromEntries([...pausesHTTP].filter(([, reprise]) => reprise > Date.now()));
+  if (versionTLS) etat.versionTLS = versionTLS;
   ecrire(path.join(dossierEtat, 'etat.json'), etat, true);
   const releve = {
     genere: maintenant, seuils: regles.seuils, depuis: DEPUIS,
