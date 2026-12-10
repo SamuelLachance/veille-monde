@@ -78,11 +78,13 @@ function dateReprise(valeur) {
 
 /** Une requête à la fois par site, avec une pause entre deux. */
 function parSite(hote, travail) {
-  const avant = files.get(hote) || Promise.resolve();
+  // Les parquets ukrainiens partagent une infrastructure entre leurs sous-domaines.
+  const groupe = /(^|\.)gp\.gov\.ua$/.test(hote) ? 'gp.gov.ua' : hote;
+  const avant = files.get(groupe) || Promise.resolve();
   const suite = avant.then(travail, travail);
   // Les sites qui nous ont déjà freinés ont droit à une pause plus longue.
-  const pause = /rcmp|grc.ca|fbi.gov|dvidshub/.test(hote) ? 4000 : 1000;
-  files.set(hote, suite.then(() => attendre(pause), () => attendre(pause)));
+  const pause = /rcmp|grc.ca|fbi.gov|dvidshub/.test(hote) ? 4000 : groupe === 'gp.gov.ua' ? 2000 : 1000;
+  files.set(groupe, suite.then(() => attendre(pause), () => attendre(pause)));
   return suite;
 }
 
