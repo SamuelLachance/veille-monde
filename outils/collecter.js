@@ -415,9 +415,10 @@ async function principal() {
     if (e.adresse && e.adresse !== s.url) return true;
     if (e.reprise) return Date.now() >= Date.parse(e.reprise);
     if (nouveauxIntermediaires && e.erreur === 'UNABLE_TO_VERIFY_LEAF_SIGNATURE') return true;
-    if (formatIllisible(e)) {
+    const analyseEchouee = formatIllisible(e);
+    if (analyseEchouee || e.statutErreur === 406) {
       const { profil, lecteur } = versionsLecture(s);
-      if (e.profil !== profil || e.lecteur !== lecteur) return true;
+      if (e.profil !== profil || (analyseEchouee && e.lecteur !== lecteur)) return true;
     }
     if (seule || (!e.adresse && e.erreur === 'HTTP 403')) return true;
     const minutes = (s.minutes || 15) * Math.min(8, 1 + (e.echecs || 0));
