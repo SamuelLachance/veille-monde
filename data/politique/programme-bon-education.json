@@ -1,0 +1,456 @@
+{
+  "id": "programme-bon-education",
+  "titre": "Un bon d’éducation pour chaque enfant",
+  "chapeau": "Notre proposition : chaque enfant reçoit un bon qui paie toute sa scolarité dans l’école choisie par sa famille, sans frais ni sélection, et toutes les écoles deviennent privées à but non lucratif, en France comme au Québec. Voici les règles, les étapes juridiques, le chiffrage et les risques que nous n’avons pas su écarter.",
+  "date": "2026-12-10",
+  "rubrique": "Éducation · Programme",
+  "image": {
+    "url": "data/politique/images/cheque-education.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Louis_XIV_und_Colbert_in_der_Akademie.jpg",
+    "alt": "Colbert présente à Louis XIV les membres de l’Académie royale des sciences, fondée en 1666.",
+    "credit": "Henri Testelin, vers 1667, château de Versailles, Wikimedia Commons",
+    "licence": "Domaine public",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
+  "sections": [
+    {
+      "titre": "Notre proposition en une page",
+      "paragraphes": [
+        "Notre proposition tient en quatre gestes. À chaque rentrée, chaque enfant en âge d’aller à l’école reçoit un bon d’éducation à son nom. Sa famille le dépose dans l’école de son choix. L’école transmet le bon à l’État, ce qui confirme l’inscription, et l’État lui verse la totalité des frais de l’année. Le montant du bon dépend de la situation de l’élève : il est plus élevé pour un enfant pauvre, handicapé, isolé ou qui apprend la langue de l’école.",
+        "Une seule règle protège l’élève : l’école ne peut pas le refuser, sauf si elle n’a plus de place. Elle ne peut ni le sélectionner sur ses notes, ni demander un supplément d’argent à ses parents. C’est la condition pour que le bon serve à tous les enfants, et pas seulement à ceux dont les parents ont déjà le choix.",
+        "Ce dossier développe cette idée jusqu’au bout. Nous proposons que toutes les écoles, en France comme au Québec, deviennent des établissements privés à but non lucratif, financés intégralement par les bons. L’État ne gère plus d’écoles. Il garde trois rôles : payer, fixer ce que les élèves doivent apprendre, et contrôler la qualité et l’équité. Ce n’est plus l’État qui tient les écoles, ce sont les familles qui les choisissent, et l’égalité devient une règle de financement plutôt qu’une affaire d’adresse.",
+        "Un avertissement avant de commencer : aucun pays n’a appliqué ce programme tel quel. La Suède s’en approche par les règles d’admission, les Pays-Bas par l’égalité de financement entre public et privé, le Chili depuis 2016 par l’interdiction du profit et des frais. Personne n’a supprimé entièrement les écoles gérées par l’État. Nos estimations sont donc des projections, et nous indiquons à chaque fois ce qui vient d’une source et ce qui relève de notre hypothèse."
+      ]
+    },
+    {
+      "titre": "Pourquoi aller plus loin que Friedman",
+      "paragraphes": [
+        "Dans son essai de 1955, l’économiste Milton Friedman propose un bon d’un montant maximal par enfant, que les parents peuvent compléter de leur poche, utilisable dans toute école « approuvée ». Il ne dit pas comment répartir les places quand une école est demandée, et il accepte les écoles à but lucratif.",
+        "Nous nous écartons en revanche de Friedman sur trois points, à la lumière de ce qui s’est passé depuis. Premièrement, nous interdisons tout complément payé par les parents. Le Chili l’a autorisé à partir des années 1990, et les chercheurs Juan Pablo Valenzuela, Cristián Bellei et Danae de los Ríos y ont mesuré l’une des ségrégations sociales entre écoles les plus fortes du monde. Le pays est revenu en arrière avec sa loi d’inclusion scolaire de 2015. Deuxièmement, nous interdisons toute sélection : en cas de trop-plein, c’est un tirage au sort encadré qui décide, comme en Suède et comme au Chili depuis 2016. Troisièmement, nous réservons le bon aux écoles sans but lucratif.",
+        "Notre bon ressemble donc davantage à celui que défendaient, à gauche, le sociologue Christopher Jencks en 1970 ou les juristes John Coons et Stephen Sugarman en 1978 : un bon universel, majoré pour les élèves pauvres, sans supplément ni sélection. Nous assumons ce mélange. Friedman voulait rendre le choix aux familles. Jencks voulait que ce choix ne trie pas les enfants selon le revenu. Un bon bien réglé peut faire les deux."
+      ]
+    },
+    {
+      "titre": "Le calcul du bon",
+      "paragraphes": [
+        "Le bon a une valeur de base, fixée par niveau, et des majorations selon la situation de l’élève. La base. Nous proposons de la fixer à environ 85 % de la dépense moyenne actuelle par élève, niveau par niveau. Les 15 % restants financent les majorations, le transport et les fonctions que l’État garde (examens, inspection, information des familles). La base couvre tout ce qu’une école dépense pour un élève ordinaire : les salaires des enseignants et du personnel, l’entretien et le loyer des bâtiments, le matériel, les sorties obligatoires. La valeur exacte est revue chaque année selon l’évolution des salaires et des prix, par une commission indépendante dont les calculs sont publics.",
+        "La majoration sociale. Elle est versée pour les élèves dont la famille est la plus défavorisée. En France, la DEPP, la direction des statistiques du ministère de l’Éducation nationale, calcule déjà un indice de position sociale à partir de la profession des parents. Au Québec, le ministère de l’Éducation calcule un indice de milieu socio-économique, qui tient compte de la scolarité de la mère et de l’emploi des parents. Nous proposons de majorer le bon de 40 % pour le quart des élèves le plus défavorisé, et de moduler cette majoration de façon progressive pour éviter un effet de seuil. Ce taux est notre hypothèse. Il est volontairement élevé : une école doit gagner à accueillir un élève pauvre, et non perdre.",
+        "La majoration pour handicap ou besoins particuliers. Elle varie selon le besoin réel de l’élève, de quelques centaines d’euros ou de dollars pour un trouble léger à plusieurs fois la base pour un élève qui a besoin d’un accompagnant à temps plein ou d’une classe spécialisée. Le besoin est évalué par une instance indépendante de l’école, pour éviter que l’école gonfle les diagnostics : en France, la maison départementale des personnes handicapées (la MDPH), au Québec, un comité d’évaluation régional qui reprendrait les codes de difficulté déjà utilisés par le ministère pour les élèves handicapés ou en difficulté d’adaptation ou d’apprentissage (les élèves HDAA). Si un élève change d’école, sa majoration le suit.",
+        "La majoration rurale. Une petite école de village coûte plus cher par élève qu’une école de ville, parce qu’elle a moins d’élèves par classe. Nous proposons une majoration selon la densité de la commune et la distance à l’école la plus proche, de l’ordre de 10 % en moyenne, et nettement plus pour les écoles isolées. Au Québec, où certaines écoles se trouvent à plusieurs heures de route de la suivante, la majoration doit couvrir le coût réel d’une école minimale.",
+        "La majoration linguistique. Les élèves qui arrivent sans parler la langue de l’école, ceux qu’on appelle allophones en France et qui suivent un programme de francisation au Québec, reçoivent une majoration temporaire, de l’ordre de 30 %, pendant deux ans au plus."
+      ]
+    },
+    {
+      "titre": "Aucun frais en plus",
+      "paragraphes": [
+        "Le bon paie tout. Une école qui l’accepte ne peut réclamer aux familles aucun droit d’inscription, aucun frais de scolarité, aucune contribution « volontaire » liée à l’admission. Les fournitures et les sorties obligatoires sont comprises.",
+        "Deux exceptions limitées sont permises. La restauration scolaire et l’internat restent payants, comme aujourd’hui, selon un barème social national qui les rend gratuits pour les familles les plus pauvres. Les activités facultatives hors du temps scolaire peuvent être facturées, à condition qu’aucun élève n’en soit exclu faute d’argent.",
+        "Les dons restent possibles, mais ils ne peuvent jamais conditionner une inscription. Pour éviter que les écoles des quartiers aisés lèvent beaucoup plus d’argent que les autres, nous proposons qu’une part des dons reçus, par exemple 30 %, soit versée à un fonds de péréquation qui finance les écoles des quartiers pauvres. Le pourcentage est une hypothèse à discuter."
+      ]
+    },
+    {
+      "titre": "Quand une école a plus de demandes que de places",
+      "paragraphes": [
+        "Notre proposition : une plateforme d’affectation unique par territoire. Chaque famille classe plusieurs écoles par ordre de préférence. Chaque école déclare à l’avance sa capacité, qu’elle ne peut plus modifier pendant la campagne. Un algorithme attribue ensuite les places. Nous retenons l’algorithme dit d’acceptation différée, utilisé notamment à Boston, à New York et dans le système d’admission centralisé du Chili. Il a une propriété utile : une famille n’a jamais intérêt à mentir sur ses préférences, elle peut classer les écoles dans l’ordre où elle les préfère vraiment.",
+        "Quand une école reçoit trop de demandes, les places sont attribuées dans cet ordre. D’abord, les frères et sœurs d’élèves déjà inscrits, pour ne pas séparer les familles. Ensuite, les élèves dont le handicap exige un équipement que l’école est l’une des seules à offrir. Puis un quota social : l’école doit réserver aux élèves défavorisés une part de ses places au moins égale à leur part dans son bassin, c’est-à-dire le territoire où vivent ses élèves. Enfin, la moitié des places restantes est attribuée en priorité aux enfants qui habitent le plus près, et le reste par tirage au sort. Les égalités sont toujours départagées au hasard.",
+        "Ce dosage est un compromis. La proximité seule reproduirait la ségrégation résidentielle. Le tirage au sort seul obligerait des enfants à traverser la ville alors qu’une école existe au coin de la rue. Le quota social garantit que les écoles les plus demandées ne deviennent pas des enclaves. Les parts exactes, la moitié pour la proximité notamment, sont nos hypothèses et devraient être ajustées selon les résultats mesurés.",
+        "Aucune autre règle n’est permise : pas d’examen d’entrée, pas d’entretien, pas de dossier scolaire, pas de lettre de motivation. Les écoles qui proposent un projet particulier, sport-études, musique ou langues, remplissent leurs places de la même façon, parmi les familles qui l’ont demandé. Ce point heurtera au Québec, où beaucoup d’écoles publiques et privées sélectionnent aujourd’hui sur examen. C’est voulu : la sélection à l’entrée est le premier moteur du tri des élèves.",
+        "Une famille qui n’obtient aucun de ses choix reçoit une place dans l’école disposant de places la plus proche. L’autorité publique a l’obligation de garantir une place à chaque enfant dans un délai de trajet raisonnable. Si la demande dépasse durablement l’offre dans un territoire, elle lance un appel à projets pour ouvrir une école ou agrandir une école existante.",
+        "Une école peut exclure un élève pour faute grave, mais seulement au terme d’une procédure contradictoire contrôlée par l’autorité publique, qui trouve à l’élève une autre place. Le taux d’exclusion de chaque école est publié. Une école qui exclut beaucoup plus que les autres fait l’objet d’une inspection, car l’exclusion pourrait servir de sélection déguisée."
+      ]
+    },
+    {
+      "titre": "Le transport scolaire",
+      "paragraphes": [
+        "Le choix n’existe pas sans moyen de s’y rendre. Une famille sans voiture, dans une petite ville, n’a en pratique accès qu’aux écoles où l’on peut aller à pied ou en bus.",
+        "Nous proposons un droit au transport gratuit vers l’école choisie, dans une limite de distance ou de durée de trajet fixée par la loi. Pour les élèves défavorisés, cette limite est plus large, afin qu’ils puissent réellement accéder aux écoles d’autres quartiers. Le transport est organisé par les autorités qui en ont déjà la charge, les régions en France et, au Québec, une autorité régionale qui reprendrait le rôle des centres de services scolaires. Il est financé à part, et non par le bon, pour que l’école ne soit pas pénalisée parce que ses élèves habitent loin."
+      ]
+    },
+    {
+      "titre": "L’information des familles",
+      "paragraphes": [
+        "Chaque école publie chaque année une fiche normalisée, sur un site public unique : son projet, ses horaires, sa composition sociale, ses résultats aux examens nationaux, sa valeur ajoutée, son taux d’exclusion, la rotation de ses enseignants, son budget et ses derniers rapports d’inspection. La valeur ajoutée mesure les progrès des élèves par rapport à ce qu’on pouvait attendre compte tenu de leur niveau et de leur milieu de départ. La France calcule déjà des indicateurs de ce type pour ses lycées. C’est l’indicateur le plus juste : une école qui accueille des élèves en difficulté et les fait progresser doit apparaître comme une bonne école, même si ses résultats bruts sont moyens."
+      ]
+    },
+    {
+      "titre": "Contrôler la qualité",
+      "paragraphes": [
+        "Le programme. Toutes les écoles financées par le bon enseignent le programme national : le socle commun de connaissances, de compétences et de culture en France, le Programme de formation de l’école québécoise au Québec. Elles restent libres de leur pédagogie, de leurs horaires dans un cadre minimal, du choix des manuels et d’un enseignement complémentaire, qui peut occuper jusqu’à un cinquième du temps scolaire selon notre proposition.",
+        "Les examens. Les examens nationaux sont conservés et confiés à un organisme indépendant des écoles : le brevet et le baccalauréat en France, les épreuves ministérielles et le diplôme d’études secondaires au Québec. Nous ajoutons des évaluations standardisées à plusieurs moments de la scolarité, corrigées hors de l’école, qui servent à mesurer les progrès et la valeur ajoutée.",
+        "L’inspection. Une agence d’inspection indépendante, sur le modèle de l’inspection scolaire suédoise ou de l’inspection néerlandaise, visite chaque école au moins tous les trois ou quatre ans, et plus souvent si les résultats ou les plaintes l’exigent. Elle publie ses rapports. Elle peut imposer un plan de redressement, nommer un administrateur provisoire, puis retirer l’agrément si l’école ne progresse pas.",
+        "La transparence financière. Chaque école publie ses comptes certifiés, la rémunération de ses dirigeants et toute transaction avec une personne ou une entreprise liée à ses administrateurs. C’est par ces transactions, par exemple un loyer élevé versé à une société immobilière appartenant au propriétaire, que des écoles chiliennes et suédoises ont pu retirer de l’argent tout en se disant sans but lucratif ou en faisant des bénéfices discrets."
+      ]
+    },
+    {
+      "titre": "Quand une école fait faillite",
+      "paragraphes": [
+        "Dans un système d’écoles indépendantes, certaines fermeront. C’est même l’un de ses mécanismes : une école qui perd la confiance des familles doit pouvoir disparaître. Mais un élève n’est pas un client comme un autre, et une fermeture en plein trimestre peut lui coûter une année. En Suède, la faillite du groupe d’écoles JB Education en 2013 a montré ce risque : d’autres organisateurs ont dû reprendre ses établissements dans l’urgence.",
+        "Nos règles de continuité sont les suivantes. Une école ne peut fermer qu’à la fin d’une année scolaire, avec un préavis d’au moins douze mois. Elle doit détenir une réserve de trésorerie équivalant à quelques mois de fonctionnement, condition de son agrément. Toutes les écoles cotisent à un fonds de garantie, par exemple 0,5 % des bons reçus, qui permet de terminer l’année si une école s’effondre sans prévenir. L’autorité publique peut alors nommer un administrateur provisoire.",
+        "Les élèves d’une école qui ferme reçoivent une priorité absolue dans la plateforme d’affectation pour l’année suivante, avant le quota social et la proximité. Les bâtiments qui appartenaient à l’État ou aux collectivités restent affectés à l’enseignement : une école qui ferme ne peut pas les vendre, et ils sont confiés à un nouvel organisme par appel à projets. Le plus souvent, l’école ne disparaît pas : elle change de gestionnaire, et les élèves restent dans les mêmes murs, souvent avec les mêmes enseignants."
+      ]
+    },
+    {
+      "titre": "Écoles confessionnelles et laïcité",
+      "paragraphes": [
+        "Une grande partie des écoles privées sont religieuses, en France comme au Québec. Notre réponse s’appuie sur une distinction : l’État finance l’élève, il ne finance pas un culte. C’est le raisonnement de la Cour suprême des États-Unis dans l’affaire Zelman v. Simmons-Harris en 2002, et c’est déjà le principe de la loi Debré en France, qui finance les écoles privées sous contrat tout en leur reconnaissant un « caractère propre ». Les Pays-Bas financent depuis 1917 des écoles protestantes, catholiques, musulmanes, juives et hindoues à égalité avec les écoles publiques.",
+        "Les conditions sont strictes. Une école confessionnelle financée par le bon accueille tous les enfants, sans distinction d’origine, d’opinion ou de croyance, et ne peut pas les départager autrement que par la plateforme commune. Elle enseigne le programme national en entier, y compris en sciences et en éducation à la sexualité dans les limites que fixe ce programme. L’instruction religieuse ou la participation au culte est toujours facultative, et un élève peut en être dispensé sans justification. L’inspection vérifie ces règles comme les autres.",
+        "La neutralité est garantie autrement que par la gestion publique. Dans chaque territoire, l’autorité publique doit s’assurer qu’il existe au moins une école non confessionnelle accessible à une distance raisonnable, comme les communes néerlandaises doivent veiller à ce qu’il existe assez d’écoles publiques. En France, ce serait la nouvelle traduction du devoir d’organiser un enseignement laïque. Au Québec, le système scolaire a été déconfessionnalisé entre 1997 et le début des années 2000. La question de la Loi sur la laïcité de l’État, qui interdit le port de signes religieux à certains employés des écoles publiques, se poserait à nouveau dans un système entièrement privé : il faudrait décider si elle s’applique aux écoles financées par le bon. C’est un choix politique que notre programme ne tranche pas à la place des élus."
+      ]
+    },
+    {
+      "titre": "Le statut des enseignants",
+      "paragraphes": [
+        "Dans notre système, les enseignants ne sont plus employés par l’État mais par les écoles. Celles-ci recrutent librement, fixent l’organisation du travail et peuvent récompenser leurs meilleurs enseignants.",
+        "Plusieurs règles encadrent cette liberté. Tout enseignant d’une école financée par le bon doit détenir une qualification reconnue par l’État : en France, une certification nationale qui remplacerait les concours, au Québec, le brevet d’enseignement délivré par le ministère. Une école peut embaucher des non-diplômés à titre temporaire, comme aujourd’hui, mais leur part est plafonnée et publiée. Les salaires et les conditions de travail sont négociés par branche, entre les syndicats et les fédérations d’écoles, avec une grille minimale nationale. Une école peut payer plus, pas moins.",
+        "Les enseignants actuels conservent leurs droits. En France, ceux qui le souhaitent restent fonctionnaires jusqu’à leur retraite, mis à disposition ou détachés auprès de l’école qui reprend leur établissement. Il existe un précédent : lors de la transformation de La Poste et de France Télécom à partir de 1990, les fonctionnaires ont conservé leur statut dans des entreprises qui n’étaient plus des administrations. Au Québec, le Code du travail prévoit que l’accréditation syndicale et la convention collective suivent le personnel lorsqu’une entreprise change d’employeur. Les droits à la retraite déjà acquis sont garantis par l’État dans les deux pays."
+      ]
+    },
+    {
+      "titre": "Pourquoi nous excluons le profit",
+      "paragraphes": [
+        "Nous tranchons : seules les écoles sans but lucratif peuvent recevoir le bon. En France, ce sont les associations, les fondations, les fonds de dotation et les sociétés coopératives d’intérêt collectif, dont les bénéfices doivent rester dans l’entreprise. Au Québec, ce sont les organismes sans but lucratif et les coopératives de solidarité. Une école peut dégager un excédent, mais elle doit le réinvestir dans l’enseignement.",
+        "Trois raisons nous conduisent à ce choix. La première tient à la nature du service. Les familles jugent mal la qualité d’une école à court terme, et les effets d’une mauvaise scolarité se voient des années plus tard. Dans ces conditions, une entreprise qui cherche le profit peut gagner de l’argent en réduisant discrètement la qualité, par exemple en employant moins d’enseignants qualifiés ou en gonflant les notes. La deuxième tient aux résultats observés : les études disponibles ne montrent pas que le profit apporte un gain que les écoles sans but lucratif n’apportent pas. Les écoles privées néerlandaises et québécoises, qui fonctionnent sans actionnaires, obtiennent de bons résultats. La troisième est politique : un système entièrement privé ne sera accepté que si les familles sont sûres que leur argent sert à l’enseignement de leurs enfants.",
+        "Cette interdiction a un coût. Les entreprises à but lucratif ont plus facilement accès aux capitaux pour ouvrir des écoles rapidement, et la Suède leur doit une part de la croissance de son offre. Nous y répondons par des prêts publics à la création d’écoles et par l’accès aux bâtiments publics. Les entreprises gardent leur place comme fournisseurs : restauration, informatique, manuels, entretien, à condition que ces contrats soient publiés et passés à des prix normaux."
+      ]
+    },
+    {
+      "titre": "Créer une école",
+      "paragraphes": [
+        "Nous proposons un agrément de droit. Toute organisation sans but lucratif qui présente un dossier complet est agréée dans un délai de six mois : projet pédagogique conforme au programme, locaux aux normes de sécurité et d’accessibilité, direction qualifiée, plan financier, réserve de trésorerie, engagement de respecter les règles d’admission et de transparence. Le bon est versé dès la première année. Une inspection renforcée suit les trois premières années.",
+        "Pour aider à démarrer, deux outils publics : des prêts à long terme pour l’aménagement des locaux, et un accès prioritaire aux bâtiments scolaires inoccupés. La baisse du nombre d’élèves en France, qui a perdu 106 900 élèves dans le premier degré entre les rentrées 2024 et 2025 selon la DEPP, va libérer des classes. Elles doivent servir à de nouvelles écoles plutôt que rester vides."
+      ]
+    },
+    {
+      "titre": "Transformer toute l’école française",
+      "paragraphes": [
+        "Ce qui existe. Le système français est déjà mixte. Selon la DEPP, 6,155 millions d’élèves étaient scolarisés dans les écoles publiques et privées sous contrat du premier degré à la rentrée 2025, et 5,621 millions dans les collèges et lycées. Dans le second degré, 78,8 % des élèves étaient dans le public, ce qui place environ un élève sur cinq dans le privé sous contrat. Depuis la loi Debré du 31 décembre 1959, ces écoles privées, très majoritairement catholiques, signent un contrat avec l’État, qui paie leurs enseignants, tandis que les collectivités financent leur fonctionnement. En 2026, ce financement représente 8,80 milliards d’euros de crédits de l’État, hors pensions, selon le Sénat. Les collèges et les lycées publics sont déjà des établissements publics locaux d’enseignement, dotés d’une personnalité juridique et d’un conseil d’administration. Les écoles primaires publiques, elles, n’ont pas de personnalité juridique : elles dépendent de la commune pour les bâtiments et de l’État pour les enseignants.",
+        "Le premier obstacle est constitutionnel. Le préambule de la Constitution de 1946, qui fait partie de la Constitution actuelle, affirme : « L’organisation de l’enseignement public gratuit et laïque à tous les degrés est un devoir de l’Etat. » Supprimer tout enseignement public est difficilement compatible avec ce texte. Une interprétation audacieuse soutiendrait qu’un enseignement gratuit, laïque dans ses écoles neutres et entièrement organisé par l’État à travers le financement, le programme et l’inspection reste un « enseignement public ». Nous pensons qu’elle ne tiendrait pas devant le Conseil constitutionnel. La voie sûre est une révision de la Constitution, adoptée selon l’article 89 par le Parlement réuni en Congrès à la majorité des trois cinquièmes ou par référendum. Elle préciserait que l’État remplit ce devoir en finançant intégralement un enseignement gratuit, assuré par des établissements agréés, et en garantissant dans chaque territoire l’accès à une école non confessionnelle. Le Conseil constitutionnel reconnaît depuis 1977 que la liberté de l’enseignement est un principe fondamental reconnu par les lois de la République : notre réforme s’appuie sur ce principe au lieu de le contourner.",
+        "Le deuxième obstacle est législatif. Il faut une loi-cadre qui réécrit une grande partie du Code de l’éducation : création du bon et de son barème, de l’autorité d’affectation, de l’agence d’inspection indépendante et du fonds de garantie ; remplacement de la loi Debré, devenue inutile puisque toutes les écoles agréées seraient financées de la même façon ; règles applicables aux associations, fondations et coopératives scolaires.",
+        "Le troisième obstacle concerne les bâtiments. Les écoles appartiennent aux communes, les collèges aux départements et les lycées aux régions, depuis les lois de décentralisation des années 1980. Ces bâtiments relèvent du domaine public, qui ne peut pas être vendu sans être d’abord déclassé. Nous proposons de ne pas les vendre. Les collectivités les confient aux nouvelles écoles par un bail de très longue durée, de type bail emphytéotique, pour un loyer symbolique, avec une clause qui les réserve à l’enseignement et prévoit leur retour à la collectivité si l’école ferme. Les collectivités gardent la propriété et la responsabilité des grands travaux, financés comme aujourd’hui, mais le bon couvre l’entretien courant.",
+        "Le quatrième obstacle est humain. Plus de 850 000 personnes enseignent dans les écoles, les collèges et les lycées publics et privés sous contrat. Les fonctionnaires ont trois options : rester fonctionnaires et être détachés ou mis à disposition auprès de l’école qui reprend leur établissement, jusqu’à leur retraite ; devenir salariés de l’école avec un contrat à durée indéterminée et le maintien de leur rémunération ; ou rejoindre les services de l’État qui subsistent, comme l’inspection, les examens ou l’orientation. Les corps de fonctionnaires enseignants seraient fermés aux nouveaux recrutements, puis s’éteindraient avec les départs à la retraite.",
+        "Le calendrier, en quatre phases. Phase 1, années 1 et 2 : révision constitutionnelle, loi-cadre, création de l’autorité d’affectation, de l’agence d’inspection et du fonds de garantie, calcul du barème. Phase 2, années 3 à 5 : le bon remplace le financement actuel des écoles privées sous contrat, qui doivent renoncer à toute contribution des familles et à toute sélection ; les écoles hors contrat peuvent adhérer ; plusieurs régions volontaires testent la conversion de leurs établissements publics. Phase 3, années 5 à 9 : les collèges et lycées publics votent leur conversion en association, fondation ou coopérative ; les écoles primaires sont regroupées en réseaux d’écoles sous statut associatif, à l’échelle d’une commune ou d’un groupe de communes ; à la fin de la phase, la conversion devient obligatoire pour les établissements restants. Phase 4, années 10 à 12 : l’État cesse de gérer des écoles, le ministère devient une administration de financement, de programmes et de contrôle, et une évaluation indépendante permet d’ajuster le barème et les règles.",
+        "Cette progression a une raison. Commencer par les écoles déjà privées permet de tester le bon, la plateforme et l’inspection avec des établissements habitués à l’autonomie, avant de toucher au public. Si les indicateurs d’équité se dégradent pendant la phase 2, il faut s’arrêter et corriger avant d’aller plus loin."
+      ]
+    },
+    {
+      "titre": "Transformer toute l’école québécoise",
+      "paragraphes": [
+        "Au Québec, le point de départ est différent. Le réseau public est géré par des centres de services scolaires, des organismes publics régionaux qui ont remplacé en 2020 les commissions scolaires francophones, et par des commissions scolaires anglophones. Selon le ministère de l’Éducation, ces centres et commissions accueillaient environ 990 000 élèves en septembre 2022. Le privé est déjà important : selon la Fédération des établissements d’enseignement privés, la FEEP, qui défend ces écoles, ses membres accueillaient plus de 132 000 élèves en janvier 2026, soit près de 12 % des élèves de la formation générale des jeunes et environ 20 % des élèves du secondaire. Toutes ses écoles sont des organismes sans but lucratif.",
+        "Le financement actuel du privé est partiel. Selon la politologue Anne Lachance, la subvention par élève d’une école privée agréée équivaut à 60 % de celle d’un élève du public depuis 1991, et les parents paient le reste. La FEEP estime de son côté que le coût d’un élève du privé subventionné représente moins de 50 % de celui d’un élève du public pour l’État. Notre programme supprimerait cet écart : toutes les écoles recevraient le bon complet, et les droits de scolarité disparaîtraient.",
+        "Les obstacles juridiques. Il faut d’abord modifier en profondeur la Loi sur l’instruction publique, qui organise les centres de services scolaires et l’école publique gratuite, et la Loi sur l’enseignement privé, qui encadre les permis et l’agrément des écoles privées. Une nouvelle loi sur le bon d’éducation les remplacerait en partie. Ces lois relèvent entièrement de l’Assemblée nationale, puisque l’éducation est une compétence provinciale.",
+        "Vient ensuite la Constitution canadienne. L’article 93 de la Loi constitutionnelle de 1867 protégeait les droits scolaires des minorités catholique et protestante. Depuis la modification constitutionnelle de 1997, adoptée après une résolution de l’Assemblée nationale, ses paragraphes 1 à 4 ne s’appliquent plus au Québec, ce qui a permis de remplacer les commissions scolaires confessionnelles par des commissions linguistiques. Cet obstacle est donc levé. L’obstacle le plus sérieux est l’article 23 de la Charte canadienne des droits et libertés, qui garantit aux parents de la minorité anglophone le droit à l’instruction dans leur langue et, selon la jurisprudence de la Cour suprême, un droit de gestion et de contrôle de leurs écoles. Les commissions scolaires anglophones ont contesté devant les tribunaux la réforme de 2020. Pour respecter cet article, les écoles anglophones devraient être converties en organismes contrôlés par des représentants élus des parents de la minorité, regroupés dans une ou plusieurs fédérations. Le risque de contestation judiciaire reste élevé.",
+        "La Charte de la langue française reste applicable. Ses articles 72 et 73 imposent l’enseignement en français, sauf pour les enfants admissibles à l’enseignement en anglais, et la loi prive déjà de subventions les écoles privées qui ne les respectent pas. Le bon suivrait la même règle : un enfant non admissible ne pourrait utiliser son bon que dans une école de langue française. Sans cette règle, le bon deviendrait un moyen de contourner la loi.",
+        "Les bâtiments appartiennent aux centres de services scolaires. Ils seraient transférés à une société publique immobilière, qui les louerait aux écoles par baux de longue durée avec obligation d’affectation scolaire. Les grands travaux continueraient d’être financés par le Plan québécois des infrastructures, l’enveloppe d’investissement du gouvernement, qui prévoit 23,5 milliards de dollars pour l’éducation sur 2025-2035 selon l’Institut du Québec.",
+        "Le personnel est syndiqué et couvert par des conventions collectives négociées à l’échelle de la province. Le Code du travail prévoit que l’accréditation et la convention suivent le personnel lors d’un changement d’employeur : les conventions resteraient donc en vigueur jusqu’à leur échéance. Ensuite, la négociation se ferait entre les syndicats et une association des écoles employeuses, avec une grille minimale. Les droits acquis au régime de retraite des employés du secteur public seraient garantis.",
+        "Le calendrier, sur une dizaine d’années. Phase 1, années 1 et 2 : loi sur le bon, autorité d’affectation régionale, agence d’inspection, barème. Phase 2, années 2 à 4 : les écoles privées agréées passent au bon complet en renonçant aux droits de scolarité et à la sélection ; une ou deux régions volontaires testent la conversion. Phase 3, années 4 à 8 : les écoles publiques deviennent des organismes sans but lucratif ou des coopératives, école par école ou en réseaux ; les centres de services scolaires se transforment en autorités régionales chargées de l’affectation, du transport et de la garantie de place. Phase 4, années 8 à 10 : évaluation et ajustements. Le calendrier anglophone dépendra des tribunaux."
+      ]
+    },
+    {
+      "titre": "L’égalité des chances dans un système 100 % privé",
+      "paragraphes": [
+        "Les mécanismes sont ceux décrits plus haut : un bon plus élevé pour les élèves pauvres, handicapés ou allophones, qui rend ces élèves aussi intéressants pour une école que les autres ; l’interdiction des frais, qui empêche de trier par l’argent ; l’interdiction de la sélection et la plateforme commune avec quota social, qui empêchent de trier par les notes ou les relations ; le transport gratuit élargi pour les élèves défavorisés ; l’information égale pour toutes les familles.",
+        "Les indicateurs. L’autorité publique publie chaque année, pour chaque bassin : un indice de ségrégation sociale entre écoles, comme l’indice de dissimilarité de Duncan utilisé au Chili, qui mesure la part des élèves défavorisés qu’il faudrait changer d’école pour obtenir une répartition égale ; l’écart entre la composition sociale de chaque école et celle de son bassin ; la part des élèves handicapés de chaque école comparée à celle du bassin ; les taux d’exclusion et de départ en cours d’année, par origine sociale ; l’écart de résultats aux évaluations nationales entre élèves favorisés et défavorisés ; la part des familles défavorisées qui obtiennent leur premier choix.",
+        "Les sanctions et les incitations. Une école dont la composition sociale s’écarte durablement de son bassin voit son quota social augmenter. Une école qui accueille une part anormalement faible d’élèves handicapés fait l’objet d’une inspection. Si l’indice de ségrégation d’un bassin augmente pendant deux années de suite, l’autorité réexamine les règles locales d’affectation et de transport. Une prime peut récompenser les écoles qui réduisent l’écart de résultats entre élèves.",
+        "Le profit au détriment des élèves est empêché par trois verrous : le statut sans but lucratif, la publication des transactions avec les parties liées et le plafonnement des rémunérations des dirigeants. Toute école qui détourne une partie du bon perd son agrément."
+      ]
+    },
+    {
+      "titre": "France : ce que l’on dépense aujourd’hui",
+      "paragraphes": [
+        "Les chiffres officiels les plus récents viennent du compte de l’éducation, établi par la DEPP et repris par l’Institut national de la statistique et des études économiques, l’Insee. Selon l’Insee, la dépense intérieure d’éducation, c’est-à-dire tout ce que la France consacre à l’éducation, de l’école maternelle à l’université, toutes sources de financement confondues, s’élevait à 197,1 milliards d’euros en 2024, soit 6,8 % du produit intérieur brut, le PIB. L’État en finance 55,2 %, les collectivités territoriales 23,0 %, les entreprises 10,3 % et les ménages 7,7 %.",
+        "La dépense moyenne était de 9 080 euros par élève du premier degré en 2024 et de 11 660 euros par élève du second degré, apprentissage compris. Elle varie selon le niveau : 10 450 euros pour un collégien, 13 020 euros pour un lycéen de la voie générale et technologique, 14 700 euros pour un lycéen professionnel. Pour 2025, la DEPP annonce une dépense de 199,2 milliards d’euros.",
+        "Le budget de l’État pour l’école passe surtout par la mission « Enseignement scolaire ». Selon l’avis de la commission de la culture du Sénat sur le projet de budget 2026, les cinq programmes de cette mission qui relèvent du ministère de l’Éducation nationale représentent 63,02 milliards d’euros hors pensions des fonctionnaires, dont 8,80 milliards pour l’enseignement privé sous contrat.",
+        "Pour notre calcul, nous multiplions la dépense moyenne par élève de 2024 par le nombre d’élèves de la rentrée 2025. Cela donne environ 55,9 milliards d’euros pour le premier degré et 65,5 milliards pour le second, soit environ 121,4 milliards d’euros par an. Ce montant inclut ce que paient l’État, les collectivités et les familles. C’est la base de comparaison de notre bon, qui doit remplacer toutes ces dépenses pour l’enseignement primaire et secondaire."
+      ]
+    },
+    {
+      "titre": "France : le barème et le solde",
+      "paragraphes": [
+        "Le barème que nous proposons, en euros par élève et par an, aux prix de 2024. Toutes ces valeurs sont nos hypothèses, calculées à partir des chiffres de l’Insee cités plus haut.",
+        "Base au primaire : 7 700 euros, soit environ 85 % des 9 080 euros dépensés en moyenne aujourd’hui. Base au secondaire : 9 900 euros, soit environ 85 % des 11 660 euros. Dans la version détaillée, la base du secondaire serait modulée selon la filière, plus élevée en lycée professionnel, mais nous n’avons pas trouvé la répartition des élèves par filière dans une source que nous avons pu ouvrir.",
+        "Majorations, en part du bon de base et en part des élèves concernés : sociale, +40 % pour 25 % des élèves ; handicap ou besoins particuliers, +100 % en moyenne pour 5 % des élèves ; rurale, +10 % pour 20 % des élèves ; linguistique, +30 % pour 2 % des élèves. Ensemble, elles ajoutent environ 17,6 % au total des bases. Dans notre fourchette basse, elles ajoutent 14 %, dans notre fourchette haute, 22 %.",
+        "Le tableau qui suit se lit ligne par ligne, en milliards d’euros par an, une fois le système en place. Pour chaque ligne, nous indiquons la valeur basse, la valeur centrale et la valeur haute, puis l’origine du chiffre.",
+        "Ligne 1. Dépense actuelle pour le primaire et le secondaire : 121,4. Source : calcul à partir de l’Insee, dépense par élève de 2024 multipliée par les effectifs de la rentrée 2025 publiés par la DEPP.",
+        "Ligne 2. Total des bons de base : 103,0, soit 7 700 euros multipliés par 6,155 millions d’élèves, plus 9 900 euros multipliés par 5,621 millions. Source : effectifs de la DEPP ; barème de notre hypothèse.",
+        "Ligne 3. Majorations : 14,4 ; 18,1 ; 22,7. Hypothèse.",
+        "Ligne 4. Fonctions gardées par l’État, transport compris en complément de ce que financent déjà les régions, inspection, examens, information des familles, fonds de garantie : 1,5 ; 2,0 ; 2,5. Hypothèse.",
+        "Ligne 5. Économies d’administration, par la réduction des services de gestion des rectorats et du ministère qui ne gèrent plus d’écoles : −2,0 ; −1,0 ; −0,5. Hypothèse.",
+        "Ligne 6. Élèves des écoles hors contrat qui entreraient dans le système, et dont la scolarité est aujourd’hui payée par leurs familles : +0,5 ; +0,8 ; +1,2. Hypothèse ; le nombre d’élèves concernés n’a pas été vérifié.",
+        "Ligne 7. Coût total du nouveau système : 117,4 ; 122,9 ; 128,9.",
+        "Ligne 8. Solde par rapport à aujourd’hui : −4,0 ; +1,5 ; +7,5 milliards d’euros par an, soit de −3 % à +6 % de la dépense actuelle pour ces élèves, et moins de 4 % de la dépense intérieure d’éducation.",
+        "Les coûts de transition s’ajoutent pendant une dizaine d’années : création de la plateforme et des agences, accompagnement juridique de la conversion de plus de 50 000 établissements, formation des directions, double fonctionnement de certains services pendant le passage, fonds de garantie à constituer. Nous les estimons, par hypothèse, entre 5 et 15 milliards d’euros au total sur la période, soit 0,5 à 1,5 milliard par an.",
+        "Une précision importante : une partie du solde n’est pas une dépense nouvelle pour le pays, mais un transfert. Les familles des écoles privées sous contrat paient aujourd’hui des contributions ; dans notre système, c’est l’argent public qui les remplace. Le coût pour l’État et les collectivités augmente donc un peu plus que le coût total, et celui des familles baisse d’autant."
+      ]
+    },
+    {
+      "titre": "Québec : ce que l’on dépense aujourd’hui",
+      "paragraphes": [
+        "Selon l’Institut du Québec, un organisme de recherche économique sans but lucratif, les dépenses du gouvernement québécois pour l’enseignement primaire, secondaire et la formation des adultes sont passées de 14,9 milliards de dollars en 2018 à 23,4 milliards en 2024. Elles comprennent les budgets de fonctionnement du réseau public, qui représentent les deux tiers du budget du ministère, ainsi que les subventions aux écoles privées et le fonctionnement du ministère. Elles excluent la construction et la rénovation des écoles, financées à part.",
+        "Toujours selon l’Institut du Québec, la dépense par élève est passée de 13 885 dollars en 2018-2019 à 19 888 dollars en 2024, une hausse de 43 % en six ans. En 2022, elle dépassait de 23 % la moyenne canadienne, selon les données de Statistique Canada citées par l’Institut. Nous n’avons pas trouvé de chiffre récent et officiel qui distingue le primaire du secondaire.",
+        "En divisant 23,4 milliards par 19 888 dollars, on obtient environ 1,18 million d’élèves, ce qui correspond à l’ordre de grandeur des élèves du public, du privé subventionné et de la formation des adultes. Ce calcul est le nôtre. Il sert de base au barème québécois."
+      ]
+    },
+    {
+      "titre": "Québec : le barème et le solde",
+      "paragraphes": [
+        "Faute de chiffre officiel séparé pour le primaire et le secondaire, nous proposons un barème provisoire unique, à préciser avec les données du ministère. Toutes ces valeurs sont nos hypothèses.",
+        "Base : 16 900 dollars par élève, soit environ 85 % de la dépense moyenne de 19 888 dollars. Majorations : sociale, +40 % pour 30 % des élèves, les plus défavorisés selon l’indice de milieu socio-économique ; handicap, difficulté d’adaptation ou d’apprentissage, +100 % en moyenne pour 8 % des élèves ; éloignement, +15 % pour 15 % des élèves ; francisation, +30 % pour 5 % des élèves. Ensemble, environ 23,8 % des bases ; fourchette de 19 % à 28 %.",
+        "Le tableau qui suit se lit ligne par ligne, en milliards de dollars par an, une fois le système en place : valeur basse, centrale, haute, puis l’origine du chiffre.",
+        "Ligne 1. Dépense actuelle du gouvernement pour le primaire, le secondaire et la formation des adultes : 23,4. Source : Institut du Québec, 2024.",
+        "Ligne 2. Total des bons de base : 19,9, soit 16 900 dollars multipliés par environ 1,18 million d’élèves. Source : notre calcul à partir de l’Institut du Québec ; barème de notre hypothèse.",
+        "Ligne 3. Majorations : 3,8 ; 4,7 ; 5,6. Hypothèse.",
+        "Ligne 4. Fonctions gardées par l’État, inspection, examens, information, fonds de garantie, complément de transport : 0,2 ; 0,3 ; 0,4. Hypothèse.",
+        "Ligne 5. Économies d’administration, par la fusion des fonctions de gestion des centres de services scolaires dans des autorités régionales allégées : −0,4 ; −0,25 ; −0,1. Hypothèse.",
+        "Ligne 6. Élèves des écoles non agréées qui entreraient dans le système : +0,25 ; +0,3 ; +0,35. Hypothèse fondée sur les 15 000 élèves cités par la FEEP.",
+        "Ligne 7. Coût total du nouveau système : 23,75 ; 24,95 ; 26,15.",
+        "Ligne 8. Solde par rapport à aujourd’hui : +0,35 ; +1,55 ; +2,75 milliards de dollars par an, soit de +1,5 % à +12 % de la dépense actuelle.",
+        "Le solde québécois est plus défavorable que le solde français, pour une raison simple : les quelque 132 000 élèves du privé subventionné ne coûtent aujourd’hui à l’État qu’environ la moitié d’un élève du public. Le bon complet fait passer leur scolarité à la charge de l’État, tandis que les familles cessent de payer des droits de scolarité. C’est un transfert des familles vers le budget public, que nous assumons : c’est le prix de l’interdiction des frais.",
+        "Les coûts de transition, pour la plateforme, les agences, la conversion juridique des écoles et l’accompagnement des personnels, sont estimés par hypothèse entre 0,5 et 1,5 milliard de dollars au total sur dix ans. Les investissements dans les bâtiments restent financés par le Plan québécois des infrastructures et ne sont pas comptés ici."
+      ]
+    },
+    {
+      "titre": "Ce que l’on peut attendre",
+      "paragraphes": [
+        "Les conséquences d’une réforme de cette ampleur ne peuvent être prédites avec précision. Nous donnons des fourchettes, qui reposent sur les études citées dans notre dossier sur le chèque éducation et sur notre jugement. Ce sont des hypothèses, pas des prévisions mesurées.",
+        "Résultats scolaires. En Suède, Böhlmark et Lindahl trouvent un effet positif de la concurrence sur les résultats moyens, mais seulement une dizaine d’années après la réforme. Au Chili, Hsieh et Urquiola ne trouvent pas d’amélioration moyenne. En Louisiane, des élèves envoyés dans des écoles privées par un petit programme ont vu leurs notes baisser fortement. Notre fourchette, à dix ans : d’une légère baisse à une hausse modérée des résultats moyens. Le pire scénario serait une désorganisation pendant la transition, avec une baisse temporaire.",
+        "Mixité sociale. Les règles d’admission que nous proposons sont plus strictes que celles de la Suède, où le choix a légèrement accru la ségrégation selon Böhlmark, Holmlund et Lindahl. Elles s’attaquent aussi à la sélection à l’entrée et aux frais, qui pèsent aujourd’hui en France et au Québec. Notre fourchette : d’une baisse sensible de la ségrégation entre écoles si le quota social et le transport fonctionnent, à une hausse modérée si les familles aisées trouvent des contournements, par exemple par les activités facultatives payantes ou les dons.",
+        "Enseignants. Les salaires deviendraient plus variables d’une école à l’autre. Les enseignants des disciplines en pénurie et des écoles difficiles pourraient gagner davantage ; d’autres perdraient la sécurité de l’emploi à vie. Le risque d’une fuite des enseignants vers les écoles favorisées existe et doit être compensé par la majoration sociale.",
+        "Finances publiques. En France, notre fourchette va d’une légère économie à un surcoût d’environ 6 % de la dépense actuelle. Au Québec, d’un quasi-équilibre à un surcoût d’environ 12 %, surtout parce que le privé cesse d’être financé en partie par les familles. Le principal risque budgétaire est la dérive des majorations, en particulier pour les besoins particuliers, si leur évaluation n’est pas indépendante des écoles."
+      ]
+    },
+    {
+      "titre": "Objection 1 : le tri des élèves",
+      "paragraphes": [
+        "L’objection dans sa meilleure version. Partout où le choix scolaire s’est développé, la ségrégation sociale a augmenté. Au Chili, les meilleurs élèves du public sont partis vers le privé. En Suède, malgré l’interdiction des frais et de la sélection, la ségrégation s’est accrue là où le choix s’est le plus répandu. Les familles aisées sont mieux informées, plus mobiles et choisissent les écoles où sont déjà les enfants des familles aisées. Même sans sélection, le choix lui-même trie.",
+        "Notre réponse. Le système actuel trie déjà, par l’adresse et, au Québec, par l’examen d’entrée. Notre programme supprime la sélection, les frais et le critère purement résidentiel, et il ajoute un quota social, un transport élargi et une information active, ce que ni le Chili d’avant 2015 ni la Suède n’ont fait. La majoration sociale rend les élèves pauvres intéressants pour les écoles.",
+        "Le risque qui reste. Le quota social ne joue que dans les écoles trop demandées. Rien n’empêche les familles aisées de ne pas demander les écoles des quartiers pauvres. Si elles les évitent toutes, ces écoles se videront de leur mixité, quel que soit le bon. Il faudra peut-être aller plus loin, par exemple en réservant aussi des places aux élèves favorisés dans les écoles défavorisées, ce qui suppose de contraindre des familles."
+      ]
+    },
+    {
+      "titre": "Objection 2 : rien ne prouve que les élèves apprendront mieux",
+      "paragraphes": [
+        "L’objection dans sa meilleure version. Les meilleures études, celles qui utilisent un tirage au sort, montrent que des élèves américains envoyés dans des écoles privées grâce à un bon ont parfois appris moins bien. La synthèse des économistes Dennis Epple, Richard Romano et Miguel Urquiola conclut que rien ne montre qu’un bon améliore de façon fiable la réussite de ceux qui le reçoivent. Pourquoi transformer tout un système sur une promesse que les faits ne confirment pas ?",
+        "Notre réponse. Les programmes américains étudiés étaient petits, ciblés et laissaient participer des écoles privées de qualité inégale, sans inspection comparable à celle que nous proposons. Les études suédoises, qui mesurent l’effet d’un système entier, trouvent un gain moyen à long terme. Les études sur la diplomation à Milwaukee et à Washington sont plus favorables. Notre programme ne parie pas seulement sur la concurrence : il ajoute des examens nationaux, une inspection indépendante et la possibilité de fermer ou de reprendre les écoles qui échouent.",
+        "Le risque qui reste. Il est réel. Aucune étude ne porte sur un système comparable au nôtre, et il est possible que le gain soit nul. C’est pourquoi le calendrier prévoit une phase de test et des points d’arrêt. Si, après la phase 2, les résultats des élèves concernés baissent, il faut s’arrêter."
+      ]
+    },
+    {
+      "titre": "Objection 3 : la fin de l’école de la République",
+      "paragraphes": [
+        "L’objection dans sa meilleure version. L’école publique n’est pas un service comme un autre. Elle est le lieu où des enfants de toutes origines apprennent ensemble une culture commune, sous l’autorité d’une institution qui appartient à tous. La confier à des milliers d’associations, dont beaucoup seront religieuses, c’est fragmenter la société et renoncer à une promesse inscrite dans la Constitution française depuis 1946. Au Québec, c’est défaire la déconfessionnalisation obtenue en 1997.",
+        "Notre réponse. La culture commune tient au programme, aux examens et aux enseignants, pas au statut juridique de l’employeur. Notre programme rend le programme national obligatoire dans toutes les écoles, ce qui n’est pas le cas aujourd’hui des écoles privées hors contrat. Il impose l’accueil de tous et rend facultative toute instruction religieuse. Les Pays-Bas vivent depuis plus d’un siècle avec un système majoritairement privé sans avoir perdu leur cohésion.",
+        "Le risque qui reste. La symbolique compte. Pour une partie de la population, l’école publique fait partie de l’identité nationale, et sa disparition serait vécue comme une perte, quels que soient les résultats. La réforme exige une révision constitutionnelle en France, et donc un large accord. Sans lui, mieux vaut une version partielle qu’une réforme imposée."
+      ]
+    },
+    {
+      "titre": "Objection 4 : l’instabilité et les fermetures",
+      "paragraphes": [
+        "L’objection dans sa meilleure version. Un marché fonctionne par l’entrée et la sortie. Mais une école qui ferme, ce sont des enfants déracinés, des amitiés brisées, des enseignants dispersés. Les familles ont besoin de stabilité, pas de concurrence permanente. Et dans les campagnes, la fermeture d’une école peut signer la mort d’un village.",
+        "Notre réponse. Les fermetures existent déjà : la France ferme chaque année des centaines de classes et d’écoles publiques, à cause de la baisse du nombre d’élèves, et le Sénat note que la carte scolaire de 2025 a suscité de fortes tensions. Notre système encadre davantage les fermetures, qui n’ont lieu qu’en fin d’année, avec préavis, fonds de garantie et reprise des bâtiments par un nouvel organisme.",
+        "Le risque qui reste. Le changement de gestionnaire peut lui-même déstabiliser une école. Dans les zones peu peuplées, il peut ne pas y avoir de candidat. L’État restera alors, en dernier recours, financeur d’un opérateur sous contrat, ce qui ressemble beaucoup à une école publique."
+      ]
+    },
+    {
+      "titre": "Objection 5 : la facture va exploser",
+      "paragraphes": [
+        "L’objection dans sa meilleure version. Partout où l’on a généralisé le financement public du privé, la facture a dépassé les prévisions. En Arizona, les comptes d’épargne éducation universels coûtent bien plus que prévu, parce qu’ils financent aussi des élèves déjà inscrits dans le privé. Au Québec, financer entièrement le privé coûterait plus d’un milliard de dollars par an selon le propre calcul de ce dossier.",
+        "Notre réponse. Nos estimations le montrent : en France, le système peut être proche de l’équilibre ; au Québec, il coûte plus cher, et nous le disons. La différence avec l’Arizona est que notre bon remplace entièrement le financement actuel, au lieu de s’y ajouter. Le barème est fixé par la loi et revu par une commission indépendante, et les majorations sont évaluées hors des écoles.",
+        "Le risque qui reste. Les majorations pour besoins particuliers ont tendance à augmenter quand elles rapportent de l’argent. Et la pression politique pour augmenter le bon chaque année sera forte, puisque chaque famille en reçoit un. Le plafonnement du total par la loi de finances reste nécessaire, au risque de réduire le bon si les besoins augmentent."
+      ]
+    },
+    {
+      "titre": "Objection 6 : les enseignants y perdront",
+      "paragraphes": [
+        "L’objection dans sa meilleure version. Les enseignants ont accepté des salaires modestes en échange de la sécurité de l’emploi et de la liberté pédagogique que garantit le statut. Les livrer à des employeurs multiples, c’est les exposer à l’arbitraire des directions, à la pression des parents et à la mise en concurrence. Dans un contexte de pénurie, cela peut faire fuir ceux qui restent.",
+        "Notre réponse. Les fonctionnaires actuels gardent leur statut s’ils le veulent. Les nouveaux enseignants sont protégés par une qualification nationale, une convention de branche avec une grille minimale, et le droit syndical. Les écoles qui veulent attirer des enseignants devront offrir de meilleures conditions, et rien n’empêche le bon de financer des salaires plus élevés qu’aujourd’hui.",
+        "Le risque qui reste. La transition sera conflictuelle. Les syndicats d’enseignants sont parmi les plus organisés des deux pays, et une réforme qu’ils rejettent massivement aura du mal à réussir dans les classes, même votée. La négociation des garanties doit précéder la loi."
+      ]
+    },
+    {
+      "titre": "Objection 7 : ce n’est plus Friedman",
+      "paragraphes": [
+        "L’objection dans sa meilleure version, venue cette fois des partisans du marché. Un bon sans possibilité de le compléter, sans sélection, sans profit, avec quotas, inspection et transport encadré, ce n’est plus de la liberté, c’est une planification déguisée. Les écoles innovantes ne viendront pas si on leur interdit de choisir leurs élèves, de fixer leurs prix ou de rémunérer leurs investisseurs.",
+        "Notre réponse. C’est vrai, ce n’est plus exactement Friedman, et nous l’assumons. Les expériences chilienne et suédoise montrent qu’un marché scolaire sans règles d’admission trie les enfants. Nous laissons aux écoles la liberté qui compte le plus pour innover : la pédagogie, l’organisation, le recrutement des enseignants, une part du programme. Nous leur retirons le pouvoir de choisir leurs élèves, parce que c’est le droit de choisir des familles que nous voulons protéger.",
+        "Le risque qui reste. L’offre nouvelle pourrait être moins abondante qu’en Suède, faute d’investisseurs. Il faudra surveiller le nombre de créations d’écoles et, si l’offre reste insuffisante dans les zones les plus demandées, revoir l’accès au capital."
+      ]
+    },
+    {
+      "titre": "Ce que nous défendons",
+      "paragraphes": [
+        "Ce dossier défend une conviction : l’argent public de l’école appartient à l’enfant, pas au bâtiment ni à l’administration. Il en tire une conséquence radicale, la fin de la gestion directe des écoles par l’État. Nous pensons que cette réforme peut donner aux familles modestes le choix que les familles aisées ont déjà. Nous savons aussi qu’elle peut échouer si ses règles d’équité ne sont pas tenues. C’est pourquoi nous les avons mises au centre."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Ce dossier est un programme : il défend une proposition. Nous avons séparé trois types d’affirmations. Les faits viennent de sources nommées et lues. Les chiffres calculés le sont à partir de ces sources, et nous montrons le calcul. Les hypothèses, comme le barème, les taux de majoration ou les coûts de transition, sont présentées comme telles.",
+        "Pour la France, les dépenses par élève et la dépense intérieure d’éducation de 2024 viennent de la page de l’Insee consacrée aux dépenses d’éducation, qui reprend le compte de l’éducation de la DEPP. Le montant de 199,2 milliards d’euros pour 2025 vient du titre d’une publication de la DEPP que nous n’avons pas pu ouvrir. Les crédits budgétaires de 2026 viennent de la synthèse de l’avis de la commission de la culture du Sénat, publiée le 25 novembre 2025, sur le projet de loi de finances : ce sont des chiffres de projet, qui ont pu changer pendant le débat parlementaire. Les effectifs de la rentrée 2025, la part du public dans le second degré, le nombre d’enseignants et le nombre d’établissements (plus de 50 000) viennent de publications de la DEPP que nous avons repérées par recherche mais dont le site a refusé l’accès automatisé ; nous les reprenons tels qu’ils apparaissent dans leurs titres et leurs résumés, sans avoir pu lire les tableaux.",
+        "Pour le Québec, les dépenses et la dépense par élève viennent de l’étude de l’Institut du Québec de janvier 2026, qui travaille à partir des données gouvernementales. Le nombre d’élèves des centres de services scolaires vient d’un tableau du ministère de l’Éducation portant sur septembre 2022 : c’est le plus récent que nous ayons pu lire. Les chiffres du privé viennent du mémoire prébudgétaire de la FEEP de février 2026 ; cette fédération défend les écoles privées, et ses chiffres doivent être lus comme tels. Le taux de subvention de 60 % vient de l’article d’Anne Lachance de 2021. Les règles d’admissibilité aux subventions et de respect de la Charte de la langue française viennent des règles budgétaires 2025-2026 du ministère pour les établissements privés.",
+        "Pour le droit, nous avons lu le préambule de 1946 sur le site du Conseil constitutionnel, la décision de 1977 sur la liberté de l’enseignement et le texte de la modification constitutionnelle de 1997. Les sites de Légifrance et de LégisQuébec ont refusé l’accès automatisé : les références à la loi Debré, au Code de l’éducation, à la Loi sur l’instruction publique, à la Loi sur l’enseignement privé, au Code du travail du Québec et à l’article 23 de la Charte canadienne reposent sur notre connaissance de ces textes et devraient être vérifiées sur les versions officielles. Le précédent de La Poste et de France Télécom et la faillite de JB Education en Suède sont rapportés sans chiffre, faute d’avoir lu une source primaire.",
+        "Les limites des chiffres sont importantes. En France, nous multiplions des dépenses par élève de 2024 par des effectifs de 2025, et la dépense moyenne inclut des dépenses que notre bon ne couvre pas toutes, comme une partie de la restauration. Au Québec, la dépense par élève de l’Institut du Québec ne distingue ni le primaire du secondaire, ni le public du privé, et le nombre d’élèves que nous en déduisons est approximatif. Les montants français et québécois ne sont pas comparables entre eux : le chiffre français inclut toutes les sources de financement, le chiffre québécois seulement les dépenses du gouvernement, sans les investissements. Nos fourchettes de conséquences sont des jugements informés par les études, pas des résultats de modèles. Elles doivent être lues comme des ordres de grandeur."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Dépenses d’éducation (Tableaux de l’économie française)",
+      "auteur": "Insee",
+      "date": "2025",
+      "url": "https://www.insee.fr/fr/statistiques/8612572"
+    },
+    {
+      "titre": "PLF 2026 – L’avis de la commission sur les crédits de l’enseignement scolaire (L’essentiel)",
+      "auteur": "Sénat, commission de la culture, de l’éducation, de la communication et du sport",
+      "date": "25 novembre 2025",
+      "url": "https://www.senat.fr/rap/a25-144-31/a25-144-31-syn.pdf"
+    },
+    {
+      "titre": "Préambule de la Constitution du 27 octobre 1946",
+      "auteur": "Conseil constitutionnel",
+      "date": "1946",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/preambule-de-la-constitution-du-27-octobre-1946"
+    },
+    {
+      "titre": "Décision n° 77-87 DC (Liberté de l’enseignement)",
+      "auteur": "Conseil constitutionnel",
+      "date": "23 novembre 1977",
+      "url": "https://www.conseil-constitutionnel.fr/decision/1977/7787DC.htm"
+    },
+    {
+      "titre": "Dépenses en éducation : le gouvernement a-t-il réussi son pari ?",
+      "auteur": "Institut du Québec",
+      "date": "janvier 2026",
+      "url": "https://institutduquebec.ca/content/publications/depenses-en-education/idq-202601-depenses-education.pdf"
+    },
+    {
+      "titre": "Évolution de l’effectif des centres de services scolaires et des commissions scolaires, 2022 à 2023",
+      "auteur": "Ministère de l’Éducation du Québec",
+      "date": "2023",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/indicateurs-statistiques/Previsions_effectif_scolaire/Faits_saillants/evolution-effectif-scolaire.pdf"
+    },
+    {
+      "titre": "Règles budgétaires pour l’année scolaire 2025-2026 : établissements d’enseignement privés agréés aux fins de subventions",
+      "auteur": "Ministère de l’Éducation du Québec",
+      "date": "juillet 2025",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/education/financement/Regles-budgetaires-prive-25-26.pdf"
+    },
+    {
+      "titre": "Financement des écoles privées québécoises, des OSBL (mémoire prébudgétaire 2026-2027)",
+      "auteur": "Fédération des établissements d’enseignement privés",
+      "date": "16 février 2026",
+      "url": "https://www.feep.qc.ca/sites/default/files/2026-02/20260216_FEEP_M%C3%A9moire_financement_26-27.pdf"
+    },
+    {
+      "titre": "Constitution Amendment, 1997 (Quebec)",
+      "auteur": "Andrew Heard, Simon Fraser University (reproduction du texte)",
+      "date": "1997",
+      "url": "https://www.sfu.ca/~aheard/queamend.html"
+    },
+    {
+      "titre": "The Role of Government in Education (repris de Capitalism and Freedom ; première version 1955)",
+      "auteur": "Milton Friedman",
+      "date": "1955 ; 1962",
+      "url": "https://www.edchoice.org/about/legacy/articles/the-role-of-government-in-education/"
+    },
+    {
+      "titre": "The effects of generalized school choice on achievement and stratification: Evidence from Chile’s voucher program (Journal of Public Economics, vol. 90)",
+      "auteur": "Chang-Tai Hsieh et Miguel Urquiola",
+      "date": "2006",
+      "url": "https://econpapers.repec.org/RePEc:eee:pubeco:v:90:y:2006:i:8-9:p:1477-1503"
+    },
+    {
+      "titre": "Socioeconomic school segregation in a market-oriented educational system. The case of Chile (Journal of Education Policy)",
+      "auteur": "Juan Pablo Valenzuela, Cristián Bellei et Danae de los Ríos",
+      "date": "2013-2014",
+      "bibliotheque": "Repositorio Universidad de Chile",
+      "url": "https://repositorio.uchile.cl/handle/2250/128576"
+    },
+    {
+      "titre": "El Gobierno promulgó la Ley de Inclusión Escolar",
+      "auteur": "Cooperativa.cl",
+      "date": "29 mai 2015",
+      "url": "https://cooperativa.cl/noticias/pais/educacion/proyectos/el-gobierno-promulgo-la-ley-de-inclusion-esco/2015-05-29/143200.html"
+    },
+    {
+      "titre": "Independent schools and long-run educational outcomes: evidence from Sweden’s large scale voucher reform (IFAU Working Paper 2012:19)",
+      "auteur": "Anders Böhlmark et Mikael Lindahl",
+      "date": "22 octobre 2012",
+      "bibliotheque": "IFAU",
+      "url": "https://www.ifau.se/globalassets/pdf/se/2012/wp12-19-Independent-schools-and-long-run-educational-outcomes.pdf"
+    },
+    {
+      "titre": "School choice and segregation: evidence from Sweden (IFAU Working Paper 2015:8 ; publié en 2016 dans le Journal of Population Economics)",
+      "auteur": "Anders Böhlmark, Helena Holmlund et Mikael Lindahl",
+      "date": "2015",
+      "bibliotheque": "IFAU",
+      "url": "https://www.ifau.se/globalassets/pdf/se/2015/wp2015-08-school-choice-and-segregation.pdf"
+    },
+    {
+      "titre": "Public authority and private schools (Freedom of education)",
+      "auteur": "Gouvernement des Pays-Bas",
+      "date": "consulté en décembre 2026",
+      "url": "https://www.government.nl/themes/education/freedom-of-education/public-authority-and-private-schools"
+    },
+    {
+      "titre": "Student Attainment and the Milwaukee Parental Choice Program: Final Follow-up Analysis (SCDP Milwaukee Evaluation Report #30)",
+      "auteur": "Joshua M. Cowen, David J. Fleming, John F. Witte, Patrick J. Wolf et Brian Kisida",
+      "date": "février 2012",
+      "bibliotheque": "ERIC",
+      "url": "https://files.eric.ed.gov/fulltext/ED530067.pdf"
+    },
+    {
+      "titre": "Free to Choose: Can School Choice Reduce Student Achievement? (American Economic Journal: Applied Economics, vol. 10, no 1)",
+      "auteur": "Atila Abdulkadiroğlu, Parag A. Pathak et Christopher R. Walters",
+      "date": "2018",
+      "bibliotheque": "DSpace@MIT",
+      "url": "https://dspace.mit.edu/handle/1721.1/114167"
+    },
+    {
+      "titre": "The Effects of the Louisiana Scholarship Program on Student Achievement after Four Years",
+      "auteur": "Jonathan Mills et Patrick J. Wolf",
+      "date": "23 avril 2019",
+      "bibliotheque": "ScholarWorks, University of Arkansas",
+      "url": "https://scholarworks.uark.edu/edrepub/77"
+    },
+    {
+      "titre": "Empowerment Scholarship Accounts (Issue Brief)",
+      "auteur": "Arizona State Senate, Senate Research Staff",
+      "date": "18 décembre 2024",
+      "url": "https://azleg.gov/Briefs/Senate/EMPOWERMENT%20SCHOLARSHIP%20ACCOUNTS%202024.PDF"
+    },
+    {
+      "titre": "Report: Arizona ESA program could cost more than $1.26B in 2027",
+      "auteur": "Zach Prelutsky, AZFamily",
+      "date": "24 novembre 2026",
+      "url": "https://www.azfamily.com/2026/11/25/report-arizona-esa-program-could-cost-more-than-126b-2027/"
+    },
+    {
+      "titre": "L’influence du facteur religieux dans le financement des écoles privées au Québec et en Ontario (Revue canadienne de science politique, vol. 54, no 1)",
+      "auteur": "Anne Lachance",
+      "date": "2021",
+      "bibliotheque": "Cambridge Core",
+      "url": "https://www.cambridge.org/core/product/3ACD596A38990A47A2029A9CCA6F9F4C/core-reader"
+    },
+    {
+      "titre": "School Vouchers: A Survey of the Economics Literature (Journal of Economic Literature, vol. 55, no 2)",
+      "auteur": "Dennis Epple, Richard E. Romano et Miguel Urquiola",
+      "date": "juin 2017",
+      "bibliotheque": "EconPapers",
+      "url": "https://econpapers.repec.org/RePEc:aea:jeclit:v:55:y:2017:i:2:p:441-92"
+    }
+  ],
+  "inconnus": [
+    "Les effectifs détaillés de la rentrée 2025 en France par secteur (public, privé sous contrat) et par filière : le site du ministère a refusé l’accès automatisé à ses tableaux.",
+    "Le nombre d’élèves scolarisés dans les écoles privées hors contrat en France, qui conditionne la ligne 6 du chiffrage français.",
+    "Une dépense par élève québécoise officielle et récente, distinguant primaire et secondaire, public et privé.",
+    "Le nombre d’élèves du réseau public québécois après septembre 2022.",
+    "La part réelle des élèves qui recevraient chaque majoration (sociale, handicap, rurale, linguistique) dans chacun des deux pays : nos parts sont des hypothèses.",
+    "Le texte définitif de la loi de finances française pour 2026, nos chiffres venant du projet.",
+    "La position des tribunaux sur un transfert des écoles anglophones québécoises à des organismes privés contrôlés par les parents, au regard de l’article 23 de la Charte canadienne.",
+    "L’effet réel d’un système entièrement privé avec quotas sociaux sur les résultats et la mixité : aucun pays ne l’a appliqué."
+  ],
+  "tweet": "Notre proposition : un bon d’éducation pour chaque enfant, majoré pour les plus pauvres, sans frais ni sélection, et toutes les écoles privées à but non lucratif, en France et au Québec. Règles, étapes, chiffrage et risques.",
+  "tweetEn": "Our proposal: an education voucher for every child, higher for the poorest, no fees, no selection, and every school run as a non-profit, in France and Quebec. Rules, steps, costs and risks, laid out.",
+  "tweetLong": "Notre proposition pour l’école : l’argent suit l’enfant, pas le bâtiment.\n\nÀ chaque rentrée, chaque enfant reçoit un bon d’éducation. Sa famille le dépose dans l’école de son choix. L’école le transmet à l’État, qui paie toute l’année.\n\nUne seule règle : l’école ne peut pas refuser l’élève, sauf faute de place.\n\n━━━━━━━━━━\n\nLE BON\n\nBase : environ 85 % de la dépense moyenne actuelle par élève.\nEn France, 7 700 € au primaire et 9 900 € au secondaire (notre hypothèse, à partir des 9 080 € et 11 660 € dépensés en 2024 selon l’Insee).\nAu Québec, 16 900 $ (à partir des 19 888 $ par élève de 2024 selon l’Institut du Québec).\n\nMajorations : +40 % pour les élèves les plus défavorisés, selon le besoin pour le handicap, plus pour les écoles rurales, +30 % pour apprendre la langue.\n\nUn élève pauvre doit rapporter autant à une école qu’un élève facile.\n\n━━━━━━━━━━\n\nLES RÈGLES\n\nAucun frais en plus. Ni droits d’inscription ni contribution « volontaire ».\nAucune sélection : pas d’examen, pas d’entretien, pas de dossier.\nTrop de demandes ? Une plateforme unique répartit les places : fratrie d’abord, puis un quota d’élèves défavorisés, puis la proximité pour la moitié des places, puis le tirage au sort.\nTransport gratuit vers l’école choisie, avec une distance plus large pour les élèves défavorisés.\nUne fiche publique par école : résultats, valeur ajoutée, composition sociale, comptes, inspections.\n\n━━━━━━━━━━\n\nLA QUALITÉ\n\nProgramme national obligatoire partout. Examens nationaux indépendants. Inspection tous les trois ou quatre ans, rapports publics. Retrait de l’agrément en cas d’échec.\n\nUne école ne ferme qu’en fin d’année, avec un an de préavis. Un fonds de garantie paie la fin d’année si elle s’effondre. Les bâtiments publics restent affectés à l’école et sont repris par un autre organisme.\n\n━━━━━━━━━━\n\nPOURQUOI PAS DE PROFIT\n\nFriedman acceptait le profit. Pas nous.\nLe Chili l’a autorisé trente ans avant de l’interdire en 2015. Les écoles privées québécoises et néerlandaises fonctionnent sans actionnaires.\nSeules les associations, fondations, coopératives et OSBL reçoivent le bon.\n\n━━━━━━━━━━\n\nTOUTES LES ÉCOLES PRIVÉES\n\nFrance : il faut réviser la Constitution. Le préambule de 1946 fait de « l’enseignement public gratuit et laïque à tous les degrés » un devoir de l’État.\nPuis une loi-cadre, des bâtiments confiés par bail de longue durée, des fonctionnaires qui gardent leur statut s’ils le veulent. Environ douze ans, en quatre phases, en commençant par le privé sous contrat.\n\nQuébec : réécrire la Loi sur l’instruction publique et la Loi sur l’enseignement privé. L’article 93 ne bloque plus depuis 1997. L’article 23 de la Charte canadienne protège la gestion des écoles anglophones : le risque judiciaire est réel. La Charte de la langue française continue de s’appliquer au bon. Environ dix ans.\n\n━━━━━━━━━━\n\nLES CHIFFRES (nos hypothèses, sources dans le dossier)\n\nFrance : dépense actuelle d’environ 121,4 Md€ pour le primaire et le secondaire. Nouveau système : de 117,4 à 128,9 Md€. Solde : de −4 à +7,5 Md€ par an.\n\nQuébec : dépense actuelle de 23,4 G$. Nouveau système : de 23,75 à 26,15 G$. Solde : de +0,35 à +2,75 G$ par an, surtout parce que le privé cesse d’être payé en partie par les familles.\n\n━━━━━━━━━━\n\nLES RISQUES\n\nLe choix peut trier même sans sélection : la Suède l’a vécu.\nLes meilleures études américaines ne montrent pas de gain sur les notes.\nLes enseignants perdent une sécurité.\nLes villages n’auront souvent qu’une école.\nLes majorations peuvent faire dériver la facture.\n\nNous les présentons dans leur meilleure version, avec ce qu’il reste à prouver. Des points d’arrêt sont prévus.\n\nNotre dossier complet sur Source d’époque.",
+  "tweetLongEn": "Our proposal for schools: the money follows the child, not the building.\n\nEvery school year, every child receives an education voucher. The family hands it to the school of its choice. The school sends it to the state, which pays for the whole year.\n\nOne rule: a school cannot turn a child away, except when it is full.\n\n━━━━━━━━━━\n\nTHE VOUCHER\n\nBase: about 85% of current average spending per pupil.\nIn France, €7,700 for primary and €9,900 for secondary (our assumption, from the €9,080 and €11,660 spent in 2024 according to INSEE).\nIn Quebec, $16,900 (from $19,888 per pupil in 2024 according to the Institut du Québec).\n\nAdd-ons: +40% for the most disadvantaged pupils, need-based amounts for disability, more for rural schools, +30% for pupils learning the language.\n\nA poor pupil must be worth as much to a school as an easy one.\n\n━━━━━━━━━━\n\nTHE RULES\n\nNo extra fees. No enrolment charges, no \"voluntary\" contributions.\nNo selection: no entrance exam, no interview, no file.\nToo many applicants? A single platform allocates places: siblings first, then a quota of disadvantaged pupils, then proximity for half the seats, then a lottery.\nFree transport to the chosen school, with a wider radius for disadvantaged pupils.\nA public fact sheet for every school: results, value added, social mix, accounts, inspections.\n\n━━━━━━━━━━\n\nQUALITY\n\nNational curriculum everywhere. Independent national exams. Inspection every three or four years, reports published. Accreditation withdrawn after failure.\n\nA school can only close at the end of the year, with a year's notice. A guarantee fund pays to finish the year if it collapses. Public buildings stay dedicated to schooling and go to a new operator.\n\n━━━━━━━━━━\n\nWHY NO PROFIT\n\nFriedman accepted profit. We don't.\nChile allowed it for thirty years before banning it in 2015. Private schools in Quebec and the Netherlands run without shareholders.\nOnly associations, foundations, co-ops and non-profits receive the voucher.\n\n━━━━━━━━━━\n\nEVERY SCHOOL PRIVATE\n\nFrance: the Constitution must be amended. The 1946 preamble makes free, secular public education at every level a duty of the state.\nThen a framework law, buildings leased long-term, civil servants keeping their status if they wish. About twelve years, in four phases, starting with state-contracted private schools.\n\nQuebec: rewrite the Education Act and the Act respecting private education. Section 93 no longer applies since 1997. Section 23 of the Canadian Charter protects English-speaking communities' management of their schools: the legal risk is real. The Charter of the French language still applies to the voucher. About ten years.\n\n━━━━━━━━━━\n\nTHE NUMBERS (our assumptions, sources in the full piece)\n\nFrance: current spending about €121.4bn for primary and secondary. New system: €117.4bn to €128.9bn. Balance: from −€4bn to +€7.5bn a year.\n\nQuebec: current spending $23.4bn. New system: $23.75bn to $26.15bn. Balance: +$0.35bn to +$2.75bn a year, mainly because families stop paying part of private school costs.\n\n━━━━━━━━━━\n\nTHE RISKS\n\nChoice can sort pupils even without selection: Sweden saw it.\nThe best US studies show no gain in test scores.\nTeachers lose some security.\nVillages will often have only one school.\nAdd-ons can push up the bill.\n\nWe set out each objection in its strongest form, with what remains unproven. Stop points are built in.\n\nOur full piece on Source d'époque."
+}
