@@ -2194,10 +2194,10 @@
       "date": "2026-01-29",
       "date_precision": "jour",
       "date_fin": null,
-      "titre": "Cybersécurité : la stratégie nationale 2026-2030 adoptée en janvier 2026, selon le gouvernement",
-      "resume": "Un communiqué du gouvernement publié sur info.gouv.fr le 19 novembre 2026 indique que la stratégie nationale de cybersécurité 2026-2030 a été adoptée en janvier 2026. Le plan présenté ce jour-là par le Premier ministre s'inscrit dans la continuité de cette stratégie. Le texte intégral n'a pas pu être lu à la source.",
-      "details": "Ce que dit l'origine lue. Le communiqué du 19 novembre 2026 indique que le plan présenté par le Premier ministre Sébastien Lecornu « s'inscrit dans la continuité » de la stratégie nationale de cybersécurité 2026-2030, « adoptée en janvier 2026 ». Il énonce trois priorités : accélérer la sécurisation des données des Français et des systèmes informatiques de l'État; protéger les équipements et services essentiels à la vie quotidienne et la résilience de l'économie; investir dans les capacités technologiques et industrielles nécessaires.\n\nCe qui n'est pas confirmé. La date de présentation de la stratégie elle-même, le 29 janvier 2026 à Bordeaux selon la presse, n'est attestée par aucune source lue. Le document publié par le SGDSN n'a pas pu être consulté : le site a renvoyé une page de vérification automatique, qui n'a pas été contournée.\n\nInconnus. Les sources lues ne relient pas la stratégie aux élections municipales de mars 2026, lien avancé par la presse.",
-      "tweet": "🇫🇷👁️ SÉCURITÉ | Selon un communiqué du gouvernement, la stratégie nationale de cybersécurité 2026-2030 a été adoptée en janvier 2026.\n\nLe 19 novembre, le Premier ministre a présenté un plan qui s'inscrit dans sa continuité.",
+      "titre": "La France présente sa stratégie nationale de cybersécurité 2026-2030 à Bordeaux",
+      "resume": "Le 29 janvier 2026, la ministre déléguée au Numérique Anne Le Hénanff a dévoilé la stratégie nationale de cybersécurité 2026-2030 au Campus Cyber de Nouvelle-Aquitaine, à Bordeaux. Le communiqué du gouvernement présente cinq axes et quatorze objectifs, dont la préparation aux crises et la protection des technologies numériques.",
+      "details": "La présentation. Le communiqué gouvernemental du 29 janvier confirme la date et le lieu de la présentation. Anne Le Hénanff a dévoilé la stratégie aux côtés du directeur général de l'Agence nationale de la sécurité des systèmes d'information.\n\nLe programme. Le gouvernement présente cinq axes qui couvrent la formation, la préparation aux crises, la lutte contre les menaces, la maîtrise des technologies numériques et la coopération internationale. Il rattache la stratégie à la Revue nationale stratégique de 2025.\n\nLe calendrier électoral. Le communiqué ne relie pas la présentation aux élections municipales de mars 2026. Ce rapprochement a été avancé par la presse.",
+      "tweet": "🇫🇷👁️ SÉCURITÉ | La France a présenté sa stratégie de cybersécurité 2026-2030 le 29 janvier à Bordeaux.\n\nSelon le gouvernement, elle prévoit quatorze objectifs, dont la préparation aux cyberattaques.",
       "image": null,
       "apercu": {
         "url": "https://siecledigital.fr/wp-content/uploads/2026/01/municipales.jpg",
@@ -2225,8 +2225,7 @@
       "fiabilite": "elevee",
       "suspicion": 1,
       "anomalies": [
-        "Le lien entre la stratégie et les élections municipales de mars 2026, avancé par la presse, n'apparaît dans aucune source d'origine lue.",
-        "La date du 29 janvier 2026 n'est confirmée par aucune source d'origine lue; seul le mois de janvier l'est."
+        "Le lien entre la stratégie et les élections municipales de mars 2026, avancé par la presse, n'apparaît pas dans le communiqué du gouvernement."
       ],
       "hypotheses": [
         "Une stratégie de long terme (2026-2030), dont la publication a pu être décidée indépendamment de tout calendrier électoral.",
@@ -2240,10 +2239,10 @@
       ],
       "sources": [
         {
-          "titre": "Cybersécurité : l'État renforce la protection des Français",
-          "media": "Service d'information du Gouvernement (info.gouv.fr), communiqué",
-          "url": "https://www.info.gouv.fr/actualite/cybersecurite-de-nouvelles-mesures-pour-proteger-le-quotidien-des-francais",
-          "date": "2026-11-19",
+          "titre": "Cybersécurité : le Gouvernement dévoile la Stratégie nationale de cybersécurité 2026-2030",
+          "media": "Ministère de l'Économie et des Finances, communiqué de presse n° 314",
+          "url": "https://presse.economie.gouv.fr/cybersecurite-le-gouvernement-devoile-la-strategie-nationale-de-cybersecurite-2026-2030/",
+          "date": "2026-01-29",
           "nature": "origine"
         },
         {
@@ -2258,7 +2257,7 @@
       "origine": "reprise-origine",
       "cree": "2026-11-16T11:45:06.499Z",
       "maj": "2026-12-04T18:24:58.320Z",
-      "tweetEn": "🇫🇷👁️ SECURITY | According to a government statement, France's 2026-2030 national cybersecurity strategy was adopted in January 2026.\n\nOn November 19, the prime minister presented a plan in line with that strategy."
+      "tweetEn": "🇫🇷👁️ SECURITY | France presented its 2026-2030 cybersecurity strategy in Bordeaux on January 29.\n\nThe government set out fourteen objectives, including preparing for cyberattacks."
     },
     {
       "id": "2026-01-29-lakelands-sante-publique-lynx",
@@ -43508,9 +43507,9 @@
       ],
       "sources": [
         {
-          "titre": "Pressure on ‘Ukrainska Pravda’: an investigation into Arakhamia, the SBU and business",
+          "titre": "Тиск на «Українську правду»: розслідування про Арахамію, СБУ і бізнес",
           "media": "Ukrainska Pravda",
-          "url": "https://www.pravda.com.ua/eng/columns/2026/11/27/8064920/",
+          "url": "https://www.pravda.com.ua/columns/2026/11/27/8064920/",
           "date": "2026-11-27",
           "nature": "origine"
         },
