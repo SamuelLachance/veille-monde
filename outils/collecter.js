@@ -291,10 +291,19 @@ function pdfEnTexte(brut) {
   });
 }
 
-async function lirePage(url) {
+function verifierBudgetPages(budget) {
+  if (budget.pages >= MAX_PAGES || Date.now() >= budget.fin) {
+    throw Object.assign(new Error('limite de lecture des pages atteinte'), { budget: true });
+  }
+}
+
+async function lirePage(url, budget) {
   if (pagesRefusees.has(url)) throw pagesRefusees.get(url);
   if (pagesEnCours.has(url)) return pagesEnCours.get(url);
-  const lecture = lirePageEnLigne(url).catch((err) => {
+  verifierBudgetPages(budget);
+  const reprise = repriseHTTP(url);
+  if (reprise) throw Object.assign(new Error('délai de reprise HTTP en cours'), { enPause: true, reprise });
+  const lecture = lirePageEnLigne(url, budget).catch((err) => {
     if (err.definitif || err.statut === 429) pagesRefusees.set(url, err);
     throw err;
   }).finally(() => pagesEnCours.delete(url));
@@ -302,9 +311,13 @@ async function lirePage(url) {
   return lecture;
 }
 
-async function lirePageEnLigne(url) {
+async function lirePageEnLigne(url, budget) {
   if (!(await autorise(url))) throw Object.assign(new Error('robots.txt interdit cette page'), { definitif: true });
-  const r = await parSite(new URL(url).host, () => obtenir(url, { max: 2e7, delai: 30000 }));
+  const r = await parSite(new URL(url).host, () => {
+    verifierBudgetPages(budget);
+    budget.pages++;
+    return obtenir(url, { max: 2e7, delai: 30000 });
+  });
   if (/application\/pdf/i.test(r.type) || r.brut.subarray(0, 5).toString('latin1') === '%PDF-') return pdfEnTexte(r.brut);
   if (!/html|text|xml/i.test(r.type || 'html')) throw Object.assign(new Error('format non lu'), { definitif: true });
   const corps = flux.corpsDePage(r.texte);
@@ -325,8 +338,9 @@ function versionsLecture(source) {
   };
 }
 
-function formatIllisible(erreur) {
-  return /^(?:aucun élément lisible dans le flux$|liste « .* absente du JSON$|Unexpected (?:token|end))/.test(erreur || '');
+function formatIllisible(source) {
+  if (source.etapeErreur) return source.etapeErreur === 'analyse';
+  return /^(?:aucun élément lisible dans le flux$|liste « .* absente du JSON$|Unexpected (?:token|end))/.test(source.erreur || '');
 }
 
 async function enParallele(liste, n, travail) {
@@ -401,7 +415,7 @@ async function principal() {
     if (e.adresse && e.adresse !== s.url) return true;
     if (e.reprise) return Date.now() >= Date.parse(e.reprise);
     if (nouveauxIntermediaires && e.erreur === 'UNABLE_TO_VERIFY_LEAF_SIGNATURE') return true;
-    if (formatIllisible(e.erreur)) {
+    if (formatIllisible(e)) {
       const { profil, lecteur } = versionsLecture(s);
       if (e.profil !== profil || e.lecteur !== lecteur) return true;
     }
@@ -416,16 +430,18 @@ async function principal() {
     if (e.adresse !== s.url) {
       if (e.adresse) e.echecs = 0;
       e.adresse = s.url;
-      for (const cle of ['etag', 'modifie', 'reprise', 'statutErreur']) delete e[cle];
+      for (const cle of ['etag', 'modifie', 'reprise', 'statutErreur', 'etapeErreur', 'defiErreur']) delete e[cle];
     }
     const essai = new Date().toISOString();
+    let etape = 'robots.txt';
     try {
       const reussi = () => {
         e.essai = e.succes = essai;
         e.echecs = 0;
-        for (const cle of ['erreur', 'statutErreur', 'reprise']) delete e[cle];
+        for (const cle of ['erreur', 'statutErreur', 'etapeErreur', 'defiErreur', 'reprise']) delete e[cle];
       };
       if (s.type === 'telegram') {
+        etape = 'telegram';
         e.essai = essai;
         const l = textesTelegram[s.chaine];
         if (!l) return;
@@ -441,8 +457,9 @@ async function principal() {
         return;
       }
       if (!(await autorise(s.url))) throw new Error('robots.txt interdit ce flux');
+      etape = 'flux';
       const { profil, lecteur } = versionsLecture(s);
-      if (e.profil !== profil || (e.lecteur !== lecteur && (e.lecteur || formatIllisible(e.erreur)))) {
+      if (e.profil !== profil || (e.lecteur !== lecteur && (e.lecteur || formatIllisible(e)))) {
         delete e.etag;
         delete e.modifie;
       }
@@ -455,8 +472,10 @@ async function principal() {
       // Première lecture d'une source : seulement les quatre derniers jours, pour ne pas noyer les nouveautés.
       const premiere = !e.succes && !e.essaiAvant;
       if (r.statut === 304) return reussi();
+      etape = 'analyse';
       const elements = flux.lireFlux(r.texte, { ...s, url: r.url || s.url });
       if (!elements.length) throw new Error('aucun élément lisible dans le flux');
+      etape = 'traitement';
       e.essaiAvant = true;
       reussi();
       e.etag = r.etag || undefined;
@@ -483,6 +502,8 @@ async function principal() {
       e.echecs = (e.echecs || 0) + 1;
       e.erreur = String(err.message).slice(0, 160);
       e.statutErreur = err.statut;
+      e.etapeErreur = etape;
+      e.defiErreur = err.defi || undefined;
       delete e.reprise;
       if (err.reprise || [401, 403, 429, 451].includes(err.statut)) {
         const heures = Math.min(24, 2 ** Math.min(e.echecs - 1, 6) / 2);
@@ -493,8 +514,7 @@ async function principal() {
   });
 
   // 2. Examen de chaque publication, texte complet compris.
-  let pages = 0;
-  const debutExamen = Date.now();
+  const budgetPages = { pages: 0, fin: Date.now() + LIMITE_MS };
   const reste = [];
   const ordre = [...enAttente.values()].sort((a, b) => a.essais - b.essais || String(b.date || b.vu).localeCompare(String(a.date || a.vu)));
   await enParallele(ordre, 30, async (x) => {
@@ -515,17 +535,12 @@ async function principal() {
     // Média dont le titre suffit déjà : retenu tout de suite, sans attendre l'ouverture de la page.
     if (res.note >= (s.media ? 6 : 4.5) && res.niveau !== 'jamais') lu = true;
     if (res.niveau !== 'jamais' && !lu && !inutile) {
-      if (pages >= MAX_PAGES || Date.now() - debutExamen > LIMITE_MS || repriseHTTP(x.lien)) {
-        reste.push(x);
-        return;
-      }
-      pages++;
       try {
-        element.page = await lirePage(x.lien);
+        element.page = await lirePage(x.lien, budgetPages);
         lu = true;
         res = flux.noter(element, regles, { ignorer });
       } catch (err) {
-        if (err.enPause) {
+        if (err.budget || err.enPause) {
           reste.push(x);
           return;
         }
@@ -570,9 +585,9 @@ async function principal() {
   const imageVoulue = new Date(Date.now() - 14 * 864e5).toISOString();
   await enParallele([...signaux.values()].filter((x) => x.image === undefined && x.date > imageVoulue && !imagesLues.has(x.lien) && !x.lien.startsWith('https://t.me/')).slice(0, 60), 8, async (x) => {
     try {
-      await lirePage(x.lien);
+      await lirePage(x.lien, budgetPages);
     } catch (err) {
-      if (!err.enPause && !(err.reprise > Date.now())) x.image = imagesLues.get(x.lien) || '';
+      if (!err.budget && !err.enPause && !(err.reprise > Date.now())) x.image = imagesLues.get(x.lien) || '';
     }
   });
   const imagesPrises = new Map();
@@ -588,9 +603,9 @@ async function principal() {
   const aVoir = [...signaux.values()].filter((x) => x.videoCherchee !== 1 && !videosLues.has(x.lien) && !x.lien.startsWith('https://t.me/') && x.date > limiteVideo && actives.has(x.source) && !actives.get(x.source).media).slice(0, 40);
   await enParallele(aVoir, 6, async (x) => {
     try {
-      await lirePage(x.lien);
+      await lirePage(x.lien, budgetPages);
     } catch (err) {
-      if (err.enPause || err.reprise > Date.now()) return;
+      if (err.budget || err.enPause || err.reprise > Date.now()) return;
     }
     x.videoCherchee = 1;
   });
@@ -628,9 +643,10 @@ async function principal() {
   let complements = 0;
   await enParallele([...signaux.values()].filter((x) => x.extrait == null && !x.lien.startsWith('https://t.me/') && (x.essaisExtrait || 0) < 3).slice(0, 60), 6, async (x) => {
     try {
-      x.extrait = (await lirePage(x.lien)).slice(0, 1800);
+      x.extrait = (await lirePage(x.lien, budgetPages)).slice(0, 1800);
       complements++;
-    } catch {
+    } catch (err) {
+      if (err.budget || err.enPause || err.reprise > Date.now()) return;
       x.essaisExtrait = (x.essaisExtrait || 0) + 1;
     }
   });
@@ -676,7 +692,7 @@ async function principal() {
   const sante = [...actives.values()].map((s) => {
     const e = eSource(s.id);
     const la = e.erreur && lusAilleurs.get(s.id);
-    return { id: s.id, point: la ? la.succes : undefined, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', media: s.media || undefined, succes: e.succes || null, erreur: e.erreur || null, statutErreur: e.statutErreur, reprise: e.reprise, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
+    return { id: s.id, point: la ? la.succes : undefined, nom: s.nom, pays: s.pays, region: s.region || null, famille: s.famille || 'police', media: s.media || undefined, succes: e.succes || null, erreur: e.erreur || null, statutErreur: e.statutErreur, etapeErreur: e.etapeErreur, defiErreur: e.defiErreur, reprise: e.reprise, dernier: e.dernier || null, examines: e.examines, retenus: e.retenus };
   });
   const depuis7 = jours(7);
   const somme = { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 };
@@ -694,7 +710,7 @@ async function principal() {
   ecrire(path.join(dossierEtat, 'actualites.json'), publicationsActualites(releve), true);
 
   const ko = sante.filter((s) => s.erreur);
-  console.log(`${dues.length} flux relevés, ${nouveaux} nouveautés, ${pages} pages ouvertes, ${liste.length} signaux (${liste.filter((x) => x.niveau === 'prioritaire').length} prioritaires), ${etat.attente.length} en attente, ${ko.length} flux en erreur, ${Math.round((Date.now() - debut) / 1000)} s.`);
+  console.log(`${dues.length} flux relevés, ${nouveaux} nouveautés, ${budgetPages.pages} pages ouvertes, ${liste.length} signaux (${liste.filter((x) => x.niveau === 'prioritaire').length} prioritaires), ${etat.attente.length} en attente, ${ko.length} flux en erreur, ${Math.round((Date.now() - debut) / 1000)} s.`);
   for (const s of ko) console.log(`  erreur ${s.id} : ${s.erreur}`);
   // Panne générale (réseau, réglage) : le passage doit échouer bruyamment, pas publier du vide.
   if (dues.length >= 5 && dues.every((s) => eSource(s.id).erreur)) process.exitCode = 2;
