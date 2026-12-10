@@ -65,6 +65,7 @@ const ENTETES_PAR_TYPE = {
 const entetesPour = (format) => ENTETES_PAR_TYPE[format] || ENTETES_CHROME;
 const ERREURS_TRANSITOIRES = new Set(['ECONNRESET', 'EAI_AGAIN', 'ETIMEDOUT', 'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_SOCKET']);
 const STATUTS_TRANSITOIRES = new Set([408, 502, 503, 504]);
+const MAX_CACHE_ROBOTS = 2 * 1024 * 1024;
 const GARDE_JOURS = 120;
 const GARDE_VUS_JOURS = 400;
 const ESSAIS_PAGE = 4;
@@ -91,6 +92,7 @@ const jours = (n) => new Date(Date.now() - n * 864e5).toISOString().slice(0, 10)
 /* ---------- réseau : poli, borné, jamais de contournement ---------- */
 
 const robots = new Map();
+const cacheRobots = new Map();
 const files = new Map();
 // Le délai demandé par un site s'applique à ses flux et à ses pages.
 const pausesHTTP = new Map();
@@ -101,6 +103,18 @@ function dateReprise(valeur) {
   if (!valeur) return 0;
   const date = /^\d+$/.test(valeur) ? Date.now() + Number(valeur) * 1000 : Date.parse(valeur);
   return Number.isFinite(date) && date < 8.64e15 ? date : 0;
+}
+
+function expirationRobots(entetes, statut) {
+  const controle = entetes.get('cache-control') || '';
+  const varie = (entetes.get('vary') || '').split(',').some((v) => v.trim() === '*');
+  if (varie || /(?:^|,)\s*(?:no-cache|no-store|private)\b/i.test(controle)) return 0;
+  const actuel = Date.now();
+  const plafond = actuel + (statut === 200 ? 6 : 1) * 3600000;
+  const maxAge = /(?:^|,)\s*max-age\s*=\s*"?(\d+)/i.exec(controle);
+  const age = Math.max(0, Number(entetes.get('age')) || 0) * 1000;
+  const expire = maxAge ? actuel + Number(maxAge[1]) * 1000 - age : Date.parse(entetes.get('expires') || '');
+  return Number.isFinite(expire) ? Math.min(plafond, expire) : plafond;
 }
 
 function repriseHTTP(url) {
@@ -150,6 +164,7 @@ async function obtenirUneFois(url, { entetes = {}, format = '', max = 8e6, delai
     });
     if (r.status === 304) return { statut: 304 };
     const defi = r.headers.get('cf-mitigated') === 'challenge';
+    const expireRobots = format === 'robots' ? expirationRobots(r.headers, r.status) : undefined;
     if (!r.ok || defi) {
       const statut = r.ok ? 403 : r.status;
       const reprise = dateReprise(r.headers.get('retry-after')) || (statut === 429 ? Date.now() + 30 * 60000 : 0);
@@ -161,7 +176,7 @@ async function obtenirUneFois(url, { entetes = {}, format = '', max = 8e6, delai
       }
       await r.body?.cancel().catch(() => {});
       throw Object.assign(new Error(`HTTP ${statut}`), {
-        statut, defi, reprise,
+        statut, defi, reprise, expireRobots,
         definitif: [401, 403, 451].includes(statut)
       });
     }
@@ -181,7 +196,7 @@ async function obtenirUneFois(url, { entetes = {}, format = '', max = 8e6, delai
     } catch {
       texte = brut.toString('utf8');
     }
-    return { statut: r.status, texte, brut, type, etag: r.headers.get('etag'), modifie: r.headers.get('last-modified'), url: r.url };
+    return { statut: r.status, texte, brut, type, etag: r.headers.get('etag'), modifie: r.headers.get('last-modified'), url: r.url, expireRobots };
   } catch (err) {
     if (err.name === 'AbortError') throw new Error('délai dépassé');
     if (err.cause?.code) throw Object.assign(new Error(err.cause.code, { cause: err }), { code: err.cause.code });
@@ -214,20 +229,46 @@ function reglesRobots(texte) {
   return (g.length ? g : groupes.filter((x) => x.agents.includes('*'))).flatMap((x) => x.regles);
 }
 
+async function lireRobots(u) {
+  const memorise = cacheRobots.get(u.origin);
+  cacheRobots.delete(u.origin);
+  if (memorise?.expiration > Date.now()) {
+    cacheRobots.set(u.origin, memorise);
+    return memorise.regles;
+  }
+  try {
+    const r = await parSite(u.host, () => obtenir(u.origin + '/robots.txt', { format: 'robots', max: 500 * 1024, delai: 12000 }));
+    if (/<(?:!doctype\s+html\b|html\b)/i.test(r.texte?.slice(0, 500) || '')) return [];
+    const regles = reglesRobots(r.texte);
+    if (r.statut === 200 && r.expireRobots > Date.now() && !/html/i.test(r.type)) {
+      cacheRobots.set(u.origin, { expiration: r.expireRobots, regles });
+    }
+    return regles;
+  } catch (err) {
+    if (err.defi || err.reprise || !err.statut || err.statut >= 500 || [401, 429, 451].includes(err.statut)) throw err;
+    if ([404, 410].includes(err.statut) && err.expireRobots > Date.now()) {
+      cacheRobots.set(u.origin, { expiration: err.expireRobots, regles: [] });
+    }
+    return [];
+  }
+}
+
+function sauvegardeRobots() {
+  const entrees = [];
+  let taille = 0;
+  for (const entree of [...cacheRobots].reverse()) {
+    if (entree[1].expiration <= Date.now()) continue;
+    const octets = Buffer.byteLength(JSON.stringify(entree));
+    if (taille + octets > MAX_CACHE_ROBOTS) continue;
+    entrees.push(entree);
+    taille += octets;
+  }
+  return { agent: AGENT, sites: Object.fromEntries(entrees.reverse()) };
+}
+
 async function autorise(url) {
   const u = new URL(url);
-  if (!robots.has(u.origin)) {
-    robots.set(
-      u.origin,
-      parSite(u.host, () => obtenir(u.origin + '/robots.txt', { format: 'robots', max: 5e5, delai: 12000 })).then(
-        (r) => (/<html/i.test(r.texte?.slice(0, 500) || '') ? [] : reglesRobots(r.texte)),
-        (err) => {
-          if (err.defi || err.reprise || !err.statut || err.statut >= 500 || [401, 429, 451].includes(err.statut)) throw err;
-          return [];
-        }
-      )
-    );
-  }
+  if (!robots.has(u.origin)) robots.set(u.origin, lireRobots(u));
   const regles = await robots.get(u.origin);
   const cible = u.pathname + u.search;
   let choix = null;
@@ -310,6 +351,11 @@ async function principal() {
   const regles = flux.compilerRegles({ ...lire(path.join(racine, 'data', 'flux', 'regles.json')), paires: lire(path.join(racine, 'data', 'flux', 'paires.json')) });
   const etat = lire(path.join(dossierEtat, 'etat.json'), { sources: {}, vus: {}, attente: [], parJour: {} });
   const nouveauxIntermediaires = versionTLS && etat.versionTLS !== versionTLS;
+  if (etat.robotsCache?.agent === AGENT) {
+    for (const [origine, entree] of Object.entries(etat.robotsCache.sites || {})) {
+      if (entree?.expiration > Date.now() && Array.isArray(entree.regles)) cacheRobots.set(origine, entree);
+    }
+  }
   for (const [origine, reprise] of Object.entries(etat.pausesHTTP || {})) {
     if (reprise > Date.now()) pausesHTTP.set(origine, reprise);
   }
@@ -620,6 +666,7 @@ async function principal() {
   const somme = { examines: 0, retenus: 0, ecartes: 0, proteges: 0, textesLus: 0 };
   for (const [k, v] of Object.entries(etat.parJour)) if (k > depuis7) for (const c of Object.keys(somme)) somme[c] += v[c] || 0;
   etat.pausesHTTP = Object.fromEntries([...pausesHTTP].filter(([, reprise]) => reprise > Date.now()));
+  etat.robotsCache = sauvegardeRobots();
   if (versionTLS) etat.versionTLS = versionTLS;
   ecrire(path.join(dossierEtat, 'etat.json'), etat, true);
   const releve = {
