@@ -12,7 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const { Depot } = require('../lib/depot');
-const { articleActualite, fichesActualites, publicationsActualites } = require('../lib/actualites');
+const { indexActualites } = require('../lib/actualites');
 
 const racine = path.join(__dirname, '..');
 const sortie = path.resolve(process.argv[2] || path.join(racine, '_site'));
@@ -43,16 +43,12 @@ fs.writeFileSync(
 const signaux = path.resolve(process.env.VM_FLUX || path.join(racine, 'data', 'flux', 'etat'), 'signaux.json');
 const avecSignaux = fs.existsSync(signaux);
 if (avecSignaux) fs.copyFileSync(signaux, path.join(sortie, 'data', 'flux.json'));
-fs.writeFileSync(path.join(sortie, 'data', 'actualites.json'), JSON.stringify({
-  ...fichesActualites(instantane.meta, instantane.evenements),
-  ...publicationsActualites(avecSignaux ? JSON.parse(fs.readFileSync(signaux, 'utf8')) : null)
-}));
+const redaction = path.join(racine, 'data', 'actualites');
 const dossierActualites = path.join(sortie, 'data', 'actualites');
 fs.mkdirSync(dossierActualites, { recursive: true });
-for (const evenement of instantane.evenements) {
-  const article = articleActualite(evenement);
-  if (article) fs.writeFileSync(path.join(dossierActualites, article.id + '.json'), JSON.stringify(article));
-}
+const actualites = indexActualites(redaction);
+if (fs.existsSync(redaction)) fs.cpSync(redaction, dossierActualites, { recursive: true });
+fs.writeFileSync(path.join(dossierActualites, 'index.json'), JSON.stringify(actualites));
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.

@@ -1,0 +1,60 @@
+{
+  "id": "banque-du-canada-decembre-2026",
+  "titre": "Le matin où le taux directeur canadien est passé à 2,75 %",
+  "chapeau": "Le 9 décembre, la Banque du Canada a relevé son taux d’un quart de point. Dans le communiqué publié à Ottawa, deux chiffres d’inflation et une révision de la croissance expliquent le dilemme auquel elle faisait face.",
+  "date": "2026-12-09",
+  "rubrique": "Canada · Économie",
+  "image": {
+    "url": "data/actualites/images/banque-du-canada.webp",
+    "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Canada_Building_Ottawa_(1).jpg",
+    "alt": "Le bâtiment de la Banque du Canada à Ottawa en 2007.",
+    "credit": "Colin Rose, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/2.0/"
+  },
+  "sections": [
+    {
+      "titre": "À 9 h 45, le chiffre devient public",
+      "paragraphes": [
+        "Le mercredi 9 décembre 2026, l’avis aux médias fixe à 9 h 45, heure de l’Est, la levée de l’embargo sur le communiqué de la Banque du Canada. Le texte publié ce matin-là annonce une hausse de 25 points de base. Le taux cible du financement à un jour passe de 2,50 % à 2,75 %.",
+        "Le gouverneur Tiff Macklem et la première sous-gouverneure Carolyn Rogers doivent ensuite prendre la parole. Avant même la conférence, le communiqué fournit les raisons que la Banque avance pour justifier sa décision."
+      ]
+    },
+    {
+      "titre": "Une économie plus forte après révision",
+      "paragraphes": [
+        "La Banque revient d’abord sur les comptes nationaux. Des révisions ont relevé les chiffres de croissance pour la première moitié de 2026. L’économie a donc progressé plus vite durant les trois premiers trimestres que les premières estimations ne l’indiquaient.",
+        "Dans la lecture de la Banque, il pourrait rester moins de capacité disponible dans l’économie qu’elle ne le pensait. Le communiqué relève aussi une hausse de l’emploi en novembre après plusieurs mois de faiblesse. Il prévoit cependant un ralentissement au quatrième trimestre, car les nouveaux droits de douane américains freinent les exportations canadiennes."
+      ]
+    },
+    {
+      "titre": "Deux mesures de l’inflation racontent octobre",
+      "paragraphes": [
+        "En octobre, l’indice des prix à la consommation a augmenté de 3,1 % sur un an. Le même indice sans l’essence affiche une hausse de 2,2 %. La Banque indique également que les prix de l’énergie plus bas améliorent les perspectives à court terme.",
+        "Le communiqué regarde ensuite ce qui pourrait pousser les prix dans l’autre sens. La Banque relève une forte hausse des prix à la production et à l’importation et s’attend à ce qu’elle exerce une pression sur les prix payés par les consommateurs. C’est une prévision formulée le jour de la décision. Les prochains chiffres d’inflation permettront de constater ce qui s’est effectivement passé."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "L’avis aux médias fixe l’heure de publication. Le communiqué du 9 décembre établit le nouveau taux et contient l’explication du Conseil de direction. Les chiffres et les perspectives rapportés ici sont ceux que la Banque présente dans ce communiqué."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Décision de politique monétaire du 9 décembre 2026",
+      "auteur": "Banque du Canada",
+      "date": "9 décembre 2026",
+      "url": "https://www.banqueducanada.ca/2026/12/fad-communique-2026-12-09/"
+    },
+    {
+      "titre": "Avis aux médias pour l’annonce du taux directeur",
+      "auteur": "Banque du Canada",
+      "date": "9 décembre 2026",
+      "url": "https://www.banqueducanada.ca/2026/12/annonce-banque-canada-concernant-taux-directeur-2026-12-9/"
+    }
+  ],
+  "inconnus": ["La trajectoire effective des prix et des décisions de taux après l’annonce du 9 décembre."],
+  "tweet": "Le 9 décembre, la Banque du Canada a relevé son taux directeur à 2,75 %. Son communiqué revient sur trois éléments qui ont pesé dans la décision : la croissance révisée, l’emploi et les prix."
+}

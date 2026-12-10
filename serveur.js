@@ -14,7 +14,7 @@ const fs = require('fs');
 const path = require('path');
 const { exec } = require('child_process');
 const { Depot, jourLocal } = require('./lib/depot');
-const { articleActualite, fichesActualites } = require('./lib/actualites');
+const { indexActualites } = require('./lib/actualites');
 
 const args = process.argv.slice(2);
 function option(nom, defaut) {
@@ -309,24 +309,22 @@ function statique(req, res, url) {
     chemin = '\0';
   }
   if (chemin === '/') chemin = '/veille.html'; // le serveur local ouvre le registre de veille
+  if (chemin === '/data/actualites/index.json') {
+    try {
+      return json(res, 200, indexActualites(depot.chemin('actualites')));
+    } catch (err) {
+      console.error(err);
+      return json(res, 500, { erreur: 'Actualités indisponibles' });
+    }
+  }
   const identifiant = /^\/data\/actualites\/([a-z0-9-]+)\.json$/.exec(chemin)?.[1];
   if (identifiant) {
     try {
-      const article = articleActualite(depot.trouver(identifiant)?.evenement);
+      const article = depot.lire(`actualites/${identifiant}.json`, null);
       return article ? json(res, 200, article) : json(res, 404, { erreur: 'Actualité introuvable' });
     } catch (err) {
       console.error(err);
       return json(res, 500, { erreur: 'Actualité indisponible' });
-    }
-  }
-  if (chemin === '/data/actualites.json') {
-    try {
-      const fichier = path.join(process.env.VM_FLUX || depot.chemin('flux', 'etat'), 'actualites.json');
-      const { releve, publications } = fs.existsSync(fichier) ? JSON.parse(fs.readFileSync(fichier, 'utf8')) : { releve: null, publications: [] };
-      return json(res, 200, { ...fichesActualites(depot.meta(), depot.tousEvenements()), releve, publications });
-    } catch (err) {
-      console.error(err);
-      return json(res, 500, { erreur: 'Actualités indisponibles' });
     }
   }
   // La liste d'autorisation s'applique au chemin une fois résolu : « /assets/../data/perso.json »
@@ -338,7 +336,7 @@ function statique(req, res, url) {
   const autorise = !chemin.includes('\0') && (
     relatif === 'index.html' || relatif === 'veille.html' ||
     /^data\/histoire\/[a-z0-9-]+\.json$/.test(relatif) ||
-    /^data\/histoire\/images\/[a-z0-9-]+\.(?:jpe?g|png|webp)$/.test(relatif) ||
+    /^data\/(?:histoire|actualites)\/images\/[a-z0-9-]+\.(?:jpe?g|png|webp)$/.test(relatif) ||
     /^assets\/[^/]+$/.test(relatif)
   );
   if (!autorise) {

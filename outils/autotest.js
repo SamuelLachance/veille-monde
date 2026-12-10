@@ -73,8 +73,8 @@ async function attendreServeur() {
     verifier('les données personnelles ne sont pas servies', (await fetch(BASE + '/assets/..%2Fdata%2Fmeta.json')).status === 404);
     verifier('la copie data.js n’est pas servie', (await fetch(BASE + '/data/data.js')).status === 404);
     verifier('l’inclusion par un autre site est interdite', page.headers.get('cross-origin-resource-policy') === 'same-origin');
-    const actualites = await appel('GET', '/data/actualites.json');
-    verifier('les actualités sont disponibles sans relevé local', actualites.code === 200 && actualites.donnees.fiches.length === 0 && actualites.donnees.publications.length === 0);
+    const actualites = await appel('GET', '/data/actualites/index.json');
+    verifier('les actualités sont disponibles sans relevé local', actualites.code === 200 && actualites.donnees.length === 0);
 
     const fiche = {
       date: '2026-01-02',
@@ -101,9 +101,18 @@ async function attendreServeur() {
       france.code === 201 && evF.veille === 'france' && evF.province === 'IDF' && evF.pays === 'France' && evF.territoire === 'interieur',
       JSON.stringify(evF && { veille: evF.veille, province: evF.province, pays: evF.pays, territoire: evF.territoire })
     );
-    const article = await appel('GET', `/data/actualites/${evF.id}.json`);
-    verifier('une actualité expose son document d’origine', article.code === 200 && article.donnees.documents[0]?.url === 'https://example.org/fr');
-    verifier('une fiche sans document d’origine ne paraît pas dans les actualités', (await appel('GET', `/data/actualites/${id}.json`)).code === 404);
+    verifier('les fiches du registre ne deviennent pas des articles', (await appel('GET', `/data/actualites/${evF.id}.json`)).code === 404);
+    const redaction = path.join(temp, 'actualites');
+    fs.mkdirSync(redaction);
+    fs.writeFileSync(path.join(redaction, 'article-test.json'), JSON.stringify({
+      id: 'article-test', titre: 'Article de vérification', date: '2026-03-04', chapeau: 'Un récit documenté.',
+      sections: [{ titre: 'Les faits', paragraphes: ['Le récit.'] }, { titre: 'Comment on le sait', paragraphes: ['Le document établit le fait.'] }],
+      documents: [{ titre: 'Document officiel', url: 'https://example.org/fr' }]
+    }));
+    const indexEditorial = await appel('GET', '/data/actualites/index.json');
+    const article = await appel('GET', '/data/actualites/article-test.json');
+    verifier('un récit rédigé et ses sources sont servis', indexEditorial.donnees[0]?.id === 'article-test' &&
+      article.code === 200 && article.donnees.documents[0]?.url === 'https://example.org/fr');
     const quebecEnFrance = await appel('POST', '/api/evenements', { ...ficheFrance, titre: 'Province QC sous France', province: 'QC' });
     const evQ = quebecEnFrance.donnees && quebecEnFrance.donnees.evenement;
     verifier(
