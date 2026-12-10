@@ -17,6 +17,7 @@
 const fs = require('fs');
 const os = require('os');
 const path = require('path');
+const tls = require('tls');
 const { execFile } = require('child_process');
 const flux = require('../lib/flux');
 const { publicationsActualites } = require('../lib/actualites');
@@ -40,6 +41,20 @@ const MAX_PAGES = Number(option('max-pages', 800));
 const DEPUIS = option('depuis', '2026-11-13');
 const LIMITE_MS = Number(option('minutes', 12)) * 60000;
 const AGENT = 'VeilleMonde-collecteur/1.0';
+const AGENT_CHROME = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36';
+const LANGUE_HTTP = 'fr-CA';
+const ACCEPT_CHROME = 'text/html,application/xhtml+xml,application/xml;q=0.9,image/jxl,image/avif,image/webp,image/apng,*/*;q=0.8,application/signed-exchange;v=b3;q=0.7';
+const ACCEPT_XML = 'application/rss+xml,application/atom+xml,application/xml,text/xml;q=0.9,*/*;q=0.2';
+const ACCEPT_JSON = 'application/json,*/*;q=0.2';
+const ACCEPT_PAR_TYPE = {
+  robots: 'text/plain,*/*;q=0.1',
+  rss: ACCEPT_XML,
+  atom: ACCEPT_XML,
+  sitemap: ACCEPT_XML,
+  json: ACCEPT_JSON,
+  jsonauto: ACCEPT_JSON
+};
+const ERREURS_TRANSITOIRES = new Set(['ECONNRESET', 'EAI_AGAIN', 'ETIMEDOUT', 'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_SOCKET']);
 const GARDE_JOURS = 120;
 const GARDE_VUS_JOURS = 400;
 const ESSAIS_PAGE = 4;
@@ -88,17 +103,38 @@ function parSite(hote, travail) {
   return suite;
 }
 
-async function obtenir(url, { entetes = {}, max = 8e6, delai = 25000 } = {}) {
+async function obtenir(url, options = {}) {
+  const fin = Date.now() + (options.delai || 25000);
+  try {
+    return await obtenirUneFois(url, options);
+  } catch (err) {
+    if (!ERREURS_TRANSITOIRES.has(err.code) || fin - Date.now() < 4000) throw err;
+    await attendre(1500);
+    return obtenirUneFois(url, { ...options, delai: Math.max(1, fin - Date.now()) });
+  }
+}
+
+async function obtenirUneFois(url, { entetes = {}, format = '', max = 8e6, delai = 25000 } = {}) {
   const controle = new AbortController();
   const minuterie = setTimeout(() => controle.abort(), delai);
   try {
-    const r = await fetch(url, { headers: { 'user-agent': AGENT, accept: 'text/html,application/xhtml+xml,application/rss+xml,application/atom+xml,application/xml;q=0.9,*/*;q=0.8', ...entetes }, redirect: 'follow', signal: controle.signal });
+    const r = await fetch(url, {
+      headers: {
+        'user-agent': AGENT_CHROME + ' ' + AGENT,
+        'accept-language': LANGUE_HTTP,
+        accept: ACCEPT_PAR_TYPE[format] || ACCEPT_CHROME,
+        ...entetes
+      },
+      redirect: 'follow',
+      signal: controle.signal
+    });
     if (r.status === 304) return { statut: 304 };
-    if (!r.ok || r.headers.get('cf-mitigated') === 'challenge') {
+    const defi = r.headers.get('cf-mitigated') === 'challenge';
+    if (!r.ok || defi) {
       const statut = r.ok ? 403 : r.status;
       await r.body?.cancel().catch(() => {});
       throw Object.assign(new Error(`HTTP ${statut}`), {
-        statut,
+        statut, defi,
         reprise: dateReprise(r.headers.get('retry-after')),
         definitif: [401, 403, 451].includes(statut)
       });
@@ -122,7 +158,7 @@ async function obtenir(url, { entetes = {}, max = 8e6, delai = 25000 } = {}) {
     return { statut: r.status, texte, brut, type, etag: r.headers.get('etag'), modifie: r.headers.get('last-modified'), url: r.url };
   } catch (err) {
     if (err.name === 'AbortError') throw new Error('délai dépassé');
-    if (err.cause && err.cause.code) throw new Error(err.cause.code);
+    if (err.cause?.code) throw Object.assign(new Error(err.cause.code, { cause: err }), { code: err.cause.code });
     throw err;
   } finally {
     clearTimeout(minuterie);
@@ -157,9 +193,12 @@ async function autorise(url) {
   if (!robots.has(u.origin)) {
     robots.set(
       u.origin,
-      parSite(u.host, () => obtenir(u.origin + '/robots.txt', { max: 5e5, delai: 12000 })).then(
-        (r) => (/<html/i.test(r.texte.slice(0, 500)) ? [] : reglesRobots(r.texte)),
-        () => []
+      parSite(u.host, () => obtenir(u.origin + '/robots.txt', { format: 'robots', max: 5e5, delai: 12000 })).then(
+        (r) => (/<html/i.test(r.texte?.slice(0, 500) || '') ? [] : reglesRobots(r.texte)),
+        (err) => {
+          if (err.defi || err.reprise || !err.statut || err.statut >= 500 || [401, 429, 451].includes(err.statut)) throw err;
+          return [];
+        }
       )
     );
   }
@@ -223,6 +262,12 @@ async function enParallele(liste, n, travail) {
 }
 
 async function principal() {
+  if (typeof tls.setDefaultCACertificates === 'function') {
+    // Certains serveurs omettent leurs intermédiaires. La validation du certificat et du nom d'hôte reste active.
+    const pem = fs.readFileSync(path.join(racine, 'data', 'flux', 'intermediaires-tls.pem'), 'utf8');
+    const intermediaires = pem.match(/-----BEGIN CERTIFICATE-----[\s\S]+?-----END CERTIFICATE-----/g) || [];
+    tls.setDefaultCACertificates([...tls.getCACertificates('default'), ...intermediaires]);
+  }
   const config = lire(path.join(racine, 'data', 'flux', 'sources.json'));
   if (!config) throw new Error('data/flux/sources.json absent');
   // Chaînes publiques : lues par outils/videos.js, sans demande de plus ici.
@@ -298,10 +343,16 @@ async function principal() {
         return;
       }
       if (!(await autorise(s.url))) throw new Error('robots.txt interdit ce flux');
+      const profil = flux.empreinte([AGENT_CHROME, AGENT, LANGUE_HTTP, ACCEPT_PAR_TYPE[s.type] || ACCEPT_CHROME].join('\n'));
+      if (e.profil !== profil) {
+        e.profil = profil;
+        delete e.etag;
+        delete e.modifie;
+      }
       const entetes = {};
       if (e.etag) entetes['if-none-match'] = e.etag;
       if (e.modifie) entetes['if-modified-since'] = e.modifie;
-      const r = await parSite(new URL(s.url).host, () => obtenir(s.url, { entetes, max: 2.5e7, delai: 40000 }));
+      const r = await parSite(new URL(s.url).host, () => obtenir(s.url, { entetes, format: s.type, max: 2.5e7, delai: 40000 }));
       // Première lecture d'une source : seulement les quatre derniers jours, pour ne pas noyer les nouveautés.
       const premiere = !e.succes && !e.essaiAvant;
       if (r.statut === 304) return reussi();
@@ -332,7 +383,7 @@ async function principal() {
       e.erreur = String(err.message).slice(0, 160);
       e.statutErreur = err.statut;
       delete e.reprise;
-      if ([401, 403, 429, 451].includes(err.statut)) {
+      if (err.reprise || [401, 403, 429, 451].includes(err.statut)) {
         const heures = Math.min(24, 2 ** Math.min(e.echecs - 1, 6) / 2);
         const pause = Math.max(heures * 60, s.minutes || 15) * 60000;
         e.reprise = new Date(Math.max(Date.now() + pause, err.reprise || 0)).toISOString();
