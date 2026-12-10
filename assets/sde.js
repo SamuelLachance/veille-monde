@@ -262,6 +262,7 @@
       h('div', { class: 'art-corps' },
         h('article', { class: 'texte' },
           recit.map((s, i) => h('section', { id: ancre(i) }, h('h2', null, s.titre), (s.paragraphes || []).map((p) => h('p', null, p)))),
+          (a.voirAussi || []).filter((v) => /^#\/[a-z0-9/-]+$/.test(v.href || '')).map((v) => h('p', { class: 'voir-aussi' }, h('a', { href: v.href }, v.titre + ' →'))),
           h('div', { class: 'ornement', 'aria-hidden': 'true' }, '❦ ❦ ❦'),
           sources.length || (a.documents || []).length
             ? h('aside', { class: 'sources', id: 'sources' },

@@ -249,3 +249,4 @@ a.cal-jour:hover { background: var(--papier-2); }
   .cal-nb { display: none; }
   .cal-jour strong { font-size: 18px; }
 }
+.voir-aussi { font-family: var(--serif); font-size: 20px; margin: 32px 0 0; }
