@@ -4,7 +4,14 @@
   "chapeau": "En 2025, l’État, la sécurité sociale et les collectivités locales ont dépensé 1 714 milliards d’euros, pour 1 562,5 milliards de recettes. Pour 2026, le budget de l’État prévoit 593,9 milliards de crédits : ce dossier montre où ils vont, mission par mission.",
   "date": "2026-12-10",
   "rubrique": "France · Finances publiques",
-  "image": null,
+  "image": {
+    "url": "data/politique/images/comptes-publics-france.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_75012_Pont_de_Bercy_Minist%C3%A8re_des_Finances_20100801.jpg",
+    "alt": "Le pont de Bercy et les bâtiments du ministère des Finances, à Paris, en 2010.",
+    "credit": "besopha (Flickr), Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
   "sections": [
     {
       "titre": "En 2025, les dépenses dépassent les recettes d’environ 152 milliards",
@@ -13,7 +20,7 @@
         "En 2025, elles ont dépensé 1 714,1 milliards, soit 57,3 % du produit intérieur brut (PIB). Le PIB mesure la richesse produite dans le pays en une année. Ces chiffres viennent de l’Institut national de la statistique et des études économiques (Insee).",
         "Elles ont perçu 1 562,5 milliards de recettes, soit 52,2 % du PIB. L’écart est le déficit public. Selon le rapport de l’Assemblée nationale, il vaut 151,6 milliards. Selon l’Observatoire des finances et de la gestion publique locales (OFGL), il vaut 152,5 milliards.",
         "Ce déficit s’ajoute à la dette. En 2024, il était plus élevé : 169,1 milliards, soit 5,8 % du PIB.",
-        "Dans les tableaux, Md€ signifie milliards d’euros et M€ millions d’euros. Les montants par habitant utilisent la population de référence de l’Insee, soit 68,09 millions de personnes hors Mayotte. Les montants par foyer fiscal utilisent les 42,1 millions de déclarations de revenus de 2025. Ces chiffres viennent de la Direction générale des finances publiques (DGFiP). Les totaux sont calculés sur les montants exacts : la somme de montants arrondis peut différer du total publié de 0,01 à 0,1 Md€.",
+        "Dans les tableaux, Md€ signifie milliards d’euros et M€ millions d’euros. Les montants par habitant utilisent la population de référence de l’Insee, soit 68,09 millions de personnes hors Mayotte. Les montants par foyer fiscal utilisent les 42,1 millions de déclarations de revenus de 2025. Ces chiffres viennent de la Direction générale des finances publiques (DGFiP). Les totaux sont calculés sur les montants exacts : la somme de montants arrondis peut différer du total publié de 0,01 à 0,1 Md€.",
         "Les grands totaux, en 2025 sauf mention :\n| Indicateur | Montant | Part du PIB | Par habitant | Par foyer fiscal |\n|---|---|---|---|---|\n| Dépenses des administrations publiques, 2025 | 1 714,1 Md€ | 57,3 % | 25 173 € | 40 715 € |\n| Recettes des administrations publiques, 2025 | 1 562,5 Md€ | 52,2 % | 22 946 € | 37 114 € |\n| Déficit public, rapport de l’Assemblée nationale (tome I), 2025 | 151,6 Md€ | 5,1 % | 2 226 € | 3 601 € |\n| Déficit public, OFGL, 2025 | 152,5 Md€ | 5,1 % | 2 240 € | 3 622 € |\n| Dette brute, estimation, 2025 | environ 3 460 Md€ | 115,7 % | environ 50 800 € | environ 82 000 € |\n| Budget de l’État, crédits de paiement, loi 2026 | 593,89 Md€ | – | 8 722 € | 14 107 € |",
         "Le budget de l’État ne couvre qu’une partie de ces dépenses. Le reste relève de la sécurité sociale et des collectivités locales."
       ]
@@ -22,12 +29,22 @@
       "titre": "D’où vient l’argent : impôts, cotisations et autres recettes",
       "paragraphes": [
         "Les administrations publiques tirent l’essentiel de leurs recettes des prélèvements obligatoires. Ce sont les impôts et les cotisations sociales.",
-        "En 2025, ces prélèvements atteignent 43,6 % du PIB. Le reste des recettes, soit 8,6 points de PIB, vient d’autres sources. Leur détail ne figure pas dans les documents consultés.",
+        "En 2025, ces prélèvements atteignent 43,6 % du PIB. Le projet 2027 les estime à 43,9 % du PIB en 2026 et à 44,2 % en 2027. Le reste des recettes, soit 8,6 points de PIB en 2025, vient d’autres sources. Leur détail ne figure pas dans les documents consultés.",
         "Pour l’État, le projet de loi de finances 2027 prévoit 375,7 milliards d’impôts et de taxes. Il ajoute 16,0 milliards de recettes qui ne sont pas des impôts.",
         "Une partie des recettes fiscales de l’État n’arrive pas au budget. L’Union européenne en reçoit 30,9 milliards, et les collectivités locales 43,1 milliards.",
         "Ces 43,1 milliards ne comprennent pas le fonds de compensation de la taxe sur la valeur ajoutée (FCTVA). Ce fonds rembourse aux collectivités une partie de la taxe qu’elles paient.",
         "La sécurité sociale, elle, vit surtout de cotisations. Ses régimes de base couvrent la maladie, la retraite, la famille, les accidents du travail et l’autonomie. En 2025, ils ont reçu 643,8 milliards de recettes nettes.",
-        "Recettes de l’État, selon le projet de loi de finances 2027 :\n| Recette de l’État, projet 2027 | Montant | Par habitant |\n|---|---|---|\n| Impôts et taxes | 375,70 Md€ | 5 517 € |\n| Recettes qui ne sont pas des impôts | 16,00 Md€ | 235 € |\n| Prélèvement au profit de l’Union européenne (retenu avant le budget de l’État) | 30,90 Md€ | 454 € |\n| Prélèvements au profit des collectivités, hors FCTVA (retenus avant le budget de l’État) | 43,10 Md€ | 633 € |"
+        "Recettes de l’État, selon le projet de loi de finances 2027 :\n| Recette de l’État, projet 2027 | Montant | Par habitant |\n|---|---|---|\n| Impôts et taxes | 375,69 Md€ | 5 518 € |\n| Recettes qui ne sont pas des impôts | 16,00 Md€ | 235 € |\n| Prélèvement au profit de l’Union européenne (retenu avant le budget de l’État) | 30,90 Md€ | 454 € |\n| Prélèvements au profit des collectivités, hors FCTVA (retenus avant le budget de l’État) | 43,10 Md€ | 633 € |"
+      ]
+    },
+    {
+      "titre": "L’impôt sur le revenu et la TVA rapportent chacun près de 100 milliards en 2026",
+      "paragraphes": [
+        "La loi de finances 2026 est votée. Le projet 2027 ne l’est pas encore.",
+        "Recettes fiscales nettes de l’État, en milliards d’euros :\n| Impôt | Loi 2026 (Md€) | Projet 2027 (Md€) | Variation | Par habitant, 2027 |\n|---|---|---|---|---|\n| Impôt sur le revenu | 99,84 | 102,50 | 2,7 % | 1 505 € |\n| Impôt sur les sociétés, y compris contributions assimilées | 63,91 | 60,49 | −5,4 % | 888 € |\n| Taxe sur la valeur ajoutée nette | 99,81 | 107,02 | 7,2 % | 1 572 € |\n| Accises sur les énergies | 25,29 | 23,46 | −7,2 % | 345 € |\n| Enregistrement, timbre et autres contributions indirectes | 42,91 | 42,65 | −0,6 % | 626 € |\n| Autres impôts directs et taxes assimilées | 39,89 | 45,02 | 12,9 % | 661 € |\n| Autres impôts directs perçus par rôles | 2,41 | 2,42 | 0,3 % | 36 € |\n| Remboursements et dégrèvements d’impôts d’État | −10,46 | −7,87 | – | −116 € |\n| Total des recettes fiscales nettes | 363,60 | 375,69 | 3,3 % | 5 518 € |",
+        "L’impôt sur le revenu et la TVA sont les deux plus gros postes, dans les deux textes.",
+        "La TVA nette progresse de 7,2 % dans le projet 2027. L’impôt sur les sociétés recule de 5,4 %.",
+        "Au total, les recettes fiscales nettes progressent de 3,3 %, pour 375,7 milliards. Les montants sont nets : la ligne des remboursements, en négatif, est déduite du total."
       ]
     },
     {
@@ -39,7 +56,7 @@
         "Pour 2026, la loi de finances fixe 593,9 milliards de CP, pour 620 milliards d’AE. Le projet pour 2027 prévoit 615,1 milliards de CP, soit 3,6 % de plus.",
         "Les 33 missions, classées par montant de crédits de paiement de 2026 :\n| Mission | Loi 2026 (Md€) | Part du total | Par habitant | Projet 2027 (Md€) | Variation |\n|---|---|---|---|---|---|\n| Remboursements et dégrèvements | 145,60 | 24,5 % | 2 138 € | 144,51 | −0,8 % |\n| Enseignement scolaire | 89,62 | 15,1 % | 1 316 € | 90,86 | 1,4 % |\n| Défense | 66,48 | 11,2 % | 976 € | 73,15 | 10,0 % |\n| Engagements financiers de l’État | 60,34 | 10,2 % | 886 € | 74,45 | 23,4 % |\n| Recherche et enseignement supérieur | 31,63 | 5,3 % | 465 € | 32,05 | 1,3 % |\n| Solidarité, insertion et égalité des chances | 31,28 | 5,3 % | 459 € | 32,19 | 2,9 % |\n| Sécurités | 25,84 | 4,4 % | 380 € | 26,64 | 3,1 % |\n| Écologie, développement et mobilité durables | 22,76 | 3,8 % | 334 € | 23,41 | 2,9 % |\n| Cohésion des territoires | 22,57 | 3,8 % | 331 € | 22,51 | −0,2 % |\n| Travail, emploi et administration des ministères sociaux | 20,82 | 3,5 % | 306 € | 18,85 | −9,5 % |\n| Justice | 12,97 | 2,2 % | 190 € | 13,43 | 3,6 % |\n| Gestion des finances publiques et lutte contre les fraudes | 11,02 | 1,9 % | 162 € | 11,08 | 0,6 % |\n| Régimes sociaux et de retraite | 6,07 | 1,0 % | 89 € | 6,27 | 3,4 % |\n| Administration générale et territoriale de l’État | 5,08 | 0,9 % | 75 € | 5,52 | 8,6 % |\n| Investir pour la France de 2030 | 4,40 | 0,7 % | 65 € | 4,00 | −9,0 % |\n| Agriculture et alimentation | 4,13 | 0,7 % | 61 € | 3,58 | −13,1 % |\n| Relations avec les collectivités territoriales | 3,96 | 0,7 % | 58 € | 3,99 | 0,8 % |\n| Culture | 3,74 | 0,6 % | 55 € | 3,65 | −2,5 % |\n| Aide publique au développement | 3,57 | 0,6 % | 52 € | 3,17 | −11,2 % |\n| Économie | 3,51 | 0,6 % | 52 € | 3,50 | −0,4 % |\n| Action extérieure de l’État | 3,45 | 0,6 % | 51 € | 3,46 | 0,3 % |\n| Outre-mer | 3,28 | 0,6 % | 48 € | 3,74 | 14,1 % |\n| Immigration, asile et intégration | 2,13 | 0,4 % | 31 € | 2,09 | −2,0 % |\n| Santé | 1,89 | 0,3 % | 28 € | 1,77 | −6,3 % |\n| Monde combattant, mémoire et liens avec la Nation | 1,73 | 0,3 % | 25 € | 1,60 | −7,4 % |\n| Sport, jeunesse et vie associative | 1,26 | 0,2 % | 18 € | 1,25 | −0,6 % |\n| Pouvoirs publics | 1,14 | 0,2 % | 17 € | 1,16 | 1,7 % |\n| Direction de l’action du Gouvernement | 1,05 | 0,2 % | 15 € | 0,97 | −8,2 % |\n| Conseil et contrôle de l’État | 0,87 | 0,1 % | 13 € | 0,86 | −0,9 % |\n| Médias, livre et industries culturelles | 0,70 | 0,1 % | 10 € | 0,71 | 1,4 % |\n| Transformation et fonction publiques | 0,52 | 0,1 % | 8 € | 0,52 | −0,4 % |\n| Crédits non répartis | 0,48 | 0,1 % | 7 € | 0,19 | −61,1 % |\n| Dotation au mécanisme européen de stabilité | non listée | – | – | 0,00 | – |\n| Total du budget général | 593,89 | 100,0 % | 8 722 € | 615,14 | 3,6 % |",
         "Dix missions représentent 87,0 % du total. Les deux plus importantes sont les remboursements d’impôts, avec 145,6 milliards, et l’enseignement scolaire, avec 89,6 milliards.",
-        "La dotation au mécanisme européen de stabilité n’est pas une mission dans la loi 2026 : elle n’y figure qu’à zéro, comme programme des engagements financiers. Elle vaut zéro dans le projet 2027.",
+        "La dotation au mécanisme européen de stabilité n’est pas une mission dans la loi 2026 : elle n’y figure qu’à zéro, comme programme des engagements financiers. Elle vaut zéro dans le projet 2027.",
         "La plus forte hausse en euros concerne la mission engagements financiers de l’État, avec 14,1 milliards de plus. Vient ensuite la défense, avec 6,7 milliards.",
         "Le travail et l’emploi reculent le plus, de 2,0 milliards."
       ]
@@ -177,8 +194,9 @@
         "Le plus gros CAS est celui des pensions : 69,9 milliards en 2026 et 69,8 milliards en 2027. Il paie les retraites des agents de l’État et des militaires.",
         "Les CCF atteignent 161,9 milliards dans le projet 2027. La plus grosse ligne, 147,5 milliards, correspond à des avances sur des impôts qui reviennent aux collectivités.",
         "Ce sont des impôts versés d’avance aux collectivités.",
-        "Les CCF de 2026 sont incomplets dans les documents consultés. Il manque 1,66 milliard de crédits de paiement, pour des prêts.",
-        "Comptes spéciaux et budgets annexes, en milliards d’euros de crédits de paiement :\n| Compte (crédits de paiement, Md€) | Loi 2026 | Projet 2027 |\n|---|---|---|\n| Comptes d’affectation spéciale (CAS), total | 78,09 | 75,47 |\n| dont pensions (retraites des agents de l’État et des militaires) | 69,93 | 69,80 |\n| dont participations financières de l’État | 5,38 | 3,01 |\n| dont contrôle de la circulation et du stationnement routiers | 1,93 | 1,94 |\n| dont gestion du patrimoine immobilier de l’État | 0,32 | 0,20 |\n| dont aides aux collectivités pour l’électrification rurale | 0,36 | 0,36 |\n| dont développement agricole et rural | 0,17 | 0,16 |\n| Comptes de concours financiers (CCF), total | partiel : 149,06 | 161,86 |\n| dont avances aux collectivités (articles 73, 74 et 76 de la Constitution) | 135,90 | 147,48 |\n| dont prêts et avances à divers services publics | 9,30 | 9,42 |\n| dont avances à l’audiovisuel public | 3,86 | 3,82 |\n| dont prêts à des États étrangers | non relevé | 0,79 |\n| dont prêts et avances à des particuliers ou à des organismes privés | non relevé | 0,35 |\n| dont accords monétaires et Union monétaire d’Afrique centrale | 0,00 | 0,00 |\n| Budgets annexes, total | non relevé | 2,77 |\n| dont contrôle et exploitation aériens | non relevé | 2,62 |\n| dont publications officielles et information administrative | non relevé | 0,15 |"
+        "Les CCF de 2026 atteignent 150,72 milliards de crédits de paiement, et 150,24 milliards d’autorisations d’engagement. Les prêts aux États étrangers pèsent 1,14 milliard en crédits de paiement. Les prêts aux particuliers et aux organismes privés pèsent 0,52 milliard. Ces deux lignes totalisent 1,66 milliard de crédits de paiement et 1,18 milliard d’autorisations d’engagement.",
+        "Les budgets annexes de 2026 totalisent 2,57 milliards de crédits de paiement. Le contrôle et l’exploitation aériens en reçoit 2,43 milliards.",
+        "Comptes spéciaux et budgets annexes, en milliards d’euros de crédits de paiement :\n| Compte (crédits de paiement, Md€) | Loi 2026 | Projet 2027 |\n|---|---|---|\n| Comptes d’affectation spéciale (CAS), total | 78,09 | 75,47 |\n| dont pensions (retraites des agents de l’État et des militaires) | 69,93 | 69,80 |\n| dont participations financières de l’État | 5,38 | 3,01 |\n| dont contrôle de la circulation et du stationnement routiers | 1,93 | 1,94 |\n| dont gestion du patrimoine immobilier de l’État | 0,32 | 0,20 |\n| dont aides aux collectivités pour l’électrification rurale | 0,36 | 0,36 |\n| dont développement agricole et rural | 0,17 | 0,16 |\n| Comptes de concours financiers (CCF), total | 150,72 | 161,86 |\n| dont avances aux collectivités (articles 73, 74 et 76 de la Constitution) | 135,90 | 147,48 |\n| dont prêts et avances à divers services publics | 9,30 | 9,42 |\n| dont avances à l’audiovisuel public | 3,86 | 3,82 |\n| dont prêts à des États étrangers | 1,14 | 0,79 |\n| dont prêts et avances à des particuliers ou à des organismes privés | 0,52 | 0,35 |\n| dont accords monétaires et Union monétaire d’Afrique centrale | 0,00 | 0,00 |\n| Budgets annexes, total | 2,57 | 2,77 |\n| dont contrôle et exploitation aériens | 2,43 | 2,62 |\n| dont publications officielles et information administrative | 0,15 | 0,15 |"
       ]
     },
     {
@@ -186,10 +204,11 @@
       "paragraphes": [
         "Chaque déficit s’ajoute à la dette, qui doit être empruntée puis remboursée avec ses intérêts.",
         "En 2025, la dette brute des administrations publiques atteint 115,7 % du PIB. La dette nette, qui retire les actifs financiers détenus, atteint 108,5 %.",
+        "Le projet 2027 prévoit une dette brute de 119,3 % du PIB fin 2026, puis de 121,7 % fin 2027. Le déficit public atteindrait 5,4 % du PIB en 2026 et 5,0 % en 2027.",
         "Les documents consultés ne donnent pas la dette en euros. Le calcul suivant donne une estimation. Les dépenses de 1 714 milliards représentent 57,3 % du PIB. Le PIB serait donc d’environ 2 990 milliards.",
         "La dette brute serait alors d’environ 3 460 milliards, soit environ 50 800 € par habitant.",
         "La charge de la dette de l’État regroupe les intérêts et les frais liés aux emprunts. Elle passe de 58,6 à 72,4 milliards, soit 23,5 % de plus.",
-        "Les chiffres de la dette et de sa charge :\n| Indicateur | Valeur | Année ou version |\n|---|---|---|\n| Dette brute des administrations publiques | 115,7 % du PIB | 2025 |\n| Dette nette des administrations publiques | 108,5 % du PIB | 2025 |\n| Dette brute, estimation en milliards d’euros | environ 3 460 Md€ | calcul à partir du PIB (voir texte) |\n| Charge de la dette de l’État (programme 117) | 58,62 Md€ | loi de finances 2026 |\n| Charge de la dette de l’État (programme 117) | 72,37 Md€ | projet 2027 |\n| Intérêts de l’ensemble des administrations publiques | 65,8 Md€ | 2025 |\n| Solde général du budget de l’État | −156,4 Md€ | projet 2027 |\n| Solde budgétaire de l’État, révisé | −137,2 Md€ | 2026 |",
+        "Les chiffres de la dette et de sa charge :\n| Indicateur | Valeur | Année ou version |\n|---|---|---|\n| Dette brute des administrations publiques | 115,7 % du PIB | 2025 |\n| Dette nette des administrations publiques | 108,5 % du PIB | 2025 |\n| Dette brute des administrations publiques, fin 2026 | 119,3 % du PIB | prévision, projet 2027 (article liminaire) |\n| Dette brute des administrations publiques, fin 2027 | 121,7 % du PIB | prévision, projet 2027 (article liminaire) |\n| Dette brute, estimation en milliards d’euros | environ 3 460 Md€ | calcul à partir du PIB (voir texte) |\n| Charge de la dette de l’État (programme 117) | 58,62 Md€ | loi de finances 2026 |\n| Charge de la dette de l’État (programme 117) | 72,37 Md€ | projet 2027 |\n| Intérêts de l’ensemble des administrations publiques | 65,8 Md€ | 2025 |\n| Solde général du budget de l’État | −156,4 Md€ | projet 2027 |\n| Solde budgétaire de l’État, révisé | −137,2 Md€ | 2026 |",
         "Programmes de la mission engagements financiers de l’État, en milliards d’euros :\n| Programme | Loi 2026 (Md€) | Projet 2027 (Md€) |\n|---|---|---|\n| Charge de la dette et trésorerie de l’État (crédits évaluatifs) | 58,62 | 72,37 |\n| Appels en garantie de l’État (crédits évaluatifs) | 0,79 | 1,12 |\n| Charge de la dette de SNCF Réseau (gestionnaire du réseau ferré) reprise par l’État (crédits évaluatifs) | 0,66 | 0,56 |\n| Fonds de soutien relatif aux prêts et contrats financiers structurés à risque | 0,18 | 0,18 |\n| Épargne | 0,10 | 0,08 |\n| Dotation au mécanisme européen de stabilité | 0,00 | – |\n| Augmentation de capital de la Banque européenne d’investissement | 0,00 | – |\n| Soutien financier au nouveau nucléaire français | – | 0,14 |\n| Total de la mission | 60,34 | 74,45 |",
         "Au total, la mission engagements financiers de l’État pèse 60,3 milliards en 2026 et 74,5 milliards en 2027. Les intérêts pèsent aussi dans les dépenses de l’ensemble des administrations publiques : 65,8 milliards en 2025.",
         "Le solde général du budget de l’État serait de −156,4 milliards dans le projet 2027. La prévision révisée pour 2026 est de −137,2 milliards."
@@ -210,14 +229,29 @@
         "La branche famille est excédentaire : 1,2 milliard en 2025, puis 2,1 milliards prévus en 2027.",
         "La vieillesse, hors fonds de solidarité, perd 7,1 milliards en 2025 et 8,7 milliards en 2027.",
         "Les prévisions de 2026 et 2027 datent d’octobre 2026. Elles ne sont pas les objectifs votés dans la loi de financement pour 2026.",
-        "Les produits et les charges par branche ne se somment pas au total. L’écart atteint environ 18,8 milliards en 2025. Les soldes par branche, eux, s’additionnent à 1 million d’euros près."
+        "Les produits et les charges par branche ne se somment pas au total. L’écart atteint environ 18,8 milliards en 2025. La loi pour 2026 précise que son total exclut les transferts entre branches. Les soldes par branche, eux, s’additionnent à 1 million d’euros près."
+      ]
+    },
+    {
+      "titre": "Sécurité sociale 2026 : la loi fixe 684,2 milliards de dépenses",
+      "paragraphes": [
+        "La loi de financement de la sécurité sociale pour 2026 fixe les dépenses de chaque branche. L’Assemblée nationale l’a adoptée définitivement le 16 décembre 2025.",
+        "Le total, hors transferts entre branches, s’élève à 684,2 milliards. La branche maladie en représente 271,3, soit la plus grande part.",
+        "Le tableau compare ces objectifs aux prévisions de la CCSS d’octobre 2026.\nDépenses et soldes de la sécurité sociale, en milliards d’euros, 2026 :\n| Branche | Dépenses votées (Md€) | Dépenses prévues par la CCSS (Md€) | Écart (Md€) | Solde voté (Md€) | Solde prévu par la CCSS (Md€) |\n|---|---|---|---|---|---|\n| Maladie | 271,3 | 271,0 | −0,3 | −13,8 | −11,7 |\n| AT-MP (accidents du travail et maladies professionnelles) | 18,0 | 18,2 | 0,2 | −1,0 | −1,3 |\n| Vieillesse (hors fonds de solidarité) | 310,4 | 310,5 | 0,1 | −4,6 | −8,0 |\n| Famille | 59,7 | 59,1 | −0,6 | 0,4 | 0,3 |\n| Autonomie | 43,6 | 43,3 | −0,3 | −0,4 | −0,3 |\n| Total, hors transferts entre branches | 684,2 | 683,1 | −1,1 | −19,4 | −21,0 |",
+        "Pour la maladie, l’article 108 fixe 271,4 milliards, contre 271,3 dans le tableau d’équilibre de l’article 47.",
+        "La somme des branches atteint 703,0 milliards. L’écart de 18,8 milliards vient des transferts entre branches, que le total exclut.",
+        "Pour l’ensemble, la CCSS prévoit 683,1 milliards de dépenses, sous l’objectif. Elle prévoit aussi 662,1 milliards de recettes, contre 664,8 dans la loi.",
+        "Le déficit prévu atteint donc 21,0 milliards, contre 19,4 milliards voté. La vieillesse et les accidents du travail dépassent légèrement leur objectif.",
+        "L’objectif national de dépenses d’assurance maladie, ou Ondam, est fixé à 274,4 milliards pour 2026. Il regroupe notamment les soins de ville, les établissements de santé et les établissements pour personnes âgées ou handicapées.",
+        "Les soins de ville reçoivent le plus : 117,5 milliards, soit 42,8 % de l’Ondam.\nSous-objectifs de l’Ondam, en milliards d’euros :\n| Sous-objectif | 2025 rectifié (Md€) | 2026 voté (Md€) | Part de l’Ondam 2026 | Variation 2026/2025 |\n|---|---|---|---|---|\n| Soins de ville | 113,9 | 117,5 | 42,8 % | 3,2 % |\n| Établissements de santé | 109,7 | 112,8 | 41,1 % | 2,8 % |\n| Établissements et services pour personnes âgées | 17,4 | 18,3 | 6,7 % | 5,2 % |\n| Établissements et services pour personnes handicapées | 15,6 | 16,0 | 5,8 % | 2,6 % |\n| Fonds d’intervention régional et soutien national à l’investissement | 6,1 | 6,4 | 2,3 % | 4,9 % |\n| Autres prises en charge | 3,1 | 3,3 | 1,2 % | 6,5 % |\n| Ondam, total | 265,9 | 274,4 | 100,0 % | 3,2 % |",
+        "Les sous-objectifs, arrondis, donnent 274,3 milliards en 2026 et 265,8 milliards en 2025. Les variations sont calculées sans ajustement de périmètre."
       ]
     },
     {
       "titre": "Les administrations publiques locales : un déficit de 15,6 milliards en 2025, dont 9,3 pour les collectivités locales",
       "paragraphes": [
         "Les administrations publiques locales (APUL) regroupent les communes, les départements, les régions et des organismes divers. L’OFGL suit leurs comptes.",
-        "Soldes de 2025 par entité, en milliards d’euros. Les lignes ne viennent pas toutes de la même version des comptes ; elles ne s’additionnent pas exactement aux deux totaux :\n| Entité, solde 2025 | Md€ |\n|---|---|\n| État (comptabilité nationale) | −128,1 |\n| Organismes divers d’administration centrale (ODAC) | −2,2 |\n| Administrations publiques centrales (APUC), total | −130,3 |\n| Administrations publiques locales (APUL), total | −15,6 |\n| dont collectivités locales | −9,3 |\n| dont communes | −4,4 |\n| dont départements | −2,0 |\n| dont régions | −2,1 |\n| dont organismes divers d’administration locale (ODAL) | −6,2 |\n| Administrations de sécurité sociale (ASSO) | −5,8 |\n| Ensemble des administrations publiques, rapport de l’Assemblée nationale | −151,6 |\n| Ensemble des administrations publiques, OFGL | −152,5 |",
+        "Soldes de 2025 par entité, en milliards d’euros. Les lignes ne viennent pas toutes de la même version des comptes ; elles ne s’additionnent pas exactement aux deux totaux :\n| Entité, solde 2025 | Md€ |\n|---|---|\n| État (comptabilité nationale) | −128,1 |\n| Organismes divers d’administration centrale (ODAC) | −2,2 |\n| Administrations publiques centrales (APUC), total | −130,3 |\n| Administrations publiques locales (APUL), total | −15,6 |\n| dont collectivités locales | −9,3 |\n| dont communes | −4,4 |\n| dont départements | −2,0 |\n| dont régions | −2,1 |\n| dont organismes divers d’administration locale (ODAL) | −6,2 |\n| Administrations de sécurité sociale (ASSO) | −5,8 |\n| Ensemble des administrations publiques, rapport de l’Assemblée nationale | −151,6 |\n| Ensemble des administrations publiques, OFGL | −152,5 |",
         "En 2025, les communes accusent 4,4 milliards de déficit, les départements 2,0 milliards et les régions 2,1 milliards.",
         "Les documents consultés détaillent ces trois niveaux, mais pas le reste des collectivités.",
         "Les administrations publiques locales ont investi 70,7 milliards en 2025, selon l’OFGL."
@@ -257,17 +291,25 @@
       "titre": "Comment on le sait",
       "paragraphes": [
         "Les chiffres du budget viennent de textes publiés à l’Assemblée nationale : la loi de finances pour 2026, texte définitif adopté le 2 février 2026, et le projet de loi de finances pour 2027, enregistré le 1er octobre 2026. Le budget 2026 est voté ; celui de 2027 est un projet, qui peut changer.",
+        "Les recettes par impôt viennent de l’état A de la loi de finances 2026, pages 357 à 360, et du projet 2027, pages 230 à 232. La somme des lignes donne 363,60 milliards en 2026 et 375,69 milliards en 2027. Le tableau d’équilibre du projet donne les mêmes totaux : 363 603 et 375 688 millions d’euros.",
+        "Les budgets annexes et les comptes de concours financiers de 2026 viennent des états C et D de la loi de finances, pages 381, 384 et 385. Les lignes de prêts, lues une à une, s’additionnent aux totaux publiés.",
         "Le rapport de la commission des finances sur ce projet, tome I, enregistré le 10 octobre 2026, donne le déficit de 2025 et l’article liminaire, c’est-à-dire le résumé officiel des comptes publics.",
+        "L’article liminaire du projet 2027, page 29, donne le solde, la dette et les prélèvements obligatoires. Pour 2026 et 2027, ce sont les prévisions du Gouvernement.",
         "Les soldes de la sécurité sociale viennent du rapport de la Commission des comptes de la sécurité sociale d’octobre 2026. Les résultats de 2025 sont réels ; ceux de 2026 et 2027 sont des prévisions.",
+        "Les objectifs de 2026 viennent du texte définitif de la loi de financement de la sécurité sociale. L’Assemblée nationale l’a adopté en dernière lecture le 16 décembre 2025 : c’est le texte n° 199, pages 45 et 126.",
+        "La version promulguée n’a pas été lue, car Légifrance, qui la publie, bloque l’accès automatisé.",
+        "Dans sa décision n° 2025-899 DC du 30 décembre 2025, le Conseil constitutionnel n’a censuré ni l’article 47 ni les articles 108 et 109.",
         "Les grands agrégats et les fonctions viennent de l’Insee : « Finances publiques en 2025 », « Dépenses et recettes des administrations publiques en 2025 », « Dépenses des administrations publiques ventilées par fonction en 2025 », et l’Insee Première n° 2140 du 2 décembre 2026. Les pages de l’Insee ont été lues dans leur copie locale ; leur adresse n’a pas pu être rouverte au moment de la rédaction.",
         "Les données de l’OFGL viennent du rapport sur les finances des collectivités locales, édition 2026. La copie lue est une version provisoire du 18 août 2026, et le fichier mis en ligne porte la mention « V24 août 2026 ». Des chiffres ont pu être revus.",
         "Le nombre d’habitants vient de l’Insee : population de référence 2023, en vigueur depuis le 1er janvier 2026, hors Mayotte. Ce chiffre ne figure pas dans les documents cités ci-dessus. Il a été relevé dans une présentation en ligne de la publication de l’Insee, que la rédaction n’a pas pu ouvrir.",
         "Les foyers fiscaux, soit 42,1 millions de déclarations de revenus pour 2025 dont 20,1 millions de foyers imposés, viennent de la DGFiP, dans une publication du 10 novembre 2026.",
+        "Les parts, les variations et les montants par habitant sont calculés à partir des montants publiés. Le total par habitant utilise 68,09 millions d’habitants.",
         "La dette en euros, environ 3 460 milliards, est un calcul : elle repose sur le total de 1 714 milliards de dépenses et sur le ratio de 57,3 % du PIB.",
         "Le déficit de 2025 existe en deux versions : 151,6 milliards dans le rapport de l’Assemblée nationale, 152,5 milliards selon l’OFGL, qui suit les comptes de l’Insee de mai 2026. Le ratio de 5,1 % du PIB est identique.",
         "La somme des dix fonctions donne 1 714,2 milliards, contre 1 714,1 milliards publiés : c’est l’effet de l’arrondi.",
         "Les intitulés de programmes viennent des états du budget, où certains accents et certains mots étaient tronqués. Ils ont été corrigés ou complétés. Les montants sont exacts.",
-        "Ce qui manque ou reste incertain :\n| Élément | Ce qui manque ou reste incertain |\n|---|---|\n| Loi de financement de la sécurité sociale pour 2026, avec les objectifs votés par branche et l’objectif national des dépenses d’assurance maladie (Ondam) | Le texte n’a pas été téléchargé. Seules les prévisions d’octobre 2026 figurent ici. |\n| Rapport économique et social du projet de loi de finances 2027 | Introuvable dans les pages consultées. La dette et les prélèvements obligatoires prévus pour 2026 et 2027 manquent. |\n| Finances publiques locales de 2026 et 2027 | Le rapport de l’Assemblée nationale est endommagé et n’a pas pu être lu. |\n| Budgets annexes de la loi de finances 2026 | Non extraits. Seuls ceux du projet 2027 figurent dans le tableau. |\n| Prêts de 2026 aux États étrangers et aux particuliers | 1,66 milliard de crédits de paiement et 1,18 milliard d’autorisations d’engagement ne sont pas extraits. |\n| Recettes de l’État, détail | Seules deux lignes du projet 2027 sont sûres : 375,7 et 16,0 milliards. |\n| Programmes annuels de performance 2027 | 22 documents sur 46 ont été téléchargés. Les chiffres viennent des états du budget, qui donnent les mêmes montants. |\n| Tableaux détaillés de l’Insee (fichiers tableur) | Non téléchargés, car exclus par les règles d’accès automatique du site. |\n| Sites budget.gouv.fr et vie-publique.fr | Protégés contre l’accès automatisé. Non consultés. |\n| Comptes des collectivités locales par la DGFiP | Non trouvés. |\n| Nombre d’agents publics et salaires par programme | Non donnés par les documents consultés. |"
+        "L’image vient de Wikimedia Commons : le fichier « Paris 75012 Pont de Bercy Ministère des Finances 20100801.jpg », de besopha, sous licence CC BY-SA 2.0. La licence a été vérifiée sur la page du fichier, et la vignette de 1 280 pixels de large vient de upload.wikimedia.org.",
+        "Ce qui manque ou reste incertain :\n| Élément | Ce qui manque ou reste incertain |\n|---|---|\n| Loi de financement de la sécurité sociale pour 2026, version promulguée | Légifrance bloque l’accès automatisé. Le texte adopté le 16 décembre 2025 a été lu à la place. |\n| Rapport économique, social et financier du projet 2027 | Introuvable dans les pages consultées. La dette et les prélèvements obligatoires viennent de l’article liminaire du projet. |\n| Finances publiques locales de 2026 et 2027 | Le rapport de l’Assemblée nationale est endommagé et n’a pas pu être lu. |\n| Recettes non fiscales de l’État | Seul leur total de 16,0 milliards, pour 2027, figure dans le texte. |\n| Programmes annuels de performance 2027 | 22 documents sur 46 ont été téléchargés. Les chiffres viennent des états du budget, qui donnent les mêmes montants. |\n| Tableaux détaillés de l’Insee (fichiers tableur) | Non téléchargés, car exclus par les règles d’accès automatique du site. |\n| Sites budget.gouv.fr et vie-publique.fr | Protégés contre l’accès automatisé. Non consultés. |\n| Comptes des collectivités locales par la DGFiP | Non trouvés. |\n| Nombre d’agents publics et salaires par programme | Non donnés par les documents consultés. |\n| Ondam à périmètre constant | Le taux officiel n’est pas repris. Les variations de ce dossier sont calculées sans ajustement de périmètre. |"
       ]
     }
   ],
@@ -279,7 +321,7 @@
       "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0227_texte-adopte-seance.pdf"
     },
     {
-      "titre": "Projet de loi de finances pour 2027 (n° 3210), états B, C et D et tableau d’équilibre",
+      "titre": "Projet de loi de finances pour 2027 (n° 3210) : article liminaire, état A, états B, C et D et tableau d’équilibre",
       "auteur": "Assemblée nationale",
       "date": "enregistré le 1er octobre 2026",
       "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf"
@@ -331,15 +373,28 @@
       "auteur": "Direction générale des finances publiques (DGFiP)",
       "date": "10 novembre 2026",
       "url": "https://www.impots.gouv.fr/node/28753"
+    },
+    {
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2026, texte définitif (texte adopté n° 199 rect.)",
+      "auteur": "Assemblée nationale",
+      "date": "16 décembre 2025",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0199_texte-adopte-seance.pdf"
+    },
+    {
+      "titre": "Décision n° 2025-899 DC du Conseil constitutionnel sur la loi de financement de la sécurité sociale pour 2026",
+      "auteur": "Conseil constitutionnel",
+      "date": "30 décembre 2025",
+      "url": "https://www.conseil-constitutionnel.fr/decision/2025/2025899DC.htm"
     }
   ],
   "inconnus": [
-    "Le texte de la loi de financement de la sécurité sociale pour 2026 : les dépenses votées par branche et l’objectif national des dépenses d’assurance maladie (Ondam) n’ont pas été relevés.",
-    "La dette publique prévue pour 2026 et 2027, et les prélèvements obligatoires prévus : le rapport économique du projet 2027 n’a pas été trouvé.",
+    "La version promulguée de la loi de financement de la sécurité sociale pour 2026 n’a pas été lue : Légifrance bloque l’accès automatisé. Le texte adopté le 16 décembre 2025 a été utilisé.",
+    "Le rapport économique, social et financier du projet 2027 n’a pas été trouvé. La dette et les prélèvements obligatoires viennent de l’article liminaire du projet.",
     "Les finances publiques locales de 2026 et 2027 : le rapport de l’Assemblée nationale est endommagé et n’a pas pu être lu.",
-    "Les budgets annexes de la loi de finances 2026, et une partie des prêts des comptes de concours financiers de 2026.",
-    "Le détail des recettes de l’État : seules deux lignes du projet 2027 sont sûres.",
-    "La cause de l’écart de 18,8 milliards entre les produits et charges par branche de la sécurité sociale, et le nombre d’agents publics par programme."
+    "Les recettes non fiscales de l’État ne sont pas détaillées : seul leur total de 16,0 milliards, pour 2027, figure dans le texte.",
+    "Le nombre d’agents publics par programme.",
+    "La cause de l’écart de 18,8 milliards entre les branches et le total de la sécurité sociale, en 2025. Pour 2026, le total est dit hors transferts entre branches, ce qui explique l’écart.",
+    "Le taux de l’Ondam à périmètre constant : le taux officiel n’est pas repris."
   ],
   "tweet": "Où va l’argent public en France ? En 2025, les administrations ont dépensé 1 714 milliards d’euros pour 1 562,5 milliards de recettes. Le budget 2026 de l’État : 593,9 milliards, mission par mission.",
   "tweetEn": "Where does French public money go? In 2025, public administrations spent 1,714 billion euros for 1,562.5 billion of revenue. The 2026 state budget: 593.9 billion euros, mission by mission.",
