@@ -93,7 +93,7 @@ async function attendreServeur() {
     verifier('une fiche sans pays suivi est rangée sous « canada »', ajout.donnees.evenement.veille === 'canada');
 
     // Pays suivis : la région est validée selon le pays de la fiche.
-    const ficheFrance = { date: '2026-03-04', titre: 'Fiche France', categorie: 'espionnage', veille: 'france', province: 'IDF', lieu: 'Paris', sources: [{ url: 'https://example.org/fr' }] };
+    const ficheFrance = { date: '2026-03-04', titre: 'Fiche France', categorie: 'espionnage', veille: 'france', province: 'IDF', lieu: 'Paris', sources: [{ url: 'https://example.org/fr', nature: 'origine' }] };
     const france = await appel('POST', '/api/evenements', ficheFrance);
     const evF = france.donnees && france.donnees.evenement;
     verifier(
@@ -101,6 +101,9 @@ async function attendreServeur() {
       france.code === 201 && evF.veille === 'france' && evF.province === 'IDF' && evF.pays === 'France' && evF.territoire === 'interieur',
       JSON.stringify(evF && { veille: evF.veille, province: evF.province, pays: evF.pays, territoire: evF.territoire })
     );
+    const article = await appel('GET', `/data/actualites/${evF.id}.json`);
+    verifier('une actualité expose son document d’origine', article.code === 200 && article.donnees.documents[0]?.url === 'https://example.org/fr');
+    verifier('une fiche sans document d’origine ne paraît pas dans les actualités', (await appel('GET', `/data/actualites/${id}.json`)).code === 404);
     const quebecEnFrance = await appel('POST', '/api/evenements', { ...ficheFrance, titre: 'Province QC sous France', province: 'QC' });
     const evQ = quebecEnFrance.donnees && quebecEnFrance.donnees.evenement;
     verifier(

@@ -92,16 +92,38 @@
   };
 
   /* ---------- composants ---------- */
-  function carte(e, grande) {
-    const lu = M.estLu(e.id);
-    return h('a', { class: 'carte' + (grande ? ' grande' : ''), href: '#/a/' + e.id },
+  function carteEditoriale({ href, visuel, surtitre, titre, resume, meta, lu, grande }) {
+    return h('a', { class: 'carte' + (grande ? ' grande' : ''), href },
       lu ? h('span', { class: 'lu' }, '✓ Lu') : null,
-      e.image ? h('div', { class: 'carte-img', style: fond(e.image), role: 'img', 'aria-label': '' }) : h('div', { class: 'carte-img sans' }, '❦'),
+      visuel,
       h('div', { class: 'carte-corps' },
-        h('span', { class: 'surtitre' }, [nomEpoque(e.epoque), annee(e.annee)].filter(Boolean).join(' · ')),
-        h('h3', null, e.titre),
-        h('p', null, e.chapeau),
-        h('span', { class: 'meta' }, `${e.minutes} min de lecture`)));
+        h('span', { class: 'surtitre' }, surtitre),
+        h('h3', { dir: 'auto' }, titre),
+        resume ? h('p', { dir: 'auto' }, resume) : null,
+        h('span', { class: 'meta' }, meta)));
+  }
+
+  function carte(e, grande) {
+    return carteEditoriale({
+      href: '#/a/' + e.id, grande, lu: M.estLu(e.id),
+      visuel: e.image ? h('div', { class: 'carte-img', style: fond(e.image), 'aria-hidden': 'true' }) : h('div', { class: 'carte-img sans', 'aria-hidden': 'true' }, '❦'),
+      surtitre: [nomEpoque(e.epoque), annee(e.annee)].filter(Boolean).join(' · '),
+      titre: e.titre, resume: e.chapeau, meta: `${e.minutes} min de lecture`
+    });
+  }
+
+  function couverture({ visuel, surtitre, titre, resume, actions, actualite }) {
+    return h('section', { class: actualite ? 'une actualites-une' : 'une' }, visuel,
+      h('div', { class: 'une-texte' },
+        h('span', { class: 'surtitre' }, surtitre),
+        h('h1', { dir: 'auto' }, titre),
+        resume ? h('p', { dir: 'auto' }, resume) : null,
+        actions ? h('div', { class: 'une-actions' }, actions) : null));
+  }
+
+  function enteteLecture({ visuel, surtitre, titre, meta, actualite }) {
+    return h('header', { class: 'art-une' + (actualite ? ' art-actualite' : '') + (visuel ? '' : ' sans-image') }, visuel,
+      h('div', { class: 'art-tete' }, surtitre, h('h1', { dir: 'auto' }, titre), h('span', { class: 'meta' }, meta)));
   }
   function teteSection(titre, lien, texteLien) {
     return h('div', { class: 'section-tete' }, h('h2', null, titre), lien ? h('a', { href: lien }, texteLien) : null);
@@ -116,16 +138,16 @@
     const recents = l.slice(1, 10);
     const parAnnee = l.filter((e) => typeof e.annee === 'number').slice().sort((a, b) => a.annee - b.annee);
     return [
-      h('section', { class: 'une' },
-        h('div', { class: 'une-img', style: fond(une.image) }),
-        h('div', { class: 'une-texte' },
-          h('span', { class: 'surtitre' }, 'À la une · ' + [nomEpoque(une.epoque), annee(une.annee)].filter(Boolean).join(' · ')),
-          h('h1', null, une.titre),
-          h('p', null, une.chapeau),
-          h('div', { class: 'une-actions' },
+      couverture({
+        visuel: h('div', { class: 'une-img', style: fond(une.image), 'aria-hidden': 'true' }),
+        surtitre: 'À la une · ' + [nomEpoque(une.epoque), annee(une.annee)].filter(Boolean).join(' · '),
+        titre: une.titre, resume: une.chapeau,
+        actions: [
             h('a', { class: 'bouton', href: '#/a/' + une.id }, 'Lire l’histoire →'),
             h('a', { class: 'bouton clair', href: '#/hasard' }, 'Une histoire au hasard'),
-            h('span', { class: 'meta' }, `${une.minutes} min de lecture`)))),
+            h('span', { class: 'meta' }, `${une.minutes} min de lecture`)
+        ]
+      }),
       enCours.length
         ? h('div', { class: 'bloc section' }, teteSection('Reprendre votre lecture'),
             h('div', { class: 'grille' }, enCours.slice(0, 3).map((x) => h('a', { class: 'reprendre', href: '#/a/' + x.id },
@@ -215,12 +237,11 @@
       h('button', { class: 'bouton', type: 'button', onclick: async () => { if (await copier(t)) avis('Copié.'); } }, 'Copier')) : null);
 
     return [
-      h('header', { class: 'art-une' + (img ? '' : ' sans-image') },
-        img ? h('div', { class: 'une-img', style: fond(img.url), role: 'img', 'aria-label': img.alt || '' }) : null,
-        h('div', { class: 'art-tete' },
-          h('a', { class: 'surtitre', href: ep ? '#/epoques/' + ep : '#/epoques', style: { textDecoration: 'none' } }, [nomEpoque(ep), annee(a.annee)].filter(Boolean).join(' · ')),
-          h('h1', null, a.titre),
-          h('span', { class: 'meta' }, `${minutes} min de lecture · ${(a.documents || []).length} documents d’époque`))),
+      enteteLecture({
+        visuel: img ? h('div', { class: 'une-img', style: fond(img.url), role: 'img', 'aria-label': img.alt || '' }) : null,
+        surtitre: h('a', { class: 'surtitre', href: ep ? '#/epoques/' + ep : '#/epoques', style: { textDecoration: 'none' } }, [nomEpoque(ep), annee(a.annee)].filter(Boolean).join(' · ')),
+        titre: a.titre, meta: `${minutes} min de lecture · ${(a.documents || []).length} documents d’époque`
+      }),
       img ? h('p', { class: 'credit' }, [img.alt, img.credit, img.licence].filter(Boolean).join(' — ')) : null,
       h('div', { class: 'art-corps' },
         h('article', { class: 'texte' },
@@ -258,19 +279,18 @@
 
   /* ---------- suivi de lecture ---------- */
   let suivi = null;
-  function suivreLecture(id) {
+  function suivreLecture(id, total, fin) {
     const barre = document.getElementById('progression');
     const art = main.querySelector('.texte');
     const liens = [...main.querySelectorAll('.sommaire a[data-ancre]')];
     const temps = document.getElementById('temps-restant');
-    const total = (D.index.find((x) => x.id === id) || {}).minutes || 0;
     const maj = () => {
       if (!art) return;
       const r = art.getBoundingClientRect();
       const p = Math.min(100, Math.max(0, ((innerHeight - r.top) / r.height) * 100));
       barre.style.width = p + '%';
-      if (p > 3) M.progres(id, p);
-      if (temps) temps.textContent = p >= 98 ? 'Histoire terminée ✓' : `Encore ${Math.max(1, Math.round(total * (1 - p / 100)))} min`;
+      if (id && p > 3) M.progres(id, p);
+      if (temps) temps.textContent = p >= 98 ? fin : `Encore ${Math.max(1, Math.round(total * (1 - p / 100)))} min`;
       let actif = null;
       for (const l of liens) { const s = document.getElementById(l.dataset.ancre); if (s && s.getBoundingClientRect().top < 140) actif = l; }
       liens.forEach((l) => l.classList.toggle('actif', l === actif));
@@ -284,9 +304,10 @@
   /* ---------- actualités ---------- */
   const URL_RELEVE = 'https://raw.githubusercontent.com/SamuelLachance/veille-monde/flux/actualites.json';
   const LOT_ACTUALITES = 12;
-  const actu = { donnees: null, charge: 0, chargement: null, echec: false, mode: 'fiches', pays: '', limite: LOT_ACTUALITES };
+  const actu = { donnees: null, charge: 0, chargement: null, echec: false, mode: 'fiches', pays: '', limite: LOT_ACTUALITES, articles: new Map() };
   const formatDate = new Intl.DateTimeFormat('fr-CA', { dateStyle: 'long', timeZone: 'UTC' });
-  const nomPays = (id) => actu.donnees.pays[id] || id;
+  const nomPays = (id) => actu.donnees?.pays[id] || id;
+  const cheminActualites = (nom) => (location.protocol === 'file:' ? 'https://samuellachance.github.io/veille-monde/' : '') + 'data/' + nom;
   function dateActualite(iso, precision) {
     if (precision === 'annee') return iso.slice(0, 4);
     if (precision === 'mois') return new Intl.DateTimeFormat('fr-CA', { month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(iso));
@@ -296,15 +317,17 @@
   function chargerActualites() {
     if (actu.chargement) return;
     actu.echec = false;
-    const url = location.protocol === 'file:' ? 'https://samuellachance.github.io/veille-monde/data/actualites.json' : 'data/actualites.json';
     const options = { signal: AbortSignal.timeout(12000) };
-    actu.chargement = Promise.allSettled([lireJson(url, options), lireJson(URL_RELEVE, options)]).then(([site, direct]) => {
-      const base = site.value;
-      const releve = direct.value;
-      if (base && Array.isArray(base.fiches) && base.pays) actu.donnees = base;
-      if (releve && Array.isArray(releve.publications) && releve.releve && (!actu.donnees?.releve || releve.releve > actu.donnees.releve)) {
-        if (!actu.donnees) actu.mode = 'publications';
-        actu.donnees = { ...(actu.donnees || { pays: {}, fiches: [] }), releve: releve.releve, publications: releve.publications };
+    actu.chargement = Promise.allSettled([lireJson(cheminActualites('actualites.json'), options), lireJson(URL_RELEVE, options)]).then(([site, direct]) => {
+      const base = Array.isArray(site.value?.fiches) && site.value.pays ? site.value : actu.donnees;
+      const releve = [base, actu.donnees, direct.value].filter((d) => d?.releve && Array.isArray(d.publications))
+        .sort((a, b) => b.releve.localeCompare(a.releve))[0];
+      if (base || releve) {
+        if (!base) actu.mode = 'publications';
+        actu.donnees = {
+          pays: base?.pays || {}, fiches: base?.fiches || [],
+          releve: releve?.releve || null, publications: releve?.publications || []
+        };
       }
       actu.echec = !actu.donnees;
       actu.charge = Date.now();
@@ -318,41 +341,85 @@
     });
   }
 
-  function carteActualite(item, fiche, une) {
-    const href = fiche
-      ? 'veille.html#/registre?' + new URLSearchParams({ e: item.id, v: item.pays })
-      : item.lien;
-    return h('a', { class: 'carte' + (une ? ' grande' : ''), href, lang: fiche ? 'fr' : undefined },
-      h('div', { class: 'carte-corps' },
-        h('span', { class: 'surtitre' }, [nomPays(item.pays), item.sujet].filter(Boolean).join(' · ')),
-        h('h2', { dir: 'auto' }, item.titre),
-        item.resume ? h('p', null, item.resume) : null,
-        h('div', { class: 'meta' }, item.source, item.source ? ' · ' : '',
-          h('time', { datetime: item.date }, dateActualite(item.date, item.precision)))));
+  const clePublication = (item) => encodeURIComponent(item.id || item.lien);
+  const lienActualite = (item, fiche) => fiche ? '#/actualites/a/' + item.id : '#/actualites/publication/' + clePublication(item);
+  const rubriqueActualite = (item) => [nomPays(item.pays), item.sujet].filter(Boolean).join(' · ');
+  const dateAvecBalise = (item) => h('time', { datetime: item.date }, dateActualite(item.date, item.precision));
+
+  function visuelActualite(photo, couverture, credit) {
+    const cadre = couverture
+      ? h('div', { class: 'une-img actualites-image' })
+      : h('div', { class: 'carte-img sans', 'aria-hidden': 'true' }, '❦');
+    if (photo && imageSure(photo.url)) {
+      cadre.append(h('img', {
+        class: 'actualites-photo', alt: credit ? photo.alt || '' : '', loading: couverture ? 'eager' : 'lazy',
+        onload: (ev) => {
+          ev.currentTarget.classList.add('chargee');
+          if (credit) credit.hidden = false;
+        },
+        onerror: (ev) => ev.currentTarget.remove(),
+        src: photo.url
+      }));
+    }
+    return cadre;
+  }
+
+  function carteActualite(item, fiche, grande) {
+    return carteEditoriale({
+      href: lienActualite(item, fiche), grande,
+      visuel: visuelActualite(item.image, false),
+      surtitre: fiche ? rubriqueActualite(item) : nomPays(item.pays),
+      titre: item.titre, resume: item.resume, meta: [item.source, item.source ? ' · ' : null, dateAvecBalise(item)]
+    });
+  }
+
+  function uneActualites(item, fiche) {
+    return couverture({
+      actualite: true,
+      visuel: visuelActualite(item?.image, true),
+      surtitre: item ? ['Actualités', nomPays(item.pays)].filter(Boolean).join(' · ') : null,
+      titre: item?.titre || 'Actualités',
+      resume: item?.resume,
+      actions: item ? [
+        h('a', { class: 'bouton', href: lienActualite(item, fiche) }, fiche ? 'Lire l’actualité →' : 'Lire la publication →'),
+        h('a', { class: 'bouton clair', href: '#dernieres-actualites', onclick: allerAuContenu('dernieres-actualites') }, 'Les dernières actualités'),
+        h('span', { class: 'meta' }, dateAvecBalise(item))
+      ] : null
+    });
+  }
+
+  function allerAuContenu(id) {
+    return (ev) => {
+      ev.preventDefault();
+      const el = document.getElementById(id);
+      el.focus({ preventScroll: true });
+      el.scrollIntoView();
+    };
+  }
+
+  function messageActualite(message, action) {
+    return h('div', { class: 'page' }, h('h1', null, 'Actualités'), h('p', { role: 'status' }, message), action);
   }
 
   function actualites() {
     if (!actu.echec && Date.now() - actu.charge > 120000) chargerActualites();
-    const entete = h('header', { class: 'actualites-tete' },
-      h('h1', null, 'Actualités'),
-      h('p', null, 'Les derniers événements du registre Veille Monde et les publications repérées auprès des sources d’origine.'));
     if (!actu.donnees) {
-      return h('div', { class: 'bloc actualites' }, entete,
-        actu.echec
-          ? h('div', { class: 'actualites-vide' }, h('p', { role: 'status' }, 'Les actualités sont indisponibles pour le moment.'),
-            h('button', { id: 'actualites-reessayer', class: 'bouton contour', type: 'button', onclick: chargerActualites }, 'Réessayer'))
-          : h('p', { class: 'chargement', role: 'status' }, 'Chargement des actualités…'));
+      return actu.echec
+        ? messageActualite('Les actualités sont indisponibles pour le moment.', h('button', { class: 'bouton contour', type: 'button', onclick: chargerActualites }, 'Réessayer'))
+        : messageActualite('Chargement des actualités…');
     }
 
     const { fiches, publications, releve } = actu.donnees;
+    const une = h('div');
     const grille = h('div', { class: 'grille' });
     const statut = h('p', { class: 'meta', role: 'status' });
     const suite = h('button', { class: 'bouton contour', type: 'button' }, 'Voir la suite');
     const pays = h('select', { id: 'actualites-pays' });
     const mode = h('select', { id: 'actualites-mode' },
-      h('option', { value: 'fiches' }, 'Fiches du registre'),
+      h('option', { value: 'fiches' }, 'Articles'),
       h('option', { value: 'publications' }, 'Publications d’origine'));
     mode.value = actu.mode;
+    let vedette;
 
     function afficher() {
       const fiche = actu.mode === 'fiches';
@@ -362,11 +429,16 @@
       pays.replaceChildren(h('option', { value: '' }, 'Tous les pays'), ...ids.map((id) => h('option', { value: id }, nomPays(id))));
       pays.value = actu.pays;
       const selection = liste.filter((item) => !actu.pays || item.pays === actu.pays);
+      if (vedette !== selection[0] || !une.firstChild) {
+        vedette = selection[0];
+        une.replaceChildren(uneActualites(vedette, fiche));
+      }
+      const autres = selection.slice(1);
       statut.textContent = !selection.length
-        ? (fiche ? 'Aucune fiche disponible.' : 'Aucune publication disponible.')
+        ? (fiche ? 'Aucun article disponible.' : 'Aucune publication disponible.')
         : !fiche && releve ? `Dernier relevé le ${formatDate.format(new Date(releve))}.` : '';
-      grille.replaceChildren(...selection.slice(0, actu.limite).map((item, i) => carteActualite(item, fiche, i === 0)));
-      suite.hidden = selection.length <= actu.limite;
+      grille.replaceChildren(...autres.slice(0, actu.limite).map((item, i) => carteActualite(item, fiche, i === 0)));
+      suite.hidden = autres.length <= actu.limite;
     }
     mode.onchange = () => { actu.mode = mode.value; actu.limite = LOT_ACTUALITES; afficher(); };
     pays.onchange = () => { actu.pays = pays.value; actu.limite = LOT_ACTUALITES; afficher(); };
@@ -377,12 +449,78 @@
       grille.children[precedent]?.focus();
     };
     afficher();
-    return h('section', { class: 'bloc actualites' }, entete,
+    return [une, h('section', { class: 'bloc section actualites', id: 'dernieres-actualites', tabindex: '-1' },
+      teteSection('Les dernières actualités'),
       h('div', { class: 'actualites-commandes' },
         h('div', { class: 'actualites-filtre' }, h('label', { for: 'actualites-mode' }, 'Contenu'), mode),
-        h('div', { class: 'actualites-filtre' }, h('label', { for: 'actualites-pays' }, 'Pays'), pays),
-        h('a', { class: 'actualites-registre', href: 'veille.html#/direct?v=tous' }, 'Ouvrir Veille Monde →')),
-      statut, grille, h('div', { class: 'actualites-suite' }, suite));
+        h('div', { class: 'actualites-filtre' }, h('label', { for: 'actualites-pays' }, 'Pays'), pays)),
+      statut, grille, h('div', { class: 'actualites-suite' }, suite))];
+  }
+
+  const retourActualites = () => h('a', { class: 'bouton contour', href: '#/actualites' }, '← Toutes les actualités');
+
+  function ouvrirArticleActualite(id) {
+    if (!/^[a-z0-9-]+$/.test(id)) return messageActualite('Cette actualité est introuvable.', retourActualites());
+    if (!actu.articles.has(id)) {
+      actu.articles.set(id, null);
+      lireJson(cheminActualites('actualites/' + id + '.json'), { signal: AbortSignal.timeout(12000) })
+        .then((article) => { actu.articles.set(id, article); }, () => { actu.articles.set(id, false); })
+        .then(() => { if (location.hash === '#/actualites/a/' + id) rendre(); });
+    }
+    const article = actu.articles.get(id);
+    if (article === false) return messageActualite('Cette actualité est indisponible.', [
+      h('button', { class: 'bouton', type: 'button', onclick: () => { actu.articles.delete(id); rendre(); } }, 'Réessayer'),
+      ' ', retourActualites()
+    ]);
+    if (!article) return messageActualite('Chargement de l’actualité…');
+    const entree = actu.donnees?.fiches.find((item) => item.id === id);
+    return lireActualite({ ...article, sujet: entree?.sujet }, true);
+  }
+
+  function ouvrirPublication(cle) {
+    if (!actu.donnees) return actualites();
+    const item = actu.donnees.publications.find((p) => clePublication(p) === cle);
+    return item ? lireActualite(item, false) : messageActualite('Cette publication ne figure plus parmi les dernières actualités.', retourActualites());
+  }
+
+  function lireActualite(item, fiche) {
+    document.title = item.titre + ' — Source d’époque';
+    const paragraphes = (item.details || '').split(/\n\s*\n/).filter(Boolean);
+    const credit = item.image ? h('p', { class: 'credit', hidden: true }, item.image.alt, ' — ',
+      h('a', { href: item.image.page, target: '_blank', rel: 'noopener noreferrer' }, item.image.credit || 'Wikimedia Commons'),
+      ' · ', item.image.licence) : null;
+    const documents = fiche ? item.documents : [{ url: item.lien, titre: item.titre, media: item.source }];
+    const liste = fiche ? actu.donnees?.fiches : actu.donnees?.publications;
+    const suite = (liste || []).filter((a) => fiche ? a.id !== item.id : a.lien !== item.lien);
+    const proches = [...suite.filter((a) => a.pays === item.pays), ...suite.filter((a) => a.pays !== item.pays)].slice(0, 3);
+    return [
+      enteteLecture({
+        actualite: true,
+        visuel: visuelActualite(item.image, true, credit),
+        surtitre: h('a', { class: 'surtitre', href: '#/actualites' }, [fiche ? 'Actualités' : 'Publication d’origine', rubriqueActualite(item)].filter(Boolean).join(' · ')),
+        titre: item.titre, meta: [item.source, item.source ? ' · ' : null, dateAvecBalise(item)]
+      }),
+      credit,
+      h('div', { class: 'art-corps' },
+        h('article', { class: 'texte' },
+          item.resume ? h('p', { class: 'chapeau', dir: 'auto' }, item.resume) : null,
+          paragraphes.length ? h('section', { id: 'le-recit', tabindex: '-1' },
+            h('h2', null, 'Les faits'), paragraphes.map((p) => h('p', null, p))) : null,
+          item.resume || paragraphes.length ? h('div', { class: 'ornement', 'aria-hidden': 'true' }, '❦ ❦ ❦') : null,
+          h('aside', { class: 'sources', id: 'sources', tabindex: '-1' },
+            h('h2', null, fiche ? 'Comment on le sait' : 'Le document d’origine'),
+            h('ul', null, documents.map((d) => h('li', null,
+              urlSure(d.url) ? h('a', { href: d.url, target: '_blank', rel: 'noopener noreferrer' }, d.titre || d.media || d.url) : d.titre,
+              d.media && d.titre ? ' — ' + d.media : null))))),
+        h('nav', { class: 'sommaire', 'aria-label': 'Sommaire' }, h('strong', null, 'Dans cette actualité'),
+          paragraphes.length ? h('a', { href: '#le-recit', 'data-ancre': 'le-recit', onclick: allerAuContenu('le-recit') }, 'Les faits') : null,
+          h('a', { href: '#sources', 'data-ancre': 'sources', onclick: allerAuContenu('sources') }, fiche ? 'Comment on le sait' : 'Le document d’origine'))),
+      h('div', { class: 'fin' },
+        h('img', { class: 'sceau-fin', src: 'assets/plume.svg', alt: '' }),
+        retourActualites()),
+      proches.length ? h('section', { class: 'bloc section actualites' }, teteSection('À lire aussi'),
+        h('div', { class: 'grille' }, proches.map((a) => carteActualite(a, fiche, false)))) : null
+    ];
   }
 
   /* ---------- routage ---------- */
@@ -390,13 +528,22 @@
     if (suivi) { removeEventListener('scroll', suivi); suivi = null; }
     document.getElementById('progression').style.width = '0';
     const r = (location.hash || '#/').slice(1).split('/').filter(Boolean);
+    const nouvelles = r[0] === 'actualites';
+    const etiquette = nouvelles ? 'Chercher une actualité' : 'Chercher une histoire';
+    champ.placeholder = nouvelles ? 'Un pays, un sujet…' : 'Une personne, un lieu, un siècle…';
+    champ.setAttribute('aria-label', etiquette);
+    document.getElementById('chercher-ouvrir').setAttribute('aria-label', etiquette);
     let vue;
     let nav = 'accueil';
     document.title = 'Source d’époque — l’histoire racontée par ses documents';
-    if (r[0] === 'actualites') {
-      vue = actualites();
+    if (nouvelles) {
       nav = 'actualites';
       document.title = 'Actualités — Source d’époque';
+      if (r[2] && r[1] === 'a') {
+        if (!actu.donnees && !actu.echec) chargerActualites();
+        vue = ouvrirArticleActualite(r[2]);
+      } else if (r[2] && r[1] === 'publication') vue = ouvrirPublication(r[2]);
+      else vue = actualites();
     }
     else if (!D.index) vue = h('p', { class: 'chargement' }, 'Chargement des histoires…');
     else if (!D.index.length) vue = h('p', { class: 'chargement' }, D.indexErreur ? 'Impossible de charger les histoires. Réessayez dans un instant.' : 'Les premières histoires arrivent bientôt.');
@@ -417,7 +564,8 @@
       if (actif) a.setAttribute('aria-current', 'page');
       else a.removeAttribute('aria-current');
     });
-    if (r[0] === 'a' && D.articles[r[1]]) suivreLecture(r[1]);
+    if (r[0] === 'a' && D.articles[r[1]]) suivreLecture(r[1], D.index.find((x) => x.id === r[1])?.minutes || 0, 'Histoire terminée ✓');
+    if (r[0] === 'actualites' && r[2] && main.querySelector('.texte')) suivreLecture(null, 0, '');
   }
   addEventListener('hashchange', () => { rendre(); scrollTo(0, 0); });
   document.querySelector('.evitement').addEventListener('click', (ev) => {
@@ -435,6 +583,18 @@
   function fermer() { boite.hidden = true; }
   function chercher() {
     const q = simple(champ.value).trim();
+    if (location.hash.split('/')[1] === 'actualites') {
+      const d = actu.donnees;
+      const candidats = [
+        ...(d?.fiches || []).map((item) => ({ item, fiche: true })),
+        ...(d?.publications || []).map((item) => ({ item, fiche: false }))
+      ];
+      const resultats = candidats.filter(({ item }) => !q || simple([item.titre, item.resume, rubriqueActualite(item), item.source].filter(Boolean).join(' ')).includes(q)).slice(0, 12);
+      res.replaceChildren(...(resultats.length ? resultats.map(({ item, fiche }) =>
+        h('a', { href: lienActualite(item, fiche), onclick: fermer }, h('div', null, item.titre), h('small', null, rubriqueActualite(item), ' · ', dateAvecBalise(item))))
+        : [h('p', { class: 'meta' }, 'Aucune actualité ne correspond.')]));
+      return;
+    }
     const l = (D.index || []).filter((e) => !q || simple(e.titre + ' ' + e.chapeau + ' ' + annee(e.annee) + ' ' + nomEpoque(e.epoque)).includes(q)).slice(0, 12);
     res.replaceChildren(...(l.length ? l.map((e) => h('a', { href: '#/a/' + e.id, onclick: fermer }, h('div', null, e.titre), h('small', null, [nomEpoque(e.epoque), annee(e.annee), e.minutes + ' min'].filter(Boolean).join(' · ')))) : [h('p', { class: 'meta' }, 'Aucune histoire ne correspond… pour l’instant.')]));
   }

@@ -12,7 +12,7 @@
 const fs = require('fs');
 const path = require('path');
 const { Depot } = require('../lib/depot');
-const { fichesActualites, publicationsActualites } = require('../lib/actualites');
+const { articleActualite, fichesActualites, publicationsActualites } = require('../lib/actualites');
 
 const racine = path.join(__dirname, '..');
 const sortie = path.resolve(process.argv[2] || path.join(racine, '_site'));
@@ -47,6 +47,12 @@ fs.writeFileSync(path.join(sortie, 'data', 'actualites.json'), JSON.stringify({
   ...fichesActualites(instantane.meta, instantane.evenements),
   ...publicationsActualites(avecSignaux ? JSON.parse(fs.readFileSync(signaux, 'utf8')) : null)
 }));
+const dossierActualites = path.join(sortie, 'data', 'actualites');
+fs.mkdirSync(dossierActualites, { recursive: true });
+for (const evenement of instantane.evenements) {
+  const article = articleActualite(evenement);
+  if (article) fs.writeFileSync(path.join(dossierActualites, article.id + '.json'), JSON.stringify(article));
+}
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.

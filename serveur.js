@@ -14,7 +14,7 @@ const fs = require('fs');
 const path = require('path');
 const { exec } = require('child_process');
 const { Depot, jourLocal } = require('./lib/depot');
-const { fichesActualites } = require('./lib/actualites');
+const { articleActualite, fichesActualites } = require('./lib/actualites');
 
 const args = process.argv.slice(2);
 function option(nom, defaut) {
@@ -38,6 +38,9 @@ const TYPES = {
   '.json': 'application/json; charset=utf-8',
   '.svg': 'image/svg+xml',
   '.png': 'image/png',
+  '.jpg': 'image/jpeg',
+  '.jpeg': 'image/jpeg',
+  '.webp': 'image/webp',
   '.ico': 'image/x-icon',
   '.md': 'text/markdown; charset=utf-8'
 };
@@ -306,6 +309,16 @@ function statique(req, res, url) {
     chemin = '\0';
   }
   if (chemin === '/') chemin = '/veille.html'; // le serveur local ouvre le registre de veille
+  const identifiant = /^\/data\/actualites\/([a-z0-9-]+)\.json$/.exec(chemin)?.[1];
+  if (identifiant) {
+    try {
+      const article = articleActualite(depot.trouver(identifiant)?.evenement);
+      return article ? json(res, 200, article) : json(res, 404, { erreur: 'Actualité introuvable' });
+    } catch (err) {
+      console.error(err);
+      return json(res, 500, { erreur: 'Actualité indisponible' });
+    }
+  }
   if (chemin === '/data/actualites.json') {
     try {
       const fichier = path.join(process.env.VM_FLUX || depot.chemin('flux', 'etat'), 'actualites.json');
@@ -322,7 +335,12 @@ function statique(req, res, url) {
   // qu'à l'ouverture directe d'index.html, sans serveur.
   const fichier = path.normalize(path.join(RACINE, chemin));
   const relatif = path.relative(RACINE, fichier).split(path.sep).join('/');
-  const autorise = !chemin.includes('\0') && (relatif === 'index.html' || relatif === 'veille.html' || /^data\/histoire\/[a-z0-9-]+\.json$/.test(relatif) || /^assets\/[^/]+$/.test(relatif));
+  const autorise = !chemin.includes('\0') && (
+    relatif === 'index.html' || relatif === 'veille.html' ||
+    /^data\/histoire\/[a-z0-9-]+\.json$/.test(relatif) ||
+    /^data\/histoire\/images\/[a-z0-9-]+\.(?:jpe?g|png|webp)$/.test(relatif) ||
+    /^assets\/[^/]+$/.test(relatif)
+  );
   if (!autorise) {
     res.writeHead(404, entetes('text/plain; charset=utf-8'));
     return res.end('Introuvable');
