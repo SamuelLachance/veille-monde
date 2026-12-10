@@ -4,7 +4,14 @@
   "chapeau": "Le 9 décembre 2026, la Chambre des représentants a adopté un texte qui interdirait, dès 2027, d’importer et de vendre des voitures chinoises aux États-Unis. Pékin dénonce une mesure protectionniste, et le Sénat doit encore se prononcer.",
   "date": "2026-12-09",
   "rubrique": "États-Unis · Commerce",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/etats-unis-chambre-interdiction-voitures-chinoises.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Flickr_-_USCapitol_-_House_Chamber.jpg",
+    "alt": "La salle de la Chambre des représentants au Capitole, à Washington, pendant une séance où des élus applaudissent un orateur.",
+    "credit": "Architect of the Capitol, via Wikimedia Commons",
+    "licence": "Domaine public (œuvre du gouvernement fédéral américain)",
+    "licenceUrl": "https://www.copyright.gov/title17/92chap1.html#105"
+  },
   "sections": [
     {
       "titre": "La Chambre adopte le texte sans opposition",

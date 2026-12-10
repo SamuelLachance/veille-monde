@@ -4,7 +4,14 @@
   "chapeau": "Le mardi 8 décembre, l’Afghanistan affirme avoir frappé une cible liée au renseignement pakistanais près de Nushki. Ce bilan de 24 morts ou blessés est contesté par Islamabad, et aucune source indépendante ne le confirme.",
   "date": "2026-12-08",
   "rubrique": "Afghanistan · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/afghanistan-frappes-pakistan-isi.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Pakistan_-_Balochistan_-_Nushki.svg",
+    "alt": "Carte de localisation du district de Nushki, en rouge, dans la province du Baloutchistan, au sud-ouest du Pakistan.",
+    "credit": "Milenioscuro, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Une frappe afghane près de Nushki",

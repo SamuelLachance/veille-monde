@@ -4,7 +4,14 @@
   "chapeau": "Le Service canadien du renseignement de sécurité (SCRS) pourra recueillir à l’étranger du renseignement humain, c’est-à-dire obtenu auprès de personnes. Le gouvernement présente ce texte comme un outil d’autonomie stratégique, tandis que des critiques visent le rapprochement avec Pékin.",
   "date": "2026-12-10",
   "rubrique": "Canada · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/carney-strategie-canadienne-renseignement.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CSIS_HQ.jpg",
+    "alt": "La façade du siège du Service canadien du renseignement de sécurité (SCRS) à Ottawa, photographiée à la tombée de la nuit.",
+    "credit": "Poopalstoopal, Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Le mandat du SCRS s’élargit à l’étranger",

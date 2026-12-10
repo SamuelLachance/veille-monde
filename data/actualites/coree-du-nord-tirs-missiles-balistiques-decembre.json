@@ -4,7 +4,14 @@
   "chapeau": "Le mercredi 9 décembre, la Corée du Nord a tiré plusieurs missiles balistiques vers la mer, selon l’état-major sud-coréen. Ces engins suivent une trajectoire en arc, et un nouveau tir a été signalé le lendemain.",
   "date": "2026-12-09",
   "rubrique": "Corée du Nord · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/coree-du-nord-tirs-missiles-balistiques-decembre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20241031_missil_of_North_Korea.jpg",
+    "alt": "Photo d’archive de l’armée de l’air japonaise prise le 31 octobre 2024 : des traînées blanches dans un ciel bleu, dont une, entourée de rouge, est présumée liée au missile balistique nord-coréen tiré ce jour-là.",
+    "credit": "Force aérienne d’autodéfense du Japon (JASDF), via Wikimedia Commons ; conditions d’utilisation du gouvernement japonais, compatibles avec CC BY 4.0",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
   "sections": [
     {
       "titre": "Pyongyang reprend ses essais de missiles",

@@ -4,7 +4,14 @@
   "chapeau": "Le 4 décembre 2026, un F-16 de l’armée de l’air américaine a été abattu près du détroit d’Ormuz. Le pilote s’est éjecté, l’Iran a revendiqué le tir, puis Washington a parlé d’un « ciblage incorrect », une erreur de cible.",
   "date": "2026-12-04",
   "rubrique": "États-Unis · Défense",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/f16-americain-abattu-ormuz.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:A_U.S_Air_Force_F-16_Fighting_Falcon_assigned_to_the_510th_Fighter_Squadron,_Aviano_Air_Base,_Italy,_takes_off_from_RAF_Lakenheath,_United_Kingdom,_Sept._1,_2020.jpg",
+    "alt": "Un F-16 Fighting Falcon de l’US Air Force en vol, photographié en 2020 après son décollage de la base RAF Lakenheath (Royaume-Uni) ; photo d’archive, sans lien avec l’incident près d’Ormuz.",
+    "credit": "Airman 1st Class Jessi Monte, US Air Force, via Wikimedia Commons",
+    "licence": "Domaine public (œuvre du gouvernement fédéral américain)",
+    "licenceUrl": "https://www.copyright.gov/title17/92chap1.html#105"
+  },
   "sections": [
     {
       "titre": "Un pilote éjecté puis secouru",

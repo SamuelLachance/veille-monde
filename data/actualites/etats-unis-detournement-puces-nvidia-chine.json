@@ -4,7 +4,14 @@
   "chapeau": "Le 8 décembre 2026, le ministère américain de la Justice accuse trois hommes d’avoir fait passer vers la Chine des serveurs équipés de puces Nvidia. Megaspeed, une société de Singapour, est au centre de l’affaire.",
   "date": "2026-12-08",
   "rubrique": "États-Unis · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/etats-unis-detournement-puces-nvidia-chine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nvidia_GP102-895-A1_Pascal_from_a_P40.jpg",
+    "alt": "Une puce graphique Nvidia GP102 (architecture Pascal), en gros plan ; photo d’illustration, qui ne montre pas les serveurs de l’affaire.",
+    "credit": "Tim Sheerman-Chase, via Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
   "sections": [
     {
       "titre": "Trois hommes accusés d’avoir fait passer des serveurs vers la Chine",

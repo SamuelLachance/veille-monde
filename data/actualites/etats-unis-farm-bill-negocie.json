@@ -4,7 +4,14 @@
   "chapeau": "Le 6 décembre 2026, les chefs des commissions agricoles des deux chambres américaines ont publié un texte négocié. Ils demandent à leurs collègues de faire avancer le Farm Bill, la grande loi agricole américaine, avant fin 2026.",
   "date": "2026-12-06",
   "rubrique": "États-Unis · Agriculture",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/etats-unis-farm-bill-negocie.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:20250331-USDA-OC-PSD-0171_Agriculture_in_the_United_States_(United_States_Department_of_Agriculture)_USDA_images.jpg",
+    "alt": "Vue aérienne d’une exploitation agricole, avec bâtiments, champs et arbres d’automne près d’un fleuve ; photo du département américain de l’Agriculture (USDA).",
+    "credit": "USDA (USDAgov), via Wikimedia Commons",
+    "licence": "Domaine public (œuvre du gouvernement fédéral américain)",
+    "licenceUrl": "https://www.copyright.gov/title17/92chap1.html#105"
+  },
   "sections": [
     {
       "titre": "Un texte commun des deux commissions",

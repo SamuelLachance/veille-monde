@@ -4,7 +4,14 @@
   "chapeau": "Le 9 décembre 2026, la Chambre des représentants a adopté par 344 voix contre 74 un texte de financement provisoire jusqu’au 19 mars 2027. Au Sénat, selon RT, le texte n’a pas avancé, pendant que Donald Trump menace l’aide militaire à l’Ukraine.",
   "date": "2026-12-09",
   "rubrique": "États-Unis · Budget",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/etats-unis-shutdown-financement-temporaire.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Capitol_Building_Full_View.jpg",
+    "alt": "La façade ouest du Capitole des États-Unis, à Washington, où siège le Congrès, sous un ciel bleu.",
+    "credit": "Noclip, Wikimedia Commons",
+    "licence": "Domaine public",
+    "licenceUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+  },
   "sections": [
     {
       "titre": "La Chambre prolonge le financement jusqu’en mars",
