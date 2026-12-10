@@ -4,7 +4,14 @@
   "chapeau": "Un rapport spécial publié le 9 décembre 2026 juge présomptivement déraisonnables les délais du Service canadien du renseignement de sécurité (SCRS) dans un grand nombre de demandes d’immigration. Selon l’Office de surveillance des activités en matière de sécurité nationale et de renseignement (OSSNR), la cause principale est le manque de personnel, et non la complexité des enquêtes.",
   "date": "2026-12-09",
   "rubrique": "Canada · Immigration",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/ossnr-delais-filtrage-securite-scrs.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:CSIS_HQ.jpg",
+    "alt": "Façade du siège du Service canadien du renseignement de sécurité (SCRS) à Ottawa.",
+    "credit": "Poopalstoopal, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Des dossiers qui attendent des mois, voire des années",

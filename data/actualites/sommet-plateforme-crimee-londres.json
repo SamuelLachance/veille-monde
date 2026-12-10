@@ -4,7 +4,14 @@
   "chapeau": "Le 7 décembre 2026, des délégations de près de 80 pays ont participé à Londres au cinquième sommet de la Plateforme de Crimée. Lancée en 2021 par le gouvernement ukrainien, cette plateforme vise, selon le Parlement ukrainien, un retour pacifique de la Crimée à l’Ukraine.",
   "date": "2026-12-07",
   "rubrique": "Ukraine · Diplomatie",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/sommet-plateforme-crimee-londres.jpg",
+    "page": "https://www.rada.gov.ua/en/news/News/top_news/277305.html",
+    "alt": "Ruslan Stefanchuk, président du Parlement ukrainien, devant une bannière du cinquième sommet parlementaire de la Plateforme de Crimée à Londres (6-7 décembre 2026).",
+    "credit": "Verkhovna Rada d’Ukraine (Parlement ukrainien), rada.gov.ua, image non modifiée",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
   "sections": [
     {
       "titre": "Près de 80 pays réaffirment leur soutien à l’Ukraine",

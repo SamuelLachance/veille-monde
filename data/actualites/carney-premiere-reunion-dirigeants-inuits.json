@@ -4,7 +4,14 @@
   "chapeau": "Le 7 décembre 2026, Mark Carney a convoqué une première réunion avec les premiers ministres et les Inuits. Les Inuits sont un peuple autochtone de l’Arctique canadien, et le compte rendu annonce des sommes fédérales.",
   "date": "2026-12-07",
   "rubrique": "Canada · Relations autochtones",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/carney-premiere-reunion-dirigeants-inuits.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Mark_Carney_in_Iqaluit,_Nunavut_in_March_2025.png",
+    "alt": "Gros plan de Mark Carney, premier ministre du Canada, qui parle au micro à Iqaluit (Nunavut), en mars 2025.",
+    "credit": "Prime Minister of Canada, Wikimedia Commons, image extraite d’une vidéo YouTube",
+    "licence": "CC BY 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
   "sections": [
     {
       "titre": "Ottawa réunit pour la première fois les premiers ministres et les Inuits",

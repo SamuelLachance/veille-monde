@@ -4,7 +4,14 @@
   "chapeau": "Dans la nuit du 4 au 5 décembre 2026, un camion en feu a dégagé une épaisse fumée dans le tunnel de Jikeng, en Chine. Les autorités de Ningde indiquent que toutes les victimes se trouvaient dans un même car.",
   "date": "2026-12-05",
   "rubrique": "Chine · Accidents",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/chine-incendie-tunnel-autoroutier-26-morts.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:G15_Feiluanling_Tunnel_(20170129145005).jpg",
+    "alt": "Photo d’illustration : le tunnel de Feiluanling, sur l’autoroute G15 (Shenyang–Haikou), à Ningde, dans le Fujian. Ce n’est pas le tunnel de Jikeng, lieu de l’incendie.",
+    "credit": "N509FZ, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Un camion en feu dans un tunnel plein de fumée",

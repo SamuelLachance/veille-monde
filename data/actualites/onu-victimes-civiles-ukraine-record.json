@@ -4,7 +4,14 @@
   "chapeau": "Entre juin et novembre 2026, l’ONU a vérifié au moins 2 087 civils tués dans les zones contrôlées par le gouvernement ukrainien. Le nombre total de victimes civiles est le plus haut depuis 2022, selon un rapport publié le 9 décembre.",
   "date": "2026-12-09",
   "rubrique": "Ukraine · Droits humains",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/onu-victimes-civiles-ukraine-record.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Wilson_May_2023.jpg",
+    "alt": "Façade est du Palais Wilson à Genève, siège du Haut-Commissariat des Nations unies aux droits de l’homme (HCDH).",
+    "credit": "Nick-D, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Le bilan civil le plus haut depuis 2022",

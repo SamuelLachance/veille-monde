@@ -4,7 +4,14 @@
   "chapeau": "Le 8 décembre, un drone a frappé une installation gazière saoudienne de Khamis Mushait, provoquant un incendie. La nuit suivante, une attaque a touché Riyad, et le Qatar parle d’attaques répétées.",
   "date": "2026-12-08",
   "rubrique": "Arabie saoudite · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/houthis-attaques-arabie-saoudite-khamis-mushait-kingdom-tower.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Kingdom_Centre_Riyadh_2024.jpeg",
+    "alt": "La tour Kingdom (Kingdom Centre) à Riyad, photographiée en octobre 2024.",
+    "credit": "Hamza A. Durrani, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Un incendie dans une installation gazière saoudienne",

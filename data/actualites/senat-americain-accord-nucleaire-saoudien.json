@@ -4,7 +4,14 @@
   "chapeau": "Mardi, le Sénat américain a rejeté par 50 voix contre 49 la motion qui devait lancer l’examen d’une résolution. Cette résolution visait à bloquer un accord nucléaire civil avec l’Arabie saoudite, dont l’examen au Congrès pourrait s’achever en décembre.",
   "date": "2026-12-08",
   "rubrique": "États-Unis · Diplomatie",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/senat-americain-accord-nucleaire-saoudien.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:United_States_Senate_Floor.jpg",
+    "alt": "Hémicycle du Sénat américain au Capitole, à Washington : pupitres en bois disposés en rangées sur un tapis bleu, estrade de la présidence au fond.",
+    "credit": "United States Senate (Sénat des États-Unis), Wikimedia Commons, image non modifiée",
+    "licence": "Public domain",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/Template:PD-USGov-Congress"
+  },
   "sections": [
     {
       "titre": "La motion repoussée à une voix près",

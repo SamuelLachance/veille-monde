@@ -4,7 +4,14 @@
   "chapeau": "Le 9 décembre 2026, la police inculpe un homme accusé d’avoir surveillé le ministère des Affaires étrangères. Le même jour, Londres fait venir l’ambassadeur d’Iran pour lui signifier que ce type d’activité ne sera pas toléré.",
   "date": "2026-12-09",
   "rubrique": "Royaume-Uni · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/royaume-uni-espion-iran-foreign-office-ambassadeur-convoque.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Foreign_%26_Commonwealth_Office_main_building.jpg",
+    "alt": "Façade du bâtiment principal du Foreign & Commonwealth Office (aujourd’hui FCDO), à Whitehall, à Londres.",
+    "credit": "UK Government (gouvernement du Royaume-Uni), Wikimedia Commons, image non modifiée",
+    "licence": "United Kingdom Open Government Licence v2.0",
+    "licenceUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/2/"
+  },
   "sections": [
     {
       "titre": "Un homme inculpé pour avoir surveillé le ministère",

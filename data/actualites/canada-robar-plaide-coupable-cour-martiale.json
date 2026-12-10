@@ -4,7 +4,14 @@
   "chapeau": "Le 9 décembre 2026, un militaire du renseignement canadien a plaidé coupable devant un tribunal militaire, à Ottawa. Selon la poursuite, il a transmis des renseignements à une personne non identifiée.",
   "date": "2026-12-09",
   "rubrique": "Canada · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/canada-robar-plaide-coupable-cour-martiale.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Major-General_George_R._Pearkes_Building_2025.JPG",
+    "alt": "Le bâtiment Major-General George R. Pearkes, à Ottawa, qui abrite le ministère de la Défense nationale. Photo d’illustration.",
+    "credit": "Canmenwalker, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
   "sections": [
     {
       "titre": "Un plaidoyer dès l’ouverture du procès, devant un tribunal militaire",

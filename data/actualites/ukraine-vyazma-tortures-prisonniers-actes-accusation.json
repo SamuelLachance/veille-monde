@@ -4,7 +4,14 @@
   "chapeau": "Le 7 décembre 2026, le Bureau du procureur général d’Ukraine a saisi le tribunal de Kyïv. Selon le communiqué, les deux hommes sont accusés d’avoir torturé, entre 2022 et 2025, des soldats ukrainiens capturés.",
   "date": "2026-12-07",
   "rubrique": "Ukraine · Droits humains",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/ukraine-vyazma-tortures-prisonniers-actes-accusation.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Vyazma._Sovetskaya_Square_P7170455_2350.jpg",
+    "alt": "Place Sovetskaïa à Viazma (région de Smolensk), avec un bâtiment blanc et le clocher d’une église. Photo d’illustration de la ville ; le centre de détention n’est pas visible.",
+    "credit": "Alexxx-Malev, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Un dossier envoyé au tribunal de Kyïv",

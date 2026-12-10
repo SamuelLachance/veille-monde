@@ -4,7 +4,14 @@
   "chapeau": "Le 3 décembre 2026, le Canada et l’Ukraine ont publié une déclaration commune sur les enfants ukrainiens. Elle marque le premier anniversaire d’une résolution de l’Organisation des Nations unies (ONU), votée par ses membres.",
   "date": "2026-12-03",
   "rubrique": "Canada · Droits humains",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/canada-ukraine-retour-enfants-ukrainiens.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:United_Nations_General_Assembly_Hall_(3).jpg",
+    "alt": "La salle de l’Assemblée générale de l’ONU à New York, avec les délégations assises à leurs pupitres et l’emblème des Nations unies au fond.",
+    "credit": "Basil D Soufi, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
   "sections": [
     {
       "titre": "Un an après le vote, Canada et Ukraine demandent le retour des enfants",

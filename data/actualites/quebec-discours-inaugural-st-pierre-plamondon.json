@@ -4,7 +4,14 @@
   "chapeau": "Le mercredi 2 décembre 2026, Paul St-Pierre-Plamondon, premier ministre du Québec, a prononcé à l’Assemblée nationale le discours inaugural de la 44e législature. Ce discours présente le plan d’action du gouvernement, du coût de la vie à la langue.",
   "date": "2026-12-02",
   "rubrique": "Canada · Politique",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/quebec-discours-inaugural-st-pierre-plamondon.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale_du_Qu%C3%A9bec,_l%27H%C3%B4tel_du_Parlement,_fa%C3%A7ade_avec_ancien_entr%C3%A9_principal.jpg",
+    "alt": "Façade de l’Hôtel du Parlement à Québec, siège de l’Assemblée nationale du Québec, avec son ancienne entrée principale au centre.",
+    "credit": "Marc-Lautenbacher, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Un plan d’action pour toute la législature",

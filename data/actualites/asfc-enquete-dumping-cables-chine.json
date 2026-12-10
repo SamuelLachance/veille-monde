@@ -4,7 +4,14 @@
   "chapeau": "Le 4 décembre 2026, l’Agence des services frontaliers du Canada (ASFC) a ouvert des enquêtes. Elles portent sur le dumping et le subventionnement présumés de câbles électriques basse tension.",
   "date": "2026-12-04",
   "rubrique": "Canada · Commerce",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/asfc-enquete-dumping-cables-chine.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Canada_Border_Services_Agency_office,_Edmonton,_Alberta,_2026-09-27.jpg",
+    "alt": "Façade en brique d’un bureau de l’Agence des services frontaliers du Canada à Edmonton, en Alberta, avec l’enseigne de l’agence. Photo d’illustration.",
+    "credit": "Chris Woodrich, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Des enquêtes ouvertes, aucun droit pour l’instant",

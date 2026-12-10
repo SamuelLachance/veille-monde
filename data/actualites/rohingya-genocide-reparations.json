@@ -4,7 +4,14 @@
   "chapeau": "Le 19 novembre 2026, la Cour internationale de Justice (CIJ) a jugé que le Myanmar avait commis un génocide contre les Rohingyas. Les 6 et 7 décembre, l’organisation Fortify Rights demande aux États membres de l’ONU de créer un mécanisme de réparations.",
   "date": "2026-12-06",
   "rubrique": "Birmanie · Droits humains",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/rohingya-genocide-reparations.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Friedenspalast_Den_Haag_(100MP).jpg",
+    "alt": "Le Palais de la Paix à La Haye, siège de la Cour internationale de Justice, vu de face sous un ciel bleu.",
+    "credit": "Thomas Wolf, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 3.0 de",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en"
+  },
   "sections": [
     {
       "titre": "Une tribune demande au Bangladesh d’aider les Rohingyas",

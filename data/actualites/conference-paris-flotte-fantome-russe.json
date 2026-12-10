@@ -4,7 +4,14 @@
   "chapeau": "À Paris, le 4 décembre 2026, une trentaine de pays ont appuyé un texte contre la « flotte fantôme » russe. Ce sont des navires qui contournent les sanctions ; le texte prévoit des contrôles en mer mieux coordonnés.",
   "date": "2026-12-04",
   "rubrique": "Royaume-Uni · Sanctions",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/conference-paris-flotte-fantome-russe.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Crude_oil_tanker_Eagle_S_at_Porvoo_2024-12-31_a.jpg",
+    "alt": "Photo d’illustration : le pétrolier brut Eagle S (IMO 9329760), ancré à Porvoo, en Finlande, le 31 décembre 2024. Immobilisé après des dégâts à un câble sous-marin, il est soupçonné par les autorités finlandaises d’appartenir à la flotte fantôme russe.",
+    "credit": "Htm, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Une trentaine de pays appuient un texte à Paris",

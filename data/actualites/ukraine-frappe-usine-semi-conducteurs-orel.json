@@ -4,7 +4,14 @@
   "chapeau": "Le 10 décembre 2026, le gouverneur de la région d’Orel signale une attaque à Bolkhov, en Russie. Selon le média indépendant Astra, la frappe a touché une usine de semi-conducteurs (composants électroniques).",
   "date": "2026-12-10",
   "rubrique": "Russie · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/ukraine-frappe-usine-semi-conducteurs-orel.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D0%BB%D1%85%D0%BE%D0%B2.jpg",
+    "alt": "Vue générale de la ville de Bolkhov, dans la région d’Orel, depuis les hauteurs : une église blanche à coupoles bleues et dorées domine les toits. Photo d’illustration ; l’usine n’est pas visible.",
+    "credit": "andymackey57, Wikimedia Commons (source : Wikimapia), image redimensionnée",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
   "sections": [
     {
       "titre": "Deux morts à Bolkhov, et une usine touchée",

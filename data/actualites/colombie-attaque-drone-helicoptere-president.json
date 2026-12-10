@@ -4,7 +4,14 @@
   "chapeau": "Le président Abelardo de la Espriella affirme qu’une femme est morte mercredi 9 décembre à Pasto, dans le sud-ouest de la Colombie. Il accuse un groupe d’anciens rebelles des Forces armées révolutionnaires de Colombie (FARC), sans donner de détails.",
   "date": "2026-12-09",
   "rubrique": "Colombie · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/colombie-attaque-drone-helicoptere-president.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Colombian_Presidential_Candidate_Abelardo_de_la_Espriella_(cropped).jpg",
+    "alt": "Portrait d’Abelardo de la Espriella, président de la Colombie, en costume bleu, devant un drapeau colombien.",
+    "credit": "Abelardo de la Espriella, Wikimedia Commons, image redimensionnée",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
   "sections": [
     {
       "titre": "Une femme tuée à Pasto, une autre blessée",

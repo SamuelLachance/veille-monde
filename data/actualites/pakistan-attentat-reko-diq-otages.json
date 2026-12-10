@@ -4,7 +4,14 @@
   "chapeau": "Dans la nuit du 4 au 5 décembre 2026, des assaillants ont attaqué le camp du projet minier de Reko Diq, au Baloutchistan, et pris des otages. Les décomptes publiés font état de neuf morts hors assaillants ; le Conseil de sécurité des Nations unies et la Turquie ont condamné l’attaque.",
   "date": "2026-12-05",
   "rubrique": "Pakistan · Sécurité",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/pakistan-attentat-reko-diq-otages.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Pakistan_-_Balochistan_-_Chagai.svg",
+    "alt": "Carte de situation du district de Chagai, au Baloutchistan (Pakistan), où se trouve le projet minier de Reko Diq.",
+    "credit": "Milenioscuro, Wikimedia Commons, carte vectorielle convertie en PNG",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
   "sections": [
     {
       "titre": "Un camp minier attaqué de nuit",

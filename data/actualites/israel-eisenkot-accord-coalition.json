@@ -4,7 +4,14 @@
   "chapeau": "Le 9 décembre, Gadi Eisenkot a signé un accord de coalition avec un parti ultraorthodoxe. Un vote de confiance au Parlement, jeudi 10 décembre, décidera s’il devient Premier ministre.",
   "date": "2026-12-09",
   "rubrique": "Israël · Politique",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/israel-eisenkot-accord-coalition.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_2_(cropped).jpg",
+    "alt": "Portrait de Gadi Eisenkot, ancien chef d’état-major de l’armée israélienne.",
+    "credit": "Yahav Trudler (Yahav Studio) pour le service de presse de Gadi Eisenkot, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
   "sections": [
     {
       "titre": "Eisenkot s’allie à un parti ultraorthodoxe",

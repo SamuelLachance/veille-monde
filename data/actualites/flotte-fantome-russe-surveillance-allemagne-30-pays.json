@@ -4,7 +4,14 @@
   "chapeau": "Le 8 décembre, selon The Insider, le ministère allemand de l’Intérieur élargit la surveillance maritime. Elle concerne la « flotte fantôme » russe, ces navires qui contournent les sanctions, sans dire s’ils seront immobilisés.",
   "date": "2026-12-08",
   "rubrique": "Allemagne · Sécurité maritime",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/flotte-fantome-russe-surveillance-allemagne-30-pays.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Fitburg_Kantvik_2.JPG",
+    "alt": "Le navire Fitburg, amarré au port de Kantvik (Finlande) sous la neige, photographié le 6 janvier 2026.",
+    "credit": "MKFI, Wikimedia Commons (œuvre propre), image redimensionnée",
+    "licence": "Public domain",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/Template:PD-self"
+  },
   "sections": [
     {
       "titre": "Le ministère élargit la surveillance en mer",

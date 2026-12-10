@@ -4,7 +4,14 @@
   "chapeau": "Les négociateurs du Parlement européen et du Conseil de l’Union européenne (UE) ont conclu un accord. Le texte, qui porte sur les transports militaires, doit encore être adopté formellement avant d’entrer en vigueur.",
   "date": "2026-12-03",
   "rubrique": "Union européenne · Défense",
-  "image": null,
+  "image": {
+    "url": "data/actualites/images/ue-accord-schengen-militaire.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:European_Parliament_Strasbourg_Hemicycle_-_Diliff.jpg",
+    "alt": "Vue de l’hémicycle du Parlement européen à Strasbourg, lors d’une séance plénière en 2014. Photo d’illustration.",
+    "credit": "Diliff (David Iliff), Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
   "sections": [
     {
       "titre": "Un accord trouvé, qui doit encore être voté",
