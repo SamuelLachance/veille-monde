@@ -12,7 +12,7 @@
  *   node outils/archives.js ia "requête" [n]
  *   node outils/archives.js nz "requête" [n]                 presse de Nouvelle-Zélande (Papers Past) : texte complet des articles, via l'API DigitalNZ
  *   node outils/archives.js europeana "requête" [n]          Europeana (bibliothèques et archives d'Europe), API publique
- *   node outils/archives.js wikisource "requête" [fr|en|es…] recherche Wikisource ; puis : node outils/archives.js ws-texte "Titre de la page" [fr]                recherche Internet Archive (textes)
+ *   node outils/archives.js ws-texte "Titre exact de la page" [fr]   (recherche Wikisource désactivée : robots.txt)                recherche Internet Archive (textes)
  * <ark> : bpt6k1157059k ou ark:/12148/bpt6k1157059k. Lien lisible à citer : https://gallica.bnf.fr/ark:/12148/<ark>/f<page>.item
  */
 'use strict';
@@ -90,14 +90,18 @@ async function europeana(q, n) {
   console.log('Résultats : ' + j.totalResults);
   for (const r of j.items || []) console.log('- ' + (r.title || [''])[0] + ' | ' + (r.year || [''])[0] + ' | ' + (r.dataProvider || [''])[0] + ' | ' + (r.rights || [''])[0] + ' | ' + r.guid + (r.edmIsShownBy ? ' | média : ' + r.edmIsShownBy[0] : ''));
 }
-async function wikisource(q, l) {
-  const j = JSON.parse(await lire('https://' + (l || 'fr') + '.wikisource.org/w/api.php?action=query&list=search&format=json&srlimit=15&srsearch=' + encodeURIComponent(q)));
-  for (const r of j.query.search) console.log('- ' + r.title + ' : ' + net(r.snippet).slice(0, 160));
+// Wikisource : le robots.txt de Wikimedia interdit le chemin /w/ (API et recherche) aux robots.
+// La recherche est donc désactivée ; le texte d'une page connue se lit par son adresse publique /wiki/.
+async function wikisource() {
+  console.log('Recherche Wikisource désactivée (robots.txt : /w/ interdit). Utiliser « cherche », « ia » ou « europeana », puis « ws-texte » avec le titre exact de la page.');
 }
 async function wsTexte(t, l) {
-  const j = JSON.parse(await lire('https://' + (l || 'fr') + '.wikisource.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&page=' + encodeURIComponent(t)));
-  console.log(net(j.parse.text).replace(/\n{3,}/g, '\n\n'));
-  console.log('\nLien : https://' + (l || 'fr') + '.wikisource.org/wiki/' + encodeURIComponent(t.replace(/ /g, '_')));
+  const url = 'https://' + (l || 'fr') + '.wikisource.org/wiki/' + encodeURIComponent(t.replace(/ /g, '_'));
+  const page = await lire(url);
+  const d = page.indexOf('mw-parser-output'), f = page.indexOf('printfooter');
+  const corps = (d >= 0 ? page.slice(page.indexOf('>', d) + 1, f > d ? f : undefined) : page).replace(/<(script|style)[\s\S]*?<\/\1>/g, '');
+  console.log(net(corps).replace(/\n{3,}/g, '\n\n'));
+  console.log('\nLien : ' + url);
 }
 async function ia(q, n) {
   const j = JSON.parse(await lire(`https://archive.org/advancedsearch.php?q=${encodeURIComponent(q + ' AND mediatype:texts')}&fl[]=identifier&fl[]=title&fl[]=date&fl[]=creator&rows=${n || 15}&output=json`));
