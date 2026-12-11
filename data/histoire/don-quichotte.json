@@ -1,168 +1,160 @@
 {
-  "id": "don-quichotte",
-  "titre": "Don Quichotte, fou de romans",
-  "chapeau": "En 1605, un vieux soldat espagnol pauvre publie un livre censé ridiculiser les romans de chevaliers, les best-sellers de son temps. Son héros, un petit noble que la lecture a rendu fou, connaît un succès qui franchit les frontières, se fait voler par un imitateur anonyme et meurt devant notaire.",
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/El_ingenioso_hidalgo_don_Quijote_de_la_Mancha.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:El_ingenioso_hidalgo_don_Quijote_de_la_Mancha.jpg",
-    "credit": "Page de titre de l'édition originale, Madrid, Juan de la Cuesta, 1605 (Wikimedia Commons)",
-    "licence": "Domaine public",
-    "alt": "Page de titre de 1605 : « El ingenioso hidalgo don Quixote de la Mancha », dédié au duc de Béjar, avec la marque de l'imprimeur, un faucon chaperonné au-dessus d'un lion, et l'adresse de Juan de la Cuesta à Madrid."
+ "id": "don-quichotte",
+ "titre": "Don Quichotte, fou de romans",
+ "chapeau": "En 1605, un vieux soldat espagnol pauvre publie un livre censé ridiculiser les romans de chevaliers, les best-sellers de son temps. Son héros, un petit noble que la lecture a rendu fou, connaît un succès qui franchit les frontières, se fait voler par un imitateur anonyme et meurt devant notaire.",
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/El_ingenioso_hidalgo_don_Quijote_de_la_Mancha.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:El_ingenioso_hidalgo_don_Quijote_de_la_Mancha.jpg",
+  "credit": "Page de titre de l'édition originale, Madrid, Juan de la Cuesta, 1605 (Wikimedia Commons)",
+  "licence": "Domaine public",
+  "alt": "Page de titre de 1605 : « El ingenioso hidalgo don Quixote de la Mancha », dédié au duc de Béjar, avec la marque de l'imprimeur, un faucon chaperonné au-dessus d'un lion, et l'adresse de Juan de la Cuesta à Madrid."
+ },
+ "methode": "Les faits du récit viennent de textes de l'époque, lus dans des transcriptions numérisées : les deux parties du roman (1605 et 1615) avec leurs pages d'ouverture, dont l'approbation officielle signée par le licencié Márquez Torres, et le prologue du faux Don Quichotte d'Avellaneda (1614). Le contexte général (Espagne de Philippe III, vie de Cervantès, Lépante, mariages franco-espagnols, postérité du livre) s'appuie sur des connaissances de référence bien établies. Quand les textes se taisent, l'article le dit.",
+ "sections": [
+  {
+   "titre": "Miguel de Cervantès, soldat sans fortune, s’attaque aux romans de chevalerie",
+   "paragraphes": [
+    "Miguel de Cervantès était un vieux soldat. Il avait perdu l’usage de sa main gauche à Lépante, dans la grande bataille navale où les flottes chrétiennes battirent l’Empire ottoman. Captif à Alger pendant cinq ans, il devint collecteur d’impôts, puis fut emprisonné plusieurs fois. En 1605, il avait près de soixante ans et n’avait jamais connu le succès.",
+    "L’Espagne de son temps restait la première puissance d’Europe, et l’on y disait que le soleil ne s’y couchait jamais. Mais la richesse ne ruisselait pas : beaucoup de petits nobles n’avaient plus que leur titre. Pendant tout le XVIe siècle, les Espagnols avaient dévoré les romans de chevalerie, ces histoires de chevaliers errants, des guerriers qui parcouraient le monde à la recherche d’aventures. Le plus célèbre avait des suites et des dizaines de volumes, et les gens sérieux jugeaient ces livres absurdes et mauvais pour l’esprit.",
+    "Cervantès voulait les démolir. En 1605, il publia chez l’imprimeur Juan de la Cuesta, à Madrid, un livre tout entier dirigé contre eux. Dans le prologue, un auteur restait devant sa page blanche, la plume à l’oreille, le coude sur la table et la joue dans la main, sans savoir comment commencer, jusqu’à ce qu’un ami entre, le voie dans cet état et éclate de rire. Le livre n’avait ni notes savantes, ni citations d’Aristote, ni sonnets offerts par des ducs."
+   ]
   },
-  "methode": "Les faits du récit viennent de textes de l'époque, lus dans des transcriptions numérisées : les deux parties du roman (1605 et 1615) avec leurs pages d'ouverture, dont l'approbation officielle signée par le licencié Márquez Torres, et le prologue du faux Don Quichotte d'Avellaneda (1614). Le contexte général (Espagne de Philippe III, vie de Cervantès, Lépante, mariages franco-espagnols, postérité du livre) s'appuie sur des connaissances de référence bien établies. Quand les textes se taisent, l'article le dit.",
-  "sections": [
-    {
-      "titre": "Un soldat blessé à Lépante, prisonnier à Alger",
-      "paragraphes": [
-        "Miguel de Cervantès, né en 1547, a été soldat. En 1571, à Lépante, il combat dans la grande bataille navale où les flottes chrétiennes battent l’Empire ottoman. Il y perd l’usage de la main gauche.",
-        "Captif à Alger pendant cinq ans, il devient ensuite collecteur d’impôts, puis il est emprisonné plusieurs fois. En 1605, il a près de soixante ans et n’a jamais connu le succès.",
-        "Au début du XVIIe siècle, l’Espagne reste la première puissance d’Europe, et l’on dit que le soleil ne s’y couche jamais. Mais la richesse ne ruisselle pas : beaucoup de petits nobles n’ont plus que leur titre.",
-        "Les Espagnols ont dévoré pendant tout le XVIe siècle les romans de chevalerie. Ce sont des chevaliers errants, des guerriers qui parcourent le monde à la recherche d’aventures. Le plus célèbre a des suites et des dizaines de volumes. Les gens sérieux les jugent absurdes et mauvais pour l’esprit."
-      ]
-    },
-    {
-      "titre": "1605 : un petit noble qui lit trop devient chevalier",
-      "paragraphes": [
-        "En 1605, Cervantès publie son livre chez l’imprimeur Juan de la Cuesta, à Madrid. Dans le prologue, un auteur, la plume à l’oreille, le coude sur la table et la joue dans la main, fait face à sa page blanche sans savoir comment commencer son livre ; un ami entre, le voit dans cet état et éclate de rire. Le livre n’a ni notes savantes, ni citations d’Aristote, ni sonnets offerts par des ducs. Le livre est tout entier « une invective contre les livres de chevalerie ». Le but : démolir « la machine mal fondée » de ces romans.",
-        "Le livre raconte un hidalgo, petit noble fier de son sang et souvent sans le sou. Il vit en La Mancha, une région sèche au sud de Madrid. Son nom lui-même flotte : Quijada, Quesada ou Quejana. Le village, lui, n’est pas nommé.",
-        "On sait en revanche ce qu’il mange, ce qu’il porte et combien cela lui coûte. Il frise la cinquantaine, sec et maigre ; il se lève tôt et aime la chasse.",
-        "Ce noble vend des terres à blé pour acheter des romans de chevalerie. Il lit la nuit, il lit le jour. À force de peu dormir et de beaucoup lire, son cerveau se dessèche et il perd le jugement.",
-        "Il décide alors de devenir lui-même chevalier errant, dans une Espagne réelle où il n’y a ni géants ni enchanteurs. Il s’invente un nom de chevalier : don Quichotte. Il choisit pour écuyer, c’est-à-dire pour serviteur, un paysan voisin : Sancho Panza, gros mangeur et plein de bon sens.",
-        "Le livre se moque de lui à chaque page, mais il lui prête souvent de beaux discours, justes et cultivés. C’est bien une satire, et le héros qui en sort se laisse mal réduire à une caricature. Le lecteur reconnaît ces nobles fiers et fauchés qu’il croise chaque jour, et c’est ce qui le fait rire."
-      ]
-    },
-    {
-      "titre": "1614 : un rival publie une fausse suite",
-      "paragraphes": [
-        "En 1614, alors que Cervantès n’a pas fini sa suite, une autre « seconde partie » paraît, signée Alonso Fernández de Avellaneda. À l’époque, rien n’empêche vraiment un auteur de reprendre le personnage d’un autre.",
-        "Son prologue attaque Cervantès de front : il le dit vieux, aigri et plus riche en langue qu’en mains. Cette pique vise sa main, blessée à Lépante.",
-        "Cervantès accuse cet homme de cacher son nom et d’inventer sa patrie. Ce nom est un masque : derrière lui se cache un écrivain espagnol qui connaît bien le premier livre et en veut à son auteur."
-      ]
-    },
-    {
-      "titre": "1615 : des gentilshommes français veulent voir l’auteur",
-      "paragraphes": [
-        "Le 25 février 1615, le cardinal-archevêque de Tolède rend visite à l’ambassadeur de France. Ce prélat est le plus haut d’Espagne. L’ambassadeur est venu traiter des mariages entre les princes des deux royaumes.",
-        "Des gentilshommes français de sa suite demandent quels livres sont à la mode. Au nom de Cervantès, ils s’enflamment. L’un d’eux connaît presque par cœur un autre roman de l’auteur.",
-        "Ils veulent tout savoir de lui. Márquez Torres, chapelain du cardinal, répond qu’il est « vieux, soldat, hidalgo et pauvre ». Un Français s’étonne que l’Espagne ne l’entretienne pas aux frais du trésor. Un autre réplique que si la pauvreté le fait écrire, Dieu veuille qu’il ne soit jamais riche.",
-        "Dans cette suite, le chevalier découvre qu’on a écrit sa vie. Un jeune diplômé, personnage du roman, lui annonce que plus de douze mille exemplaires circulent, imprimés au Portugal, à Barcelone et à Valence. Le chiffre est une exagération de romancier, mais il dit l’immense succès du livre.",
-        "Deux gentilshommes passent une soirée avec le chevalier dans une auberge. Au matin, ils restent « admirés » du mélange qu’il avait fait « de sa sagesse et de sa folie ». Le livre brouille aussi les pistes : il prétend venir d’un manuscrit arabe écrit par un historien inventé."
-      ]
-    },
-    {
-      "titre": "Cervantès riposte dans son prologue, puis refuse le piège",
-      "paragraphes": [
-        "Cervantès répond dans le prologue de 1615. Il refuse de traiter son rival d’âne ou d’insolent. Ce qui le blesse, c’est qu’on se moque de son âge et de sa main.",
-        "Sa main, dit-il, ne s’est pas perdue dans une taverne, mais lors de la plus haute occasion qu’aient vue les siècles. Cette occasion, c’est Lépante, que chacun reconnaît.",
-        "La vraie riposte est dans le roman. Au chapitre 59, le chevalier apprend que le faux livre l’envoie aux joutes de Saragosse, ces tournois de chevaliers. Il refuse d’y aller, pour prouver que l’autre auteur ment, et il part pour Barcelone.",
-        "Sancho proteste aussi : le Sancho du faux livre est un glouton et un ivrogne, alors que lui ne l’est pas. Le vrai Sancho, dit-il, est celui du vrai récit."
-      ]
-    },
-    {
-      "titre": "Le chevalier meurt guéri de ses romans, devant notaire",
-      "paragraphes": [
-        "Au chapitre 74, le chevalier tombe malade. Il se réveille lucide et annonce qu’il n’est plus don Quichotte, mais Alonso Quijano le Bon. Il renie tous les romans de chevalerie. Ses amis croient d’abord à une nouvelle folie.",
-        "Il meurt dans son lit, en chrétien. Le curé demande au notaire un certificat de décès en bonne forme. Ainsi, aucun autre auteur ne pourra plus s’emparer de lui. C’est une pointe contre Avellaneda.",
-        "Son épitaphe, composée par un jeune diplômé, dit qu’il eut la chance de « mourir sage et vivre fou ». Le livre se termine en répétant son but officiel : faire tomber les romans de chevalerie.",
-        "Cervantès meurt en avril 1616. Les romans de chevalerie qu’il voulait abattre sont oubliés. Son livre devient le symbole de la littérature espagnole. On parle encore de « se battre contre des moulins à vent ». Un geste « don quichottesque » vise un idéal magnifique et perdu d’avance."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Le récit repose sur les deux parties du roman, lues dans une transcription numérisée à l’orthographe modernisée. Le prologue d’Avellaneda, de 1614, vient de Wikisource.",
-        "Le seul témoin extérieur à la fiction est Márquez Torres. Il assiste à la conversation, mais c’est un ami de l’auteur, et il reconnaît qu’on pourrait voir dans son texte une flatterie.",
-        "Les limites sont nettes. Les douze mille exemplaires sont annoncés par un personnage, sans registre d’imprimeur pour le confirmer. Le prologue de 1615 ne nomme pas Lépante. Et l’identité d’Avellaneda reste inconnue."
-      ]
-    },
-    {
-      "titre": "Nos théories",
-      "paragraphes": [
-        "Ce qui suit a été déduit logiquement pour écrire le récit ; cela ne ressort pas directement des documents.",
-        "– Avellaneda est un pseudonyme d’écrivain espagnol hostile à Cervantès. Raisonnement : Cervantès l’accuse de cacher son nom et sa patrie, et son prologue vise l’âge et la main de l’auteur. Appui : l’imitation serrée du premier livre et les attaques personnelles.",
-        "– Le chiffre de douze mille exemplaires est une exagération qui dit le succès. Raisonnement : un personnage parle, aucun registre ne confirme, mais les trois villes d’impression indiquent un grand succès. Appui : l’enthousiasme des gentilshommes français pour le livre.",
-        "– La « plus haute occasion » est Lépante. Raisonnement : c’est là que Cervantès a perdu l’usage de sa main gauche, et le prologue répond à une attaque sur cette main. Appui : sa biographie et la réaction du public.",
-        "– L’orthographe modernisée ne change pas le sens du récit. Raisonnement : seules les formes des mots changent, pas le contenu. Appui : la concordance des citations avec le fil des chapitres.",
-        "– La fausse suite est de 1614. Raisonnement : Cervantès répond à Avellaneda dans le prologue de 1615, alors que sa propre suite n’est pas finie. Appui : le prologue de 1615 ; le lieu d’impression n’a pas été vérifié.",
-        "– Le public rit parce qu’il reconnaît les hidalgos pauvres et les romans de chevalerie. Raisonnement : le décalage entre le rang et la richesse est connu de tous. Appui : la situation de l’Espagne de 1605, où beaucoup de petits nobles n’ont que leur titre."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "El ingenioso hidalgo don Quijote de la Mancha (prologue et chapitre 1)",
-      "auteur": "Miguel de Cervantes Saavedra",
-      "date": "1605 (Madrid, Juan de la Cuesta) ; transcription lue : Project Gutenberg n° 2000",
-      "bibliotheque": "Project Gutenberg",
-      "cote": "eBook #2000",
-      "langue": "espagnol",
-      "url": "https://www.gutenberg.org/ebooks/2000"
-    },
-    {
-      "titre": "Segunda parte del ingenioso caballero don Quijote de la Mancha : aprobación de Márquez Torres, prologue, chapitres 3, 59, 60 et 74",
-      "auteur": "Miguel de Cervantes Saavedra ; aprobación du licenciado Márquez Torres",
-      "date": "1615 (Madrid, Juan de la Cuesta) ; transcription lue : Project Gutenberg n° 2000",
-      "bibliotheque": "Project Gutenberg",
-      "cote": "eBook #2000",
-      "langue": "espagnol",
-      "url": "https://www.gutenberg.org/ebooks/2000"
-    },
-    {
-      "titre": "Segunda parte del ingenioso cavallero don Quixote de la Mancha (notice de l'exemplaire numérisé de 1615)",
-      "auteur": "Miguel de Cervantes Saavedra",
-      "date": "1615",
-      "bibliotheque": "Internet Archive",
-      "cote": "segundapartequijote1615",
-      "langue": "espagnol",
-      "url": "https://archive.org/details/segundapartequijote1615"
-    },
-    {
-      "titre": "Segundo tomo del ingenioso hidalgo Don Quijote de la Mancha : prólogo",
-      "auteur": "Alonso Fernández de Avellaneda (pseudonyme)",
-      "date": "1614",
-      "bibliotheque": "Wikisource (es)",
-      "cote": "Segundo tomo del ingenioso hidalgo Don Quijote de la Mancha: Prólogo",
-      "langue": "espagnol",
-      "url": "https://es.wikisource.org/wiki/Segundo_tomo_del_ingenioso_hidalgo_Don_Quijote_de_la_Mancha:_Pr%C3%B3logo"
-    }
-  ],
-  "inconnus": [
-    {
-      "question": "Qui se cache derrière le nom d’Alonso Fernández de Avellaneda ?",
-      "reponse": "Cervantès l’accuse de cacher son nom et d’inventer sa patrie : le nom est donc un masque. L’auteur connaît bien le premier livre, qu’il imite de près, et il en veut personnellement à Cervantès, dont il se moque de l’âge et de la main. C’est un écrivain espagnol de métier, mais son identité reste inconnue.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Les « plus de douze mille » exemplaires sont-ils un chiffre réel ?",
-      "reponse": "Non, pas au sens strict. Le chiffre est prononcé par un personnage du roman, et aucun registre d’imprimeur ne le confirme. C’est une exagération de romancier, qui dit pourtant la vérité de l’époque : le livre est imprimé dans plusieurs villes et connaît un succès immense.",
-      "nature": "deduction"
-    },
-    {
-      "question": "La « plus haute occasion qu’aient vue les siècles » du prologue de 1615 est-elle Lépante ?",
-      "reponse": "Oui. Cervantès a perdu l’usage de sa main gauche à Lépante, et le prologue de 1615 défend sa main contre Avellaneda. La seule bataille où il l’ait perdue est donc cette « plus haute occasion », que son lecteur reconnaît sans qu’il la nomme.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Le texte modernisé du roman est-il fidèle à l’original de 1605 et de 1615 ?",
-      "reponse": "Pour le sens, oui. Moderniser l’orthographe change les lettres, pas les phrases, ni l’ordre des chapitres. Les citations et les faits du récit en dépendent peu.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Où et quand la fausse suite d’Avellaneda a-t-elle été imprimée ?",
-      "reponse": "En 1614, avant la vraie suite : Cervantès n’a pas fini la sienne et y répond dans le prologue de 1615. Le lieu d’impression, que l’on dit être Tarragone, ne change rien au fil du récit.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Pourquoi l’histoire d’un petit noble ruiné qui se prend pour un chevalier touche-t-elle l’Espagne de 1605 ?",
-      "reponse": "Parce que le lecteur connaît ces romans de chevalerie, qu’il a dévorés, et ces hidalgos fiers de leur sang mais sans le sou. Cervantès joue sur l’écart entre l’orgueil du rang et la pauvreté réelle : il fait rire en montrant ce que chacun voit autour de lui.",
-      "nature": "deduction"
-    }
-  ],
-  "tweet": "🏛️ HISTOIRE | 1615 : des Français de passage à Madrid veulent rencontrer l'auteur de Don Quichotte. Réponse du censeur : Cervantès est « vieux, soldat, hidalgo et pauvre ». Un an plus tôt, un inconnu lui avait volé son héros dans une fausse suite.",
-  "tweetEn": "🏛️ HISTORY | In 1615, French visitors in Madrid begged to meet the author of Don Quixote. A censor told them Cervantes was \"old, a soldier, a gentleman and poor.\" A year earlier, an anonymous rival had hijacked his hero in a fake sequel.",
-  "tweetLong": "Voici l’histoire de Miguel de Cervantès : soldat, captif à Alger, collecteur d’impôts, puis auteur de Don Quichotte. 🧵\n\n━━━━━━━━━━\nUN SOLDAT BLESSÉ À LÉPANTE, PRISONNIER À ALGER\n\nMiguel de Cervantès, né en 1547, a été soldat. En 1571, à Lépante, il combat dans la grande bataille navale où les flottes chrétiennes battent l’Empire ottoman. Il y perd l’usage de la main gauche.\n\nCaptif à Alger pendant cinq ans, il devient ensuite collecteur d’impôts, puis il est emprisonné plusieurs fois. En 1605, il a près de soixante ans et n’a jamais connu le succès.\n\nAu début du XVIIe siècle, l’Espagne reste la première puissance d’Europe, et l’on dit que le soleil ne s’y couche jamais. Mais la richesse ne ruisselle pas : beaucoup de petits nobles n’ont plus que leur titre.\n\nLes Espagnols ont dévoré pendant tout le XVIe siècle les romans de chevalerie. Ce sont des chevaliers errants, des guerriers qui parcourent le monde à la recherche d’aventures. Le plus célèbre a des suites et des dizaines de volumes. Les gens sérieux les jugent absurdes et mauvais pour l’esprit.\n\n━━━━━━━━━━\n1605 : UN PETIT NOBLE QUI LIT TROP DEVIENT CHEVALIER\n\nEn 1605, Cervantès publie son livre chez l’imprimeur Juan de la Cuesta, à Madrid. Dans le prologue, un auteur, la plume à l’oreille, le coude sur la table et la joue dans la main, fait face à sa page blanche sans savoir comment commencer son livre ; un ami entre, le voit dans cet état et éclate de rire. Le livre n’a ni notes savantes, ni citations d’Aristote, ni sonnets offerts par des ducs. Selon l’ami du prologue, le livre est tout entier « une invective contre les livres de chevalerie ». Le but : démolir « la machine mal fondée » de ces romans.\n\nLe livre raconte un hidalgo, petit noble fier de son sang et souvent sans le sou. Il vit en La Mancha, une région sèche au sud de Madrid. Selon le narrateur, les auteurs ne s’accordent même pas sur son nom : Quijada, Quesada ou Quejana. Le village, lui, n’est pas nommé.\n\nOn sait en revanche ce qu’il mange, ce qu’il porte et combien cela lui coûte. Il frise la cinquantaine, sec et maigre ; il se lève tôt et aime la chasse.\n\nCe noble vend des terres à blé pour acheter des romans de chevalerie. Il lit la nuit, il lit le jour. À force de peu dormir et de beaucoup lire, son cerveau se dessèche et il perd le jugement.\n\nIl décide alors de devenir lui-même chevalier errant, dans une Espagne réelle où il n’y a ni géants ni enchanteurs. Il s’invente un nom de chevalier : don Quichotte. Il choisit pour écuyer, c’est-à-dire pour serviteur, un paysan voisin : Sancho Panza, gros mangeur et plein de bon sens.\n\nLe livre se moque de lui à chaque page, mais il lui prête souvent de beaux discours, justes et cultivés. C’est bien une satire, et le héros qui en sort se laisse mal réduire à une caricature.\n\n━━━━━━━━━━\n1614 : UN RIVAL PUBLIE UNE FAUSSE SUITE\n\nEn 1614, alors que Cervantès n’a pas fini sa suite, une autre « seconde partie » paraît, signée Alonso Fernández de Avellaneda. À l’époque, rien n’empêche vraiment un auteur de reprendre le personnage d’un autre.\n\nSon prologue attaque Cervantès de front : il le dit vieux, aigri et plus riche en langue qu’en mains. Cette pique vise sa main, blessée à Lépante.\n\nLes textes de l’époque ne disent pas qui se cache derrière ce nom. Cervantès accuse cet homme de cacher son nom et d’inventer sa patrie.\n\n━━━━━━━━━━\n1615 : DES GENTILSHOMMES FRANÇAIS VEULENT VOIR L’AUTEUR\n\nLe 25 février 1615, le cardinal-archevêque de Tolède rend visite à l’ambassadeur de France. Ce prélat est le plus haut d’Espagne. L’ambassadeur est venu traiter des mariages entre les princes des deux royaumes.\n\nDes gentilshommes français de sa suite demandent quels livres sont à la mode. Au nom de Cervantès, ils s’enflamment. L’un d’eux connaît presque par cœur un autre roman de l’auteur.\n\nIls veulent tout savoir de lui. Márquez Torres, chapelain du cardinal, répond qu’il est « vieux, soldat, hidalgo et pauvre ». Un Français s’étonne que l’Espagne ne l’entretienne pas aux frais du trésor. Un autre réplique que si la pauvreté le fait écrire, Dieu veuille qu’il ne soit jamais riche.\n\nAvant publication, un censeur lit le livre et signe une « approbation » imprimée en tête du volume. Le 27 février, Márquez Torres, un diplômé de l’université, signe celle de la seconde partie. Il y raconte cette scène, vécue deux jours plus tôt.\n\nDans cette suite, le chevalier découvre qu’on a écrit sa vie. Un jeune diplômé, personnage du roman, lui annonce qu’il circule plus de douze mille exemplaires, imprimés au Portugal, à Barcelone et à Valence. Le chiffre sort de la bouche d’un personnage, sans registre d’imprimeur pour le confirmer.\n\nDeux gentilshommes passent une soirée avec le chevalier dans une auberge. Au matin, ils restent « admirés » du mélange qu’il avait fait « de sa sagesse et de sa folie ». Le livre brouille aussi les pistes : il prétend venir d’un manuscrit arabe écrit par un historien inventé.\n\n━━━━━━━━━━\nCERVANTÈS RIPOSTE DANS SON PROLOGUE, PUIS REFUSE LE PIÈGE\n\nCervantès répond dans le prologue de 1615. Il refuse de traiter son rival d’âne ou d’insolent. Ce qui le blesse, c’est qu’on se moque de son âge et de sa main.\n\nSa main, dit-il, ne s’est pas perdue dans une taverne, mais lors de la plus haute occasion qu’aient vue les siècles. Le prologue ne nomme pas Lépante, mais chacun la reconnaît.\n\nLa vraie riposte est dans le roman. Au chapitre 59, le chevalier apprend que le faux livre l’envoie aux joutes de Saragosse, ces tournois de chevaliers. Il refuse d’y aller, pour prouver que l’autre auteur ment, et il part pour Barcelone.\n\nSancho proteste aussi : le Sancho du faux livre est un glouton et un ivrogne, alors que lui ne l’est pas. Le vrai Sancho, dit-il, est celui du vrai récit.\n\n━━━━━━━━━━\nLE CHEVALIER MEURT GUÉRI DE SES ROMANS, DEVANT NOTAIRE\n\nAu chapitre 74, le chevalier tombe malade. Il se réveille lucide et annonce qu’il n’est plus don Quichotte, mais Alonso Quijano le Bon. Il renie tous les romans de chevalerie. Ses amis croient d’abord à une nouvelle folie.\n\nIl meurt dans son lit, en chrétien. Le curé demande au notaire un certificat de décès en bonne forme. Ainsi, aucun autre auteur ne pourra plus s’emparer de lui. C’est une pointe contre Avellaneda.\n\nSon épitaphe, composée par un jeune diplômé, dit qu’il eut la chance de « mourir sage et vivre fou ». Le livre se termine en répétant son but officiel : faire tomber les romans de chevalerie.\n\nCervantès meurt en avril 1616. Les romans de chevalerie qu’il voulait abattre sont oubliés. Son livre devient le symbole de la littérature espagnole. On parle encore de « se battre contre des moulins à vent ». Un geste « don quichottesque » vise un idéal magnifique et perdu d’avance.\n\n━━━━━━━━━━\nCOMMENT ON LE SAIT\n\nLe récit repose sur les deux parties du roman, lues dans une transcription numérisée à l’orthographe modernisée. Le prologue d’Avellaneda, de 1614, vient de Wikisource.\n\nLe seul témoin extérieur à la fiction est Márquez Torres. Il assiste à la conversation, mais c’est un ami de l’auteur, et il reconnaît qu’on pourrait voir dans son texte une flatterie.\n\nLes limites sont nettes. Les douze mille exemplaires sont annoncés par un personnage, sans registre d’imprimeur pour le confirmer. Le prologue de 1615 ne nomme pas Lépante. Et l’identité d’Avellaneda reste inconnue.\n\nSources : Cervantès, Don Quijote, 1re partie (Madrid, 1605) et 2e partie (Madrid, 1615), avec l’approbation de Márquez Torres · Avellaneda, prologue du Segundo tomo (1614).\nImage : page de titre de l’édition de 1605, Madrid, Juan de la Cuesta (Wikimedia Commons, domaine public).",
-  "tweetLongEn": "Here is the story of Miguel de Cervantes: soldier, captive in Algiers, tax collector, then author of Don Quixote. 🧵\n\n━━━━━━━━━━\nA SOLDIER WOUNDED AT LEPANTO, HELD CAPTIVE IN ALGIERS\n\nMiguel de Cervantes, born in 1547, was a soldier. In 1571, at Lepanto, he fought in the great naval battle where Christian fleets beat the Ottoman Empire. There he lost the use of his left hand.\n\nHeld captive in Algiers for five years, he later became a tax collector, and he was jailed several times. In 1605 he is nearly sixty, and he has never had a hit.\n\nAt the start of the seventeenth century Spain was still Europe's leading power, and people said the sun never set on its empire. But wealth did not trickle down, and many minor nobles had nothing left but their title.\n\nSpaniards had devoured chivalric romances throughout the sixteenth century. They told of knights errant, warriors who roamed the world in search of adventure. The most famous had sequels and dozens of volumes. Serious people thought them absurd and bad for the mind.\n\n━━━━━━━━━━\n1605: A MINOR NOBLE WHO READS TOO MUCH BECOMES A KNIGHT\n\nIn 1605 Cervantes publishes his book with the printer Juan de la Cuesta, in Madrid. In the prologue, an author, a pen behind his ear, his elbow on the table and his cheek in his hand, faces a blank page and cannot begin his book; a friend walks in, sees him in this state and bursts out laughing. The book has no learned notes, no quotations from Aristotle and no praise poems from dukes. According to the friend in the preface, the whole book is \"an invective against the books of chivalry.\" The aim: to demolish \"the badly founded machine\" of those romances.\n\nThe book tells of a hidalgo, a minor noble proud of his blood and often short of money, living in La Mancha, a dry region south of Madrid. According to the narrator, even the authors cannot agree on his name: Quijada, Quesada or Quejana. The village itself is never named.\n\nWe know, however, what he eats, what he wears and what it costs him. He is nearing fifty, lean and dry, an early riser who loves hunting.\n\nThis nobleman sells his wheat fields to buy chivalric romances. He reads by night and by day. From too little sleep and too much reading, his brain dries up and he loses his judgement.\n\nHe then decides to become a knight errant himself, in a real Spain with no giants or enchanters. He renames himself Don Quixote. He chooses as his squire, that is, his servant, a neighbouring peasant: Sancho Panza, a hearty eater, full of common sense.\n\nThe book mocks him on every page, yet it often gives him fine, learned speeches. It is a satire, and the hero it produces resists being reduced to a caricature.\n\n━━━━━━━━━━\n1614: A RIVAL PUBLISHES A FALSE SEQUEL\n\nIn 1614, while Cervantes has not yet finished his own sequel, another \"second part\" appears, signed Alonso Fernández de Avellaneda. At the time, nothing really stopped one author from taking up another's character.\n\nHis prologue attacks Cervantes head-on. It calls him old, bitter, and richer in words than in hands. That jab targets his hand, wounded at Lepanto.\n\nThe texts of the time do not say who hides behind this name. Cervantes accuses the man of hiding his name and inventing his homeland.\n\n━━━━━━━━━━\n1615: FRENCH GENTLEMEN WANT TO SEE THE AUTHOR\n\nOn 25 February 1615, the cardinal-archbishop of Toledo visits the French ambassador. He is the highest churchman in Spain. The ambassador has come to negotiate marriages between the princes of the two kingdoms.\n\nSome French gentlemen in his party ask which books are in fashion. At Cervantes's name they light up. One of them knows another of the author's novels almost by heart.\n\nThey want to know everything about him. Márquez Torres, the cardinal's chaplain, answers that he is \"old, a soldier, a gentleman and poor.\" One Frenchman wonders why Spain does not keep him at the public expense. Another retorts that if poverty makes him write, God grant that he never be rich.\n\nBefore publication, a censor reads the book and signs an approval printed at the front of the volume. On 27 February, Márquez Torres, a university graduate, signs the approval of the second part. In it he recounts this scene, which took place two days earlier.\n\nIn this sequel, the knight learns that his life has been written down. A young graduate, a character in the novel, tells him that more than twelve thousand copies are in circulation, printed in Portugal, Barcelona and Valencia. The figure comes from a character's mouth, with no printer's records to confirm it.\n\nTwo gentlemen spend an evening with the knight at an inn. In the morning they remain \"admiring\" the mix he had made \"of his good sense and his madness.\" The book also blurs its trail: it claims to come from an Arabic manuscript by an invented historian.\n\n━━━━━━━━━━\nCERVANTES FIRES BACK IN HIS PROLOGUE, THEN REFUSES THE TRAP\n\nCervantes replies in the 1615 prologue. He refuses to call his rival an ass or an insolent fellow. What wounds him is that people mock his age and his hand.\n\nHis hand, he says, was not lost in a tavern, but at the greatest occasion the centuries had ever seen. The prologue never names Lepanto, but everyone recognises it.\n\nThe real riposte is in the novel. In chapter 59, the knight learns that the false book sends him to the jousts at Zaragoza, those knightly tournaments. He refuses to go, to prove the other author a liar, and sets off for Barcelona.\n\nSancho protests too: the false book's Sancho is a glutton and a drunkard, while he is neither. The real Sancho, he says, is the one in the true story.\n\n━━━━━━━━━━\nTHE KNIGHT DIES CURED OF HIS ROMANCES, BEFORE A NOTARY\n\nIn chapter 74 the knight falls ill. He wakes up lucid and announces that he is no longer Don Quixote, but Alonso Quijano the Good. He renounces all the romances of chivalry. His friends at first think it is a new madness.\n\nHe dies in his bed, as a Christian. The priest asks the notary for a proper death certificate. So no other author can take him over again. It is a jab at Avellaneda.\n\nHis epitaph, written by a young graduate, says he had the luck to \"die sane and live mad.\" The book ends by repeating its official aim: to bring down the chivalric romances.\n\nCervantes dies in April 1616. The romances he set out to destroy are forgotten. His book becomes a symbol of Spanish literature. People still speak of \"tilting at windmills\" or of a \"quixotic\" gesture, for a magnificent ideal that is doomed from the start.\n\n━━━━━━━━━━\nHOW WE KNOW\n\nThe story rests on both parts of the novel, read in a modernised-spelling digital transcription. Avellaneda's 1614 prologue comes from Wikisource.\n\nThe only witness outside the fiction is Márquez Torres. He was present at the conversation, but he was the author's friend, and he admits his text could be read as flattery.\n\nThe limits are clear. The twelve thousand copies are announced by a character, with no printer's records to confirm them. The 1615 prologue never names Lepanto. And Avellaneda's identity remains unknown.\n\nSources: Cervantes, Don Quijote, Part One (Madrid, 1605) and Part Two (Madrid, 1615), with Márquez Torres’s approval · Avellaneda, preface to the Segundo tomo (1614).\nImage: title page of the 1605 edition, Madrid, Juan de la Cuesta (Wikimedia Commons, public domain).",
-  "annee": 1605
+  {
+   "titre": "Un hidalgo trop lecteur devient le chevalier don Quichotte",
+   "paragraphes": [
+    "Le livre racontait l’histoire d’un hidalgo, un petit noble fier de son sang et souvent sans le sou, qui vivait en La Mancha, une région sèche au sud de Madrid. Son nom flottait lui-même : Quijada, Quesada ou Quejana. Le village n’était pas nommé. Cet homme frisait la cinquantaine, sec et maigre, il se levait tôt et aimait la chasse.",
+    "Il vendit des terres à blé pour acheter des romans de chevalerie. Il lisait la nuit, il lisait le jour, et à force de peu dormir et de beaucoup lire, son cerveau se dessécha et il perdit le jugement.",
+    "Il décida alors de devenir lui-même chevalier errant, dans une Espagne réelle où il n’y avait ni géants ni enchanteurs. Il s’inventa un nom de chevalier, don Quichotte, et il choisit pour écuyer, c’est-à-dire pour serviteur, un paysan voisin : Sancho Panza, gros mangeur et plein de bon sens.",
+    "Le livre se moquait de lui à chaque page, mais il lui prêtait souvent de beaux discours, justes et cultivés. C’était bien une satire, et le héros qui en sortait se laissait mal réduire à une caricature. Le lecteur reconnaissait ces nobles fiers et fauchés qu’il croisait chaque jour, et cela le faisait rire."
+   ]
+  },
+  {
+   "titre": "Le faux Avellaneda vole don Quichotte à Miguel de Cervantès",
+   "paragraphes": [
+    "En 1614, alors que Cervantès n’avait pas fini sa suite, une autre seconde partie de son livre parut, signée Alonso Fernández de Avellaneda. À l’époque, rien n’empêchait vraiment un auteur de reprendre le personnage d’un autre.",
+    "Le prologue attaquait Cervantès de front : il le disait vieux, aigri et plus riche en langue qu’en mains, une pique qui visait la main blessée à Lépante. Cervantès accusa cet homme de cacher son nom et d’inventer sa patrie. Ce nom était un masque : derrière lui se cachait un écrivain espagnol qui connaissait bien le premier livre et en voulait à son auteur."
+   ]
+  },
+  {
+   "titre": "À Madrid, des gentilshommes français s’enflamment pour Cervantès",
+   "paragraphes": [
+    "Le 25 février 1615, le cardinal-archevêque de Tolède, le plus haut prélat d’Espagne, rendit visite à l’ambassadeur de France, venu traiter des mariages entre les princes des deux royaumes. Des gentilshommes français de sa suite demandèrent quels livres étaient à la mode. Au nom de Cervantès, ils s’enflammèrent, et l’un d’eux connaissait presque par cœur un autre roman de l’auteur.",
+    "Ils voulurent tout savoir de lui, et le licencié Márquez Torres, chapelain du cardinal, répondit qu’il était « vieux, soldat, hidalgo et pauvre ». Un Français s’étonna que l’Espagne n’entretienne pas un tel homme aux frais du trésor, et un autre répliqua que si la pauvreté le faisait écrire, Dieu veuille qu’il ne soit jamais riche.",
+    "Cervantès mena sa suite à bien, et le chevalier y découvrait qu’on avait écrit sa vie. Un jeune diplômé, personnage du roman, lui annonçait que plus de douze mille exemplaires circulaient, imprimés au Portugal, à Barcelone et à Valence. Deux gentilshommes passaient une soirée avec le chevalier dans une auberge, et au matin ils restaient admirés du mélange qu’il avait fait de sa sagesse et de sa folie. Le livre brouillait aussi les pistes : il prétendait venir d’un manuscrit arabe écrit par un historien inventé."
+   ]
+  },
+  {
+   "titre": "Cervantès riposte à Avellaneda dans son prologue et dans son roman",
+   "paragraphes": [
+    "Cervantès répondit d’abord dans le prologue de 1615. Il refusa de traiter son rival d’âne ou d’insolent, mais il souffrait qu’on se moque de son âge et de sa main. Sa main, dit-il, ne s’était pas perdue dans une taverne : il l’avait perdue à la plus haute occasion qu’aient vue les siècles, et chacun reconnaissait Lépante.",
+    "Sa vraie riposte était dans le roman. Au chapitre 59, le chevalier apprit que le faux livre l’envoyait aux joutes de Saragosse, ces tournois de chevaliers. Il refusa d’y aller, pour prouver que l’autre auteur mentait, et il partit pour Barcelone. Sancho protesta aussi : le Sancho du faux livre était un glouton et un ivrogne, alors que lui ne l’était pas, et le vrai Sancho, dit-il, était celui du vrai récit."
+   ]
+  },
+  {
+   "titre": "Cervantès fait mourir don Quichotte devant notaire",
+   "paragraphes": [
+    "Au chapitre 74, le chevalier tomba malade. Il se réveilla lucide et annonça qu’il n’était plus don Quichotte, mais Alonso Quijano le Bon, et il renia tous les romans de chevalerie. Ses amis crurent d’abord à une nouvelle folie. Il mourut dans son lit, en chrétien, et le curé demanda au notaire un certificat de décès en bonne forme : ainsi, aucun autre auteur ne pourrait plus s’emparer de lui. C’était une pointe contre Avellaneda.",
+    "Son épitaphe, composée par un jeune diplômé, disait qu’il avait eu la chance de mourir sage et de vivre fou. Le livre se terminait en répétant son but officiel : faire tomber les romans de chevalerie.",
+    "Cervantès mourut en avril 1616. Les romans de chevalerie qu’il voulait abattre furent oubliés, et son livre devint le symbole de la littérature espagnole. Aujourd’hui encore, la langue garde l’expression se battre contre des moulins à vent, et un geste don quichottesque vise un idéal magnifique et perdu d’avance."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Le récit repose sur les deux parties du roman, lues dans une transcription numérisée à l’orthographe modernisée. Le prologue d’Avellaneda, de 1614, vient de Wikisource.",
+    "Le seul témoin extérieur à la fiction est Márquez Torres. Il assiste à la conversation, mais c’est un ami de l’auteur, et il reconnaît qu’on pourrait voir dans son texte une flatterie.",
+    "Les limites sont nettes. Les douze mille exemplaires sont annoncés par un personnage, sans registre d’imprimeur pour le confirmer. Le prologue de 1615 ne nomme pas Lépante. Et l’identité d’Avellaneda reste inconnue.",
+    "Ce que le récit ne détaille pas : Cervantès naquit en 1547 et fut blessé à Lépante en 1571 ; le prologue de 1605 présente le livre comme « une invective contre les livres de chevalerie », dont le but est de démolir « la machine mal fondée » de ces romans ; le lecteur connaît ce que mange et porte le héros, et combien cela lui coûte ; les gentilshommes français restèrent « admirés » du mélange qu’il avait fait « de sa sagesse et de sa folie » ; la main de Cervantès fut perdue à « la plus haute occasion qu’aient vue les siècles » selon le prologue de 1615, qui ne nomme pas Lépante ; l’épitaphe parle de « mourir sage et vivre fou » ; l’expression est « se battre contre des moulins à vent »."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Ce qui suit a été déduit logiquement pour écrire le récit ; cela ne ressort pas directement des documents.",
+    "– Avellaneda est un pseudonyme d’écrivain espagnol hostile à Cervantès. Raisonnement : Cervantès l’accuse de cacher son nom et sa patrie, et son prologue vise l’âge et la main de l’auteur. Appui : l’imitation serrée du premier livre et les attaques personnelles.",
+    "– Le chiffre de douze mille exemplaires est une exagération qui dit le succès. Raisonnement : un personnage parle, aucun registre ne confirme, mais les trois villes d’impression indiquent un grand succès. Appui : l’enthousiasme des gentilshommes français pour le livre.",
+    "– La « plus haute occasion » est Lépante. Raisonnement : c’est là que Cervantès a perdu l’usage de sa main gauche, et le prologue répond à une attaque sur cette main. Appui : sa biographie et la réaction du public.",
+    "– L’orthographe modernisée ne change pas le sens du récit. Raisonnement : seules les formes des mots changent, pas le contenu. Appui : la concordance des citations avec le fil des chapitres.",
+    "– La fausse suite est de 1614. Raisonnement : Cervantès répond à Avellaneda dans le prologue de 1615, alors que sa propre suite n’est pas finie. Appui : le prologue de 1615 ; le lieu d’impression n’a pas été vérifié.",
+    "– Le public rit parce qu’il reconnaît les hidalgos pauvres et les romans de chevalerie. Raisonnement : le décalage entre le rang et la richesse est connu de tous. Appui : la situation de l’Espagne de 1605, où beaucoup de petits nobles n’ont que leur titre."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "El ingenioso hidalgo don Quijote de la Mancha (prologue et chapitre 1)",
+   "auteur": "Miguel de Cervantes Saavedra",
+   "date": "1605 (Madrid, Juan de la Cuesta) ; transcription lue : Project Gutenberg n° 2000",
+   "bibliotheque": "Project Gutenberg",
+   "cote": "eBook #2000",
+   "langue": "espagnol",
+   "url": "https://www.gutenberg.org/ebooks/2000"
+  },
+  {
+   "titre": "Segunda parte del ingenioso caballero don Quijote de la Mancha : aprobación de Márquez Torres, prologue, chapitres 3, 59, 60 et 74",
+   "auteur": "Miguel de Cervantes Saavedra ; aprobación du licenciado Márquez Torres",
+   "date": "1615 (Madrid, Juan de la Cuesta) ; transcription lue : Project Gutenberg n° 2000",
+   "bibliotheque": "Project Gutenberg",
+   "cote": "eBook #2000",
+   "langue": "espagnol",
+   "url": "https://www.gutenberg.org/ebooks/2000"
+  },
+  {
+   "titre": "Segunda parte del ingenioso cavallero don Quixote de la Mancha (notice de l'exemplaire numérisé de 1615)",
+   "auteur": "Miguel de Cervantes Saavedra",
+   "date": "1615",
+   "bibliotheque": "Internet Archive",
+   "cote": "segundapartequijote1615",
+   "langue": "espagnol",
+   "url": "https://archive.org/details/segundapartequijote1615"
+  },
+  {
+   "titre": "Segundo tomo del ingenioso hidalgo Don Quijote de la Mancha : prólogo",
+   "auteur": "Alonso Fernández de Avellaneda (pseudonyme)",
+   "date": "1614",
+   "bibliotheque": "Wikisource (es)",
+   "cote": "Segundo tomo del ingenioso hidalgo Don Quijote de la Mancha: Prólogo",
+   "langue": "espagnol",
+   "url": "https://es.wikisource.org/wiki/Segundo_tomo_del_ingenioso_hidalgo_Don_Quijote_de_la_Mancha:_Pr%C3%B3logo"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Qui se cache derrière le nom d’Alonso Fernández de Avellaneda ?",
+   "reponse": "Cervantès l’accuse de cacher son nom et d’inventer sa patrie : le nom est donc un masque. L’auteur connaît bien le premier livre, qu’il imite de près, et il en veut personnellement à Cervantès, dont il se moque de l’âge et de la main. C’est un écrivain espagnol de métier, mais son identité reste inconnue.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les « plus de douze mille » exemplaires sont-ils un chiffre réel ?",
+   "reponse": "Non, pas au sens strict. Le chiffre est prononcé par un personnage du roman, et aucun registre d’imprimeur ne le confirme. C’est une exagération de romancier, qui dit pourtant la vérité de l’époque : le livre est imprimé dans plusieurs villes et connaît un succès immense.",
+   "nature": "deduction"
+  },
+  {
+   "question": "La « plus haute occasion qu’aient vue les siècles » du prologue de 1615 est-elle Lépante ?",
+   "reponse": "Oui. Cervantès a perdu l’usage de sa main gauche à Lépante, et le prologue de 1615 défend sa main contre Avellaneda. La seule bataille où il l’ait perdue est donc cette « plus haute occasion », que son lecteur reconnaît sans qu’il la nomme.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Le texte modernisé du roman est-il fidèle à l’original de 1605 et de 1615 ?",
+   "reponse": "Pour le sens, oui. Moderniser l’orthographe change les lettres, pas les phrases, ni l’ordre des chapitres. Les citations et les faits du récit en dépendent peu.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Où et quand la fausse suite d’Avellaneda a-t-elle été imprimée ?",
+   "reponse": "En 1614, avant la vraie suite : Cervantès n’a pas fini la sienne et y répond dans le prologue de 1615. Le lieu d’impression, que l’on dit être Tarragone, ne change rien au fil du récit.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Pourquoi l’histoire d’un petit noble ruiné qui se prend pour un chevalier touche-t-elle l’Espagne de 1605 ?",
+   "reponse": "Parce que le lecteur connaît ces romans de chevalerie, qu’il a dévorés, et ces hidalgos fiers de leur sang mais sans le sou. Cervantès joue sur l’écart entre l’orgueil du rang et la pauvreté réelle : il fait rire en montrant ce que chacun voit autour de lui.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | 1615 : des Français de passage à Madrid veulent rencontrer l'auteur de Don Quichotte. Réponse du censeur : Cervantès est « vieux, soldat, hidalgo et pauvre ». Un an plus tôt, un inconnu lui avait volé son héros dans une fausse suite.",
+ "tweetEn": "🏛️ HISTORY | In 1615, French visitors in Madrid begged to meet the author of Don Quixote. A censor told them Cervantes was \"old, a soldier, a gentleman and poor.\" A year earlier, an anonymous rival had hijacked his hero in a fake sequel.",
+ "tweetLong": "Voici l’histoire de Miguel de Cervantès : soldat, captif à Alger, collecteur d’impôts, puis auteur de Don Quichotte. 🧵\n\n━━━━━━━━━━\nUN SOLDAT BLESSÉ À LÉPANTE, PRISONNIER À ALGER\n\nMiguel de Cervantès, né en 1547, a été soldat. En 1571, à Lépante, il combat dans la grande bataille navale où les flottes chrétiennes battent l’Empire ottoman. Il y perd l’usage de la main gauche.\n\nCaptif à Alger pendant cinq ans, il devient ensuite collecteur d’impôts, puis il est emprisonné plusieurs fois. En 1605, il a près de soixante ans et n’a jamais connu le succès.\n\nAu début du XVIIe siècle, l’Espagne reste la première puissance d’Europe, et l’on dit que le soleil ne s’y couche jamais. Mais la richesse ne ruisselle pas : beaucoup de petits nobles n’ont plus que leur titre.\n\nLes Espagnols ont dévoré pendant tout le XVIe siècle les romans de chevalerie. Ce sont des chevaliers errants, des guerriers qui parcourent le monde à la recherche d’aventures. Le plus célèbre a des suites et des dizaines de volumes. Les gens sérieux les jugent absurdes et mauvais pour l’esprit.\n\n━━━━━━━━━━\n1605 : UN PETIT NOBLE QUI LIT TROP DEVIENT CHEVALIER\n\nEn 1605, Cervantès publie son livre chez l’imprimeur Juan de la Cuesta, à Madrid. Dans le prologue, un auteur, la plume à l’oreille, le coude sur la table et la joue dans la main, fait face à sa page blanche sans savoir comment commencer son livre ; un ami entre, le voit dans cet état et éclate de rire. Le livre n’a ni notes savantes, ni citations d’Aristote, ni sonnets offerts par des ducs. Selon l’ami du prologue, le livre est tout entier « une invective contre les livres de chevalerie ». Le but : démolir « la machine mal fondée » de ces romans.\n\nLe livre raconte un hidalgo, petit noble fier de son sang et souvent sans le sou. Il vit en La Mancha, une région sèche au sud de Madrid. Selon le narrateur, les auteurs ne s’accordent même pas sur son nom : Quijada, Quesada ou Quejana. Le village, lui, n’est pas nommé.\n\nOn sait en revanche ce qu’il mange, ce qu’il porte et combien cela lui coûte. Il frise la cinquantaine, sec et maigre ; il se lève tôt et aime la chasse.\n\nCe noble vend des terres à blé pour acheter des romans de chevalerie. Il lit la nuit, il lit le jour. À force de peu dormir et de beaucoup lire, son cerveau se dessèche et il perd le jugement.\n\nIl décide alors de devenir lui-même chevalier errant, dans une Espagne réelle où il n’y a ni géants ni enchanteurs. Il s’invente un nom de chevalier : don Quichotte. Il choisit pour écuyer, c’est-à-dire pour serviteur, un paysan voisin : Sancho Panza, gros mangeur et plein de bon sens.\n\nLe livre se moque de lui à chaque page, mais il lui prête souvent de beaux discours, justes et cultivés. C’est bien une satire, et le héros qui en sort se laisse mal réduire à une caricature.\n\n━━━━━━━━━━\n1614 : UN RIVAL PUBLIE UNE FAUSSE SUITE\n\nEn 1614, alors que Cervantès n’a pas fini sa suite, une autre « seconde partie » paraît, signée Alonso Fernández de Avellaneda. À l’époque, rien n’empêche vraiment un auteur de reprendre le personnage d’un autre.\n\nSon prologue attaque Cervantès de front : il le dit vieux, aigri et plus riche en langue qu’en mains. Cette pique vise sa main, blessée à Lépante.\n\nLes textes de l’époque ne disent pas qui se cache derrière ce nom. Cervantès accuse cet homme de cacher son nom et d’inventer sa patrie.\n\n━━━━━━━━━━\n1615 : DES GENTILSHOMMES FRANÇAIS VEULENT VOIR L’AUTEUR\n\nLe 25 février 1615, le cardinal-archevêque de Tolède rend visite à l’ambassadeur de France. Ce prélat est le plus haut d’Espagne. L’ambassadeur est venu traiter des mariages entre les princes des deux royaumes.\n\nDes gentilshommes français de sa suite demandent quels livres sont à la mode. Au nom de Cervantès, ils s’enflamment. L’un d’eux connaît presque par cœur un autre roman de l’auteur.\n\nIls veulent tout savoir de lui. Márquez Torres, chapelain du cardinal, répond qu’il est « vieux, soldat, hidalgo et pauvre ». Un Français s’étonne que l’Espagne ne l’entretienne pas aux frais du trésor. Un autre réplique que si la pauvreté le fait écrire, Dieu veuille qu’il ne soit jamais riche.\n\nAvant publication, un censeur lit le livre et signe une « approbation » imprimée en tête du volume. Le 27 février, Márquez Torres, un diplômé de l’université, signe celle de la seconde partie. Il y raconte cette scène, vécue deux jours plus tôt.\n\nDans cette suite, le chevalier découvre qu’on a écrit sa vie. Un jeune diplômé, personnage du roman, lui annonce qu’il circule plus de douze mille exemplaires, imprimés au Portugal, à Barcelone et à Valence. Le chiffre sort de la bouche d’un personnage, sans registre d’imprimeur pour le confirmer.\n\nDeux gentilshommes passent une soirée avec le chevalier dans une auberge. Au matin, ils restent « admirés » du mélange qu’il avait fait « de sa sagesse et de sa folie ». Le livre brouille aussi les pistes : il prétend venir d’un manuscrit arabe écrit par un historien inventé.\n\n━━━━━━━━━━\nCERVANTÈS RIPOSTE DANS SON PROLOGUE, PUIS REFUSE LE PIÈGE\n\nCervantès répond dans le prologue de 1615. Il refuse de traiter son rival d’âne ou d’insolent. Ce qui le blesse, c’est qu’on se moque de son âge et de sa main.\n\nSa main, dit-il, ne s’est pas perdue dans une taverne, mais lors de la plus haute occasion qu’aient vue les siècles. Le prologue ne nomme pas Lépante, mais chacun la reconnaît.\n\nLa vraie riposte est dans le roman. Au chapitre 59, le chevalier apprend que le faux livre l’envoie aux joutes de Saragosse, ces tournois de chevaliers. Il refuse d’y aller, pour prouver que l’autre auteur ment, et il part pour Barcelone.\n\nSancho proteste aussi : le Sancho du faux livre est un glouton et un ivrogne, alors que lui ne l’est pas. Le vrai Sancho, dit-il, est celui du vrai récit.\n\n━━━━━━━━━━\nLE CHEVALIER MEURT GUÉRI DE SES ROMANS, DEVANT NOTAIRE\n\nAu chapitre 74, le chevalier tombe malade. Il se réveille lucide et annonce qu’il n’est plus don Quichotte, mais Alonso Quijano le Bon. Il renie tous les romans de chevalerie. Ses amis croient d’abord à une nouvelle folie.\n\nIl meurt dans son lit, en chrétien. Le curé demande au notaire un certificat de décès en bonne forme. Ainsi, aucun autre auteur ne pourra plus s’emparer de lui. C’est une pointe contre Avellaneda.\n\nSon épitaphe, composée par un jeune diplômé, dit qu’il eut la chance de « mourir sage et vivre fou ». Le livre se termine en répétant son but officiel : faire tomber les romans de chevalerie.\n\nCervantès meurt en avril 1616. Les romans de chevalerie qu’il voulait abattre sont oubliés. Son livre devient le symbole de la littérature espagnole. On parle encore de « se battre contre des moulins à vent ». Un geste « don quichottesque » vise un idéal magnifique et perdu d’avance.\n\n━━━━━━━━━━\nCOMMENT ON LE SAIT\n\nLe récit repose sur les deux parties du roman, lues dans une transcription numérisée à l’orthographe modernisée. Le prologue d’Avellaneda, de 1614, vient de Wikisource.\n\nLe seul témoin extérieur à la fiction est Márquez Torres. Il assiste à la conversation, mais c’est un ami de l’auteur, et il reconnaît qu’on pourrait voir dans son texte une flatterie.\n\nLes limites sont nettes. Les douze mille exemplaires sont annoncés par un personnage, sans registre d’imprimeur pour le confirmer. Le prologue de 1615 ne nomme pas Lépante. Et l’identité d’Avellaneda reste inconnue.\n\nSources : Cervantès, Don Quijote, 1re partie (Madrid, 1605) et 2e partie (Madrid, 1615), avec l’approbation de Márquez Torres · Avellaneda, prologue du Segundo tomo (1614).\nImage : page de titre de l’édition de 1605, Madrid, Juan de la Cuesta (Wikimedia Commons, domaine public).",
+ "tweetLongEn": "Here is the story of Miguel de Cervantes: soldier, captive in Algiers, tax collector, then author of Don Quixote. 🧵\n\n━━━━━━━━━━\nA SOLDIER WOUNDED AT LEPANTO, HELD CAPTIVE IN ALGIERS\n\nMiguel de Cervantes, born in 1547, was a soldier. In 1571, at Lepanto, he fought in the great naval battle where Christian fleets beat the Ottoman Empire. There he lost the use of his left hand.\n\nHeld captive in Algiers for five years, he later became a tax collector, and he was jailed several times. In 1605 he is nearly sixty, and he has never had a hit.\n\nAt the start of the seventeenth century Spain was still Europe's leading power, and people said the sun never set on its empire. But wealth did not trickle down, and many minor nobles had nothing left but their title.\n\nSpaniards had devoured chivalric romances throughout the sixteenth century. They told of knights errant, warriors who roamed the world in search of adventure. The most famous had sequels and dozens of volumes. Serious people thought them absurd and bad for the mind.\n\n━━━━━━━━━━\n1605: A MINOR NOBLE WHO READS TOO MUCH BECOMES A KNIGHT\n\nIn 1605 Cervantes publishes his book with the printer Juan de la Cuesta, in Madrid. In the prologue, an author, a pen behind his ear, his elbow on the table and his cheek in his hand, faces a blank page and cannot begin his book; a friend walks in, sees him in this state and bursts out laughing. The book has no learned notes, no quotations from Aristotle and no praise poems from dukes. According to the friend in the preface, the whole book is \"an invective against the books of chivalry.\" The aim: to demolish \"the badly founded machine\" of those romances.\n\nThe book tells of a hidalgo, a minor noble proud of his blood and often short of money, living in La Mancha, a dry region south of Madrid. According to the narrator, even the authors cannot agree on his name: Quijada, Quesada or Quejana. The village itself is never named.\n\nWe know, however, what he eats, what he wears and what it costs him. He is nearing fifty, lean and dry, an early riser who loves hunting.\n\nThis nobleman sells his wheat fields to buy chivalric romances. He reads by night and by day. From too little sleep and too much reading, his brain dries up and he loses his judgement.\n\nHe then decides to become a knight errant himself, in a real Spain with no giants or enchanters. He renames himself Don Quixote. He chooses as his squire, that is, his servant, a neighbouring peasant: Sancho Panza, a hearty eater, full of common sense.\n\nThe book mocks him on every page, yet it often gives him fine, learned speeches. It is a satire, and the hero it produces resists being reduced to a caricature.\n\n━━━━━━━━━━\n1614: A RIVAL PUBLISHES A FALSE SEQUEL\n\nIn 1614, while Cervantes has not yet finished his own sequel, another \"second part\" appears, signed Alonso Fernández de Avellaneda. At the time, nothing really stopped one author from taking up another's character.\n\nHis prologue attacks Cervantes head-on. It calls him old, bitter, and richer in words than in hands. That jab targets his hand, wounded at Lepanto.\n\nThe texts of the time do not say who hides behind this name. Cervantes accuses the man of hiding his name and inventing his homeland.\n\n━━━━━━━━━━\n1615: FRENCH GENTLEMEN WANT TO SEE THE AUTHOR\n\nOn 25 February 1615, the cardinal-archbishop of Toledo visits the French ambassador. He is the highest churchman in Spain. The ambassador has come to negotiate marriages between the princes of the two kingdoms.\n\nSome French gentlemen in his party ask which books are in fashion. At Cervantes's name they light up. One of them knows another of the author's novels almost by heart.\n\nThey want to know everything about him. Márquez Torres, the cardinal's chaplain, answers that he is \"old, a soldier, a gentleman and poor.\" One Frenchman wonders why Spain does not keep him at the public expense. Another retorts that if poverty makes him write, God grant that he never be rich.\n\nBefore publication, a censor reads the book and signs an approval printed at the front of the volume. On 27 February, Márquez Torres, a university graduate, signs the approval of the second part. In it he recounts this scene, which took place two days earlier.\n\nIn this sequel, the knight learns that his life has been written down. A young graduate, a character in the novel, tells him that more than twelve thousand copies are in circulation, printed in Portugal, Barcelona and Valencia. The figure comes from a character's mouth, with no printer's records to confirm it.\n\nTwo gentlemen spend an evening with the knight at an inn. In the morning they remain \"admiring\" the mix he had made \"of his good sense and his madness.\" The book also blurs its trail: it claims to come from an Arabic manuscript by an invented historian.\n\n━━━━━━━━━━\nCERVANTES FIRES BACK IN HIS PROLOGUE, THEN REFUSES THE TRAP\n\nCervantes replies in the 1615 prologue. He refuses to call his rival an ass or an insolent fellow. What wounds him is that people mock his age and his hand.\n\nHis hand, he says, was not lost in a tavern, but at the greatest occasion the centuries had ever seen. The prologue never names Lepanto, but everyone recognises it.\n\nThe real riposte is in the novel. In chapter 59, the knight learns that the false book sends him to the jousts at Zaragoza, those knightly tournaments. He refuses to go, to prove the other author a liar, and sets off for Barcelona.\n\nSancho protests too: the false book's Sancho is a glutton and a drunkard, while he is neither. The real Sancho, he says, is the one in the true story.\n\n━━━━━━━━━━\nTHE KNIGHT DIES CURED OF HIS ROMANCES, BEFORE A NOTARY\n\nIn chapter 74 the knight falls ill. He wakes up lucid and announces that he is no longer Don Quixote, but Alonso Quijano the Good. He renounces all the romances of chivalry. His friends at first think it is a new madness.\n\nHe dies in his bed, as a Christian. The priest asks the notary for a proper death certificate. So no other author can take him over again. It is a jab at Avellaneda.\n\nHis epitaph, written by a young graduate, says he had the luck to \"die sane and live mad.\" The book ends by repeating its official aim: to bring down the chivalric romances.\n\nCervantes dies in April 1616. The romances he set out to destroy are forgotten. His book becomes a symbol of Spanish literature. People still speak of \"tilting at windmills\" or of a \"quixotic\" gesture, for a magnificent ideal that is doomed from the start.\n\n━━━━━━━━━━\nHOW WE KNOW\n\nThe story rests on both parts of the novel, read in a modernised-spelling digital transcription. Avellaneda's 1614 prologue comes from Wikisource.\n\nThe only witness outside the fiction is Márquez Torres. He was present at the conversation, but he was the author's friend, and he admits his text could be read as flattery.\n\nThe limits are clear. The twelve thousand copies are announced by a character, with no printer's records to confirm them. The 1615 prologue never names Lepanto. And Avellaneda's identity remains unknown.\n\nSources: Cervantes, Don Quijote, Part One (Madrid, 1605) and Part Two (Madrid, 1615), with Márquez Torres’s approval · Avellaneda, preface to the Segundo tomo (1614).\nImage: title page of the 1605 edition, Madrid, Juan de la Cuesta (Wikimedia Commons, public domain).",
+ "annee": 1605
 }

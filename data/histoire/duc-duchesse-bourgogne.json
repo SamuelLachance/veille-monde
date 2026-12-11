@@ -1,186 +1,169 @@
 {
-  "id": "duc-duchesse-bourgogne",
-  "titre": "Bourgogne, le couple qui ne régna pas",
-  "chapeau": "En 1696, une fillette de dix ans quitte Turin pour épouser le petit-fils de Louis XIV. Quinze ans plus tard, elle est la joie de Versailles et son mari l’héritier du trône. En février 1712, une maladie foudroyante les emporte tous deux à six jours d’écart.",
-  "annee": 1712,
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Marie_Ad%C3%A9la%C3%AFde_de_Savoie_%281685%E2%80%931712%29%2C_Duchesse_de_Bourgogne_MET_DP317663.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Marie_Ad%C3%A9la%C3%AFde_de_Savoie_(1685%E2%80%931712),_Duchesse_de_Bourgogne_MET_DP317663.jpg",
-    "credit": "Pierre Gobert (1662-1744), Marie-Adélaïde de Savoie, duchesse de Bourgogne, 1710, Metropolitan Museum of Art, New York",
-    "licence": "Domaine public (CC0, Metropolitan Museum of Art)",
-    "alt": "Portrait ovale peint en 1710 : une jeune femme aux cheveux poudrés ornés de fleurs, en robe blanche drapée d'un manteau rose, avec l'inscription « Adélaïde de Savoie, duchesse de Bourgogne 1710 »."
+ "id": "duc-duchesse-bourgogne",
+ "titre": "Bourgogne, le couple qui ne régna pas",
+ "chapeau": "En 1696, une fillette de dix ans quitte Turin pour épouser le petit-fils de Louis XIV. Quinze ans plus tard, elle est la joie de Versailles et son mari l’héritier du trône. En février 1712, une maladie foudroyante les emporte tous deux à six jours d’écart.",
+ "annee": 1712,
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Marie_Ad%C3%A9la%C3%AFde_de_Savoie_%281685%E2%80%931712%29%2C_Duchesse_de_Bourgogne_MET_DP317663.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Marie_Ad%C3%A9la%C3%AFde_de_Savoie_(1685%E2%80%931712),_Duchesse_de_Bourgogne_MET_DP317663.jpg",
+  "credit": "Pierre Gobert (1662-1744), Marie-Adélaïde de Savoie, duchesse de Bourgogne, 1710, Metropolitan Museum of Art, New York",
+  "licence": "Domaine public (CC0, Metropolitan Museum of Art)",
+  "alt": "Portrait ovale peint en 1710 : une jeune femme aux cheveux poudrés ornés de fleurs, en robe blanche drapée d'un manteau rose, avec l'inscription « Adélaïde de Savoie, duchesse de Bourgogne 1710 »."
+ },
+ "methode": "Les faits du récit viennent de documents d'époque lus dans leurs éditions numérisées : le Journal du marquis de Dangeau, chevalier d'honneur de la duchesse (années 1696-1697 et février 1712), la lettre de Louis XIV à Mme de Maintenon du 4 novembre 1696 publiée en note de ce journal, et les Mémoires du duc de Saint-Simon (tome 10, édition Chéruel). Le contexte général (guerres, succession, régence) s'appuie sur des connaissances de référence bien établies. L'hypothèse de la rougeole est présentée comme l'analyse moderne dominante ; la thèse du poison, comme une rumeur de l'époque jamais prouvée.",
+ "sections": [
+  {
+   "titre": "Marie-Adélaïde, dix ans, quitte Turin pour épouser le duc de Bourgogne",
+   "paragraphes": [
+    "Marie-Adélaïde naquit à Turin en 1685. Son père était duc de Savoie, un petit État coincé entre la France et l’Italie, et sa mère une nièce de Louis XIV : la fillette avait du sang français, mais elle grandissait dans une cour italienne. En 1696, en pleine guerre, le duc de Savoie changea de camp et fit la paix avec la France. Pour sceller l’accord, il promit sa fille au duc de Bourgogne, petit-fils de Louis XIV. Elle avait dix ans, et elle quitta Turin pour ne plus jamais revoir sa famille.",
+    "Celui qu’elle allait épouser était né terrible : colérique, incapable de supporter qu’on lui résiste. Ses éducateurs en avaient fait un prince pieux, austère et studieux.",
+    "Son chevalier d’honneur la suivit pendant tout le voyage, et à chaque étape les bourgeois prirent les armes pour l’accueillir. Louis XIV décida d’aller lui-même l’attendre à Montargis, à une centaine de kilomètres au sud de Paris. Le 4 novembre 1696, vers six heures du soir, le carrosse arriva. Le souverain descendit la recevoir, l’embrassa et lui donna la main, au milieu d’une foule si grande que les petites chambres débordaient.",
+    "Le soir même, il écrivit à son épouse secrète que la fillette avait la meilleure grâce et la plus belle taille qu’il eût jamais vues, avec un seul défaut : elle faisait mal la révérence, d’un air un peu italien. Le lendemain, près de Nemours, le duc de Bourgogne, âgé de quatorze ans, attendait sur la route. Louis XIV le fit monter dans son carrosse, et ce fut leur première rencontre."
+   ]
   },
-  "methode": "Les faits du récit viennent de documents d'époque lus dans leurs éditions numérisées : le Journal du marquis de Dangeau, chevalier d'honneur de la duchesse (années 1696-1697 et février 1712), la lettre de Louis XIV à Mme de Maintenon du 4 novembre 1696 publiée en note de ce journal, et les Mémoires du duc de Saint-Simon (tome 10, édition Chéruel). Le contexte général (guerres, succession, régence) s'appuie sur des connaissances de référence bien établies. L'hypothèse de la rougeole est présentée comme l'analyse moderne dominante ; la thèse du poison, comme une rumeur de l'époque jamais prouvée.",
-  "sections": [
-    {
-      "titre": "Une fillette de Turin pour sceller la paix",
-      "paragraphes": [
-        "Le duc de Bourgogne, petit-fils de Louis XIV, est né « terrible » : colérique, incapable de supporter qu’on lui résiste. Ses éducateurs en font un prince pieux, austère et studieux.",
-        "Marie-Adélaïde naît à Turin en 1685. Son père est duc de Savoie, un petit État coincé entre la France et l’Italie. Sa mère est une nièce de Louis XIV. La fillette a donc du sang français, mais grandit dans une cour italienne.",
-        "En 1696, en pleine guerre, le duc de Savoie change de camp et fait la paix avec la France. Pour sceller l’accord, il promet sa fille au duc de Bourgogne. Elle a dix ans, et elle quitte Turin pour ne plus jamais revoir sa famille.",
-        "Son chevalier d’honneur suit son voyage. À chaque étape, les bourgeois prennent les armes pour l’accueillir. Louis XIV décide d’aller lui-même l’attendre à Montargis, à une centaine de kilomètres au sud de Paris.",
-        "Le 4 novembre 1696, vers six heures du soir, le carrosse arrive. Le roi descend le recevoir, l’embrasse et lui donne la main. La foule est si grande que les petites chambres débordent.",
-        "Le soir même, le roi écrit à son épouse secrète. Dans sa lettre, il trouve à la fillette « la meilleure grâce et la plus belle taille » qu’il ait jamais vues. Un seul défaut : elle fait mal la révérence, « d’un air un peu italien ».",
-        "Le lendemain, près de Nemours, le duc de Bourgogne, quatorze ans, attend sur la route. Le roi le fait monter dans son carrosse. C’est leur première rencontre."
-      ]
-    },
-    {
-      "titre": "Un mariage d’enfants, puis quinze ans de faveur",
-      "paragraphes": [
-        "Le mariage est célébré à Versailles le 7 décembre 1697. La mariée a eu douze ans la veille, le marié en a quinze.",
-        "Son chevalier d’honneur l’aide à porter sa robe, très lourde. Suivent un festin, puis un feu d’artifice tiré par un temps « fort vilain ».",
-        "Le soir, selon la coutume royale, on couche les époux devant les dames. Le duc se couche à côté de sa femme. Au bout d’un quart d’heure, il se relève, se rhabille et retourne chez lui.",
-        "À douze ans, on est mariée, pas encore épouse. Le lendemain, elle mène la même vie qu’avant.",
-        "Pendant quinze ans, cette jeune femme est la lumière de Versailles. Elle est « régulièrement laide », avec des dents gâtées.",
-        "Mais elle a les plus beaux yeux du monde, une démarche de déesse, et elle plaît « au dernier point ». En public, elle reste sérieuse. En privé, elle saute sur les genoux du vieux roi, lui pince le menton, fouille ses papiers.",
-        "Un soir, elle lance en gambadant que les reines gouvernent mieux que les rois. Sous les rois, ajoute-t-elle, ce sont les femmes qui gouvernent. Le roi et son épouse secrète éclatent de rire.",
-        "Son mari, lui, l’adore. Le couple est mal assorti : elle aime le bal et les fêtes, il préfère la prière et les livres.",
-        "Un premier fils naît en 1704 et meurt l’année suivante. Un deuxième naît en 1707, un troisième en 1710. La succession semble assurée."
-      ]
-    },
-    {
-      "titre": "La guerre entre dans la famille",
-      "paragraphes": [
-        "Mais la guerre la rattrape. En 1700, le roi d’Espagne meurt sans enfant et lègue son trône au frère cadet de son mari. Une grande partie de l’Europe se ligue contre ce rapprochement de la France et de l’Espagne. La guerre de Succession d’Espagne, pour ce trône, commence en 1701.",
-        "En 1703, son père, qui dirige un petit État coincé entre deux puissances, change encore de camp et rejoint les ennemis de la France. Elle se retrouve prise entre son pays natal et son pays d’adoption. Elle pratique « l’art d’un silence éloquent ».",
-        "En 1708, son mari reçoit le commandement d’une armée en Flandre. La campagne tourne mal : défaite, puis perte de la grande ville de Lille. Une partie de la cour l’accuse de mollesse. Elle use de sa faveur auprès du roi pour le défendre.",
-        "En avril 1711, le Grand Dauphin meurt de la variole. Le duc de Bourgogne devient le nouvel héritier direct du trône, et sa femme la dauphine. Il a vingt-huit ans, le roi soixante-douze.",
-        "Saint-Simon et ses amis voient déjà en lui le roi réformateur dont ils rêvent."
-      ]
-    },
-    {
-      "titre": "Février 1712 : sept jours pour mourir",
-      "paragraphes": [
-        "En janvier 1712, la dauphine souffre d’une grosse enflure du visage. Elle a souvent mal aux dents.",
-        "Le 5 février, à Versailles, un courtisan lui offre la fameuse boîte de tabac d’Espagne. Elle en prend en cachette du roi, qui le lui aurait vivement reproché. Elle trouve le tabac excellent, puis pose la boîte sur une table de son cabinet. Le soir même, la fièvre la prend.",
-        "Le 7, une douleur atroce la saisit sous la tempe. Rien ne la calme, ni l’opium ni deux saignées. Elle dit avoir moins souffert en accouchant.",
-        "Le 9, des taches apparaissent sur sa peau. Son premier médecin annonce au roi que c’est la rougeole. Une épidémie frappe justement Versailles et Paris. Le lendemain, les avis se divisent.",
-        "Le 11, on lui propose les derniers sacrements. Elle refuse de se confesser à son confesseur jésuite, qui lui offre alors d’aller chercher qui elle voudra. Ce changement, en un tel moment, fait jaser toute la cour.",
-        "Le 12 février, vers huit heures du soir, elle meurt à vingt-six ans. Le roi part aussitôt pour Marly avec son épouse secrète, trop accablé pour aller voir son petit-fils.",
-        "« Rien n’est égal à la consternation où est toute la cour. »"
-      ]
-    },
-    {
-      "titre": "Le mari, le fils, et un bébé qui survit",
-      "paragraphes": [
-        "Le dauphin, déjà fiévreux, n’a pas quitté le chevet de sa femme. On l’emmène à Marly le 13 au matin. Son regard est fixe, et son visage couvert de taches livides.",
-        "Le roi l’embrasse longuement, puis l’envoie se coucher. Le dauphin ne se relèvera pas. Le 18 février, à huit heures et demie du matin, il meurt à vingt-neuf ans.",
-        "Le 23 février, les deux corps partent sur un même char pour la basilique de Saint-Denis, où l’on enterre les rois. Quelques jours plus tard, leurs deux fils tombent malades à leur tour, avec les mêmes taches.",
-        "Le 8 mars, l’aîné, cinq ans, meurt malgré les saignées. Le cadet, un bébé de deux ans encore au sein, est sauvé par sa gouvernante : elle interdit qu’on le saigne. Il survit. C’est le futur Louis XV."
-      ]
-    },
-    {
-      "titre": "Une rumeur de poison, puis une cour éteinte",
-      "paragraphes": [
-        "Une mort si rapide, si étrange : la cour cherche un coupable. La boîte de tabac, qu’on ne retrouve jamais, alimente les soupçons : dans le désordre de ces journées, elle a disparu de la table sans que personne sache qui l’a prise. Quelques médecins croient au poison, mais l’autopsie ne trouve « aucune cause de mort ».",
-        "Un chirurgien refuse de conclure : il a vu de pareilles marques sur des morts sans le moindre soupçon. La rumeur désigne bientôt le neveu du roi, que la mort des héritiers rapproche du trône. Aucune preuve n’a jamais été produite contre lui.",
-        "La cause la plus probable est une forte rougeole, aggravée par les saignées répétées. Le seul enfant qu’on n’a pas saigné a survécu.",
-        "Le 18 avril 1712, à Saint-Denis, on célèbre le service des deux dauphins et de la dauphine. Le lendemain, Saint-Simon embrasse l’ancien gouverneur du prince et lui dit : « Vous venez donc d’enterrer la France. » Avec la duchesse, la joie et les plaisirs s’éclipsent, et la cour ne fait plus que « languir ».",
-        "Louis XIV meurt en 1715. Son héritier est un arrière-petit-fils de cinq ans. Pendant huit ans, c’est le neveu du roi, celui-là même que la rumeur accusait, qui gouverne comme régent. Puis Louis XV règne jusqu’en 1774.",
-        "Personne ne sait quel roi aurait été le duc de Bourgogne. Ses amis rêvaient d’un souverain pieux, économe et moins guerrier que son grand-père. Ce rêve n’a jamais été mis à l’épreuve."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Le marquis de Dangeau, chevalier d’honneur de la duchesse, tient un journal quotidien de la cour. Témoin direct, il note les faits sans beaucoup les commenter : le voyage de 1696, les noces, puis chaque jour de la maladie de 1712. L’édition du XIXe siècle publie en note la lettre de Louis XIV à Mme de Maintenon du 4 novembre 1696.",
-        "Le duc de Saint-Simon, lui aussi présent à la cour, écrit ses Mémoires bien plus tard, vers 1740. Il s’appuie sur le journal de Dangeau, qu’il reprend parfois presque mot pour mot. Il est passionné, partial, très proche du couple comme du duc d’Orléans, qu’il défend.",
-        "Les deux récits concordent sur la maladie de la dauphine. La thèse du poison repose sur ce que Saint-Simon dit tenir de médecins et d’un apothicaire. Le journal de Dangeau note seulement que l’autopsie n’a trouvé « aucune cause de mort ». L’explication par la rougeole relève de l’analyse moderne, pas des documents de l’époque."
-      ]
-    },
-    {
-      "titre": "Nos théories",
-      "paragraphes": [
-        "Ce qui suit a été déduit logiquement pour écrire le récit ; cela ne ressort pas directement des documents.",
-        "– Les morts de 1712 viennent d’une forte rougeole aggravée par les saignées. Raisonnement : une épidémie sévit, les symptômes se répètent chez toute la famille, et le seul non saigné survit. Appui : les taches, la fièvre, le sort du bébé.",
-        "– Le poison n’est qu’une rumeur. Raisonnement : l’autopsie ne trouve aucune cause de mort, et la rumeur désigne celui qui profite le plus de la disparition des héritiers. Appui : l’avis d’un chirurgien et l’absence de preuve contre le neveu du roi.",
-        "– La boîte de tabac a disparu dans le désordre. Raisonnement : au milieu de la maladie, des visites et de la consternation, nul ne surveille la table du cabinet. Appui : le fait qu’on ne la retrouve jamais.",
-        "– La survie du futur Louis XV tient à l’absence de saignées. Raisonnement : les autres membres de la famille, saignés, sont morts. Appui : le sort de son frère aîné et le refus de sa gouvernante.",
-        "– La duchesse défend son mari auprès du roi. Raisonnement : elle a la faveur du roi et un mari accusé de mollesse. Appui : sa familiarité avec le roi et la campagne de Lille.",
-        "– La Savoie change de camp pour garder son indépendance. Raisonnement : un petit État entre deux puissances suit le camp qui le protège le mieux. Appui : la paix de 1696 et la rupture de 1703.",
-        "– Le Mercure galant n’aurait ajouté que des détails de cérémonie. Raisonnement : c’est un journal mondain qui décrit les fêtes et les cortèges. Appui : les faits essentiels déjà donnés par les témoins directs."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "Journal du marquis de Dangeau, volume des années 1696-1698 (éd. Soulié, Dussieux et al., 1854-1860)",
-      "auteur": "Philippe de Courcillon, marquis de Dangeau",
-      "date": "1696-1697",
-      "bibliotheque": "Internet Archive",
-      "cote": "journaldumarqui20saingoog",
-      "langue": "français",
-      "url": "https://archive.org/details/journaldumarqui20saingoog"
-    },
-    {
-      "titre": "Lettre de Louis XIV à Mme de Maintenon, Montargis, 4 novembre 1696 (publiée en note du Journal de Dangeau)",
-      "auteur": "Louis XIV",
-      "date": "4 novembre 1696",
-      "bibliotheque": "Internet Archive",
-      "cote": "journaldumarqui20saingoog",
-      "langue": "français",
-      "url": "https://archive.org/details/journaldumarqui20saingoog"
-    },
-    {
-      "titre": "Journal du marquis de Dangeau, tome XIV (1711-1713), avec les additions de Saint-Simon",
-      "auteur": "Philippe de Courcillon, marquis de Dangeau",
-      "date": "février-mars 1712",
-      "bibliotheque": "Internet Archive",
-      "cote": "journaldumarqui00concgoog",
-      "langue": "français",
-      "url": "https://archive.org/details/journaldumarqui00concgoog"
-    },
-    {
-      "titre": "Mémoires du duc de Saint-Simon, tome 10, chapitres IV à VIII (éd. Chéruel, Hachette, 1857)",
-      "auteur": "Louis de Rouvroy, duc de Saint-Simon",
-      "date": "rédigés vers 1739-1750, sur les faits de 1712",
-      "bibliotheque": "Wikisource",
-      "cote": "Mémoires (Saint-Simon)/Tome 10",
-      "langue": "français",
-      "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_(Saint-Simon)/Tome_10/4"
-    }
-  ],
-  "inconnus": [
-    {
-      "question": "De quoi sont morts le duc et la duchesse de Bourgogne en 1712 ?",
-      "reponse": "Très probablement d’une forte rougeole. Une épidémie frappe alors Versailles et Paris, les taches apparaissent chez les deux époux comme chez leurs fils, et les saignées répétées ont dû aggraver leur état. Le seul enfant qu’on n’a pas saigné survit, ce qui renforce cette explication.",
-      "nature": "deduction"
-    },
-    {
-      "question": "La duchesse de Bourgogne a-t-elle été empoisonnée ?",
-      "reponse": "Rien ne le prouve. Quelques médecins parlent de poison, mais l’autopsie ne trouve aucune cause de mort et un chirurgien a déjà vu de telles marques sur des morts sans soupçon. La rumeur désigne le neveu du roi, qui aurait gagné à la disparition des héritiers, sans la moindre preuve.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Que devient la boîte de tabac que la dauphine avait reçue ?",
-      "reponse": "Elle disparaît de la table du cabinet sans qu’on sache comment. Dans le désordre de la maladie et des visites, n’importe qui a pu la prendre ou la jeter. Sa disparition alimente les soupçons de poison, mais ne les prouve pas.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Quel remède a été donné au futur Louis XV, et l’a-t-il sauvé ?",
-      "reponse": "Un remède venu de Savoie lui aurait été donné, mais rien ne prouve son effet. Ce qui distingue l’enfant de son frère aîné et de ses parents, c’est que sa gouvernante a interdit les saignées. Le repos et l’absence de saignée suffisent à expliquer sa survie.",
-      "nature": "deduction"
-    },
-    {
-      "question": "La duchesse a-t-elle vraiment défendu son mari auprès du roi après 1708 ?",
-      "reponse": "C’est vraisemblable. Elle plaît au roi et en use avec naturel : elle saute sur ses genoux, lui pince le menton. Quand son mari est accusé de mollesse après Lille, elle est la mieux placée pour plaider pour lui. L’ampleur de son rôle reste inconnue.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Pourquoi la Savoie change-t-elle de camp en 1696 puis en 1703 ?",
-      "reponse": "Parce que c’est un petit État coincé entre deux puissances. Il choisit l’allié qui garantit le mieux son territoire. En 1696, il fait la paix avec la France et promet sa fille. En 1703, il rejoint le camp adverse, qui lui offre davantage.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Le Mercure galant, cité pour le mariage et les funérailles, change-t-il le récit ?",
-      "reponse": "Non. Ce journal mondain de l’époque ne décrit que le détail de la cérémonie : costumes, cortège, ordre des rangs. Les faits essentiels, la date du mariage, le convoi du 23 février, sont donnés par des témoins directs.",
-      "nature": "deduction"
-    }
-  ],
-  "tweet": "🏛️ HISTOIRE | Février 1712 : à Versailles, la duchesse de Bourgogne meurt à 26 ans, puis son mari, héritier de Louis XIV, six jours après, puis leur fils aîné. Rumeurs de poison, jamais prouvées. Seul survit un bébé : le futur Louis XV.",
-  "tweetEn": "🏛️ HISTORY | February 1712: at Versailles, the Duchess of Burgundy died at 26. Six days later her husband, Louis XIV’s heir, followed, then their eldest son. Poison was whispered, never proven. Only a baby survived: the future Louis XV.",
-  "tweetLong": "CE COUPLE, SUR QUI REPOSAIT L’AVENIR DE LA FRANCE\n\nMarie-Adélaïde de Savoie est la duchesse de Bourgogne. Son mari, Louis, duc de Bourgogne, est le petit-fils de Louis XIV, celui qui devait régner après lui.\n\n━━━━━━━━━━\n\nUNE FILLETTE POUR SCELLER LA PAIX\n\nLe duc de Bourgogne est né « terrible », selon Saint-Simon. Ses éducateurs en font un prince pieux, austère et studieux.\n\nMarie-Adélaïde naît à Turin en 1685. En 1696, son père change de camp et fait la paix avec la France. Il promet sa fille au duc. Elle a dix ans.\n\nLouis XIV décide d’aller l’attendre à Montargis. Le soir même, il écrit à son épouse secrète : la fillette a « la meilleure grâce et la plus belle taille » qu’il ait jamais vues.\n\n━━━━━━━━━━\n\nUN MARIAGE D’ENFANTS, PUIS QUINZE ANS DE FAVEUR\n\n7 décembre 1697 : la mariée a douze ans, le marié quinze. Le soir, on les couche devant les dames. Le duc se relève au bout d’un quart d’heure.\n\nLa jeune femme plaît « au dernier point ». Elle saute sur les genoux du vieux roi, lui pince le menton, fouille ses papiers.\n\nTrois fils naissent. Le premier meurt l’année suivante.\n\n━━━━━━━━━━\n\nLA GUERRE ENTRE DANS LA FAMILLE\n\n1700 : le frère cadet du duc devient roi d’Espagne. L’Europe se ligue contre la France.\n\n1703 : le père de la dauphine rejoint les ennemis de la France. Elle garde le silence.\n\n1708 : son mari perd Lille. On l’accuse de mollesse. Saint-Simon dit qu’elle le défend auprès du roi.\n\nAvril 1711 : le Grand Dauphin meurt. Le duc devient l’héritier direct.\n\n━━━━━━━━━━\n\nFÉVRIER 1712 : SEPT JOURS POUR MOURIR\n\nLe 5 février, à Versailles, un courtisan lui offre la boîte de tabac d’Espagne. Elle en prend en cachette du roi. Elle trouve le tabac excellent, puis pose la boîte sur une table de son cabinet. Le soir, la fièvre.\n\nLe 9, des taches. C’est la rougeole, dit le médecin. Une épidémie frappe Versailles et Paris.\n\nLe 11, on lui propose les derniers sacrements. Elle refuse de se confesser à son confesseur. Toute la cour en parle.\n\nLe 12, vers huit heures du soir, elle meurt. Elle a vingt-six ans.\n\n━━━━━━━━━━\n\nLE MARI, LE FILS, UN BÉBÉ QUI SURVIT\n\nLe 18 février, son mari meurt à vingt-neuf ans. Le 8 mars, leur aîné, cinq ans, meurt malgré les saignées.\n\nLe cadet, un bébé de deux ans encore au sein, est sauvé par sa gouvernante. Il survit : c’est le futur Louis XV.\n\n━━━━━━━━━━\n\nLE POISON : UNE RUMEUR, PUIS UNE COUR ÉTEINTE\n\nLa boîte de tabac n’a jamais été retrouvée. Selon Saint-Simon, deux médecins croient au poison. Aucune preuve n’a jamais été produite.\n\nAujourd’hui, on penche pour une forte rougeole, aggravée peut-être par les saignées.\n\nAvec la duchesse, écrit Saint-Simon, la joie et les plaisirs s’éclipsèrent, et la cour ne fit plus que « languir ».\n\nSources : Journal du marquis de Dangeau (1696-1712) · Lettre de Louis XIV à Mme de Maintenon, 4 novembre 1696 · Mémoires du duc de Saint-Simon.\nImage : Pierre Gobert, Marie-Adélaïde de Savoie, duchesse de Bourgogne, 1710, Metropolitan Museum of Art (domaine public).",
-  "tweetLongEn": "THIS COUPLE, ON WHOM FRANCE’S FUTURE RESTED\n\nMarie-Adélaïde of Savoy is the Duchess of Burgundy. Her husband, Louis, Duke of Burgundy, is Louis XIV’s grandson, the one who was to reign after him.\n\n━━━━━━━━━━\n\nA GIRL TO SEAL A PEACE\n\nThe Duke of Burgundy was born “terrible,” according to Saint-Simon. His tutors made him a pious, austere prince.\n\nMarie-Adélaïde was born in Turin in 1685. In 1696 her father switched sides and made peace with France. He promised his daughter to the duke. She was ten.\n\nLouis XIV went to wait for her at Montargis. That evening he wrote to his secret wife: the girl had “the best grace and the finest figure” he had ever seen.\n\n━━━━━━━━━━\n\nA CHILDREN’S WEDDING, THEN FIFTEEN YEARS OF FAVOR\n\nDecember 7, 1697: the bride is twelve, the groom fifteen. That night they are put to bed before the ladies. The duke gets up after a quarter of an hour.\n\nThe young woman charmed everyone “to the last degree.” She perched on the old king’s knees, tugged his chin, rummaged through his papers.\n\nThree sons were born. The first died the following year.\n\n━━━━━━━━━━\n\nWAR COMES INTO THE FAMILY\n\n1700: the duke’s younger brother becomes king of Spain. Europe unites against France.\n\n1703: the dauphine’s father joins France’s enemies. She keeps silent.\n\n1708: her husband loses Lille. He is accused of weakness. Saint-Simon says she defended him to the king.\n\nApril 1711: the Grand Dauphin dies. The duke becomes the direct heir.\n\n━━━━━━━━━━\n\nFEBRUARY 1712: SEVEN DAYS TO DIE\n\nOn February 5, at Versailles, a courtier gives her a box of Spanish snuff. She takes some behind the king’s back. She finds the snuff excellent, then sets the box on a table in her private room. That evening, fever.\n\nOn the 9th, spots. It is measles, the doctor says. An epidemic is sweeping Versailles and Paris.\n\nOn the 11th, the last rites are offered. She refuses to confess to her own confessor. The whole court talks.\n\nOn the 12th, around eight in the evening, she dies. She was twenty-six.\n\n━━━━━━━━━━\n\nTHE HUSBAND, THE SON, A BABY WHO SURVIVES\n\nOn February 18, her husband dies, aged twenty-nine. On March 8, their eldest, five years old, dies despite repeated bleeding.\n\nThe youngest, a two-year-old still at the breast, is saved by his governess. He survives: he will be Louis XV.\n\n━━━━━━━━━━\n\nPOISON: A RUMOR, THEN A DIMMED COURT\n\nThe snuffbox was never found. According to Saint-Simon, two doctors believe in poison. No evidence was ever produced.\n\nToday, most people favor a severe measles, worsened perhaps by the bleedings.\n\nWith the duchess gone, Saint-Simon writes, joy and pleasure vanished, and the court could only “languish.”\n\nSources: Journal of the Marquis de Dangeau (1696-1712) · Letter of Louis XIV to Madame de Maintenon, November 4, 1696 · Memoirs of the Duke of Saint-Simon.\nImage: Pierre Gobert, Marie-Adélaïde of Savoy, Duchess of Burgundy, 1710, Metropolitan Museum of Art (public domain)."
+  {
+   "titre": "Une enfant mariée devient la lumière de Versailles",
+   "paragraphes": [
+    "Le mariage fut célébré à Versailles le 7 décembre 1697 : la mariée avait eu douze ans la veille, le marié en avait quinze. Son chevalier d’honneur l’aida à porter sa robe, très lourde, puis vinrent un festin et un feu d’artifice tiré par un temps fort vilain. Le soir, selon la coutume royale, on coucha les époux devant les dames. Le duc se coucha à côté de sa femme, mais au bout d’un quart d’heure il se releva, se rhabilla et retourna chez lui. À douze ans, on était mariée, pas encore épouse, et le lendemain elle mena la même vie qu’avant.",
+    "Pendant quinze ans, cette jeune femme fut la lumière de Versailles. Elle était régulièrement laide, avec des dents gâtées, mais elle avait les plus beaux yeux du monde et une démarche de déesse, et elle plaisait au dernier point. En public, elle restait sérieuse ; en privé, elle sautait sur les genoux du vieux roi, lui pinçait le menton, fouillait ses papiers. Un soir, elle lança en gambadant que les reines gouvernaient mieux que les rois, car sous les rois, disait-elle, c’étaient les femmes qui gouvernaient. Louis XIV et son épouse secrète éclatèrent de rire.",
+    "Son mari l’adorait. Le couple était mal assorti : elle aimait le bal et les fêtes, il préférait la prière et les livres. Un premier fils naquit en 1704 et mourut l’année suivante, un deuxième naquit en 1707, un troisième en 1710, et la succession semblait assurée."
+   ]
+  },
+  {
+   "titre": "La guerre prend la duchesse de Bourgogne entre deux patries",
+   "paragraphes": [
+    "Mais la guerre la rattrapa. En 1700, le roi d’Espagne mourut sans enfant et légua son trône au frère cadet de son mari. Une grande partie de l’Europe se ligua contre ce rapprochement de la France et de l’Espagne, et la guerre de Succession d’Espagne commença en 1701.",
+    "En 1703, son père, qui dirigeait un petit État coincé entre deux puissances, changea encore de camp et rejoignit les ennemis de la France. Elle se retrouva prise entre son pays natal et son pays d’adoption, et elle pratiqua l’art d’un silence éloquent.",
+    "En 1708, son mari reçut le commandement d’une armée en Flandre. La campagne tourna mal : défaite, puis perte de la grande ville de Lille. Une partie de la cour l’accusa de mollesse, et la duchesse usa de sa faveur auprès du vieux roi pour le défendre.",
+    "En avril 1711, le Grand Dauphin mourut de la variole. Le duc de Bourgogne devint le nouvel héritier direct du trône, et sa femme la dauphine. Il avait vingt-huit ans, Louis XIV soixante-douze, et le duc de Saint-Simon et ses amis voyaient déjà en lui le roi réformateur dont ils rêvaient."
+   ]
+  },
+  {
+   "titre": "Le tabac d’Espagne, la fièvre, et la mort de la dauphine",
+   "paragraphes": [
+    "En janvier 1712, la dauphine souffrait d’une grosse enflure du visage et avait souvent mal aux dents. Le 5 février, à Versailles, un courtisan lui offrit la fameuse boîte de tabac d’Espagne. Elle en prit en cachette de Louis XIV, qui le lui aurait vivement reproché, trouva le tabac excellent, puis posa la boîte sur une table de son cabinet. Le soir même, la fièvre la prit.",
+    "Le 7, une douleur atroce la saisit sous la tempe, et rien ne la calma, ni l’opium ni deux saignées. Elle dit avoir moins souffert en accouchant. Le 9, des taches apparurent sur sa peau, et son premier médecin annonça à Louis XIV que c’était la rougeole : une épidémie frappait justement Versailles et Paris. Le lendemain, les avis se divisèrent.",
+    "Le 11, on lui proposa les derniers sacrements. Elle refusa de se confesser à son confesseur jésuite, qui lui offrit alors d’aller chercher qui elle voudrait, et ce changement, en un tel moment, fit jaser toute la cour. Le 12 février, vers huit heures du soir, elle mourut, à vingt-six ans. Louis XIV partit aussitôt pour Marly avec son épouse secrète, trop accablé pour aller voir son petit-fils. « Rien n’est égal à la consternation où est toute la cour. »"
+   ]
+  },
+  {
+   "titre": "Le duc de Bourgogne meurt à son tour, et un bébé survit",
+   "paragraphes": [
+    "Le dauphin, déjà fiévreux, n’avait pas quitté le chevet de sa femme. On l’emmena à Marly le 13 au matin, le regard fixe, le visage couvert de taches livides. Louis XIV l’embrassa longuement, puis l’envoya se coucher. Le dauphin ne se releva pas : il mourut le 18 février, à huit heures et demie du matin, à vingt-neuf ans.",
+    "Le 23 février, les deux corps partirent sur un même char pour la basilique de Saint-Denis, où l’on enterrait les rois. Quelques jours plus tard, leurs deux fils tombèrent malades à leur tour, avec les mêmes taches. L’aîné, âgé de cinq ans, mourut malgré les saignées. Le cadet, un bébé de deux ans encore au sein, fut sauvé par sa gouvernante, qui s’opposa aux saignées. Il survécut : c’était le futur Louis XV."
+   ]
+  },
+  {
+   "titre": "Une rumeur de poison, puis une cour éteinte",
+   "paragraphes": [
+    "Une mort si rapide, si étrange : la cour chercha un coupable. La boîte de tabac, qu’on ne retrouva jamais, alimenta les soupçons : dans le désordre de ces journées, elle avait disparu de la table sans que personne sache qui l’avait prise. Quelques médecins crurent au poison, mais l’autopsie ne trouva aucune cause de mort, et un chirurgien refusa de conclure : il avait vu de pareilles marques sur des morts sans le moindre soupçon. La rumeur désigna bientôt le neveu de Louis XIV, que la mort des héritiers rapprochait du trône, mais aucune preuve ne fut jamais produite contre lui.",
+    "La cause la plus probable était une forte rougeole, aggravée par les saignées répétées, et le seul enfant qu’on n’avait pas saigné avait survécu.",
+    "Le 18 avril 1712, à Saint-Denis, on célébra le service des deux dauphins et de la dauphine. Le lendemain, Saint-Simon embrassa l’ancien gouverneur du prince et lui dit : « Vous venez donc d’enterrer la France. » Avec la duchesse, la joie et les plaisirs s’étaient éclipsés, et la cour ne faisait plus que languir.",
+    "Louis XIV mourut en 1715, et son héritier était un arrière-petit-fils de cinq ans. Pendant huit ans, ce fut son neveu, celui-là même que la rumeur accusait, qui gouverna comme régent, puis Louis XV régna jusqu’en 1774. Quel roi aurait été le duc de Bourgogne, nul ne le saura. Ses amis rêvaient d’un souverain pieux, économe et moins guerrier que son grand-père, et ce rêve ne fut jamais mis à l’épreuve."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Le marquis de Dangeau, chevalier d’honneur de la duchesse, tient un journal quotidien de la cour. Témoin direct, il note les faits sans beaucoup les commenter : le voyage de 1696, les noces, puis chaque jour de la maladie de 1712. L’édition du XIXe siècle publie en note la lettre de Louis XIV à Mme de Maintenon du 4 novembre 1696.",
+    "Le duc de Saint-Simon, lui aussi présent à la cour, écrit ses Mémoires bien plus tard, vers 1740. Il s’appuie sur le journal de Dangeau, qu’il reprend parfois presque mot pour mot. Il est passionné, partial, très proche du couple comme du duc d’Orléans, qu’il défend.",
+    "Les deux récits concordent sur la maladie de la dauphine. La thèse du poison repose sur ce que Saint-Simon dit tenir de médecins et d’un apothicaire. Le journal de Dangeau note seulement que l’autopsie n’a trouvé « aucune cause de mort ». L’explication par la rougeole relève de l’analyse moderne, pas des documents de l’époque.",
+    "Ce que le récit ne détaille pas : le duc de Bourgogne était né « terrible » ; la lettre de Louis XIV trouvait à la fillette « la meilleure grâce et la plus belle taille » qu’il eût jamais vues, et lui reprochait de faire la révérence « d’un air un peu italien » ; le feu d’artifice du mariage fut tiré par un temps « fort vilain » ; la duchesse était « régulièrement laide » et plaisait « au dernier point » ; elle pratiquait « l’art d’un silence éloquent » ; l’autopsie ne trouva « aucune cause de mort » ; le fils aîné du couple, âgé de cinq ans, mourut le 8 mars ; la cour ne fit plus que « languir »."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Ce qui suit a été déduit logiquement pour écrire le récit ; cela ne ressort pas directement des documents.",
+    "– Les morts de 1712 viennent d’une forte rougeole aggravée par les saignées. Raisonnement : une épidémie sévit, les symptômes se répètent chez toute la famille, et le seul non saigné survit. Appui : les taches, la fièvre, le sort du bébé.",
+    "– Le poison n’est qu’une rumeur. Raisonnement : l’autopsie ne trouve aucune cause de mort, et la rumeur désigne celui qui profite le plus de la disparition des héritiers. Appui : l’avis d’un chirurgien et l’absence de preuve contre le neveu du roi.",
+    "– La boîte de tabac a disparu dans le désordre. Raisonnement : au milieu de la maladie, des visites et de la consternation, nul ne surveille la table du cabinet. Appui : le fait qu’on ne la retrouve jamais.",
+    "– La survie du futur Louis XV tient à l’absence de saignées. Raisonnement : les autres membres de la famille, saignés, sont morts. Appui : le sort de son frère aîné et le refus de sa gouvernante.",
+    "– La duchesse défend son mari auprès du roi. Raisonnement : elle a la faveur du roi et un mari accusé de mollesse. Appui : sa familiarité avec le roi et la campagne de Lille.",
+    "– La Savoie change de camp pour garder son indépendance. Raisonnement : un petit État entre deux puissances suit le camp qui le protège le mieux. Appui : la paix de 1696 et la rupture de 1703.",
+    "– Le Mercure galant n’aurait ajouté que des détails de cérémonie. Raisonnement : c’est un journal mondain qui décrit les fêtes et les cortèges. Appui : les faits essentiels déjà donnés par les témoins directs."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Journal du marquis de Dangeau, volume des années 1696-1698 (éd. Soulié, Dussieux et al., 1854-1860)",
+   "auteur": "Philippe de Courcillon, marquis de Dangeau",
+   "date": "1696-1697",
+   "bibliotheque": "Internet Archive",
+   "cote": "journaldumarqui20saingoog",
+   "langue": "français",
+   "url": "https://archive.org/details/journaldumarqui20saingoog"
+  },
+  {
+   "titre": "Lettre de Louis XIV à Mme de Maintenon, Montargis, 4 novembre 1696 (publiée en note du Journal de Dangeau)",
+   "auteur": "Louis XIV",
+   "date": "4 novembre 1696",
+   "bibliotheque": "Internet Archive",
+   "cote": "journaldumarqui20saingoog",
+   "langue": "français",
+   "url": "https://archive.org/details/journaldumarqui20saingoog"
+  },
+  {
+   "titre": "Journal du marquis de Dangeau, tome XIV (1711-1713), avec les additions de Saint-Simon",
+   "auteur": "Philippe de Courcillon, marquis de Dangeau",
+   "date": "février-mars 1712",
+   "bibliotheque": "Internet Archive",
+   "cote": "journaldumarqui00concgoog",
+   "langue": "français",
+   "url": "https://archive.org/details/journaldumarqui00concgoog"
+  },
+  {
+   "titre": "Mémoires du duc de Saint-Simon, tome 10, chapitres IV à VIII (éd. Chéruel, Hachette, 1857)",
+   "auteur": "Louis de Rouvroy, duc de Saint-Simon",
+   "date": "rédigés vers 1739-1750, sur les faits de 1712",
+   "bibliotheque": "Wikisource",
+   "cote": "Mémoires (Saint-Simon)/Tome 10",
+   "langue": "français",
+   "url": "https://fr.wikisource.org/wiki/M%C3%A9moires_(Saint-Simon)/Tome_10/4"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "De quoi sont morts le duc et la duchesse de Bourgogne en 1712 ?",
+   "reponse": "Très probablement d’une forte rougeole. Une épidémie frappe alors Versailles et Paris, les taches apparaissent chez les deux époux comme chez leurs fils, et les saignées répétées ont dû aggraver leur état. Le seul enfant qu’on n’a pas saigné survit, ce qui renforce cette explication.",
+   "nature": "deduction"
+  },
+  {
+   "question": "La duchesse de Bourgogne a-t-elle été empoisonnée ?",
+   "reponse": "Rien ne le prouve. Quelques médecins parlent de poison, mais l’autopsie ne trouve aucune cause de mort et un chirurgien a déjà vu de telles marques sur des morts sans soupçon. La rumeur désigne le neveu du roi, qui aurait gagné à la disparition des héritiers, sans la moindre preuve.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Que devient la boîte de tabac que la dauphine avait reçue ?",
+   "reponse": "Elle disparaît de la table du cabinet sans qu’on sache comment. Dans le désordre de la maladie et des visites, n’importe qui a pu la prendre ou la jeter. Sa disparition alimente les soupçons de poison, mais ne les prouve pas.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quel remède a été donné au futur Louis XV, et l’a-t-il sauvé ?",
+   "reponse": "Un remède venu de Savoie lui aurait été donné, mais rien ne prouve son effet. Ce qui distingue l’enfant de son frère aîné et de ses parents, c’est que sa gouvernante a interdit les saignées. Le repos et l’absence de saignée suffisent à expliquer sa survie.",
+   "nature": "deduction"
+  },
+  {
+   "question": "La duchesse a-t-elle vraiment défendu son mari auprès du roi après 1708 ?",
+   "reponse": "C’est vraisemblable. Elle plaît au roi et en use avec naturel : elle saute sur ses genoux, lui pince le menton. Quand son mari est accusé de mollesse après Lille, elle est la mieux placée pour plaider pour lui. L’ampleur de son rôle reste inconnue.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Pourquoi la Savoie change-t-elle de camp en 1696 puis en 1703 ?",
+   "reponse": "Parce que c’est un petit État coincé entre deux puissances. Il choisit l’allié qui garantit le mieux son territoire. En 1696, il fait la paix avec la France et promet sa fille. En 1703, il rejoint le camp adverse, qui lui offre davantage.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Le Mercure galant, cité pour le mariage et les funérailles, change-t-il le récit ?",
+   "reponse": "Non. Ce journal mondain de l’époque ne décrit que le détail de la cérémonie : costumes, cortège, ordre des rangs. Les faits essentiels, la date du mariage, le convoi du 23 février, sont donnés par des témoins directs.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | Février 1712 : à Versailles, la duchesse de Bourgogne meurt à 26 ans, puis son mari, héritier de Louis XIV, six jours après, puis leur fils aîné. Rumeurs de poison, jamais prouvées. Seul survit un bébé : le futur Louis XV.",
+ "tweetEn": "🏛️ HISTORY | February 1712: at Versailles, the Duchess of Burgundy died at 26. Six days later her husband, Louis XIV’s heir, followed, then their eldest son. Poison was whispered, never proven. Only a baby survived: the future Louis XV.",
+ "tweetLong": "CE COUPLE, SUR QUI REPOSAIT L’AVENIR DE LA FRANCE\n\nMarie-Adélaïde de Savoie est la duchesse de Bourgogne. Son mari, Louis, duc de Bourgogne, est le petit-fils de Louis XIV, celui qui devait régner après lui.\n\n━━━━━━━━━━\n\nUNE FILLETTE POUR SCELLER LA PAIX\n\nLe duc de Bourgogne est né « terrible », selon Saint-Simon. Ses éducateurs en font un prince pieux, austère et studieux.\n\nMarie-Adélaïde naît à Turin en 1685. En 1696, son père change de camp et fait la paix avec la France. Il promet sa fille au duc. Elle a dix ans.\n\nLouis XIV décide d’aller l’attendre à Montargis. Le soir même, il écrit à son épouse secrète : la fillette a « la meilleure grâce et la plus belle taille » qu’il ait jamais vues.\n\n━━━━━━━━━━\n\nUN MARIAGE D’ENFANTS, PUIS QUINZE ANS DE FAVEUR\n\n7 décembre 1697 : la mariée a douze ans, le marié quinze. Le soir, on les couche devant les dames. Le duc se relève au bout d’un quart d’heure.\n\nLa jeune femme plaît « au dernier point ». Elle saute sur les genoux du vieux roi, lui pince le menton, fouille ses papiers.\n\nTrois fils naissent. Le premier meurt l’année suivante.\n\n━━━━━━━━━━\n\nLA GUERRE ENTRE DANS LA FAMILLE\n\n1700 : le frère cadet du duc devient roi d’Espagne. L’Europe se ligue contre la France.\n\n1703 : le père de la dauphine rejoint les ennemis de la France. Elle garde le silence.\n\n1708 : son mari perd Lille. On l’accuse de mollesse. Saint-Simon dit qu’elle le défend auprès du roi.\n\nAvril 1711 : le Grand Dauphin meurt. Le duc devient l’héritier direct.\n\n━━━━━━━━━━\n\nFÉVRIER 1712 : SEPT JOURS POUR MOURIR\n\nLe 5 février, à Versailles, un courtisan lui offre la boîte de tabac d’Espagne. Elle en prend en cachette du roi. Elle trouve le tabac excellent, puis pose la boîte sur une table de son cabinet. Le soir, la fièvre.\n\nLe 9, des taches. C’est la rougeole, dit le médecin. Une épidémie frappe Versailles et Paris.\n\nLe 11, on lui propose les derniers sacrements. Elle refuse de se confesser à son confesseur. Toute la cour en parle.\n\nLe 12, vers huit heures du soir, elle meurt. Elle a vingt-six ans.\n\n━━━━━━━━━━\n\nLE MARI, LE FILS, UN BÉBÉ QUI SURVIT\n\nLe 18 février, son mari meurt à vingt-neuf ans. Le 8 mars, leur aîné, cinq ans, meurt malgré les saignées.\n\nLe cadet, un bébé de deux ans encore au sein, est sauvé par sa gouvernante. Il survit : c’est le futur Louis XV.\n\n━━━━━━━━━━\n\nLE POISON : UNE RUMEUR, PUIS UNE COUR ÉTEINTE\n\nLa boîte de tabac n’a jamais été retrouvée. Selon Saint-Simon, deux médecins croient au poison. Aucune preuve n’a jamais été produite.\n\nAujourd’hui, on penche pour une forte rougeole, aggravée peut-être par les saignées.\n\nAvec la duchesse, écrit Saint-Simon, la joie et les plaisirs s’éclipsèrent, et la cour ne fit plus que « languir ».\n\nSources : Journal du marquis de Dangeau (1696-1712) · Lettre de Louis XIV à Mme de Maintenon, 4 novembre 1696 · Mémoires du duc de Saint-Simon.\nImage : Pierre Gobert, Marie-Adélaïde de Savoie, duchesse de Bourgogne, 1710, Metropolitan Museum of Art (domaine public).",
+ "tweetLongEn": "THIS COUPLE, ON WHOM FRANCE’S FUTURE RESTED\n\nMarie-Adélaïde of Savoy is the Duchess of Burgundy. Her husband, Louis, Duke of Burgundy, is Louis XIV’s grandson, the one who was to reign after him.\n\n━━━━━━━━━━\n\nA GIRL TO SEAL A PEACE\n\nThe Duke of Burgundy was born “terrible,” according to Saint-Simon. His tutors made him a pious, austere prince.\n\nMarie-Adélaïde was born in Turin in 1685. In 1696 her father switched sides and made peace with France. He promised his daughter to the duke. She was ten.\n\nLouis XIV went to wait for her at Montargis. That evening he wrote to his secret wife: the girl had “the best grace and the finest figure” he had ever seen.\n\n━━━━━━━━━━\n\nA CHILDREN’S WEDDING, THEN FIFTEEN YEARS OF FAVOR\n\nDecember 7, 1697: the bride is twelve, the groom fifteen. That night they are put to bed before the ladies. The duke gets up after a quarter of an hour.\n\nThe young woman charmed everyone “to the last degree.” She perched on the old king’s knees, tugged his chin, rummaged through his papers.\n\nThree sons were born. The first died the following year.\n\n━━━━━━━━━━\n\nWAR COMES INTO THE FAMILY\n\n1700: the duke’s younger brother becomes king of Spain. Europe unites against France.\n\n1703: the dauphine’s father joins France’s enemies. She keeps silent.\n\n1708: her husband loses Lille. He is accused of weakness. Saint-Simon says she defended him to the king.\n\nApril 1711: the Grand Dauphin dies. The duke becomes the direct heir.\n\n━━━━━━━━━━\n\nFEBRUARY 1712: SEVEN DAYS TO DIE\n\nOn February 5, at Versailles, a courtier gives her a box of Spanish snuff. She takes some behind the king’s back. She finds the snuff excellent, then sets the box on a table in her private room. That evening, fever.\n\nOn the 9th, spots. It is measles, the doctor says. An epidemic is sweeping Versailles and Paris.\n\nOn the 11th, the last rites are offered. She refuses to confess to her own confessor. The whole court talks.\n\nOn the 12th, around eight in the evening, she dies. She was twenty-six.\n\n━━━━━━━━━━\n\nTHE HUSBAND, THE SON, A BABY WHO SURVIVES\n\nOn February 18, her husband dies, aged twenty-nine. On March 8, their eldest, five years old, dies despite repeated bleeding.\n\nThe youngest, a two-year-old still at the breast, is saved by his governess. He survives: he will be Louis XV.\n\n━━━━━━━━━━\n\nPOISON: A RUMOR, THEN A DIMMED COURT\n\nThe snuffbox was never found. According to Saint-Simon, two doctors believe in poison. No evidence was ever produced.\n\nToday, most people favor a severe measles, worsened perhaps by the bleedings.\n\nWith the duchess gone, Saint-Simon writes, joy and pleasure vanished, and the court could only “languish.”\n\nSources: Journal of the Marquis de Dangeau (1696-1712) · Letter of Louis XIV to Madame de Maintenon, November 4, 1696 · Memoirs of the Duke of Saint-Simon.\nImage: Pierre Gobert, Marie-Adélaïde of Savoy, Duchess of Burgundy, 1710, Metropolitan Museum of Art (public domain)."
 }

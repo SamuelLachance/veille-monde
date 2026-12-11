@@ -15,63 +15,50 @@
  "methode": "Les faits du récit viennent de quatre documents lus : le mémoire de Mesmer lui-même (1779), le rapport des commissaires du roi signé le 11 août 1784, le Tableau de Paris de Louis-Sébastien Mercier et les souvenirs d'Élisabeth Vigée Le Brun, publiés en 1835. Le contexte général (règne de Louis XVI, sort des commissaires, postérité du magnétisme) s'appuie sur des connaissances de référence. La gravure, dont la date n'est pas établie, est sans doute postérieure aux faits.",
  "sections": [
   {
-   "titre": "Un médecin de Vienne invente un fluide",
+   "titre": "Franz Anton Mesmer imagine un fluide qui gouverne les corps",
    "paragraphes": [
-    "Franz Anton Mesmer naît en 1734 en Souabe. Diplômé de la faculté de médecine de Vienne, la capitale de l'Autriche, il soutient dès 1766 une thèse sur l'influence des planètes sur le corps humain.",
-    "Puisque la Lune soulève les marées, pense-t-il, les astres doivent agir aussi sur les êtres vivants. Il imagine alors un « fluide universellement répandu », qui circulerait entre les astres, la Terre et les corps. Pour lui, la maladie vient d'un mauvais équilibre de ce fluide dans les nerfs.",
-    "Il le nomme « magnétisme animal », par analogie avec l'aimant. En 1773 et 1774, il soigne chez lui une jeune femme atteinte de convulsions violentes. Il en tire la conviction que son fluide existe."
+    "Franz Anton Mesmer naquit en 1734 en Souabe. Diplômé de la faculté de médecine de Vienne, la capitale de l'Autriche, il soutint dès 1766 une thèse sur l'influence des planètes sur le corps humain. Puisque la Lune soulève les marées, pensait-il, les astres devaient agir aussi sur les êtres vivants.",
+    "Il imagina alors un fluide universellement répandu, qui circulerait entre les astres, la Terre et les corps, et dont le mauvais équilibre dans les nerfs causerait la maladie. Il le nomma magnétisme animal, par analogie avec l'aimant. En 1773 et 1774, il soigna chez lui une jeune femme atteinte de convulsions violentes, et il en tira la conviction que son fluide existait."
    ]
   },
   {
-   "titre": "À Vienne, une pianiste aveugle et un scandale",
+   "titre": "À Vienne, Mesmer échoue à guérir une pianiste aveugle",
    "paragraphes": [
-    "Mesmer veut une guérison éclatante. Il choisit une pianiste et organiste de talent, âgée de 18 ans, aveugle depuis l'âge de trois ou quatre ans, pensionnée par l'impératrice elle-même.",
-    "Chez lui, elle recommence à distinguer la lumière et les objets. Des médecins viennent vérifier. Mais l'un d'eux, un spécialiste des yeux, affirme qu'elle ne voit rien du tout.",
-    "Ses parents prennent peur : si leur fille guérit, elle risque de perdre sa pension. La mère l'arrache aux soins de Mesmer, et le père surgit l'épée à la main. Elle retombe dans ses convulsions et redevient aveugle : l'amélioration n'était que passagère.",
-    "Mesmer quitte Vienne peu après, dans une odeur de scandale, pour Paris."
+    "Mesmer voulait une guérison éclatante. Il choisit une pianiste et organiste de talent, âgée de dix-huit ans, aveugle depuis l'âge de trois ou quatre ans, que l'impératrice elle-même pensionnait. Chez lui, la jeune fille recommença à distinguer la lumière et les objets, et des médecins vinrent vérifier. Mais l'un d'eux, un spécialiste des yeux, affirma qu'elle ne voyait rien du tout.",
+    "Ses parents prirent peur, car si leur fille guérissait, elle risquait de perdre sa pension : la mère l'arracha aux soins de Mesmer, et le père surgit l'épée à la main. La jeune fille retomba dans ses convulsions et redevint aveugle, car l'amélioration n'avait été que passagère. Mesmer quitta Vienne peu après, dans une odeur de scandale, pour Paris."
    ]
   },
   {
-   "titre": "À Paris, des malades tombent en crise autour d'une cuve",
+   "titre": "À Paris, les malades tombent en crise autour du baquet de Mesmer",
    "paragraphes": [
-    "Mesmer arrive à Paris en février 1778, et il publie en 1779 vingt-sept « propositions ». Les académies restent froides, et le public, lui, accourt. Une souscription de ses fidèles rassemble, dit-on, près de cinq cent mille francs.",
-    "Le traitement collectif a lieu autour du « baquet ». C'est une grande cuve ronde en chêne, haute d'un pied et demi environ, soit une cinquantaine de centimètres. Des tiges de fer coudées en sortent. Chaque malade en applique une sur la partie souffrante.",
-    "Les patients se lient entre eux par une corde, ou se tiennent par les pouces pour faire « circuler » le fluide. Un piano-forte joue dans un coin. Le magnétiseur promène une baguette de fer devant les visages et fixe les malades du regard. Il leur presse le ventre de ses doigts, parfois pendant des heures.",
-    "Alors viennent les « crises ». Certains ne sentent rien. D'autres toussent ou transpirent, et d'autres tombent dans des convulsions qui peuvent durer plus de trois heures. On voit des malades crier, pleurer, rire sans pouvoir s'arrêter. Il existe même une salle capitonnée pour ces crises.",
-    "Une peintre, venue en curieuse, voit Mesmer faire deviner l'heure à une jeune « somnambule ». Elle croit l'avoir surpris : il gardait les pieds posés sur ceux de la jeune fille. Elle sort « indignée »."
+    "Mesmer arriva à Paris en février 1778, et il y publia l'année suivante vingt-sept propositions. Les académies restèrent froides, mais le public accourut, et une souscription de ses fidèles rassembla près de cinq cent mille francs.",
+    "Le traitement collectif avait lieu autour du baquet, une grande cuve ronde en chêne, haute d'un pied et demi environ. Des tiges de fer coudées en sortaient, et chaque malade en appliquait une sur la partie souffrante. Les patients se liaient entre eux par une corde, ou se tenaient par les pouces pour faire circuler le fluide, tandis qu'un piano-forte jouait dans un coin. Le magnétiseur promenait une baguette de fer devant les visages, fixait les malades du regard et leur pressait le ventre de ses doigts, parfois pendant des heures.",
+    "Alors venaient les crises. Certains ne sentaient rien, d'autres toussaient ou transpiraient, et d'autres tombaient dans des convulsions qui pouvaient durer plus de trois heures : on voyait des malades crier, pleurer, rire sans pouvoir s'arrêter, et une salle capitonnée attendait ces crises.",
+    "Une peintre, venue en curieuse, vit Mesmer faire deviner l'heure à une jeune somnambule. Elle crut l'avoir surpris : il gardait les pieds posés sur ceux de la jeune fille. Elle sortit indignée."
    ]
   },
   {
-   "titre": "Le roi charge une commission d'examiner le baquet",
+   "titre": "Le roi charge Franklin et Lavoisier de juger le baquet",
    "paragraphes": [
-    "L'affaire devient trop grosse. Le 12 mars 1784, le roi nomme une commission. Elle doit examiner le magnétisme animal tel que le pratique Deslon.",
-    "Ce médecin parisien, disciple de Mesmer, accepte de tout montrer. Mesmer, lui, conteste qu'on juge sa méthode à travers un disciple. La commission réunit quatre médecins et cinq membres de l'Académie royale des sciences, la société savante la plus prestigieuse du royaume.",
-    "Parmi eux figurent le chimiste Antoine Lavoisier et l'astronome Jean Sylvain Bailly. Benjamin Franklin, l'inventeur du paratonnerre, représente alors les jeunes États-Unis en France.",
-    "Les enquêteurs commencent par des vérifications simples. Avec un électromètre, qui détecte l'électricité, et une aiguille de fer, ils constatent que le baquet ne contient rien d'électrique ni d'aimanté. Puis ils se font magnétiser eux-mêmes, plusieurs fois. Ils ne ressentent rien de particulier.",
-    "À Passy, près de Paris, Deslon magnétise Franklin, sa famille et ses proches : rien non plus. Seuls certains malades venus avec Deslon réagissent, comme d'habitude. Une idée leur vient alors : les effets ne viendraient peut-être pas d'un fluide, mais de ce que les gens croient qu'on leur fait."
+    "L'affaire devint trop grosse. Le 12 mars 1784, le roi nomma une commission, chargée d'examiner le magnétisme animal tel que le pratiquait Deslon, un médecin parisien, disciple de Mesmer, qui accepta de tout montrer. Mesmer, lui, contestait qu'on jugeât sa méthode à travers un disciple.",
+    "La commission réunissait quatre médecins et cinq membres de l'Académie royale des sciences, la société savante la plus prestigieuse du royaume. Parmi eux figuraient le chimiste Antoine Lavoisier, l'astronome Jean Sylvain Bailly et Benjamin Franklin, l'inventeur du paratonnerre, qui représentait alors les jeunes États-Unis en France.",
+    "Les enquêteurs commencèrent par des vérifications simples. Avec un électromètre, qui détecte l'électricité, et une aiguille de fer, ils constatèrent que le baquet ne contenait rien d'électrique ni d'aimanté. Puis ils se firent magnétiser eux-mêmes, plusieurs fois, et ne ressentirent rien de particulier. À Passy, près de Paris, Deslon magnétisa Franklin, sa famille et ses proches : rien non plus. Seuls certains malades venus avec Deslon réagissaient, comme d'habitude. Une idée vint alors aux commissaires : les effets ne venaient peut-être pas d'un fluide, mais de ce que les gens croyaient qu'on leur faisait."
    ]
   },
   {
-   "titre": "Des yeux bandés pour séparer le fluide de la croyance",
+   "titre": "Un bandeau sur les yeux ruine le fluide de Mesmer",
    "paragraphes": [
-    "Pour le savoir, il faut séparer deux choses : être magnétisé, et savoir qu'on l'est. Les commissaires fabriquent un bandeau rembourré de duvet, qui empêche de voir.",
-    "Les résultats se répètent. Les yeux bandés, des personnes ressentent de la chaleur ou des douleurs quand personne ne les touche. Elles ne ressentent rien quand on les magnétise vraiment.",
-    "Une femme tombe en crise au bout de trois minutes, quand on lui fait croire que Deslon agit sur elle, alors qu'il n'est pas là. Une autre fois, magnétisée sans le savoir, elle reste calme pendant trente minutes.",
-    "Un jour de l'été 1784, dans le verger d'une maison de campagne près de Paris, Deslon magnétise un abricotier isolé. Un garçon d'environ douze ans, les yeux bandés, doit serrer un arbre dans ses bras, puis un deuxième, puis un troisième. Au quatrième, il perd connaissance, les membres raidis, et on le porte sur l'herbe ; aucun de ces arbres n'était pourtant l'arbre « magnétisé ».",
-    "Deslon répond que tous les arbres sont magnétiques par nature. Les commissaires notent que l'expérience est « entièrement contraire » au magnétisme.",
-    "Le 11 août 1784, les neuf signent leur rapport. Leur conclusion tient en une formule : « le Magnétisme sans l'imagination ne produit rien ».",
-    "Les vraies causes, concluent-ils, sont le toucher, l'imagination et l'imitation, cette tendance à reproduire ce qu'on voit faire autour de soi. Ils ajoutent un avertissement. Provoquer des convulsions en public peut être dangereux, car elles se communiquent comme une contagion."
+    "Pour le savoir, il fallait séparer deux choses : être magnétisé, et savoir qu'on l'est. Les commissaires fabriquèrent un bandeau rembourré de duvet, qui empêchait de voir. Les résultats se répétèrent : les yeux bandés, des personnes ressentaient de la chaleur ou des douleurs quand personne ne les touchait, et ne ressentaient rien quand on les magnétisait vraiment. Une femme tomba en crise au bout de trois minutes, quand on lui fit croire que Deslon agissait sur elle, alors qu'il n'était pas là ; une autre fois, magnétisée sans le savoir, elle resta calme pendant trente minutes.",
+    "Un jour de l'été 1784, dans le verger d'une maison de campagne près de Paris, Deslon magnétisa un abricotier isolé. Un garçon d'environ douze ans, les yeux bandés, devait serrer un arbre dans ses bras, puis un deuxième, puis un troisième. Au quatrième, il perdit connaissance, les membres raidis, et on le porta sur l'herbe : aucun de ces arbres n'était pourtant l'arbre magnétisé. Deslon répondit que tous les arbres sont magnétiques par nature, et les commissaires notèrent que l'expérience était entièrement contraire au magnétisme.",
+    "Le 11 août 1784, les neuf commissaires signèrent leur rapport, dont la conclusion tient en une formule : « le Magnétisme sans l'imagination ne produit rien ». Les vraies causes, concluaient-ils, étaient le toucher, l'imagination et l'imitation, cette tendance à reproduire ce qu'on voit faire autour de soi. Ils ajoutaient un avertissement : provoquer des convulsions en public pouvait être dangereux, car elles se communiquent comme une contagion."
    ]
   },
   {
-   "titre": "Le rapport circule, Mesmer s'éloigne, le magnétisme survit",
+   "titre": "Mesmer quitte la France, mais ses effets lui survivent",
    "paragraphes": [
-    "Le rapport est imprimé par ordre du roi et circule partout. Une avalanche de brochures suit, pour et contre.",
-    "Mesmer, discrédité, quitte bientôt la France. Il meurt en 1815 au bord du lac de Constance, loin de la gloire parisienne. Deux enquêteurs, Bailly et Lavoisier, sont guillotinés sous la Terreur, en 1793 et 1794.",
-    "Le magnétisme ne meurt pas pour autant. Dès les années 1780, un marquis, disciple de Mesmer, décrit un « somnambulisme » où le patient semble dormir tout en parlant. Un écrivain parisien, témoin de cette vogue, hésite : c'est « si incroyable, qu'il faut rire ou tomber à genoux ». Lui observe et attend.",
-    "Au XIXe siècle, un médecin écossais reprend ces phénomènes sans aucun fluide et invente le mot « hypnotisme ». En anglais, « to mesmerize » veut encore dire fasciner.",
-    "La théorie de Mesmer était fausse : aucun fluide n'a jamais été trouvé. Mais les effets qu'il provoquait étaient réels.",
-    "En cherchant à les expliquer, la commission a montré la puissance de la suggestion. Elle a mis au point une méthode simple : empêcher le patient de savoir ce qu'on lui fait. La médecine d'aujourd'hui teste encore ses remèdes à l'aveugle."
+    "Le rapport fut imprimé par ordre du roi et circula partout, suivi d'une avalanche de brochures, pour et contre. Mesmer, discrédité, quitta bientôt la France, et il mourut en 1815 au bord du lac de Constance, loin de la gloire parisienne. Deux de ses juges, Bailly et Lavoisier, furent guillotinés sous la Terreur, en 1793 et 1794.",
+    "Le magnétisme ne mourut pas pour autant. Dès les années 1780, un marquis, disciple de Mesmer, décrivit un somnambulisme où le patient semble dormir tout en parlant, et un écrivain parisien, témoin de cette vogue, hésitait : c'était « si incroyable, qu'il faut rire ou tomber à genoux ». Lui observait et attendait. Au XIXe siècle, un médecin écossais reprit ces phénomènes sans aucun fluide et inventa le mot hypnotisme ; en anglais, to mesmerize veut encore dire fasciner.",
+    "La théorie de Mesmer était fausse : aucun fluide n'a jamais été trouvé, mais les effets qu'il provoquait étaient réels. En cherchant à les expliquer, la commission avait montré la puissance de la suggestion, et mis au point une méthode simple : empêcher le patient de savoir ce qu'on lui fait. La médecine d'aujourd'hui teste encore ses remèdes à l'aveugle."
    ]
   },
   {
@@ -80,7 +67,8 @@
     "Le récit de Mesmer vient de son propre « Mémoire sur la découverte du magnétisme animal », publié en 1779. C'est un plaidoyer : la scène des parents de la pianiste n'est racontée que par lui.",
     "Les observations du baquet et les expériences viennent du rapport des commissaires, signé le 11 août 1784. Ce sont des témoins directs, mais aussi des juges. Ils ont étudié la pratique de Deslon, pas celle de Mesmer en personne.",
     "Le témoignage d'Élisabeth Vigée Le Brun a été publié en 1835, un demi-siècle après les faits ; elle y mêle des on-dit. Le Tableau de Paris de Louis-Sébastien Mercier, écrit dans les années 1780, montre l'hésitation d'un observateur de l'époque.",
-    "Le contexte général (règne de Louis XVI, mort de Mesmer, sort des commissaires, Puységur, Braid) relève de connaissances de référence, non des documents lus."
+    "Le contexte général (règne de Louis XVI, mort de Mesmer, sort des commissaires, Puységur, Braid) relève de connaissances de référence, non des documents lus.",
+    "Ce que le récit ne détaille pas : le baquet, haut d'un pied et demi, mesure environ une cinquantaine de centimètres ; Mesmer parle d'un « fluide universellement répandu » ; la peintre qui assiste à la scène de la somnambule sort « indignée » ; les commissaires jugent l'expérience de l'abricotier « entièrement contraire » au magnétisme."
    ]
   },
   {

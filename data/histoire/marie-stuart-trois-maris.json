@@ -1,180 +1,177 @@
 {
-  "id": "marie-stuart-trois-maris",
-  "titre": "Marie Stuart, reine aux trois maris",
-  "chapeau": "Reine d'Écosse à six jours, reine de France à seize ans, veuve à dix-huit, Marie Stuart a épousé trois hommes : un roi malade, un cousin assassiné, un comte accusé du meurtre. Ses lettres et les souvenirs d'un témoin racontent cette vie, du Louvre à l'échafaud.",
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mary_Queen_of_Scots_with_her_husband_Henry_Stuart_Lord_Darnley%2C_engraved_by_Renold_Elstracke_in_1603.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Mary_Queen_of_Scots_with_her_husband_Henry_Stuart_Lord_Darnley,_engraved_by_Renold_Elstracke_in_1603.jpg",
-    "credit": "Renold Elstrack, Henry Stuart, lord Darnley, et Marie, reine d'Écosse, gravure, 1603 (Wikimedia Commons)",
-    "licence": "Domaine public",
-    "alt": "Gravure du début du XVIIe siècle : Darnley, en pourpoint et chapeau à plume, tient un bâton ; à côté de lui, Marie Stuart en robe brodée et grande collerette de dentelle, sous un écusson couronné, sur un sol en damier."
+ "id": "marie-stuart-trois-maris",
+ "titre": "Marie Stuart, reine aux trois maris",
+ "chapeau": "Reine d'Écosse à six jours, reine de France à seize ans, veuve à dix-huit, Marie Stuart a épousé trois hommes : un roi malade, un cousin assassiné, un comte accusé du meurtre. Ses lettres et les souvenirs d'un témoin racontent cette vie, du Louvre à l'échafaud.",
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Mary_Queen_of_Scots_with_her_husband_Henry_Stuart_Lord_Darnley%2C_engraved_by_Renold_Elstracke_in_1603.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Mary_Queen_of_Scots_with_her_husband_Henry_Stuart_Lord_Darnley,_engraved_by_Renold_Elstracke_in_1603.jpg",
+  "credit": "Renold Elstrack, Henry Stuart, lord Darnley, et Marie, reine d'Écosse, gravure, 1603 (Wikimedia Commons)",
+  "licence": "Domaine public",
+  "alt": "Gravure du début du XVIIe siècle : Darnley, en pourpoint et chapeau à plume, tient un bâton ; à côté de lui, Marie Stuart en robe brodée et grande collerette de dentelle, sous un écusson couronné, sur un sol en damier."
+ },
+ "methode": "Les faits précis du récit viennent de documents d'époque lus dans leurs éditions numérisées : les souvenirs de Brantôme sur Marie Stuart, témoin de son départ de France en 1561, et quatre textes de la reine elle-même (lettre du 11 février 1567, instructions de mai 1567 avec la lettre de l'ambassadeur Du Croc citée en note, dernière lettre à Henri III, testament et mémoire du 7-8 février 1587), publiés par Labanoff en 1844. Le contexte général (Réforme, Vieille Alliance, Élisabeth Ire, Carberry Hill, Loch Leven, complot Babington, Jacques VI) et certains détails (corps de Darnley dans le jardin, sort de Bothwell) s'appuient sur des connaissances de référence ou sur la chronologie de l'éditeur. La gravure date de 1603, seize ans après la mort de la reine.",
+ "sections": [
+  {
+   "titre": "Marie Stuart, reine d'Écosse à six jours, grandit à la cour de France",
+   "paragraphes": [
+    "Marie Stuart naquit en décembre 1542, au palais de Linlithgow, près d'Édimbourg. Son père, le roi d'Écosse, mourut six jours plus tard, et le bébé devint reine. Sa mère était française, issue d'une des familles les plus puissantes du royaume de France.",
+    "Pour tenir tête à l'Angleterre, les rois d'Écosse s'appuyaient sur la France : on appelait cela la Vieille Alliance. En 1548, en pleine guerre avec l'Angleterre, on mit la fillette de cinq ans à l'abri en France, et il fallut la cacher de lieu en lieu, puis l'exposer à la mer pour la faire passer. Elle grandit à la cour du roi de France, parmi les enfants royaux, écrivant des vers, jouant du luth, et les grands poètes du temps lui dédiaient des poèmes.",
+    "En avril 1558, elle épousa le dauphin à Notre-Dame de Paris, elle qui avait quinze ans, lui quatorze. En juillet 1559, son beau-père mourut d'un coup de lance reçu lors d'un tournoi : son mari devint roi, et Marie devint reine de France, tout en gardant la couronne d'Écosse. Elle avait seize ans.",
+    "En décembre 1560, son mari mourut d'une infection, à seize ans, après dix-sept mois de règne, sans laisser d'enfant. Marie prit le deuil en blanc, comme les reines de France."
+   ]
   },
-  "methode": "Les faits précis du récit viennent de documents d'époque lus dans leurs éditions numérisées : les souvenirs de Brantôme sur Marie Stuart, témoin de son départ de France en 1561, et quatre textes de la reine elle-même (lettre du 11 février 1567, instructions de mai 1567 avec la lettre de l'ambassadeur Du Croc citée en note, dernière lettre à Henri III, testament et mémoire du 7-8 février 1587), publiés par Labanoff en 1844. Le contexte général (Réforme, Vieille Alliance, Élisabeth Ire, Carberry Hill, Loch Leven, complot Babington, Jacques VI) et certains détails (corps de Darnley dans le jardin, sort de Bothwell) s'appuient sur des connaissances de référence ou sur la chronologie de l'éditeur. La gravure date de 1603, seize ans après la mort de la reine.",
-  "sections": [
-    {
-      "titre": "Une enfant reine, élevée à la cour de France",
-      "paragraphes": [
-        "Marie Stuart naît en décembre 1542, au palais de Linlithgow, près d'Édimbourg. Son père, le roi, meurt six jours plus tard. Le bébé devient reine d'Écosse. Sa mère est française, issue d'une des familles les plus puissantes du royaume.",
-        "Pour tenir tête à l'Angleterre, les rois d'Écosse s'appuient sur la France. On appelle cela la « Vieille Alliance ». En 1548, en pleine guerre avec l'Angleterre, on met la fillette de cinq ans à l'abri en France.",
-        "Il faut la cacher « de terre en terre », puis l'« exposer aux vagues » pour la faire passer en France. Elle grandit à la cour du roi de France, parmi les enfants royaux.",
-        "Elle écrit des vers et joue du luth. Les grands poètes du temps lui dédient des poèmes.",
-        "Le 24 avril 1558, elle épouse le dauphin à Notre-Dame de Paris. Elle a quinze ans, lui quatorze.",
-        "En juillet 1559, son beau-père meurt d'un coup de lance reçu lors d'un tournoi. Son mari devient roi, et Marie devient reine de France. Elle porte aussi la couronne d'Écosse. Elle a seize ans.",
-        "En décembre 1560, son mari meurt d'une infection, à seize ans, après dix-sept mois de règne. Il n'y a pas d'enfant. Marie prend le deuil en blanc, comme les reines de France."
-      ]
-    },
-    {
-      "titre": "Adieu France : le retour vers un pays protestant",
-      "paragraphes": [
-        "Veuve, Marie n'a plus de place à la cour, où sa belle-mère prend le pouvoir. Ses oncles, les Guise, la poussent à rentrer gouverner l'Écosse. Là-bas, la Réforme protestante a triomphé en 1560, sous l'impulsion d'un prédicateur.",
-        "En août 1561, à Calais, la reine monte sur une galère. Un gentilhomme de la cour est à bord.",
-        "Au moment de quitter le port, un navire coule sous ses yeux. « Ah ! mon Dieu ! quel augure de voyage est cecy ! », s'écrie-t-elle.",
-        "Appuyée à la poupe, elle pleure près de cinq heures en répétant « Adieu France ! ». Elle refuse de dîner et fait dresser son lit sur le pont. Au matin, la France est encore visible, et elle la regarde disparaître.",
-        "Le 19 août 1561, la galère arrive à Leith, le port d'Édimbourg, après un brouillard. Les chevaux du pays la déçoivent, et elle parle de changer « son paradis en un enfer ». Le soir, sous ses fenêtres, des centaines d'habitants chantent des psaumes protestants.",
-        "Le lendemain, la foule manque de tuer son prêtre. Une reine catholique de dix-huit ans, élevée en France, découvre un pays protestant."
-      ]
-    },
-    {
-      "titre": "Darnley, le cousin qui se retourne contre elle",
-      "paragraphes": [
-        "Pendant quatre ans, Marie gouverne avec prudence. Elle tolère la religion protestante et garde sa messe privée. Mais il lui faut un mari et un héritier. Les « Estats » du royaume la pressent de se remarier.",
-        "En juillet 1565, elle épouse son cousin Darnley, lui aussi descendant des rois d'Angleterre. Le choix renforce ses droits sur l'Angleterre. Ce mariage ne sera heureux « ny pour l'un ny pour l'autre ».",
-        "Darnley veut le titre de roi avec tous les pouvoirs. Il est jaloux du secrétaire italien de la reine, un musicien devenu son homme de confiance.",
-        "En mars 1566, des nobles complices de Darnley poignardent ce secrétaire au palais de Holyrood, à Édimbourg. Marie est enceinte de six mois. Le meurtre a lieu « si près d'elle que le sang luy en rejaillit sur sa robe ».",
-        "En juin 1566, elle met au monde un fils. Entre les époux, la confiance est morte."
-      ]
-    },
-    {
-      "titre": "La maison de Kirk o' Field saute, et le mari meurt dans le jardin",
-      "paragraphes": [
-        "Début 1567, Darnley tombe malade à Glasgow. Marie va le chercher et le ramène à Édimbourg. Il loge hors des murs, dans une maison du quartier de Kirk o' Field, « l'église du champ ». La reine lui rend visite et dort parfois sur place.",
-        "Le soir du 9 février, elle le quitte pour assister au bal de noces d'un de ses serviteurs. Vers deux heures du matin, la maison saute.",
-        "Le 11 février, Marie écrit en écossais à son ambassadeur à Paris, l'archevêque de Glasgow. La maison, dit-elle, a été soufflée « en un instant », alors que le roi dormait. Il n'en reste « pas une pierre » debout. Elle parle de poudre.",
-        "Elle se croit visée elle aussi. Elle a passé presque toute la semaine dans cette maison, et seul le bal l'en a fait partir. Elle écrit : « nous croyons que ce ne fut pas le hasard, mais Dieu ».",
-        "On retrouve Darnley mort dans le jardin, sans trace de brûlure, avec son page. Très vite, la rumeur accuse Bothwell. Une partie de l'Écosse soupçonne aussi la reine."
-      ]
-    },
-    {
-      "titre": "Bothwell, l'enlèvement et la défaite de Carberry Hill",
-      "paragraphes": [
-        "Le comte de Bothwell, noble rude et habitué aux coups de force, est acquitté en avril 1567 à l'issue d'un procès expédié. Quelques jours plus tard, il intercepte la reine sur la route et l'emmène dans son château de Dunbar. Le 15 mai 1567, Marie l'épouse selon le rite protestant, en tenue de deuil.",
-        "Elle écrit en France qu'elle a été enlevée. Un écrit des nobles approuvait le projet, dit-elle, puis la violence l'a forcée à céder. Elle demande pardon à sa famille de France pour sa faute. Réputation ruinée, reine sans appui, elle a cédé sous la contrainte, puis s'est résignée.",
-        "L'ambassadeur de France refuse d'assister aux noces. Trois jours après, il trouve la reine dans une « estrange façon » avec son mari. Elle lui dit ne désirer « que la mort ». Le lendemain, enfermée avec Bothwell, elle crie qu'on lui donne un couteau pour se tuer.",
-        "Pour les nobles écossais, c'en est trop. En juin 1567, leurs troupes font face à celles de la reine à Carberry Hill, près d'Édimbourg. Bothwell s'enfuit, et Marie se rend. Elle ne le reverra jamais : il mourra fou, des années plus tard, dans une prison danoise."
-      ]
-    },
-    {
-      "titre": "Dix-neuf ans de prison, puis le dernier matin, et ce qui reste",
-      "paragraphes": [
-        "Marie est enfermée au château de Loch Leven, sur une île au milieu d'un lac. En juillet 1567, on la force à abdiquer au profit de son fils, âgé d'un an.",
-        "Elle s'évade au bout d'environ un an, rassemble une petite armée, et la voit battue à Langside en mai 1568. Alors elle prend la décision qui scelle son destin : elle passe en Angleterre et demande la protection d'Élisabeth. Pour la reine d'Angleterre, cette cousine catholique qui peut prétendre à son trône est un danger. Marie passera dix-neuf ans en résidence surveillée, de château en château.",
-        "Des complots catholiques se forment autour de son nom. En 1586, l'un d'eux projette d'assassiner Élisabeth. Les espions interceptent les lettres de Marie, qui semble l'approuver. Jugée en octobre 1586 au château de Fotheringhay, elle est condamnée à mort.",
-        "Dans la nuit du 7 au 8 février 1587, Marie a quarante-quatre ans et écrit à la chandelle. Elle adresse sa lettre au roi de France, son « beau-frère ». Elle y raconte qu'on lui a annoncé l'exécution pour le lendemain, « comme une criminelle, à huict heures du matin ».",
-        "On lui a refusé un vrai testament, et le droit d'être enterrée en France. Elle se présente en martyre, condamnée pour sa foi catholique. « Je mesprise la mort », écrit-elle.",
-        "Elle prie le roi de payer ses serviteurs, et recommande son fils « autant qu'il le méritera ». Elle date la lettre : « Ce mercredy, à deux heures après minuict ». Elle la signe « Marie R. », pour Marie reine.",
-        "Le mercredi, vers neuf heures du matin, on vient la chercher. Dans la grande salle du château, on a dressé un échafaud couvert de drap noir. Elle refuse le ministre protestant qu'on lui propose, et prie en latin avec ses femmes. L'une de ses dames lui bande les yeux. Le bourreau lui tranche la tête d'un coup de hache, puis la montre à la foule : plus de trois cents personnes ont été admises dans la salle.",
-        "Le calendrier anglais indique le 8 février 1587. Dans le calendrier que la France a déjà adopté, c'est le 18 février. À Londres, on sonne les cloches. À Paris, un service funèbre a lieu à Notre-Dame, où elle s'était mariée vingt-neuf ans plus tôt.",
-        "Le plus grand retournement vient de son fils. Élisabeth meurt sans enfant en 1603, et son fils, déjà roi d'Écosse, devient roi d'Angleterre. Pour la première fois, un même roi règne sur toute l'île. Il fait transférer le corps de sa mère à l'abbaye de Westminster, près de celui d'Élisabeth.",
-        "La famille royale britannique actuelle descend de Marie Stuart, et non d'Élisabeth. Quant au rôle de la reine dans la mort de Darnley, il divise toujours les historiens."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Brantôme est un témoin direct pour le départ de 1561 : il était dans la galère. Il écrit ses souvenirs bien plus tard, vers la fin du siècle, et en admirateur déclaré. Il traite d'« impostures » les accusations contre la reine et se trompe sur le lieu de sa prison.",
-        "Les lettres de Marie elle-même sont des sources de premier ordre, mais elles plaident sa cause. Sa lettre du 11 février 1567 se présente comme celle d'une veuve horrifiée.",
-        "Ses instructions de mai 1567 la décrivent en victime de Bothwell. Sa dernière lettre la montre en martyre. Ces textes disent ce qu'elle voulait qu'on croie.",
-        "Elles sont lues ici dans le grand recueil publié en 1844 par le prince Labanoff. Sur la culpabilité de Marie, les documents lus ne tranchent pas. Les fameuses « lettres de la cassette », produites par ses ennemis pour l'accuser, n'ont pas été lues ici."
-      ]
-    },
-    {
-      "titre": "Nos théories",
-      "paragraphes": [
-        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
-        "– Marie n'a probablement pas conçu l'explosion qui tue Darnley. Ce qui est supposé : le rôle de la reine dans le meurtre. Raisonnement : elle quitte la maison le soir même pour un bal après y avoir passé presque toute la semaine, et se croit elle-même visée ; son remariage trois mois plus tard avec Bothwell, acquitté en hâte, la rend suspecte aux yeux de ses ennemis. Appui : sa présence dans la maison toute la semaine et le calendrier des événements d'avril et de mai 1567.\n– Marie a cédé à Bothwell sous la contrainte. Ce qui est supposé : l'absence de consentement libre au mariage. Raisonnement : interceptée sur la route et emmenée dans un château, sa réputation ruinée, elle n'a guère d'autre issue que d'épouser son ravisseur. Appui : l'enlèvement, le deuil porté le jour des noces et son appel à la mort ensuite.\n– Le récit des instructions de mai 1567 est fidèle dans son fond. Ce qui est supposé : l'exactitude du résumé de l'enlèvement et de l'écrit des nobles. Raisonnement : ces éléments se retrouvent dans d'autres textes de ces journées, et seuls les détails de formulation peuvent différer. Appui : les lettres du printemps 1567 et la suite des événements.\n– Darnley a été tué hors de la maison. Ce qui est supposé : les circonstances de sa mort et la fin de Bothwell. Raisonnement : un corps sans brûlure retrouvé dans le jardin s'explique mieux par un homme qui a fui, puis a été étranglé, que par l'explosion elle-même. Bothwell, après Carberry Hill, quitte le pays et meurt prisonnier au Danemark. Appui : le corps de Darnley et de son page dans le jardin et la fuite de Bothwell.\n– Les scènes de Brantôme sont fiables pour ce qu'il a vu. Ce qui est supposé : la valeur de ses récits de 1561. Raisonnement : il est à bord et décrit ce qu'il voit, mais écrit des années après et par admiration, ce qui peut grossir l'émotion. Son erreur sur le lieu de la prison de Marie rappelle qu'il peut se tromper sur les lieux. Appui : sa présence sur la galère et l'écart entre sa version et les lieux de la prison.\n– La chanson de deuil attribuée à Marie reste incertaine. Ce qui est supposé : l'attribution à la reine. Raisonnement : Marie écrit des vers dès sa jeunesse, ce qui rend le geste plausible, mais son admirateur lui prête volontiers des gestes touchants. Appui : ses vers et l'absence de tout autre témoignage de cette chanson."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "Discours sur la reyne d'Escosse, jadis reyne de nostre France (Vies des dames illustres, éd. 1868)",
-      "auteur": "Pierre de Bourdeille, seigneur de Brantôme",
-      "date": "fin du XVIe siècle",
-      "bibliotheque": "Internet Archive",
-      "cote": "bub_gb_7GtI_QDN850C",
-      "langue": "français",
-      "url": "https://archive.org/details/bub_gb_7GtI_QDN850C"
-    },
-    {
-      "titre": "Lettre de Marie Stuart à l'archevêque de Glasgow, Édimbourg, 11 février 1566-67 (Lettres, instructions et mémoires de Marie Stuart, éd. Labanoff, t. II, 1844)",
-      "auteur": "Marie Stuart",
-      "date": "11 février 1567",
-      "bibliotheque": "Internet Archive",
-      "cote": "lettresinstructi02maryuoft",
-      "langue": "écossais",
-      "url": "https://archive.org/details/lettresinstructi02maryuoft"
-    },
-    {
-      "titre": "Instructions données par Marie Stuart à l'évêque de Dunblane, et lettre de Du Croc à Catherine de Médicis citée en note (même volume)",
-      "auteur": "Marie Stuart ; Philibert du Croc",
-      "date": "mai 1567",
-      "bibliotheque": "Internet Archive",
-      "cote": "lettresinstructi02maryuoft",
-      "langue": "écossais, français",
-      "url": "https://archive.org/details/lettresinstructi02maryuoft"
-    },
-    {
-      "titre": "Lettre à Henri III, testament et dernier mémoire (Lettres, instructions et mémoires de Marie Stuart, éd. Labanoff, t. VI, 1844)",
-      "auteur": "Marie Stuart",
-      "date": "7-8 février 1587",
-      "bibliotheque": "Internet Archive",
-      "cote": "lettresinstructi06maryuoft",
-      "langue": "français",
-      "url": "https://archive.org/details/lettresinstructi06maryuoft"
-    }
-  ],
-  "inconnus": [
-    {
-      "question": "Marie Stuart a-t-elle eu un rôle dans le meurtre de Darnley ?",
-      "reponse": "Le plus probable est qu'elle n'a pas conçu l'explosion, mais que son remariage l'a rendue suspecte. Elle a passé presque toute la semaine dans la maison, elle l'a quittée le soir de l'explosion pour un bal, et elle écrit se croire elle-même visée. En revanche, Bothwell, acquitté d'un procès expédié, l'épouse trois mois plus tard : ce mariage a fait croire à ses ennemis qu'elle avait tout prévu. Rien de plus précis n'est établi.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Marie Stuart a-t-elle consenti à son mariage avec Bothwell ?",
-      "reponse": "Elle y a cédé sous la contrainte, puis s'est résignée. Une reine interceptée sur la route et emmenée de force dans un château par un noble armé n'a guère le choix, d'autant que sa réputation était ruinée par cet enlèvement. Son désespoir juste après les noces et son deuil montrent qu'elle ne vivait pas ce mariage comme un choix heureux. Son récit destiné à la France exagère peut-être sa passivité, car il sert aussi sa défense.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Le récit des instructions de mai 1567 est-il fidèle à ce que Marie a écrit ?",
-      "reponse": "Dans les grandes lignes, oui. L'enlèvement, l'écrit des nobles et la violence qui la force à céder se retrouvent dans d'autres textes sur ces journées. Les détails exacts de la formulation peuvent différer de l'original écossais, mais le sens général est le même.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Comment Darnley est-il mort au juste, et comment Bothwell a-t-il fini ?",
-      "reponse": "Darnley a sans doute quitté la maison avant ou pendant l'explosion et a été tué dehors, car son corps est retrouvé dans le jardin sans trace de brûlure ni de souffle. Un étranglement s'accorde avec cette absence de brûlure. Bothwell, lui, fuit le pays après Carberry Hill et finit prisonnier au Danemark, où il meurt des années plus tard.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Brantôme est-il fiable pour les scènes qu'il raconte ?",
-      "reponse": "Pour le départ de 1561, assez, puisqu'il est à bord. Son admiration et le temps passé ont pu grossir l'émotion et les mots. Son erreur sur le lieu de la prison de Marie montre qu'il se trompe parfois sur les lieux. Nous gardons de lui les scènes vues de ses yeux et les phrases brèves qu'il rapporte.",
-      "nature": "deduction"
-    },
-    {
-      "question": "La chanson de deuil que Brantôme attribue à Marie est-elle d'elle ?",
-      "reponse": "C'est possible, mais rien ne le garantit. Marie écrivait des vers dès sa jeunesse, ce qui rend l'attribution naturelle, mais Brantôme est un admirateur qui prête volontiers à la reine des gestes touchants. Comme aucun autre texte ne confirme cette chanson, nous ne la citons pas.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Comment s'est déroulée l'exécution de Marie Stuart au château de Fotheringhay ?",
-      "reponse": "D'après le Discours de la mort de très haute et très illustre princesse madame Marie Stuard (Paris, 1587), reproduit dans les Variétés historiques et littéraires (éd. Fournier, 1856) : on la conduit le mercredi, vers neuf heures du matin, dans la grande salle, où un échafaud est couvert de drap noir. Elle refuse le ministre qu'on lui propose, prie en latin avec ses femmes, qui l'ont suivie, et l'une de ses dames lui bande les yeux. Le bourreau lui tranche la tête avec une hache, puis la montre à la foule : plus de trois cents personnes ont été admises dans la salle. Le texte date l'exécution du 18 février, selon le calendrier que la France avait déjà adopté ; c'est le 8 février du calendrier anglais.",
-      "nature": "source"
-    }
-  ],
-  "tweet": "🏛️ HISTOIRE | Reine d'Écosse à six jours, reine de France à 16 ans, veuve à 18. Marie Stuart épouse ensuite Darnley, retrouvé mort après l'explosion de sa maison en 1567, puis Bothwell, accusé du meurtre. Dix-neuf ans de captivité, et l'échafaud en 1587.",
-  "tweetEn": "🏛️ HISTORY | Queen of Scots at six days old, queen of France at 16, widowed at 18. Mary Stuart's second husband was found dead after his house blew up in 1567; her third was accused of the killing. Nineteen years a prisoner of Elizabeth I, she was beheaded in 1587.",
-  "tweetLong": "Marie Stuart naît en décembre 1542, au palais de Linlithgow, près d'Édimbourg. Son père meurt six jours plus tard, et la fillette devient reine d'Écosse.\n\n━━━━━━━━━━\n\nUNE ENFANT REINE, ÉLEVÉE EN FRANCE\n\nEn 1548, en pleine guerre avec l'Angleterre, on l'envoie en France. Brantôme raconte qu'il fallut la cacher « de terre en terre ».\n\nEn 1558, elle épouse le dauphin à Notre-Dame. Elle a quinze ans, lui quatorze.\n\nEn 1559, son mari devient roi : elle porte deux couronnes. En décembre 1560, il meurt à seize ans. Pas d'enfant.\n\n━━━━━━━━━━\n\nADIEU FRANCE\n\nVeuve, elle rentre gouverner une Écosse devenue protestante. En août 1561, un navire coule sous ses yeux, au départ de Calais. Elle pleure près de cinq heures en répétant « Adieu France ! ». Au matin, elle regarde la côte disparaître.\n\n━━━━━━━━━━\n\nDARNLEY, LE COUSIN\n\nPour avoir un héritier, elle épouse en 1565 son cousin Darnley. Ce mariage ne fut heureux « ny pour l'un ny pour l'autre ».\n\nEn mars 1566, des nobles poignardent son secrétaire sous ses yeux, alors qu'elle est enceinte de six mois. Un fils naît en juin. La confiance est morte.\n\n━━━━━━━━━━\n\nLA MAISON QUI SAUTE\n\nEn février 1567, la maison de Kirk o' Field saute vers deux heures du matin. Le mari dormait dans son lit.\n\nLa reine parle de poudre. On retrouve Darnley mort dans le jardin. La rumeur accuse Bothwell, puis la reine.\n\n━━━━━━━━━━\n\nBOTHWELL\n\nBothwell, noble rude, est acquitté. Il enlève la reine, qui l'épouse le 15 mai 1567, en tenue de deuil.\n\nEn juin, à Carberry Hill, Bothwell s'enfuit. Marie se rend, et ne le reverra jamais.\n\n━━━━━━━━━━\n\nDIX-NEUF ANS DE PRISON, PUIS LE DERNIER MATIN\n\nUn château sur une île, au milieu d'un lac. On la force à abdiquer pour son fils d'un an. Elle s'évade, perd à Langside, passe en Angleterre.\n\nÉlisabeth la garde dix-neuf ans. En 1586, un complot contre Élisabeth est découvert. Marie, jugée, est condamnée à mort.\n\nDans la nuit du 7 au 8 février 1587, elle a quarante-quatre ans et écrit à la chandelle à son « beau-frère », le roi de France. Elle signe « Marie R. ». Elle écrit : « Je mesprise la mort ». Elle est décapitée à Fotheringhay : le 8 février selon le calendrier anglais, le 18 selon le nôtre.\n\nLondres sonne les cloches. En 1603, Élisabeth meurt sans enfant. Son fils, déjà roi d'Écosse, devient roi d'Angleterre, et fait transférer le corps de sa mère à Westminster. La famille royale britannique descend de Marie Stuart, pas d'Élisabeth.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nBrantôme était dans la galère de 1561, mais il écrit des années plus tard, en admirateur. Les lettres de Marie sont précieuses, mais ce sont des plaidoyers.\n\nSources : Brantôme, Discours sur la reyne d'Escosse (fin XVIe s.) · lettres et instructions de Marie Stuart (1567, 1587), éd. Labanoff (1844).\nImage : Renold Elstrack, Henry Stuart, lord Darnley, et Marie, reine d'Écosse, gravure, 1603 (domaine public).",
-  "tweetLongEn": "Mary Stuart is born in December 1542 at the palace of Linlithgow, near Edinburgh. Her father dies six days later, and the little girl becomes queen of Scots.\n\n━━━━━━━━━━\n\nA CHILD QUEEN, RAISED IN FRANCE\n\nIn 1548, with war raging against England, she is sent to France. Brantôme says she had to be hidden \"from place to place.\"\n\nIn 1558 she marries the dauphin at Notre-Dame. She is fifteen, he fourteen. In 1559 her husband becomes king: she wears two crowns. In December 1560 he dies at sixteen. No children.\n\n━━━━━━━━━━\n\nFAREWELL, FRANCE\n\nA widow, she goes home to rule a Scotland that has turned Protestant.\n\nIn August 1561 a ship sinks before her eyes as she leaves Calais. She weeps for nearly five hours, repeating \"Farewell, France!\"\n\nIn the morning she watches the coast disappear.\n\n━━━━━━━━━━\n\nDARNLEY, THE COUSIN\n\nTo secure an heir, she marries her cousin Darnley in 1565. A match that made neither of them happy.\n\nIn March 1566 nobles stab her secretary in front of her, while she is six months pregnant. A son is born in June. Trust is dead.\n\n━━━━━━━━━━\n\nTHE HOUSE THAT BLEW UP\n\nIn February 1567 the house at Kirk o' Field explodes around two in the morning. The husband was sleeping in his bed.\n\nThe queen speaks of gunpowder. Darnley is found dead in the garden. Rumor accuses Bothwell, then the queen.\n\n━━━━━━━━━━\n\nBOTHWELL\n\nBothwell, a rough nobleman, is acquitted. He carries off the queen, who marries him on May 15, 1567, in mourning dress.\n\nIn June, at Carberry Hill, Bothwell flees. Mary surrenders, and never sees him again.\n\n━━━━━━━━━━\n\nNINETEEN YEARS A PRISONER, THEN THE LAST MORNING\n\nA castle on an island in the middle of a loch. She is forced to abdicate for her one-year-old son. She escapes, is defeated at Langside, and crosses into England.\n\nElizabeth keeps her for nineteen years. In 1586 a plot against Elizabeth is uncovered. Mary, tried, is condemned to death.\n\nOn the night of February 7-8, 1587, she is forty-four. She writes by candlelight to the king of France, her \"brother-in-law,\" and signs \"Marie R.\" She writes: \"I scorn death.\" She is beheaded at Fotheringhay: February 8 by the English calendar, February 18 by ours.\n\nLondon rings its bells. In 1603 Elizabeth dies childless. Her son, already king of Scots, becomes king of England, and has his mother's body moved to Westminster. Today's British royal family descends from Mary Stuart, not from Elizabeth.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nBrantôme was on the 1561 galley, but he wrote years later, as an admirer. Mary's letters are precious, but they are pleas.\n\nSources: Brantôme, Discours sur la reyne d'Escosse (late 16th c.); letters and instructions of Mary Stuart (1567, 1587), ed. Labanoff (1844).\nImage: Renold Elstrack, Henry Stuart, Lord Darnley, and Mary, Queen of Scots, engraving, 1603 (public domain).",
-  "annee": 1567
+  {
+   "titre": "Adieu France : Marie Stuart rentre dans une Écosse protestante",
+   "paragraphes": [
+    "Veuve, Marie n'avait plus de place à la cour, où sa belle-mère prenait le pouvoir. Ses oncles, les Guise, la poussèrent à rentrer gouverner l'Écosse, où la Réforme protestante avait triomphé en 1560, sous l'impulsion d'un prédicateur.",
+    "En août 1561, à Calais, la reine monta sur une galère, avec un gentilhomme de la cour à bord. Au moment de quitter le port, un navire coula sous ses yeux, et elle s'écria : « Ah ! mon Dieu ! quel augure de voyage est cecy ! »",
+    "Appuyée à la poupe, elle pleura près de cinq heures en répétant ses adieux à la France, refusa de dîner et fit dresser son lit sur le pont. Au matin, la France était encore visible, et elle la regarda disparaître.",
+    "Le 19 août 1561, après un brouillard, la galère arriva à Leith, le port d'Édimbourg. Les chevaux du pays la déçurent, et elle parla de changer son paradis en un enfer. Le soir, sous ses fenêtres, des centaines d'habitants chantèrent des psaumes protestants, et le lendemain la foule manqua de tuer son prêtre : une reine catholique de dix-huit ans, élevée en France, découvrait un pays protestant."
+   ]
+  },
+  {
+   "titre": "Marie Stuart épouse son cousin Darnley, qui se retourne contre elle",
+   "paragraphes": [
+    "Pendant quatre ans, Marie gouverna avec prudence : elle toléra la religion protestante et garda sa messe privée. Mais il lui fallait un mari et un héritier, et les États du royaume la pressaient de se remarier.",
+    "En juillet 1565, elle épousa son cousin Darnley, lui aussi descendant des rois d'Angleterre, ce qui renforçait ses droits sur l'Angleterre. Ce mariage ne serait heureux pour aucun des deux. Darnley voulait le titre de roi avec tous les pouvoirs, et il était jaloux du secrétaire italien de la reine, un musicien devenu son homme de confiance.",
+    "En mars 1566, des nobles complices de Darnley poignardèrent ce secrétaire au palais de Holyrood, à Édimbourg, et le meurtre eut lieu si près de la reine, enceinte de six mois, que le sang lui rejaillit sur sa robe. En juin 1566, elle mit au monde un fils, mais entre les époux, la confiance était morte."
+   ]
+  },
+  {
+   "titre": "La maison de Kirk o' Field saute, et Darnley, mari de Marie Stuart, meurt dans le jardin",
+   "paragraphes": [
+    "Début 1567, Darnley tomba malade à Glasgow. Marie alla le chercher et le ramena à Édimbourg, où il logea hors des murs, dans une maison du quartier de Kirk o' Field, l'église du champ. La reine lui rendait visite et dormait parfois sur place.",
+    "Le soir du 9 février, elle le quitta pour assister au bal de noces d'un de ses serviteurs. Vers deux heures du matin, la maison sauta.",
+    "Le 11 février, Marie écrivit en écossais à son ambassadeur à Paris, l'archevêque de Glasgow, que la maison avait été soufflée en un instant, alors que Darnley dormait, et qu'il n'en restait pas une pierre debout. Elle parlait de poudre, et elle se croyait visée elle aussi, puisqu'elle avait passé presque toute la semaine dans cette maison et que seul le bal l'en avait fait partir : elle crut que ce n'était pas le hasard, mais Dieu.",
+    "On retrouva Darnley mort dans le jardin, sans trace de brûlure, avec son page. Très vite, la rumeur accusa le comte de Bothwell, un noble rude et habitué aux coups de force, et une partie de l'Écosse soupçonna aussi la reine."
+   ]
+  },
+  {
+   "titre": "Le comte de Bothwell enlève Marie Stuart, et Carberry Hill la livre à ses nobles",
+   "paragraphes": [
+    "Bothwell fut acquitté en avril 1567, à l'issue d'un procès expédié. Quelques jours plus tard, il intercepta la reine sur la route et l'emmena dans son château de Dunbar, et le 15 mai Marie l'épousa selon le rite protestant, en tenue de deuil.",
+    "Elle écrivit en France qu'elle avait été enlevée : un écrit des nobles approuvait le projet, disait-elle, puis la violence l'avait forcée à céder, et elle demandait pardon à sa famille de France pour sa faute. Sa réputation était ruinée, et elle était une reine sans appui : elle avait cédé sous la contrainte, puis s'était résignée.",
+    "L'ambassadeur de France refusa d'assister aux noces. Trois jours après, il trouva la reine dans une étrange façon avec son mari, et elle lui dit ne désirer que la mort ; le lendemain, enfermée avec Bothwell, elle cria qu'on lui donne un couteau pour se tuer.",
+    "Pour les nobles écossais, c'en était trop. En juin 1567, leurs troupes firent face à celles de la reine à Carberry Hill, près d'Édimbourg, et Bothwell s'enfuit tandis que Marie se rendait. Elle ne le reverrait jamais : il mourrait fou, des années plus tard, dans une prison danoise."
+   ]
+  },
+  {
+   "titre": "Dix-neuf ans de captivité mènent Marie Stuart à sa dernière nuit",
+   "paragraphes": [
+    "Marie fut enfermée au château de Loch Leven, sur une île au milieu d'un lac, et en juillet 1567 on la força à abdiquer au profit de son fils, âgé d'un an. Elle s'évada au bout d'environ un an, rassembla une petite armée, et la vit battue à Langside en mai 1568.",
+    "Alors elle prit la décision qui scella son destin : elle passa en Angleterre et demanda la protection d'Élisabeth. Pour la reine d'Angleterre, cette cousine catholique qui pouvait prétendre à son trône était un danger, et Marie passa dix-neuf ans en résidence surveillée, de château en château.",
+    "Des complots catholiques se formèrent autour de son nom. En 1586, l'un d'eux projeta d'assassiner Élisabeth ; les espions interceptèrent les lettres de Marie, qui semblait l'approuver, et jugée en octobre au château de Fotheringhay, elle fut condamnée à mort.",
+    "Dans la nuit du 7 au 8 février 1587, Marie, qui avait quarante-quatre ans, écrivit à la chandelle au roi de France, son beau-frère. On lui avait annoncé son exécution pour le lendemain, comme une criminelle, à huit heures du matin. On lui avait refusé un vrai testament, et le droit d'être enterrée en France, et elle se présentait en martyre, condamnée pour sa foi catholique : « Je mesprise la mort », écrivait-elle.",
+    "Elle priait le roi de payer ses serviteurs, et recommandait son fils autant qu'il le mériterait. Elle data sa lettre du mercredi, à deux heures après minuit, et la signa Marie R., pour Marie reine."
+   ]
+  },
+  {
+   "titre": "Marie Stuart meurt, et son fils règne sur toute l'île",
+   "paragraphes": [
+    "Le mercredi, vers neuf heures du matin, on vint la chercher. Dans la grande salle du château, on avait dressé un échafaud couvert de drap noir. Marie refusa le ministre protestant qu'on lui proposait et pria en latin avec ses femmes, puis l'une de ses dames lui banda les yeux. Le bourreau lui trancha la tête d'un coup de hache, puis la montra à la foule : plus de trois cents personnes avaient été admises dans la salle.",
+    "Le calendrier anglais indiquait le 8 février 1587 ; dans le calendrier que la France avait déjà adopté, c'était le 18 février. À Londres, on sonna les cloches. À Paris, un service funèbre eut lieu à Notre-Dame, où elle s'était mariée vingt-neuf ans plus tôt.",
+    "Le plus grand retournement vint de son fils. Élisabeth mourut sans enfant en 1603, et le fils de Marie, déjà roi d'Écosse, devint roi d'Angleterre : pour la première fois, un même roi régnait sur toute l'île. Il fit transférer le corps de sa mère à l'abbaye de Westminster, près de celui d'Élisabeth.",
+    "Le rôle de la reine dans la mort de Darnley divise toujours les historiens. La famille royale britannique actuelle, elle, descend de Marie Stuart, et non d'Élisabeth."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Brantôme est un témoin direct pour le départ de 1561 : il était dans la galère. Il écrit ses souvenirs bien plus tard, vers la fin du siècle, et en admirateur déclaré. Il traite d'« impostures » les accusations contre la reine et se trompe sur le lieu de sa prison.",
+    "Les lettres de Marie elle-même sont des sources de premier ordre, mais elles plaident sa cause. Sa lettre du 11 février 1567 se présente comme celle d'une veuve horrifiée.",
+    "Ses instructions de mai 1567 la décrivent en victime de Bothwell. Sa dernière lettre la montre en martyre. Ces textes disent ce qu'elle voulait qu'on croie.",
+    "Elles sont lues ici dans le grand recueil publié en 1844 par le prince Labanoff. Sur la culpabilité de Marie, les documents lus ne tranchent pas. Les fameuses « lettres de la cassette », produites par ses ennemis pour l'accuser, n'ont pas été lues ici.",
+    "Ce que le récit ne détaille pas : il fallait cacher la fillette « de terre en terre », puis l'« exposer aux vagues » ; elle naquit en décembre 1542 et épousa le dauphin le 24 avril 1558 ; sur la galère, elle répétait « Adieu France ! » et, à Leith, elle parla de changer « son paradis en un enfer » ; les « Estats » du royaume la pressaient de se remarier, et le mariage ne serait heureux « ny pour l'un ny pour l'autre » ; le meurtre eut lieu « si près d'elle que le sang luy en rejaillit sur sa robe » ; la maison fut soufflée « en un instant », il n'en restait « pas une pierre », et elle écrivit : « nous croyons que ce ne fut pas le hasard, mais Dieu » ; l'ambassadeur de France trouva la reine dans une « estrange façon » avec son mari, et elle lui dit ne désirer « que la mort » ; elle écrivit qu'on lui annonçait l'exécution « comme une criminelle, à huict heures du matin », recommanda son fils « autant qu'il le méritera » et data sa lettre : « Ce mercredy, à deux heures après minuict »."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+    "– Marie n'a probablement pas conçu l'explosion qui tue Darnley. Ce qui est supposé : le rôle de la reine dans le meurtre. Raisonnement : elle quitte la maison le soir même pour un bal après y avoir passé presque toute la semaine, et se croit elle-même visée ; son remariage trois mois plus tard avec Bothwell, acquitté en hâte, la rend suspecte aux yeux de ses ennemis. Appui : sa présence dans la maison toute la semaine et le calendrier des événements d'avril et de mai 1567.\n– Marie a cédé à Bothwell sous la contrainte. Ce qui est supposé : l'absence de consentement libre au mariage. Raisonnement : interceptée sur la route et emmenée dans un château, sa réputation ruinée, elle n'a guère d'autre issue que d'épouser son ravisseur. Appui : l'enlèvement, le deuil porté le jour des noces et son appel à la mort ensuite.\n– Le récit des instructions de mai 1567 est fidèle dans son fond. Ce qui est supposé : l'exactitude du résumé de l'enlèvement et de l'écrit des nobles. Raisonnement : ces éléments se retrouvent dans d'autres textes de ces journées, et seuls les détails de formulation peuvent différer. Appui : les lettres du printemps 1567 et la suite des événements.\n– Darnley a été tué hors de la maison. Ce qui est supposé : les circonstances de sa mort et la fin de Bothwell. Raisonnement : un corps sans brûlure retrouvé dans le jardin s'explique mieux par un homme qui a fui, puis a été étranglé, que par l'explosion elle-même. Bothwell, après Carberry Hill, quitte le pays et meurt prisonnier au Danemark. Appui : le corps de Darnley et de son page dans le jardin et la fuite de Bothwell.\n– Les scènes de Brantôme sont fiables pour ce qu'il a vu. Ce qui est supposé : la valeur de ses récits de 1561. Raisonnement : il est à bord et décrit ce qu'il voit, mais écrit des années après et par admiration, ce qui peut grossir l'émotion. Son erreur sur le lieu de la prison de Marie rappelle qu'il peut se tromper sur les lieux. Appui : sa présence sur la galère et l'écart entre sa version et les lieux de la prison.\n– La chanson de deuil attribuée à Marie reste incertaine. Ce qui est supposé : l'attribution à la reine. Raisonnement : Marie écrit des vers dès sa jeunesse, ce qui rend le geste plausible, mais son admirateur lui prête volontiers des gestes touchants. Appui : ses vers et l'absence de tout autre témoignage de cette chanson."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Discours sur la reyne d'Escosse, jadis reyne de nostre France (Vies des dames illustres, éd. 1868)",
+   "auteur": "Pierre de Bourdeille, seigneur de Brantôme",
+   "date": "fin du XVIe siècle",
+   "bibliotheque": "Internet Archive",
+   "cote": "bub_gb_7GtI_QDN850C",
+   "langue": "français",
+   "url": "https://archive.org/details/bub_gb_7GtI_QDN850C"
+  },
+  {
+   "titre": "Lettre de Marie Stuart à l'archevêque de Glasgow, Édimbourg, 11 février 1566-67 (Lettres, instructions et mémoires de Marie Stuart, éd. Labanoff, t. II, 1844)",
+   "auteur": "Marie Stuart",
+   "date": "11 février 1567",
+   "bibliotheque": "Internet Archive",
+   "cote": "lettresinstructi02maryuoft",
+   "langue": "écossais",
+   "url": "https://archive.org/details/lettresinstructi02maryuoft"
+  },
+  {
+   "titre": "Instructions données par Marie Stuart à l'évêque de Dunblane, et lettre de Du Croc à Catherine de Médicis citée en note (même volume)",
+   "auteur": "Marie Stuart ; Philibert du Croc",
+   "date": "mai 1567",
+   "bibliotheque": "Internet Archive",
+   "cote": "lettresinstructi02maryuoft",
+   "langue": "écossais, français",
+   "url": "https://archive.org/details/lettresinstructi02maryuoft"
+  },
+  {
+   "titre": "Lettre à Henri III, testament et dernier mémoire (Lettres, instructions et mémoires de Marie Stuart, éd. Labanoff, t. VI, 1844)",
+   "auteur": "Marie Stuart",
+   "date": "7-8 février 1587",
+   "bibliotheque": "Internet Archive",
+   "cote": "lettresinstructi06maryuoft",
+   "langue": "français",
+   "url": "https://archive.org/details/lettresinstructi06maryuoft"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Marie Stuart a-t-elle eu un rôle dans le meurtre de Darnley ?",
+   "reponse": "Le plus probable est qu'elle n'a pas conçu l'explosion, mais que son remariage l'a rendue suspecte. Elle a passé presque toute la semaine dans la maison, elle l'a quittée le soir de l'explosion pour un bal, et elle écrit se croire elle-même visée. En revanche, Bothwell, acquitté d'un procès expédié, l'épouse trois mois plus tard : ce mariage a fait croire à ses ennemis qu'elle avait tout prévu. Rien de plus précis n'est établi.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Marie Stuart a-t-elle consenti à son mariage avec Bothwell ?",
+   "reponse": "Elle y a cédé sous la contrainte, puis s'est résignée. Une reine interceptée sur la route et emmenée de force dans un château par un noble armé n'a guère le choix, d'autant que sa réputation était ruinée par cet enlèvement. Son désespoir juste après les noces et son deuil montrent qu'elle ne vivait pas ce mariage comme un choix heureux. Son récit destiné à la France exagère peut-être sa passivité, car il sert aussi sa défense.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Le récit des instructions de mai 1567 est-il fidèle à ce que Marie a écrit ?",
+   "reponse": "Dans les grandes lignes, oui. L'enlèvement, l'écrit des nobles et la violence qui la force à céder se retrouvent dans d'autres textes sur ces journées. Les détails exacts de la formulation peuvent différer de l'original écossais, mais le sens général est le même.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Comment Darnley est-il mort au juste, et comment Bothwell a-t-il fini ?",
+   "reponse": "Darnley a sans doute quitté la maison avant ou pendant l'explosion et a été tué dehors, car son corps est retrouvé dans le jardin sans trace de brûlure ni de souffle. Un étranglement s'accorde avec cette absence de brûlure. Bothwell, lui, fuit le pays après Carberry Hill et finit prisonnier au Danemark, où il meurt des années plus tard.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Brantôme est-il fiable pour les scènes qu'il raconte ?",
+   "reponse": "Pour le départ de 1561, assez, puisqu'il est à bord. Son admiration et le temps passé ont pu grossir l'émotion et les mots. Son erreur sur le lieu de la prison de Marie montre qu'il se trompe parfois sur les lieux. Nous gardons de lui les scènes vues de ses yeux et les phrases brèves qu'il rapporte.",
+   "nature": "deduction"
+  },
+  {
+   "question": "La chanson de deuil que Brantôme attribue à Marie est-elle d'elle ?",
+   "reponse": "C'est possible, mais rien ne le garantit. Marie écrivait des vers dès sa jeunesse, ce qui rend l'attribution naturelle, mais Brantôme est un admirateur qui prête volontiers à la reine des gestes touchants. Comme aucun autre texte ne confirme cette chanson, nous ne la citons pas.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Comment s'est déroulée l'exécution de Marie Stuart au château de Fotheringhay ?",
+   "reponse": "D'après le Discours de la mort de très haute et très illustre princesse madame Marie Stuard (Paris, 1587), reproduit dans les Variétés historiques et littéraires (éd. Fournier, 1856) : on la conduit le mercredi, vers neuf heures du matin, dans la grande salle, où un échafaud est couvert de drap noir. Elle refuse le ministre qu'on lui propose, prie en latin avec ses femmes, qui l'ont suivie, et l'une de ses dames lui bande les yeux. Le bourreau lui tranche la tête avec une hache, puis la montre à la foule : plus de trois cents personnes ont été admises dans la salle. Le texte date l'exécution du 18 février, selon le calendrier que la France avait déjà adopté ; c'est le 8 février du calendrier anglais.",
+   "nature": "source"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | Reine d'Écosse à six jours, reine de France à 16 ans, veuve à 18. Marie Stuart épouse ensuite Darnley, retrouvé mort après l'explosion de sa maison en 1567, puis Bothwell, accusé du meurtre. Dix-neuf ans de captivité, et l'échafaud en 1587.",
+ "tweetEn": "🏛️ HISTORY | Queen of Scots at six days old, queen of France at 16, widowed at 18. Mary Stuart's second husband was found dead after his house blew up in 1567; her third was accused of the killing. Nineteen years a prisoner of Elizabeth I, she was beheaded in 1587.",
+ "tweetLong": "Marie Stuart naît en décembre 1542, au palais de Linlithgow, près d'Édimbourg. Son père meurt six jours plus tard, et la fillette devient reine d'Écosse.\n\n━━━━━━━━━━\n\nUNE ENFANT REINE, ÉLEVÉE EN FRANCE\n\nEn 1548, en pleine guerre avec l'Angleterre, on l'envoie en France. Brantôme raconte qu'il fallut la cacher « de terre en terre ».\n\nEn 1558, elle épouse le dauphin à Notre-Dame. Elle a quinze ans, lui quatorze.\n\nEn 1559, son mari devient roi : elle porte deux couronnes. En décembre 1560, il meurt à seize ans. Pas d'enfant.\n\n━━━━━━━━━━\n\nADIEU FRANCE\n\nVeuve, elle rentre gouverner une Écosse devenue protestante. En août 1561, un navire coule sous ses yeux, au départ de Calais. Elle pleure près de cinq heures en répétant « Adieu France ! ». Au matin, elle regarde la côte disparaître.\n\n━━━━━━━━━━\n\nDARNLEY, LE COUSIN\n\nPour avoir un héritier, elle épouse en 1565 son cousin Darnley. Ce mariage ne fut heureux « ny pour l'un ny pour l'autre ».\n\nEn mars 1566, des nobles poignardent son secrétaire sous ses yeux, alors qu'elle est enceinte de six mois. Un fils naît en juin. La confiance est morte.\n\n━━━━━━━━━━\n\nLA MAISON QUI SAUTE\n\nEn février 1567, la maison de Kirk o' Field saute vers deux heures du matin. Le mari dormait dans son lit.\n\nLa reine parle de poudre. On retrouve Darnley mort dans le jardin. La rumeur accuse Bothwell, puis la reine.\n\n━━━━━━━━━━\n\nBOTHWELL\n\nBothwell, noble rude, est acquitté. Il enlève la reine, qui l'épouse le 15 mai 1567, en tenue de deuil.\n\nEn juin, à Carberry Hill, Bothwell s'enfuit. Marie se rend, et ne le reverra jamais.\n\n━━━━━━━━━━\n\nDIX-NEUF ANS DE PRISON, PUIS LE DERNIER MATIN\n\nUn château sur une île, au milieu d'un lac. On la force à abdiquer pour son fils d'un an. Elle s'évade, perd à Langside, passe en Angleterre.\n\nÉlisabeth la garde dix-neuf ans. En 1586, un complot contre Élisabeth est découvert. Marie, jugée, est condamnée à mort.\n\nDans la nuit du 7 au 8 février 1587, elle a quarante-quatre ans et écrit à la chandelle à son « beau-frère », le roi de France. Elle signe « Marie R. ». Elle écrit : « Je mesprise la mort ». Elle est décapitée à Fotheringhay : le 8 février selon le calendrier anglais, le 18 selon le nôtre.\n\nLondres sonne les cloches. En 1603, Élisabeth meurt sans enfant. Son fils, déjà roi d'Écosse, devient roi d'Angleterre, et fait transférer le corps de sa mère à Westminster. La famille royale britannique descend de Marie Stuart, pas d'Élisabeth.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nBrantôme était dans la galère de 1561, mais il écrit des années plus tard, en admirateur. Les lettres de Marie sont précieuses, mais ce sont des plaidoyers.\n\nSources : Brantôme, Discours sur la reyne d'Escosse (fin XVIe s.) · lettres et instructions de Marie Stuart (1567, 1587), éd. Labanoff (1844).\nImage : Renold Elstrack, Henry Stuart, lord Darnley, et Marie, reine d'Écosse, gravure, 1603 (domaine public).",
+ "tweetLongEn": "Mary Stuart is born in December 1542 at the palace of Linlithgow, near Edinburgh. Her father dies six days later, and the little girl becomes queen of Scots.\n\n━━━━━━━━━━\n\nA CHILD QUEEN, RAISED IN FRANCE\n\nIn 1548, with war raging against England, she is sent to France. Brantôme says she had to be hidden \"from place to place.\"\n\nIn 1558 she marries the dauphin at Notre-Dame. She is fifteen, he fourteen. In 1559 her husband becomes king: she wears two crowns. In December 1560 he dies at sixteen. No children.\n\n━━━━━━━━━━\n\nFAREWELL, FRANCE\n\nA widow, she goes home to rule a Scotland that has turned Protestant.\n\nIn August 1561 a ship sinks before her eyes as she leaves Calais. She weeps for nearly five hours, repeating \"Farewell, France!\"\n\nIn the morning she watches the coast disappear.\n\n━━━━━━━━━━\n\nDARNLEY, THE COUSIN\n\nTo secure an heir, she marries her cousin Darnley in 1565. A match that made neither of them happy.\n\nIn March 1566 nobles stab her secretary in front of her, while she is six months pregnant. A son is born in June. Trust is dead.\n\n━━━━━━━━━━\n\nTHE HOUSE THAT BLEW UP\n\nIn February 1567 the house at Kirk o' Field explodes around two in the morning. The husband was sleeping in his bed.\n\nThe queen speaks of gunpowder. Darnley is found dead in the garden. Rumor accuses Bothwell, then the queen.\n\n━━━━━━━━━━\n\nBOTHWELL\n\nBothwell, a rough nobleman, is acquitted. He carries off the queen, who marries him on May 15, 1567, in mourning dress.\n\nIn June, at Carberry Hill, Bothwell flees. Mary surrenders, and never sees him again.\n\n━━━━━━━━━━\n\nNINETEEN YEARS A PRISONER, THEN THE LAST MORNING\n\nA castle on an island in the middle of a loch. She is forced to abdicate for her one-year-old son. She escapes, is defeated at Langside, and crosses into England.\n\nElizabeth keeps her for nineteen years. In 1586 a plot against Elizabeth is uncovered. Mary, tried, is condemned to death.\n\nOn the night of February 7-8, 1587, she is forty-four. She writes by candlelight to the king of France, her \"brother-in-law,\" and signs \"Marie R.\" She writes: \"I scorn death.\" She is beheaded at Fotheringhay: February 8 by the English calendar, February 18 by ours.\n\nLondon rings its bells. In 1603 Elizabeth dies childless. Her son, already king of Scots, becomes king of England, and has his mother's body moved to Westminster. Today's British royal family descends from Mary Stuart, not from Elizabeth.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nBrantôme was on the 1561 galley, but he wrote years later, as an admirer. Mary's letters are precious, but they are pleas.\n\nSources: Brantôme, Discours sur la reyne d'Escosse (late 16th c.); letters and instructions of Mary Stuart (1567, 1587), ed. Labanoff (1844).\nImage: Renold Elstrack, Henry Stuart, Lord Darnley, and Mary, Queen of Scots, engraving, 1603 (public domain).",
+ "annee": 1567
 }

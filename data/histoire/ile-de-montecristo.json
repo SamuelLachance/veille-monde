@@ -1,189 +1,174 @@
 {
-  "id": "ile-de-montecristo",
-  "titre": "Montecristo, l'île qui a nommé un comte",
-  "chapeau": "Un rocher de granit perdu entre la Corse et la Toscane, que ses moines ont fini par quitter, sans doute à cause des pirates, et que Dumas n'a fait que contourner en barque en 1842. Il en a tiré le titre de son plus célèbre roman. Voici l'histoire de l'île réelle, d'après les documents de l'époque.",
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "data/histoire/images/ile-de-montecristo.jpg",
-    "page": "https://gallica.bnf.fr/ark:/12148/btv1b52524842x/f1.item",
-    "credit": "Jean-Joseph Tranchot (levé) et Jean Daubigny (dessin), Plan de l'isle de Monte Cristo, 15 décembre 1790, BnF, département Cartes et plans, GE SH 18 PF 82 BIS DIV 12 P 1/1 D (Gallica)",
-    "licence": "Domaine public (auteurs morts en 1815 et vers 1800)",
-    "alt": "Plan manuscrit de 1790 : l'île de Monte Cristo en relief au centre, entourée de la « Mer Méditerranée », avec un encadré de texte « Indication » et un profil de l'île vue depuis Pianosa."
+ "id": "ile-de-montecristo",
+ "titre": "Montecristo, l'île qui a nommé un comte",
+ "chapeau": "Un rocher de granit perdu entre la Corse et la Toscane, que ses moines ont fini par quitter, sans doute à cause des pirates, et que Dumas n'a fait que contourner en barque en 1842. Il en a tiré le titre de son plus célèbre roman. Voici l'histoire de l'île réelle, d'après les documents de l'époque.",
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "data/histoire/images/ile-de-montecristo.jpg",
+  "page": "https://gallica.bnf.fr/ark:/12148/btv1b52524842x/f1.item",
+  "credit": "Jean-Joseph Tranchot (levé) et Jean Daubigny (dessin), Plan de l'isle de Monte Cristo, 15 décembre 1790, BnF, département Cartes et plans, GE SH 18 PF 82 BIS DIV 12 P 1/1 D (Gallica)",
+  "licence": "Domaine public (auteurs morts en 1815 et vers 1800)",
+  "alt": "Plan manuscrit de 1790 : l'île de Monte Cristo en relief au centre, entourée de la « Mer Méditerranée », avec un encadré de texte « Indication » et un profil de l'île vue depuis Pianosa."
+ },
+ "methode": "Les faits du récit viennent de cinq documents d'époque lus : le plan manuscrit de Tranchot (1790) et son texte, le dictionnaire géographique de Repetti (1835), le récit de Dumas dans ses Causeries, le roman lui-même et un article de presse de 1921. Le contexte général (archipel toscan, exil des Bonaparte, Vandales, Barbaresques, parution du roman, réserve naturelle) s'appuie sur des connaissances de référence. Les témoignages tardifs et les récits d'auteur sont signalés comme tels.",
+ "sections": [
+  {
+   "titre": "Montecristo, refuge de granit pour des moines fuyant les Vandales",
+   "paragraphes": [
+    "Vers 455, un évêque de Palerme chercha refuge sur un rocher de granit perdu entre la Corse et la Toscane. Il fuyait les Vandales, un peuple germanique qui venait de s'emparer de l'Afrique du Nord et de la Sicile. Avec quelques compagnons, il fonda un ermitage et une petite église, et le nom de l'île, mont du Christ, rappelle cette présence chrétienne.",
+    "Le monastère reçut ensuite des dons de seigneurs corses. Au XIIIe siècle, il posa problème à la papauté, qui publia entre 1232 et 1239 une série de bulles, des lettres officielles ordonnant de réformer les moines et de les rattacher à l'ordre des Camaldules, une branche des bénédictins. Les moines ne semblèrent pas pressés d'obéir : en 1237, la papauté se plaignit que le prieur chargé de la réforme avait abandonné le lieu, et l'année suivante, elle demanda au podestat de Piombino, le magistrat qui dirigeait la ville, de les forcer à se soumettre."
+   ]
   },
-  "methode": "Les faits du récit viennent de cinq documents d'époque lus : le plan manuscrit de Tranchot (1790) et son texte, le dictionnaire géographique de Repetti (1835), le récit de Dumas dans ses Causeries, le roman lui-même et un article de presse de 1921. Le contexte général (archipel toscan, exil des Bonaparte, Vandales, Barbaresques, parution du roman, réserve naturelle) s'appuie sur des connaissances de référence. Les témoignages tardifs et les récits d'auteur sont signalés comme tels.",
-  "sections": [
-    {
-      "titre": "Un évêque en fuite s'installe sur le granit",
-      "paragraphes": [
-        "Les auteurs romains en parlent à peine. On raconte pourtant qu'un temple de Jupiter s'y dressait. On n'y croit guère, car aucun voyageur antique ne le mentionne.",
-        "Vers 455, un évêque de Palerme cherche refuge sur ce rocher. Il fuit les Vandales, un peuple germanique. Ils viennent de s'emparer de l'Afrique du Nord et de la Sicile.",
-        "Avec quelques compagnons, il fonde un ermitage et une petite église. Le nom de « mont du Christ » viendrait de cette présence chrétienne, installée là avec l'évêque et ses compagnons.",
-        "Le monastère reçoit ensuite des dons de seigneurs corses. Au XIIIe siècle, il pose problème au pape. Entre 1232 et 1239, le pape publie une série de bulles, des lettres officielles qui ordonnent de réformer les moines et de les rattacher à l'ordre des Camaldules, une branche des bénédictins.",
-        "Les moines ne semblent pas pressés d'obéir. En 1237, le pape se plaint que le prieur chargé de la réforme a abandonné le lieu, « avec scandale ». L'année suivante, le pape demande au podestat de Piombino, le magistrat qui dirige la ville, de forcer les moines à se soumettre."
-      ]
-    },
-    {
-      "titre": "Les pirates vident le rocher",
-      "paragraphes": [
-        "Les moines restent tant que Pise, maîtresse de ces mers, les protège. Mais les corsaires d'Afrique du Nord, que l'Europe nomme « Barbaresques », y lancent des raids pour piller et capturer des esclaves. Une tradition évoque un grand raid au XVIe siècle, qui a sans doute poussé les derniers ermites au départ.",
-        "Quand l'île passe aux seigneurs de Piombino, les raids reprennent. Les falaises ne suffisent plus. Les ermites abandonnent l'île aux chèvres sauvages, aux martres, aux lapins et aux rats.",
-        "En décembre 1790, un ingénieur-géographe français, Jean-Joseph Tranchot, dresse un plan de l'île pour la Marine. Il constate qu'elle est « totalement déserte depuis un long espace de tems ». Il voit des ruines d'habitations, une citerne d'eau vive dans une grotte, un ancien fort et un couvent encore impressionnant, bâti dans le granit.",
-        "Il attribue cet abandon « aux invasions des Barbaresques », ces corsaires d'Afrique du Nord qui passent encore de temps en temps pour faire de l'eau ou chasser la chèvre. Il ajoute qu'on ne sait pas à qui appartient l'île : elle serait au pape, « suivant l'opinion la plus générale »."
-      ]
-    },
-    {
-      "titre": "Un prince, un écrivain et une barque en 1842",
-      "paragraphes": [
-        "Alexandre Dumas, auteur de théâtre et de récits de voyage, a trente-neuf ans et vit à Florence au début des années 1840. Il n'a pas encore écrit Les Trois Mousquetaires ni Le Comte de Monte-Cristo. La famille Bonaparte, bannie de France après la chute de Napoléon, vit aussi en exil dans cette ville.",
-        "Le prince, Napoléon-Jérôme Bonaparte, neveu de l'Empereur, a dix-neuf ans. Il sert dans l'armée du Wurtemberg, un royaume allemand, et veut la quitter pour ne pas risquer de combattre la France. Son père, l'ancien roi de Westphalie, confie le jeune homme à Dumas : « À lui apprendre la France », dit-il.",
-        "Dumas propose de lui montrer l'île d'Elbe, où Napoléon fut exilé en 1814. Pour un neveu de Napoléon, c'est un pèlerinage obligé. Chacun apporte mille francs, avec un valet de chambre allemand. On rentrera quand la bourse sera vide.",
-        "Les deux hommes partent pour Livourne, le grand port de Toscane, que Dumas juge l'une des villes les plus ennuyeuses du monde. Mais aucun navire ne part pour l'île d'Elbe.",
-        "Sur le port, le prince repère une barque à deux rameurs nommée Duc-de-Reichstadt, du titre porté par le fils de Napoléon, mort en 1832. Il saute dedans. Dumas hésite : il faut parcourir quelque soixante milles en bateau plat. Puis il suit le prince.",
-        "En mer, un orage arrive de Corse. Pendant près de trois heures, la barque danse sur des vagues de « quinze pieds », près de cinq mètres. Ils abordent le lendemain à Portoferraio, le port de l'île d'Elbe, trempés mais vivants."
-      ]
-    },
-    {
-      "titre": "Le tour de l'île, et la promesse faite au prince",
-      "paragraphes": [
-        "Après l'Elbe, ils vont chasser la perdrix sur Pianosa, une île plate voisine. Un homme leur prête son chien. Il montre au loin un rocher en pain de sucre : là-bas, dit-il, l'île est pleine de chèvres sauvages.",
-        "Dumas demande son nom : « L'île de Monte-Cristo ». C'est, assure-t-il, la première fois qu'il entend ce nom.",
-        "Le lendemain, la barque, fusils en main, file vers l'île sous un ciel parfait. Dumas la voit grandir à l'horizon « comme le géant Adamastor », le monstre marin des poètes portugais.",
-        "Une île déserte où accostent des navires sans papiers sanitaires est suspecte. Quiconque y débarque doit passer une quarantaine, un isolement contre la peste. On dit alors être « en contumace ».",
-        "Là, la quarantaine l'emporte. Un rameur arrête la barque à quelques coups de rame du rivage : débarquer, c'est cinq ou six jours de quarantaine au retour. Les deux hommes renoncent et font le tour de l'île, sans y mettre pied.",
-        "Dumas promet alors, « en mémoire de ce voyage », de donner ce nom à un roman. Le prince accepte, à condition de recevoir le tout premier exemplaire du roman qui en sortira.",
-        "Le roman naît à Paris, vers 1843. Des éditeurs demandent à Dumas un livre sur Paris avec une intrigue.",
-        "Il part d'une anecdote tirée des archives de la police, qu'il trouve « tout simplement idiote » telle quelle. Son collaborateur Auguste Maquet le convainc de raconter la jeunesse et la prison du héros.",
-        "Le roman paraît en feuilleton dans un journal parisien à partir de 1844. Le trésor du cardinal Spada y est enfoui dans « les grottes de la petite île de Monte-Cristo ».",
-        "Le héros y débarque sous prétexte de chasser la chèvre. Le trésor est inventé. Les chèvres, elles, existent bien."
-      ]
-    },
-    {
-      "titre": "Après Dumas, l'île change de maîtres",
-      "paragraphes": [
-        "Le roman rend le rocher célèbre, mais l'île change aussi. En 1850, le grand-duché de Toscane envoie depuis l'Elbe quatre soldats et un caporal. Puis un Français de Livourne s'y installe et fait bâtir deux maisons.",
-        "Vers le milieu du siècle, un Anglais loue l'île, dessine des jardins et creuse des bassins, avant de disparaître à son tour de l'histoire. En 1861, l'Italie s'unifie : l'île passe à l'État italien.",
-        "Un visionnaire toscan aurait vécu dans une grotte de l'île, persuadé d'être marqué des stigmates. En 1875, l'île devient une colonie agricole liée au bagne de Pianosa.",
-        "En 1889, un marquis sportif et alpiniste la prend en location et y dépense beaucoup. Puis le roi d'Italie en fait une réserve de chasse. Avant la Première Guerre mondiale, le roi et la reine y passent « certaines de leurs heures les plus heureuses ».",
-        "En 1921, une rumeur prétend même que le président américain Woodrow Wilson l'aurait achetée pour sa retraite. C'est « absurde » : l'île appartient à l'État italien et n'est pas à vendre."
-      ]
-    },
-    {
-      "titre": "Une réserve naturelle, et un nom devenu célèbre",
-      "paragraphes": [
-        "Montecristo est aujourd'hui une réserve naturelle de l'État italien, depuis 1971. Elle fait partie du parc national de l'archipel toscan. Les visites y sont strictement limitées, et les chèvres sauvages que Dumas voulait chasser y vivent toujours.",
-        "Le roman, lui, a fait le tour du monde. Le nom d'un rocher presque inconnu désigne désormais un héros de la vengeance, des films, des cigares et des dizaines de villes et de restaurants. Dumas a donné l'île à son héros sans jamais y poser le pied, par peur de cinq jours de quarantaine."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Le voyage de 1842 n'est connu que par Dumas, qui le raconte des années plus tard dans ses Causeries. C'est un conteur qui se met en scène : la date exacte, les dialogues et la promesse au prince ne sont confirmés par aucun autre texte lu.",
-        "Le plan de Tranchot, daté de décembre 1790, est un témoignage direct sur l'état de l'île avant Dumas. Repetti, en 1835, résume des documents plus anciens, comme les bulles, sans les reproduire en entier.",
-        "Pour la seconde moitié du XIXe siècle, la source est un article de presse de 1921, repris d'un journal italien non identifié. Ses dates, notamment le séjour du visionnaire « entre 1860 et 1875 », demandent prudence."
-      ]
-    },
-    {
-      "titre": "Nos théories",
-      "paragraphes": [
-        "Ce qui suit a été déduit logiquement pour écrire le récit, là où les faits attestés ne suffisent pas :",
-        "– Les derniers moines sont partis après des raids répétés, au plus tard au XVIe siècle. Les falaises ne suffisent plus quand les raids reprennent, et le plan de 1790 dit l'île déserte depuis longtemps. Appui : la tradition d'un grand raid au XVIe siècle et l'abandon aux chèvres.",
-        "– Le voyage de 1842 est vraisemblable dans son cadre, embelli dans ses dialogues. Livourne, Portoferraio, Pianosa et Montecristo forment un trajet réel, et Dumas aime mettre en scène. Appui : la géographie de la région.",
-        "– Dumas raconte le voyage quinze à vingt ans plus tard, d'après un souvenir retravaillé. Il garde le fil et grossit les détails. Appui : la date de ses Causeries, vers 1860.",
-        "– Les faits postérieurs à 1850 sont fiables dans les grandes lignes. Ils suivent l'histoire de l'Italie unifiée, mais leurs dates précises restent fragiles. Appui : l'unification de 1861 et le passage de l'île à l'État.",
-        "– La bataille navale de 1241 n'est pas retenue. Aucune source d'époque ne la confirme. Appui : l'absence de confirmation.",
-        "– Le nom « mont du Christ » et le temple de Jupiter relèvent de la tradition. L'étymologie est plausible mais invérifiable, et personne dans l'Antiquité ne parle du temple. Appui : le silence des voyageurs antiques.",
-        "– L'île est restée protégée parce qu'elle n'a jamais été morcelée. Propriété de l'État, puis réserve de chasse royale, elle est devenue réserve naturelle. Appui : l'histoire de ses propriétaires depuis 1861."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "Plan de l'isle de Monte Cristo (avec l'encadré « Indication »)",
-      "auteur": "Jean-Joseph Tranchot, ingénieur-géographe ; dessin de Jean Daubigny",
-      "date": "15 décembre 1790",
-      "bibliotheque": "Bibliothèque nationale de France (Gallica)",
-      "cote": "GE SH 18 PF 82 BIS DIV 12 P 1/1 D ; btv1b52524842x",
-      "langue": "français",
-      "url": "https://gallica.bnf.fr/ark:/12148/btv1b52524842x/f1.item"
-    },
-    {
-      "titre": "Dizionario geografico fisico storico della Toscana, t. II, article « Isola di Monte Cristo »",
-      "auteur": "Emanuele Repetti",
-      "date": "1835",
-      "bibliotheque": "Internet Archive",
-      "cote": "bub_gb_IGw5AAAAcAAJ",
-      "langue": "italien",
-      "url": "https://archive.org/details/bub_gb_IGw5AAAAcAAJ"
-    },
-    {
-      "titre": "Causeries, première série : « État civil du comte de Monte-Cristo »",
-      "auteur": "Alexandre Dumas",
-      "date": "1860 (éd. lue : Michel Lévy, s. d.)",
-      "bibliotheque": "Internet Archive",
-      "cote": "causeries01duma",
-      "langue": "français",
-      "url": "https://archive.org/details/causeries01duma"
-    },
-    {
-      "titre": "Le Comte de Monte-Cristo, chap. 18, 23 et 24",
-      "auteur": "Alexandre Dumas",
-      "date": "1844-1846 (éd. Calmann Lévy, 1889)",
-      "bibliotheque": "Wikisource",
-      "cote": "Le Comte de Monte-Cristo/Chapitre 23",
-      "langue": "français",
-      "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_23"
-    },
-    {
-      "titre": "A Romantic Island. Monte Cristo Memories",
-      "auteur": "Ashburton Guardian (d'après un journal italien)",
-      "date": "4 mars 1921",
-      "bibliotheque": "Papers Past (National Library of New Zealand)",
-      "cote": "AG19210304.2.39",
-      "langue": "anglais",
-      "url": "https://paperspast.natlib.govt.nz/newspapers/AG19210304.2.39"
-    }
-  ],
-  "inconnus": [
-    {
-      "question": "Quand et dans quelles circonstances les moines quittent-ils définitivement l'île ?",
-      "reponse": "Au terme de raids répétés des Barbaresques, après que l'île est passée aux seigneurs de Piombino, sans doute au plus tard au XVIe siècle. Les falaises ne les protègent plus, et le plan de 1790 la dit déserte depuis longtemps.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Quand exactement Dumas fait-il le voyage de 1842, et peut-on croire la promesse faite au prince ?",
-      "reponse": "Le mois ne se déduit pas de son récit. Le cadre est vraisemblable (Livourne, Portoferraio, Pianosa et Montecristo sont sur un même trajet de barque), mais les dialogues et la promesse viennent d'un conteur qui se met en scène : leur trame est plausible, leurs mots sont embellis.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Dumas raconte-t-il ce voyage longtemps après, et que cela change-t-il ?",
-      "reponse": "Oui, vers 1860, quinze à vingt ans après les faits. Le récit se nourrit d'un souvenir retravaillé : il garde le fil du voyage, mais les détails (vagues de quinze pieds, quarantaine) sont à prendre avec le goût de Dumas pour l'effet.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Les faits postérieurs à 1850 (soldats toscans, locataires, colonie agricole, chasse royale) sont-ils fiables ?",
-      "reponse": "Dans les grandes lignes, oui : ils collent à l'histoire de l'Italie (unification en 1861, passage de l'île à l'État). Les dates précises, comme le séjour du visionnaire toscan entre 1860 et 1875, sont plus fragiles.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Une bataille navale de 1241 a-t-elle eu lieu dans les eaux de l'île ?",
-      "reponse": "On ne peut pas le dire : aucune source d'époque ne vient confirmer ce point, et le récit ne le retient pas.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Le nom « mont du Christ » et le temple de Jupiter sont-ils des faits ?",
-      "reponse": "Non, ce sont des traditions. L'étymologie par la présence des ermites est plausible mais invérifiable, et aucun voyageur antique ne mentionne le temple.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Pourquoi l'île est-elle aujourd'hui une réserve naturelle ?",
-      "reponse": "Parce que l'île appartient à l'État italien depuis 1861 et a été une réserve de chasse royale : elle n'a jamais été morcelée ni urbanisée, ce qui prépare sa protection, devenue réserve naturelle depuis 1971 et partie du parc national de l'archipel toscan.",
-      "nature": "deduction"
-    }
-  ],
-  "tweet": "🏛️ HISTOIRE | En 1842, un écrivain et un prince Bonaparte approchent en barque d'un rocher désert. Un rameur les arrête : débarquer, c'est cinq ou six jours de quarantaine. Ils font le tour de l'île. Dumas en fera le titre de son roman.",
-  "tweetEn": "🏛️ HISTORY | In 1842, French writer Alexandre Dumas and a Bonaparte prince rowed toward a bare granite island. An oarsman stopped them: landing meant five or six days of quarantine. They sailed around the rock instead, and Dumas promised to name a novel after it.",
-  "tweetLong": "UN ÉVÊQUE EN FUITE S'INSTALLE SUR LE GRANIT\n\nLes auteurs romains en parlent à peine. On raconte pourtant qu'un temple de Jupiter s'y dressait. Le géographe toscan de 1835 n'y croit guère, car aucun voyageur antique ne le mentionne.\n\nVers 455, selon ce même géographe, un évêque de Palerme cherche refuge sur ce rocher. Il fuit les Vandales, un peuple germanique. Ils viennent de s'emparer de l'Afrique du Nord et de la Sicile.\n\nAvec quelques compagnons, il fonde un ermitage et une petite église. Le nom de « mont du Christ » viendrait de cette présence chrétienne, installée là avec l'évêque et ses compagnons.\n\nLe monastère reçoit ensuite des dons de seigneurs corses. Au XIIIe siècle, il pose problème au pape. Entre 1232 et 1239, le pape publie une série de bulles, des lettres officielles qui ordonnent de réformer les moines et de les rattacher à l'ordre des Camaldules, une branche des bénédictins.\n\nLes moines ne semblent pas pressés d'obéir. En 1237, le pape se plaint que le prieur chargé de la réforme a abandonné le lieu, « avec scandale ». L'année suivante, le pape demande au podestat de Piombino, le magistrat qui dirige la ville, de forcer les moines à se soumettre.\n\n━━━━━━━━━━\n\nLES PIRATES VIDENT LE ROCHER\n\nLes moines restent tant que Pise, maîtresse de ces mers, les protège. Mais les corsaires d'Afrique du Nord, que l'Europe nomme « Barbaresques », y lancent des raids pour piller et capturer des esclaves. Une tradition évoque un grand raid au XVIe siècle. Aucun document lu ne le décrit.\n\nQuand l'île passe aux seigneurs de Piombino, les raids reprennent, écrit Repetti. Les falaises ne suffisent plus. Les ermites abandonnent l'île aux chèvres sauvages, aux martres, aux lapins et aux rats. Aucune date n'est donnée pour ce départ.\n\nEn décembre 1790, un ingénieur-géographe français, Jean-Joseph Tranchot, dresse un plan de l'île pour la Marine. Son texte est sans appel : l'île est « totalement déserte depuis un long espace de tems ». Il voit des ruines d'habitations, une citerne d'eau vive dans une grotte, un ancien fort et un couvent encore impressionnant, bâti dans le granit.\n\nIl attribue cet abandon « aux invasions des Barbaresques », ces corsaires d'Afrique du Nord qui passent encore de temps en temps pour faire de l'eau ou chasser la chèvre. Il ajoute qu'on ne sait pas à qui appartient l'île : elle serait au pape, « suivant l'opinion la plus générale ».\n\n━━━━━━━━━━\n\nUN PRINCE, UN ÉCRIVAIN ET UNE BARQUE EN 1842\n\nAlexandre Dumas, auteur de théâtre et de récits de voyage, a trente-neuf ans et vit à Florence au début des années 1840. Il n'a pas encore écrit Les Trois Mousquetaires ni Le Comte de Monte-Cristo. La famille Bonaparte, bannie de France après la chute de Napoléon, vit aussi en exil dans cette ville.\n\nLe prince, Napoléon-Jérôme Bonaparte, neveu de l'Empereur, a dix-neuf ans. Il sert dans l'armée du Wurtemberg, un royaume allemand, et veut la quitter pour ne pas risquer de combattre la France. Son père, l'ancien roi de Westphalie, confie le jeune homme à Dumas : « À lui apprendre la France », dit-il.\n\nDumas propose de lui montrer l'île d'Elbe, où Napoléon fut exilé en 1814. Pour un neveu de Napoléon, c'est un pèlerinage obligé. Chacun apporte mille francs, avec un valet de chambre allemand. On rentrera quand la bourse sera vide.\n\nLes deux hommes partent pour Livourne, le grand port de Toscane, que Dumas juge l'une des villes les plus ennuyeuses du monde. Mais aucun navire ne part pour l'île d'Elbe.\n\nSur le port, le prince repère une barque à deux rameurs nommée Duc-de-Reichstadt, du titre porté par le fils de Napoléon, mort en 1832. Il saute dedans. Dumas hésite : il faut parcourir quelque soixante milles en bateau plat. Puis il suit le prince.\n\nEn mer, un orage arrive de Corse. Pendant près de trois heures, écrit Dumas, la barque danse sur des vagues de « quinze pieds », près de cinq mètres. Ils abordent le lendemain à Portoferraio, le port de l'île d'Elbe, trempés mais vivants.\n\n━━━━━━━━━━\n\nLE TOUR DE L'ÎLE, ET LA PROMESSE FAITE AU PRINCE\n\nAprès l'Elbe, ils vont chasser la perdrix sur Pianosa, une île plate voisine. Un homme leur prête son chien. Il montre au loin un rocher en pain de sucre : là-bas, dit-il, l'île est pleine de chèvres sauvages.\n\nDumas demande son nom : « L'île de Monte-Cristo ». C'est, assure-t-il, la première fois qu'il entend ce nom.\n\nLe lendemain, la barque, fusils en main, file vers l'île sous un ciel parfait. Dumas la voit grandir à l'horizon « comme le géant Adamastor », le monstre marin des poètes portugais.\n\nUne île déserte où accostent des navires sans papiers sanitaires est suspecte. Quiconque y débarque doit passer une quarantaine, un isolement contre la peste. On dit alors être « en contumace ».\n\nLà, la quarantaine l'emporte. Un rameur arrête la barque à quelques coups de rame du rivage : débarquer, c'est cinq ou six jours de quarantaine au retour. Les deux hommes renoncent et font le tour de l'île, sans y mettre pied.\n\nDumas promet alors, « en mémoire de ce voyage », de donner ce nom à un roman. Le prince accepte, à condition de recevoir le tout premier exemplaire du roman qui en sortira.\n\nLe roman naît à Paris, vers 1843. Des éditeurs demandent à Dumas un livre sur Paris avec une intrigue.\n\nIl part d'une anecdote tirée des archives de la police, qu'il trouve « tout simplement idiote » telle quelle. Son collaborateur Auguste Maquet le convainc de raconter la jeunesse et la prison du héros.\n\nLe roman paraît en feuilleton dans un journal parisien à partir de 1844. Le trésor du cardinal Spada y est enfoui dans « les grottes de la petite île de Monte-Cristo ».\n\nLe héros y débarque sous prétexte de chasser la chèvre. Le trésor est inventé. Les chèvres, elles, existent bien.\n\n━━━━━━━━━━\n\nAPRÈS DUMAS, L'ÎLE CHANGE DE MAÎTRES\n\nLe roman rend le rocher célèbre, mais l'île change aussi. En 1850, selon un article de 1921, le grand-duché de Toscane envoie depuis l'Elbe quatre soldats et un caporal. Puis un Français de Livourne s'y installe et fait bâtir deux maisons.\n\nVers le milieu du siècle, un Anglais loue l'île, dessine des jardins et creuse des bassins, avant de disparaître à son tour de l'histoire. En 1861, l'Italie s'unifie : l'île passe à l'État italien.\n\nUn visionnaire toscan aurait vécu dans une grotte de l'île, persuadé d'être marqué des stigmates. En 1875, l'île devient une colonie agricole liée au bagne de Pianosa.\n\nEn 1889, un marquis sportif et alpiniste la prend en location et y dépense beaucoup. Puis le roi d'Italie en fait une réserve de chasse. Avant la Première Guerre mondiale, écrit le journal, le roi et la reine y passaient « certaines de leurs heures les plus heureuses ».\n\nEn 1921, une rumeur prétend même que le président américain Woodrow Wilson l'aurait achetée pour sa retraite. Le journal la juge « absurde » : l'île appartient à l'État italien et n'est pas à vendre.\n\n━━━━━━━━━━\n\nUNE RÉSERVE NATURELLE, ET UN NOM DEVENU CÉLÈBRE\n\nMontecristo est aujourd'hui une réserve naturelle de l'État italien, depuis 1971. Elle fait partie du parc national de l'archipel toscan. Les visites y sont strictement limitées, et les chèvres sauvages que Dumas voulait chasser y vivent toujours.\n\nLe roman, lui, a fait le tour du monde. Le nom d'un rocher presque inconnu désigne désormais un héros de la vengeance, des films, des cigares et des dizaines de villes et de restaurants. Dumas a donné l'île à son héros sans jamais y poser le pied, par peur de cinq jours de quarantaine.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe voyage de 1842 n'est connu que par Dumas, qui le raconte des années plus tard dans ses Causeries. C'est un conteur qui se met en scène : la date exacte, les dialogues et la promesse au prince ne sont confirmés par aucun autre texte lu.\n\nLe plan de Tranchot, daté de décembre 1790, est un témoignage direct sur l'état de l'île avant Dumas. Repetti, en 1835, résume des documents plus anciens, comme les bulles, sans les reproduire en entier.\n\nPour la seconde moitié du XIXe siècle, la source est un article de presse de 1921, repris d'un journal italien non identifié. Ses dates, notamment le séjour du visionnaire « entre 1860 et 1875 », demandent prudence.\n\nSources : Plan de l'isle de Monte Cristo, J.-J. Tranchot (1790) · Dizionario geografico, E. Repetti (1835) · Causeries, A. Dumas (1860) · Le Comte de Monte-Cristo, A. Dumas (1844-1846) · Ashburton Guardian (1921).\nImage : Jean-Joseph Tranchot et Jean Daubigny, Plan de l'isle de Monte Cristo, 1790, BnF, Cartes et plans (domaine public).",
-  "tweetLongEn": "A BISHOP ON THE RUN SETTLES ON THE GRANITE\n\nThe Roman authors barely mention it. Yet it is said that a temple of Jupiter once stood there. The Tuscan geographer of 1835 hardly believes it, since no ancient traveler mentions it.\n\nAround 455, according to that same geographer, a bishop of Palermo takes refuge on this rock. He is fleeing the Vandals, a Germanic people. They have just seized North Africa and Sicily.\n\nWith a few companions, he founds a hermitage and a small church. The name “mont du Christ”, “mount of Christ”, may come from this Christian presence, set up there with the bishop and his companions.\n\nThe monastery later receives gifts from Corsican lords. In the thirteenth century, it becomes a problem for the pope. Between 1232 and 1239, the pope issues a series of bulls, official letters ordering the monks to reform and to join the Camaldolese order, a branch of the Benedictines.\n\nThe monks show little hurry to obey. In 1237, the pope complains that the prior in charge of the reform has abandoned the place, “with scandal”. The following year, the pope orders the podestà of Piombino, the magistrate who runs the town, to force the monks to submit.\n\n━━━━━━━━━━\n\nPIRATES EMPTY THE ROCK\n\nThe monks stay as long as Pisa, master of these seas, protects them. But corsairs from North Africa, whom Europe calls “Barbary” raiders, launch raids to plunder and capture slaves. A tradition speaks of a great raid in the sixteenth century. No document read here describes it.\n\nWhen the island passes to the lords of Piombino, the raids start again, writes Repetti. The cliffs are no longer enough. The hermits abandon the island to wild goats, martens, rabbits and rats. No date is given for this departure.\n\nIn December 1790, a French engineer-geographer, Jean-Joseph Tranchot, maps the island for the navy. His verdict is blunt: the island is “totally deserted for a long time”. He sees house ruins, a cistern of fresh water in a cave, an old fort and a convent still impressive, built of granite.\n\nHe blames the abandonment on “the invasions of the Barbary corsairs”, North African pirates who still come now and then to fetch water or hunt goats. He adds that nobody is sure who owns the island: it would belong to the pope, “according to the most general opinion”.\n\n━━━━━━━━━━\n\nA PRINCE, A NOVELIST AND A BOAT IN 1842\n\nAlexandre Dumas, a playwright and travel writer, is thirty-nine and lives in Florence in the early 1840s. He has not yet written The Three Musketeers or The Count of Monte Cristo. The Bonapartes, banned from France after Napoleon’s fall, are in exile there too.\n\nThe prince, Napoleon-Jérôme Bonaparte, Napoleon’s nephew, is nineteen. He serves in the army of Württemberg, a German kingdom, and wants to leave it so as not to risk fighting France. His father, the former king of Westphalia, entrusts the young man to Dumas: “To teach him France,” he says.\n\nDumas proposes to show him the island of Elba, where Napoleon was exiled in 1814. For a nephew of Napoleon, it is an obligatory pilgrimage. Each brings a thousand francs, and a German valet comes along. They will go home when the purse runs dry.\n\nThe two men head for Livorno, the great port of Tuscany, which Dumas judges one of the most boring towns in the world. But no ship is sailing for Elba.\n\nOn the quay, the prince spots a two-oared rowing boat named Duc-de-Reichstadt, after the title held by Napoleon’s son, who died in 1832. He jumps in. Dumas hesitates: the trip means some sixty miles in a flat-bottomed boat. Then he follows the prince.\n\nAt sea, a storm rolls in from Corsica. For nearly three hours, Dumas writes, the boat is tossed by waves of “fifteen feet”, about five metres. They reach Portoferraio, the port of Elba, the next day, soaked but alive.\n\n━━━━━━━━━━\n\nA TOUR OF THE ISLAND, AND A PROMISE\n\nAfter Elba, they go hunting partridges on Pianosa, a flat island nearby. A man lends them his dog. He points to a sugarloaf rock in the distance: over there, he says, the island is full of wild goats.\n\nDumas asks its name: “The island of Monte-Cristo.” He says it is the first time he has ever heard the name.\n\nThe next day, the boat, guns in hand, heads for the island under a perfect sky. Dumas sees it grow on the horizon “like the giant Adamastor”, the sea monster of Portuguese poets.\n\nAn island with no inhabitants, where ships dock without health papers, is suspect. Anyone who lands there must sit out a quarantine, a period of isolation against plague. People then say he is “in contumacy”.\n\nHere the quarantine wins out. A rower halts the boat a few oar strokes from the shore: landing means five or six days of quarantine on the way back. The two men give up and sail around the island without setting foot on it.\n\nDumas promises, “in memory of this voyage”, to give the island’s name to a novel one day. The prince agrees, on condition that he receive the very first copy of the novel when it comes out.\n\nThe novel is born in Paris around 1843. Publishers ask Dumas for a book about Paris with a plot.\n\nHe starts from an anecdote taken from police archives, which he finds “simply stupid” as it stands. His collaborator Auguste Maquet persuades him to tell the hero’s youth and his prison years.\n\nThe novel runs as a newspaper serial in Paris from 1844. In it, Cardinal Spada’s treasure lies hidden in “the caves of the small island of Monte Cristo”.\n\nThe hero lands there on the pretext of hunting goats. The treasure is invented. The goats, however, are real.\n\n━━━━━━━━━━\n\nAFTER DUMAS, THE ISLAND CHANGES HANDS\n\nThe novel makes the rock famous, but the island changes too. In 1850, according to a press article from 1921, the Grand Duchy of Tuscany sends four soldiers and a corporal from Elba. Then a Frenchman from Livorno settles there and builds two houses.\n\nAround the middle of the century, an Englishman leases the island, lays out gardens and digs basins, before vanishing from the story in his turn. In 1861, Italy unites: the island passes to the Italian state.\n\nA Tuscan visionary is said to have lived in one of its caves, convinced he bore the stigmata. In 1875, the island becomes a farm colony attached to the penal settlement on Pianosa.\n\nIn 1889, a marquis who loved sport and mountaineering leases the island and spends heavily there. Then the king of Italy turns it into a hunting reserve. Before the First World War, the king and queen spent, the paper says, “some of their happiest hours” there.\n\nIn 1921, a rumour even claims that the American president Woodrow Wilson had bought it for his retirement. The paper calls the story “absurd”: the island belongs to the Italian state and is not for sale.\n\n━━━━━━━━━━\n\nA NATURE RESERVE, AND A NAME THAT BECAME FAMOUS\n\nMontecristo is today a nature reserve of the Italian state, since 1971. It is part of the national park of the Tuscan archipelago. Visits are strictly limited, and the wild goats Dumas wanted to hunt still live there.\n\nThe novel, meanwhile, has gone around the world. The name of an almost unknown rock now stands for a hero of revenge, for films, cigars, and dozens of towns and restaurants. Dumas gave the island to his hero without ever setting foot on it, fearing five days of quarantine.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe 1842 voyage is known only from Dumas, who tells it years later in his Causeries. He casts himself as the hero of his own story: the exact date, the dialogue and the promise to the prince are not confirmed by any other text read here.\n\nTranchot’s plan, dated December 1790, is a direct witness to the island before Dumas. Repetti, in 1835, summarizes older documents, such as the bulls, without reproducing them in full.\n\nFor the second half of the nineteenth century, the source is a press article from 1921, itself taken from an unidentified Italian newspaper. Its dates, including the visionary’s stay “between 1860 and 1875”, call for caution.\n\nSources: Plan de l’isle de Monte Cristo, J.-J. Tranchot (1790) · Dizionario geografico, E. Repetti (1835) · Causeries, A. Dumas (1860) · The Count of Monte Cristo, A. Dumas (1844-1846) · Ashburton Guardian (1921).\nImage: Jean-Joseph Tranchot and Jean Daubigny, Plan de l’isle de Monte Cristo, 1790, BnF, Maps and Plans (public domain).",
-  "annee": 1842
+  {
+   "titre": "Les corsaires barbaresques vident le rocher de ses ermites",
+   "paragraphes": [
+    "Les moines restèrent tant que Pise, maîtresse de ces mers, les protégea. Mais les corsaires d'Afrique du Nord, que l'Europe nommait Barbaresques, lançaient des raids pour piller et capturer des esclaves, et quand l'île passa aux seigneurs de Piombino, ces raids reprirent. Les falaises ne suffisaient plus. Un grand raid, au XVIe siècle, poussa les derniers ermites au départ, et ils abandonnèrent l'île aux chèvres sauvages, aux martres, aux lapins et aux rats.",
+    "En décembre 1790, un ingénieur-géographe français, Jean-Joseph Tranchot, dressa un plan de l'île pour la Marine. Il la trouva « totalement déserte depuis un long espace de tems ». Il y vit des ruines d'habitations, une citerne d'eau vive dans une grotte, un ancien fort et un couvent encore impressionnant, bâti dans le granit. Il attribua cet abandon aux invasions des Barbaresques, qui passaient encore de temps en temps pour faire de l'eau ou chasser la chèvre, et il ajouta que l'on ignorait à qui l'île appartenait : à la papauté, suivant l'opinion la plus générale."
+   ]
+  },
+  {
+   "titre": "Alexandre Dumas et le prince Napoléon-Jérôme partent en barque de Livourne",
+   "paragraphes": [
+    "Au début des années 1840, Alexandre Dumas, auteur de théâtre et de récits de voyage, avait trente-neuf ans et vivait à Florence. Il n'avait pas encore écrit Les Trois Mousquetaires ni Le Comte de Monte-Cristo. La famille Bonaparte, bannie de France après la chute de Napoléon, vivait aussi en exil dans cette ville.",
+    "Le prince Napoléon-Jérôme Bonaparte, neveu de l'Empereur, avait dix-neuf ans. Il servait dans l'armée du Wurtemberg, un royaume allemand, et voulait la quitter pour ne pas risquer de combattre la France. Son père, l'ancien roi de Westphalie, confia le jeune homme à Dumas : « À lui apprendre la France. »",
+    "Dumas proposa de lui montrer l'île d'Elbe, où Napoléon avait été exilé en 1814, un pèlerinage obligé pour un neveu de Napoléon. Chacun apporta mille francs, avec un valet de chambre allemand, et l'on rentrerait quand la bourse serait vide. Les deux hommes partirent pour Livourne, le grand port de Toscane, que Dumas jugeait l'une des villes les plus ennuyeuses du monde, mais aucun navire n'y partait pour l'île d'Elbe.",
+    "Sur le port, Napoléon-Jérôme repéra une barque à deux rameurs, nommée Duc-de-Reichstadt, du titre porté par le fils de Napoléon, mort en 1832, et il sauta dedans. Dumas hésita, car il fallait parcourir quelque soixante milles en bateau plat, puis il suivit Napoléon-Jérôme. En mer, un orage arriva de Corse, et pendant près de trois heures, la barque dansa sur des vagues de quinze pieds, près de cinq mètres. Ils abordèrent le lendemain à Portoferraio, le port de l'île d'Elbe, trempés mais vivants."
+   ]
+  },
+  {
+   "titre": "Dumas fait le tour de Montecristo sans y mettre le pied",
+   "paragraphes": [
+    "Après l'Elbe, ils allèrent chasser la perdrix sur Pianosa, une île plate voisine. Un homme leur prêta son chien et leur montra au loin un rocher en pain de sucre, où l'île était, dit-il, pleine de chèvres sauvages. Dumas lui demanda son nom : « L'île de Monte-Cristo ». C'était, assura-t-il, la première fois qu'il l'entendait.",
+    "Le lendemain, la barque, fusils en main, fila vers l'île sous un ciel parfait, et Dumas la vit grandir à l'horizon comme le géant Adamastor, le monstre marin des poètes portugais. Mais une île déserte où accostaient des navires sans papiers sanitaires était suspecte, et quiconque y débarquait devait passer une quarantaine, un isolement contre la peste. Un rameur arrêta la barque à quelques coups de rame du rivage : débarquer, c'était cinq ou six jours de quarantaine au retour. Les deux hommes renoncèrent et firent le tour de l'île, sans y mettre pied.",
+    "Dumas promit alors, en mémoire de ce voyage, de donner ce nom à un roman, et Napoléon-Jérôme accepta, à condition de recevoir le tout premier exemplaire."
+   ]
+  },
+  {
+   "titre": "Dumas offre à son héros une île qu'il n'a jamais foulée",
+   "paragraphes": [
+    "Le roman naquit à Paris, vers 1843, quand des éditeurs demandèrent à Dumas un livre sur Paris avec une intrigue. Il partit d'une anecdote tirée des archives de la police, qu'il trouvait tout simplement idiote telle quelle, et son collaborateur Auguste Maquet le convainquit de raconter la jeunesse et la prison du héros.",
+    "Le roman parut en feuilleton dans un journal parisien à partir de 1844. Le trésor du cardinal Spada y était enfoui dans les grottes de la petite île de Monte-Cristo, et le héros y débarquait sous prétexte de chasser la chèvre. Le trésor était inventé. Les chèvres, elles, existaient bien."
+   ]
+  },
+  {
+   "titre": "Après Dumas, l'île change de maîtres, puis devient une réserve",
+   "paragraphes": [
+    "Le roman rendit le rocher célèbre, mais l'île changeait aussi. En 1850, le grand-duché de Toscane envoya depuis l'Elbe quatre soldats et un caporal, puis un Français de Livourne s'y installa et fit bâtir deux maisons. Vers le milieu du siècle, un Anglais loua l'île, dessina des jardins et creusa des bassins, avant de disparaître à son tour de l'histoire, et en 1861, quand l'Italie s'unifia, l'île passa à l'État italien. En 1875, elle devint une colonie agricole liée au bagne de Pianosa.",
+    "En 1889, un marquis sportif et alpiniste la prit en location et y dépensa beaucoup, puis le roi d'Italie en fit une réserve de chasse, et avant la Première Guerre mondiale, le roi d'Italie et la reine y passèrent certaines de leurs heures les plus heureuses. En 1921, une rumeur prétendit même que le président américain Woodrow Wilson l'aurait achetée pour sa retraite, mais c'était absurde : l'île appartenait à l'État italien et n'était pas à vendre.",
+    "Montecristo est aujourd'hui une réserve naturelle de l'État italien, depuis 1971, et fait partie du parc national de l'archipel toscan. Les visites y sont strictement limitées, et les chèvres sauvages que Dumas voulait chasser y vivent toujours. Le roman, lui, a fait le tour du monde, et le nom d'un rocher presque inconnu désigne désormais un héros de la vengeance, des films, des cigares et des dizaines de villes et de restaurants. Dumas avait donné l'île à son héros sans jamais y poser le pied, par peur de cinq jours de quarantaine."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Le voyage de 1842 n'est connu que par Dumas, qui le raconte des années plus tard dans ses Causeries. C'est un conteur qui se met en scène : la date exacte, les dialogues et la promesse au prince ne sont confirmés par aucun autre texte lu.",
+    "Le plan de Tranchot, daté de décembre 1790, est un témoignage direct sur l'état de l'île avant Dumas. Repetti, en 1835, résume des documents plus anciens, comme les bulles, sans les reproduire en entier.",
+    "Pour la seconde moitié du XIXe siècle, la source est un article de presse de 1921, repris d'un journal italien non identifié. Ses dates, notamment le séjour du visionnaire « entre 1860 et 1875 », demandent prudence.",
+    "Ce que le récit ne détaille pas : les auteurs romains parlent à peine de l'île, et l'on raconte qu'un temple de Jupiter s'y dressait, mais on n'y croit guère, car aucun voyageur antique ne le mentionne ; en 1237, le pape se plaignit que le prieur eût abandonné le lieu « avec scandale » ; Tranchot attribua l'abandon « aux invasions des Barbaresques » et nota que l'île serait au pape « suivant l'opinion la plus générale » ; Dumas rapporte que le prince fut confié à lui par son père : « À lui apprendre la France » ; les navires qui accostaient une île déserte sans papiers sanitaires étaient dits « en contumace » ; Dumas promit de donner ce nom à un roman « en mémoire de ce voyage » ; il jugeait l'anecdote policière « tout simplement idiote » et le trésor est enfoui dans « les grottes de la petite île de Monte-Cristo » ; un visionnaire toscan aurait vécu dans une grotte de l'île, persuadé d'être marqué des stigmates, entre 1860 et 1875 ; le roi d'Italie et la reine y passèrent « certaines de leurs heures les plus heureuses » ; la rumeur de 1921 fut jugée « absurde »."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Ce qui suit a été déduit logiquement pour écrire le récit, là où les faits attestés ne suffisent pas :",
+    "– Les derniers moines sont partis après des raids répétés, au plus tard au XVIe siècle. Les falaises ne suffisent plus quand les raids reprennent, et le plan de 1790 dit l'île déserte depuis longtemps. Appui : la tradition d'un grand raid au XVIe siècle et l'abandon aux chèvres.",
+    "– Le voyage de 1842 est vraisemblable dans son cadre, embelli dans ses dialogues. Livourne, Portoferraio, Pianosa et Montecristo forment un trajet réel, et Dumas aime mettre en scène. Appui : la géographie de la région.",
+    "– Dumas raconte le voyage quinze à vingt ans plus tard, d'après un souvenir retravaillé. Il garde le fil et grossit les détails. Appui : la date de ses Causeries, vers 1860.",
+    "– Les faits postérieurs à 1850 sont fiables dans les grandes lignes. Ils suivent l'histoire de l'Italie unifiée, mais leurs dates précises restent fragiles. Appui : l'unification de 1861 et le passage de l'île à l'État.",
+    "– La bataille navale de 1241 n'est pas retenue. Aucune source d'époque ne la confirme. Appui : l'absence de confirmation.",
+    "– Le nom « mont du Christ » et le temple de Jupiter relèvent de la tradition. L'étymologie est plausible mais invérifiable, et personne dans l'Antiquité ne parle du temple. Appui : le silence des voyageurs antiques.",
+    "– L'île est restée protégée parce qu'elle n'a jamais été morcelée. Propriété de l'État, puis réserve de chasse royale, elle est devenue réserve naturelle. Appui : l'histoire de ses propriétaires depuis 1861."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Plan de l'isle de Monte Cristo (avec l'encadré « Indication »)",
+   "auteur": "Jean-Joseph Tranchot, ingénieur-géographe ; dessin de Jean Daubigny",
+   "date": "15 décembre 1790",
+   "bibliotheque": "Bibliothèque nationale de France (Gallica)",
+   "cote": "GE SH 18 PF 82 BIS DIV 12 P 1/1 D ; btv1b52524842x",
+   "langue": "français",
+   "url": "https://gallica.bnf.fr/ark:/12148/btv1b52524842x/f1.item"
+  },
+  {
+   "titre": "Dizionario geografico fisico storico della Toscana, t. II, article « Isola di Monte Cristo »",
+   "auteur": "Emanuele Repetti",
+   "date": "1835",
+   "bibliotheque": "Internet Archive",
+   "cote": "bub_gb_IGw5AAAAcAAJ",
+   "langue": "italien",
+   "url": "https://archive.org/details/bub_gb_IGw5AAAAcAAJ"
+  },
+  {
+   "titre": "Causeries, première série : « État civil du comte de Monte-Cristo »",
+   "auteur": "Alexandre Dumas",
+   "date": "1860 (éd. lue : Michel Lévy, s. d.)",
+   "bibliotheque": "Internet Archive",
+   "cote": "causeries01duma",
+   "langue": "français",
+   "url": "https://archive.org/details/causeries01duma"
+  },
+  {
+   "titre": "Le Comte de Monte-Cristo, chap. 18, 23 et 24",
+   "auteur": "Alexandre Dumas",
+   "date": "1844-1846 (éd. Calmann Lévy, 1889)",
+   "bibliotheque": "Wikisource",
+   "cote": "Le Comte de Monte-Cristo/Chapitre 23",
+   "langue": "français",
+   "url": "https://fr.wikisource.org/wiki/Le_Comte_de_Monte-Cristo/Chapitre_23"
+  },
+  {
+   "titre": "A Romantic Island. Monte Cristo Memories",
+   "auteur": "Ashburton Guardian (d'après un journal italien)",
+   "date": "4 mars 1921",
+   "bibliotheque": "Papers Past (National Library of New Zealand)",
+   "cote": "AG19210304.2.39",
+   "langue": "anglais",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/AG19210304.2.39"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Quand et dans quelles circonstances les moines quittent-ils définitivement l'île ?",
+   "reponse": "Au terme de raids répétés des Barbaresques, après que l'île est passée aux seigneurs de Piombino, sans doute au plus tard au XVIe siècle. Les falaises ne les protègent plus, et le plan de 1790 la dit déserte depuis longtemps.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quand exactement Dumas fait-il le voyage de 1842, et peut-on croire la promesse faite au prince ?",
+   "reponse": "Le mois ne se déduit pas de son récit. Le cadre est vraisemblable (Livourne, Portoferraio, Pianosa et Montecristo sont sur un même trajet de barque), mais les dialogues et la promesse viennent d'un conteur qui se met en scène : leur trame est plausible, leurs mots sont embellis.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Dumas raconte-t-il ce voyage longtemps après, et que cela change-t-il ?",
+   "reponse": "Oui, vers 1860, quinze à vingt ans après les faits. Le récit se nourrit d'un souvenir retravaillé : il garde le fil du voyage, mais les détails (vagues de quinze pieds, quarantaine) sont à prendre avec le goût de Dumas pour l'effet.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les faits postérieurs à 1850 (soldats toscans, locataires, colonie agricole, chasse royale) sont-ils fiables ?",
+   "reponse": "Dans les grandes lignes, oui : ils collent à l'histoire de l'Italie (unification en 1861, passage de l'île à l'État). Les dates précises, comme le séjour du visionnaire toscan entre 1860 et 1875, sont plus fragiles.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Une bataille navale de 1241 a-t-elle eu lieu dans les eaux de l'île ?",
+   "reponse": "On ne peut pas le dire : aucune source d'époque ne vient confirmer ce point, et le récit ne le retient pas.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Le nom « mont du Christ » et le temple de Jupiter sont-ils des faits ?",
+   "reponse": "Non, ce sont des traditions. L'étymologie par la présence des ermites est plausible mais invérifiable, et aucun voyageur antique ne mentionne le temple.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Pourquoi l'île est-elle aujourd'hui une réserve naturelle ?",
+   "reponse": "Parce que l'île appartient à l'État italien depuis 1861 et a été une réserve de chasse royale : elle n'a jamais été morcelée ni urbanisée, ce qui prépare sa protection, devenue réserve naturelle depuis 1971 et partie du parc national de l'archipel toscan.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | En 1842, un écrivain et un prince Bonaparte approchent en barque d'un rocher désert. Un rameur les arrête : débarquer, c'est cinq ou six jours de quarantaine. Ils font le tour de l'île. Dumas en fera le titre de son roman.",
+ "tweetEn": "🏛️ HISTORY | In 1842, French writer Alexandre Dumas and a Bonaparte prince rowed toward a bare granite island. An oarsman stopped them: landing meant five or six days of quarantine. They sailed around the rock instead, and Dumas promised to name a novel after it.",
+ "tweetLong": "UN ÉVÊQUE EN FUITE S'INSTALLE SUR LE GRANIT\n\nLes auteurs romains en parlent à peine. On raconte pourtant qu'un temple de Jupiter s'y dressait. Le géographe toscan de 1835 n'y croit guère, car aucun voyageur antique ne le mentionne.\n\nVers 455, selon ce même géographe, un évêque de Palerme cherche refuge sur ce rocher. Il fuit les Vandales, un peuple germanique. Ils viennent de s'emparer de l'Afrique du Nord et de la Sicile.\n\nAvec quelques compagnons, il fonde un ermitage et une petite église. Le nom de « mont du Christ » viendrait de cette présence chrétienne, installée là avec l'évêque et ses compagnons.\n\nLe monastère reçoit ensuite des dons de seigneurs corses. Au XIIIe siècle, il pose problème au pape. Entre 1232 et 1239, le pape publie une série de bulles, des lettres officielles qui ordonnent de réformer les moines et de les rattacher à l'ordre des Camaldules, une branche des bénédictins.\n\nLes moines ne semblent pas pressés d'obéir. En 1237, le pape se plaint que le prieur chargé de la réforme a abandonné le lieu, « avec scandale ». L'année suivante, le pape demande au podestat de Piombino, le magistrat qui dirige la ville, de forcer les moines à se soumettre.\n\n━━━━━━━━━━\n\nLES PIRATES VIDENT LE ROCHER\n\nLes moines restent tant que Pise, maîtresse de ces mers, les protège. Mais les corsaires d'Afrique du Nord, que l'Europe nomme « Barbaresques », y lancent des raids pour piller et capturer des esclaves. Une tradition évoque un grand raid au XVIe siècle. Aucun document lu ne le décrit.\n\nQuand l'île passe aux seigneurs de Piombino, les raids reprennent, écrit Repetti. Les falaises ne suffisent plus. Les ermites abandonnent l'île aux chèvres sauvages, aux martres, aux lapins et aux rats. Aucune date n'est donnée pour ce départ.\n\nEn décembre 1790, un ingénieur-géographe français, Jean-Joseph Tranchot, dresse un plan de l'île pour la Marine. Son texte est sans appel : l'île est « totalement déserte depuis un long espace de tems ». Il voit des ruines d'habitations, une citerne d'eau vive dans une grotte, un ancien fort et un couvent encore impressionnant, bâti dans le granit.\n\nIl attribue cet abandon « aux invasions des Barbaresques », ces corsaires d'Afrique du Nord qui passent encore de temps en temps pour faire de l'eau ou chasser la chèvre. Il ajoute qu'on ne sait pas à qui appartient l'île : elle serait au pape, « suivant l'opinion la plus générale ».\n\n━━━━━━━━━━\n\nUN PRINCE, UN ÉCRIVAIN ET UNE BARQUE EN 1842\n\nAlexandre Dumas, auteur de théâtre et de récits de voyage, a trente-neuf ans et vit à Florence au début des années 1840. Il n'a pas encore écrit Les Trois Mousquetaires ni Le Comte de Monte-Cristo. La famille Bonaparte, bannie de France après la chute de Napoléon, vit aussi en exil dans cette ville.\n\nLe prince, Napoléon-Jérôme Bonaparte, neveu de l'Empereur, a dix-neuf ans. Il sert dans l'armée du Wurtemberg, un royaume allemand, et veut la quitter pour ne pas risquer de combattre la France. Son père, l'ancien roi de Westphalie, confie le jeune homme à Dumas : « À lui apprendre la France », dit-il.\n\nDumas propose de lui montrer l'île d'Elbe, où Napoléon fut exilé en 1814. Pour un neveu de Napoléon, c'est un pèlerinage obligé. Chacun apporte mille francs, avec un valet de chambre allemand. On rentrera quand la bourse sera vide.\n\nLes deux hommes partent pour Livourne, le grand port de Toscane, que Dumas juge l'une des villes les plus ennuyeuses du monde. Mais aucun navire ne part pour l'île d'Elbe.\n\nSur le port, le prince repère une barque à deux rameurs nommée Duc-de-Reichstadt, du titre porté par le fils de Napoléon, mort en 1832. Il saute dedans. Dumas hésite : il faut parcourir quelque soixante milles en bateau plat. Puis il suit le prince.\n\nEn mer, un orage arrive de Corse. Pendant près de trois heures, écrit Dumas, la barque danse sur des vagues de « quinze pieds », près de cinq mètres. Ils abordent le lendemain à Portoferraio, le port de l'île d'Elbe, trempés mais vivants.\n\n━━━━━━━━━━\n\nLE TOUR DE L'ÎLE, ET LA PROMESSE FAITE AU PRINCE\n\nAprès l'Elbe, ils vont chasser la perdrix sur Pianosa, une île plate voisine. Un homme leur prête son chien. Il montre au loin un rocher en pain de sucre : là-bas, dit-il, l'île est pleine de chèvres sauvages.\n\nDumas demande son nom : « L'île de Monte-Cristo ». C'est, assure-t-il, la première fois qu'il entend ce nom.\n\nLe lendemain, la barque, fusils en main, file vers l'île sous un ciel parfait. Dumas la voit grandir à l'horizon « comme le géant Adamastor », le monstre marin des poètes portugais.\n\nUne île déserte où accostent des navires sans papiers sanitaires est suspecte. Quiconque y débarque doit passer une quarantaine, un isolement contre la peste. On dit alors être « en contumace ».\n\nLà, la quarantaine l'emporte. Un rameur arrête la barque à quelques coups de rame du rivage : débarquer, c'est cinq ou six jours de quarantaine au retour. Les deux hommes renoncent et font le tour de l'île, sans y mettre pied.\n\nDumas promet alors, « en mémoire de ce voyage », de donner ce nom à un roman. Le prince accepte, à condition de recevoir le tout premier exemplaire du roman qui en sortira.\n\nLe roman naît à Paris, vers 1843. Des éditeurs demandent à Dumas un livre sur Paris avec une intrigue.\n\nIl part d'une anecdote tirée des archives de la police, qu'il trouve « tout simplement idiote » telle quelle. Son collaborateur Auguste Maquet le convainc de raconter la jeunesse et la prison du héros.\n\nLe roman paraît en feuilleton dans un journal parisien à partir de 1844. Le trésor du cardinal Spada y est enfoui dans « les grottes de la petite île de Monte-Cristo ».\n\nLe héros y débarque sous prétexte de chasser la chèvre. Le trésor est inventé. Les chèvres, elles, existent bien.\n\n━━━━━━━━━━\n\nAPRÈS DUMAS, L'ÎLE CHANGE DE MAÎTRES\n\nLe roman rend le rocher célèbre, mais l'île change aussi. En 1850, selon un article de 1921, le grand-duché de Toscane envoie depuis l'Elbe quatre soldats et un caporal. Puis un Français de Livourne s'y installe et fait bâtir deux maisons.\n\nVers le milieu du siècle, un Anglais loue l'île, dessine des jardins et creuse des bassins, avant de disparaître à son tour de l'histoire. En 1861, l'Italie s'unifie : l'île passe à l'État italien.\n\nUn visionnaire toscan aurait vécu dans une grotte de l'île, persuadé d'être marqué des stigmates. En 1875, l'île devient une colonie agricole liée au bagne de Pianosa.\n\nEn 1889, un marquis sportif et alpiniste la prend en location et y dépense beaucoup. Puis le roi d'Italie en fait une réserve de chasse. Avant la Première Guerre mondiale, écrit le journal, le roi et la reine y passaient « certaines de leurs heures les plus heureuses ».\n\nEn 1921, une rumeur prétend même que le président américain Woodrow Wilson l'aurait achetée pour sa retraite. Le journal la juge « absurde » : l'île appartient à l'État italien et n'est pas à vendre.\n\n━━━━━━━━━━\n\nUNE RÉSERVE NATURELLE, ET UN NOM DEVENU CÉLÈBRE\n\nMontecristo est aujourd'hui une réserve naturelle de l'État italien, depuis 1971. Elle fait partie du parc national de l'archipel toscan. Les visites y sont strictement limitées, et les chèvres sauvages que Dumas voulait chasser y vivent toujours.\n\nLe roman, lui, a fait le tour du monde. Le nom d'un rocher presque inconnu désigne désormais un héros de la vengeance, des films, des cigares et des dizaines de villes et de restaurants. Dumas a donné l'île à son héros sans jamais y poser le pied, par peur de cinq jours de quarantaine.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe voyage de 1842 n'est connu que par Dumas, qui le raconte des années plus tard dans ses Causeries. C'est un conteur qui se met en scène : la date exacte, les dialogues et la promesse au prince ne sont confirmés par aucun autre texte lu.\n\nLe plan de Tranchot, daté de décembre 1790, est un témoignage direct sur l'état de l'île avant Dumas. Repetti, en 1835, résume des documents plus anciens, comme les bulles, sans les reproduire en entier.\n\nPour la seconde moitié du XIXe siècle, la source est un article de presse de 1921, repris d'un journal italien non identifié. Ses dates, notamment le séjour du visionnaire « entre 1860 et 1875 », demandent prudence.\n\nSources : Plan de l'isle de Monte Cristo, J.-J. Tranchot (1790) · Dizionario geografico, E. Repetti (1835) · Causeries, A. Dumas (1860) · Le Comte de Monte-Cristo, A. Dumas (1844-1846) · Ashburton Guardian (1921).\nImage : Jean-Joseph Tranchot et Jean Daubigny, Plan de l'isle de Monte Cristo, 1790, BnF, Cartes et plans (domaine public).",
+ "tweetLongEn": "A BISHOP ON THE RUN SETTLES ON THE GRANITE\n\nThe Roman authors barely mention it. Yet it is said that a temple of Jupiter once stood there. The Tuscan geographer of 1835 hardly believes it, since no ancient traveler mentions it.\n\nAround 455, according to that same geographer, a bishop of Palermo takes refuge on this rock. He is fleeing the Vandals, a Germanic people. They have just seized North Africa and Sicily.\n\nWith a few companions, he founds a hermitage and a small church. The name “mont du Christ”, “mount of Christ”, may come from this Christian presence, set up there with the bishop and his companions.\n\nThe monastery later receives gifts from Corsican lords. In the thirteenth century, it becomes a problem for the pope. Between 1232 and 1239, the pope issues a series of bulls, official letters ordering the monks to reform and to join the Camaldolese order, a branch of the Benedictines.\n\nThe monks show little hurry to obey. In 1237, the pope complains that the prior in charge of the reform has abandoned the place, “with scandal”. The following year, the pope orders the podestà of Piombino, the magistrate who runs the town, to force the monks to submit.\n\n━━━━━━━━━━\n\nPIRATES EMPTY THE ROCK\n\nThe monks stay as long as Pisa, master of these seas, protects them. But corsairs from North Africa, whom Europe calls “Barbary” raiders, launch raids to plunder and capture slaves. A tradition speaks of a great raid in the sixteenth century. No document read here describes it.\n\nWhen the island passes to the lords of Piombino, the raids start again, writes Repetti. The cliffs are no longer enough. The hermits abandon the island to wild goats, martens, rabbits and rats. No date is given for this departure.\n\nIn December 1790, a French engineer-geographer, Jean-Joseph Tranchot, maps the island for the navy. His verdict is blunt: the island is “totally deserted for a long time”. He sees house ruins, a cistern of fresh water in a cave, an old fort and a convent still impressive, built of granite.\n\nHe blames the abandonment on “the invasions of the Barbary corsairs”, North African pirates who still come now and then to fetch water or hunt goats. He adds that nobody is sure who owns the island: it would belong to the pope, “according to the most general opinion”.\n\n━━━━━━━━━━\n\nA PRINCE, A NOVELIST AND A BOAT IN 1842\n\nAlexandre Dumas, a playwright and travel writer, is thirty-nine and lives in Florence in the early 1840s. He has not yet written The Three Musketeers or The Count of Monte Cristo. The Bonapartes, banned from France after Napoleon’s fall, are in exile there too.\n\nThe prince, Napoleon-Jérôme Bonaparte, Napoleon’s nephew, is nineteen. He serves in the army of Württemberg, a German kingdom, and wants to leave it so as not to risk fighting France. His father, the former king of Westphalia, entrusts the young man to Dumas: “To teach him France,” he says.\n\nDumas proposes to show him the island of Elba, where Napoleon was exiled in 1814. For a nephew of Napoleon, it is an obligatory pilgrimage. Each brings a thousand francs, and a German valet comes along. They will go home when the purse runs dry.\n\nThe two men head for Livorno, the great port of Tuscany, which Dumas judges one of the most boring towns in the world. But no ship is sailing for Elba.\n\nOn the quay, the prince spots a two-oared rowing boat named Duc-de-Reichstadt, after the title held by Napoleon’s son, who died in 1832. He jumps in. Dumas hesitates: the trip means some sixty miles in a flat-bottomed boat. Then he follows the prince.\n\nAt sea, a storm rolls in from Corsica. For nearly three hours, Dumas writes, the boat is tossed by waves of “fifteen feet”, about five metres. They reach Portoferraio, the port of Elba, the next day, soaked but alive.\n\n━━━━━━━━━━\n\nA TOUR OF THE ISLAND, AND A PROMISE\n\nAfter Elba, they go hunting partridges on Pianosa, a flat island nearby. A man lends them his dog. He points to a sugarloaf rock in the distance: over there, he says, the island is full of wild goats.\n\nDumas asks its name: “The island of Monte-Cristo.” He says it is the first time he has ever heard the name.\n\nThe next day, the boat, guns in hand, heads for the island under a perfect sky. Dumas sees it grow on the horizon “like the giant Adamastor”, the sea monster of Portuguese poets.\n\nAn island with no inhabitants, where ships dock without health papers, is suspect. Anyone who lands there must sit out a quarantine, a period of isolation against plague. People then say he is “in contumacy”.\n\nHere the quarantine wins out. A rower halts the boat a few oar strokes from the shore: landing means five or six days of quarantine on the way back. The two men give up and sail around the island without setting foot on it.\n\nDumas promises, “in memory of this voyage”, to give the island’s name to a novel one day. The prince agrees, on condition that he receive the very first copy of the novel when it comes out.\n\nThe novel is born in Paris around 1843. Publishers ask Dumas for a book about Paris with a plot.\n\nHe starts from an anecdote taken from police archives, which he finds “simply stupid” as it stands. His collaborator Auguste Maquet persuades him to tell the hero’s youth and his prison years.\n\nThe novel runs as a newspaper serial in Paris from 1844. In it, Cardinal Spada’s treasure lies hidden in “the caves of the small island of Monte Cristo”.\n\nThe hero lands there on the pretext of hunting goats. The treasure is invented. The goats, however, are real.\n\n━━━━━━━━━━\n\nAFTER DUMAS, THE ISLAND CHANGES HANDS\n\nThe novel makes the rock famous, but the island changes too. In 1850, according to a press article from 1921, the Grand Duchy of Tuscany sends four soldiers and a corporal from Elba. Then a Frenchman from Livorno settles there and builds two houses.\n\nAround the middle of the century, an Englishman leases the island, lays out gardens and digs basins, before vanishing from the story in his turn. In 1861, Italy unites: the island passes to the Italian state.\n\nA Tuscan visionary is said to have lived in one of its caves, convinced he bore the stigmata. In 1875, the island becomes a farm colony attached to the penal settlement on Pianosa.\n\nIn 1889, a marquis who loved sport and mountaineering leases the island and spends heavily there. Then the king of Italy turns it into a hunting reserve. Before the First World War, the king and queen spent, the paper says, “some of their happiest hours” there.\n\nIn 1921, a rumour even claims that the American president Woodrow Wilson had bought it for his retirement. The paper calls the story “absurd”: the island belongs to the Italian state and is not for sale.\n\n━━━━━━━━━━\n\nA NATURE RESERVE, AND A NAME THAT BECAME FAMOUS\n\nMontecristo is today a nature reserve of the Italian state, since 1971. It is part of the national park of the Tuscan archipelago. Visits are strictly limited, and the wild goats Dumas wanted to hunt still live there.\n\nThe novel, meanwhile, has gone around the world. The name of an almost unknown rock now stands for a hero of revenge, for films, cigars, and dozens of towns and restaurants. Dumas gave the island to his hero without ever setting foot on it, fearing five days of quarantine.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe 1842 voyage is known only from Dumas, who tells it years later in his Causeries. He casts himself as the hero of his own story: the exact date, the dialogue and the promise to the prince are not confirmed by any other text read here.\n\nTranchot’s plan, dated December 1790, is a direct witness to the island before Dumas. Repetti, in 1835, summarizes older documents, such as the bulls, without reproducing them in full.\n\nFor the second half of the nineteenth century, the source is a press article from 1921, itself taken from an unidentified Italian newspaper. Its dates, including the visionary’s stay “between 1860 and 1875”, call for caution.\n\nSources: Plan de l’isle de Monte Cristo, J.-J. Tranchot (1790) · Dizionario geografico, E. Repetti (1835) · Causeries, A. Dumas (1860) · The Count of Monte Cristo, A. Dumas (1844-1846) · Ashburton Guardian (1921).\nImage: Jean-Joseph Tranchot and Jean Daubigny, Plan de l’isle de Monte Cristo, 1790, BnF, Maps and Plans (public domain).",
+ "annee": 1842
 }

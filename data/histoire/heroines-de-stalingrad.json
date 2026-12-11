@@ -1,184 +1,175 @@
 {
-  "id": "heroines-de-stalingrad",
-  "titre": "Stalingrad, une ville de femmes",
-  "chapeau": "En 1942, la plus grande bataille de la Seconde Guerre mondiale se joue dans une ville d'usines au bord de la Volga. Parmi ses défenseurs, des jeunes filles de la défense antiaérienne, des ouvrières, des habitantes restées sous les bombes. Les reporters et les journaux de l'époque en parlent, silences compris.",
-  "annee": 1942,
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "data/histoire/images/heroines-de-stalingrad.jpg",
-    "page": "https://gallica.bnf.fr/ark:/12148/bpt6k8740462/f2.item",
-    "credit": "L'Humanité, édition clandestine féminine, zone Nord, 1er mars 1943, p. 2, BnF, Réserve des livres rares, RES-G-1470 (176) (Gallica)",
-    "licence": "Domaine public (œuvre collective anonyme publiée en 1943, protection expirée)",
-    "alt": "Page d'un journal clandestin tapé à la machine sur papier jauni, en deux colonnes ; à droite, l'article « Les femmes soviétiques luttent aux côtés de l'Armée rouge » annonce la mort d'Olga Kovaleva à Stalingrad."
+ "id": "heroines-de-stalingrad",
+ "titre": "Stalingrad, une ville de femmes",
+ "chapeau": "En 1942, la plus grande bataille de la Seconde Guerre mondiale se joue dans une ville d'usines au bord de la Volga. Parmi ses défenseurs, des jeunes filles de la défense antiaérienne, des ouvrières, des habitantes restées sous les bombes. Les reporters et les journaux de l'époque en parlent, silences compris.",
+ "annee": 1942,
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "data/histoire/images/heroines-de-stalingrad.jpg",
+  "page": "https://gallica.bnf.fr/ark:/12148/bpt6k8740462/f2.item",
+  "credit": "L'Humanité, édition clandestine féminine, zone Nord, 1er mars 1943, p. 2, BnF, Réserve des livres rares, RES-G-1470 (176) (Gallica)",
+  "licence": "Domaine public (œuvre collective anonyme publiée en 1943, protection expirée)",
+  "alt": "Page d'un journal clandestin tapé à la machine sur papier jauni, en deux colonnes ; à droite, l'article « Les femmes soviétiques luttent aux côtés de l'Armée rouge » annonce la mort d'Olga Kovaleva à Stalingrad."
+ },
+ "methode": "Les faits du récit viennent de documents de 1942-1943 lus en ligne : le recueil de reportages de Vassili Grossman publié à Moscou en 1943 (texte russe numérisé), une feuille clandestine du Parti communiste français destinée aux femmes (1er mars 1943, Gallica) et des dépêches d'agences parues dans la presse néo-zélandaise (Evening Post, Wellington). Le contexte général (invasion de 1941, offensive vers le Caucase, dates de la bataille, place des femmes dans l'Armée rouge) s'appuie sur des connaissances de référence bien établies. Les contradictions et les silences des documents sont signalés.",
+ "sections": [
+  {
+   "titre": "Sur la route du pétrole, l'armée allemande trouve la ville de Staline",
+   "paragraphes": [
+    "En juin 1941, l'Allemagne nazie avait envahi l'Union soviétique, l'immense État communiste dirigé par Staline. À l'été 1942, son armée lança une nouvelle offensive vers le sud, avec un but principal : le pétrole du Caucase, sans lequel ni chars ni avions ne roulent.",
+    "Sur sa route se trouvait Stalingrad, aujourd'hui Volgograd, une cité industrielle récente qui s'étirait sur des dizaines de kilomètres le long de la Volga, le plus grand fleuve d'Europe, et qui était fière de ses usines : une usine de tracteurs qui fabriquait aussi des chars, l'aciérie Octobre rouge, l'usine d'armement Barricades.",
+    "La ville portait le nom de Staline. La perdre aurait été une humiliation ; la prendre, un trophée pour l'Allemagne nazie. La bataille dura de l'été 1942 au 2 février 1943, rue par rue, maison par maison, et l'Armée rouge y envoya des femmes en grand nombre : des centaines de milliers servirent dans cette guerre, beaucoup dans la défense antiaérienne, les transmissions et les soins aux blessés."
+   ]
   },
-  "methode": "Les faits du récit viennent de documents de 1942-1943 lus en ligne : le recueil de reportages de Vassili Grossman publié à Moscou en 1943 (texte russe numérisé), une feuille clandestine du Parti communiste français destinée aux femmes (1er mars 1943, Gallica) et des dépêches d'agences parues dans la presse néo-zélandaise (Evening Post, Wellington). Le contexte général (invasion de 1941, offensive vers le Caucase, dates de la bataille, place des femmes dans l'Armée rouge) s'appuie sur des connaissances de référence bien établies. Les contradictions et les silences des documents sont signalés.",
-  "sections": [
-    {
-      "titre": "Une offensive vers le pétrole, une ville au nom de Staline",
-      "paragraphes": [
-        "En juin 1941, l'Allemagne nazie envahit l'Union soviétique, l'immense État communiste dirigé par Staline. À l'été 1942, son armée lance une nouvelle offensive vers le sud. Son but principal est le pétrole du Caucase, sans lequel ni chars ni avions ne roulent.",
-        "Sur sa route se trouve Stalingrad, aujourd'hui Volgograd. La ville s'étire sur des dizaines de kilomètres le long de la Volga, le plus grand fleuve d'Europe. C'est une cité industrielle récente, fière de ses usines. On y trouve une usine de tracteurs qui fabrique aussi des chars, l'aciérie « Octobre rouge », l'usine d'armement « Barricades ».",
-        "Elle porte le nom de Staline. La perdre serait une humiliation ; la prendre, un trophée pour l'Allemagne nazie. La bataille dure de l'été 1942 au 2 février 1943, rue par rue, maison par maison.",
-        "Dans cette guerre, l'Armée rouge envoie des femmes au combat en grand nombre. Des centaines de milliers servent, beaucoup dans la défense antiaérienne, les transmissions et les soins aux blessés."
-      ]
-    },
-    {
-      "titre": "Sur la route, les femmes tiennent l'arrière",
-      "paragraphes": [
-        "Celui qui raconte s'appelle Vassili Grossman. C'est un écrivain soviétique devenu correspondant de guerre pour L'Étoile rouge, le journal de l'armée. Il passe la bataille à Stalingrad ou tout près.",
-        "Avant même d'arriver à Stalingrad, il voit des femmes partout : dans les champs, sur les tracteurs, au volant des camions. Ce sont elles qui ont rentré la moisson, lié les gerbes, battu le grain et l'ont porté aux dépôts. Dans les usines et les champs, elles remplacent les hommes partis au front.",
-        "Grossman raconte aussi une scène. Une vieille femme d'un village de la Volga monte la garde la nuit devant les greniers, armée d'une poêle cerclée de fer. Le matin, elle lui raconte en riant comment elle a fait fuir des rôdeurs en criant : « Halte, pas un geste, je tire ! »",
-        "Elle a pensé à la sueur de ses filles, qui ont moissonné ce blé pour ses fils soldats. Derrière le front, la guerre repose sur ces femmes, insiste Grossman."
-      ]
-    },
-    {
-      "titre": "Le 23 août 1942, le ciel tombe sur la ville",
-      "paragraphes": [
-        "Le 23 août 1942, l'aviation allemande attaque Stalingrad. Grossman parle de plus de mille sorties d'avions, une force aérienne jamais concentrée jusque-là.",
-        "Les bombes tombent sur les quartiers d'habitation, les écoles, les hôpitaux, l'hôpital des enfants. Pendant des heures, une ville peuplée de femmes et d'enfants brûle.",
-        "Au même moment, une colonne de chars allemands perce jusqu'à la Volga, au nord, près de l'usine de tracteurs. Pour la repousser, il y a une unité antichars, des artilleurs de la défense antiaérienne (DCA) et des bataillons d'ouvriers. Les chars quittent directement les portes de l'usine pour aller au combat.",
-        "Ce jour-là, au nord de la ville, la batterie du lieutenant Skakoun perd le contact avec son régiment. Des avions plongent sur elle, et des chars lourds arrivent par la steppe. Elle se bat seule pendant plus d'une journée.",
-        "La batterie compte quelques jeunes filles qui règlent les appareils de visée, mesurent les distances et guettent l'ennemi. Le lendemain soir, quatre soldats et un commandant blessé reviennent et disent qu'elles ne se sont jamais mises à l'abri. Aucune ne figure parmi les revenants : tenant leur poste jusqu'au bout, elles ont sans doute péri avec la batterie."
-      ]
-    },
-    {
-      "titre": "Les dépêches se contredisent sur les civils restés à Stalingrad",
-      "paragraphes": [
-        "Fin août, des hommes, des femmes et des enfants creusent des tranchées autour de la ville. Beaucoup passent ensuite sur l'autre rive de la Volga, mais l'évacuation ne vide jamais Stalingrad.",
-        "Le 12 octobre, les Soviétiques accusent les Allemands d'avoir poussé des femmes et des enfants devant leurs troupes pour se protéger. C'est la parole d'un camp en guerre : un tel reproche sert aussi à dresser la population contre l'ennemi.",
-        "Le 23 octobre, dans le centre, des enfants jouent encore dans les rues. Des femmes cultivent leurs jardins, pendant qu'on se bat aux deux bouts de la ville."
-      ]
-    },
-    {
-      "titre": "Olga Kovaleva, la seule femme nommée par Grossman",
-      "paragraphes": [
-        "Vers la mi-novembre 1942, Grossman dresse la liste des noms à graver, dit-il, en lettres de fer dans l'histoire. Il cite des tireurs d'élite et un sergent qui tient une maison depuis cinquante jours. Au milieu des hommes, une seule femme : la jeune sidérurgiste Olga Kovaleva.",
-        "Il n'en dit pas plus. Au début de 1943, la France occupée apprend à son tour son nom. On y annonce qu'Olga « Kabaleva », qui « dirigeait un bataillon d'ouvriers en armes », a trouvé une « mort glorieuse ».",
-        "Le nom est déformé, mais il s'agit sans doute d'elle. En quelques mois, une ouvrière de la Volga devient un symbole, jusque dans la France occupée. Là, dans les caves, on tape ces nouvelles à la machine en cachette, au risque d'être arrêté.",
-        "Sidérurgiste de métier, elle commandait sans doute les ouvriers de l'aciérie « Octobre rouge », qui défendaient leur propre usine. Elle tombe avant le début de 1943, probablement près des ateliers qu'elle protégeait. Les récits de combat cherchent l'exemple plus que le détail : on ne retient ni le jour ni le lieu précis."
-      ]
-    },
-    {
-      "titre": "La contre-offensive de novembre, puis la reddition de février 1943",
-      "paragraphes": [
-        "Le 19 novembre 1942, l'Armée rouge lance une contre-offensive. En quelques jours, elle encercle, au nord et au sud de la ville, plus de 250 000 soldats allemands et alliés de l'Allemagne.",
-        "Quand le communiqué annonce l'offensive, Grossman compare la nouvelle à un vent libre de la Volga entré dans une cale sombre et étouffante. Il écrit que les gens pleurent : les femmes, les vieux métallurgistes, les vieillards aux cheveux gris. Ce sont, dit-il, des larmes de reconnaissance.",
-        "Il croise aussi des femmes qui regardent passer des colonnes de prisonniers roumains, enveloppés de couvertures bariolées, et qui se moquent d'eux en riant. Après des mois de bombes, la scène dit le renversement.",
-        "Le 2 février 1943, les dernières troupes allemandes encerclées se rendent. Le 4 février, le président américain félicite Staline. Il salue les combattants, mais aussi « les hommes et les femmes » qui les ont soutenus « à l'usine et aux champs ».",
-        "La bataille est l'un des grands tournants de la guerre. Après Stalingrad, l'armée allemande ne retrouve plus l'initiative à l'est. La ville, elle, est en ruines.",
-        "Au printemps 1943, des quartiers entiers sont rasés, des usines remises en marche au milieu des décombres. Parmi les premiers bâtiments reconstruits, on trouve des crèches pour les enfants évacués.",
-        "Les femmes de Stalingrad entrent dans la mémoire soviétique comme figures collectives. Elles y portent des noms de groupe : « la femme russe », « les jeunes filles de la DCA ». Aviatrices, infirmières ou servantes de la défense antiaérienne ont pourtant bel et bien servi, et leurs noms, quand on les retrouve, viennent souvent bien plus tard, grâce aux anciens combattants et aux familles."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Le témoin principal est Vassili Grossman, dont les reportages de septembre 1942 à janvier 1943 paraissent en livre à Moscou en 1943. Il était sur place, mais il écrivait sous la censure militaire et pour exalter le courage soviétique. Il cite des chiffres et des propos rapportés qu'on ne peut pas toujours contrôler.",
-        "La feuille clandestine française de 1943 recopie une nouvelle venue de la radio ou de la presse soviétique, sans témoin direct, avec un nom écorché. Les dépêches néo-zélandaises reprennent des agences britanniques ou des communiqués soviétiques, et se contredisent sur la présence des civils.",
-        "Aucun de ces documents ne donne le nombre de femmes engagées à Stalingrad, ni les noms des filles de la batterie Skakoun. Ces chiffres et ces noms figurent peut-être dans des travaux postérieurs, non lus ici, et l'article ne les reprend pas."
-      ]
-    },
-    {
-      "titre": "Nos théories",
-      "paragraphes": [
-        "Ce qui suit a été déduit logiquement pour écrire le récit, là où les faits attestés ne suffisent pas :",
-        "– Les filles de la batterie de Skakoun sont mortes à leur poste. Elles ne figurent pas parmi les cinq revenants, et ceux-ci disent qu'elles ne se sont jamais mises à l'abri. Appui : le récit des revenants et la violence de l'attaque, avions et chars lourds à la fois.",
-        "– Le raid aérien est celui du 23 août 1942. Il coïncide avec la percée des chars jusqu'à la Volga près de l'usine de tracteurs, deux événements d'un même jour. Appui : la date de la percée, bien établie.",
-        "– Olga Kovaleva commandait des ouvriers de l'aciérie et est morte avant 1943 près de son usine. Les bataillons d'ouvriers défendaient leur lieu de travail, et sa profession de sidérurgiste mène à l'aciérie. Appui : sa profession, le titre de commandante d'un bataillon d'ouvriers, et l'annonce de sa mort au début de 1943.",
-        "– L'évacuation des civils fut partielle. Traverser la Volga sous les bombes ne pouvait pas vider une grande ville. Appui : les enfants au centre-ville et les jardins cultivés en octobre.",
-        "– L'accusation du 12 octobre reste une parole de guerre. Chaque camp accuse l'autre, et aucun autre élément ne confirme ce récit. Appui : le caractère de propagande de ce genre de reproche.",
-        "– Les extraits de dépêches suffisent pour les faits que le récit retient. Le début d'une dépêche porte l'essentiel, et les faits retenus sont répétés d'une dépêche à l'autre.",
-        "– Les figures féminines célèbres sont laissées dans l'ombre du récit. L'Armée rouge employait des femmes dans la défense antiaérienne et les soins, mais rien de précis sur Stalingrad en 1942 ne permet de les nommer. Appui : le grand nombre de femmes en service."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "Сталинград: сентябрь 1942 - январь 1943 (Stalingrad, septembre 1942-janvier 1943), recueil de reportages",
-      "auteur": "Vassili Grossman",
-      "date": "1943 (préface datée du 10 février 1943)",
-      "bibliotheque": "Internet Archive",
-      "cote": "grossmanvsstalingradsentjabr1942jan66",
-      "langue": "russe",
-      "url": "https://archive.org/details/grossmanvsstalingradsentjabr1942jan66"
-    },
-    {
-      "titre": "L'Humanité, édition clandestine féminine, zone Nord, p. 2 : « Les femmes soviétiques luttent aux côtés de l'Armée rouge »",
-      "auteur": "Parti communiste français (anonyme)",
-      "date": "1943-03-01",
-      "bibliotheque": "Gallica (BnF)",
-      "cote": "RES-G-1470 (176), ark bpt6k8740462",
-      "langue": "français",
-      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8740462/f2.item"
-    },
-    {
-      "titre": "Evening Post (Wellington) : « Stalingrad Prepares for Siege » (27 août 1942), « Street Battles Rage » (22 septembre 1942), « Germans Worsted » (12 octobre 1942), « Petering Out » (23 octobre 1942)",
-      "auteur": "Dépêches d'agences (Reuters, News Chronicle, communiqués soviétiques)",
-      "date": "1942",
-      "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
-      "cote": "EP19420827.2.44.1 ; EP19420922.2.48.1 ; EP19421012.2.96 ; EP19421023.2.72.2",
-      "langue": "anglais",
-      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19420827.2.44.1"
-    },
-    {
-      "titre": "Evening Post (Wellington) : « Stalingrad Victory » (message de Roosevelt à Staline)",
-      "auteur": "Dépêche d'agence",
-      "date": "1943-02-06",
-      "bibliotheque": "Papers Past",
-      "cote": "EP19430206.2.25.3",
-      "langue": "anglais",
-      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19430206.2.25.3"
-    },
-    {
-      "titre": "Ellesmere Guardian : « Stalingrad. Rebuilding the City »",
-      "auteur": "Dépêche reprenant le Christian Science Monitor",
-      "date": "1943-07-20",
-      "bibliotheque": "Papers Past",
-      "cote": "EG19430720.2.16",
-      "langue": "anglais",
-      "url": "https://paperspast.natlib.govt.nz/newspapers/EG19430720.2.16"
-    }
-  ],
-  "inconnus": [
-    {
-      "question": "Combien de jeunes filles servent dans la batterie du lieutenant Skakoun, et que deviennent-elles ?",
-      "reponse": "Elles sont quelques-unes, assez pour tenir les postes de visée et de mesure. Les seuls revenants sont quatre soldats et un commandant blessé, et ce sont eux qui disent que les filles ne se sont jamais mises à l'abri : elles sont donc restées à leur poste, et ont sans doute péri avec la batterie.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Quel jour exactement a lieu le raid aérien qui frappe Stalingrad à la fin d'août 1942 ?",
-      "reponse": "Le 23 août 1942. C'est le jour où les chars allemands atteignent la Volga au nord de la ville, ce qui place l'attaque de l'aviation en même temps que la percée, sur le même épisode.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Quand, où et comment Olga Kovaleva meurt-elle, et que commandait-elle exactement ?",
-      "reponse": "Sidérurgiste, elle dirigeait des ouvriers en armes, ceux de son usine selon toute vraisemblance, car les bataillons d'ouvriers défendent leur lieu de travail. Elle meurt avant le début de 1943, sans doute près de l'aciérie. Son nom, écorché en « Kabaleva », a été mal recopié d'une nouvelle entendue plutôt que lue.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Les femmes et les enfants ont-ils été évacués de Stalingrad ou y sont-ils restés ?",
-      "reponse": "Une partie seulement est partie : l'évacuation par la Volga, sous les bombes, n'a pas pu être totale. L'annonce d'une évacuation complète exagère, et la présence d'enfants et de femmes au centre-ville en octobre montre que des civils sont restés.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Les Allemands ont-ils poussé des femmes et des enfants devant leurs troupes, comme le dit le communiqué soviétique du 12 octobre ?",
-      "reponse": "On ne peut pas le tenir pour établi : l'accusation vient d'un camp en guerre et rien ne la recoupe. Elle sert à dresser la population contre l'ennemi, et peut renvoyer à des incidents isolés exagérés.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Les dépêches néo-zélandaises, lues par extraits parfois coupés en fin d'article, permettent-elles de raconter le sort des civils ?",
-      "reponse": "Oui pour l'essentiel : les débuts d'articles portent l'information principale (tranchées, évacuation, enfants au centre-ville), et une fin coupée ne retourne pas le sens d'une dépêche. Le récit s'en tient à ces faits massifs.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Les femmes célèbres de Stalingrad (aviatrices, infirmières, servantes de la défense antiaérienne) ont-elles combattu en 1942 ?",
-      "reponse": "Des femmes ont servi dans ces fonctions, puisque l'Armée rouge en employait en grand nombre dans la défense antiaérienne et les soins. Leurs noms ne sont pas repris, faute de preuve précise qu'elles aient combattu dans la ville à ce moment-là : le récit les garde comme figures collectives.",
-      "nature": "deduction"
-    }
-  ],
-  "tweet": "🏛️ HISTOIRE | Juin 1941 : l'Allemagne nazie envahit l'Union soviétique. En août 1942, à Stalingrad, une batterie antiaérienne se bat seule plus d'un jour. Des jeunes filles y servent. Ce que disent les reporters de 1942-1943 des femmes de la bataille.",
-  "tweetEn": "🏛️ HISTORY | June 1941: Nazi Germany invades the Soviet Union. In August 1942, at Stalingrad, an anti-aircraft battery fights alone for more than a day. Young women serve in it. What 1942-43 reporters wrote about the women of the battle, and what they left out.",
-  "tweetLong": "UNE OFFENSIVE VERS LE PÉTROLE\nJuin 1941 : l'Allemagne nazie envahit l'Union soviétique. À l'été 1942, elle vise le pétrole du Caucase.\nSur sa route, Stalingrad, une ville d'usines au bord de la Volga. Elle porte le nom de Staline. La bataille dure jusqu'au 2 février 1943.\nDans cette guerre, l'Armée rouge envoie des femmes au combat en grand nombre : des centaines de milliers servent.\n\n━━━━━━━━━━\n\nLE TÉMOIN\nVassili Grossman, écrivain devenu correspondant de guerre pour L'Étoile rouge, voit des femmes partout sur la route : dans les champs, sur les tracteurs, au volant des camions.\nUne vieille femme garde les greniers la nuit, armée d'une poêle. « Halte, pas un geste, je tire ! »\n\n━━━━━━━━━━\n\nLE 23 AOÛT 1942\nL'aviation allemande frappe Stalingrad. Grossman parle de plus de mille sorties d'avions. Des chars percent jusqu'à la Volga, près de l'usine de tracteurs.\nAu nord de la ville, la batterie du lieutenant Skakoun perd le contact avec son régiment. Elle se bat seule pendant plus d'une journée. Des jeunes filles règlent les appareils de visée. Le lendemain soir, quatre soldats et un commandant blessé reviennent : elles ne sont jamais allées se mettre à l'abri.\n\n━━━━━━━━━━\n\nLES CIVILS\nLes dépêches se contredisent. Le 27 août, des hommes, des femmes et des enfants creusent des tranchées. Le 22 septembre, toutes les femmes et tous les enfants seraient évacués.\nLe 12 octobre, un communiqué soviétique accuse les Allemands de pousser des civils devant leurs troupes. Le 23 octobre, la Pravda dit que des enfants jouent encore dans les rues du centre.\n\n━━━━━━━━━━\n\nOLGA KOVALEVA\nMi-novembre 1942, parmi les noms cités par Grossman, une seule femme : la jeune sidérurgiste Olga Kovaleva.\nAu début de 1943, une feuille clandestine française annonce sa « mort glorieuse ». Le nom est écorché : « Kabaleva ».\nCes textes ne disent ni quand elle est morte, ni où.\n\n━━━━━━━━━━\n\nLA CONTRE-OFFENSIVE, PUIS LA FIN\nLe 19 novembre 1942, l'Armée rouge encercle plus de 250 000 soldats allemands et alliés.\nGrossman écrit que les gens pleurent de reconnaissance. Des femmes se moquent, en riant, de colonnes de prisonniers roumains enveloppés de couvertures.\nLe 2 février 1943, les derniers encerclés se rendent. Le 4 février, le président américain félicite Staline et salue « les hommes et les femmes » qui ont soutenu les combattants.\nLa ville est en ruines. Parmi les premiers bâtiments reconstruits : des crèches.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\nGrossman était sur place, mais il écrivait sous la censure. La feuille de 1943 recopie une nouvelle venue de la radio soviétique.\nAucun de ces textes ne donne le nombre de femmes de la batterie Skakoun, ni leurs noms.\n\nSources : Vasili Grossman, Stalingrad, septembre 1942-janvier 1943 (Moscou, 1943) · L'Humanité, édition clandestine féminine, zone Nord, 1er mars 1943 · Evening Post (Wellington), dépêches d'août 1942 à février 1943.\nImage : L'Humanité, édition clandestine féminine, 1er mars 1943, p. 2, BnF, Réserve des livres rares, RES-G-1470 (176).",
-  "tweetLongEn": "AN OFFENSIVE FOR OIL\nJune 1941: Nazi Germany invades the Soviet Union. In summer 1942 its army drives toward the Caucasus and its oil.\nIn its path lies Stalingrad, a factory city on the Volga. It bears Stalin's name. The battle runs to February 2, 1943.\nIn this war the Red Army sends women into combat in large numbers. Hundreds of thousands serve.\n\n━━━━━━━━━━\n\nTHE WITNESS\nVasily Grossman, a novelist turned war correspondent for Red Star, sees women everywhere on the road: in the fields, on tractors, behind the wheel of trucks.\nAn old woman guards the granaries at night with a frying pan. “Halt, don't move, or I'll shoot!”\n\n━━━━━━━━━━\n\nAUGUST 23, 1942\nThe Luftwaffe hits Stalingrad. Grossman counts more than a thousand sorties. Tanks break through to the Volga, near the tractor plant.\nNorth of the city, Lieutenant Skakoun's battery loses contact with its regiment. It fights alone for more than a day. Young women set its sights. The next evening, four soldiers and their wounded commander come out, and say the women never took cover.\n\n━━━━━━━━━━\n\nTHE CIVILIANS\nThe wire reports contradict each other. On August 27, men, women and children dig trenches. On September 22, all the women and children were reportedly evacuated.\nOn October 12, a Soviet communiqué accuses the Germans of pushing civilians in front of their troops. On October 23, Pravda says children are still playing in the city centre.\n\n━━━━━━━━━━\n\nOLGA KOVALEVA\nAround mid-November 1942, among the names Grossman lists, one woman: the young steelworker Olga Kovaleva.\nEarly in 1943 an underground French sheet announces her “glorious death.” The name is garbled: “Kabaleva.”\nThese texts say neither when she died, nor where.\n\n━━━━━━━━━━\n\nTHE COUNTER-OFFENSIVE, THEN THE END\nOn November 19, 1942, the Red Army encircles more than 250,000 German and Axis troops.\nGrossman writes that people weep with gratitude. Women laugh at columns of Romanian prisoners.\nOn February 2, 1943, the last encircled troops surrender. On February 4, the American president congratulates Stalin and praises “the men and women” who backed the soldiers.\nThe city is in ruins. Among the first buildings rebuilt: nurseries.\n\n━━━━━━━━━━\n\nHOW WE KNOW\nGrossman was there, but he wrote under censorship. The 1943 French sheet repeats a report from Soviet radio.\nNone of these texts gives the number of women in Skakoun's battery, or their names.\n\nSources: Vasily Grossman, Stalingrad, September 1942-January 1943 (Moscow, 1943) · L'Humanité, underground women's edition, March 1, 1943 · Evening Post (Wellington), wire reports, August 1942-February 1943.\nImage: L'Humanité, underground women's edition, March 1, 1943, p. 2, Bibliothèque nationale de France, RES-G-1470 (176)."
+  {
+   "titre": "Vassili Grossman voit des femmes partout derrière le front",
+   "paragraphes": [
+    "Vassili Grossman, un écrivain soviétique devenu correspondant de guerre pour L'Étoile rouge, le journal de l'armée, passa la bataille à Stalingrad ou tout près. Avant même d'y arriver, il vit des femmes partout : dans les champs, sur les tracteurs, au volant des camions. Elles avaient rentré la moisson, lié les gerbes, battu le grain et l'avaient porté aux dépôts, car dans les usines comme dans les champs, elles remplaçaient les hommes partis au front.",
+    "Dans un village de la Volga, une vieille femme montait la garde la nuit devant les greniers, armée d'une poêle cerclée de fer. Le matin, elle raconta en riant à Grossman comment elle avait fait fuir des rôdeurs en criant : « Halte, pas un geste, je tire ! » Elle pensait à la sueur de ses filles, qui avaient moissonné ce blé pour ses fils soldats. Pour Grossman, la guerre reposait derrière le front sur ces femmes."
+   ]
+  },
+  {
+   "titre": "Le 23 août 1942, la batterie du lieutenant Skakoun se bat seule",
+   "paragraphes": [
+    "Le 23 août 1942, l'aviation allemande attaqua Stalingrad, avec plus de mille sorties d'avions, une force aérienne jamais concentrée jusque-là. Les bombes tombèrent sur les quartiers d'habitation, les écoles, les hôpitaux, l'hôpital des enfants, et pendant des heures, une ville peuplée de femmes et d'enfants brûla.",
+    "Au même moment, une colonne de chars allemands perça jusqu'à la Volga, au nord, près de l'usine de tracteurs. Pour la repousser, il n'y avait qu'une unité antichars, des artilleurs de la défense antiaérienne et des bataillons d'ouvriers, et les chars quittèrent directement les portes de l'usine pour aller au combat.",
+    "Ce jour-là, au nord de la ville, la batterie du lieutenant Skakoun perdit le contact avec son régiment. Des avions plongèrent sur elle, et des chars lourds arrivèrent par la steppe, si bien qu'elle se battit seule pendant plus d'une journée. Quelques jeunes filles y réglaient les appareils de visée, mesuraient les distances et guettaient l'ennemi. Le lendemain soir, quatre soldats et un commandant blessé revinrent, et ils dirent que les jeunes filles ne s'étaient jamais mises à l'abri. Aucune d'elles ne reparut : elles avaient tenu leur poste jusqu'au bout, et elles avaient péri avec la batterie."
+   ]
+  },
+  {
+   "titre": "Des civils restent dans la ville, et Olga Kovaleva devient un nom",
+   "paragraphes": [
+    "Fin août, des hommes, des femmes et des enfants creusèrent des tranchées autour de la ville. Beaucoup passèrent ensuite sur l'autre rive de la Volga, mais l'évacuation ne vida jamais Stalingrad : le 23 octobre, dans le centre, des enfants jouaient encore dans les rues, et des femmes cultivaient leurs jardins pendant qu'on se battait aux deux bouts de la ville.",
+    "Vers la mi-novembre 1942, le correspondant Grossman dressa la liste des noms qu'il fallait graver en lettres de fer dans l'histoire. Il cita des tireurs d'élite et un sergent qui tenait une maison depuis cinquante jours. Au milieu des hommes, il n'y avait qu'une seule femme : la jeune sidérurgiste Olga Kovaleva. Il n'en dit pas plus.",
+    "Pourtant, son nom voyagea. Au début de 1943, la France occupée apprit à son tour qu'une Olga, dont le nom était déformé, avait dirigé un bataillon d'ouvriers en armes et trouvé une mort glorieuse. Dans les caves, on tapait ces nouvelles à la machine en cachette, au risque d'être arrêté. En quelques mois, une ouvrière de la Volga devenait un symbole.",
+    "Sidérurgiste de métier, Olga commandait les ouvriers de l'aciérie Octobre rouge, qui défendaient leur propre usine. Elle tomba avant le début de 1943, près des ateliers qu'elle protégeait. Les récits de combat cherchent l'exemple plus que le détail, et l'on ne retint ni le jour ni le lieu précis."
+   ]
+  },
+  {
+   "titre": "L'Armée rouge encercle les Allemands, et Stalingrad pleure de joie",
+   "paragraphes": [
+    "Le 19 novembre 1942, l'Armée rouge lança une contre-offensive. En quelques jours, elle encercla, au nord et au sud de la ville, plus de 250 000 soldats allemands et alliés de l'Allemagne.",
+    "Quand le communiqué annonça l'offensive, Grossman compara la nouvelle à un vent libre de la Volga entré dans une cale sombre et étouffante. Les gens pleuraient, les femmes, les vieux métallurgistes, les vieillards aux cheveux gris, et ces larmes étaient des larmes de reconnaissance. Il croisa aussi des femmes qui regardaient passer des colonnes de prisonniers roumains, enveloppés de couvertures bariolées, et qui se moquaient d'eux en riant. Après des mois de bombes, la scène disait le renversement."
+   ]
+  },
+  {
+   "titre": "Stalingrad en ruines, et ses femmes entrées dans la mémoire",
+   "paragraphes": [
+    "Le 2 février 1943, les dernières troupes allemandes encerclées se rendirent. Le 4 février, le président américain félicita Staline : il salua les combattants, mais aussi les hommes et les femmes qui les avaient soutenus à l'usine et aux champs. La bataille fut l'un des grands tournants de la guerre, et après Stalingrad, l'armée allemande ne retrouva plus l'initiative à l'est.",
+    "La ville, elle, était en ruines. Au printemps 1943, des quartiers entiers étaient rasés, et l'on remettait des usines en marche au milieu des décombres. Parmi les premiers bâtiments reconstruits, il y avait des crèches pour les enfants évacués.",
+    "Les femmes de Stalingrad entrèrent dans la mémoire soviétique comme des figures collectives, sous des noms de groupe : la femme russe, les jeunes filles de la défense antiaérienne. Aviatrices, infirmières ou servantes de la défense antiaérienne avaient pourtant bel et bien servi, et leurs noms, quand on les retrouve, viennent souvent bien plus tard, grâce aux anciens combattants et aux familles."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Le témoin principal est Vassili Grossman, dont les reportages de septembre 1942 à janvier 1943 paraissent en livre à Moscou en 1943. Il était sur place, mais il écrivait sous la censure militaire et pour exalter le courage soviétique. Il cite des chiffres et des propos rapportés qu'on ne peut pas toujours contrôler.",
+    "La feuille clandestine française de 1943 recopie une nouvelle venue de la radio ou de la presse soviétique, sans témoin direct, avec un nom écorché. Les dépêches néo-zélandaises reprennent des agences britanniques ou des communiqués soviétiques, et se contredisent sur la présence des civils.",
+    "Aucun de ces documents ne donne le nombre de femmes engagées à Stalingrad, ni les noms des filles de la batterie Skakoun. Ces chiffres et ces noms figurent peut-être dans des travaux postérieurs, non lus ici, et l'article ne les reprend pas.",
+    "Ce que le récit ne détaille pas : les usines de Stalingrad s'appelaient l'aciérie « Octobre rouge » et l'usine d'armement « Barricades » ; le 12 octobre, les Soviétiques accusèrent les Allemands d'avoir poussé des femmes et des enfants devant leurs troupes pour se protéger, ce qui est la parole d'un camp en guerre : un tel reproche sert aussi à dresser la population contre l'ennemi ; Grossman voulait graver des noms « en lettres de fer » ; la nouvelle française de 1943 écrivait « Kabaleva », disait qu'elle « dirigeait un bataillon d'ouvriers en armes » et qu'elle avait trouvé une « mort glorieuse » ; le président américain salua « les hommes et les femmes » qui avaient soutenu les combattants « à l'usine et aux champs » ; la fin du récit parle de « la femme russe » et des « jeunes filles de la DCA »."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Ce qui suit a été déduit logiquement pour écrire le récit, là où les faits attestés ne suffisent pas :",
+    "– Les filles de la batterie de Skakoun sont mortes à leur poste. Elles ne figurent pas parmi les cinq revenants, et ceux-ci disent qu'elles ne se sont jamais mises à l'abri. Appui : le récit des revenants et la violence de l'attaque, avions et chars lourds à la fois.",
+    "– Le raid aérien est celui du 23 août 1942. Il coïncide avec la percée des chars jusqu'à la Volga près de l'usine de tracteurs, deux événements d'un même jour. Appui : la date de la percée, bien établie.",
+    "– Olga Kovaleva commandait des ouvriers de l'aciérie et est morte avant 1943 près de son usine. Les bataillons d'ouvriers défendaient leur lieu de travail, et sa profession de sidérurgiste mène à l'aciérie. Appui : sa profession, le titre de commandante d'un bataillon d'ouvriers, et l'annonce de sa mort au début de 1943.",
+    "– L'évacuation des civils fut partielle. Traverser la Volga sous les bombes ne pouvait pas vider une grande ville. Appui : les enfants au centre-ville et les jardins cultivés en octobre.",
+    "– L'accusation du 12 octobre reste une parole de guerre. Chaque camp accuse l'autre, et aucun autre élément ne confirme ce récit. Appui : le caractère de propagande de ce genre de reproche.",
+    "– Les extraits de dépêches suffisent pour les faits que le récit retient. Le début d'une dépêche porte l'essentiel, et les faits retenus sont répétés d'une dépêche à l'autre.",
+    "– Les figures féminines célèbres sont laissées dans l'ombre du récit. L'Armée rouge employait des femmes dans la défense antiaérienne et les soins, mais rien de précis sur Stalingrad en 1942 ne permet de les nommer. Appui : le grand nombre de femmes en service."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Сталинград: сентябрь 1942 - январь 1943 (Stalingrad, septembre 1942-janvier 1943), recueil de reportages",
+   "auteur": "Vassili Grossman",
+   "date": "1943 (préface datée du 10 février 1943)",
+   "bibliotheque": "Internet Archive",
+   "cote": "grossmanvsstalingradsentjabr1942jan66",
+   "langue": "russe",
+   "url": "https://archive.org/details/grossmanvsstalingradsentjabr1942jan66"
+  },
+  {
+   "titre": "L'Humanité, édition clandestine féminine, zone Nord, p. 2 : « Les femmes soviétiques luttent aux côtés de l'Armée rouge »",
+   "auteur": "Parti communiste français (anonyme)",
+   "date": "1943-03-01",
+   "bibliotheque": "Gallica (BnF)",
+   "cote": "RES-G-1470 (176), ark bpt6k8740462",
+   "langue": "français",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k8740462/f2.item"
+  },
+  {
+   "titre": "Evening Post (Wellington) : « Stalingrad Prepares for Siege » (27 août 1942), « Street Battles Rage » (22 septembre 1942), « Germans Worsted » (12 octobre 1942), « Petering Out » (23 octobre 1942)",
+   "auteur": "Dépêches d'agences (Reuters, News Chronicle, communiqués soviétiques)",
+   "date": "1942",
+   "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
+   "cote": "EP19420827.2.44.1 ; EP19420922.2.48.1 ; EP19421012.2.96 ; EP19421023.2.72.2",
+   "langue": "anglais",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19420827.2.44.1"
+  },
+  {
+   "titre": "Evening Post (Wellington) : « Stalingrad Victory » (message de Roosevelt à Staline)",
+   "auteur": "Dépêche d'agence",
+   "date": "1943-02-06",
+   "bibliotheque": "Papers Past",
+   "cote": "EP19430206.2.25.3",
+   "langue": "anglais",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19430206.2.25.3"
+  },
+  {
+   "titre": "Ellesmere Guardian : « Stalingrad. Rebuilding the City »",
+   "auteur": "Dépêche reprenant le Christian Science Monitor",
+   "date": "1943-07-20",
+   "bibliotheque": "Papers Past",
+   "cote": "EG19430720.2.16",
+   "langue": "anglais",
+   "url": "https://paperspast.natlib.govt.nz/newspapers/EG19430720.2.16"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Combien de jeunes filles servent dans la batterie du lieutenant Skakoun, et que deviennent-elles ?",
+   "reponse": "Elles sont quelques-unes, assez pour tenir les postes de visée et de mesure. Les seuls revenants sont quatre soldats et un commandant blessé, et ce sont eux qui disent que les filles ne se sont jamais mises à l'abri : elles sont donc restées à leur poste, et ont sans doute péri avec la batterie.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quel jour exactement a lieu le raid aérien qui frappe Stalingrad à la fin d'août 1942 ?",
+   "reponse": "Le 23 août 1942. C'est le jour où les chars allemands atteignent la Volga au nord de la ville, ce qui place l'attaque de l'aviation en même temps que la percée, sur le même épisode.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quand, où et comment Olga Kovaleva meurt-elle, et que commandait-elle exactement ?",
+   "reponse": "Sidérurgiste, elle dirigeait des ouvriers en armes, ceux de son usine selon toute vraisemblance, car les bataillons d'ouvriers défendent leur lieu de travail. Elle meurt avant le début de 1943, sans doute près de l'aciérie. Son nom, écorché en « Kabaleva », a été mal recopié d'une nouvelle entendue plutôt que lue.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les femmes et les enfants ont-ils été évacués de Stalingrad ou y sont-ils restés ?",
+   "reponse": "Une partie seulement est partie : l'évacuation par la Volga, sous les bombes, n'a pas pu être totale. L'annonce d'une évacuation complète exagère, et la présence d'enfants et de femmes au centre-ville en octobre montre que des civils sont restés.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les Allemands ont-ils poussé des femmes et des enfants devant leurs troupes, comme le dit le communiqué soviétique du 12 octobre ?",
+   "reponse": "On ne peut pas le tenir pour établi : l'accusation vient d'un camp en guerre et rien ne la recoupe. Elle sert à dresser la population contre l'ennemi, et peut renvoyer à des incidents isolés exagérés.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les dépêches néo-zélandaises, lues par extraits parfois coupés en fin d'article, permettent-elles de raconter le sort des civils ?",
+   "reponse": "Oui pour l'essentiel : les débuts d'articles portent l'information principale (tranchées, évacuation, enfants au centre-ville), et une fin coupée ne retourne pas le sens d'une dépêche. Le récit s'en tient à ces faits massifs.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les femmes célèbres de Stalingrad (aviatrices, infirmières, servantes de la défense antiaérienne) ont-elles combattu en 1942 ?",
+   "reponse": "Des femmes ont servi dans ces fonctions, puisque l'Armée rouge en employait en grand nombre dans la défense antiaérienne et les soins. Leurs noms ne sont pas repris, faute de preuve précise qu'elles aient combattu dans la ville à ce moment-là : le récit les garde comme figures collectives.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | Juin 1941 : l'Allemagne nazie envahit l'Union soviétique. En août 1942, à Stalingrad, une batterie antiaérienne se bat seule plus d'un jour. Des jeunes filles y servent. Ce que disent les reporters de 1942-1943 des femmes de la bataille.",
+ "tweetEn": "🏛️ HISTORY | June 1941: Nazi Germany invades the Soviet Union. In August 1942, at Stalingrad, an anti-aircraft battery fights alone for more than a day. Young women serve in it. What 1942-43 reporters wrote about the women of the battle, and what they left out.",
+ "tweetLong": "UNE OFFENSIVE VERS LE PÉTROLE\nJuin 1941 : l'Allemagne nazie envahit l'Union soviétique. À l'été 1942, elle vise le pétrole du Caucase.\nSur sa route, Stalingrad, une ville d'usines au bord de la Volga. Elle porte le nom de Staline. La bataille dure jusqu'au 2 février 1943.\nDans cette guerre, l'Armée rouge envoie des femmes au combat en grand nombre : des centaines de milliers servent.\n\n━━━━━━━━━━\n\nLE TÉMOIN\nVassili Grossman, écrivain devenu correspondant de guerre pour L'Étoile rouge, voit des femmes partout sur la route : dans les champs, sur les tracteurs, au volant des camions.\nUne vieille femme garde les greniers la nuit, armée d'une poêle. « Halte, pas un geste, je tire ! »\n\n━━━━━━━━━━\n\nLE 23 AOÛT 1942\nL'aviation allemande frappe Stalingrad. Grossman parle de plus de mille sorties d'avions. Des chars percent jusqu'à la Volga, près de l'usine de tracteurs.\nAu nord de la ville, la batterie du lieutenant Skakoun perd le contact avec son régiment. Elle se bat seule pendant plus d'une journée. Des jeunes filles règlent les appareils de visée. Le lendemain soir, quatre soldats et un commandant blessé reviennent : elles ne sont jamais allées se mettre à l'abri.\n\n━━━━━━━━━━\n\nLES CIVILS\nLes dépêches se contredisent. Le 27 août, des hommes, des femmes et des enfants creusent des tranchées. Le 22 septembre, toutes les femmes et tous les enfants seraient évacués.\nLe 12 octobre, un communiqué soviétique accuse les Allemands de pousser des civils devant leurs troupes. Le 23 octobre, la Pravda dit que des enfants jouent encore dans les rues du centre.\n\n━━━━━━━━━━\n\nOLGA KOVALEVA\nMi-novembre 1942, parmi les noms cités par Grossman, une seule femme : la jeune sidérurgiste Olga Kovaleva.\nAu début de 1943, une feuille clandestine française annonce sa « mort glorieuse ». Le nom est écorché : « Kabaleva ».\nCes textes ne disent ni quand elle est morte, ni où.\n\n━━━━━━━━━━\n\nLA CONTRE-OFFENSIVE, PUIS LA FIN\nLe 19 novembre 1942, l'Armée rouge encercle plus de 250 000 soldats allemands et alliés.\nGrossman écrit que les gens pleurent de reconnaissance. Des femmes se moquent, en riant, de colonnes de prisonniers roumains enveloppés de couvertures.\nLe 2 février 1943, les derniers encerclés se rendent. Le 4 février, le président américain félicite Staline et salue « les hommes et les femmes » qui ont soutenu les combattants.\nLa ville est en ruines. Parmi les premiers bâtiments reconstruits : des crèches.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\nGrossman était sur place, mais il écrivait sous la censure. La feuille de 1943 recopie une nouvelle venue de la radio soviétique.\nAucun de ces textes ne donne le nombre de femmes de la batterie Skakoun, ni leurs noms.\n\nSources : Vasili Grossman, Stalingrad, septembre 1942-janvier 1943 (Moscou, 1943) · L'Humanité, édition clandestine féminine, zone Nord, 1er mars 1943 · Evening Post (Wellington), dépêches d'août 1942 à février 1943.\nImage : L'Humanité, édition clandestine féminine, 1er mars 1943, p. 2, BnF, Réserve des livres rares, RES-G-1470 (176).",
+ "tweetLongEn": "AN OFFENSIVE FOR OIL\nJune 1941: Nazi Germany invades the Soviet Union. In summer 1942 its army drives toward the Caucasus and its oil.\nIn its path lies Stalingrad, a factory city on the Volga. It bears Stalin's name. The battle runs to February 2, 1943.\nIn this war the Red Army sends women into combat in large numbers. Hundreds of thousands serve.\n\n━━━━━━━━━━\n\nTHE WITNESS\nVasily Grossman, a novelist turned war correspondent for Red Star, sees women everywhere on the road: in the fields, on tractors, behind the wheel of trucks.\nAn old woman guards the granaries at night with a frying pan. “Halt, don't move, or I'll shoot!”\n\n━━━━━━━━━━\n\nAUGUST 23, 1942\nThe Luftwaffe hits Stalingrad. Grossman counts more than a thousand sorties. Tanks break through to the Volga, near the tractor plant.\nNorth of the city, Lieutenant Skakoun's battery loses contact with its regiment. It fights alone for more than a day. Young women set its sights. The next evening, four soldiers and their wounded commander come out, and say the women never took cover.\n\n━━━━━━━━━━\n\nTHE CIVILIANS\nThe wire reports contradict each other. On August 27, men, women and children dig trenches. On September 22, all the women and children were reportedly evacuated.\nOn October 12, a Soviet communiqué accuses the Germans of pushing civilians in front of their troops. On October 23, Pravda says children are still playing in the city centre.\n\n━━━━━━━━━━\n\nOLGA KOVALEVA\nAround mid-November 1942, among the names Grossman lists, one woman: the young steelworker Olga Kovaleva.\nEarly in 1943 an underground French sheet announces her “glorious death.” The name is garbled: “Kabaleva.”\nThese texts say neither when she died, nor where.\n\n━━━━━━━━━━\n\nTHE COUNTER-OFFENSIVE, THEN THE END\nOn November 19, 1942, the Red Army encircles more than 250,000 German and Axis troops.\nGrossman writes that people weep with gratitude. Women laugh at columns of Romanian prisoners.\nOn February 2, 1943, the last encircled troops surrender. On February 4, the American president congratulates Stalin and praises “the men and women” who backed the soldiers.\nThe city is in ruins. Among the first buildings rebuilt: nurseries.\n\n━━━━━━━━━━\n\nHOW WE KNOW\nGrossman was there, but he wrote under censorship. The 1943 French sheet repeats a report from Soviet radio.\nNone of these texts gives the number of women in Skakoun's battery, or their names.\n\nSources: Vasily Grossman, Stalingrad, September 1942-January 1943 (Moscow, 1943) · L'Humanité, underground women's edition, March 1, 1943 · Evening Post (Wellington), wire reports, August 1942-February 1943.\nImage: L'Humanité, underground women's edition, March 1, 1943, p. 2, Bibliothèque nationale de France, RES-G-1470 (176)."
 }

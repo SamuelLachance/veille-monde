@@ -15,60 +15,51 @@
  "methode": "Les faits du récit viennent de trois documents du XIXe siècle lus dans leurs éditions numérisées : l'histoire de la frégate publiée par J.-M. Cayla en 1855, les rapports du lieutenant de vaisseau Bourbeau (mars 1855) reproduits par Prosper Levot en 1867, et le récit d'Alphonse Daudet dans les Lettres de mon moulin, présenté comme un texte littéraire. Le contexte (Second Empire, guerre de Crimée) relève des connaissances de référence. Personne n'a survécu : la cause exacte du naufrage reste inconnue.",
  "sections": [
   {
-   "titre": "Le 14 février 1855, la frégate quitte Toulon pour la guerre",
+   "titre": "Le commandant Jugan quitte Toulon avec sept cents hommes pour la Crimée",
    "paragraphes": [
-    "Le 14 février 1855, La Sémillante quitte Toulon, le grand port militaire français de la Méditerranée. Par une brise d'ouest assez fraîche, elle transporte des soldats vers la Crimée, une presqu'île au bord de la mer Noire.",
-    "La France et l'Angleterre font la guerre à la Russie depuis 1854, et leurs armées assiègent Sébastopol, le grand port russe. Il faut sans cesse envoyer des renforts.",
-    "Une frégate est un grand voilier de guerre à trois mâts, armé de dizaines de canons. À bord, il y a environ 300 marins et 393 soldats, soit près de sept cents hommes. On a débarqué la plupart des canons pour faire de la place, et tout annonce une traversée sans histoire.",
-    "Le capitaine de frégate Jugan commande le navire, avec son équipage et les soldats embarqués. Il passe pour un excellent manœuvrier. Pour aller vers l'est, la route normale passe au sud de la Sardaigne.",
-    "Mais à la hauteur des Baléares, le vent d'ouest tourne souvent et repousse les navires vers la Sardaigne. Le commandant passe alors au nord de l'île.",
-    "Ce détroit, appelé les bouches de Bonifacio, sépare la Corse de la Sardaigne et fait une douzaine de kilomètres de large. Il est semé d'îlots et de récifs, et les marins le redoutent. Depuis les années 1820, plus d'une douzaine de navires de guerre français y ont disparu."
+    "Le 14 février 1855, La Sémillante quitta Toulon, le grand port militaire français de la Méditerranée. Par une brise d'ouest assez fraîche, elle emmenait des soldats vers la Crimée, une presqu'île au bord de la mer Noire, car la France et l'Angleterre faisaient la guerre à la Russie depuis 1854 et leurs armées assiégeaient Sébastopol, le grand port russe, où il fallait sans cesse envoyer des renforts.",
+    "Une frégate est un grand voilier de guerre à trois mâts, armé de dizaines de canons. À bord se trouvaient environ 300 marins et 393 soldats, soit près de sept cents hommes, et l'on avait débarqué la plupart des canons pour faire de la place, si bien que tout annonçait une traversée sans histoire.",
+    "Le capitaine de frégate Jugan commandait le navire, et il passait pour un excellent manœuvrier. Pour aller vers l'est, la route normale passait au sud de la Sardaigne, mais à la hauteur des Baléares le vent d'ouest tourne souvent et repousse les navires vers cette île, et Jugan passa alors au nord.",
+    "Ce passage, les bouches de Bonifacio, sépare la Corse de la Sardaigne sur une douzaine de kilomètres de large. Il est semé d'îlots et de récifs, et les marins le redoutent : depuis les années 1820, plus d'une douzaine de navires de guerre français s'y étaient perdus."
    ]
   },
   {
-   "titre": "Une tempête jette la frégate sur les rochers de Lavezzi",
+   "titre": "Une tempête jette La Sémillante sur les rochers de Lavezzi",
    "paragraphes": [
-    "Le 15 février, un ouragan s'abat sur la région. Il arrache des toits et déracine des arbres centenaires, en Corse comme en Sardaigne.",
-    "Le vent souffle de l'ouest-sud-ouest. Il s'engouffre entre les deux îles comme dans un entonnoir, et les vagues s'y brisent sans cesse. Les embruns sont si hauts qu'à bord, on ne voit même pas le bout du navire.",
-    "Vers onze heures, le gardien du phare du cap de la Testa, en Sardaigne, voit une frégate fuir devant la tempête. Il ne comprend pas sa manœuvre. Il croit que son gouvernail, la grande pièce qui sert à diriger le navire, est abîmé.",
-    "Il la voit hisser une petite voile à l'avant et s'engager dans les bouches. Puis il la perd de vue. C'est la dernière fois que quelqu'un voit La Sémillante.",
-    "Les îles Lavezzi forment un petit archipel de rochers, au sud de Bonifacio. Presque personne n'y vit. Un berger place le fracas vers midi.",
-    "Le gouvernail abîmé ne répond plus, et dans les embruns le phare reste invisible. Le commandant ne peut plus choisir sa route : le vent décide pour lui. À une vitesse impossible à maîtriser, la frégate se jette sur les récifs.",
-    "Le choc la hache. Les sauveteurs parleront d'une « montagne d'objets brisés ». Aucun des 693 ou 694 hommes n'a survécu."
+    "Le 15 février, un ouragan s'abattit sur la région. Il arracha des toits et déracina des arbres centenaires, en Corse comme en Sardaigne. Le vent soufflait de l'ouest-sud-ouest, il s'engouffrait entre les deux îles comme dans un entonnoir, et les vagues s'y brisaient sans cesse. Les embruns montaient si haut qu'à bord on ne voyait même pas le bout du navire.",
+    "Vers onze heures, le gardien du phare du cap de la Testa, en Sardaigne, vit une frégate fuir devant la tempête. Il ne comprit pas sa manœuvre, et crut que son gouvernail, la grande pièce qui sert à diriger le navire, était abîmé. Il la vit hisser une petite voile à l'avant et s'engager dans les bouches, puis il la perdit de vue. Ce fut la dernière fois que quelqu'un vit La Sémillante.",
+    "Au sud de Bonifacio s'étendent les îles Lavezzi, un petit archipel de rochers où presque personne ne vit. Un berger y entendit un fracas vers midi. Le gouvernail abîmé ne répondait plus, et dans les embruns le phare restait invisible : Jugan ne pouvait plus choisir sa route, le vent décidait pour lui, et à une vitesse impossible à maîtriser la frégate se jeta sur les récifs.",
+    "Le choc la hacha. Aucun des 693 ou 694 hommes ne survécut."
    ]
   },
   {
    "titre": "Le lieutenant Bourbeau fouille les rochers et compte les corps",
    "paragraphes": [
-    "Fin février 1855, des pêcheurs abordent l'îlot de granit de Lavezzi et y ramassent les premiers débris : un chapeau de marin, des morceaux de sabres, des fusils et du bois broyé. Le 1er mars, L'Averne, un petit navire rapide de la marine, arrive avec le lieutenant Bourbeau. Officier de marine, il est chargé de l'enquête et des recherches.",
-    "On trouve des mâts, des képis, ces casquettes militaires, et un reste de soutane, la longue robe des prêtres. Puis la voile d'un petit canot du bord, marquée « Sémillante, yole n° 1 ». Le doute n'est plus permis.",
-    "Bourbeau laisse sur l'île un jeune officier, avec trente-cinq hommes, des canots et des outils. Lui-même fouille les côtes de Sardaigne et interroge tous ceux qu'il peut.",
-    "Puis la mer commence à rendre les corps. Le 6 mars, Bourbeau annonce à son amiral : soixante cadavres découverts, « la plupart nus ». Il en conclut que ces hommes avaient eu le temps de se déshabiller pour lutter plus facilement contre la mort."
+    "Fin février 1855, des pêcheurs abordèrent l'îlot de granit de Lavezzi et y ramassèrent les premiers débris : un chapeau de marin, des morceaux de sabres, des fusils et du bois broyé. Le 1er mars, L'Averne, un petit navire rapide de la marine, arriva avec le lieutenant Bourbeau, un officier de marine chargé de l'enquête et des recherches.",
+    "On trouva des mâts, des képis, ces casquettes militaires, et un reste de soutane, la longue robe des prêtres. Puis on découvrit la voile d'un petit canot du bord, marquée « Sémillante, yole n° 1 », et le doute ne fut plus permis.",
+    "Bourbeau laissa sur l'île un jeune officier avec trente-cinq hommes, des canots et des outils, et il fouilla lui-même les côtes de Sardaigne en interrogeant tous ceux qu'il pouvait. Puis la mer commença à rendre les corps. Bourbeau annonça à son amiral qu'il avait découvert soixante cadavres, la plupart nus, et il en conclut que ces hommes avaient eu le temps de se déshabiller pour lutter plus facilement contre la mort."
    ]
   },
   {
    "titre": "On enterre les morts sous des croix taillées dans les débris",
    "paragraphes": [
-    "Presque tous les corps sont méconnaissables. Un seul est identifié avec certitude : celui du commandant Jugan. Il est en uniforme, et on le reconnaît aussi à un pied difforme.",
-    "On croit reconnaître un prêtre à ses bas de soie noire. On lui donne un cercueil et deux couvertures. Les autres sont enroulés dans une couverture et enterrés chacun dans sa fosse, sous une croix.",
-    "Les morts sont si nombreux qu'il faut ouvrir un second cimetière. Le travail épuise les sauveteurs. Plusieurs matelots ne peuvent pas continuer. D'autres ne le font plus « qu'en pleurant à chaudes larmes ».",
-    "Le dimanche 4 mars, à midi, les deux curés de Bonifacio, venus sur L'Averne, bénissent les tombes. Sur celle du commandant, on grave son nom et la date du naufrage. Deux grandes croix de treize mètres, taillées dans les débris de la frégate, se dressent en tête des deux cimetières."
+    "Presque tous les corps étaient méconnaissables. Un seul fut identifié avec certitude, celui du commandant Jugan, qu'on reconnut à son uniforme et à un pied difforme. On crut reconnaître un prêtre à ses bas de soie noire, et on lui donna un cercueil et deux couvertures, tandis que les autres, enroulés chacun dans une couverture, furent enterrés dans leur fosse, sous une croix.",
+    "Les morts étaient si nombreux qu'il fallut ouvrir un second cimetière. Le travail épuisa les sauveteurs : plusieurs matelots ne purent continuer, et d'autres pleuraient à chaudes larmes en le faisant.",
+    "Le dimanche 4 mars, à midi, les deux curés de Bonifacio, venus sur L'Averne, bénirent les tombes. Sur celle du commandant, on grava son nom et la date du naufrage, et deux grandes croix de treize mètres, taillées dans les débris de la frégate, se dressèrent en tête des deux cimetières."
    ]
   },
   {
-   "titre": "Dix ans plus tard, Daudet transforme le drame en légende",
+   "titre": "Alphonse Daudet fait de La Sémillante une légende",
    "paragraphes": [
-    "Vers 1865, Alphonse Daudet, un jeune écrivain, navigue dans ces parages avec des douaniers. Une tempête les force à s'abriter aux Lavezzi. Le patron du bateau l'emmène au cimetière de la Sémillante. C'est un petit enclos, avec une porte de fer rouillée et des centaines de croix noires dans l'herbe.",
-    "Daudet en tire « L'agonie de la Sémillante », un texte des Lettres de mon moulin, devenu un classique de l'école. Il y rapporte ce que racontent les marins : le berger entend le craquement vers midi, et le capitaine est trouvé « en grand costume ».",
-    "Mais Daudet ajoute le reste avec sa plume. Il imagine le capitaine qui descend se faire beau pour mourir, et l'aumônier, le prêtre du bord, qui fait mettre les soldats à genoux. Il écrit lui-même qu'il « rêve » la scène : c'est de la littérature."
+    "Vers 1865, Alphonse Daudet, un jeune écrivain, navigua dans ces parages avec des douaniers. Une tempête les força à s'abriter aux Lavezzi, et le patron du bateau l'emmena au cimetière de La Sémillante : un petit enclos, avec une porte de fer rouillée et des centaines de croix noires dans l'herbe.",
+    "Daudet en tira L'agonie de la Sémillante, un texte des Lettres de mon moulin, devenu un classique de l'école. Il y rapportait ce que disaient les marins : le berger entendait le craquement vers midi, et le capitaine était trouvé en grand costume. Mais Daudet ajouta le reste de sa plume. Il imagina le capitaine qui descendait se faire beau pour mourir, et l'aumônier, le prêtre du bord, qui faisait mettre les soldats à genoux, et il écrivit lui-même qu'il rêvait la scène : c'était de la littérature."
    ]
   },
   {
-   "titre": "La guerre se termine, et l'État élève une pyramide sur l'île",
+   "titre": "La paix revient, et l'État élève une pyramide sur l'île",
    "paragraphes": [
-    "Sébastopol tombe en septembre 1855. La paix est signée à Paris en 1856, et la guerre prend fin. Les familles des marins et des soldats morts reçoivent des secours de l'État et des dons collectés dans le public.",
-    "Sur l'île Lavezzi, l'État fait élever une pyramide de granit à la mémoire des naufragés. Les deux cimetières existent toujours, et on peut les visiter aujourd'hui, dans une réserve naturelle.",
-    "C'est surtout le texte de Daudet qui fait connaître La Sémillante. Des générations d'écoliers ont appris son nom sans savoir qu'il s'agissait d'un fait réel."
+    "Sébastopol tomba en septembre 1855, et la paix, signée à Paris en 1856, mit fin à la guerre. Les familles des marins et des soldats morts reçurent des secours de l'État et des dons collectés dans le public. Sur l'île Lavezzi, l'État fit élever une pyramide de granit à la mémoire des naufragés, et les deux cimetières existent toujours : on peut les visiter aujourd'hui, dans une réserve naturelle.",
+    "Le texte de Daudet, pourtant, fit plus pour le nom de La Sémillante. Des générations d'écoliers l'ont appris sans savoir qu'il s'agissait d'un fait réel."
    ]
   },
   {
@@ -76,7 +67,8 @@
    "paragraphes": [
     "Le témoignage le plus solide vient du lieutenant Bourbeau, l'officier qui a dirigé les recherches. Ses rapports de mars 1855 à l'amiral sont reproduits en partie par l'historien de la marine Prosper Levot, dans un recueil de 1867. Ils décrivent ce qu'il a vu, mais ne peuvent qu'avancer des hypothèses sur le naufrage lui-même.",
     "Jean-Mamert Cayla publie dès 1855 une histoire patriotique de la frégate, fondée sur les mêmes informations officielles. Son livre contient au moins une erreur : il date le naufrage de 1854 dans une liste.",
-    "Alphonse Daudet écrit une dizaine d'années après. Il n'a rien vu et rapporte des récits de marins, en romancier. Personne n'a assisté à la fin du navire : les heures, la route et la cause du drame restent des déductions. Les totaux eux-mêmes varient : 693 ou 694 hommes."
+    "Alphonse Daudet écrit une dizaine d'années après. Il n'a rien vu et rapporte des récits de marins, en romancier. Personne n'a assisté à la fin du navire : les heures, la route et la cause du drame restent des déductions. Les totaux eux-mêmes varient : 693 ou 694 hommes.",
+    "Ce que le récit ne détaille pas : les sauveteurs parlèrent d'une « montagne d'objets brisés » ; le 6 mars, Bourbeau annonça à son amiral soixante cadavres découverts, « la plupart nus » ; certains matelots ne creusaient plus « qu'en pleurant à chaudes larmes » ; chez Daudet, le capitaine est trouvé « en grand costume », et l'auteur écrit qu'il « rêve » la scène."
    ]
   },
   {

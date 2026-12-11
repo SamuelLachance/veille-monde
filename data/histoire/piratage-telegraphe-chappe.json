@@ -14,59 +14,55 @@
  "methode": "Les faits du récit viennent de documents de 1837 lus sur Gallica : l'acte d'accusation et les comptes rendus d'audience publiés par le Journal des débats, et le texte de la loi du 2 mai 1837 avec le discours du ministre. Le contexte général (monarchie de Juillet, invention du télégraphe Chappe, fonctionnement de la Bourse) s'appuie sur des connaissances de référence bien établies. Quand les sources se contredisent ou sont illisibles, l'article le dit. L'expression « première cyberattaque » est moderne.",
  "sections": [
   {
-   "titre": "Un banquier veut les cours de Paris avant les autres",
+   "titre": "Les frères Blanc, banquiers de Bordeaux, veulent les cours de Paris avant tout le monde",
    "paragraphes": [
-    "Depuis la révolution de juillet 1830, le roi Louis-Philippe règne sur une France où seuls les plus riches votent. La Bourse de Paris est le cœur de ces fortunes nouvelles. On y achète surtout la « rente », des titres de dette de l'État à intérêt fixe.",
-    "La plus échangée est la rente 3 %, dont le cours monte ou baisse chaque jour. Les nouvelles, elles, voyagent lentement. Il n'y a ni téléphone ni télégraphe électrique.",
-    "Une lettre va à la vitesse des chevaux de la malle-poste. À Bordeaux, à près de 600 kilomètres de Paris, les cours arrivent avec des jours de retard. Celui qui les connaîtrait le premier pourrait acheter ou vendre à coup sûr. Il existe un moyen bien plus rapide, mais il est réservé au gouvernement."
+    "Depuis la révolution de juillet 1830, le roi Louis-Philippe régnait sur une France où seuls les plus riches votaient, et la Bourse de Paris était le cœur de ces fortunes nouvelles. On y achetait surtout la rente, des titres de dette de l'État à intérêt fixe, et la plus échangée, la rente 3 %, voyait son cours monter ou baisser chaque jour.",
+    "À Bordeaux, à près de 600 kilomètres de Paris, deux banquiers jumeaux nés en 1808, les frères Blanc, ne connaissaient ces cours qu'avec des jours de retard : une lettre allait à la vitesse des chevaux de la malle-poste, et il n'existait ni téléphone ni télégraphe électrique. Celui qui les connaîtrait le premier pourrait acheter ou vendre à coup sûr. Un moyen bien plus rapide existait, mais il était réservé au gouvernement."
    ]
   },
   {
-   "titre": "Des tours qui parlent avec leurs bras, réservées à l'État",
+   "titre": "Le télégraphe de Chappe n'a qu'un signe que tous connaissent",
    "paragraphes": [
-    "Ce moyen est le télégraphe de Claude Chappe, inventé pendant la Révolution, dans les années 1790. Rien d'électrique : une chaîne de tours, posées de colline en colline, avec des bras articulés.",
-    "Chaque position des bras forme un signe. Dans chaque tour, un employé, le stationnaire, regarde la tour voisine à la lunette et reproduit le signe. Ainsi, une dépêche file de Paris à Bordeaux bien plus vite qu'un cheval.",
-    "Pour garder le secret, les stationnaires ne connaissent pas le sens des signes. Ils copient des formes. Il existe toutefois un signe que chaque employé connaît : celui qui veut dire « erreur ». Il sert à annuler le signe précédent. Retenez-le : toute l'affaire repose sur lui."
+    "Ce moyen était le télégraphe de Claude Chappe, inventé pendant la Révolution, dans les années 1790. Rien d'électrique là-dedans : une chaîne de tours, posées de colline en colline, avec des bras articulés. Chaque position des bras formait un signe, et dans chaque tour un employé, le stationnaire, regardait la tour voisine à la lunette et reproduisait le signe, si bien qu'une dépêche filait de Paris à Bordeaux bien plus vite qu'un cheval.",
+    "Pour garder le secret, les stationnaires ne connaissaient pas le sens des signes : ils copiaient des formes. Un seul signe, pourtant, était connu de chacun, celui qui voulait dire erreur et qui annulait le signe précédent. Toute l'affaire allait reposer sur lui."
    ]
   },
   {
-   "titre": "Un code de gants et de bas, envoyé par la malle",
+   "titre": "Un code de gants et de bas voyage par la malle-poste",
    "paragraphes": [
-    "À Paris, un ancien sous-officier loge aux Invalides, la maison des vieux soldats. Chaque jour, il va à la Bourse et note le cours de la rente 3 %.",
-    "Si la rente monte de 25 centimes, il envoie des gants à Pierre Guibout, employé du télégraphe à Tours, à environ 240 kilomètres de Paris. Si elle baisse d'autant, ce sont des bas ou des cravates. Plus tard, le code s'affine. Des bas de couleur signalent une petite baisse, des bas blancs une chute de 50 centimes ou plus.",
-    "La malle enregistre 121 paquets envoyés à Guibout, du 22 août 1834 au 25 août 1836. Le chargeur les voit ouvrir devant lui : toujours des gants ou des bas."
+    "À Paris, un ancien sous-officier logeait aux Invalides, la maison des vieux soldats. Chaque jour, il allait à la Bourse et notait le cours de la rente 3 %. Si elle montait de 25 centimes, il envoyait des gants à Pierre Guibout, employé du télégraphe à Tours, à environ 240 kilomètres de Paris ; si elle baissait d'autant, c'étaient des bas ou des cravates. Plus tard, le code s'affina : des bas de couleur signalaient une petite baisse, des bas blancs une chute de 50 centimes ou plus.",
+    "La malle enregistra 121 paquets envoyés à Guibout, du 22 août 1834 au 25 août 1836, et le chargeur, qui les voyait ouvrir devant lui, n'y trouvait jamais que des gants ou des bas."
    ]
   },
   {
-   "titre": "Un faux signe, puis le mot « erreur »",
+   "titre": "Pierre Guibout glisse un faux signe, puis le mot erreur",
    "paragraphes": [
-    "Un signe glissé à Paris serait effacé à Tours, où le directeur sait lire les dépêches. Plus loin, il n'y a que des inspecteurs, incapables de les lire. Guibout est donc le point d'entrée idéal.",
-    "Quand un paquet arrive, il glisse un faux signe dans une dépêche officielle. Aussitôt après, il envoie le signe « erreur ». La dépêche du gouvernement reste exacte, puisque le faux signe est annulé.",
-    "Mais ce faux signe, suivi de sa correction, est répété de tour en tour jusqu'à Bordeaux. Là-bas, un ancien stationnaire de Lyon sait lire les signes de loin. Il est installé à Bordeaux. Il loue une chambre « en face du télégraphe ». Il note le signe annulé, puis prévient les frères Blanc, banquiers jumeaux nés en 1808.",
-    "À Bordeaux, les gains s'accumulent. Le chef des courtiers officiels juge les jumeaux « fort habiles, mais honnêtes ». Ils perdent parfois un peu, exprès, pour éviter tout soupçon.",
-    "Guibout et son collègue touchent 1 500 francs chacun au départ, puis 150 francs par mois. Leur salaire de l'État n'est que d'environ 1 franc 50 par jour."
+    "Un signe glissé à Paris aurait été effacé à Tours, où le directeur savait lire les dépêches, et plus loin il n'y avait que des inspecteurs, incapables de les lire. Guibout était donc le point d'entrée idéal. Quand un paquet arrivait, il glissait un faux signe dans une dépêche officielle, puis envoyait aussitôt le signe erreur, et la dépêche du gouvernement restait exacte, puisque le faux signe était annulé.",
+    "Mais ce faux signe, suivi de sa correction, se répétait de tour en tour jusqu'à Bordeaux. Là-bas, un ancien stationnaire de Lyon, qui savait lire les signes de loin, louait une chambre en face du télégraphe. Il notait le signe annulé, puis prévenait les frères Blanc.",
+    "À Bordeaux, les gains s'accumulaient, et le chef des courtiers officiels jugeait les jumeaux fort habiles, mais honnêtes. Parfois ils perdaient un peu, exprès, pour éviter tout soupçon. Guibout et son collègue touchèrent 1 500 francs chacun au départ, puis 150 francs par mois, alors que leur salaire de l'État n'était que d'environ 1 franc 50 par jour."
    ]
   },
   {
-   "titre": "Un mourant parle, puis la poste fouille Guibout",
+   "titre": "Un mourant se confie, et la poste de Tours fouille Guibout",
    "paragraphes": [
-    "Le collègue de Guibout meurt le 21 janvier 1836. Il laisse 6 000 à 7 000 francs, énorme pour un ancien garçon d'écurie. Sur son lit de mort, il s'est confié à un ami. Deux « bourgeois » payaient pour faire passer des signaux, et la couleur des gants disait la nouvelle.",
-    "En mai, le directeur de Tours écrit à Paris. L'administration croit d'abord à une affaire de loteries étrangères. Le 5 juin 1836, à Tours, le directeur de la poste ouvre un petit paquet venu de Paris, port payé : une seule paire de gants jaunes, adressée à Guibout, et rien d'autre.",
-    "En août, le ministre envoie un administrateur des télégraphes sur la ligne. Chez le préfet de Tours, on ouvre devant Guibout un paquet tout juste arrivé. L'étiquette annonce des bas de couleur de première qualité, mais, dedans, ce sont des bas gris de qualité médiocre. Guibout bafouille.",
-    "Pendant la fouille de son logement, un gendarme le voit glisser des papiers dans sa poche. On y trouve des lettres venues de Bordeaux et un carnet de signaux. Les enquêteurs saisissent aussi douze gants sales, et des livrets d'épargne pour 3 800 francs.",
-    "Interrogé par le président du tribunal, Guibout avoue tout. Il recevait les paquets et lisait l'inscription. Il « passait un signal à Bordeaux »."
+    "Le collègue de Guibout mourut le 21 janvier 1836 en laissant 6 000 à 7 000 francs, énorme pour un ancien garçon d'écurie. Sur son lit de mort, il s'était confié à un ami : deux bourgeois payaient pour faire passer des signaux, et la couleur des gants disait la nouvelle.",
+    "En mai, le directeur de Tours écrivit à Paris, et l'administration crut d'abord à une affaire de loteries étrangères. Le 5 juin, à Tours, le directeur de la poste ouvrit un petit paquet venu de Paris, port payé : une seule paire de gants jaunes, adressée à Guibout, et rien d'autre. En août, le ministre envoya sur la ligne un administrateur des télégraphes, et chez le préfet de Tours on ouvrit devant Guibout un paquet tout juste arrivé. L'étiquette annonçait des bas de couleur de première qualité, mais, dedans, c'étaient des bas gris de qualité médiocre. Guibout bafouilla.",
+    "Pendant la fouille de son logement, un gendarme le vit glisser des papiers dans sa poche : des lettres venues de Bordeaux et un carnet de signaux. Les enquêteurs saisirent aussi douze gants sales et des livrets d'épargne pour 3 800 francs. Interrogé par le président du tribunal, Guibout avoua tout : il recevait les paquets, lisait l'inscription, et passait un signal à Bordeaux."
    ]
   },
   {
-   "titre": "Au procès de Tours, puis une loi qui ferme la brèche",
+   "titre": "Les frères Blanc comparaissent à Tours, et le jury les épargne",
    "paragraphes": [
-    "Le procès s'ouvre en mars 1837 à Tours, devant la cour d'assises d'Indre-et-Loire. Un jury de citoyens juge les crimes graves. Les jumeaux ne nient plus. Mais ils refusent de dire lequel des deux a corrompu Guibout : « C'est moi ou mon frère. » Les experts en écriture trouvent des lettres de l'un et de l'autre.",
-    "Leur défense tient en deux arguments. L'un des jumeaux se défend avec aplomb. Tous les spéculateurs, dit-il, ont leurs informations secrètes : courriers, pigeons, lanternes. Il cite le plus célèbre banquier d'Europe, qui reçoit des nouvelles de partout. Ce banquier, dit-il, reste « reçu à la cour ». Leurs avocats, eux, plaident un point de droit : la corruption ne vaut que pour un acte accompli dans l'exercice des fonctions, et les signaux, disent-ils, ont été passés en dehors.",
-    "Le président répond que les autres n'ont corrompu personne. Les frères avouent une centaine de milliers de francs de gains. L'instruction, l'enquête menée avant le procès, en compte plus de 130 000.",
-    "Le jury délibère deux heures et demie, à la mi-mars. Guibout est reconnu coupable de s'être laissé corrompre. Mais les jurés jugent que les signaux ont été transmis « en dehors de l'exercice de ses fonctions ». Même réponse pour les frères. L'ancien stationnaire de Lyon et la femme de Guibout sont acquittés. Les trois autres ne paient que les frais.",
-    "Le 14 mars 1837, pendant le procès, les députés votent une loi sur les lignes télégraphiques. Ils l'adoptent par 213 voix contre 37. Elle est datée du 2 mai. Elle vise exactement ce que les jumeaux ont fait : désormais, transmettre des signaux sans autorisation expose à un mois à un an de prison. L'amende va de 1 000 à 10 000 francs.",
-    "Le ministre explique que le télégraphe ne fait passer qu'un petit nombre de signaux par jour. La deuxième nouvelle arrive quand la première a déjà produit son effet. L'État en garde donc le monopole.",
-    "Les jumeaux sortent libres, et la brèche qu'ils avaient trouvée est fermée derrière eux. Le télégraphe optique sera remplacé quelques années plus tard par le télégraphe électrique."
+    "Le procès s'ouvrit en mars 1837 à Tours, devant la cour d'assises d'Indre-et-Loire, où un jury de citoyens jugeait les crimes graves. Les jumeaux ne niaient plus, mais ils refusaient de dire lequel des deux avait corrompu Guibout : « C'est moi ou mon frère. » Les experts en écriture trouvèrent des lettres de l'un et de l'autre.",
+    "Leur défense tenait en deux arguments. L'un des jumeaux se défendit avec aplomb : tous les spéculateurs, disait-il, avaient leurs informations secrètes, courriers, pigeons, lanternes, et le plus célèbre banquier d'Europe, qui recevait des nouvelles de partout, restait reçu à la cour. Leurs avocats plaidèrent un point de droit : la corruption ne valait que pour un acte accompli dans l'exercice des fonctions, et les signaux avaient été passés en dehors. Le président répondit que les autres n'avaient corrompu personne. Les frères avouèrent une centaine de milliers de francs de gains, et l'instruction, l'enquête menée avant le procès, en comptait plus de 130 000.",
+    "À la mi-mars, le jury délibéra deux heures et demie. Guibout fut reconnu coupable de s'être laissé corrompre, mais les jurés jugèrent que les signaux avaient été transmis en dehors de l'exercice de ses fonctions, et la réponse fut la même pour les frères. L'ancien stationnaire de Lyon et la femme de Guibout furent acquittés, et les trois autres ne payèrent que les frais."
+   ]
+  },
+  {
+   "titre": "Une loi ferme la brèche que les jumeaux avaient ouverte",
+   "paragraphes": [
+    "Le 14 mars 1837, en plein procès, les députés votèrent par 213 voix contre 37 une loi sur les lignes télégraphiques, datée du 2 mai. Elle visait exactement ce que les jumeaux avaient fait : désormais, transmettre des signaux sans autorisation exposait à un mois à un an de prison, et l'amende allait de 1 000 à 10 000 francs. Le ministre expliqua que le télégraphe ne faisait passer qu'un petit nombre de signaux par jour, que la deuxième nouvelle arrivait quand la première avait déjà produit son effet, et que l'État en gardait donc le monopole.",
+    "Les jumeaux sortirent libres, et la brèche qu'ils avaient trouvée se referma derrière eux. Quelques années plus tard, les tours aux bras articulés allaient céder la place au télégraphe électrique."
    ]
   },
   {
@@ -74,7 +70,8 @@
    "paragraphes": [
     "L'essentiel vient du Journal des débats, grand quotidien parisien de l'époque. Le 29 janvier 1837, il publie de longs extraits de l'acte d'accusation. Les 15 et 17 mars, son correspondant rend compte des audiences de Tours et du verdict.",
     "Ces sources ont leurs limites. L'acte d'accusation donne le point de vue de l'accusation, et les témoignages sont rapportés par un journaliste. Le texte numérisé est abîmé par endroits, et le salaire de Guibout varie selon les sources.",
-    "Le compte rendu des plaidoiries n'a pas pu être lu. Le recueil de lois ne nomme pas les frères Blanc. Le lien entre leur procès et la loi repose sur les dates."
+    "Le compte rendu des plaidoiries n'a pas pu être lu. Le recueil de lois ne nomme pas les frères Blanc. Le lien entre leur procès et la loi repose sur les dates.",
+    "Ce que le récit ne détaille pas : le chef des courtiers officiels disait des jumeaux qu'ils étaient « fort habiles, mais honnêtes » ; l'ancien stationnaire de Lyon louait une chambre « en face du télégraphe » ; le collègue mourant parlait de deux « bourgeois » qui payaient pour faire passer des signaux ; Guibout reconnut qu'il « passait un signal à Bordeaux » ; le banquier cité par la défense restait « reçu à la cour » ; le jury jugea les signaux transmis « en dehors de l'exercice de ses fonctions »."
    ]
   },
   {

@@ -1,166 +1,160 @@
 {
-  "id": "huysmans-vieux-paris",
-  "titre": "Huysmans et la rivière qu'on enterre",
-  "chapeau": "Pendant des années, un écrivain employé de ministère arpente les coins pauvres de Paris que les démolisseurs vont faire disparaître : la Bièvre, petite rivière des tanneurs, et les ruelles médiévales de Saint-Séverin. Voici ce qu'il a vu, dans ses propres mots, et le Paris qui changeait sous ses pieds.",
-  "annee": 1890,
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "data/histoire/images/huysmans-vieux-paris.jpg",
-    "page": "https://gallica.bnf.fr/ark:/12148/bpt6k1073280r/f76.item",
-    "credit": "Jean-François Raffaëlli, La Bièvre, eau-forte pour les Croquis parisiens de J.-K. Huysmans, 1880, BnF (Gallica)",
-    "licence": "Domaine public (Raffaëlli, mort en 1924)",
-    "alt": "Gravure tournée sur le côté dans la page : la Bièvre serpente entre des berges nues et des hangars, avec au loin des cheminées d'usine et deux dômes, ceux du Panthéon et du Val-de-Grâce."
+ "id": "huysmans-vieux-paris",
+ "titre": "Huysmans et la rivière qu'on enterre",
+ "chapeau": "Pendant des années, un écrivain employé de ministère arpente les coins pauvres de Paris que les démolisseurs vont faire disparaître : la Bièvre, petite rivière des tanneurs, et les ruelles médiévales de Saint-Séverin. Voici ce qu'il a vu, dans ses propres mots, et le Paris qui changeait sous ses pieds.",
+ "annee": 1890,
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "data/histoire/images/huysmans-vieux-paris.jpg",
+  "page": "https://gallica.bnf.fr/ark:/12148/bpt6k1073280r/f76.item",
+  "credit": "Jean-François Raffaëlli, La Bièvre, eau-forte pour les Croquis parisiens de J.-K. Huysmans, 1880, BnF (Gallica)",
+  "licence": "Domaine public (Raffaëlli, mort en 1924)",
+  "alt": "Gravure tournée sur le côté dans la page : la Bièvre serpente entre des berges nues et des hangars, avec au loin des cheminées d'usine et deux dômes, ceux du Panthéon et du Val-de-Grâce."
+ },
+ "methode": "Les faits du récit viennent des textes de Huysmans lui-même, lus dans leurs éditions d'époque numérisées : « La Rive gauche » (1874), « La Bièvre » des Croquis parisiens (1880, Gallica), « La Bièvre » et « Le Quartier Saint-Séverin » (édition Stock, 1898, Wikisource). Le contexte général (travaux d'Haussmann, biographie de l'écrivain, couverture de la Bièvre) s'appuie sur des connaissances de référence bien établies. Ces textes sont des proses d'écrivain, pas des rapports : ils disent ce que Huysmans a vu et ressenti, avec ses exagérations.",
+ "sections": [
+  {
+   "titre": "Joris-Karl Huysmans, employé de ministère le jour, écrivain le soir",
+   "paragraphes": [
+    "Joris-Karl Huysmans naquit à Paris en 1848, d'un père peintre venu des Pays-Bas, d'où son prénom à la hollandaise. À dix-huit ans, en 1866, il entra comme employé de bureau au ministère de l'Intérieur, où il resterait plus de trente ans, et le soir et le dimanche, il écrivait.",
+    "D'abord proche d'Émile Zola et des écrivains naturalistes, qui voulaient peindre la vie telle qu'elle est, même laide, il se mit à regarder, dans ses promenades, ce que personne ne regardait : des terrains vagues, des ruelles, des cabarets de misère. Il ne risquait rien de grave, sinon le ridicule d'aimer ce que son siècle voulait effacer."
+   ]
   },
-  "methode": "Les faits du récit viennent des textes de Huysmans lui-même, lus dans leurs éditions d'époque numérisées : « La Rive gauche » (1874), « La Bièvre » des Croquis parisiens (1880, Gallica), « La Bièvre » et « Le Quartier Saint-Séverin » (édition Stock, 1898, Wikisource). Le contexte général (travaux d'Haussmann, biographie de l'écrivain, couverture de la Bièvre) s'appuie sur des connaissances de référence bien établies. Ces textes sont des proses d'écrivain, pas des rapports : ils disent ce que Huysmans a vu et ressenti, avec ses exagérations.",
-  "sections": [
-    {
-      "titre": "Un employé de ministère qui écrit le soir",
-      "paragraphes": [
-        "Joris-Karl Huysmans naît à Paris en 1848, fils d'un peintre venu des Pays-Bas. D'où ce prénom à la hollandaise.",
-        "À dix-huit ans, en 1866, il entre au ministère de l'Intérieur, où il restera plus de trente ans, comme employé de bureau. Le soir et le dimanche, il écrit.",
-        "D'abord proche d'Émile Zola et des écrivains « naturalistes », qui veulent peindre la vie telle qu'elle est, même laide. Il publie en 1884 « À rebours », roman d'un esthète dégoûté de son époque.",
-        "Pendant des années, dans ses promenades, il cherche à regarder ce que personne ne regarde : terrains vagues, ruelles, cabarets de misère. Il ne risque rien de grave, sinon le ridicule d'aimer ce que son siècle veut effacer."
-      ]
-    },
-    {
-      "titre": "De 1874 à 1880, une rivière qu'on veut couvrir",
-      "paragraphes": [
-        "En 1874, à vingt-six ans, il publie son premier livre, « Le Drageoir aux épices ». Dans un court texte, « La Rive gauche », il fuit les foules. Il marche le long de la Bièvre.",
-        "Il le dit en une phrase : « Cette petite rivière, si bleue à Buc, est d'un noir de suie à Paris. » Buc est un village près de Versailles, en amont. Ce contraste entre la campagne et la ville reviendra dans ses textes.",
-        "Il décrit la rue du Pot-au-Lait, en pente, où des gamins jouent aux billes dans la boue. Une lanterne pend à des cordes tendues entre deux maisons. Plus loin, un étang couvert de lentilles d'eau, un âne, une cabane couverte de chaume. Il trouve ça « navrant », et pourtant plein de charme.",
-        "Nous sommes dans le XIIIe arrondissement, à l'intérieur de Paris. On se croirait à la campagne. Cela ne va pas durer.",
-        "Sous Napoléon III, le préfet Haussmann, nommé par l'empereur, fait percer de grands boulevards droits à travers les vieux quartiers. Depuis les années 1850, Paris est un chantier. Les rues tortueuses du Moyen Âge tombent par centaines. Les raisons avancées : faire circuler l'air, l'eau et les voitures, et chasser les épidémies de choléra.",
-        "Six ans plus tard, dans ses « Croquis parisiens », Huysmans revient à la Bièvre. Le livre est illustré d'eaux-fortes de Forain et de Raffaëlli.",
-        "Le ton a changé : la rivière est devenue pour lui une « sentine couleur d'ardoise et de plomb fondu ». Il ose même : « Eh oui, la Bièvre n'est qu'un fumier qui bouge ».",
-        "Il apprend qu'on va combler les marécages, niveler les routes, bâtir. Les lointains où pointent le Panthéon et le Val-de-Grâce vont céder la place, prédit-il, « aux banals galas des maisons neuves ». Il l'aime ainsi : « je déplore comme un suprême attentat le culbutement de ses ravines et de ses arbres ! »",
-        "Il défend un paysage aussi sale parce qu'il ressemble aux pauvres et aux malades, dit-il. Ceux qui le détruisent n'admirent la nature que « hautaine et parée »."
-      ]
-    },
-    {
-      "titre": "La Bièvre, une fille de la campagne qu'on enterre",
-      "paragraphes": [
-        "En 1890 paraît un livre entier, « La Bièvre », repris en 1898 avec un texte sur Saint-Séverin. Dès la première ligne, la rivière est « le plus parfait symbole de la misère féminine exploitée par une grande ville ».",
-        "Il la raconte comme une jeune paysanne montée à Paris. Née dans un étang près de Trappes, elle arrive en ville. Elle se fait dépouiller de ses herbes et de ses arbres, et doit travailler pour les tanneurs. Elle « lave l'ordure des peaux écorchées » jour et nuit.",
-        "Rue de Gentilly, un couloir si étroit que deux personnes ne peuvent y passer de front mène à la ruelle des Reculettes, habitée par les ouvriers des peaux. Rue Croulebarbe, des laveuses battent encore le linge. Elles le font dans des baquets au bord de l'eau, mais ce lavoir est « presque désert ».",
-        "Plus loin, la rivière disparaît sous terre. Huysmans accuse : « d'inutiles ingénieurs l'ont enfermée dans un souterrain ». Elle ne voit plus le jour que par les plaques d'égout en fonte.",
-        "Une nuit d'été, dans un passage du sud de Paris, près de la rue des Cordelières, tout est blanc. Les toits, les pavés et les murs semblent couverts de givre, alors qu'il fait chaud. Cette neige est faite de poussière de peaux, raclées par les ouvriers des tanneries. La rivière noire qui coule sous la lune sent la vase.",
-        "Le jour, la magie retombe : le quartier est peuplé d'ouvriers qui, dit-il, y vivent et meurent sans en sortir. On y voit des apprentis en sabots et des chiens. Il y a des cabanes de plâtre aux escaliers pourris.",
-        "Puis la rivière s'en va pour de bon, sous le boulevard de l'Hôpital. La Ville l'ensevelit, raconte-t-il, « dans la clandestine basilique d'un colossal égout ».",
-        "Autrefois, rappelle-t-il, la Bièvre longeait des couvents et l'abbaye Saint-Victor, faisait tourner des moulins, écoutait les moines. Tout cela a disparu."
-      ]
-    },
-    {
-      "titre": "Saint-Séverin, les ruelles qu'on démolit sous ses yeux",
-      "paragraphes": [
-        "L'autre terrain de chasse de Huysmans est sur la rive gauche, face à Notre-Dame : les ruelles autour de l'église Saint-Séverin et de la place Maubert. C'est l'ancien Quartier latin. C'est aussi le quartier des étudiants du Moyen Âge.",
-        "Il le dit sans détour : c'est « le seul, à Paris, qui conserve encore un peu de l'allure des anciens temps », et il « s'effrite et se démolit chaque jour ». Il cite la rue du Chat-qui-Pêche. Elle est si étroite qu'elle ressemble à une fente entre deux murs. Il cite aussi la rue Galande et ses cabarets, près de la place Maubert.",
-        "Il voit même une démolition se faire sous ses yeux. Dans la rue du Chat-qui-Pêche, une boutique vient de céder la place aux ingénieurs de la Compagnie d'Orléans. C'est une compagnie de chemin de fer qui creuse une ligne le long des quais. Ils sont, écrit-il, « chargés d'achever le saccage des derniers débris du Paris d'antan ! »",
-        "Il prévoit la suite : on ouvrira de larges rues, on chassera les pauvres vers les remparts, et « l'on répétera sur tous les tons que Paris est assaini ». Son réquisitoire tient en peu d'arguments. Dans les rues étroites, on avait frais l'été et chaud l'hiver. Sur les grandes avenues, on grille ou on gèle.",
-        "Les jardins étaient, dit-il, derrière les maisons. Désormais les arbres sont alignés sur les trottoirs, « les pieds pris dans des carcans de fonte ».",
-        "Son avis n'est pas celui de son époque, loin de là. Les hygiénistes, médecins et ingénieurs, voient dans ces travaux un progrès pour la santé. Huysmans, lui, défend le pittoresque et la mémoire, quitte à fermer les yeux sur la misère qu'il décrit si bien."
-      ]
-    },
-    {
-      "titre": "Ce qu'il en reste",
-      "paragraphes": [
-        "La Bièvre a fini comme il l'avait annoncé. Tronçon après tronçon, son cours parisien disparaît sous terre. Au début du XXe siècle, il est entièrement couvert et rejoint les égouts. Les tanneries ferment ou partent de Paris. Le nom survit rue de Bièvre, près de Notre-Dame, et dans quelques tracés de rues.",
-        "Huysmans meurt à Paris en 1907, et ses textes servent aujourd'hui de plan à ceux qui cherchent le Paris disparu. Le quartier Saint-Séverin a perdu bien des ruelles. Une partie a survécu : la rue du Chat-qui-Pêche existe toujours. Les touristes s'y photographient."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Tout le récit repose sur les textes de Huysmans, lus dans leurs éditions d'époque. « La Rive gauche » (1874), « La Bièvre » des Croquis parisiens (1880) et l'édition de 1898 de « La Bièvre et Saint-Séverin » : ce sont des témoignages directs. Mais d'un écrivain, pas d'un enquêteur.",
-        "Huysmans exagère volontiers, invente des comparaisons, prête des sentiments à une rivière. Ses descriptions disent ce qu'il a vu, pas des statistiques. Les dates exactes de la couverture de la Bièvre et des démolitions viennent d'ouvrages de référence, pas de ses textes.",
-        "La version de 1898 de « La Bièvre » a été lue ici. On ne sait pas, d'après ces seules lectures, ce qui a changé par rapport au livre de 1890."
-      ]
-    },
-    {
-      "titre": "Nos théories",
-      "paragraphes": [
-        "Ce qui suit a été déduit logiquement pour écrire le récit, là où les faits attestés ne suffisent pas :",
-        "– Les descriptions de la Bièvre n'ont pas changé entre 1890 et 1898. Un même regard, un même ton, et un ajout seulement : le texte sur Saint-Séverin. Appui : la reprise du livre sous le même titre, avec un ajout.",
-        "– La boutique de la rue du Chat-qui-Pêche a été démolie peu avant 1898. Il l'écrit comme une scène de la veille, et le texte figure dans l'édition de 1898. Appui : la mention de la Compagnie d'Orléans et de sa ligne le long des quais.",
-        "– La couverture de la Bièvre s'est faite par tronçons, jusqu'au début du XXe siècle. Huysmans la montre déjà en partie souterraine en 1890, et un cours entier ne se couvre pas en un jour. Appui : ses descriptions de 1880 et de 1890.",
-        "– Son regard sur le Paris qui disparaît vient de promenades répétées entre ses heures de bureau. Un employé qui écrit le soir et le dimanche explore ce qui est proche de son travail et de son logement. Appui : sa vie d'employé et la précision de ses descriptions.",
-        "– Les images fortes de Huysmans sont des impressions d'écrivain, pas des mesures. Il parle de « fumier qui bouge » et de neige de poussière de peaux pour dire une impression. Appui : le style de ces textes.",
-        "– Huysmans reste au ministère plus de trente ans. Il y entre en 1866 et écrit encore en 1898 en conservant son emploi. Appui : ses textes de 1874 à 1898 et son entrée en 1866."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "Le Drageoir aux épices, « La Rive gauche » (éd. Crès, 1921)",
-      "auteur": "Joris-Karl Huysmans",
-      "date": "1874",
-      "bibliotheque": "Wikisource",
-      "cote": "Le Drageoir aux épices/La Rive gauche",
-      "langue": "français",
-      "url": "https://fr.wikisource.org/wiki/Le_Drageoir_aux_%C3%A9pices%2FLa_Rive_gauche"
-    },
-    {
-      "titre": "Croquis parisiens, « La Bièvre », eaux-fortes de Forain et Raffaëlli",
-      "auteur": "Joris-Karl Huysmans",
-      "date": "1880",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bpt6k1073280r",
-      "langue": "français",
-      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1073280r/f78.item"
-    },
-    {
-      "titre": "La Bièvre et Saint-Séverin, « La Bièvre » (Stock, 1898)",
-      "auteur": "Joris-Karl Huysmans",
-      "date": "1898",
-      "bibliotheque": "Wikisource",
-      "cote": "La Bièvre et Saint-Séverin/La Bièvre",
-      "langue": "français",
-      "url": "https://fr.wikisource.org/wiki/La_Bi%C3%A8vre_et_Saint-S%C3%A9verin%2FLa_Bi%C3%A8vre"
-    },
-    {
-      "titre": "La Bièvre et Saint-Séverin, « Le Quartier Saint-Séverin » (Stock, 1898)",
-      "auteur": "Joris-Karl Huysmans",
-      "date": "1898",
-      "bibliotheque": "Wikisource",
-      "cote": "La Bièvre et Saint-Séverin/Le Quartier Saint-Séverin",
-      "langue": "français",
-      "url": "https://fr.wikisource.org/wiki/La_Bi%C3%A8vre_et_Saint-S%C3%A9verin%2FLe_Quartier_Saint-S%C3%A9verin"
-    }
-  ],
-  "inconnus": [
-    {
-      "question": "Que change Huysmans entre « La Bièvre » de 1890 et la version de 1898 ?",
-      "reponse": "La version de 1898 reprend le livre de 1890 et lui adjoint un texte sur Saint-Séverin. Ses descriptions de la rivière y restent sans doute celles de 1890 : le regard, le ton et les images tiennent à un même homme, qui ne change pas d'avis en huit ans.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Quand disparaît la boutique de la rue du Chat-qui-Pêche qu'il voit démolir ?",
-      "reponse": "Quelques jours avant qu'il écrive son texte sur le quartier. Comme le texte figure dans l'édition de 1898, la démolition a lieu au plus tard à la fin des années 1890, au moment où la Compagnie d'Orléans creuse sa ligne le long des quais.",
-      "nature": "deduction"
-    },
-    {
-      "question": "À quel moment la Bièvre est-elle entièrement couverte dans Paris ?",
-      "reponse": "Au début du XXe siècle, mais par étapes. En 1890 Huysmans la voit déjà en partie souterraine, enfermée sous des voûtes sauf par endroits, et la couverture progresse tronçon après tronçon jusqu'au dernier.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Comment un employé de ministère devient-il l'écrivain du Paris qui disparaît ?",
-      "reponse": "Employé de bureau dès 1866, il écrit le soir et le dimanche et marche dans les quartiers qu'il peut parcourir entre ses heures de travail : les rives de la Bièvre et les ruelles de la rive gauche, à portée de ses promenades. Son regard sur le Paris qui disparaît vient de ces marches répétées.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Peut-on se fier aux scènes et aux chiffres de ces proses littéraires ?",
-      "reponse": "Pour l'essentiel, oui : il décrit ce qu'il a sous les yeux. Les images fortes (la Bièvre « fumier qui bouge », la neige de poussière de peaux) sont des impressions d'écrivain à lire comme telles, et les faits que le récit retient ne dépendent pas de leurs exagérations.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Combien de temps Huysmans reste-t-il au ministère ?",
-      "reponse": "Plus de trente ans, au moins : entré à dix-huit ans en 1866, il écrit encore sur Paris en 1898, tout en restant employé de bureau. Trente ans est donc un minimum ; la date exacte de son départ n'est pas connue.",
-      "nature": "deduction"
-    }
-  ],
-  "tweet": "🏛️ HISTOIRE | De 1874 à 1898, Joris-Karl Huysmans, employé de ministère et écrivain, arpente la Bièvre et le quartier Saint-Séverin au moment où on les rase. La rivière des tanneurs finira sous terre. Ses textes restent un témoin du Paris disparu.",
-  "tweetEn": "🏛️ HISTORY | From 1874 to 1898, French novelist and civil servant J.-K. Huysmans walked the Bièvre, a tannery river in Paris, and the medieval lanes of Saint-Séverin just as they were being torn down. The river ended up buried in a sewer. His pages remain.",
-  "tweetLong": "UN EMPLOYÉ DE MINISTÈRE QUI ÉCRIT LE SOIR\n\nJoris-Karl Huysmans naît à Paris en 1848, fils d'un peintre venu des Pays-Bas. D'où ce prénom à la hollandaise.\n\nÀ dix-huit ans, en 1866, il entre au ministère de l'Intérieur, où il restera plus de trente ans, comme employé de bureau. Le soir et le dimanche, il écrit.\n\nD'abord proche d'Émile Zola et des écrivains « naturalistes », qui veulent peindre la vie telle qu'elle est, même laide. Il publie en 1884 « À rebours », roman d'un esthète dégoûté de son époque.\n\nDans ses promenades, il cherche à regarder ce que personne ne regarde : terrains vagues, ruelles, cabarets de misère. Il ne risque rien de grave, sinon le ridicule d'aimer ce que son siècle veut effacer.\n\n━━━━━━━━━━\n\nDE 1874 À 1880, UNE RIVIÈRE QU'ON VEUT COUVRIR\n\nEn 1874, à vingt-six ans, il publie son premier livre, « Le Drageoir aux épices ». Dans un court texte, « La Rive gauche », il fuit les foules. Il marche le long de la Bièvre.\n\nIl le dit en une phrase : « Cette petite rivière, si bleue à Buc, est d'un noir de suie à Paris. » Buc est un village près de Versailles, en amont. Ce contraste entre la campagne et la ville reviendra dans ses textes.\n\nIl décrit la rue du Pot-au-Lait, en pente, où des gamins jouent aux billes dans la boue. Une lanterne pend à des cordes tendues entre deux maisons. Plus loin, un étang couvert de lentilles d'eau, un âne, une cabane couverte de chaume. Il trouve ça « navrant », et pourtant plein de charme.\n\nNous sommes dans le XIIIe arrondissement, à l'intérieur de Paris. On se croirait à la campagne. Cela ne va pas durer.\n\nSous Napoléon III, le préfet Haussmann, nommé par l'empereur, fait percer de grands boulevards droits à travers les vieux quartiers. Depuis les années 1850, Paris est un chantier. Les rues tortueuses du Moyen Âge tombent par centaines. Les raisons avancées : faire circuler l'air, l'eau et les voitures, et chasser les épidémies de choléra.\n\nSix ans plus tard, dans ses « Croquis parisiens », Huysmans revient à la Bièvre. Le livre est illustré d'eaux-fortes de Forain et de Raffaëlli.\n\nLe ton a changé : la rivière est devenue pour lui une « sentine couleur d'ardoise et de plomb fondu ». Il ose même : « Eh oui, la Bièvre n'est qu'un fumier qui bouge ».\n\nIl apprend qu'on va combler les marécages, niveler les routes, bâtir. Les lointains où pointent le Panthéon et le Val-de-Grâce vont céder la place, prédit-il, « aux banals galas des maisons neuves ». Il l'aime ainsi : « je déplore comme un suprême attentat le culbutement de ses ravines et de ses arbres ! »\n\nIl défend un paysage aussi sale parce qu'il ressemble aux pauvres et aux malades, dit-il. Ceux qui le détruisent n'admirent la nature que « hautaine et parée ».\n\n━━━━━━━━━━\n\nLA BIÈVRE, UNE FILLE DE LA CAMPAGNE QU'ON ENTERRE\n\nEn 1890 paraît un livre entier, « La Bièvre », repris en 1898 avec un texte sur Saint-Séverin. Dès la première ligne, la rivière est « le plus parfait symbole de la misère féminine exploitée par une grande ville ».\n\nIl la raconte comme une jeune paysanne montée à Paris. Née dans un étang près de Trappes, elle arrive en ville. Elle se fait dépouiller de ses herbes et de ses arbres, et doit travailler pour les tanneurs. Elle « lave l'ordure des peaux écorchées » jour et nuit.\n\nRue de Gentilly, un couloir si étroit que deux personnes ne peuvent y passer de front mène à la ruelle des Reculettes, habitée par les ouvriers des peaux. Rue Croulebarbe, des laveuses battent encore le linge. Elles le font dans des baquets au bord de l'eau, mais ce lavoir est « presque désert ».\n\nPlus loin, la rivière disparaît sous terre. Huysmans accuse : « d'inutiles ingénieurs l'ont enfermée dans un souterrain ». Elle ne voit plus le jour que par les plaques d'égout en fonte.\n\nUne nuit d'été, dans un passage du sud de Paris, près de la rue des Cordelières, tout est blanc. Les toits, les pavés et les murs semblent couverts de givre, alors qu'il fait chaud. Cette neige est faite de poussière de peaux, raclées par les ouvriers des tanneries. La rivière noire qui coule sous la lune sent la vase.\n\nLe jour, la magie retombe : le quartier est peuplé d'ouvriers qui, dit-il, y vivent et meurent sans en sortir. On y voit des apprentis en sabots et des chiens. Il y a des cabanes de plâtre aux escaliers pourris.\n\nPuis la rivière s'en va pour de bon, sous le boulevard de l'Hôpital. La Ville l'ensevelit, raconte-t-il, « dans la clandestine basilique d'un colossal égout ».\n\nAutrefois, rappelle-t-il, la Bièvre longeait des couvents et l'abbaye Saint-Victor, faisait tourner des moulins, écoutait les moines. Tout cela a disparu.\n\n━━━━━━━━━━\n\nSAINT-SÉVERIN, LES RUELLES QU'ON DÉMOLIT SOUS SES YEUX\n\nL'autre terrain de chasse de Huysmans est sur la rive gauche, face à Notre-Dame : les ruelles autour de l'église Saint-Séverin et de la place Maubert. C'est l'ancien Quartier latin. C'est aussi le quartier des étudiants du Moyen Âge.\n\nIl le dit sans détour : c'est « le seul, à Paris, qui conserve encore un peu de l'allure des anciens temps », et il « s'effrite et se démolit chaque jour ». Il cite la rue du Chat-qui-Pêche. Elle est si étroite qu'elle ressemble à une fente entre deux murs. Il cite aussi la rue Galande et ses cabarets, près de la place Maubert.\n\nIl voit même une démolition se faire sous ses yeux. Dans la rue du Chat-qui-Pêche, une boutique vient de céder la place aux ingénieurs de la Compagnie d'Orléans. C'est une compagnie de chemin de fer qui creuse une ligne le long des quais. Ils sont, écrit-il, « chargés d'achever le saccage des derniers débris du Paris d'antan ! »\n\nIl prévoit la suite : on ouvrira de larges rues, on chassera les pauvres vers les remparts, et « l'on répétera sur tous les tons que Paris est assaini ». Son réquisitoire tient en peu d'arguments. Dans les rues étroites, on avait frais l'été et chaud l'hiver. Sur les grandes avenues, on grille ou on gèle.\n\nLes jardins étaient, dit-il, derrière les maisons. Désormais les arbres sont alignés sur les trottoirs, « les pieds pris dans des carcans de fonte ».\n\nSon avis n'est pas celui de son époque, loin de là. Les hygiénistes, médecins et ingénieurs, voient dans ces travaux un progrès pour la santé. Huysmans, lui, défend le pittoresque et la mémoire, quitte à fermer les yeux sur la misère qu'il décrit si bien.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nLa Bièvre a fini comme il l'avait annoncé. Au début du XXe siècle, son cours parisien est entièrement couvert et rejoint les égouts. Les tanneries ferment ou partent de Paris. Le nom survit rue de Bièvre, près de Notre-Dame, et dans quelques tracés de rues.\n\nHuysmans meurt à Paris en 1907, et ses textes servent aujourd'hui de plan à ceux qui cherchent le Paris disparu. Le quartier Saint-Séverin a perdu bien des ruelles. Une partie a survécu : la rue du Chat-qui-Pêche existe toujours. Les touristes s'y photographient.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nTout le récit repose sur les textes de Huysmans, lus dans leurs éditions d'époque. « La Rive gauche » (1874), « La Bièvre » des Croquis parisiens (1880) et l'édition de 1898 de « La Bièvre et Saint-Séverin » : ce sont des témoignages directs. Mais d'un écrivain, pas d'un enquêteur.\n\nHuysmans exagère volontiers, invente des comparaisons, prête des sentiments à une rivière. Ses descriptions disent ce qu'il a vu, pas des statistiques. Les dates exactes de la couverture de la Bièvre et des démolitions viennent d'ouvrages de référence, pas de ses textes.\n\nLa version de 1898 de « La Bièvre » a été lue ici. On ne sait pas, d'après ces seules lectures, ce qui a changé par rapport au livre de 1890.\n\nSources : J.-K. Huysmans, « La Rive gauche », Le Drageoir aux épices (1874) · « La Bièvre », Croquis parisiens (1880) · La Bièvre et Saint-Séverin (1898).\nImage : Jean-François Raffaëlli, La Bièvre, eau-forte pour les Croquis parisiens, 1880, BnF (domaine public).",
-  "tweetLongEn": "A MINISTRY CLERK WHO WRITES AT NIGHT\n\nJoris-Karl Huysmans is born in Paris in 1848, the son of a painter who came from the Netherlands. Hence the Dutch-style first name.\n\nAt eighteen, in 1866, he joins the Interior Ministry, where he stays for more than thirty years as an office clerk.\n\nIn the evenings and on Sundays he writes. At first close to Émile Zola and the “naturalist” writers, who want to paint life as it is, even ugly, he publishes “Against Nature” (À rebours) in 1884, a novel about an aesthete disgusted by his age.\n\nOn his walks he looks for what nobody else looks at: wasteland, alleys, dives. He risks nothing serious, only the ridicule of loving what his century wants to erase.\n\n━━━━━━━━━━\n\nFROM 1874 TO 1880, A RIVER THE CITY WANTS TO COVER\n\nIn 1874, at twenty-six, he publishes his first book, Le Drageoir aux épices. In a short piece, “La Rive gauche,” he escapes the crowds to walk along the Bièvre.\n\nHe sums it up in one line: “This little river, so blue at Buc, is soot-black in Paris.” Buc is a village near Versailles, upstream. This contrast between countryside and city will return in his writing.\n\nHe describes the rue du Pot-au-Lait, steep, where kids play marbles in the mud. A lantern hangs from ropes strung between two houses. Further on: a pond covered in duckweed, a donkey, a thatched hut. He finds it “dismal,” and yet full of charm.\n\nWe are in the 13th arrondissement, inside Paris. It feels like the countryside. It will not last.\n\nSince the 1850s Paris has been a building site. Under Napoleon III, Prefect Haussmann, appointed by the emperor, cuts broad straight boulevards through the old quarters, and medieval lanes fall by the hundreds. The reasons given: air, water and traffic, and stopping the cholera epidemics.\n\nSix years later, in his “Parisian Sketches” (Croquis parisiens), Huysmans returns to the Bièvre. The book is illustrated with etchings by Forain and Raffaëlli.\n\nThe tone has changed. The river has become a “cesspool the colour of slate and molten lead.” He even dares: “Yes, the Bièvre is nothing but a dunghill that moves.”\n\nYet he loves it that way. He learns that the marshes will be filled in, the roads levelled, and houses built. He writes: “I deplore as a supreme outrage the upheaval of its ravines and its trees!”\n\nThe distant views of the Panthéon and the Val-de-Grâce will give way, he predicts, to “the dull festivities of new houses.”\n\nHe defends such a filthy landscape because it looks like the poor and the sick, he says. Those who destroy it admire nature only when it is “haughty and dressed up.”\n\n━━━━━━━━━━\n\nTHE BIÈVRE, A COUNTRY GIRL WHO IS BURIED\n\nIn 1890 a whole book appears, “La Bièvre,” reprinted in 1898 with a text on Saint-Séverin. From the first line, the river is “the most perfect symbol of female misery exploited by a great city.”\n\nHe tells it as a young country girl who came up to Paris. Born in a pond near Trappes, she arrives in the city, is stripped of her grasses and trees, and must work for the tanners. She “washes the filth of flayed hides” day and night.\n\nThe route follows real places. On the rue de Gentilly, a corridor so narrow that two people cannot pass side by side leads to the ruelle des Reculettes, home to hide workers.\n\nOn the rue Croulebarbe, washerwomen still beat linen in tubs at the water’s edge, but the wash-house is “almost deserted.”\n\nFurther on, the river goes underground. He accuses: “useless engineers have locked her in a tunnel.” She sees daylight, he writes, only through the cast-iron drain covers.\n\nAlong this route, near the rue des Cordelières, in a passage in southern Paris, everything is white one summer night: the roofs, the cobblestones and the walls look frosted, although it is warm. The snow is made of hide dust, scraped off by the tannery workers, and a black river that smells of mud runs alongside.\n\nBy day the magic fades. The quarter is full of workers who, he says, live and die there without leaving. Apprentices in clogs, dogs, plaster huts with rotting stairs.\n\nThen the river slips away for good. The city buries it, he says, under the boulevard de l'Hôpital, “in the hidden basilica of a colossal sewer.”\n\nOnce, he recalls, it ran past convents and the abbey of Saint-Victor, turned mill wheels, and listened to monks. All of that has gone.\n\n━━━━━━━━━━\n\nSAINT-SÉVERIN, LANES TORN DOWN BEFORE HIS EYES\n\nHis other hunting ground lies on the Left Bank, facing Notre-Dame: the lanes around the church of Saint-Séverin and the place Maubert. It is the old Latin Quarter, home to the students of the Middle Ages.\n\nHe says so plainly: it is “the only one in Paris that still keeps a little of the look of olden times,” and it “crumbles and is demolished every day.” He cites the rue du Chat-qui-Pêche, so narrow it looks like a crack between two walls, and the rue Galande with its cabarets.\n\nHe even watches a demolition happen. On the rue du Chat-qui-Pêche, a shop has just given way to engineers of the Compagnie d'Orléans, a railway company digging a line along the quays. They are, he writes, “charged with finishing off the sacking of the last remnants of old Paris!”\n\nHe foresees what comes next. Broad streets will open, the poor will be driven out to the city walls, and “everyone will keep repeating in every tone that Paris has been cleaned up.”\n\nHis case against the boulevards rests on a few points. In the narrow streets, people were cool in summer and warm in winter. On the wide avenues, you roast or freeze.\n\nGardens, he says, used to lie behind the houses. Now the trees stand in rows on the sidewalks, “their feet caught in cast-iron collars.”\n\nHis view is not that of his time. Hygienists, doctors and engineers see these works as progress for health. Huysmans defends the picturesque and memory, even at the cost of overlooking the misery he describes so well.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nThe Bièvre ended as he had predicted. Early in the 20th century its Paris course is entirely covered and joins the sewers. The tanneries close or move away. The name survives on the rue de Bièvre, near Notre-Dame, and in a few street layouts.\n\nHuysmans dies in Paris in 1907. The Saint-Séverin quarter has lost many lanes, but part of it survived: the rue du Chat-qui-Pêche still exists, and tourists take photos there.\n\nHis pages now serve as a map for anyone searching for the vanished Paris.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nEverything rests on Huysmans’ own texts, read in period editions: “The Left Bank” (1874), “La Bièvre” from the Parisian Sketches (1880), and the 1898 edition of “La Bièvre et Saint-Séverin.” These are direct testimonies, but from a writer, not an investigator.\n\nHuysmans readily exaggerates, invents comparisons and gives feelings to a river. His descriptions say what he saw and what he thought of it, not statistics. The exact dates of the Bièvre’s covering and of the demolitions come from reference works, not from his pages.\n\nThe 1898 version of “La Bièvre” is the one read here; from these readings alone, we cannot tell what changed from the 1890 book.\n\nSources: J.-K. Huysmans, \"La Rive gauche,\" Le Drageoir aux épices (1874) · \"La Bièvre,\" Croquis parisiens (1880) · La Bièvre et Saint-Séverin (1898).\nImage: Jean-François Raffaëlli, The Bièvre, etching for Croquis parisiens, 1880, BnF (public domain)."
+  {
+   "titre": "En 1874, Huysmans longe une rivière noire de suie dans Paris",
+   "paragraphes": [
+    "En 1874, à vingt-six ans, il publia son premier livre, Le Drageoir aux épices. Dans un court texte, La Rive gauche, il fuyait les foules et marchait le long de la Bièvre. Il la résuma en une phrase : « Cette petite rivière, si bleue à Buc, est d'un noir de suie à Paris. » Buc était un village près de Versailles, en amont, et ce contraste entre la campagne et la ville reviendrait dans ses textes.",
+    "Il décrivit la rue du Pot-au-Lait, en pente, où des gamins jouaient aux billes dans la boue sous une lanterne pendue à des cordes tendues entre deux maisons. Plus loin s'étendaient un étang couvert de lentilles d'eau, un âne, une cabane couverte de chaume. Il trouvait cela navrant, et pourtant plein de charme.",
+    "La scène se passait pourtant dans le XIIIe arrondissement, à l'intérieur de Paris, et l'on se croyait à la campagne, mais cela ne devait pas durer. Sous Napoléon III, le préfet Haussmann, nommé par l'empereur, faisait percer de grands boulevards droits à travers les vieux quartiers, et depuis les années 1850, Paris était un chantier. Les rues tortueuses du Moyen Âge tombaient par centaines, au nom de l'air, de l'eau et des voitures qui devaient circuler, et du choléra qu'il fallait chasser."
+   ]
+  },
+  {
+   "titre": "Six ans plus tard, la Bièvre n'est plus qu'un fumier qui bouge",
+   "paragraphes": [
+    "Dans ses Croquis parisiens, un livre illustré d'eaux-fortes de Forain et de Raffaëlli, Huysmans revint à la Bièvre en 1880, et le ton avait changé. La rivière était devenue pour lui une sentine couleur d'ardoise et de plomb fondu, et il osa même écrire qu'elle n'était qu'un fumier qui bouge.",
+    "Il apprit alors qu'on allait combler les marécages, niveler les routes et bâtir. Les lointains où pointaient le Panthéon et le Val-de-Grâce allaient céder la place, prédit-il, aux banals galas des maisons neuves, et il déplorait comme un suprême attentat le culbutement de ses ravines et de ses arbres. Il défendait un paysage aussi sale parce qu'il ressemblait aux pauvres et aux malades, disait-il, et que ceux qui le détruisaient n'admiraient la nature que hautaine et parée."
+   ]
+  },
+  {
+   "titre": "La Bièvre, fille de la campagne, finit dans un égout",
+   "paragraphes": [
+    "En 1890 parut un livre entier, La Bièvre, repris en 1898 avec un texte sur Saint-Séverin. Dès la première ligne, la rivière y était le plus parfait symbole de la misère féminine exploitée par une grande ville. Huysmans la racontait comme une jeune paysanne montée à Paris : née dans un étang près de Trappes, elle arrivait en ville, on la dépouillait de ses herbes et de ses arbres, et elle devait travailler pour les tanneurs, lavant jour et nuit l'ordure des peaux écorchées.",
+    "Rue de Gentilly, un couloir si étroit que deux personnes ne pouvaient y passer de front menait à la ruelle des Reculettes, habitée par les ouvriers des peaux. Rue Croulebarbe, des laveuses battaient encore le linge dans des baquets au bord de l'eau, mais ce lavoir était presque désert.",
+    "Une nuit d'été, dans un passage du sud de Paris, près de la rue des Cordelières, tout était blanc. Les toits, les pavés et les murs semblaient couverts de givre, alors qu'il faisait chaud, et cette neige était de la poussière de peaux, raclées par les ouvriers des tanneries. La rivière noire coulait sous la lune en sentant la vase. Le jour, la magie retombait : le quartier était peuplé d'ouvriers qui y vivaient et y mouraient sans en sortir, d'apprentis en sabots, de chiens, et de cabanes de plâtre aux escaliers pourris.",
+    "Puis la rivière disparaissait sous terre. Huysmans accusait d'inutiles ingénieurs de l'avoir enfermée dans un souterrain, et elle ne voyait plus le jour que par les plaques d'égout en fonte. Sous le boulevard de l'Hôpital, la Ville l'ensevelissait pour de bon dans un colossal égout, que Huysmans comparait à une basilique clandestine. Autrefois, pourtant, la Bièvre longeait des couvents et l'abbaye Saint-Victor, faisait tourner des moulins et écoutait les moines, et tout cela avait disparu."
+   ]
+  },
+  {
+   "titre": "Dans les ruelles de Saint-Séverin, les ingénieurs achèvent le saccage",
+   "paragraphes": [
+    "L'autre terrain de chasse de Huysmans se trouvait sur la rive gauche, face à Notre-Dame : les ruelles autour de l'église Saint-Séverin et de la place Maubert, l'ancien Quartier latin, qui avait été celui des étudiants du Moyen Âge. C'était, disait-il sans détour, le seul quartier de Paris qui gardait encore un peu de l'allure des anciens temps, et il s'effritait et se démolissait chaque jour. Il citait la rue du Chat-qui-Pêche, si étroite qu'elle ressemblait à une fente entre deux murs, et la rue Galande, avec ses cabarets, près de la place Maubert.",
+    "Il vit même une démolition se faire sous ses yeux. Dans la rue du Chat-qui-Pêche, une boutique venait de céder la place aux ingénieurs de la Compagnie d'Orléans, une compagnie de chemin de fer qui creusait une ligne le long des quais, et ces hommes étaient, écrivit-il, « chargés d'achever le saccage des derniers débris du Paris d'antan ! »",
+    "Il prévoyait la suite : on ouvrirait de larges rues, on chasserait les pauvres vers les remparts, et l'on répéterait sur tous les tons que Paris était assaini. Son réquisitoire tenait en peu d'arguments : dans les rues étroites, on avait frais l'été et chaud l'hiver, alors que sur les grandes avenues, on grillait ou on gelait, et les jardins, autrefois derrière les maisons, devenaient des arbres alignés sur les trottoirs, les pieds pris dans des carcans de fonte.",
+    "Son avis n'était pas celui de son époque, loin de là. Les hygiénistes, médecins et ingénieurs, voyaient dans ces travaux un progrès pour la santé, tandis que Huysmans défendait le pittoresque et la mémoire, quitte à fermer les yeux sur la misère qu'il décrivait si bien."
+   ]
+  },
+  {
+   "titre": "La Bièvre disparaît, et la rue du Chat-qui-Pêche reste",
+   "paragraphes": [
+    "La Bièvre finit comme il l'avait annoncé. Tronçon après tronçon, son cours parisien disparut sous terre, et au début du XXe siècle, il était entièrement couvert et rejoignait les égouts. Les tanneries fermèrent ou quittèrent Paris, et le nom de la rivière survit rue de Bièvre, près de Notre-Dame, et dans quelques tracés de rues.",
+    "Huysmans mourut à Paris en 1907, et ses textes servent aujourd'hui de plan à ceux qui cherchent le Paris disparu. Le quartier Saint-Séverin a perdu bien des ruelles, mais une partie a survécu : la rue du Chat-qui-Pêche existe toujours, et les touristes s'y photographient."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Tout le récit repose sur les textes de Huysmans, lus dans leurs éditions d'époque. « La Rive gauche » (1874), « La Bièvre » des Croquis parisiens (1880) et l'édition de 1898 de « La Bièvre et Saint-Séverin » : ce sont des témoignages directs. Mais d'un écrivain, pas d'un enquêteur.",
+    "Huysmans exagère volontiers, invente des comparaisons, prête des sentiments à une rivière. Ses descriptions disent ce qu'il a vu, pas des statistiques. Les dates exactes de la couverture de la Bièvre et des démolitions viennent d'ouvrages de référence, pas de ses textes.",
+    "La version de 1898 de « La Bièvre » a été lue ici. On ne sait pas, d'après ces seules lectures, ce qui a changé par rapport au livre de 1890.",
+    "Ce que le récit ne détaille pas : Huysmans publia en 1884 À rebours, le roman d'un esthète dégoûté de son époque ; en 1874, la scène de la rue du Pot-au-Lait lui parut « navrante » ; en 1880, il décrivit la Bièvre comme une « sentine couleur d'ardoise et de plomb fondu » et écrivit : « Eh oui, la Bièvre n'est qu'un fumier qui bouge » ; les lointains cèdent la place « aux banals galas des maisons neuves » et il écrivit : « je déplore comme un suprême attentat le culbutement de ses ravines et de ses arbres ! » ; ceux qui détruisent ce paysage n'admirent la nature que « hautaine et parée » ; en 1890, la rivière était « le plus parfait symbole de la misère féminine exploitée par une grande ville » et elle « lave l'ordure des peaux écorchées » ; le lavoir de la rue Croulebarbe était « presque désert » ; Huysmans écrivit : « d'inutiles ingénieurs l'ont enfermée dans un souterrain » ; la Ville l'ensevelit « dans la clandestine basilique d'un colossal égout » ; Saint-Séverin était « le seul, à Paris, qui conserve encore un peu de l'allure des anciens temps » ; les arbres des avenues ont « les pieds pris dans des carcans de fonte » ; on répétera « sur tous les tons que Paris est assaini »."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Ce qui suit a été déduit logiquement pour écrire le récit, là où les faits attestés ne suffisent pas :",
+    "– Les descriptions de la Bièvre n'ont pas changé entre 1890 et 1898. Un même regard, un même ton, et un ajout seulement : le texte sur Saint-Séverin. Appui : la reprise du livre sous le même titre, avec un ajout.",
+    "– La boutique de la rue du Chat-qui-Pêche a été démolie peu avant 1898. Il l'écrit comme une scène de la veille, et le texte figure dans l'édition de 1898. Appui : la mention de la Compagnie d'Orléans et de sa ligne le long des quais.",
+    "– La couverture de la Bièvre s'est faite par tronçons, jusqu'au début du XXe siècle. Huysmans la montre déjà en partie souterraine en 1890, et un cours entier ne se couvre pas en un jour. Appui : ses descriptions de 1880 et de 1890.",
+    "– Son regard sur le Paris qui disparaît vient de promenades répétées entre ses heures de bureau. Un employé qui écrit le soir et le dimanche explore ce qui est proche de son travail et de son logement. Appui : sa vie d'employé et la précision de ses descriptions.",
+    "– Les images fortes de Huysmans sont des impressions d'écrivain, pas des mesures. Il parle de « fumier qui bouge » et de neige de poussière de peaux pour dire une impression. Appui : le style de ces textes.",
+    "– Huysmans reste au ministère plus de trente ans. Il y entre en 1866 et écrit encore en 1898 en conservant son emploi. Appui : ses textes de 1874 à 1898 et son entrée en 1866."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Le Drageoir aux épices, « La Rive gauche » (éd. Crès, 1921)",
+   "auteur": "Joris-Karl Huysmans",
+   "date": "1874",
+   "bibliotheque": "Wikisource",
+   "cote": "Le Drageoir aux épices/La Rive gauche",
+   "langue": "français",
+   "url": "https://fr.wikisource.org/wiki/Le_Drageoir_aux_%C3%A9pices%2FLa_Rive_gauche"
+  },
+  {
+   "titre": "Croquis parisiens, « La Bièvre », eaux-fortes de Forain et Raffaëlli",
+   "auteur": "Joris-Karl Huysmans",
+   "date": "1880",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bpt6k1073280r",
+   "langue": "français",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1073280r/f78.item"
+  },
+  {
+   "titre": "La Bièvre et Saint-Séverin, « La Bièvre » (Stock, 1898)",
+   "auteur": "Joris-Karl Huysmans",
+   "date": "1898",
+   "bibliotheque": "Wikisource",
+   "cote": "La Bièvre et Saint-Séverin/La Bièvre",
+   "langue": "français",
+   "url": "https://fr.wikisource.org/wiki/La_Bi%C3%A8vre_et_Saint-S%C3%A9verin%2FLa_Bi%C3%A8vre"
+  },
+  {
+   "titre": "La Bièvre et Saint-Séverin, « Le Quartier Saint-Séverin » (Stock, 1898)",
+   "auteur": "Joris-Karl Huysmans",
+   "date": "1898",
+   "bibliotheque": "Wikisource",
+   "cote": "La Bièvre et Saint-Séverin/Le Quartier Saint-Séverin",
+   "langue": "français",
+   "url": "https://fr.wikisource.org/wiki/La_Bi%C3%A8vre_et_Saint-S%C3%A9verin%2FLe_Quartier_Saint-S%C3%A9verin"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Que change Huysmans entre « La Bièvre » de 1890 et la version de 1898 ?",
+   "reponse": "La version de 1898 reprend le livre de 1890 et lui adjoint un texte sur Saint-Séverin. Ses descriptions de la rivière y restent sans doute celles de 1890 : le regard, le ton et les images tiennent à un même homme, qui ne change pas d'avis en huit ans.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quand disparaît la boutique de la rue du Chat-qui-Pêche qu'il voit démolir ?",
+   "reponse": "Quelques jours avant qu'il écrive son texte sur le quartier. Comme le texte figure dans l'édition de 1898, la démolition a lieu au plus tard à la fin des années 1890, au moment où la Compagnie d'Orléans creuse sa ligne le long des quais.",
+   "nature": "deduction"
+  },
+  {
+   "question": "À quel moment la Bièvre est-elle entièrement couverte dans Paris ?",
+   "reponse": "Au début du XXe siècle, mais par étapes. En 1890 Huysmans la voit déjà en partie souterraine, enfermée sous des voûtes sauf par endroits, et la couverture progresse tronçon après tronçon jusqu'au dernier.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Comment un employé de ministère devient-il l'écrivain du Paris qui disparaît ?",
+   "reponse": "Employé de bureau dès 1866, il écrit le soir et le dimanche et marche dans les quartiers qu'il peut parcourir entre ses heures de travail : les rives de la Bièvre et les ruelles de la rive gauche, à portée de ses promenades. Son regard sur le Paris qui disparaît vient de ces marches répétées.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Peut-on se fier aux scènes et aux chiffres de ces proses littéraires ?",
+   "reponse": "Pour l'essentiel, oui : il décrit ce qu'il a sous les yeux. Les images fortes (la Bièvre « fumier qui bouge », la neige de poussière de peaux) sont des impressions d'écrivain à lire comme telles, et les faits que le récit retient ne dépendent pas de leurs exagérations.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Combien de temps Huysmans reste-t-il au ministère ?",
+   "reponse": "Plus de trente ans, au moins : entré à dix-huit ans en 1866, il écrit encore sur Paris en 1898, tout en restant employé de bureau. Trente ans est donc un minimum ; la date exacte de son départ n'est pas connue.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | De 1874 à 1898, Joris-Karl Huysmans, employé de ministère et écrivain, arpente la Bièvre et le quartier Saint-Séverin au moment où on les rase. La rivière des tanneurs finira sous terre. Ses textes restent un témoin du Paris disparu.",
+ "tweetEn": "🏛️ HISTORY | From 1874 to 1898, French novelist and civil servant J.-K. Huysmans walked the Bièvre, a tannery river in Paris, and the medieval lanes of Saint-Séverin just as they were being torn down. The river ended up buried in a sewer. His pages remain.",
+ "tweetLong": "UN EMPLOYÉ DE MINISTÈRE QUI ÉCRIT LE SOIR\n\nJoris-Karl Huysmans naît à Paris en 1848, fils d'un peintre venu des Pays-Bas. D'où ce prénom à la hollandaise.\n\nÀ dix-huit ans, en 1866, il entre au ministère de l'Intérieur, où il restera plus de trente ans, comme employé de bureau. Le soir et le dimanche, il écrit.\n\nD'abord proche d'Émile Zola et des écrivains « naturalistes », qui veulent peindre la vie telle qu'elle est, même laide. Il publie en 1884 « À rebours », roman d'un esthète dégoûté de son époque.\n\nDans ses promenades, il cherche à regarder ce que personne ne regarde : terrains vagues, ruelles, cabarets de misère. Il ne risque rien de grave, sinon le ridicule d'aimer ce que son siècle veut effacer.\n\n━━━━━━━━━━\n\nDE 1874 À 1880, UNE RIVIÈRE QU'ON VEUT COUVRIR\n\nEn 1874, à vingt-six ans, il publie son premier livre, « Le Drageoir aux épices ». Dans un court texte, « La Rive gauche », il fuit les foules. Il marche le long de la Bièvre.\n\nIl le dit en une phrase : « Cette petite rivière, si bleue à Buc, est d'un noir de suie à Paris. » Buc est un village près de Versailles, en amont. Ce contraste entre la campagne et la ville reviendra dans ses textes.\n\nIl décrit la rue du Pot-au-Lait, en pente, où des gamins jouent aux billes dans la boue. Une lanterne pend à des cordes tendues entre deux maisons. Plus loin, un étang couvert de lentilles d'eau, un âne, une cabane couverte de chaume. Il trouve ça « navrant », et pourtant plein de charme.\n\nNous sommes dans le XIIIe arrondissement, à l'intérieur de Paris. On se croirait à la campagne. Cela ne va pas durer.\n\nSous Napoléon III, le préfet Haussmann, nommé par l'empereur, fait percer de grands boulevards droits à travers les vieux quartiers. Depuis les années 1850, Paris est un chantier. Les rues tortueuses du Moyen Âge tombent par centaines. Les raisons avancées : faire circuler l'air, l'eau et les voitures, et chasser les épidémies de choléra.\n\nSix ans plus tard, dans ses « Croquis parisiens », Huysmans revient à la Bièvre. Le livre est illustré d'eaux-fortes de Forain et de Raffaëlli.\n\nLe ton a changé : la rivière est devenue pour lui une « sentine couleur d'ardoise et de plomb fondu ». Il ose même : « Eh oui, la Bièvre n'est qu'un fumier qui bouge ».\n\nIl apprend qu'on va combler les marécages, niveler les routes, bâtir. Les lointains où pointent le Panthéon et le Val-de-Grâce vont céder la place, prédit-il, « aux banals galas des maisons neuves ». Il l'aime ainsi : « je déplore comme un suprême attentat le culbutement de ses ravines et de ses arbres ! »\n\nIl défend un paysage aussi sale parce qu'il ressemble aux pauvres et aux malades, dit-il. Ceux qui le détruisent n'admirent la nature que « hautaine et parée ».\n\n━━━━━━━━━━\n\nLA BIÈVRE, UNE FILLE DE LA CAMPAGNE QU'ON ENTERRE\n\nEn 1890 paraît un livre entier, « La Bièvre », repris en 1898 avec un texte sur Saint-Séverin. Dès la première ligne, la rivière est « le plus parfait symbole de la misère féminine exploitée par une grande ville ».\n\nIl la raconte comme une jeune paysanne montée à Paris. Née dans un étang près de Trappes, elle arrive en ville. Elle se fait dépouiller de ses herbes et de ses arbres, et doit travailler pour les tanneurs. Elle « lave l'ordure des peaux écorchées » jour et nuit.\n\nRue de Gentilly, un couloir si étroit que deux personnes ne peuvent y passer de front mène à la ruelle des Reculettes, habitée par les ouvriers des peaux. Rue Croulebarbe, des laveuses battent encore le linge. Elles le font dans des baquets au bord de l'eau, mais ce lavoir est « presque désert ».\n\nPlus loin, la rivière disparaît sous terre. Huysmans accuse : « d'inutiles ingénieurs l'ont enfermée dans un souterrain ». Elle ne voit plus le jour que par les plaques d'égout en fonte.\n\nUne nuit d'été, dans un passage du sud de Paris, près de la rue des Cordelières, tout est blanc. Les toits, les pavés et les murs semblent couverts de givre, alors qu'il fait chaud. Cette neige est faite de poussière de peaux, raclées par les ouvriers des tanneries. La rivière noire qui coule sous la lune sent la vase.\n\nLe jour, la magie retombe : le quartier est peuplé d'ouvriers qui, dit-il, y vivent et meurent sans en sortir. On y voit des apprentis en sabots et des chiens. Il y a des cabanes de plâtre aux escaliers pourris.\n\nPuis la rivière s'en va pour de bon, sous le boulevard de l'Hôpital. La Ville l'ensevelit, raconte-t-il, « dans la clandestine basilique d'un colossal égout ».\n\nAutrefois, rappelle-t-il, la Bièvre longeait des couvents et l'abbaye Saint-Victor, faisait tourner des moulins, écoutait les moines. Tout cela a disparu.\n\n━━━━━━━━━━\n\nSAINT-SÉVERIN, LES RUELLES QU'ON DÉMOLIT SOUS SES YEUX\n\nL'autre terrain de chasse de Huysmans est sur la rive gauche, face à Notre-Dame : les ruelles autour de l'église Saint-Séverin et de la place Maubert. C'est l'ancien Quartier latin. C'est aussi le quartier des étudiants du Moyen Âge.\n\nIl le dit sans détour : c'est « le seul, à Paris, qui conserve encore un peu de l'allure des anciens temps », et il « s'effrite et se démolit chaque jour ». Il cite la rue du Chat-qui-Pêche. Elle est si étroite qu'elle ressemble à une fente entre deux murs. Il cite aussi la rue Galande et ses cabarets, près de la place Maubert.\n\nIl voit même une démolition se faire sous ses yeux. Dans la rue du Chat-qui-Pêche, une boutique vient de céder la place aux ingénieurs de la Compagnie d'Orléans. C'est une compagnie de chemin de fer qui creuse une ligne le long des quais. Ils sont, écrit-il, « chargés d'achever le saccage des derniers débris du Paris d'antan ! »\n\nIl prévoit la suite : on ouvrira de larges rues, on chassera les pauvres vers les remparts, et « l'on répétera sur tous les tons que Paris est assaini ». Son réquisitoire tient en peu d'arguments. Dans les rues étroites, on avait frais l'été et chaud l'hiver. Sur les grandes avenues, on grille ou on gèle.\n\nLes jardins étaient, dit-il, derrière les maisons. Désormais les arbres sont alignés sur les trottoirs, « les pieds pris dans des carcans de fonte ».\n\nSon avis n'est pas celui de son époque, loin de là. Les hygiénistes, médecins et ingénieurs, voient dans ces travaux un progrès pour la santé. Huysmans, lui, défend le pittoresque et la mémoire, quitte à fermer les yeux sur la misère qu'il décrit si bien.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nLa Bièvre a fini comme il l'avait annoncé. Au début du XXe siècle, son cours parisien est entièrement couvert et rejoint les égouts. Les tanneries ferment ou partent de Paris. Le nom survit rue de Bièvre, près de Notre-Dame, et dans quelques tracés de rues.\n\nHuysmans meurt à Paris en 1907, et ses textes servent aujourd'hui de plan à ceux qui cherchent le Paris disparu. Le quartier Saint-Séverin a perdu bien des ruelles. Une partie a survécu : la rue du Chat-qui-Pêche existe toujours. Les touristes s'y photographient.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nTout le récit repose sur les textes de Huysmans, lus dans leurs éditions d'époque. « La Rive gauche » (1874), « La Bièvre » des Croquis parisiens (1880) et l'édition de 1898 de « La Bièvre et Saint-Séverin » : ce sont des témoignages directs. Mais d'un écrivain, pas d'un enquêteur.\n\nHuysmans exagère volontiers, invente des comparaisons, prête des sentiments à une rivière. Ses descriptions disent ce qu'il a vu, pas des statistiques. Les dates exactes de la couverture de la Bièvre et des démolitions viennent d'ouvrages de référence, pas de ses textes.\n\nLa version de 1898 de « La Bièvre » a été lue ici. On ne sait pas, d'après ces seules lectures, ce qui a changé par rapport au livre de 1890.\n\nSources : J.-K. Huysmans, « La Rive gauche », Le Drageoir aux épices (1874) · « La Bièvre », Croquis parisiens (1880) · La Bièvre et Saint-Séverin (1898).\nImage : Jean-François Raffaëlli, La Bièvre, eau-forte pour les Croquis parisiens, 1880, BnF (domaine public).",
+ "tweetLongEn": "A MINISTRY CLERK WHO WRITES AT NIGHT\n\nJoris-Karl Huysmans is born in Paris in 1848, the son of a painter who came from the Netherlands. Hence the Dutch-style first name.\n\nAt eighteen, in 1866, he joins the Interior Ministry, where he stays for more than thirty years as an office clerk.\n\nIn the evenings and on Sundays he writes. At first close to Émile Zola and the “naturalist” writers, who want to paint life as it is, even ugly, he publishes “Against Nature” (À rebours) in 1884, a novel about an aesthete disgusted by his age.\n\nOn his walks he looks for what nobody else looks at: wasteland, alleys, dives. He risks nothing serious, only the ridicule of loving what his century wants to erase.\n\n━━━━━━━━━━\n\nFROM 1874 TO 1880, A RIVER THE CITY WANTS TO COVER\n\nIn 1874, at twenty-six, he publishes his first book, Le Drageoir aux épices. In a short piece, “La Rive gauche,” he escapes the crowds to walk along the Bièvre.\n\nHe sums it up in one line: “This little river, so blue at Buc, is soot-black in Paris.” Buc is a village near Versailles, upstream. This contrast between countryside and city will return in his writing.\n\nHe describes the rue du Pot-au-Lait, steep, where kids play marbles in the mud. A lantern hangs from ropes strung between two houses. Further on: a pond covered in duckweed, a donkey, a thatched hut. He finds it “dismal,” and yet full of charm.\n\nWe are in the 13th arrondissement, inside Paris. It feels like the countryside. It will not last.\n\nSince the 1850s Paris has been a building site. Under Napoleon III, Prefect Haussmann, appointed by the emperor, cuts broad straight boulevards through the old quarters, and medieval lanes fall by the hundreds. The reasons given: air, water and traffic, and stopping the cholera epidemics.\n\nSix years later, in his “Parisian Sketches” (Croquis parisiens), Huysmans returns to the Bièvre. The book is illustrated with etchings by Forain and Raffaëlli.\n\nThe tone has changed. The river has become a “cesspool the colour of slate and molten lead.” He even dares: “Yes, the Bièvre is nothing but a dunghill that moves.”\n\nYet he loves it that way. He learns that the marshes will be filled in, the roads levelled, and houses built. He writes: “I deplore as a supreme outrage the upheaval of its ravines and its trees!”\n\nThe distant views of the Panthéon and the Val-de-Grâce will give way, he predicts, to “the dull festivities of new houses.”\n\nHe defends such a filthy landscape because it looks like the poor and the sick, he says. Those who destroy it admire nature only when it is “haughty and dressed up.”\n\n━━━━━━━━━━\n\nTHE BIÈVRE, A COUNTRY GIRL WHO IS BURIED\n\nIn 1890 a whole book appears, “La Bièvre,” reprinted in 1898 with a text on Saint-Séverin. From the first line, the river is “the most perfect symbol of female misery exploited by a great city.”\n\nHe tells it as a young country girl who came up to Paris. Born in a pond near Trappes, she arrives in the city, is stripped of her grasses and trees, and must work for the tanners. She “washes the filth of flayed hides” day and night.\n\nThe route follows real places. On the rue de Gentilly, a corridor so narrow that two people cannot pass side by side leads to the ruelle des Reculettes, home to hide workers.\n\nOn the rue Croulebarbe, washerwomen still beat linen in tubs at the water’s edge, but the wash-house is “almost deserted.”\n\nFurther on, the river goes underground. He accuses: “useless engineers have locked her in a tunnel.” She sees daylight, he writes, only through the cast-iron drain covers.\n\nAlong this route, near the rue des Cordelières, in a passage in southern Paris, everything is white one summer night: the roofs, the cobblestones and the walls look frosted, although it is warm. The snow is made of hide dust, scraped off by the tannery workers, and a black river that smells of mud runs alongside.\n\nBy day the magic fades. The quarter is full of workers who, he says, live and die there without leaving. Apprentices in clogs, dogs, plaster huts with rotting stairs.\n\nThen the river slips away for good. The city buries it, he says, under the boulevard de l'Hôpital, “in the hidden basilica of a colossal sewer.”\n\nOnce, he recalls, it ran past convents and the abbey of Saint-Victor, turned mill wheels, and listened to monks. All of that has gone.\n\n━━━━━━━━━━\n\nSAINT-SÉVERIN, LANES TORN DOWN BEFORE HIS EYES\n\nHis other hunting ground lies on the Left Bank, facing Notre-Dame: the lanes around the church of Saint-Séverin and the place Maubert. It is the old Latin Quarter, home to the students of the Middle Ages.\n\nHe says so plainly: it is “the only one in Paris that still keeps a little of the look of olden times,” and it “crumbles and is demolished every day.” He cites the rue du Chat-qui-Pêche, so narrow it looks like a crack between two walls, and the rue Galande with its cabarets.\n\nHe even watches a demolition happen. On the rue du Chat-qui-Pêche, a shop has just given way to engineers of the Compagnie d'Orléans, a railway company digging a line along the quays. They are, he writes, “charged with finishing off the sacking of the last remnants of old Paris!”\n\nHe foresees what comes next. Broad streets will open, the poor will be driven out to the city walls, and “everyone will keep repeating in every tone that Paris has been cleaned up.”\n\nHis case against the boulevards rests on a few points. In the narrow streets, people were cool in summer and warm in winter. On the wide avenues, you roast or freeze.\n\nGardens, he says, used to lie behind the houses. Now the trees stand in rows on the sidewalks, “their feet caught in cast-iron collars.”\n\nHis view is not that of his time. Hygienists, doctors and engineers see these works as progress for health. Huysmans defends the picturesque and memory, even at the cost of overlooking the misery he describes so well.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nThe Bièvre ended as he had predicted. Early in the 20th century its Paris course is entirely covered and joins the sewers. The tanneries close or move away. The name survives on the rue de Bièvre, near Notre-Dame, and in a few street layouts.\n\nHuysmans dies in Paris in 1907. The Saint-Séverin quarter has lost many lanes, but part of it survived: the rue du Chat-qui-Pêche still exists, and tourists take photos there.\n\nHis pages now serve as a map for anyone searching for the vanished Paris.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nEverything rests on Huysmans’ own texts, read in period editions: “The Left Bank” (1874), “La Bièvre” from the Parisian Sketches (1880), and the 1898 edition of “La Bièvre et Saint-Séverin.” These are direct testimonies, but from a writer, not an investigator.\n\nHuysmans readily exaggerates, invents comparisons and gives feelings to a river. His descriptions say what he saw and what he thought of it, not statistics. The exact dates of the Bièvre’s covering and of the demolitions come from reference works, not from his pages.\n\nThe 1898 version of “La Bièvre” is the one read here; from these readings alone, we cannot tell what changed from the 1890 book.\n\nSources: J.-K. Huysmans, \"La Rive gauche,\" Le Drageoir aux épices (1874) · \"La Bièvre,\" Croquis parisiens (1880) · La Bièvre et Saint-Séverin (1898).\nImage: Jean-François Raffaëlli, The Bièvre, etching for Croquis parisiens, 1880, BnF (public domain)."
 }
