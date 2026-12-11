@@ -1,5 +1,15 @@
 [
  {
+  "id": "bell-x2",
+  "titre": "L’avion-fusée qui franchit Mach 3",
+  "chapeau": "Le 27 septembre 1956, le X-2, un avion de recherche à moteur-fusée, dépasse Mach 3 à près de 20 000 mètres d’altitude. Peu après, il part en vrille, et son pilote meurt dans l’accident.",
+  "image": "data/histoire/images/bell-x2.jpg",
+  "date": "2026-12-10",
+  "annee": 1956,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
   "id": "alcibiade",
   "titre": "Alcibiade, le caméléon d'Athènes",
   "chapeau": "Pupille de Périclès, élève de Socrate, idole d’Athènes : Alcibiade avait tout. Condamné à mort en 415 avant notre ère, il passe à Sparte, puis chez les Perses, revient en triomphe et meurt criblé de flèches devant une maison en flammes.",
