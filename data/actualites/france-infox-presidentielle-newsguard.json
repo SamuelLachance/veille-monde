@@ -1,0 +1,70 @@
+{
+  "id": "france-infox-presidentielle-newsguard",
+  "titre": "Des infox visent trois candidats français",
+  "chapeau": "NewsGuard a recensé 230 fausses informations visant trois candidats à la présidentielle française de 2027 qui soutiennent l’Ukraine. Son bilan du 9 décembre décrit des contenus qui empruntent l’apparence de médias connus.",
+  "date": "2026-12-09",
+  "rubrique": "France · Ingérences",
+  "image": {
+    "url": "data/actualites/images/france-infox-presidentielle-newsguard.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg",
+    "alt": "Le drapeau français, formé de trois bandes verticales bleue, blanche et rouge.",
+    "credit": "Wikimedia Commons, version PNG du drapeau français",
+    "licence": "Domaine public",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_France.svg#Licensing"
+  },
+  "sections": [
+    {
+      "titre": "Trois candidats pris pour cible",
+      "paragraphes": [
+        "Dans un bilan publié le 9 décembre, NewsGuard a recensé 230 infox visant Gabriel Attal, Édouard Philippe et Raphaël Glucksmann. Une infox est une fausse information présentée comme vraie. Les trois candidats visés défendent le soutien de la France à l’Ukraine.",
+        "Le relevé s’arrête au 6 décembre. D’après les auteurs, les contenus recensés sont apparus sur une période d’environ cinq mois. Le rapport relie ces publications à plusieurs opérations russes de désinformation.",
+        "Les messages présentent les trois candidats comme indignes de confiance. Aux yeux des auteurs de l’étude, le choix de ces cibles laisse penser que leurs auteurs cherchent à peser sur la campagne. Les chercheurs avancent cette lecture à partir des thèmes qui reviennent dans les messages."
+      ]
+    },
+    {
+      "titre": "Des faux qui ressemblent à des articles",
+      "paragraphes": [
+        "La plupart des infox viennent, selon le rapport, d’une même opération appelée Matriochka. Elle compte pour 215 des fausses informations recensées. Parmi les formats relevés figurent des unes et des vidéos qui reprennent l’apparence de médias connus.",
+        "Une seule histoire inventée peut être publiée sous plusieurs formes. Elle peut par exemple circuler sous l’apparence d’une vidéo d’un média, puis sous celle d’une une d’un autre journal. Cela explique pourquoi le rapport compte plus de cas d’identité imitée que d’infox distinctes.",
+        "La cadence peut varier d’une cible à l’autre. Pour le seul mois d’août, NewsGuard et un groupe de chercheurs qui suit les opérations d’influence russes ont relevé 88 faux reportages visant Gabriel Attal. Ce nombre porte sur les reportages, quelle que soit leur audience.",
+        "Les chercheurs ont relevé des fausses unes qui mettaient les trois candidats en scène ensemble. Ils ont aussi repéré de fausses vidéos qui leur prêtaient un retrait de la course. Pour un lecteur, le nom d’un média affiché à l’écran peut donner du crédit à une nouvelle que ce média n’a jamais publiée."
+      ]
+    },
+    {
+      "titre": "La portée varie selon les opérations",
+      "paragraphes": [
+        "Le volume de faux produits donne une idée du travail de repérage. Les auteurs disent que les contenus de Matriochka suscitent en général peu de réactions spontanées en ligne. Une autre opération a produit moins de récits distincts, mais certains ont été repris dans un grand nombre de publications.",
+        "Le rapport utilise un outil de veille pour estimer les vues sur le réseau X. Ce type de chiffre renseigne sur la diffusion des publications. Il ne permet pas de compter les électeurs français qui les ont vues ni de savoir ce qu’ils en ont retenu.",
+        "Les autorités avaient déjà alerté les partis. Dans un avis publié en octobre, le Sénat indique que Viginum avait repéré des opérations visant des candidats dès l’été. Ce service de l’État surveille les ingérences étrangères en ligne. Les autorités avaient alors réuni des représentants des partis pour les informer."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "NewsGuard a publié son propre décompte, des exemples de faux et des chiffres de diffusion. L’avis du Sénat établit que l’État avait déjà réagi avant le bilan de décembre. Il ne confirme pas le total de 230 compté par NewsGuard.",
+        "Le bilan porte sur les contenus que les chercheurs ont pu repérer. Il reste à savoir combien de personnes différentes les ont vus et si leur diffusion a eu un effet sur la campagne."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Enquête sur les fausses informations visant les candidats français qui soutiennent l’Ukraine",
+      "auteur": "Natalie Huet, Isis Blachez et Chine Labbé, NewsGuard",
+      "date": "9 décembre 2026",
+      "url": "https://www.newsguardtech.com/fr/special-reports/russie-cible-candidats-pro-ukraine-presidentielle-francaise-infox/"
+    },
+    {
+      "titre": "Avis sur le projet de loi relatif aux ingérences étrangères dans la vie démocratique",
+      "auteur": "Sénat français, commission des affaires étrangères, de la défense et des forces armées",
+      "date": "14 octobre 2026",
+      "url": "https://www.senat.fr/rap/a26-057/a26-0570.html"
+    }
+  ],
+  "inconnus": [
+    "Combien d’électeurs français ont vu ces contenus et quel effet ont-ils eu sur la campagne ?"
+  ],
+  "tweet": "NewsGuard a recensé 230 infox visant trois candidats français à la présidentielle de 2027 qui soutiennent l’Ukraine. Son bilan décrit des publications qui imitent des médias connus. Leur effet sur les électeurs reste inconnu.",
+  "tweetEn": "NewsGuard identified 230 false claims targeting three French presidential candidates who support Ukraine. Its report describes posts impersonating familiar news outlets. The impact on voters is unknown.",
+  "tweetLong": "NewsGuard a publié le 9 décembre un bilan de 230 fausses informations visant Gabriel Attal, Édouard Philippe et Raphaël Glucksmann, trois candidats à la présidentielle française de 2027 qui soutiennent l’Ukraine. L’entreprise attribue la plupart des contenus à une opération qui imite des médias connus. Le Sénat indique que le service français Viginum avait déjà repéré des campagnes visant des candidats dès l’été. Les documents ne mesurent aucun effet sur les intentions de vote.",
+  "tweetLongEn": "On 9 December, NewsGuard reported 230 false claims targeting Gabriel Attal, Édouard Philippe and Raphaël Glucksmann, three French presidential candidates who support Ukraine. It attributed most of the claims to an operation that impersonates familiar news outlets. The French Senate said the government service Viginum had already detected campaigns targeting candidates over the summer. The documents provide no measure of any effect on voting intentions."
+}

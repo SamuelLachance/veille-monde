@@ -1,0 +1,76 @@
+{
+  "id": "royaume-uni-plan-rancongiciels",
+  "titre": "Londres veut limiter les paiements de rançons",
+  "chapeau": "Le Royaume-Uni a publié le 9 décembre son plan contre les attaques informatiques. Il veut interdire à certains services essentiels de payer des rançons et obliger les grandes et moyennes structures à signaler les attaques.",
+  "date": "2026-12-09",
+  "rubrique": "Royaume-Uni · Cybersécurité",
+  "image": {
+    "url": "data/actualites/images/royaume-uni-plan-rancongiciels.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster_from_the_dome_on_Methodist_Central_Hall.jpg",
+    "alt": "Le palais de Westminster vu depuis le dôme du Methodist Central Hall, à Londres, en 2014.",
+    "credit": "Colin, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "titre": "Qui pourrait perdre le droit de payer",
+      "paragraphes": [
+        "Le gouvernement britannique a présenté le 9 décembre son plan de défense contre les attaques en ligne. Parmi les mesures annoncées figure une interdiction ciblée de payer les rançons. Elle viserait les organismes publics et certains opérateurs dont les services sont essentiels au pays.",
+        "Un rançongiciel bloque des fichiers ou des outils pour obtenir de l’argent. Un service peut s’arrêter net. En fermant à ces groupes criminels une voie pour se faire payer, Londres veut réduire les gains qu’ils peuvent tirer de ces attaques.",
+        "Le périmètre de la future règle compte pour les responsables de ces services. Une fois visés par l’interdiction, ils devraient prévoir comment remettre leurs outils en route sans payer. Pour les entreprises qui resteraient libres de payer, le gouvernement prévoit une autre règle."
+      ]
+    },
+    {
+      "titre": "Les victimes devraient donner l’alerte",
+      "paragraphes": [
+        "Les moyennes et grandes structures devraient prévenir les autorités dans les 72 heures qui suivent la découverte d’une attaque par rançongiciel. Elles devraient envoyer un second rapport après 28 jours. Le premier avis arriverait donc avant le bilan complet de l’incident.",
+        "Une structure qui resterait libre de payer devrait prévenir l’État dans les 24 heures après le versement. Le délai se calcule ici à partir du paiement. Celui qui s’applique au signalement de l’attaque part du moment où la victime la découvre.",
+        "Le ministère de l’Intérieur dit ne disposer d’aucun bilan complet de ces attaques dans le pays. Il compte sur ces rapports pour mieux suivre les cas et guider les enquêtes. Le plan mise sur des alertes volontaires de la part des plus petites structures.",
+        "Pour savoir qui devra faire ces rapports, le ministère renvoie à la loi britannique sur les sociétés. C’est elle qui sert à classer les structures par taille. Ce classement déterminera donc lesquelles devront signaler une attaque, même si elles ne versent aucune rançon."
+      ]
+    },
+    {
+      "titre": "Le plan prépare la reprise des services",
+      "paragraphes": [
+        "Les règles sur les rançons font partie d’un plan plus large. Le document fixe plus de 40 engagements à tenir d’ici 2028. Le gouvernement demande aux entreprises de tester leur plan de reprise pour savoir comment rétablir leurs activités si leurs outils tombent en panne.",
+        "Les victimes qui signalent une attaque à la police pourront compter sur des agents formés à ces affaires. Les petites et moyennes entreprises peuvent déjà trouver des conseils auprès des centres régionaux de défense informatique. Le signalement doit aider la police à suivre les attaques et les victimes à trouver du soutien.",
+        "Le ministère veut inscrire les règles sur les rançons dans son prochain projet de loi sur la sécurité nationale. Le plan public donne le cap et permet aux organismes concernés de se préparer. Le texte de loi devra fixer la portée exacte de ces règles."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le plan du 9 décembre décrit les engagements du gouvernement et distingue les secteurs visés par la future interdiction. Une déclaration faite au Parlement le même jour précise dans quel projet de loi Londres veut porter ces mesures.",
+        "Une déclaration du 3 décembre donne les délais que le ministère propose pour les signalements. Les trois documents présentent la position du gouvernement. La liste précise des opérateurs essentiels visés et la date d’entrée en vigueur restent à établir."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Plan national d’action pour la cybersécurité",
+      "auteur": "Gouvernement du Royaume-Uni",
+      "date": "9 décembre 2026",
+      "url": "https://www.gov.uk/government/publications/national-cyber-action-plan/national-cyber-action-plan-html"
+    },
+    {
+      "titre": "Déclaration au Parlement sur le plan national",
+      "auteur": "Ministère de l’Intérieur du Royaume-Uni",
+      "date": "9 décembre 2026",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-09/hlws565"
+    },
+    {
+      "titre": "Déclaration au Parlement sur la lutte contre la cybercriminalité",
+      "auteur": "Ministère de l’Intérieur du Royaume-Uni",
+      "date": "3 décembre 2026",
+      "url": "https://questions-statements.parliament.uk/written-statements/detail/2026-12-03/hcws533"
+    }
+  ],
+  "inconnus": [
+    "Quels opérateurs essentiels seront visés par l’interdiction et quand les règles entreront-elles en vigueur ?"
+  ],
+  "tweet": "Londres veut interdire aux organismes publics et à certains services essentiels de payer les rançons après une attaque informatique. Le plan du 9 décembre prévoit aussi un signalement obligatoire pour les grandes et moyennes structures.",
+  "tweetEn": "The UK plans to ban ransomware payments by public bodies and some critical infrastructure operators. Its 9 December plan also proposes mandatory reporting for medium and large organisations.",
+  "tweetLong": "Le Royaume-Uni a publié le 9 décembre son plan contre les attaques informatiques. Il veut interdire aux organismes publics et à certains opérateurs essentiels de verser une rançon. Les moyennes et grandes structures devraient signaler une attaque dans les 72 heures après l’avoir découverte, puis remettre un second rapport après 28 jours. Les mesures doivent figurer dans le prochain projet de loi sur la sécurité nationale.",
+  "tweetLongEn": "The UK published its National Cyber Action Plan on 9 December. It proposes banning ransomware payments by public bodies and some critical infrastructure operators. Medium and large organisations would report an attack within 72 hours of discovery and file a further report after 28 days. The measures are intended for the forthcoming National Security Bill."
+}
