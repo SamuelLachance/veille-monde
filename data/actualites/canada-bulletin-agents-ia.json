@@ -1,0 +1,69 @@
+{
+  "id": "canada-bulletin-agents-ia",
+  "titre": "Des garde-fous pour les agents d’IA",
+  "date": "2026-12-11",
+  "rubrique": "Canada · Cybersécurité",
+  "chapeau": "Le Canada et ses partenaires ont mis à jour leurs conseils sur les agents d’intelligence artificielle. Ils préconisent des tâches peu risquées au départ et un accord humain pour les actions aux conséquences graves.",
+  "image": {
+    "url": "data/actualites/images/canada-bulletin-agents-ia.png",
+    "page": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada.svg",
+    "alt": "Le drapeau canadien, avec une feuille d’érable rouge au centre.",
+    "credit": "Wikimedia Commons, version PNG du drapeau canadien",
+    "licence": "Domaine public",
+    "licenceUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_Canada.svg#Licensing"
+  },
+  "sections": [
+    {
+      "titre": "Donner peu de liberté au départ",
+      "paragraphes": [
+        "Le Centre canadien pour la cybersécurité a relayé le 11 décembre un guide mis à jour avec des agences de quatre pays partenaires. Un agent d’intelligence artificielle peut préparer une suite d’actions et utiliser des outils pour accomplir une tâche. Les auteurs conseillent de le mettre d’abord au travail sur des tâches peu risquées et sans données sensibles.",
+        "Le guide s’adresse aux administrations, aux grandes organisations et aux exploitants de services essentiels. Il vise le moment où une équipe décide quels outils mettre à la portée de l’agent. Les droits donnés au départ fixent ce que le programme pourra consulter ou modifier.",
+        "Prenons une équipe qui veut résumer des documents publics. Elle peut donner à l’agent accès à ces textes et lui faire préparer un brouillon. Les mêmes droits n’ont pas à s’étendre aux dossiers des clients. Cet exemple illustre la portée limitée que propose le guide."
+      ]
+    },
+    {
+      "titre": "Garder une décision humaine",
+      "paragraphes": [
+        "Les agences préconisent l’accord d’une personne avant toute action difficile à annuler ou dont les effets peuvent être graves. Une équipe peut ainsi laisser un agent préparer une opération puis demander à un responsable de valider son exécution. Le programme accomplit la tâche prévue dans les limites des droits qui lui ont été donnés.",
+        "Il faut savoir ce que l’agent va faire. Les auteurs demandent aussi de définir qui répond de son usage dans l’organisation. Les équipes doivent pouvoir suivre ses actions pour comprendre ce qui s’est passé si un résultat les surprend.",
+        "Le contrôle des droits doit se poursuivre après la mise en service. Les agences invitent à surveiller et à vérifier l’activité de l’agent. Elles recommandent aussi de prévoir comment contenir un incident et remettre les systèmes en état."
+      ]
+    },
+    {
+      "titre": "Élargir l’usage par étapes",
+      "paragraphes": [
+        "Avant de confier davantage de travail à un agent, le document recommande de l’essayer et de chercher les écarts entre le comportement attendu et celui qui est observé. Le déploiement peut ensuite avancer par étapes. Chaque étape donne à l’organisation l’occasion de revoir ses droits d’accès et les contrôles en place.",
+        "L’agence australienne a ajouté des précisions sur l’ensemble d’outils qui encadrent l’agent et permettent de suivre son travail. Elle demande de prévoir plusieurs protections. Si l’une d’elles échoue, une autre peut encore limiter les effets d’une action imprévue.",
+        "Pour les responsables de service, le choix se pose avant de mettre un agent au travail. Ils peuvent décider qui autorise les actions, quels outils seront ouverts et comment leur équipe reprendra la main. Les agences placent la capacité d’arrêter ou de corriger une action parmi les critères à examiner. Ce choix peut aussi servir lors des essais. L’équipe peut alors vérifier qu’une action lancée par erreur peut être interrompue et que le service peut reprendre."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le bulletin canadien du 11 décembre résume les précautions. Le guide conjoint publié par l’agence australienne détaille le rôle du suivi, des droits d’accès et de la supervision humaine.",
+        "Ces textes donnent des conseils aux organisations qui envisagent ce type d’outil. Ils ne fixent aucun calendrier commun de déploiement. Le choix des tâches dépendra des risques et des moyens de contrôle propres à chaque organisme."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Bulletin conjoint sur l’adoption prudente des services d’IA agentive",
+      "auteur": "Centre canadien pour la cybersécurité",
+      "date": "11 décembre 2026",
+      "url": "https://www.cyber.gc.ca/fr/nouvelles-evenements/bulletin-conjoint-ladoption-prudente-services-dintelligence-artificielle-agentive"
+    },
+    {
+      "titre": "Guide conjoint sur l’adoption prudente des agents d’intelligence artificielle",
+      "auteur": "Australian Signals Directorate et agences partenaires",
+      "date": "11 décembre 2026",
+      "url": "https://www.cyber.gov.au/publication/careful-adoption-of-agentic-ai-services"
+    }
+  ],
+  "inconnus": [
+    "Quelles tâches les organismes décideront-ils de confier à ces agents après leurs essais ?"
+  ],
+  "tweet": "Le Canada et ses partenaires ont mis à jour leurs conseils sur les agents d’IA. Ils recommandent de commencer par des tâches peu risquées, de limiter l’accès aux données et de faire approuver par une personne les actions difficiles à annuler.",
+  "tweetEn": "Canada and its partners updated their guidance on AI agents. They recommend starting with low-risk tasks, limiting access to data, and requiring human approval for actions that are hard to undo.",
+  "tweetLong": "Les agences de cybersécurité du Canada et de quatre pays partenaires ont mis à jour leur guide sur les agents d’IA. Pour les grands organismes et les services essentiels, elles recommandent de commencer par des tâches peu risquées, de limiter les droits de l’agent et d’exiger l’accord d’une personne avant les actions difficiles à annuler. Elles demandent aussi de prévoir comment reprendre la main si un agent agit de façon inattendue.",
+  "tweetLongEn": "Cyber security agencies from Canada and four partner countries have updated their guidance on AI agents. They recommend that large organisations and essential services start with low-risk tasks, limit agents’ access rights and require human approval for actions that are hard to reverse. They also advise teams to plan how to regain control if an agent acts unexpectedly."
+}
