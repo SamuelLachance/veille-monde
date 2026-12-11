@@ -1,572 +1,615 @@
 {
- "id": "programme-impot-entreprises",
- "titre": "Programme : la fin de l’impôt sur les sociétés pour les résidents",
- "chapeau": "Nous proposons que l’impôt sur les sociétés ne pèse plus sur les résidents. La société paierait 25 % de son bénéfice, et cet impôt serait imputable à chacun de ses actionnaires résidents. Chaque année, la société attribuerait tout son bénéfice à ses actionnaires, distribué ou non. Au scénario central, le solde du programme vaut +15,7 milliards d’euros l’an 1, puis −69,4 milliards par an en régime établi, dont 30,2 pour l’intégration. Au Québec, il vaut −0,54 milliard de dollars l’an 1, puis −2,62 milliards.",
- "date": "2026-12-11",
- "rubrique": "Fiscalité · Programme",
- "image": {
-  "url": "data/politique/images/programme-impot-entreprises.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Trane_buildings_plant_7.jpg",
-  "alt": "Vue aérienne d’un site industriel Trane à La Crosse, dans le Wisconsin.",
-  "credit": "Wikideas1, Wikimedia Commons",
-  "licence": "CC0 1.0 (domaine public)",
-  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
- },
- "sections": [
-  {
-   "titre": "L’essentiel",
-   "paragraphes": [
-    "Nous proposons que l’impôt sur les sociétés ne pèse plus sur les résidents. La société paie 25 % de son bénéfice. Chaque actionnaire résident reçoit un crédit égal à sa part de cet impôt, et il déclare sa part du bénéfice au taux unique de 25 %.",
-    "Chaque année, la société attribue tout son bénéfice à ses actionnaires, qu’elle le distribue ou non. Pour un résident, une seule imposition reste : la sienne. Pour un non-résident, les 25 % payés par la société sont définitifs.",
-    "Le programme supprime aussi toutes les aides aux entreprises et presque tous les impôts qui les frappent. Les impôts de production, les taxes sur la masse salariale et les taxes sur les carburants routiers s’éteignent sur dix ans. La TVA, les taxes foncières, les taxes d’assurance, les droits de mutation et les autres accises restent.",
-    "Au scénario central, le solde vaut +15,7 milliards d’euros l’an 1. Il devient négatif l’an 3, puis atteint −69,4 milliards par an à partir de l’an 10. L’intégration pèse 30,2 milliards de ce total. Au Québec, le solde passe de −0,54 à −2,62 milliards de dollars.",
-    "Les chiffres clés du scénario central, en régime établi sauf mention :\n| Poste | France (Md€) | Québec (G$) |\n|---|---|---|\n| Recette du nouvel impôt de société | 87,0 | 13,42 |\n| Impôt actuel remplacé | −65,3 | −13,46 |\n| Coût de l’intégration, par an | −30,2 | −3,02 |\n| Impôts et taxes supprimés | −117,9 | −2,93 |\n| Aides et subventions supprimées | +49,5 | +3,37 |\n| Part des employeurs publics | +7,4 | 0 |\n| Solde l’an 1 | +15,7 | −0,54 |\n| Solde en régime établi, an 10 et après | −69,4 | −2,62 |\n| Fourchette du solde, haut et bas | −89,9 à −40,4 | −9,47 à +3,08 |\n| Solde sans l’intégration | −39,2 | +0,40 |",
-    "Les arrondis expliquent l’écart de 0,1 dans la somme. Le budget d’ensemble tient les contraintes de marché aux scénarios bas et central. Il ne les tient pas au scénario haut : une clause de sauvegarde de 202 milliards d’euros d’économies par an s’applique alors."
-   ]
-  },
-  {
-   "titre": "L’idée de Friedman",
-   "paragraphes": [
-    "Dans Capitalism and Freedom, au chapitre 10, Milton Friedman propose de supprimer l’impôt sur les sociétés et d’imposer les bénéfices chez les actionnaires.",
-    "Son idée est simple : une entreprise ne paie jamais vraiment l’impôt. Des personnes le supportent, comme clients, salariés ou actionnaires.",
-    "Aujourd’hui, un bénéfice distribué est taxé deux fois. Il l’est dans la société, puis chez l’actionnaire qui reçoit le dividende. Un bénéfice mis en réserve n’est taxé qu’une fois, sans être attribué à personne.",
-    "Le programme retient cette logique. Le bénéfice est attribué aux personnes, distribué ou gardé, et imposé chez elles au taux unique. Le double impôt sur les dividendes disparaît. La contribution de transition des retraites s’y ajoute, comme sur tout revenu.",
-    "Une version pure laisserait pourtant échapper les bénéfices des non-résidents. Sans impôt dans la société, ceux qu’ils mettent en réserve ne paieraient rien. Le programme garde donc un impôt de 25 % payé par la société, imputable aux résidents. La variante sans cet impôt coûterait 29,3 milliards d’euros de plus par an au centre."
-   ]
-  },
-  {
-   "titre": "Comment marche l’attribution",
-   "paragraphes": [
-    "Chaque année, le mécanisme s’applique en quatre temps :\n– la société calcule son bénéfice imposable et paie 25 % à l’État, en acomptes ;\n– elle attribue la totalité du bénéfice à ses actionnaires, selon leurs parts et leurs jours de détention ;\n– chaque actionnaire résident déclare sa part, et le crédit de l’impôt versé par la société vient en déduction ;\n– si son impôt final est plus faible, par exemple sous le seuil de l’impôt négatif, l’État lui rembourse la différence.",
-    "Le taux de l’année est celui du plan des retraites : 25 % plus la contribution de transition. L’an 1, il vaut 49,0 % au centre. Le crédit reste fixe, à 25 %. Il annule l’impôt déjà payé par la société, donc société et personne ne se cumulent jamais.",
-    "La contribution frappe donc le bénéfice attribué comme un salaire. Sa base nette est de 107,8 milliards d’euros au centre. Elle compte 156,1 milliards attribués aux résidents, moins 48,2 milliards de dividendes que le programme fiscal impose déjà. Chaque point de contribution rapporte 1,08 milliard d’euros de plus.",
-    "Les sociétés cotées attribuent par action. Chaque actionnaire reçoit un relevé annuel, qui indique sa part du bénéfice, l’impôt versé et le crédit.",
-    "Un actionnaire non résident n’a pas de crédit. Les 25 % payés sur sa part restent définitifs, qu’il touche un dividende ou non. Aucune retenue ne s’y ajoute.",
-    "Le crédit suit le paiement. Un actionnaire n’a de crédit que pour l’impôt que la société a vraiment versé. Si elle ne paie pas, ses dirigeants répondent du défaut et l’État la poursuit.",
-    "Les entreprises individuelles ne sont pas concernées. Leur bénéfice est déjà imposé à 25 % dans le programme des personnes."
-   ]
-  },
-  {
-   "titre": "Cessions, pertes, groupes et filiales étrangères",
-   "paragraphes": [
-    "Un actionnaire qui vend ses titres en cours d’année ne garde que le bénéfice de ses jours de détention, et le propriétaire économique reçoit le reste. Un titre doit être détenu 45 jours au moins pour donner droit au crédit. Un titre prêté ne donne aucun crédit à l’emprunteur.",
-    "Une société en perte n’attribue rien et ne reçoit aucun remboursement. Ses déficits se reportent en avant sans limite de durée, dans le plafond actuel : 1 million d’euros, puis 50 % du bénéfice au-delà. Il n’y a pas de report en arrière. Les pertes ne sont jamais attribuées aux actionnaires, qui les déduiraient de leur revenu pour un coût sans limite.",
-    "L’intégration fiscale actuelle est gardée. La société tête de groupe paie 25 % sur le résultat d’ensemble et l’attribue à ses actionnaires. Une holding française reçoit sa part avec son crédit, puis la transmet à ses propres actionnaires.",
-    "Le régime mère-filles reste. Les dividendes venus de l’étranger ne sont pas du bénéfice imposé en France, donc ils ne donnent aucun crédit. La personne les déclare au taux unique, avec le crédit d’impôt étranger de la convention.",
-    "Une holding étrangère interposée est traitée comme un non-résident, et ses 25 % sont définitifs. Les règles actuelles sur les sociétés étrangères contrôlées restent (article 209 B du Code général des impôts). Un résident qui veut le crédit détient ses titres directement ou par une holding française.",
-    "Un établissement stable de société étrangère paie 25 % sur son bénéfice, et cet impôt est définitif. Au Québec, une société établie dans plusieurs provinces répartit son revenu par la formule actuelle, moitié salaires, moitié revenus bruts.",
-    "Le bénéfice attribué entre dans le revenu des personnes sous le seuil de l’impôt négatif, et leur aide baisse de moitié de la hausse. Cet effet réduit la dépense. Il n’est pas compté dans le solde, par prudence."
-   ]
-  },
-  {
-   "titre": "Les protections contre les fuites",
-   "paragraphes": [
-    "Le programme n’ajoute aucune retenue à la source sur les dividendes des non-résidents. Les conventions fiscales la plafonnent, souvent à 15 %, 5 % ou 0 %. La directive mère-filles l’interdit vers une société mère de l’Union. L’impôt de 25 % payé par la société joue ce rôle, sans ces limites.",
-    "Les non-résidents paient 34,8 milliards d’euros de cet impôt définitif au centre (27,5 à 44,6). Ils détiennent 40 % du bénéfice imposable au centre, contre 48 % de la valeur des actions françaises. L’écart tient aux PME détenues par des ménages.",
-    "Deux fuites sont chiffrées. Le prêt de titres coûte 1,0 milliard d’euros par an : un non-résident prête ses actions à un résident, qui touche le crédit. La fraude aux crédits et aux remboursements en coûte autant. Ce sont des hypothèses déclarées, à 3 % du crédit potentiel des non-résidents et à 2 % des crédits.",
-    "Trois règles limitent ces fuites. L’acompte est prélevé par la société avant toute déclaration. Le crédit suit la détention sur toute l’année, avec un minimum de 45 jours. Les remboursements passent par le relevé annuel de la société, recoupé avec la déclaration de la personne.",
-    "Une plus-value sur des titres est réduite des bénéfices déjà attribués, car le prix d’achat est majoré de ces bénéfices. Ce coût est compté : 5,5 milliards d’euros par an au centre.",
-    "Le pilier 2 de l’OCDE impose un impôt minimum de 15 % aux groupes de plus de 750 millions d’euros de chiffre d’affaires. Ses règles excluent un impôt de société crédité à l’actionnaire sur autre chose qu’un dividende (articles 4.2.1 et 10.1 des règles GloBE). Elles ne reconnaissent que le crédit d’un dividende distribué. Il doit aller à une personne physique résidente, ou à un fonds de pension, un organisme sans but lucratif ou une entité publique résidents.",
-    "Notre crédit porte sur un bénéfice attribué, distribué ou non. La loi le traite donc comme un dividende réputé distribué le dernier jour de l’exercice. Cette règle place le crédit des personnes physiques et des fonds de pension résidents dans le cas reconnu.",
-    "Si l’OCDE refusait cette fiction, le taux effectif moyen resterait au-dessus du seuil : 16,4 % au centre, entre 16,2 et 16,8 %. Ce calcul ne reconnaît aucun crédit sur la part non distribuée. Seul un groupe très détenu par des résidents, qui distribue peu, passerait sous 15 %.",
-    "L’impôt complémentaire national français, déjà en vigueur, est gardé. Il prélève l’écart avant tout État étranger. Ce gain éventuel n’est pas compté."
-   ]
-  },
-  {
-   "titre": "Ce qui disparaît et ce qui reste",
-   "paragraphes": [
-    "Les impôts de production et les taxes sur la masse salariale disparaissent par dixièmes, sur dix ans. Parmi eux :\n– la CFE, la C3S et la CVAE ;\n– la taxe sur les salaires, le versement mobilité et la formation professionnelle ;\n– le forfait social, la contribution FNAL et la CSA.\nLa TICPE routière et la taxe québécoise sur les carburants suivent le même calendrier.",
-    "Le FNAL (3,3 milliards d’euros) et l’AGS (1,5 milliard) comptent ici, une seule fois. La comptabilité nationale les range parmi les impôts sur la masse salariale, non parmi les cotisations que supprime le programme fiscal. Le test le confirme : avec eux, les lignes sur la masse salariale s’écartent de 3,6 milliards du total national, et de 8,4 sans eux.",
-    "Les taxes sectorielles, comme celle sur les transactions financières, disparaissent dès l’an 1. En régime établi, les impôts et taxes supprimés valent 117,9 milliards d’euros, dont 28,2 sur les carburants routiers.",
-    "Toutes les aides aux entreprises disparaissent dès l’an 1 :\n– les crédits d’impôt ;\n– les subventions ;\n– les prêts et garanties bonifiés ;\n– les tarifs préférentiels et les aides sectorielles.\nLes économies atteignent 49,5 milliards d’euros, dont 1,5 milliard de garanties de l’AGS qui ne seraient plus versées.",
-    "Les engagements signés sont honorés jusqu’à leur terme, sans aide nouvelle. Le chiffrage ne compte donc que la moitié de l’économie sur les renouvelables, soit 3,0 des 6,0 milliards d’euros, et un quart des appels en garantie des prêts garantis par l’État.",
-    "La cotisation AGS est remplacée par une assurance privée obligatoire. Chaque employeur la souscrit auprès d’une mutuelle d’employeurs, de l’AGS transformée en organisme privé agréé, ou d’un assureur agréé. L’État fixe la couverture minimale et contrôle l’agrément. Les primes valent en moyenne la cotisation actuelle, 1,5 milliard d’euros par an, et ne passent pas par le budget.",
-    "La TVA, les taxes foncières sur les bâtiments, les taxes sur les contrats d’assurance et les droits de mutation restent. Les accises restent aussi, sauf celles sur l’essence et le gazole routiers. L’octroi de mer, taxe locale sur les marchandises, reste avec elles.",
-    "Les chambres de commerce et d’agriculture perdent leur taxe, 0,5 milliard d’euros, par dixièmes comme les autres. Elles vivent ensuite de leurs services et d’une cotisation volontaire de leurs membres.",
-    "La PAC, payée par l’Union, n’entre pas dans le chiffrage. Les prêts de Bpifrance aux conditions de marché non plus : ils sont remboursés.",
-    "Certains prélèvements viennent de l’Union et la France ne peut pas les supprimer seule :\n– les droits de douane ;\n– les quotas carbone et le mécanisme d’ajustement carbone aux frontières ;\n– les contributions bancaires au fonds de résolution et à la garantie des dépôts ;\n– les règles anti-abus de la directive (UE) 2016/1164.\nCe sont des prix ou des cotisations de garantie. Ils restent, sans chiffre de plus."
-   ]
-  },
-  {
-   "titre": "Le calendrier : de la loi à la pleine application",
-   "paragraphes": [
-    "Le programme demande une loi, ses décrets et une année d’avance pour le relevé annuel. En France, les étapes sont les suivantes :\n– année −1 : le Parlement vote la loi avant le 31 décembre, et le Conseil constitutionnel peut être saisi avant la promulgation ;\n– année 0 : les décrets, le formulaire du relevé annuel et la plateforme sont prêts, et l’assurance contre l’insolvabilité est agréée ;\n– 1er janvier de l’an 1 : les exercices ouverts à partir de cette date suivent le nouveau régime ;\n– printemps de l’an 2 : premiers relevés, premières déclarations avec crédit, premiers remboursements.",
-    "Le chiffrage compte le coût de l’intégration dans l’année de l’exercice, non dans l’année du remboursement. C’est prudent : un décalage d’un an ne fait que reporter le coût.",
-    "Année après année, le solde baisse d’environ 9,5 milliards d’euros. Il passe de +15,7 milliards l’an 1 à +6,2 l’an 2, puis à −3,2 l’an 3. La série complète est en annexe.",
-    "L’intégration s’applique en entier dès l’an 1. Le calendrier de dix ans ne concerne que les impôts de production, les taxes sur la masse salariale et les taxes sur les carburants routiers. Ces taxes disparaissent par dixièmes : 10 % la première année, 100 % à partir de la dixième.",
-    "La règle est le plus court calendrier qui tient les contraintes aux scénarios bas et central. C’est l’intégration immédiate. Un calendrier de vingt ans ramènerait le coût de l’an 1 de 30,2 à 1,5 milliard d’euros. Il ne changerait ni le coût au régime complet, ni le taux de départ, qui baisserait de 0,5 point seulement.",
-    "Au Québec, la loi québécoise suit les mêmes étapes, avec Revenu Québec. Le solde passe de −0,54 milliard de dollars l’an 1 à −2,62 milliards l’an 10."
-   ]
-  },
-  {
-   "titre": "Ce que ça coûte en France",
-   "paragraphes": [
-    "L’intégration coûte 30,2 milliards d’euros par an au centre, en régime établi, entre 24,7 et 36,4 milliards selon les hypothèses. L’an 1, elle coûte 29,1 milliards, car le second tour des impôts supprimés n’est pas encore complet.",
-    "Voici le détail du coût au scénario central :\n| Poste, France, central | Md€ par an |\n|---|---|\n| Crédits des actionnaires résidents : l’impôt de société qu’ils ne supportent plus | −40,7 |\n| Taux unique de 25 % sur le bénéfice attribué aux résidents | +39,0 |\n| Fin de l’impôt séparé sur les dividendes | −12,1 |\n| Crédits remboursés aux enveloppes d’épargne (assurance-vie, épargne retraite) | −8,7 |\n| Crédits remboursés aux associations et fondations | −0,3 |\n| Plus-values qui ne sont plus imposées sur des bénéfices déjà attribués | −5,5 |\n| Fuites : prêt de titres | −1,0 |\n| Fuites : fraude aux crédits et aux remboursements | −1,0 |\n| Coût net de l’intégration par an | −30,2 |",
-    "Trois postes pèsent le plus. Les résidents ne supportent plus l’impôt de société : 40,7 milliards. Le taux unique sur le bénéfice attribué rapporte 39,0 milliards. La fin de l’impôt séparé sur les dividendes coûte 12,1 milliards.",
-    "Le programme fiscal compte déjà les dividendes de sociétés françaises comme une recette. Ce programme en retire 25 %, soit 12,1 milliards sur 48,2 milliards de dividendes, une seule fois.",
-    "Les enveloppes d’épargne reçoivent le crédit en entier. Elles détiennent 10 % des actions au centre, entre 8 et 12 %. Le retrait est imposé au taux unique. Cette reprise, au plus 2,2 milliards d’euros par an, n’est pas comptée.",
-    "Cumulé sur dix ans, au calendrier retenu, le coût atteint 240 milliards d’euros au bas, 297 au central et 364 au haut.",
-    "Le budget général paie ce coût, par le taux de transition des personnes, 49,0 % l’an 1, et par l’emprunt tant que les contraintes le permettent.",
-    "Le solde se répartit ainsi au centre :\n– État : −49,6 milliards d’euros ;\n– sécurité sociale : −32,2 ;\n– autres organismes : −2,0 ;\n– collectivités : +7,0 ;\n– employeurs publics : +7,4.\nLa sécurité sociale n’a pas de compensation propre : avec l’impôt négatif, tout passe par le budget général.",
-    "Les collectivités perdent 36,2 milliards d’euros de recettes, en régime établi. Une fraction de TVA égale à ce montant les compense, sur le modèle de la CVAE en 2023. Elle représente 17,3 % de la TVA de 2025. La loi la répartit selon la part de chaque collectivité dans la CFE, le versement mobilité et les fractions de TICPE, en moyenne sur les trois années avant la loi. Cette clé reste figée, puis suit la TVA.",
-    "Les collectivités gardent un solde de +7,0 milliards d’euros, grâce aux aides qu’elles ne versent plus. L’AFITF perd 1,7 milliard sur les carburants. Le budget général reprend ses dépenses."
-   ]
-  },
-  {
-   "titre": "Au Québec : un total de 36,25 % pour un résident",
-   "paragraphes": [
-    "La part provinciale tombe à 10 % pour toutes les sociétés, PME comprises. Le taux des PME passe de 3,2 % à 10 %. Le fédéral ne change pas : 15 % pour les grandes sociétés, 9 % pour les PME.",
-    "La part québécoise devient un crédit imputable et remboursable aux résidents. Le bénéfice qui leur est attribué, net de l’impôt fédéral, est imposé à 25 %. Le crédit ne vaut que 10 %.",
-    "Pour un résident, une grande société supporte donc 36,25 % du bénéfice : 15 % pour Ottawa, 10 % pour la société et 11,25 % d’impôt personnel après crédit. Une PME supporte 31,75 %. Ce total ne descend pas à 25 %, car cela exigerait un crédit fédéral ou une exemption québécoise, donc une orientation nouvelle.",
-    "Avant la réforme, le même bénéfice pesait 43,75 % s’il était distribué et 25 % s’il était gardé. Après, il pèse 36,25 % dans les deux cas. Pour la société seule, le total est de 25 %, ou 19 % pour une PME. Aujourd’hui, une grande société paie 26,5 % et une PME 12,2 %.",
-    "Le coût de l’intégration se décompose ainsi au scénario central :\n| Poste, Québec, central | G$ par an |\n|---|---|\n| Crédit imputable des actionnaires résidents | −1,31 |\n| Taux unique de 25 % sur le bénéfice attribué | +2,66 |\n| Crédit remboursé aux régimes de retraite, REER et CELI | −2,01 |\n| Fin de l’impôt séparé sur les dividendes | −1,63 |\n| Gains en capital qui ne sont plus imposés | −0,37 |\n| Fuites : arbitrage | −0,30 |\n| Fuites : fraude | −0,07 |\n| Coût net de l’intégration par an | −3,02 |",
-    "Le coût net va de 2,03 à 4,03 milliards de dollars par an, selon les hypothèses. Le solde québécois passe de −0,54 milliard l’an 1 à −2,62 milliards en régime établi. Sans intégration, il serait de +0,40 milliard.",
-    "Le Québec perd aussi sa taxe sur les carburants, ses droits miniers, sa taxe forestière et d’autres taxes : 2,93 milliards de dollars au total, dont 2,09 sur les carburants. Il gagne 3,37 milliards sur les aides. Les taxes foncières municipales et la TVQ restent.",
-    "Un prix payé pour une ressource publique n’est pas un impôt. Les droits de coupe, les redevances hydrauliques et le marché du carbone restent. Les droits miniers, calculés sur le profit annuel, et la taxe sur les opérations forestières sont des impôts : ils disparaissent.",
-    "Les régimes publics de retraite (RRQ, FARR, Caisse de dépôt) reçoivent le crédit comme toute enveloppe. Le chiffrage compte tout ce crédit comme une dépense, même la part qui reste dans le secteur public. C’est une borne prudente.",
-    "Les contrats spéciaux d’électricité des alumineries sont honorés jusqu’à leur échéance, puis renouvelés au tarif L. Hydro-Québec y gagne 0,09 milliard de dollars au centre (0,00 à 0,63). Le départ d’une aluminerie n’est pas chiffré : l’hypothèse est un départ nul au centre.",
-    "Le Programme de protection des salariés, garantie fédérale, reste en place. L’impôt fédéral des sociétés, le crédit fédéral pour dividendes et la retenue fédérale sur les non-résidents restent aussi hors du programme."
-   ]
-  },
-  {
-   "titre": "Les contraintes de marché et la clause de sauvegarde",
-   "paragraphes": [
-    "Le budget d’ensemble doit respecter deux contraintes de marché. Le déficit ne dépasse pas son niveau actuel, 5,07 % du PIB, et il descend à 3 % en cinq ans au plus. La dette, en pourcentage du PIB, ne monte pas : elle part de 115,7 %.",
-    "Le réglage est le taux de transition des personnes : 25 % plus la contribution qui paie les pensions acquises. Le plan des retraites le plafonne à 49,5 %, le prélèvement actuel. Le programme des personnes garde le taux unique de 25 %, et la contribution s’y ajoute par paliers qui baissent.",
-    "Voici le résultat dans chaque scénario :\n| Scénario | Contraintes tenues | Taux total l’an 1 | Retour à 25 % | Déficit l’an 1, en % du PIB | Dette maximale, en % du PIB | Économies de la clause, Md€ par an |\n|---|---|---|---|---|---|---|\n| Bas | Oui | 41,0 % | Année 35 | 1,70 % | 114 % | 0 |\n| Central | Oui | 49,0 % | Pas en 100 ans | 0,12 % | 112 % | 0 |\n| Haut | Non : 39 années sur 40 | 49,5 % | Pas en 100 ans | 4,51 % | 284 %, soit 118 % avec la clause | 202 |",
-    "Au centre, le taux total passe de 49,0 % l’an 1 à 44,0 % l’an 20, puis 31,0 % l’an 40. La dette tombe à 112,4 % du PIB l’an 1 et à 83,9 % l’an 40. Sans l’intégration, le taux de départ serait de 48,5 % au centre et de 40,5 % au bas.",
-    "Le scénario haut échoue même sans intégration, et même sans immigration : les deux programmes ne suffisent pas à l’expliquer. Avec l’immigration lue dans son scénario prudent, son solde atteint −67,4 milliards d’euros par an à l’an 20. Aucun calendrier d’intégration de 1 à 40 ans n’y change rien.",
-    "La clause de sauvegarde s’applique donc au scénario haut. Le taux total reste plafonné à 49,5 % et la baisse des paliers est gelée. Le fonds de transition, 54,0 milliards d’euros au haut, est tiré en premier. Une loi de finances rectificative d’économies s’applique après deux ans, donc dès l’an 3. Aucune pension et aucun droit converti n’est réduit.",
-    "Les économies nécessaires valent 6,75 % du PIB, soit 202 milliards d’euros par an, ou 11,8 % de la dépense publique de 2025. Elles courent de l’an 3 à l’an 54. Avec elles, les trois contraintes tiennent dès l’an 3, et la dette maximale tombe de 284 % à 118 % du PIB. Le taux de conversion de 2 % fixé par la loi ne suffit pas seul : 59 années sur 60 restent hors contraintes avec lui.",
-    "La clause est la seule règle qui tient dans ce scénario. Son coût est l’objet d’un vote sur les économies, jamais d’une pension réduite.",
-    "Le fonds de transition n’a qu’un montant : 128,0 milliards d’euros au centre (222,1 au bas, 54,0 au haut). Il réunit 26,5 milliards de ventes nettes de la santé, 86,5 de réserves techniques et 15,0 du FRR. Ce programme ne le compte pas et ne vend pas les participations de l’État.",
-    "Au Québec, les contraintes tiennent au bas et au centre. Au centre, le taux est de 25,5 % l’an 1. Le solde est de −6,6 milliards de dollars l’an 1, puis de +25,0 milliards l’an 40. La dette passe de 37,1 % du PIB à −13,6 %. Les excédents vont au Fonds des générations.",
-    "Au haut, les contraintes ne tiennent pas au Québec : le déficit est de 4,28 % du PIB l’an 1, et la dette atteint 386 %. La clause exige des économies de 3,45 % du PIB québécois, soit 22,2 milliards de dollars par an jusqu’à l’an 45. La dette maximale tombe alors à 41 %."
-   ]
-  },
-  {
-   "titre": "Les liens avec les autres programmes",
-   "paragraphes": [
-    "Le programme de l’impôt négatif fixe le taux unique, qui est aussi celui du bénéfice attribué. Il supprime déjà les cotisations patronales, 310,6 milliards d’euros, que ce programme ne recompte pas. Il compte les dividendes comme une recette, et ce programme en retire une part, une seule fois.",
-    "Le programme des retraites fixe la contribution de transition, qui s’applique au bénéfice attribué. Le fonds national de retraite est une enveloppe d’épargne : il reçoit le crédit, et le retrait est imposé au taux unique. Le fonds de transition, 128,0 milliards d’euros au centre, sert aux pensions acquises. Ce programme n’y touche pas.",
-    "Les hôpitaux, cliniques et Ehpad vendus par la carte santé deviennent des sociétés d’exploitation. Elles paient 25 % comme toutes les autres. La mutuelle d’entreprise obligatoire disparaît, mais l’obligation de l’employeur de protéger la santé de ses salariés reste.",
-    "Les écoles privées à but lucratif et les propriétaires des murs scolaires paient aussi 25 %. Les cotisations que les écoles versaient sont reversées en salaire. La taxe foncière reste dans le loyer.",
-    "Les exploitants de prisons paient 25 %, sans régime spécial. L’employeur d’un détenu ne reçoit aucune subvention : il paie le salaire du marché et reçoit une main-d’œuvre garantie. Au programme de l’immigration, l’employeur qui s’engage pour cinq ans ne reçoit pas d’aide non plus.",
-    "Le budget consolidé lit ce programme avec les cinq autres, sans double compte. Le FNAL et l’AGS comptent ici seulement. Les 12,1 milliards d’euros de dividendes sont retirés ici une fois."
-   ]
-  },
-  {
-   "titre": "Infrastructures, informatique et organismes",
-   "paragraphes": [
-    "Le programme ne construit aucun bâtiment. Il repose sur des fichiers qui existent déjà. Les sociétés déclarent déjà leurs revenus distribués, et les teneurs de comptes-titres connaissent la détention de chaque titre.",
-    "Le relevé annuel étend cette déclaration au bénéfice non distribué, à l’impôt versé et à la durée de détention. Il remplace la déclaration actuelle, donc le programme ne chiffre aucun coût de plus. La plateforme traite les relevés des 2,83 millions de sociétés à l’impôt sur les sociétés.",
-    "Quatre organismes changent. L’AGS devient un organisme privé agréé. Les chambres de commerce et d’agriculture vivent de leurs services et de cotisations volontaires. L’AFITF et, au Québec, le Fonds des réseaux de transport terrestre perdent leurs recettes de carburants, et le budget général reprend leurs dépenses. L’administration fiscale crée un service de contrôle des crédits et des remboursements.",
-    "L’État contrôle directement. Les remboursements passent par le relevé de la société, recoupé avec la déclaration de la personne. Une fausse déclaration entraîne les majorations de l’article 1729 du Code général des impôts, et la poursuite pénale des dirigeants en cas de fraude.",
-    "Il faut une année entre la loi et le premier relevé. Les plateformes de l’administration fiscale et de Revenu Québec en tiennent lieu : aucune nouvelle construction n’est nécessaire."
-   ]
-  },
-  {
-   "titre": "Le personnel",
-   "paragraphes": [
-    "Les sources ne donnent pas les effectifs affectés à chaque impôt supprimé. Hypothèse déclarée : le programme ne compte aucune économie de personnel ni aucun coût de reconversion, ni au bas, ni au centre, ni au haut.",
-    "Les agents des services qui gèrent les impôts supprimés passent au contrôle des relevés, des crédits et des remboursements, ou aux services de la TVA et du foncier, qui restent. Il n’y a aucun licenciement. Les départs naturels absorbent la baisse de charge.",
-    "Les agents de l’AGS passent avec leur contrat à l’organisme privé agréé qui reprend son activité (article L. 1224-1 du Code du travail). Le personnel des chambres consulaires suit son employeur.",
-    "Les services comptables des entreprises produisent le relevé. Au Québec, Revenu Québec suit la même règle que l’administration fiscale française."
-   ]
-  },
-  {
-   "titre": "Territoires : zones rurales, outre-mer, grandes villes et Nord québécois",
-   "paragraphes": [
-    "En zone rurale, le dépôt se fait en ligne. Un actionnaire sans Internet reçoit son relevé par courrier et fait sa déclaration par téléphone, à un guichet France Services ou chez Services Québec.",
-    "L’impôt et le crédit s’appliquent dans les cinq départements d’outre-mer (article 73 de la Constitution). Les collectivités d’outre-mer et la Nouvelle-Calédonie fixent leur propre fiscalité. Elles restent dehors tant que leur assemblée n’a pas voté une délibération d’application.",
-    "Dans les grandes villes, Île-de-France Mobilités perd le versement mobilité et des fractions de TICPE. La fraction de TVA la compense, comme les autres collectivités.",
-    "Au Québec, les mines du Nord, de l’Abitibi et de la Côte-Nord perdent leurs droits miniers, 0,48 milliard de dollars, et paient 25 % comme les autres. Les alumineries du Saguenay et de la Côte-Nord renouvellent leurs contrats au tarif L à l’échéance."
-   ]
-  },
-  {
-   "titre": "Les personnes et les entreprises particulières",
-   "paragraphes": [
-    "Les PME et les TPE à l’impôt sur les sociétés perdent le taux réduit de 15 %, soit 3,1 milliards d’euros. Elles gagnent la CFE, le versement mobilité et la taxe d’apprentissage. Leur perte nette est de 4,0 milliards hors CFE, et elle disparaît si elles paient la moitié de la CFE.",
-    "Un actionnaire de PME qui ne touche aucun dividende doit la contribution de transition en argent. Il peut demander à sa société un dividende du même montant. Ce dividende est déjà attribué et n’est pas imposé une seconde fois.",
-    "Les associations et les fondations reçoivent leur crédit en argent : 0,3 milliard d’euros au centre, entre 0 et 0,4. Les retraités qui détiennent des titres paient la contribution comme tout revenu. Le bénéfice attribué à un enfant mineur entre dans le revenu de son foyer.",
-    "Les agriculteurs en entreprise individuelle sont déjà dans le programme des personnes. Les sociétés agricoles perdent le gazole agricole à tarif réduit et l’indemnité compensatoire de handicaps naturels. Les expatriés qui restent résidents fiscaux suivent la règle commune, et les autres sont des non-résidents."
-   ]
-  },
-  {
-   "titre": "Les risques et leurs parades",
-   "paragraphes": [
-    "Le prêt de titres et la fraude aux crédits sont les deux fuites connues. Le chiffrage les compte à 1,0 milliard d’euros par an chacune, et les parades sont la détention minimale de 45 jours, le relevé annuel recoupé et les majorations de 40 % ou 80 %.",
-    "Si une société ne paie pas son impôt, ses actionnaires n’ont aucun crédit. Ses dirigeants répondent du défaut, et l’État recouvre auprès d’eux. Si l’administration est en grève ou en panne, l’acompte de la société reste dû à date fixe, et les remboursements en retard portent intérêts.",
-    "Une récession réduit l’assiette. Elle est de 314,3 milliards d’euros au haut, contre 348,2 au centre, et l’impôt de 25 % y rapporte 78,6 milliards au lieu de 87,0. Dans ce cas, la clause de sauvegarde s’applique.",
-    "Si l’assureur d’un employeur fait défaut, le fonds de garantie des assureurs prend le relais pour la garantie des salaires. Si une mutuelle d’employeurs faillit, ses adhérents sont repris par une autre mutuelle agréée.",
-    "Le risque juridique principal est celui de la Cour de justice. Un actionnaire non résident peut demander le crédit au nom de la liberté des capitaux."
-   ]
-  },
-  {
-   "titre": "Ce que d’autres pays ont fait",
-   "paragraphes": [
-    "Plusieurs pays ont fait de l’imputation, mais peu attribuent les bénéfices gardés par la société.",
-    "Voici les systèmes comparables :\n| Pays | Système | Période | Ce qui le distingue |\n|---|---|---|---|\n| France | Avoir fiscal | 1965 à 2004 | Crédit de 50 % du dividende, 4,36 milliards d’euros en 2002, dont 0,80 transféré à des non-résidents ; supprimé après la jurisprudence de la Cour de justice. |\n| Australie | Imputation | Depuis 1987 | Crédits remboursables depuis 2000 ; détention minimale de 45 jours. |\n| Nouvelle-Zélande | Imputation intégrale | Depuis 1988 | Crédits non remboursables. |\n| Estonie | Impôt sur les seuls bénéfices distribués | Depuis 2000 | Le bénéfice gardé n’est pas imposé. |\n| Chili | Bénéfice attribué aux propriétaires | 2014 à 2019 | Les propriétaires déclaraient le bénéfice, distribué ou non, avec crédit de l’impôt de société. |\n| États-Unis | Attribution des bénéfices | 1992 | Étudiée, puis écartée par le Trésor pour sa complexité. |\n| Canada | Crédit pour dividendes | En vigueur | Intégration partielle, par un crédit sur les dividendes. |",
-    "Le modèle estonien n’est pas retenu : un bénéfice mis en réserve y échappe à l’impôt. L’expérience du Chili montre que l’attribution est possible, mais complexe. Ici, la société prélève l’impôt elle-même, et l’attribution ne sert qu’au crédit et au relevé annuel.",
-    "En France, un bénéfice distribué supporte aujourd’hui 48,1 % : 25,8 % d’impôt sur les sociétés, puis 30 % sur le dividende. Un bénéfice gardé ne supporte que le premier. Le programme impose les deux au même taux."
-   ]
-  },
-  {
-   "titre": "Gagnants et perdants : des cas types",
-   "paragraphes": [
-    "Les exemples suivants utilisent des chiffres ronds et le taux de l’an 1, 49,0 % au centre. Ils montrent le mécanisme. Ce ne sont pas des prévisions.",
-    "| Cas, an 1 | Bénéfice attribué | Payé par la société | Impôt personnel au taux unique | Contribution de transition | Reste à payer par l’actionnaire |\n|---|---|---|---|---|---|\n| Petit actionnaire d’une société cotée, 1 000 actions, revenu faible | 2 000 € | 500 € | Sous le seuil | 0 € | Crédit remboursé en tout ou en partie |\n| Grand groupe coté, par action de 2 € de bénéfice | 2 € | 0,50 € | 0,50 € | 0,48 € | 0,48 € |\n| PME familiale, un des deux frères, 50 % des parts | 100 000 € | 25 000 € | 25 000 € | 24 000 € | 24 000 € |\n| Non-résident, 10 % d’une PME | 20 000 € | 5 000 € | 0 € | 0 € | Rien : 5 000 € définitifs |",
-    "La contribution pèse sur le bénéfice attribué comme sur un salaire. L’an 1, un résident supporte 49,0 % du bénéfice, contre 48,1 % aujourd’hui s’il est distribué. Le taux baisse ensuite : 44,0 % l’an 20 et 31,0 % l’an 40.",
-    "Le petit actionnaire déclare 2 000 euros même si la société garde ce bénéfice. Son aide de l’impôt négatif baisse de moitié de la hausse. Le crédit de 500 euros lui est remboursé en tout ou en partie.",
-    "Dans la PME familiale, la société garde 150 000 euros en réserve et verse 50 000 euros de dividendes. Chaque frère déclare quand même sa part de 100 000 euros. Les dividendes ne sont pas imposés une seconde fois.",
-    "Par secteur, les gagnants en France sont les banques et assurances (+12,8 milliards d’euros), les consommateurs de carburants routiers (+10,3) et les grandes entreprises (+7,8). Les perdants sont les PME (−4,0) et l’agriculture (−1,9). Au Québec, la culture (−1,36 milliard de dollars) et les technologies (−1,31) perdent le plus. Les tableaux sont en annexe."
-   ]
-  },
-  {
-   "titre": "Les objections les plus fortes",
-   "paragraphes": [
-    "Les objections reviennent souvent. Nous y répondons, en chiffres quand le chiffrage le permet."
-   ]
-  },
-  {
-   "titre": "« Les actionnaires étrangers s’en tireront »",
-   "paragraphes": [
-    "Un actionnaire étranger ne reçoit pas de crédit. Il pourrait sembler ne rien payer sur le bénéfice qu’il laisse dans la société. Ce n’est pas le cas : sa part est imposée à 25 % dans la société, qu’il touche un dividende ou non.",
-    "Aucune retenue ne s’ajoute. Ce choix respecte la directive mère-filles, mais il renonce à une retenue que les conventions autorisent. L’impôt définitif des non-résidents atteint 34,8 milliards d’euros au centre.",
-    "Reste une fuite connue, le prêt de titres. Le chiffrage la compte à 1,0 milliard d’euros par an, par hypothèse. La détention minimale de 45 jours et le relevé annuel la limitent."
-   ]
-  },
-  {
-   "titre": "« Je paie un impôt sur un argent que je ne touche pas »",
-   "paragraphes": [
-    "C’est vrai pour la contribution de transition sur un bénéfice gardé. Le crédit de 25 % couvre l’impôt déjà payé par la société, mais pas la contribution. Un actionnaire peut demander à sa société un dividende du même montant, sans second impôt.",
-    "Au Québec, le crédit ne couvre que la part québécoise de 10 %. L’actionnaire paie encore 11,25 % sur un bénéfice qu’il ne touche pas, ou 12,75 % pour une PME. Il paie le même total que si le bénéfice était distribué.",
-    "En France, au taux de 25 %, un bénéfice gardé n’est taxé qu’une fois, comme un bénéfice distribué. Le crédit est remboursé si l’impôt final de la personne est plus bas."
-   ]
-  },
-  {
-   "titre": "« Les entreprises partiront »",
-   "paragraphes": [
-    "Les entreprises pourraient s’installer ailleurs. Le chiffrage ne modélise pas de départ en masse. Il calcule un effet de localisation et de transferts, qui élargit la base : 2,8 % en France et 1,0 % au Québec, au centre.",
-    "Cet effet rapporte 2,4 milliards d’euros de recette (1,2 à 4,5) et 4,7 milliards d’investissement de plus (2,7 à 6,8). Ces montants restent hors du solde. Le risque n’est pas nul : les secteurs aidés voient leur coût du capital monter, et le départ d’une aluminerie reste une hypothèse déclarée à zéro."
-   ]
-  },
-  {
-   "titre": "« C’est trop compliqué »",
-   "paragraphes": [
-    "En 1992, le Trésor américain a écarté l’attribution pour sa complexité. Ici, la société prélève l’impôt elle-même. L’attribution ne sert qu’au crédit et au relevé annuel.",
-    "Ce relevé remplace la déclaration des revenus distribués. Les sociétés la font déjà, donc le programme ne chiffre aucun coût de plus."
-   ]
-  },
-  {
-   "titre": "« Qui paiera les salaires impayés ? »",
-   "paragraphes": [
-    "La cotisation AGS finance aujourd’hui la garantie des salaires en cas de faillite. Elle rapporte 1,5 milliard d’euros par an.",
-    "Le programme la remplace par une assurance privée obligatoire pour chaque employeur, dès l’an 1. La directive 2008/94/CE exige une garantie de ce type, et son article 5 permet de la financer par les employeurs. Les primes valent en moyenne la cotisation actuelle, et les entreprises fragiles paient plus.",
-    "Si un assureur fait défaut, un fonds de garantie des assureurs prend le relais."
-   ]
-  },
-  {
-   "titre": "« Les collectivités vont perdre »",
-   "paragraphes": [
-    "Les collectivités perdent 36,2 milliards d’euros de recettes, en régime établi. Une fraction de TVA égale à ce montant les compense.",
-    "Leur solde reste positif, à +7,0 milliards d’euros, grâce aux aides qu’elles ne versent plus. La fraction représente 17,3 % de la TVA de 2025, et chaque collectivité reçoit la part qu’elle touchait avant la loi."
-   ]
-  },
-  {
-   "titre": "« Les PME paieront davantage »",
-   "paragraphes": [
-    "Au Québec, c’est vrai. Le taux provincial des PME passe de 3,2 % à 10 %. Au niveau de la société, leur total passe de 12,2 % à 19 %. Pour un résident, l’impôt personnel sur le bénéfice attribué le porte à 31,75 %.",
-    "En France, les PME perdent le taux réduit de 15 %, soit 3,1 milliards d’euros. Elles gagnent la suppression de la CFE. Si elles en paient 25 %, 50 % ou 75 %, leur solde net passe de −4,0 milliards à −1,8, +0,4 ou +2,5."
-   ]
-  },
-  {
-   "titre": "« Le plan ne tient pas dans le scénario haut »",
-   "paragraphes": [
-    "C’est vrai : au scénario haut, les contraintes de marché ne tiennent pas, avec ou sans intégration. Le programme ne le cache pas.",
-    "La clause de sauvegarde répond à ce cas. Elle gèle la baisse des paliers, tire le fonds de transition en premier et exige 202 milliards d’euros d’économies par an dès l’an 3. Elle rétablit les contraintes et ramène la dette maximale à 118 % du PIB. C’est un vote sur des économies, pas une pension réduite."
-   ]
-  },
-  {
-   "titre": "Le droit en France : la loi et la Constitution",
-   "paragraphes": [
-    "Une loi suffit. L’assiette, le taux et le recouvrement des impôts relèvent de la loi (article 34 de la Constitution). Elle réécrit les articles 205 à 223 du Code général des impôts, crée le crédit imputable et abroge les taxes supprimées.",
-    "L’égalité devant l’impôt (article 13 de la Déclaration de 1789) s’applique. Le taux de 25 % est le même pour toutes les sociétés. La différence entre résidents et non-résidents repose sur une situation différente : le résident paie un impôt personnel que le crédit annule.",
-    "La loi s’applique aux exercices ouverts à partir du 1er janvier de l’an 1. Elle ne touche aucun exercice clos. Les contrats et garanties déjà signés sont honorés, car ce sont des situations légalement acquises.",
-    "Un contribuable conteste devant le tribunal administratif, puis soulève au besoin une question prioritaire de constitutionnalité (article 61-1 de la Constitution)."
-   ]
-  },
-  {
-   "titre": "Le droit européen et les conventions fiscales",
-   "paragraphes": [
-    "La fiscalité directe relève des États, et non de l’Union. Le droit européen encadre en revanche les aides d’État. Un taux général, appliqué à toutes les entreprises, n’en est pas une.",
-    "Dans les affaires Manninen (2004), FII (2006) et Meilicke (2007), la Cour de justice a jugé que le crédit accordé aux dividendes nationaux doit l’être aux dividendes venus d’autres États de l’Union. La France a supprimé l’avoir fiscal en 2004 pour cette raison.",
-    "Si les traités ne changent pas, la loi accorde donc le crédit aux dividendes de sociétés de l’Union, plafonné à l’impôt payé à l’étranger. Son coût est de 2,7 milliards d’euros par an (1,9 à 3,0), soit 0,09 % du PIB, hors du solde.",
-    "Un actionnaire non résident de l’Union pourrait aussi invoquer la liberté de circulation des capitaux (article 63 du traité sur le fonctionnement de l’Union européenne). L’État répond que le crédit annule un impôt personnel que le non-résident ne paie pas en France. Si la Cour lui donnait raison, une part de l’impôt définitif des non-résidents deviendrait remboursable. La borne haute est de 34,8 milliards d’euros (27,5 à 44,6).",
-    "Les conventions fiscales plafonnent la retenue sur les dividendes (article 10 du modèle de l’OCDE). Elles ne visent pas l’impôt payé par la société. La loi nomme l’impôt de 25 % « impôt sur les sociétés » et le prélève sur la société, sans le lier à aucun versement. Les 25 % sur la part d’un non-résident ne sont donc pas une retenue.",
-    "L’impôt minimum mondial de 15 % vise les groupes dont le chiffre d’affaires consolidé dépasse 750 millions d’euros. En France, la directive (UE) 2022/2523 le met en œuvre, avec un impôt complémentaire national. Au Canada, une loi fédérale de 2024 le met aussi en œuvre. Notre crédit est traité comme un dividende réputé distribué, et l’impôt complémentaire national protège le reste."
-   ]
-  },
-  {
-   "titre": "Le droit au Québec et le partage avec Ottawa",
-   "paragraphes": [
-    "La Constitution donne aux provinces l’impôt direct dans la province, pour des fins provinciales (article 92, paragraphe 2, de la Loi constitutionnelle de 1867). La loi québécoise modifie la Loi sur les impôts (RLRQ, chapitre I-3) : crédit imputable et remboursable, attribution, taux unique. Revenu Québec perçoit déjà l’impôt des sociétés québécois.",
-    "Au Québec, les deux parts s’additionnent : 10 % pour la province, 15 % pour Ottawa. Le programme ne touche que les impôts et taxes québécois. L’impôt fédéral des sociétés, le crédit fédéral pour dividendes, les autres taux fédéraux sur les revenus de placement ou les banques, et la retenue fédérale sur les non-résidents restent.",
-    "Les non-résidents du Québec paient donc la part québécoise de 10 %, définitive, avec l’impôt fédéral de 15 %. Au Canada, le taux effectif ne descend jamais sous 15 %, car l’impôt fédéral n’est pas crédité."
-   ]
-  },
-  {
-   "titre": "Annexe : le solde année par année",
-   "paragraphes": [
-    "Le solde du programme au scénario central :\n| Année | Part des taxes à calendrier supprimée | Solde, France (Md€) | Solde, Québec (G$) |\n|---|---|---|---|\n| An 1 | 10 % | +15,7 | −0,54 |\n| An 2 | 20 % | +6,2 | −0,78 |\n| An 3 | 30 % | −3,2 | −1,01 |\n| An 4 | 40 % | −12,7 | −1,24 |\n| An 5 | 50 % | −22,1 | −1,47 |\n| An 6 | 60 % | −31,6 | −1,70 |\n| An 7 | 70 % | −41,0 | −1,93 |\n| An 8 | 80 % | −50,5 | −2,16 |\n| An 9 | 90 % | −60,0 | −2,39 |\n| An 10 et après | 100 % | −69,4 | −2,62 |",
-    "Le solde bas et le solde haut sont, pour la France, de +34,2 et +1,7 milliards l’an 1, puis de −40,4 et −89,9 en régime établi. Pour le Québec, ils sont de +5,08 et −6,91 milliards l’an 1, puis de +3,08 et −9,47."
-   ]
-  },
-  {
-   "titre": "Annexe : le solde par périmètre en France",
-   "paragraphes": [
-    "Solde par périmètre, en régime établi :\n| Périmètre | Bas (Md€) | Central (Md€) | Haut (Md€) |\n|---|---|---|---|\n| État | −23,1 | −49,6 | −67,6 |\n| Sécurité sociale | −32,2 | −32,2 | −32,2 |\n| Collectivités | +7,0 | +7,0 | +7,0 |\n| Autres organismes | −2,0 | −2,0 | −2,0 |\n| Employeurs publics | +9,9 | +7,4 | +4,9 |\n| Total | −40,4 | −69,4 | −89,9 |"
-   ]
-  },
-  {
-   "titre": "Annexe : les calendriers progressifs de l’intégration en France",
-   "paragraphes": [
-    "Un calendrier sur N ans porte le crédit par paliers égaux. Les coûts sont en milliards d’euros, au centre sauf le cumul :\n| Calendrier | Impôt de société supporté par un résident, an 1 | Coût an 1 | Coût an 5 | Coût an 10 | Cumul 10 ans : bas, central, haut |\n|---|---|---|---|---|---|\n| Immédiat (retenu) | 0,0 % | −30,2 | −30,2 | −30,2 | −246,6 ; −302,2 ; −364,0 |\n| 3 ans | 16,7 % | −10,1 | −30,2 | −30,2 | −222,0 ; −271,9 ; −327,6 |\n| 5 ans | 20,0 % | −6,0 | −30,2 | −30,2 | −197,3 ; −241,7 ; −291,2 |\n| 8 ans | 21,9 % | −3,8 | −18,9 | −30,2 | −160,3 ; −196,4 ; −236,6 |\n| 10 ans | 22,5 % | −3,0 | −15,1 | −30,2 | −135,7 ; −166,2 ; −200,2 |\n| 15 ans | 23,3 % | −2,0 | −10,1 | −20,1 | −90,4 ; −110,8 ; −133,5 |\n| 20 ans | 23,8 % | −1,5 | −7,6 | −15,1 | −67,8 ; −83,1 ; −100,1 |",
-    "Ces cumuls sont statiques. Le cumul du budget d’ensemble, 240, 297 et 364 milliards au calendrier retenu, tient compte du second tour des impôts supprimés."
-   ]
-  },
-  {
-   "titre": "Annexe : les secteurs en France",
-   "paragraphes": [
-    "Valeurs en milliards d’euros au centre. Les lignes se recouvrent : il ne faut pas les additionner.\n| Secteur | Impôts supprimés | Aides perdues | Net | Lecture |\n|---|---|---|---|---|\n| Banques et assurances | 12,8 | 0,0 | +12,8 | Fin de la taxe sur les salaires et de la taxe sur les rachats d’actions |\n| Consommateurs de carburants routiers, tous secteurs | 10,3 | 0,0 | +10,3 | Fin de la TICPE sur l’essence et le gazole routiers, part des entreprises supposée à 35 % |\n| Grandes entreprises et ETI | 12,9 | 5,1 | +7,8 | Fin de la surtaxe, de la C3S et de la CVAE ; perte de l’essentiel du CIR |\n| Industrie | 11,9 | 8,3 | +3,6 | Fin des impôts de production ; perte du CIR et de l’aide aux énergo-intensives |\n| Transport | 2,0 | 0,0 | +2,0 | Fin de la taxe à l’essieu et de la taxe sur les infrastructures |\n| Énergie | 3,2 | 3,0 | +0,2 | Fin de l’IFER ; perte du soutien aux renouvelables |\n| Agriculture | 0,2 | 2,1 | −1,9 | Fin du gazole agricole à tarif réduit et de l’ICHN |\n| PME et TPE à l’IS | 1,8 | 5,8 | −4,0 | Perte du taux réduit de 15 % ; gain de la CFE non ventilé |"
-   ]
-  },
-  {
-   "titre": "Annexe : les secteurs au Québec",
-   "paragraphes": [
-    "Valeurs en milliards de dollars au centre. Les lignes se recouvrent : il ne faut pas les additionner.\n| Secteur | Impôts supprimés | Aides perdues | Net | Lecture |\n|---|---|---|---|---|\n| Institutions financières et assureurs | 0,47 | 0,00 | +0,47 | Fin de la taxe compensatoire des institutions financières |\n| Mines | 0,48 | 0,18 | +0,30 | Fin des droits miniers ; perte des crédits sur les ressources |\n| Grandes sociétés | 1,56 | 1,78 | −0,21 | Taux de 25 % au total au lieu de 26,5 % ; fin des niches |\n| Alumineries et grands industriels | 0,00 | 0,09 | −0,09 | Tarif L à l’échéance des contrats |\n| Agriculture | 0,00 | 0,70 | −0,70 | Fin de l’assurance stabilisation et de l’assurance récolte |\n| PME | 0,00 | 0,85 | −0,85 | Taux provincial de 3,2 % à 10 % |\n| Technologies et recherche | 0,00 | 1,31 | −1,31 | Fin des crédits sur les affaires électroniques et la recherche |\n| Culture, cinéma, jeux vidéo | 0,00 | 1,36 | −1,36 | Fin des crédits sur le cinéma et les titres multimédias |"
-   ]
-  },
-  {
-   "titre": "Annexe : les taux au Québec pour 100 $ de bénéfice",
-   "paragraphes": [
-    "Le total pour un résident du Québec :\n| Cas | Fédéral | Québec, société | Impôt personnel après crédit | Total pour un résident | Avant la réforme |\n|---|---|---|---|---|---|\n| Grande société, bénéfice distribué ou gardé | 15,00 $ | 10,00 $ | 11,25 $ | 36,25 $ | 43,75 $ distribué, 25,00 $ gardé |\n| PME, bénéfice distribué ou gardé | 9,00 $ | 10,00 $ | 12,75 $ | 31,75 $ | 12,2 $ à la société |\n| Grande société, actionnaire hors Québec | 15,00 $ | 10,00 $ | 0,00 $ | 25,00 $ définitifs | 26,50 $ à la société |"
-   ]
-  },
-  {
-   "titre": "Annexe : les hypothèses déclarées",
-   "paragraphes": [
-    "Bas désigne la valeur la plus favorable au solde public.\n| Hypothèse | Bas | Central | Haut |\n|---|---|---|---|\n| Assiette du nouvel impôt, France (Md€) | 396,4 | 348,2 | 314,3 |\n| Part des non-résidents dans le bénéfice imposable, France | 45 % | 40 % | 35 % |\n| Part des enveloppes d’épargne, France | 8 % | 10 % | 12 % |\n| Dividendes de sociétés françaises reçus par les ménages (Md€) | 41,8 | 48,2 | 54,7 |\n| Prêt de titres, part du crédit potentiel des non-résidents | 1 % | 3 % | 6 % |\n| Fraude aux crédits et aux remboursements | 1 % | 2 % | 4 % |\n| Part routière de la TICPE | 90 % | 93 % | 96 % |\n| Économie sur le soutien aux renouvelables | 100 % | 50 % | 25 % |\n| Économie sur les appels en garantie des prêts garantis par l’État | 50 % | 25 % | 0 % |\n| Part de la taxe sur les salaires payée par des employeurs publics | 35 % | 25 % | 15 % |\n| Semi-élasticité de la base, par point de taux | 3,7 | 2,0 | 1,0 |\n| Part des résidents du Québec, directe | 7,6 % | 9,7 % | 12,7 % |\n| Part des régimes de retraite, REER et CELI, Québec | 12 % | 15 % | 18 % |\n| Part de la taxe québécoise sur les carburants perçue sur le routier | 95 % | 97 % | 100 % |"
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Ce texte sépare trois types d’affirmations. Les faits viennent de sources nommées. Les calculs sortent de scripts que chacun peut relancer. Les hypothèses sont signalées, avec une valeur basse, centrale et haute. Bas désigne le scénario le plus favorable au solde public.",
-    "Le script s’appelle chiffrage-entreprises.js. Il se trouve dans le dossier knowledge/donnees et se relance avec la commande node chiffrage-entreprises.js, après chiffrage-fiscal.js, dont il lit les résultats. Il écrit un fichier de résultats détaillés et un fichier de tableaux.",
-    "Le script passe 194 contrôles sur 194. Ils refont les sommes et recoupent le résultat de l’impôt sur les sociétés remplacé. Le chiffrage du budget d’ensemble passe 136 contrôles sur 136 et lit cette trajectoire. Celui des retraites passe 112 contrôles sur 112 et fournit le fonds de transition, le même partout. Une deuxième passe de toute la chaîne donne les mêmes résultats.",
-    "Les chiffres mêlent les années 2024 à 2027, la dernière année publiée pour chaque poste. Le budget d’ensemble les exprime en euros constants de 2025. Les statistiques fiscales des sociétés québécoises datent de 2021 ; elles sont revalorisées de 22 % pour la croissance observée.",
-    "Les tableaux arrondissent des valeurs calculées sans arrondi. Une somme affichée peut donc s’écarter de quelques dixièmes de son total.",
-    "Les parts de capital sont des hypothèses sans mesure directe : 40 % pour les non-résidents (35 à 45 %), 10 % pour les enveloppes d’épargne (8 à 12 %). Les fuites par prêt de titres (1 à 6 %) et par fraude (1 à 4 %) le sont aussi. En valeur, les non-résidents détiennent 48 % des actions françaises, fin 2024. L’hypothèse centrale est plus basse, car elle tient compte des PME détenues par des ménages.",
-    "Certains choix n’ont pas de donnée : le crédit remboursé en entier aux enveloppes, le total de 36,25 % d’un résident québécois, la contribution de transition sur le bénéfice attribué, le classement du FNAL et de l’AGS. Ce sont des décisions, justifiées par la ligne Friedman, une seule imposition, la même règle partout et un coût minimal pour l’État. Elles sont inscrites dans le fichier decisions-entreprises.md.",
-    "Le classement du FNAL et de l’AGS est un calcul : les lignes sur la masse salariale s’approchent du total D29c des comptes nationaux, 59,1 milliards d’euros en moyenne 2024-2025, avec ces deux lignes (écart de 3,6 milliards) mieux que sans elles (8,4).",
-    "Le texte des règles du pilier 2 (règles GloBE du 20 décembre 2021) a été lu à la source : articles 4.2.1 et 10.1. Les arrêts de la Cour de justice sont cités par leur affaire et leur année. Ils donnent la règle appliquée ici : un crédit accordé aux dividendes nationaux doit l’être aux dividendes de l’Union. La référence à Friedman renvoie au chapitre 10 de Capitalism and Freedom, sans citation reproduite.",
-    "Le pire cas du pilier 2 est un calcul : 25 % moins la part du bénéfice crédité aux résidents et aux enveloppes, appliquée à la part non distribuée. Il donne 16,2 %, 16,4 % et 16,8 %.",
-    "Les parts publiques de la taxe sur les salaires (25 %, entre 15 et 35 %) et du versement mobilité (20 %, entre 15 et 25 %) viennent d’hypothèses déclarées. Les sources ne donnent aucune ventilation. La part routière de la TICPE, 93 % (90 à 96 %), en est une aussi : aucune source officielle ne la publie.",
-    "Ce chiffrage n’est pas une étude économique complète. Les prix et les salaires ne sont pas modélisés. Les effets sur l’investissement, de 4,7 milliards d’euros au centre, sont en sensibilité et hors du solde, comme le coût de la variante européenne, 2,7 milliards."
-   ]
-  },
-  {
-   "titre": "Lexique",
-   "paragraphes": [
-    "– acompte : versement de l’impôt de la société, avant les déclarations ;\n– AGS : association pour la gestion du régime de garantie des créances des salariés ;\n– attribution : affectation de tout le bénéfice aux actionnaires, distribué ou non ;\n– avoir fiscal : crédit d’impôt sur les dividendes, en vigueur en France de 1965 à 2004 ;\n– C3S : contribution sociale de solidarité des sociétés ;\n– CFE : cotisation foncière des entreprises ;\n– contribution de transition : supplément de taux au-dessus de 25 %, affecté aux pensions acquises (24,0 points l’an 1 au centre) ;\n– crédit imputable : somme déduite de l’impôt d’un actionnaire résident, et remboursée si elle dépasse cet impôt ;\n– CSA : contribution solidarité autonomie ;\n– CVAE : cotisation sur la valeur ajoutée des entreprises ;\n– dividende réputé distribué : fiction légale qui traite le bénéfice attribué comme un dividende versé le dernier jour de l’exercice ;\n– directive mère-filles : texte européen qui évite de taxer deux fois les dividendes entre une société et sa maison-mère ;\n– FARR : Fonds d’amortissement des régimes de retraite du Québec ;\n– FNAL : Fonds national d’aide au logement ;\n– FRR : Fonds de réserve pour les retraites ;\n– holding : société qui détient les actions d’autres sociétés ;\n– impôt complémentaire national : impôt minimum de 15 % que la France perçoit elle-même sur les grands groupes ;\n– OCDE : Organisation de coopération et de développement économiques ;\n– PAC : politique agricole commune ;\n– PIB : produit intérieur brut ;\n– PME : petites et moyennes entreprises ;\n– pilier 2 : impôt minimum mondial de 15 % pour les grands groupes ;\n– PPS : Programme de protection des salariés, garantie fédérale du Canada en cas d’insolvabilité de l’employeur ;\n– prêt de titres : opération où un actionnaire prête ses actions à un autre, pour que celui-ci touche le crédit lié à leur détention ;\n– régime établi : niveau atteint à partir de la dixième année, une fois le calendrier achevé ;\n– relevé annuel : document où chaque société indique à ses actionnaires leur part du bénéfice, l’impôt versé et leur crédit ;\n– tarif L : tarif d’Hydro-Québec pour les grandes puissances ;\n– TICPE : taxe intérieure de consommation sur les produits énergétiques ;\n– TVA : taxe sur la valeur ajoutée ; TVQ : taxe de vente du Québec."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Projet de loi de finances pour 2027, texte n° 3210, dont l’état A des recettes",
-   "auteur": "Assemblée nationale",
-   "date": "octobre 2026",
-   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf"
-  },
-  {
-   "titre": "Projet de loi de finances pour 2026, annexe « Voies et moyens », tome I, évaluation des recettes",
-   "auteur": "Gouvernement, annexe au PLF 2026",
-   "date": "2025",
-   "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1087930/file/PLF%202026%20-%20V%26M%20TI%20-%20Evaluations%20des%20recettes.pdf"
-  },
-  {
-   "titre": "Rapport relatif aux aides publiques aux entreprises, annexé au projet de loi de finances pour 2027",
-   "auteur": "Gouvernement, annexe au PLF 2027",
-   "date": "2026",
-   "url": "https://www.vie-publique.fr/files/rapport/pdf/305027.pdf"
-  },
-  {
-   "titre": "Jaune « Relations financières avec l’Union européenne », annexé au projet de loi de finances pour 2027",
-   "auteur": "Gouvernement, annexe au PLF 2027",
-   "date": "2026",
-   "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129751/file/13-Jaune%202027%20-%20Relations%20financi%C3%A8res%20avec%20l%27Union%20europ%C3%A9enne.pdf"
-  },
-  {
-   "titre": "Statistiques des impôts de production payés par les entreprises, 2024",
-   "auteur": "DGFiP",
-   "date": "2026",
-   "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num47_05/dgfip_stat_47_2026.xlsx"
-  },
-  {
-   "titre": "Statistiques de l’impôt sur les sociétés, résultats fiscaux 2025",
-   "auteur": "DGFiP",
-   "date": "2026",
-   "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num51_09/dgfip_stat_51_is-2025.xlsx"
-  },
-  {
-   "titre": "Rapport de la commission des comptes de la sécurité sociale, octobre 2026",
-   "auteur": "Commission des comptes de la sécurité sociale",
-   "date": "octobre 2026",
-   "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf"
-  },
-  {
-   "titre": "Note d’analyse n° 157, aides aux entreprises",
-   "auteur": "Haut-Commissariat à la stratégie et au plan",
-   "date": "juillet 2025",
-   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-07-17%20-%20NA%20157%20-%20Aides%20aux%20entreprises/HCSP-2025-NA157-Aides-entreprises-17juillet-11h.pdf"
-  },
-  {
-   "titre": "Impôt sur les sociétés et aides aux entreprises : données de l’Insee transmises à Eurostat (gov_10a_taxag, recettes de la France)",
-   "auteur": "Eurostat",
-   "date": "2025",
-   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?geo=FR&unit=MIO_EUR&sector=S13&time=2022&time=2023&time=2024&time=2025&lang=fr"
-  },
-  {
-   "titre": "Comptes des sociétés non financières et revenus distribués aux ménages, France (nasa_10_nf_tr)",
-   "auteur": "Eurostat",
-   "date": "2025",
-   "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?geo=FR&unit=CP_MEUR&sector=S11&sector=S12&sector=S11_S12&time=2019&time=2022&time=2023&time=2024&time=2025&lang=fr"
-  },
-  {
-   "titre": "Comptes financiers détaillés 2024, version semi-définitive : actions détenues par le reste du monde",
-   "auteur": "Banque de France",
-   "date": "2024",
-   "url": "https://www.banque-france.fr/system/files/2026-10/DetailleSemiDefinitif2024.pdf"
-  },
-  {
-   "titre": "Bulletin de la Banque de France n° 261 : part des non-résidents dans les actions du CAC 40",
-   "auteur": "Banque de France",
-   "date": "2024",
-   "url": "https://www.banque-france.fr/system/files/2025-12/BDF261-3_CAC-40_web.pdf"
-  },
-  {
-   "titre": "Imposition minimale mondiale (pilier 2) : taux minimum effectif",
-   "auteur": "DGFiP",
-   "date": "2026",
-   "url": "https://www.impots.gouv.fr/professionnel/je-decouvre-limposition-minimale-mondiale"
-  },
-  {
-   "titre": "Statistiques fiscales des sociétés 2021",
-   "auteur": "Finances Québec",
-   "date": "2021",
-   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/statistiques_fiscales_societes/STAFR_sfs_2021.pdf"
-  },
-  {
-   "titre": "Statistiques fiscales des particuliers, revenus par source, 2022",
-   "auteur": "Finances Québec",
-   "date": "2022",
-   "url": "https://www.budget.finances.gouv.qc.ca/budget/outils/statistiques-fiscales/documents/STAFR_sfp_2022.pdf"
-  },
-  {
-   "titre": "Comptes publics 2025-2026, volume 1",
-   "auteur": "Gouvernement du Québec",
-   "date": "exercice 2025-2026",
-   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol1-2025-2026.pdf"
-  },
-  {
-   "titre": "Comptes publics 2025-2026, volume 2 (portefeuille Économie, Innovation et Énergie, programme 4)",
-   "auteur": "Gouvernement du Québec",
-   "date": "exercice 2025-2026",
-   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol2-2025-2026.pdf"
-  },
-  {
-   "titre": "Dépenses fiscales 2025",
-   "auteur": "Gouvernement du Québec",
-   "date": "2025",
-   "url": "https://www.budget.finances.gouv.qc.ca/Budget/outils/depenses-fiscales/documents/AUTFR_Depenses_fiscales_2025.pdf"
-  },
-  {
-   "titre": "Quantités et valeurs des droits miniers, exercices clos en 2024",
-   "auteur": "Ministère des Ressources naturelles et des Forêts",
-   "date": "2024",
-   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/ressources-naturelles/mines/Documents/donnees/Quantites-valeurs-droits.pdf"
-  },
-  {
-   "titre": "Rapport annuel 2025-2026 de La Financière agricole du Québec",
-   "auteur": "La Financière agricole du Québec",
-   "date": "exercice 2025-2026",
-   "url": "https://www.fadq.qc.ca/fileadmin/fr/rapports-annuels/rapport-annuel-2025-2026.pdf"
-  },
-  {
-   "titre": "Rapport annuel 2025-2026 d’Investissement Québec",
-   "auteur": "Investissement Québec",
-   "date": "exercice 2025-2026",
-   "url": "https://www.investquebec.com/sites/default/files/2026-06/investissement-quebec-rapport-annuel-2025-2026.pdf"
-  },
-  {
-   "titre": "Renseignements généraux 2025 (HQD-02-01), tarifs d’électricité",
-   "auteur": "Hydro-Québec",
-   "date": "2025",
-   "url": "https://pannes.hydroquebec.com/data/documents-donnees/pdf/HQD-02-01_Renseignements-generaux_2025.pdf"
-  },
-  {
-   "titre": "Impôt fédéral à payer des sociétés, administrations du Québec, tableau T2 10 (2018-2023)",
-   "auteur": "Agence du revenu du Canada",
-   "date": "2023",
-   "url": "https://www.canada.ca/content/dam/cra-arc/prog-policy/stats/t2-corp-stats/2018-2023/sttstqs-scts-t2-tbl10-f.pdf"
-  },
-  {
-   "titre": "Excédent d’exploitation net des sociétés, Québec (tableau 36-10-0221)",
-   "auteur": "Statistique Canada",
-   "date": "2025",
-   "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100221-fra.zip"
-  },
-  {
-   "titre": "Fiscalité des organismes municipaux",
-   "auteur": "Ministère des Affaires municipales et de l’Habitation (Québec)",
-   "date": "2024",
-   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/finances_indicateurs_fiscalite/fiscalite/fiscalite_organismes_municipaux.pdf"
-  },
-  {
-   "titre": "Rapport général sur le projet de loi de finances pour 2027, tome I",
-   "auteur": "Sénat",
-   "date": "2025",
-   "url": "https://www.senat.fr/fileadmin/Commissions/Finances/2026-2027/PLF_2027/Divers_PLF_2027/Rapport_provisoire_Tome_I.pdf"
-  },
-  {
-   "titre": "Fiscalité du capital, rapport final",
-   "auteur": "France Stratégie",
-   "date": "2023",
-   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2023-rapport-isf-quatrieme_rapport_complet_17octobre_2.pdf"
-  },
-  {
-   "titre": "Règles types du pilier 2 (règles GloBE) : impôts couverts (article 4.2.1) et définitions (article 10.1)",
-   "auteur": "OCDE, Cadre inclusif sur le BEPS",
-   "date": "2021",
-   "url": "https://www.oecd.org/tax/beps/tax-challenges-arising-from-the-digitalisation-of-the-economy-global-anti-base-erosion-model-rules-pillar-two.htm"
-  }
- ],
- "inconnus": [],
- "tweet": "Notre programme pour les entreprises : l’impôt sur les sociétés devient imputable aux actionnaires résidents, au taux unique de 25 %. Au central, l’intégration coûte 30,2 Md€ par an en France, en régime établi.",
- "tweetEn": "Our business programme: corporate income tax becomes creditable to resident shareholders, at a single 25% rate. Central case: integration costs €30.2bn a year in France at steady state.",
- "tweetLong": "Notre programme pour les entreprises : que l’impôt sur les sociétés ne pèse plus sur les résidents.\n\nLa société paierait 25 % de son bénéfice. Chaque année, elle attribuerait tout ce bénéfice à ses actionnaires, distribué ou non. Chacun le déclarerait au taux unique, et l’impôt payé par la société lui serait imputé. Un non-résident n’aurait pas de crédit : ses 25 % seraient définitifs.\n\nAu scénario central, l’intégration coûte 30,2 Md€ par an en régime établi en France, et 3,02 G$ au Québec. Le solde français passe de +15,7 Md€ l’an 1 à −69,4 Md€ en régime établi.\n\nLes contraintes de marché tiennent aux scénarios bas et central. Au scénario haut, elles ne tiennent pas : une clause de sauvegarde de 202 Md€ d’économies par an s’applique alors.\n\nNotre dossier complet sur Source d’époque.",
- "tweetLongEn": "Our business programme: the end of corporate income tax for residents.\n\nThe company would pay 25% of its profit. Each year it would attribute all of that profit to its shareholders, distributed or not. Each shareholder would report their share at the single rate, and the company’s tax would be credited to them. A non-resident would get no credit: their 25% would be final.\n\nCentral case: integration costs €30.2bn a year at steady state in France, and C$3.02bn in Quebec. The French balance moves from +€15.7bn in year 1 to −€69.4bn at steady state.\n\nMarket constraints hold in the low and central cases. In the high case they do not hold: a safeguard clause of €202bn in savings a year then applies.\n\nOur full report on Source d’époque.",
- "voirAussi": [
-  {
-   "titre": "Programme de l’impôt négatif",
-   "href": "#/politique/a/programme-impot-negatif"
-  },
-  {
-   "titre": "Programme de refonte des retraites",
-   "href": "#/politique/a/programme-retraites"
-  }
- ]
+  "id": "programme-impot-entreprises",
+  "titre": "Programme : la fin de l’impôt sur les sociétés pour les résidents",
+  "chapeau": "Nous proposons que l’impôt sur les sociétés ne pèse plus sur les résidents. La société paie 25 % de son bénéfice, et chaque actionnaire résident récupère cet impôt en crédit. Toutes les aides aux entreprises disparaissent, soit 49,5 milliards d’euros par an, avec presque tous les autres impôts qui les frappent. Seul, ce programme améliore le solde de 20,4 milliards l’an 1, puis coûte 69,4 milliards par an à partir de l’an 20. L’ensemble de nos programmes garde pourtant le budget en excédent dès l’an 1.",
+  "date": "2026-12-11",
+  "rubrique": "Fiscalité · Programme",
+  "image": {
+    "url": "data/politique/images/programme-impot-entreprises.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Trane_buildings_plant_7.jpg",
+    "alt": "Vue aérienne d’un site industriel Trane à La Crosse, dans le Wisconsin.",
+    "credit": "Wikideas1, Wikimedia Commons",
+    "licence": "CC0 1.0 (domaine public)",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "sections": [
+    {
+      "titre": "L’essentiel",
+      "paragraphes": [
+        "Aujourd’hui, l’État dépense 49,5 milliards d’euros par an en aides aux entreprises. Il prélève aussi 117,9 milliards d’impôts et de taxes sur la production, l’emploi et les carburants, sans lien avec les bénéfices. Et il taxe deux fois un bénéfice distribué : 48,1 %, contre 25,8 % s’il reste dans la société.",
+        "Nous proposons une seule règle. La société paie 25 % de son bénéfice, puis elle l’attribue chaque année à ses actionnaires, qu’elle le distribue ou non. L’actionnaire qui vit en France récupère ces 25 % en crédit et déclare sa part au taux unique : il n’est imposé qu’une fois. L’actionnaire étranger n’a pas de crédit, et ses 25 % restent acquis. Toutes les aides aux entreprises disparaissent, avec presque tous les autres impôts qui les frappent.",
+        "Pour vous, la facture baisse là où elle se voit. L’essence et le gazole cessent d’être taxés, par vingtièmes en vingt ans : 259 euros par habitant et par an une fois la baisse achevée. Les taxes sur l’emploi disparaissent, et une part de ce gain peut revenir en salaire, environ 290 euros par an selon notre estimation. Un retraité qui détient 60 000 euros d’actions dans une assurance-vie reçoit environ 1 200 euros de crédit par an. Les secteurs qui vivent d’aides, les dirigeants de petites et moyennes entreprises (PME) qui gardent leurs bénéfices et le petit actionnaire à faible revenu y perdent.",
+        "Pour les finances publiques, la dépense baisse de 49,5 milliards dès l’an 1. Le solde du programme s’améliore de 20,4 milliards cette année-là, puis l’avantage fond : il passe sous zéro à l’an 6. À l’an 20, quand tous les impôts de production ont disparu, le programme seul coûte 69,4 milliards par an. L’ensemble de nos programmes tient pourtant. Le budget est en excédent de 7,6 milliards l’an 1, et la dette passe de 115,7 % du PIB à 79,4 % à l’an 10, puis à 31,7 % à l’an 30.",
+        "Au Québec, la même règle fait passer le solde du programme de −0,54 milliard de dollars l’an 1 à −2,62 milliards à terme. Là aussi, c’est l’ensemble des programmes qui ramène le déficit vers l’équilibre."
+      ]
+    },
+    {
+      "titre": "Le problème aujourd’hui",
+      "paragraphes": [
+        "Les aides aux entreprises coûtent cher et se jugent mal. Notre calcul en retient 49,5 milliards d’euros par an. Le Haut-Commissariat à la stratégie et au plan en compte 111,9 milliards en 2023, au sens large, avec les dépenses fiscales. Le Sénat a recensé 2 200 dispositifs, et la plupart des grandes dépenses fiscales n’ont pas d’évaluation régulière.",
+        "Quand on les évalue, le résultat déçoit. Le crédit d’impôt pour la compétitivité et l’emploi (CICE) a coûté 20 milliards par an de 2014 à 2016 pour environ 100 000 emplois, soit de 180 000 à 200 000 euros par emploi et par an. Le crédit d’impôt recherche (CIR) donne près de 1 euro de recherche pour 1 euro d’aide : c’est surtout un transfert. Les 50 premiers bénéficiaires en reçoivent près de 45 %.",
+        "Les impôts, eux, frappent l’activité avant le bénéfice. Les impôts de production coûtent 23,5 milliards d’euros, les taxes sur la masse salariale 54,0 milliards et les taxes sectorielles 10,7 milliards. La taxe sur les carburants routiers en ajoute 28,2 milliards. Les trois premières se paient même quand l’entreprise perd de l’argent, et elles renchérissent l’embauche.",
+        "L’impôt sur les sociétés lui-même est inégal. Entre 2016 et 2022, le taux réellement payé par les grandes entreprises a baissé de 19,3 % à 14,3 %. Celui des PME n’a baissé que de 23,1 % à 21,4 %, selon l’Insee.",
+        "Enfin, le double impôt pèse sur le dividende. Un bénéfice distribué supporte 48,1 % : 25,8 % d’impôt sur les sociétés, puis 30 % sur le dividende. Un bénéfice gardé ne supporte que les 25,8 %. Le système favorise donc le bénéfice gardé.",
+        "Ces choix pressent d’autant plus que les comptes sont dégradés. En 2025, les administrations françaises dépensent 1 714,1 milliards d’euros et reçoivent 1 562,5 milliards. Le déficit atteint 151,6 milliards, soit 5,1 % du PIB, et la dette 115,7 %.",
+        "Au Québec, une grande société paie aujourd’hui 26,5 % de son bénéfice et une PME 12,2 %. Un bénéfice distribué y supporte 43,75 %, contre 25 % s’il est gardé. Le déficit du gouvernement est de 7,79 milliards de dollars, et sa dette de 41,1 % du PIB."
+      ]
+    },
+    {
+      "titre": "Ce que nous proposons",
+      "paragraphes": [
+        "La société paie un seul impôt sur son bénéfice : 25 %, en acomptes. Le taux est unique. Il n’y a ni niche ni crédit d’impôt.",
+        "Les résidents récupèrent cet impôt. Chaque année, la société attribue tout son bénéfice à ses actionnaires, distribué ou non. Un actionnaire résident déclare sa part au taux unique. Il reçoit un crédit égal à l’impôt que la société a payé, et l’État lui rembourse ce qui dépasse son impôt. Pour lui, l’impôt de la société disparaît donc en pratique.",
+        "Les actionnaires étrangers n’ont pas de crédit. Leurs 25 % sont définitifs, sans retenue de plus. Ils rapportent 34,8 milliards d’euros par an.",
+        "L’idée vient de Milton Friedman. Dans Capitalism and Freedom, au chapitre 10, il propose de supprimer l’impôt sur les sociétés et d’imposer les bénéfices chez les actionnaires. Pour lui, une entreprise ne paie jamais vraiment l’impôt : des personnes le supportent, comme clients, salariés ou actionnaires. Mais cette version pure laisserait échapper les bénéfices des non-résidents, et elle coûterait 29,3 milliards d’euros de plus par an. Nous gardons donc l’impôt de 25 %.",
+        "Toutes les aides disparaissent dès l’an 1 : crédits d’impôt, subventions, prêts et garanties bonifiés, tarifs préférentiels et aides sectorielles. Les contrats déjà signés sont honorés jusqu’à leur terme.",
+        "Presque tous les autres impôts sur les entreprises disparaissent aussi :\n– les impôts de production, comme la cotisation foncière des entreprises (CFE) et la contribution sociale de solidarité des sociétés (C3S) ;\n– les taxes sur la masse salariale, comme la taxe sur les salaires et le versement mobilité ;\n– la taxe sur les carburants routiers ;\n– les taxes sectorielles, comme la taxe sur les transactions financières.",
+        "Les trois premières familles disparaissent par vingtièmes, sur 20 ans. Les taxes sectorielles disparaissent dès l’an 1, avec la cotisation à la garantie des salaires en cas de faillite (AGS). Une assurance privée obligatoire remplace cette garantie.",
+        "Restent la TVA, les taxes foncières sur les bâtiments, les taxes sur les contrats d’assurance et les droits de mutation. Les accises restent aussi, sauf celles sur l’essence et le gazole routiers. L’octroi de mer, taxe locale sur les marchandises outre-mer, reste avec elles.",
+        "Les collectivités ne perdent rien. Elles reçoivent une fraction de TVA égale aux recettes supprimées.",
+        "Le taux total d’un résident est celui de l’impôt unique : 25 % plus la contribution de transition des retraites. Il vaut 49,0 % l’an 1, 44,0 % l’an 20 et 31,0 % l’an 40. Le crédit reste fixe, à 25 %.",
+        "Au Québec, la part provinciale tombe à 10 % pour toutes les sociétés, PME comprises. Ottawa garde ses 15 %, ou 9 % pour les PME. Un résident supporte donc 36,25 % sur le bénéfice d’une grande société et 31,75 % sur celui d’une PME, qu’il soit distribué ou non. La taxe québécoise sur les carburants disparaît par dixièmes, en dix ans. Les droits miniers et la taxe forestière disparaissent dès l’an 1."
+      ]
+    },
+    {
+      "titre": "Ce que ça change pour vous",
+      "paragraphes": [
+        "Voici des cas ronds, avec les chiffres de l’an 1. Pour les taxes qui disparaissent par étapes, ce sont ceux de l’an 20. Ce sont des exemples, pas des prévisions.",
+        "| Cas | Aujourd’hui | Avec notre programme | Écart |\n|---|---|---|---|\n| Salarié du privé, taxe sur les carburants payée par habitant, an 20 | 259 € | 0 € | −259 € |\n| Salarié du privé, salaire en plus selon notre estimation, an 20 | 0 € | 290 € | +290 € |\n| Petit actionnaire à faible revenu, 1 000 actions, an 1 | 0 € | −500 € au pire | −500 € au pire |\n| Dirigeant de PME, 100 000 € gardés dans la société, an 1 | 25 800 € | 49 000 € | +23 200 € |\n| Dirigeant de PME, 100 000 € distribués, an 1 | 48 100 € | 49 000 € | +900 € |\n| Dirigeant de PME, 100 000 € distribués, an 20 | 48 100 € | 44 000 € | −4 100 € |\n| Retraité, 60 000 € d’actions en assurance-vie, par an | 0 € | 1 200 € | +1 200 € |\n| Québec, impôt total sur 100 $ de bénéfice distribué | 43,75 $ | 36,25 $ | −7,50 $ |\n| Québec, impôt total sur 100 $ de bénéfice gardé | 25,00 $ | 36,25 $ | +11,25 $ |\n| Dette publique à l’an 30, en % du PIB | 115,7 % | 31,7 % | −84,0 points |",
+        "Le salarié du privé gagne de deux façons. La taxe sur l’essence disparaît par vingtièmes : environ 13 euros de plus par habitant chaque année, jusqu’à 259. Un gros rouleur gagne bien plus que la moyenne.",
+        "Le salaire peut aussi monter. Les entreprises paient 28,8 milliards d’euros de moins par an, aides déduites. Si le quart revient en salaires, cela fait 290 euros pour chacun des 25 millions de salariés du privé. Les études vont de rien, pour la baisse de l’impôt sur les dividendes aux États-Unis en 2003 et en France en 2018, à la moitié, pour une taxe locale allemande.",
+        "Le salarié d’un secteur aidé court un risque. Les aides à l’énergie renouvelable (3,0 milliards d’euros d’économie comptés, 6,0 à terme), à l’alternance (4,35), à la recherche (7,8), au cinéma (0,65) et à France 2030 (3,6) s’arrêtent. Si chaque euro d’aide avait l’efficacité du CICE, 250 000 à 275 000 emplois y seraient liés : c’est un plafond. Les 55,5 milliards de taxes sur la masse salariale qui disparaissent jouent en sens inverse, pour un nombre d’emplois du même ordre. Au Québec, la culture perd 1,36 milliard de dollars d’aides et les technologies 1,31.",
+        "Le petit actionnaire à faible revenu est le cas le plus délicat. Avec 1 000 actions, on lui attribue 2 000 euros de bénéfice, que la société le distribue ou non. La société a payé 500 euros d’impôt, qui lui sont remboursés. Mais son revenu monte, et son aide de l’impôt négatif baisse de moitié de la hausse, soit 1 000 euros. Au pire, il perd 500 euros sur un bénéfice qu’il n’a pas touché.",
+        "Il peut demander un dividende à sa société, mais cela ne lui rend pas l’aide perdue.",
+        "Le dirigeant de PME qui garde ses bénéfices paie plus l’an 1. Pour 100 000 euros attribués, la société paie 25 000 euros et lui doit 24 000 euros de contribution de transition. Il peut se verser un dividende du même montant, sans second impôt, mais la société perd ces réserves.",
+        "À l’an 20, le taux total tombe à 44,0 %, sous les 48,1 % d’aujourd’hui pour un bénéfice distribué. Les PME perdent aussi le taux réduit de 15 %, soit 3,1 milliards d’euros, et gagnent la fin du versement mobilité et de la taxe d’apprentissage. Leur perte nette est de 4,0 milliards avant la fin de la CFE. Si elles en paient la moitié aujourd’hui, ce gain l’efface.",
+        "Le retraité qui détient 60 000 euros d’actions françaises dans une assurance-vie reçoit 1 200 euros de crédit par an. C’est deux points de rendement de plus, si le bénéfice après impôt rapporte 6 %. Le retrait est ensuite imposé au taux unique.",
+        "Au Québec, un résident supporte 36,25 dollars d’impôt sur 100 dollars de bénéfice d’une grande société, avant la contribution de transition de 0,5 point l’an 1. Le même bénéfice pèse 43,75 dollars aujourd’hui s’il est distribué, et 25 dollars s’il est gardé.",
+        "Pour un enfant né aujourd’hui, la dette publique passe de 115,7 % du PIB à 31,7 % à l’an 30. Ce résultat vient de l’ensemble de nos programmes, pas de celui-ci seul."
+      ]
+    },
+    {
+      "titre": "Ce que ça change pour le pays",
+      "paragraphes": [
+        "Les entreprises investissent un peu plus. Notre calcul compte 4,7 milliards d’euros d’investissement de plus par an, et 2,4 milliards de recettes de plus, hors solde. Le produit intérieur brut (PIB) gagnerait moins de 0,3 % à long terme. C’est peu, parce que les baisses d’impôt sur les entreprises rapportent moins qu’elles ne coûtent.",
+        "Sur l’emploi, aucune étude ne permet de conclure. La fin des aides menace des postes, et la fin des taxes sur la masse salariale en crée. Les deux effets sont du même ordre, de 250 000 à 280 000 emplois dans chaque sens selon l’efficacité retenue. Le signe net n’est pas établi, et nous préférons le dire.",
+        "Les services locaux ne perdent rien. Les collectivités perdent 36,2 milliards d’euros de recettes à terme, et une fraction de TVA de même montant les compense. Elles finissent même avec un solde de 7,0 milliards, car elles ne versent plus d’aides. L’Agence de financement des infrastructures de transport de France (AFITF) perd 1,7 milliard sur les carburants, et le budget général reprend ses dépenses.",
+        "Les missions que nous ne touchons pas, comme la défense, la police ou la justice, gardent leur part actuelle du PIB. La dépense publique baisse de 49,5 milliards dès l’an 1, grâce à la fin des aides. Avec l’ensemble de nos programmes, elle passe de 57,3 % du PIB à 51,6 % l’an 1, puis à 49,3 % l’an 10 et à 40,7 % l’an 30.",
+        "La dette recule de 115,7 % du PIB à 79,4 % à l’an 10, puis à 31,7 % à l’an 30. Les intérêts, qui coûtent 65,8 milliards d’euros par an aujourd’hui, ne coûtent plus que 15,6 milliards à l’an 40. Le budget est en excédent dès l’an 1 et le reste ensuite. C’est ce qui rend l’ensemble durable.",
+        "Ce programme, lui, pèse sur ce résultat. Seul, il améliore le solde de 20,4 milliards d’euros l’an 1 et de 1,5 milliard l’an 5. Puis il le dégrade de 22,1 milliards l’an 10 et de 69,4 milliards par an à partir de l’an 20. C’est le prix d’un travail moins taxé et de la fin du double impôt. Sur dix ans, la somme de ses soldes est de −9 milliards : le programme est à peu près neutre.",
+        "| France | Aujourd’hui | An 1 | An 5 | An 10 | An 20 | An 30 |\n|---|---|---|---|---|---|---|\n| Dépenses publiques, ensemble des programmes (% du PIB) | 57,3 % | 51,6 % | 50,8 % | 49,3 % | 45,3 % | 40,7 % |\n| Solde public, ensemble des programmes (Md€) | −151,6 | 7,6 | 13,1 | 33,4 | 10,1 | 44,8 |\n| Dette publique, ensemble des programmes (% du PIB) | 115,7 % | 112,0 % | 97,5 % | 79,4 % | 52,8 % | 31,7 % |\n| Solde de ce programme seul (Md€) | – | 20,4 | 1,5 | −22,1 | −69,4 | −69,4 |",
+        "Par secteur, les banques et les assurances gagnent 12,8 milliards d’euros par an, les grandes entreprises 7,8, l’industrie 3,6 et le transport 2,0. Les PME perdent 4,0 milliards et l’agriculture 1,9. Les tableaux détaillés donnent le reste.",
+        "Au Québec, avec l’ensemble de nos programmes, le déficit passe de 7,79 milliards de dollars à 6,36 milliards l’an 1. Il disparaît à l’an 21, et il devient un excédent de 12,81 milliards à l’an 30. La dette recule de 41,1 % du PIB à 36,3 % à l’an 10 et à 18,2 % à l’an 30.",
+        "La sécurité, la santé et la réussite scolaire ne dépendent pas de ce programme. Aucune source ne relie l’impôt sur les sociétés ou les aides aux entreprises à ces résultats."
+      ]
+    },
+    {
+      "titre": "Pourquoi ça marche",
+      "paragraphes": [
+        "Aucune étude ne porte sur un programme identique au nôtre. Les preuves portent sur des morceaux : l’imputation, la baisse des taxes sur les entreprises, l’allègement du double impôt, la fin des aides. Chacune a ses limites.",
+        "| Étude ou pays | Ce qu’on y a observé | Ce que cela ne prouve pas |\n|---|---|---|\n| Estonie, impôt sur les seuls bénéfices distribués, depuis 2000 | Les entreprises ont 7 points de dettes en moins dans leur bilan que celles de Lettonie et de Lituanie, et elles investissent plus (Eesti Pank, 2011). Elles résistent mieux à la crise de 2009. | La Commission européenne juge en novembre 2026 que les preuves d’un effet durable sur l’investissement sont limitées. L’impôt rapporte 2,4 % du PIB, contre 3,3 % en moyenne dans l’Union. |\n| Chili, bénéfice attribué aux propriétaires, 2014 à 2019 | L’attribution est faisable. | Le régime est abandonné en 2020. Les raisons ne sont pas documentées, et nous les rangeons sous la complexité. |\n| États-Unis, baisse de 35 % à 21 % en 2017 | L’investissement des sociétés monte de 8 à 14 %. | Les recettes baissent de 40 %. Le PIB à long terme gagne 1 % au plus, et les salaires 750 $ par salarié, contre 4 000 à 9 000 $ annoncés. |\n| États-Unis 2003 et France 2018, baisse de l’impôt sur les dividendes | Les dividendes versés augmentent aussitôt. | Aucun effet détecté sur l’investissement ni sur les salaires. Une critique note que les entreprises témoins ont aussi reçu des baisses d’impôt. |\n| Allemagne, 6 800 changements de taux de la taxe d’entreprise locale | Les salariés supportent 51 % du fardeau en moyenne, de 40 à 80 % selon les études. | Il s’agit d’une taxe locale sur les entreprises, pas de nos impôts de production. |\n| Canada, FMI, 1997 à 2013 | Un point de taux en moins augmente le stock de capital de 0,22 à 0,32 %. | Passer de 28 % à 20 % aurait augmenté le capital de 0,5 % à long terme : un gain modeste. |\n| France, CICE, 2014 à 2016 | Environ 100 000 emplois, concentrés dans le quart des entreprises les plus aidées. | Cela fait de 180 000 à 200 000 € par emploi et par an. Le résultat macroéconomique est jugé très fragile. |\n| France, crédit d’impôt recherche | De 0,9 à 1,5 € de recherche par euro d’aide pour les PME. | Aucun effet d’entraînement démontré pour les grandes entreprises. Supprimer l’aide fait baisser la recherche du montant de l’aide. |",
+        "Baisser les taxes sur les entreprises fait monter l’investissement, mais moins que le coût de la mesure. Notre programme abaisse le prélèvement moyen sur le bénéfice élargi de 24,7 % à 23,4 %. À l’échelle de la baisse américaine, cela donne un gain de PIB inférieur à 0,3 % à long terme.",
+        "Alléger le double impôt sur les dividendes est le poste le plus coûteux : 30,2 milliards d’euros par an. C’est aussi celui dont les preuves sont les plus défavorables. Nous le gardons pour une raison d’équité : un bénéfice ne doit être imposé qu’une fois, chez la personne. Nous ne le présentons pas comme un gain de croissance.",
+        "Supprimer les aides est l’économie la mieux fondée. Aucune évaluation publique ne démontre que les grandes aides françaises aient créé plus de valeur que leur coût. Elles montrent un effet positif mais cher, un simple transfert, ou un effet impossible à évaluer. Mais un multiplicateur de 1 signifie aussi que la recherche baisse du montant de l’aide supprimée.",
+        "L’Estonie va dans le sens d’un meilleur autofinancement, mais elle n’impose que les bénéfices distribués. Nous n’adoptons pas ce modèle : chez nous, le bénéfice gardé reste imposé.",
+        "L’imputation, elle, a des précédents. La France a connu l’avoir fiscal de 1965 à 2004, un crédit de 50 % du dividende : 4,36 milliards d’euros en 2002, dont 0,80 transféré à des non-résidents. Il a été supprimé après la jurisprudence de la Cour de justice de l’Union.",
+        "L’Australie pratique l’imputation depuis 1987, avec des crédits remboursables depuis 2000. La Nouvelle-Zélande l’applique depuis 1988, sans remboursement. Le Canada accorde un crédit pour dividendes, une intégration partielle.",
+        "Le Trésor américain a étudié l’attribution des bénéfices en 1992, puis l’a écartée pour sa complexité. Dans l’OCDE, 8 pays sur 36 ont un système intégré, total ou partiel.",
+        "Plusieurs limites restent. L’Estonie est un petit pays ouvert, et son effet vient de comparaisons avec deux voisins sur 1996-2003. Le chiffre de 51 % pour l’Allemagne vient de la version publiée de l’étude. Les effectifs du privé (25 millions) et la population du Québec (9,1 millions) sont des ordres de grandeur."
+      ]
+    },
+    {
+      "titre": "Les risques, et comment nous les maîtrisons",
+      "paragraphes": [
+        "Chaque risque a un chiffre quand le calcul le permet, et une parade.",
+        "| Risque | Ce que disent les chiffres | Notre parade |\n|---|---|---|\n| Un coût qui grandit avec les années | Le solde du programme passe de +20,4 milliards l’an 1 à −69,4 à l’an 20. Aux États-Unis, la baisse de 2017 a retiré 40 % des recettes. | Suppression par vingtièmes, taux de transition qui baisse, budget d’ensemble en excédent et clause de sauvegarde. |\n| Un allègement du double impôt cher et peu efficace | 30,2 milliards par an. Aucun effet sur l’investissement aux États-Unis en 2003 ni en France en 2018. | Aucune parade propre : le coût est dans le budget d’ensemble. |\n| Prêt de titres et fraude aux crédits | 1,0 milliard par an chacun. En Estonie, 11,7 % de l’impôt est en risque de non-conformité. | Détention de 45 jours au moins, relevé annuel recoupé avec la déclaration, majorations de 40 % ou 80 %. |\n| Des crédits remboursés aux épargnants | 8,7 milliards par an aux enveloppes d’épargne. L’Australie chiffre sa remboursabilité à 4,7 milliards de dollars australiens. | Un crédit remboursé en entier, pour n’imposer qu’une fois. Le retrait est imposé au taux unique, ce qui reprend au plus 2,2 milliards, non comptés. |\n| Perte d’aides, baisse de la recherche | Le CIR rend près de 1 euro de recherche par euro d’aide. 7,8 milliards de CIR disparaissent. | Les engagements signés sont honorés jusqu’à leur terme. |\n| Impôt minimum mondial (pilier 2 de l’OCDE) | Même si le crédit n’était pas reconnu, le taux effectif moyen resterait de 16,4 %, au-dessus de 15 %. | Le bénéfice attribué compte comme un dividende réputé distribué. L’impôt complémentaire national est gardé. |\n| Cour de justice de l’Union | Le crédit aux dividendes européens coûte 2,7 milliards par an, hors solde. | Si les traités ne changent pas, la loi accorde ce crédit, plafonné à l’impôt payé à l’étranger. |\n| Un petit actionnaire imposé sur un bénéfice non touché | Jusqu’à −500 euros dans notre cas type. | Il demande un dividende à sa société. L’aide perdue n’est pas compensée. |\n| Complexité | Le Chili abandonne son régime en 2020 et les États-Unis écartent l’idée en 1992. | La société prélève l’impôt elle-même. Un relevé annuel unique sert de support. |\n| Dérive des taux avec le temps | L’Estonie passe de 20 % à 24 %. | Le taux unique de 25 % est inscrit dans la loi. |\n| Plus de carburant consommé | L’effet de la fin de la taxe sur les carburants n’est pas chiffré. | Le système européen de quotas carbone et son mécanisme aux frontières restent. |",
+        "Une récession réduit aussi la recette de 25 %, qui dépend des bénéfices. Dans ce cas, la clause de sauvegarde des contraintes de marché s’applique. Elle plafonne le taux de transition et fige sa baisse. Elle tire d’abord le fonds de transition des retraites, puis une loi de finances rectificative décide des économies, après deux ans. Aucune pension et aucun droit converti n’est réduit.",
+        "Si une société ne paie pas son impôt, ses actionnaires n’ont aucun crédit, et ses dirigeants répondent du défaut. Si l’administration est en grève ou en panne, l’acompte reste dû à date fixe, et les remboursements en retard portent intérêts. Si un assureur de garantie des salaires fait défaut, le fonds de garantie des assureurs prend le relais."
+      ]
+    },
+    {
+      "titre": "Comment nous le mettons en place",
+      "paragraphes": [
+        "Il faut une loi, des décrets et un an d’avance pour le premier relevé annuel. En France, le calendrier est le suivant.",
+        "| Quand | Ce qui se passe |\n|---|---|\n| An −1 | Le Parlement vote la loi avant le 31 décembre. Le Conseil constitutionnel peut être saisi avant la promulgation. |\n| An 0 | Les décrets, le formulaire du relevé annuel et la plateforme sont prêts. L’assurance contre l’insolvabilité est agréée. |\n| 1er janvier de l’an 1 | Les exercices ouverts à partir de cette date suivent le nouveau régime. Les aides, la cotisation AGS et les taxes sectorielles disparaissent. Un vingtième des impôts de production, des taxes sur la masse salariale et de la taxe sur les carburants routiers disparaît aussi. |\n| Printemps de l’an 2 | Premiers relevés, premières déclarations avec crédit, premiers remboursements. |\n| An 5 | Le quart de ces impôts a disparu. Le solde du programme est de +1,5 milliard d’euros. |\n| An 6 | Le solde du programme passe sous zéro : −3,2 milliards. |\n| An 10 | La moitié de ces impôts a disparu. Le solde est de −22,1 milliards. |\n| An 20 | Tous ces impôts ont disparu. Le solde est de −69,4 milliards par an, et le taux total de l’impôt unique est de 44,0 %. |",
+        "L’intégration s’applique en entier dès l’an 1. Un calendrier de vingt ans pour le crédit le ramènerait à 1,5 milliard d’euros l’an 1, contre 30,2 milliards à plein régime. Le coût final resterait le même. Nous l’avons étudié, mais nous gardons l’intégration immédiate.",
+        "Le calendrier de vingt ans a été décidé le 11 décembre 2026 pour tenir les comptes à l’équilibre. Il remplace un calendrier de dix ans, et il garde 473 milliards d’euros de recettes sur vingt ans. Le niveau final est le même.",
+        "Notre calcul compte le coût de l’intégration dans l’année de l’exercice, non dans l’année du remboursement. C’est prudent : un décalage d’un an ne fait que reporter le coût.",
+        "Au Québec, la loi suit les mêmes étapes, avec Revenu Québec. Les taxes québécoises disparaissent par dixièmes, en dix ans, et non en vingt. Le solde passe de −0,54 milliard de dollars l’an 1 à −2,62 milliards l’an 10."
+      ]
+    },
+    {
+      "titre": "Ce que ça coûte et ce que ça rapporte",
+      "paragraphes": [
+        "Le tableau compare la situation d’aujourd’hui, rapportée à la taille de l’économie de chaque année, avec celle du programme. Un écart négatif sur les dépenses est une économie. Un écart positif sur le solde est une amélioration. France en milliards d’euros, Québec en milliards de dollars.",
+        "| Poste | Aujourd’hui | Avec notre programme | Écart |\n|---|---|---|---|\n| France, an 1, dépenses | 57,5 | 7,1 | −50,4 |\n| France, an 1, recettes | 185,0 | 155,2 | −29,8 |\n| France, an 1, solde | 127,5 | 148,1 | +20,6 |\n| France, an 10, dépenses | 62,8 | 4,1 | −58,7 |\n| France, an 10, recettes | 202,3 | 119,1 | −83,2 |\n| France, an 10, solde | 139,5 | 115,0 | −24,5 |\n| Québec, an 1, dépenses | 3,37 | 0,00 | −3,37 |\n| Québec, an 1, recettes | 16,39 | 12,48 | −3,91 |\n| Québec, an 1, solde | 13,02 | 12,48 | −0,54 |\n| Québec, an 10, dépenses | 3,37 | 0,00 | −3,37 |\n| Québec, an 10, recettes | 16,39 | 10,40 | −5,99 |\n| Québec, an 10, solde | 13,02 | 10,40 | −2,62 |",
+        "Les dépenses du programme sont les aides aux entreprises et les taxes sur les salaires que les administrations se paient entre elles. Les aides disparaissent, d’où l’économie. Les recettes baissent parce que l’État supprime des taxes et rembourse les crédits aux actionnaires résidents. Elles baissent davantage à chaque étape, à mesure que les taxes disparaissent.",
+        "Le tableau de l’État compte un peu autrement que le calcul propre au programme. Il donne +20,6 milliards l’an 1 au lieu de 20,4, et −24,5 l’an 10 au lieu de −22,1. La raison : il rapporte les comptes d’aujourd’hui à la taille de l’économie de chaque année. Le calcul du programme reste à la taille de 2025.",
+        "À terme, quand tous les impôts de production ont disparu, le programme seul coûte 69,4 milliards d’euros par an. Les impôts de production, les taxes sur la masse salariale et les carburants pèsent 105,7 milliards. L’intégration en coûte 30,2. Les aides supprimées en rapportent 49,5. Le détail est dans les tableaux.",
+        "Le budget d’ensemble absorbe ce coût. Il est en excédent de 7,6 milliards d’euros l’an 1 et de 10,1 milliards à l’an 20, soit 0,3 % du PIB. Ce programme n’est donc pas celui qui réduit le plus la dépense. Il rend le travail moins cher et supprime les aides, et les autres programmes paient la facture."
+      ]
+    },
+    {
+      "titre": "Les questions qu’on nous pose",
+      "paragraphes": [
+        "Les actionnaires étrangers s’en tireront-ils ? Non. Ils n’ont pas de crédit, et leur part est imposée à 25 % dans la société, qu’ils touchent un dividende ou non. Cet impôt rapporte 34,8 milliards d’euros par an. Aucune retenue ne s’y ajoute : ce choix respecte la directive mère-filles, mais il renonce à une retenue que les conventions fiscales autorisent. Reste le prêt de titres, une fuite connue de 1,0 milliard par an, que la détention minimale de 45 jours limite.",
+        "Paiera-t-on un impôt sur un argent qu’on ne touche pas ? Parfois, oui, pour la contribution de transition sur un bénéfice gardé. Le crédit de 25 % couvre l’impôt de la société, mais pas cette contribution. L’actionnaire peut demander à sa société un dividende du même montant, sans second impôt. Au Québec, le crédit ne couvre que les 10 % de la province : un résident paie encore 11,25 %, ou 12,75 % pour une PME, sur un bénéfice qu’il ne touche pas. C’est le même total que si le bénéfice était distribué.",
+        "En France, hors contribution de transition, un bénéfice gardé n’est taxé qu’une fois, comme un bénéfice distribué. Le crédit est remboursé si l’impôt de la personne est plus bas.",
+        "Les entreprises partiront-elles ? Notre calcul ne prévoit pas de départ en masse. Il mesure plutôt un effet de localisation qui élargit la base d’imposition : 2,8 % en France et 1,0 % au Québec. Cet effet rapporte 2,4 milliards d’euros de recettes et 4,7 milliards d’investissement, hors solde. Le risque n’est pas nul : les secteurs aidés voient leur coût du capital monter, et le départ d’une aluminerie québécoise n’est pas chiffré.",
+        "N’est-ce pas trop compliqué ? Les États-Unis ont écarté l’attribution en 1992 pour cette raison. Ici, la société prélève l’impôt elle-même. L’attribution ne sert qu’au crédit et au relevé annuel, qui remplace la déclaration des revenus distribués que les sociétés font déjà. Notre calcul ne compte aucun coût de plus.",
+        "Qui paiera les salaires impayés ? La cotisation AGS (1,5 milliard d’euros par an) finance aujourd’hui cette garantie. Nous la remplaçons dès l’an 1 par une assurance privée obligatoire pour chaque employeur. La directive européenne 2008/94/CE exige une garantie de ce type, et son article 5 permet de la financer par les employeurs. Les primes valent en moyenne la cotisation actuelle, et les entreprises fragiles paient plus. Si un assureur fait défaut, un fonds de garantie des assureurs prend le relais.",
+        "Les collectivités vont-elles perdre ? Non. Elles perdent 36,2 milliards d’euros de recettes à terme, et une fraction de TVA de même montant les compense. Elle représente 17,3 % de la TVA de 2025. Chaque collectivité reçoit la part qu’elle touchait avant la loi, et leur solde reste positif, à +7,0 milliards.",
+        "Les PME paieront-elles davantage ? Au Québec, oui. Le taux provincial des PME passe de 3,2 % à 10 %, et leur total de 12,2 % à 19 %. Pour un résident, l’impôt sur le bénéfice attribué le porte à 31,75 %. En France, les PME perdent le taux réduit de 15 %, soit 3,1 milliards d’euros, et gagnent la fin des impôts de production.",
+        "Ce programme ne creuse-t-il pas le déficit ? Seul, à terme, oui : 69,4 milliards d’euros par an à l’an 20. Nous avons étalé la suppression des impôts sur vingt ans plutôt que dix pour garder les comptes à l’équilibre dans les premières années. Le budget d’ensemble couvre ensuite ce coût, grâce à nos autres programmes.",
+        "Supprimer les aides ne détruira-t-il pas des emplois ? Sans doute, dans les secteurs qui vivent d’aides. Si chaque euro d’aide avait l’efficacité du CICE, 250 000 à 275 000 emplois y seraient liés, au plus. La fin des taxes sur la masse salariale en crée dans le même ordre de grandeur. Le solde net n’est pas établi.",
+        "La fin de la taxe sur les carburants ne nuit-elle pas au climat ? Nous n’avons pas chiffré l’effet sur la consommation de carburant. Le système européen de quotas carbone et son mécanisme d’ajustement aux frontières restent en place."
+      ]
+    },
+    {
+      "titre": "Le détail juridique et technique",
+      "paragraphes": [
+        "Cette partie donne les règles pour qui veut le détail. Le programme demande une loi et des décrets, et il s’appuie sur des fichiers qui existent déjà.",
+        "Chaque année, le mécanisme s’applique en quatre temps :\n– la société calcule son bénéfice imposable et paie 25 % à l’État, en acomptes ;\n– elle attribue la totalité du bénéfice à ses actionnaires, selon leurs parts et leurs jours de détention ;\n– chaque actionnaire résident déclare sa part, et le crédit de l’impôt versé par la société vient en déduction ;\n– si son impôt final est plus faible, par exemple sous le seuil de l’impôt négatif, l’État lui rembourse la différence.",
+        "Le taux de l’année est celui du plan des retraites : 25 % plus la contribution de transition. L’an 1, il vaut 49,0 %. Le crédit reste fixe, à 25 %. Il annule l’impôt déjà payé par la société, donc société et personne ne se cumulent jamais.",
+        "La contribution frappe le bénéfice attribué comme un salaire. Sa base nette est de 107,8 milliards d’euros : 156,1 milliards attribués aux résidents, moins 48,2 milliards de dividendes que le programme fiscal impose déjà. Chaque point de contribution rapporte 1,08 milliard de plus. Les non-résidents n’en paient aucune.",
+        "Les sociétés cotées attribuent par action. Chaque actionnaire reçoit un relevé annuel, qui indique sa part du bénéfice, l’impôt versé et son crédit. Ce relevé remplace la déclaration actuelle des revenus distribués, donc notre calcul ne compte aucun coût de plus. La plateforme traite les relevés des 2,83 millions de sociétés à l’impôt sur les sociétés.",
+        "Le crédit suit le paiement. Un actionnaire n’a de crédit que pour l’impôt que la société a vraiment versé. Si elle ne paie pas, ses dirigeants répondent du défaut, avec les majorations de l’article 1729 du Code général des impôts. Au Québec, ce sont les intérêts et pénalités de la Loi sur l’administration fiscale.",
+        "La loi nomme les 25 % « impôt sur les sociétés », et elle les prélève sur la société. Ce n’est pas un acompte de l’impôt personnel : le crédit est une mesure à part, dans le chapitre de l’impôt personnel. Les entreprises individuelles ne sont pas concernées, car leur bénéfice est déjà imposé à 25 % dans le programme des personnes."
+      ]
+    },
+    {
+      "titre": "Cessions, pertes, groupes et filiales étrangères",
+      "paragraphes": [
+        "Un actionnaire qui vend ses titres en cours d’année ne garde que le bénéfice de ses jours de détention. Le propriétaire économique reçoit le reste. Un titre doit être détenu 45 jours au moins pour donner droit au crédit, et un titre prêté ne donne aucun crédit à l’emprunteur.",
+        "Une société en perte n’attribue rien et ne reçoit aucun remboursement. Ses déficits se reportent en avant sans limite de durée, dans le plafond actuel : 1 million d’euros, puis 50 % du bénéfice au-delà. Il n’y a pas de report en arrière. Sans cette règle, les actionnaires déduiraient les pertes de leur revenu, pour un coût sans limite.",
+        "L’intégration fiscale actuelle est gardée. La société tête de groupe paie 25 % sur le résultat d’ensemble et l’attribue à ses actionnaires. Une holding française reçoit sa part avec son crédit, puis la transmet à ses propres actionnaires.",
+        "Le régime mère-filles reste. Les dividendes venus de l’étranger ne sont pas du bénéfice imposé en France, donc ils ne donnent aucun crédit. La personne les déclare au taux unique, avec le crédit d’impôt étranger de la convention.",
+        "Une holding étrangère interposée est traitée comme un non-résident, et ses 25 % sont définitifs. Les règles actuelles sur les sociétés étrangères contrôlées restent (article 209 B du Code général des impôts). Un résident qui veut le crédit détient ses titres directement ou par une holding française. Un établissement stable de société étrangère paie 25 % sur son bénéfice, et cet impôt est définitif.",
+        "Au Québec, une société établie dans plusieurs provinces répartit son revenu par la formule actuelle : moitié salaires, moitié revenus bruts.",
+        "Le bénéfice attribué entre dans le revenu des personnes sous le seuil de l’impôt négatif, et leur aide baisse de moitié de la hausse. Cet effet réduit la dépense. Il n’est pas compté dans le solde, par prudence."
+      ]
+    },
+    {
+      "titre": "Les protections contre les fuites et l’impôt minimum mondial",
+      "paragraphes": [
+        "Le programme n’ajoute aucune retenue à la source sur les dividendes des non-résidents. Les conventions fiscales la plafonnent, souvent à 15 %, 5 % ou 0 %, et la directive mère-filles l’interdit vers une société mère de l’Union. L’impôt de 25 % payé par la société joue ce rôle, sans ces limites.",
+        "Les non-résidents paient ainsi 34,8 milliards d’euros d’impôt définitif. Ils détiennent 40 % du bénéfice imposable, contre 48 % de la valeur des actions françaises. L’écart tient aux PME détenues par des ménages.",
+        "Deux fuites sont chiffrées. Le prêt de titres coûte 1,0 milliard par an : un non-résident prête ses actions à un résident, qui touche le crédit. La fraude aux crédits et aux remboursements coûte autant. Notre calcul les compte à 3 % du crédit potentiel des non-résidents et à 2 % des crédits.",
+        "Trois règles limitent ces fuites. L’acompte est prélevé par la société avant toute déclaration. Le crédit suit la détention sur toute l’année, avec un minimum de 45 jours. Les remboursements passent par le relevé annuel, recoupé avec la déclaration de la personne.",
+        "Une plus-value sur des titres est réduite des bénéfices déjà attribués, car le prix d’achat est majoré de ces bénéfices. Ce coût est compté : 5,5 milliards d’euros par an.",
+        "Le pilier 2 de l’OCDE impose un impôt minimum de 15 % aux groupes de plus de 750 millions d’euros de chiffre d’affaires. Ses règles excluent un impôt de société crédité à l’actionnaire sur autre chose qu’un dividende (articles 4.2.1 et 10.1 des règles GloBE du 20 décembre 2021). Elles ne reconnaissent que le crédit d’un dividende distribué, reçu par une personne physique résidente ou par un fonds de pension, un organisme sans but lucratif ou une entité publique résidents.",
+        "Notre crédit porte sur un bénéfice attribué, distribué ou non. La loi le traite donc comme un dividende réputé distribué le dernier jour de l’exercice. Cette règle place le crédit des personnes physiques et des fonds de pension résidents dans le cas reconnu.",
+        "Si l’OCDE refusait cette fiction, le taux effectif moyen resterait de 16,4 %, donc au-dessus du seuil. Seul un groupe très détenu par des résidents, qui distribue peu, passerait sous 15 %, et il paierait l’écart à la France. Ce gain éventuel n’est pas compté. Au Canada, l’impôt fédéral de 15 % n’est pas crédité : le taux effectif ne descend pas sous 15 %."
+      ]
+    },
+    {
+      "titre": "La liste complète : ce qui disparaît, ce qui reste",
+      "paragraphes": [
+        "Les impôts de production et les taxes sur la masse salariale disparaissent par vingtièmes, sur 20 ans. Parmi eux :\n– la CFE, la C3S et la cotisation sur la valeur ajoutée des entreprises (CVAE) ;\n– la taxe sur les salaires, le versement mobilité et la formation professionnelle ;\n– le forfait social, la contribution au Fonds national d’aide au logement (FNAL) et la contribution solidarité autonomie (CSA).",
+        "La taxe sur les carburants routiers (TICPE) suit le même calendrier, comme la taxe québécoise sur les carburants. Les taxes sectorielles, comme celle sur les transactions financières, disparaissent dès l’an 1. À terme, les impôts et taxes supprimés valent 117,9 milliards d’euros, dont 28,2 sur les carburants routiers.",
+        "Le FNAL (3,3 milliards d’euros) et l’AGS (1,5 milliard) comptent ici, une seule fois. La comptabilité nationale les range parmi les impôts sur la masse salariale, non parmi les cotisations que supprime le programme fiscal. Un test le confirme : avec eux, les lignes sur la masse salariale s’écartent de 3,6 milliards du total national, et de 8,4 sans eux.",
+        "Toutes les aides aux entreprises disparaissent dès l’an 1 :\n– les crédits d’impôt ;\n– les subventions ;\n– les prêts et garanties bonifiés ;\n– les tarifs préférentiels et les aides sectorielles.",
+        "Les économies atteignent 49,5 milliards d’euros, dont 1,5 milliard de garanties de l’AGS qui ne seraient plus versées. Les engagements signés sont honorés jusqu’à leur terme, sans aide nouvelle. Notre calcul ne compte donc que la moitié de l’économie sur les renouvelables, soit 3,0 des 6,0 milliards, et un quart des appels en garantie des prêts garantis par l’État.",
+        "La cotisation AGS est remplacée par une assurance privée obligatoire. Chaque employeur la souscrit auprès d’une mutuelle d’employeurs, de l’AGS transformée en organisme privé agréé, ou d’un assureur agréé. L’État fixe la couverture minimale, aux plafonds actuels de l’AGS, et contrôle l’agrément. Les primes valent en moyenne la cotisation actuelle, 1,5 milliard par an, et ne passent pas par le budget.",
+        "Restent la TVA, les taxes foncières sur les bâtiments, les taxes sur les contrats d’assurance et les droits de mutation. Restent aussi les accises, sauf celles sur l’essence et le gazole routiers, et l’octroi de mer. Le fioul domestique et le gaz ne sont pas visés.",
+        "Les chambres de commerce et d’agriculture perdent leur taxe, 0,5 milliard d’euros, par vingtièmes comme les autres. Elles vivent ensuite de leurs services et d’une cotisation volontaire de leurs membres, sans subvention. La PAC, payée par l’Union, n’entre pas dans notre calcul. Les prêts de Bpifrance aux conditions de marché non plus : ils sont remboursés.",
+        "Certains prélèvements viennent de l’Union, et la France ne peut pas les supprimer seule :\n– les droits de douane ;\n– les quotas carbone et le mécanisme d’ajustement carbone aux frontières ;\n– les contributions bancaires au fonds de résolution et à la garantie des dépôts ;\n– les règles anti-abus de la directive (UE) 2016/1164.",
+        "Ce sont des prix ou des cotisations de garantie, pas des impôts de production. Ils restent. La part routière de la TICPE est de 93 % de la TICPE brute (31,6 milliards d’euros), faute de source qui la publie."
+      ]
+    },
+    {
+      "titre": "Le droit en France",
+      "paragraphes": [
+        "Une loi suffit. L’assiette, le taux et le recouvrement des impôts relèvent de la loi (article 34 de la Constitution). Elle réécrit les articles 205 à 223 du Code général des impôts, crée le crédit imputable et abroge les taxes supprimées.",
+        "L’égalité devant l’impôt (article 13 de la Déclaration de 1789) s’applique. Le taux de 25 % est le même pour toutes les sociétés. La différence entre résidents et non-résidents repose sur une situation différente : le résident paie un impôt personnel que le crédit annule.",
+        "La loi s’applique aux exercices ouverts à partir du 1er janvier de l’an 1. Elle ne touche aucun exercice clos. Les contrats et garanties déjà signés sont honorés, car ce sont des situations légalement acquises. Un contribuable conteste devant le tribunal administratif, puis soulève au besoin une question prioritaire de constitutionnalité (article 61-1 de la Constitution)."
+      ]
+    },
+    {
+      "titre": "Le droit européen et les conventions fiscales",
+      "paragraphes": [
+        "La fiscalité directe relève des États, et non de l’Union. Le droit européen encadre en revanche les aides d’État. Un taux général, appliqué à toutes les entreprises, n’en est pas une.",
+        "Dans les affaires Manninen (2004), FII (2006) et Meilicke (2007), la Cour de justice a jugé que le crédit accordé aux dividendes nationaux doit l’être aux dividendes venus d’autres États de l’Union. La France a supprimé l’avoir fiscal en 2004 pour cette raison. Si les traités ne changent pas, la loi accorde donc le crédit aux dividendes de sociétés de l’Union, plafonné à l’impôt payé à l’étranger. Son coût est de 2,7 milliards d’euros par an, soit 0,09 % du PIB, hors du solde.",
+        "Un actionnaire non résident de l’Union pourrait aussi invoquer la liberté de circulation des capitaux (article 63 du traité sur le fonctionnement de l’Union européenne). L’État répond que le crédit annule un impôt personnel que le non-résident ne paie pas en France. Si la Cour donnait raison au non-résident, une part de l’impôt définitif de 34,8 milliards deviendrait remboursable.",
+        "Les conventions fiscales plafonnent la retenue sur les dividendes (article 10 du modèle de l’OCDE). Elles ne visent pas l’impôt payé par la société. La loi prélève les 25 % sur la société, sans les lier à aucun versement. Les 25 % sur la part d’un non-résident ne sont donc pas une retenue.",
+        "L’impôt minimum mondial de 15 % est mis en œuvre par la directive (UE) 2022/2523, avec un impôt complémentaire national. Au Canada, une loi fédérale de 2024 le met aussi en œuvre. L’impôt complémentaire national français, déjà en vigueur, est gardé : il prélève l’écart avant tout État étranger."
+      ]
+    },
+    {
+      "titre": "Le droit au Québec et le partage avec Ottawa",
+      "paragraphes": [
+        "La Constitution donne aux provinces l’impôt direct dans la province, pour des fins provinciales (article 92, paragraphe 2, de la Loi constitutionnelle de 1867). La loi québécoise modifie la Loi sur les impôts (RLRQ, chapitre I-3) : crédit imputable et remboursable, attribution, taux unique. Revenu Québec perçoit déjà l’impôt des sociétés québécois.",
+        "Les deux parts s’additionnent : 10 % pour la province, 15 % pour Ottawa. Le programme ne touche que les impôts et taxes québécois. L’impôt fédéral des sociétés, le crédit fédéral pour dividendes, les autres taux fédéraux sur les revenus de placement ou les banques, la retenue fédérale sur les non-résidents et le Programme de protection des salariés restent.",
+        "Un résident du Québec supporte, pour une grande société, 15 % pour Ottawa, 10 % payés par la société et 11,25 % d’impôt personnel après crédit. Une PME porte ce total à 31,75 %. Il ne descend pas à 25 %, car cela exigerait un crédit fédéral ou une exemption québécoise, donc une orientation nouvelle. Avant la réforme, le même bénéfice pesait 43,75 % s’il était distribué et 25 % s’il était gardé.",
+        "Les non-résidents du Québec paient la part québécoise de 10 %, définitive, avec l’impôt fédéral de 15 %. Au Canada, le taux effectif ne descend jamais sous 15 %.",
+        "Le Québec perd aussi sa taxe sur les carburants, ses droits miniers, sa taxe forestière et d’autres taxes : 2,93 milliards de dollars au total, dont 2,09 sur les carburants. Il gagne 3,37 milliards sur les aides. Les taxes foncières municipales et la TVQ restent.",
+        "Un prix payé pour une ressource publique n’est pas un impôt. Les droits de coupe, les redevances hydrauliques et le marché du carbone restent. Les droits miniers, calculés sur le profit annuel, et la taxe sur les opérations forestières sont des impôts : ils disparaissent.",
+        "Les régimes publics de retraite (RRQ, FARR, Caisse de dépôt) reçoivent le crédit comme toute enveloppe. Notre calcul compte tout ce crédit comme une dépense, même la part qui reste dans le secteur public : c’est une borne prudente. Les contrats spéciaux d’électricité des alumineries sont honorés jusqu’à leur échéance, puis renouvelés au tarif L. Hydro-Québec y gagne 0,09 milliard de dollars. Le départ d’une aluminerie n’est pas chiffré : notre calcul suppose un départ nul."
+      ]
+    },
+    {
+      "titre": "L’administration, le personnel et les territoires",
+      "paragraphes": [
+        "Le programme ne construit aucun bâtiment. Les sociétés déclarent déjà leurs revenus distribués, et les teneurs de comptes-titres connaissent la détention de chaque titre. L’État contrôle directement : les remboursements passent par le relevé de la société, recoupé avec la déclaration de la personne. Une fausse déclaration entraîne les majorations de l’article 1729, et la poursuite pénale des dirigeants en cas de fraude.",
+        "Quatre organismes changent. L’AGS devient un organisme privé agréé. Les chambres de commerce et d’agriculture vivent de leurs services. L’AFITF et, au Québec, le Fonds des réseaux de transport terrestre perdent leurs recettes de carburants, et le budget général reprend leurs dépenses. L’administration fiscale crée un service de contrôle des crédits et des remboursements.",
+        "Les sources ne donnent pas les effectifs affectés à chaque impôt supprimé. Notre calcul ne compte donc aucune économie de personnel et aucun coût de reconversion. Les agents passent au contrôle des relevés, des crédits et des remboursements, ou aux services de la TVA et du foncier. Il n’y a aucun licenciement. Les agents de l’AGS passent avec leur contrat à l’organisme privé agréé (article L. 1224-1 du Code du travail), et le personnel des chambres suit son employeur.",
+        "En zone rurale, le dépôt se fait en ligne. Un actionnaire sans Internet reçoit son relevé par courrier et déclare par téléphone, à un guichet France Services ou chez Services Québec. L’impôt et le crédit s’appliquent dans les cinq départements d’outre-mer (article 73 de la Constitution). Les collectivités d’outre-mer et la Nouvelle-Calédonie fixent leur fiscalité : elles restent dehors tant que leur assemblée n’a pas voté une délibération d’application.",
+        "Dans les grandes villes, Île-de-France Mobilités perd le versement mobilité et des fractions de TICPE. La fraction de TVA la compense, comme les autres collectivités. Cette fraction est répartie selon la part de chaque collectivité dans la CFE, le versement mobilité et les fractions de TICPE, en moyenne sur les trois années avant la loi. Cette clé reste figée, puis suit la TVA, sur le modèle de la compensation de la CVAE en 2023.",
+        "Au Québec, les mines du Nord, de l’Abitibi et de la Côte-Nord perdent leurs droits miniers, 0,48 milliard de dollars, et paient 25 % comme les autres. Les alumineries du Saguenay et de la Côte-Nord renouvellent leurs contrats au tarif L à l’échéance.",
+        "Les associations et les fondations reçoivent leur crédit en argent : 0,3 milliard d’euros. Les retraités qui détiennent des titres paient la contribution comme tout revenu. Le bénéfice attribué à un enfant mineur entre dans le revenu de son foyer. Les agriculteurs en entreprise individuelle sont déjà dans le programme des personnes. Les sociétés agricoles perdent le gazole agricole à tarif réduit et l’indemnité compensatoire de handicaps naturels. Les expatriés qui restent résidents fiscaux suivent la règle commune, et les autres sont des non-résidents.",
+        "Un actionnaire de PME qui ne touche aucun dividende doit la contribution de transition en argent. Il peut demander à sa société un dividende du même montant, déjà attribué et donc imposé une seule fois."
+      ]
+    },
+    {
+      "titre": "Les liens avec les autres programmes",
+      "paragraphes": [
+        "Le programme de l’impôt négatif fixe le taux unique, qui est aussi celui du bénéfice attribué. Il supprime déjà les cotisations patronales, 310,6 milliards d’euros, que ce programme ne recompte pas. Il compte les dividendes comme une recette, et ce programme en retire une part, une seule fois.",
+        "Le programme des retraites fixe la contribution de transition, qui s’applique au bénéfice attribué. Le fonds national de retraite est une enveloppe d’épargne : il reçoit le crédit, et son retrait est imposé au taux unique. Le fonds de transition, 128,0 milliards d’euros, sert aux pensions acquises. Il réunit 26,5 milliards de ventes nettes de la santé, 86,5 de réserves techniques et 15,0 du Fonds de réserve pour les retraites. Ce programme n’y touche pas et ne vend pas les participations de l’État, 34,0 milliards.",
+        "Les hôpitaux, cliniques et Ehpad vendus par la carte santé deviennent des sociétés d’exploitation. Elles paient 25 % comme toutes les autres. La mutuelle d’entreprise obligatoire disparaît, mais l’obligation de l’employeur de protéger la santé de ses salariés reste.",
+        "Les écoles privées à but lucratif et les propriétaires des murs scolaires paient aussi 25 %. Les cotisations que les écoles versaient sont reversées en salaire, et la taxe foncière reste dans le loyer. Les exploitants de prisons paient 25 %, sans régime spécial. L’employeur d’un détenu ne reçoit aucune subvention. Au programme de l’immigration, l’employeur qui s’engage pour cinq ans ne reçoit pas d’aide non plus.",
+        "Le budget d’ensemble lit ce programme avec les autres, sans double compte. Le FNAL et l’AGS comptent ici seulement. Les 12,1 milliards d’euros de dividendes sont retirés ici une fois."
+      ]
+    },
+    {
+      "titre": "Les contraintes de marché et la clause de sauvegarde",
+      "paragraphes": [
+        "Le budget d’ensemble doit respecter deux contraintes de marché. Le déficit ne dépasse pas son niveau actuel, 5,07 % du PIB, et il descend à 3 % en cinq ans au plus. La dette, en pourcentage du PIB, ne monte pas : elle part de 115,7 %.",
+        "Le réglage est le taux de transition des personnes : 25 % plus la contribution qui paie les pensions acquises. Le plan des retraites le plafonne à 49,5 %, le prélèvement actuel. Le programme des personnes garde le taux unique de 25 %, et la contribution s’y ajoute par paliers qui baissent : 49,0 % l’an 1, 44,0 % l’an 20 et 31,0 % l’an 40.",
+        "Au centre, les contraintes tiennent. Si elles cassaient, la clause de sauvegarde s’appliquerait : le taux total resterait plafonné à 49,5 % et la baisse des paliers serait gelée. Le fonds de transition serait tiré en premier. Une loi de finances rectificative d’économies s’appliquerait après deux ans. Aucune pension et aucun droit converti ne serait réduit : la clause est un vote sur des économies.",
+        "Au Québec, le taux est de 25,5 % l’an 1, puis de 25,0 %. Le plan garde un déficit de 6,36 milliards de dollars la première année. Les contraintes tiennent ensuite."
+      ]
+    },
+    {
+      "titre": "Les tableaux détaillés",
+      "paragraphes": [
+        "Ce premier tableau donne, impôt par impôt, les recettes et les dépenses de ce programme en France, en milliards d’euros. Les montants d’aujourd’hui sont ceux de 2025. Le tableau de la section précédente les rapporte à la taille de l’économie de l’an 1, d’où 185,0 pour les recettes et 57,5 pour les dépenses.",
+        "| France, Md€ | Aujourd’hui | Avec notre programme, an 1 | Écart |\n|---|---|---|---|\n| Impôt sur les bénéfices des sociétés | 65,3 | 83,1 | +17,8 |\n| Crédits et remboursements aux actionnaires résidents, nets | 0,0 | −29,3 | −29,3 |\n| Impôts de production | 23,5 | 22,5 | −1,0 |\n| Taxes sur les salaires et la masse salariale | 54,0 | 51,8 | −2,2 |\n| Cotisation AGS | 1,5 | 0,0 | −1,5 |\n| Taxes sectorielles | 10,7 | 0,0 | −10,7 |\n| Taxe sur les carburants routiers | 28,2 | 27,1 | −1,1 |\n| Total des recettes de ce programme | 183,2 | 155,2 | −28,0 |\n| Aides et subventions aux entreprises | 49,5 | 0,0 | −49,5 |\n| Taxes sur les salaires payées entre administrations | 7,4 | 7,1 | −0,3 |\n| Total des dépenses de ce programme | 56,9 | 7,1 | −49,8 |"
+      ]
+    },
+    {
+      "titre": "Le solde à terme, de la recette au résultat",
+      "paragraphes": [
+        "Ce tableau part de la recette du nouvel impôt et arrive au solde, une fois tous les impôts de production supprimés. Les arrondis expliquent l’écart de 0,1 dans la somme française.",
+        "| Poste | France (Md€) | Québec (G$) |\n|---|---|---|\n| Recette du nouvel impôt de société (Québec : part de 10 %) | 87,0 | 13,42 |\n| Impôt actuel remplacé | −65,3 | −13,46 |\n| Coût de l’intégration, par an | −30,2 | −3,02 |\n| Impôts et taxes supprimés (dont carburants routiers : 28,2 et 2,09) | −117,9 | −2,93 |\n| Aides et subventions supprimées | +49,5 | +3,37 |\n| Part des employeurs publics | +7,4 | 0 |\n| Solde à terme | −69,4 | −2,62 |\n| Solde à terme sans l’intégration | −39,2 | +0,40 |\n| Solde l’an 1 | +20,4 | −0,54 |"
+      ]
+    },
+    {
+      "titre": "Le coût de l’intégration, en France",
+      "paragraphes": [
+        "Le coût net de l’intégration est de 30,2 milliards d’euros par an à terme, et de 29,0 milliards l’an 1. Trois postes pèsent le plus : l’impôt de société que les résidents ne supportent plus, le taux unique sur le bénéfice attribué, et la fin de l’impôt séparé sur les dividendes. Les enveloppes d’épargne détiennent 10 % des actions françaises.",
+        "| Md€ par an | Aujourd’hui | Avec notre programme | Écart |\n|---|---|---|---|\n| Crédit aux actionnaires résidents : l’impôt de société qu’ils ne supportent plus | 0,0 | −40,6 | −40,6 |\n| Taux unique de 25 % sur le bénéfice attribué aux résidents | 0,0 | +39,0 | +39,0 |\n| Impôt séparé sur les dividendes | 12,1 | 0,0 | −12,1 |\n| Crédit remboursé aux enveloppes d’épargne (assurance-vie, épargne retraite) | 0,0 | −8,7 | −8,7 |\n| Crédit remboursé aux associations et fondations | 0,0 | −0,3 | −0,3 |\n| Plus-values imposées sur des bénéfices déjà attribués | 5,5 | 0,0 | −5,5 |\n| Fuites : prêt de titres | 0,0 | −1,0 | −1,0 |\n| Fuites : fraude aux crédits et aux remboursements | 0,0 | −1,0 | −1,0 |\n| Coût net de l’intégration | 17,6 | −12,6 | −30,2 |"
+      ]
+    },
+    {
+      "titre": "Qui supporte le coût, en France",
+      "paragraphes": [
+        "Le solde à terme se répartit entre les administrations. La sécurité sociale n’a pas de compensation propre : avec l’impôt négatif, tout son financement passe par le budget général.",
+        "| Administration | Solde à terme (Md€) |\n|---|---|\n| État | −49,6 |\n| Sécurité sociale | −32,2 |\n| Collectivités | +7,0 |\n| Autres organismes | −2,0 |\n| Employeurs publics | +7,4 |\n| Total | −69,4 |"
+      ]
+    },
+    {
+      "titre": "Les secteurs, en France",
+      "paragraphes": [
+        "Les valeurs sont en milliards d’euros par an, à terme. Les lignes se recouvrent : il ne faut pas les additionner.",
+        "| Secteur | Impôts supprimés | Aides perdues | Net | Lecture |\n|---|---|---|---|---|\n| Banques et assurances | 12,8 | 0,0 | +12,8 | Fin de la taxe sur les salaires et de la taxe sur les rachats d’actions |\n| Consommateurs de carburants routiers | 10,3 | 0,0 | +10,3 | Fin de la taxe sur l’essence et le gazole routiers, part des entreprises supposée à 35 % |\n| Grandes entreprises et ETI | 12,9 | 5,1 | +7,8 | Fin de la surtaxe, de la C3S et de la CVAE ; perte de l’essentiel du CIR |\n| Industrie | 11,9 | 8,3 | +3,6 | Fin des impôts de production ; perte du CIR et de l’aide aux énergo-intensives |\n| Transport | 2,0 | 0,0 | +2,0 | Fin de la taxe à l’essieu et de la taxe sur les infrastructures |\n| Énergie | 3,2 | 3,0 | +0,2 | Fin de l’IFER ; perte du soutien aux renouvelables |\n| Agriculture | 0,2 | 2,1 | −1,9 | Fin du gazole agricole à tarif réduit et de l’indemnité compensatoire de handicaps naturels |\n| PME et TPE à l’impôt sur les sociétés | 1,8 | 5,8 | −4,0 | Perte du taux réduit de 15 % ; gain de la CFE non compté |"
+      ]
+    },
+    {
+      "titre": "Le coût de l’intégration, au Québec",
+      "paragraphes": [
+        "Le coût net de l’intégration est de 3,02 milliards de dollars par an. Il est le même l’an 1. Les régimes de retraite, les REER et les CELI détiennent 15 % des titres.",
+        "| G$ par an | Aujourd’hui | Avec notre programme | Écart |\n|---|---|---|---|\n| Crédit imputable aux actionnaires résidents | 0,00 | −1,30 | −1,30 |\n| Taux unique de 25 % sur le bénéfice attribué | 0,00 | +2,66 | +2,66 |\n| Crédit remboursé aux régimes de retraite, REER et CELI | 0,00 | −2,01 | −2,01 |\n| Impôt séparé sur les dividendes | 1,63 | 0,00 | −1,63 |\n| Gains en capital imposés sur des bénéfices déjà attribués | 0,37 | 0,00 | −0,37 |\n| Fuites : arbitrage | 0,00 | −0,30 | −0,30 |\n| Fuites : fraude | 0,00 | −0,07 | −0,07 |\n| Coût net de l’intégration | 2,00 | −1,02 | −3,02 |"
+      ]
+    },
+    {
+      "titre": "Les secteurs, au Québec",
+      "paragraphes": [
+        "Les valeurs sont en milliards de dollars par an, à terme. Les lignes se recouvrent : il ne faut pas les additionner.",
+        "| Secteur | Impôts supprimés | Aides perdues | Net | Lecture |\n|---|---|---|---|---|\n| Institutions financières et assureurs | 0,47 | 0,00 | +0,47 | Fin de la taxe compensatoire des institutions financières |\n| Mines | 0,48 | 0,18 | +0,30 | Fin des droits miniers ; perte des crédits sur les ressources |\n| Grandes sociétés | 1,56 | 1,78 | −0,21 | Taux de 25 % au total au lieu de 26,5 % ; fin des niches |\n| Alumineries et grands industriels | 0,00 | 0,09 | −0,09 | Tarif L à l’échéance des contrats |\n| Agriculture | 0,00 | 0,70 | −0,70 | Fin de l’assurance stabilisation et de l’assurance récolte |\n| PME | 0,00 | 0,85 | −0,85 | Taux provincial de 3,2 % à 10 % |\n| Technologies et recherche | 0,00 | 1,31 | −1,31 | Fin des crédits sur les affaires électroniques et la recherche |\n| Culture, cinéma, jeux vidéo | 0,00 | 1,36 | −1,36 | Fin des crédits sur le cinéma et les titres multimédias |"
+      ]
+    },
+    {
+      "titre": "Les taux au Québec, pour 100 $ de bénéfice",
+      "paragraphes": [
+        "Pour une société seule, le total passe de 26,5 % à 25 % pour une grande société, et de 12,2 % à 19 % pour une PME. Pour un résident, le total est celui du tableau.",
+        "| Cas | Fédéral | Québec, société | Impôt personnel après crédit | Total pour un résident | Avant la réforme |\n|---|---|---|---|---|---|\n| Grande société, bénéfice distribué ou gardé | 15,00 $ | 10,00 $ | 11,25 $ | 36,25 $ | 43,75 $ distribué, 25,00 $ gardé |\n| PME, bénéfice distribué ou gardé | 9,00 $ | 10,00 $ | 12,75 $ | 31,75 $ | 12,20 $ à la société |\n| Grande société, actionnaire hors Québec | 15,00 $ | 10,00 $ | 0,00 $ | 25,00 $ définitifs | 26,50 $ à la société |"
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Ce texte sépare trois sortes d’affirmations. Les faits viennent de sources nommées, listées en bas de page. Les résultats chiffrés sont des calculs refaits ligne par ligne à partir de ces faits. Les estimations, quand aucune source n’existe, sont signalées comme telles.",
+        "Tous les chiffres sont en projection centrale, en euros constants de 2025 pour la France et en dollars constants pour le Québec. Ils mêlent les années 2024 à 2027, la dernière année publiée pour chaque poste. Les statistiques fiscales des sociétés québécoises datent de 2021 : elles sont revalorisées de 22 % pour la croissance observée. Les tableaux arrondissent des valeurs calculées sans arrondi, donc une somme peut s’écarter de quelques dixièmes de son total.",
+        "Les chiffres d’aujourd’hui sont les comptes des administrations publiques de 2025 pour la France, et les comptes publics 2025-2026 pour le Québec. Les sommes sont refaites ligne par ligne et recoupées avec le résultat de l’impôt sur les sociétés remplacé. Le budget d’ensemble lit ce programme avec les autres, sans double compte.",
+        "Plusieurs parts n’ont pas de mesure directe. Les non-résidents détiennent 40 % du bénéfice imposable, alors qu’ils détiennent 48 % de la valeur des actions françaises, fin 2024 : l’hypothèse tient compte des PME détenues par des ménages. Les enveloppes d’épargne en détiennent 10 %. Le prêt de titres équivaut à 3 % du crédit potentiel des non-résidents, la fraude à 2 % des crédits, et la part routière de la TICPE à 93 %. La taxe sur les salaires est payée à 25 % par des employeurs publics, et le versement mobilité à 20 %.",
+        "Certains choix n’ont pas de donnée : le crédit remboursé en entier aux enveloppes, le total de 36,25 % d’un résident québécois, la contribution de transition sur le bénéfice attribué, le classement du FNAL et de l’AGS. Ce sont des décisions, justifiées par la ligne de Friedman : une seule imposition, la même règle partout et un coût minimal pour l’État. Le classement du FNAL et de l’AGS est, lui, un calcul. Les lignes sur la masse salariale s’approchent du total national de 59,1 milliards d’euros en moyenne 2024-2025 avec ces deux lignes (écart de 3,6 milliards), mieux que sans elles (8,4).",
+        "Les règles du pilier 2 sont citées d’après leur texte : articles 4.2.1 et 10.1 des règles GloBE. Les arrêts de la Cour de justice sont cités par leur affaire et leur année. La référence à Friedman renvoie au chapitre 10 de Capitalism and Freedom, sans citation reproduite. Le pire cas du pilier 2 est un calcul : 25 % moins la part du bénéfice crédité aux résidents et aux enveloppes, appliquée à la part non distribuée. Il donne 16,4 %.",
+        "Ce calcul n’est pas une étude économique complète. Les prix et les salaires ne sont pas modélisés. Les effets sur l’investissement (4,7 milliards d’euros) et sur les recettes (2,4 milliards), comme le coût de la variante européenne (2,7 milliards), sont hors du solde. Les chiffres de salaire par personne sont des estimations à partir des études citées.",
+        "Avec des hypothèses plus prudentes, il faudrait en France 111 milliards d’euros d’économies de plus par an pour ramener le déficit à 3 % du PIB sans que la dette remonte, et le solde de l’an 1 de l’ensemble de nos programmes serait de −4,2 % du PIB."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Projet de loi de finances pour 2027, texte n° 3210, dont l’état A des recettes",
+      "auteur": "Assemblée nationale",
+      "date": "octobre 2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf"
+    },
+    {
+      "titre": "Projet de loi de finances pour 2026, annexe « Voies et moyens », tome I, évaluation des recettes",
+      "auteur": "Gouvernement, annexe au PLF 2026",
+      "date": "2025",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1087930/file/PLF%202026%20-%20V%26M%20TI%20-%20Evaluations%20des%20recettes.pdf"
+    },
+    {
+      "titre": "Rapport relatif aux aides publiques aux entreprises, annexé au projet de loi de finances pour 2027",
+      "auteur": "Gouvernement, annexe au PLF 2027",
+      "date": "2026",
+      "url": "https://www.vie-publique.fr/files/rapport/pdf/305027.pdf"
+    },
+    {
+      "titre": "Jaune « Relations financières avec l’Union européenne », annexé au projet de loi de finances pour 2027",
+      "auteur": "Gouvernement, annexe au PLF 2027",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129751/file/13-Jaune%202027%20-%20Relations%20financi%C3%A8res%20avec%20l%27Union%20europ%C3%A9enne.pdf"
+    },
+    {
+      "titre": "Statistiques des impôts de production payés par les entreprises, 2024",
+      "auteur": "DGFiP",
+      "date": "2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num47_05/dgfip_stat_47_2026.xlsx"
+    },
+    {
+      "titre": "Statistiques de l’impôt sur les sociétés, résultats fiscaux 2025",
+      "auteur": "DGFiP",
+      "date": "2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num51_09/dgfip_stat_51_is-2025.xlsx"
+    },
+    {
+      "titre": "Rapport de la commission des comptes de la sécurité sociale, octobre 2026",
+      "auteur": "Commission des comptes de la sécurité sociale",
+      "date": "octobre 2026",
+      "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf"
+    },
+    {
+      "titre": "Note d’analyse n° 157, aides aux entreprises",
+      "auteur": "Haut-Commissariat à la stratégie et au plan",
+      "date": "juillet 2025",
+      "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-07-17%20-%20NA%20157%20-%20Aides%20aux%20entreprises/HCSP-2025-NA157-Aides-entreprises-17juillet-11h.pdf"
+    },
+    {
+      "titre": "Impôt sur les sociétés et aides aux entreprises : données de l’Insee transmises à Eurostat (gov_10a_taxag, recettes de la France)",
+      "auteur": "Eurostat",
+      "date": "2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/gov_10a_taxag?geo=FR&unit=MIO_EUR&sector=S13&time=2022&time=2023&time=2024&time=2025&lang=fr"
+    },
+    {
+      "titre": "Comptes des sociétés non financières et revenus distribués aux ménages, France (nasa_10_nf_tr)",
+      "auteur": "Eurostat",
+      "date": "2025",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/statistics/1.0/data/nasa_10_nf_tr?geo=FR&unit=CP_MEUR&sector=S11&sector=S12&sector=S11_S12&time=2019&time=2022&time=2023&time=2024&time=2025&lang=fr"
+    },
+    {
+      "titre": "Comptes financiers détaillés 2024, version semi-définitive : actions détenues par le reste du monde",
+      "auteur": "Banque de France",
+      "date": "2024",
+      "url": "https://www.banque-france.fr/system/files/2026-10/DetailleSemiDefinitif2024.pdf"
+    },
+    {
+      "titre": "Bulletin de la Banque de France n° 261 : part des non-résidents dans les actions du CAC 40",
+      "auteur": "Banque de France",
+      "date": "2024",
+      "url": "https://www.banque-france.fr/system/files/2025-12/BDF261-3_CAC-40_web.pdf"
+    },
+    {
+      "titre": "Imposition minimale mondiale (pilier 2) : taux minimum effectif",
+      "auteur": "DGFiP",
+      "date": "2026",
+      "url": "https://www.impots.gouv.fr/professionnel/je-decouvre-limposition-minimale-mondiale"
+    },
+    {
+      "titre": "Statistiques fiscales des sociétés 2021",
+      "auteur": "Finances Québec",
+      "date": "2021",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/statistiques_fiscales_societes/STAFR_sfs_2021.pdf"
+    },
+    {
+      "titre": "Statistiques fiscales des particuliers, revenus par source, 2022",
+      "auteur": "Finances Québec",
+      "date": "2022",
+      "url": "https://www.budget.finances.gouv.qc.ca/budget/outils/statistiques-fiscales/documents/STAFR_sfp_2022.pdf"
+    },
+    {
+      "titre": "Comptes publics 2025-2026, volume 1",
+      "auteur": "Gouvernement du Québec",
+      "date": "exercice 2025-2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol1-2025-2026.pdf"
+    },
+    {
+      "titre": "Comptes publics 2025-2026, volume 2 (portefeuille Économie, Innovation et Énergie, programme 4)",
+      "auteur": "Gouvernement du Québec",
+      "date": "exercice 2025-2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol2-2025-2026.pdf"
+    },
+    {
+      "titre": "Dépenses fiscales 2025",
+      "auteur": "Gouvernement du Québec",
+      "date": "2025",
+      "url": "https://www.budget.finances.gouv.qc.ca/Budget/outils/depenses-fiscales/documents/AUTFR_Depenses_fiscales_2025.pdf"
+    },
+    {
+      "titre": "Quantités et valeurs des droits miniers, exercices clos en 2024",
+      "auteur": "Ministère des Ressources naturelles et des Forêts",
+      "date": "2024",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/ressources-naturelles/mines/Documents/donnees/Quantites-valeurs-droits.pdf"
+    },
+    {
+      "titre": "Rapport annuel 2025-2026 de La Financière agricole du Québec",
+      "auteur": "La Financière agricole du Québec",
+      "date": "exercice 2025-2026",
+      "url": "https://www.fadq.qc.ca/fileadmin/fr/rapports-annuels/rapport-annuel-2025-2026.pdf"
+    },
+    {
+      "titre": "Rapport annuel 2025-2026 d’Investissement Québec",
+      "auteur": "Investissement Québec",
+      "date": "exercice 2025-2026",
+      "url": "https://www.investquebec.com/sites/default/files/2026-06/investissement-quebec-rapport-annuel-2025-2026.pdf"
+    },
+    {
+      "titre": "Renseignements généraux 2025 (HQD-02-01), tarifs d’électricité",
+      "auteur": "Hydro-Québec",
+      "date": "2025",
+      "url": "https://pannes.hydroquebec.com/data/documents-donnees/pdf/HQD-02-01_Renseignements-generaux_2025.pdf"
+    },
+    {
+      "titre": "Impôt fédéral à payer des sociétés, administrations du Québec, tableau T2 10 (2018-2023)",
+      "auteur": "Agence du revenu du Canada",
+      "date": "2023",
+      "url": "https://www.canada.ca/content/dam/cra-arc/prog-policy/stats/t2-corp-stats/2018-2023/sttstqs-scts-t2-tbl10-f.pdf"
+    },
+    {
+      "titre": "Excédent d’exploitation net des sociétés, Québec (tableau 36-10-0221)",
+      "auteur": "Statistique Canada",
+      "date": "2025",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/36100221-fra.zip"
+    },
+    {
+      "titre": "Fiscalité des organismes municipaux",
+      "auteur": "Ministère des Affaires municipales et de l’Habitation (Québec)",
+      "date": "2024",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/affaires-municipales/publications/finances_indicateurs_fiscalite/fiscalite/fiscalite_organismes_municipaux.pdf"
+    },
+    {
+      "titre": "Rapport général sur le projet de loi de finances pour 2027, tome I",
+      "auteur": "Sénat",
+      "date": "2025",
+      "url": "https://www.senat.fr/fileadmin/Commissions/Finances/2026-2027/PLF_2027/Divers_PLF_2027/Rapport_provisoire_Tome_I.pdf"
+    },
+    {
+      "titre": "Fiscalité du capital, rapport final",
+      "auteur": "France Stratégie",
+      "date": "2023",
+      "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/Rapport/fs-2023-rapport-isf-quatrieme_rapport_complet_17octobre_2.pdf"
+    },
+    {
+      "titre": "Règles types du pilier 2 (règles GloBE) : impôts couverts (article 4.2.1) et définitions (article 10.1)",
+      "auteur": "OCDE, Cadre inclusif sur le BEPS",
+      "date": "2021",
+      "url": "https://www.oecd.org/tax/beps/tax-challenges-arising-from-the-digitalisation-of-the-economy-global-anti-base-erosion-model-rules-pillar-two.htm"
+    },
+    {
+      "titre": "Étude sur la réforme du taux statutaire de l’impôt sur les sociétés (document de travail Insee n° 2025-18, pour le Conseil des prélèvements obligatoires)",
+      "auteur": "Insee",
+      "date": "septembre 2025",
+      "url": "https://www.ccomptes.fr/sites/default/files/2025-09/20250922-reforme-taux-statutaire-impot-sur-les-societes.pdf"
+    },
+    {
+      "titre": "Impôt sur les bénéfices bruts et impôt sur les bénéfices distribués : l’expérience estonienne (document de travail 2/2011)",
+      "auteur": "Masso, Meriküll et Vahter, Eesti Pank",
+      "date": "2011",
+      "url": "https://haldus.eestipank.ee/sites/default/files/publication/en/WorkingPapers/2011/_wp_211.pdf"
+    },
+    {
+      "titre": "Estonie : options pour renforcer le système fiscal (Selected Issues)",
+      "auteur": "Fonds monétaire international",
+      "date": "2025",
+      "url": "https://www.imf.org/-/media/files/publications/selected-issues-papers/2025/english/sipea2025102.pdf"
+    },
+    {
+      "titre": "Fiche Estonie du semestre européen (ST 16481/2026 ADD 8)",
+      "auteur": "Conseil de l’Union européenne",
+      "date": "27 novembre 2026",
+      "url": "https://data.consilium.europa.eu/doc/document/ST-16481-2026-ADD-8/en/pdf"
+    },
+    {
+      "titre": "Note de chiffrage sur la fin du remboursement des crédits d’imputation aux retraités",
+      "auteur": "Trésor australien",
+      "date": "décembre 2018",
+      "url": "https://ministers.treasury.gov.au/sites/ministers.treasury.gov.au/files/2019-05/MR0612018_Treasury_costing_Labors_retiree_tax_.pdf"
+    },
+    {
+      "titre": "Système fiscal intégré ou désintégré : l’exemple du Chili",
+      "auteur": "Centre interaméricain des administrations fiscales (CIAT)",
+      "url": "https://ciat.org/ciatblog-sistema-tributario-integrado-o-desintegrado/?lang=en"
+    },
+    {
+      "titre": "La plus grande baisse d’impôt des entreprises de l’histoire américaine : effets sur l’investissement, les salaires et les recettes (NBER, document n° 32672)",
+      "auteur": "Chodorow-Reich, Zidar et Zwick",
+      "date": "2024",
+      "url": "https://nber.org/system/files/working_papers/w32672/w32672.pdf"
+    },
+    {
+      "titre": "Effets sur l’investissement de la loi fiscale américaine de 2017 (NBER Digest, document n° 32180)",
+      "auteur": "NBER",
+      "date": "juin 2024",
+      "url": "https://www.nber.org/digest/202406/investment-effects-2017-tax-cuts-and-jobs-act"
+    },
+    {
+      "titre": "Baisse de l’impôt sur les dividendes de 2003 aux États-Unis : effets sur l’investissement et les salaires",
+      "auteur": "Yagan, université de Californie à Berkeley",
+      "url": "https://eml.berkeley.edu/~yagan/DividendTax.pdf"
+    },
+    {
+      "titre": "Critique de l’étude de Yagan sur l’impôt sur les dividendes",
+      "auteur": "Tax Foundation",
+      "url": "https://taxfoundation.org/blog/are-dividend-taxes-harmless-don-t-bet-it/"
+    },
+    {
+      "titre": "Impôt sur les sociétés et salaires : l’incidence de la taxe d’entreprise locale allemande (document de travail 12/16)",
+      "auteur": "Fuest, Peichl et Siegloch, Oxford University Centre for Business Taxation",
+      "date": "2012",
+      "url": "https://oxfordtax.sbs.ox.ac.uk/files/wp1216pdf"
+    },
+    {
+      "titre": "Baisses de l’impôt sur les sociétés au Canada et investissement (document de travail WP/20/77)",
+      "auteur": "Fonds monétaire international",
+      "date": "2020",
+      "url": "https://www.imf.org/-/media/files/publications/wp/2020/english/wpiea2020077-print-pdf.pdf.md"
+    },
+    {
+      "titre": "Évaluation du CICE : synthèse des travaux d’approfondissement",
+      "auteur": "France Stratégie",
+      "date": "1er septembre 2020",
+      "url": "https://www.strategie.gouv.fr/files/files/Presse/CP%202020/2020-09-01_Evaluation%20du%20CICE%20%3B%20France%20Strat%C3%A9gie%20publie%20une%20synth%C3%A8se%20des%20travaux%20d%27approfondissement.pdf"
+    },
+    {
+      "titre": "Rapport d’évaluation du CICE (TEPP, OFCE)",
+      "auteur": "France Stratégie",
+      "date": "septembre 2020",
+      "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2020/CICE/cice_francestrategie_rapport_vi_tepp_11092020.pdf"
+    },
+    {
+      "titre": "Commission d’enquête sur les aides publiques aux entreprises : synthèse du rapport",
+      "auteur": "Sénat",
+      "date": "2025",
+      "url": "https://www.senat.fr/rap/r24-808-1/r24-808-1-syn.pdf"
+    },
+    {
+      "titre": "Rapport sur le crédit d’impôt recherche, citant l’avis de la CNEPI de 2021",
+      "auteur": "Sénat",
+      "url": "https://www.senat.fr/rap/l21-163-327/l21-163-3277.html"
+    },
+    {
+      "titre": "Évaluation de l’impact de la réforme du crédit d’impôt recherche de 2008",
+      "auteur": "Institut des politiques publiques",
+      "date": "mars 2019",
+      "url": "https://www.ipp.eu/wp-content/uploads/2019/03/evaluation-impact-reforme-credit-impot-recherche-ipp-mars-2019.pdf"
+    }
+  ],
+  "inconnus": [],
+  "tweet": "Notre programme pour les entreprises : un seul impôt de 25 % sur le bénéfice, crédité aux actionnaires résidents, et plus aucune aide (−49,5 Md€ par an). Seul, il coûte 69,4 Md€ par an à l’an 20. L’ensemble de nos programmes reste en excédent dès l’an 1.",
+  "tweetEn": "Our business programme: one 25% tax on profit, credited to resident shareholders, and no more aid (−€49.5bn a year). On its own it costs €69.4bn a year by year 20. All our programmes together stay in surplus from year 1.",
+  "tweetLong": "Notre programme pour les entreprises : que l’impôt sur les sociétés ne pèse plus sur les résidents.\n\nLa société paierait 25 % de son bénéfice et l’attribuerait chaque année à ses actionnaires, distribué ou non. L’actionnaire résident récupère ces 25 % en crédit et déclare sa part au taux unique : un bénéfice n’est imposé qu’une fois. Un non-résident n’a pas de crédit, et ses 25 % sont définitifs.\n\nToutes les aides aux entreprises disparaissent, soit 49,5 Md€ par an. Presque tous les autres impôts qui les frappent s’éteignent sur vingt ans : impôts de production, taxes sur la masse salariale, taxe sur les carburants routiers.\n\nPour vous : 259 € par habitant et par an de taxe sur l’essence en moins, un crédit de 1 200 € par an pour 60 000 € d’actions en assurance-vie, et peut-être 290 € de salaire en plus. Les secteurs aidés et les dirigeants de PME qui gardent leurs bénéfices y perdent.\n\nPour les finances publiques : le programme seul améliore le solde de 20,4 Md€ l’an 1, puis coûte 69,4 Md€ par an à l’an 20. L’ensemble de nos programmes tient : excédent de 7,6 Md€ l’an 1, dette de 115,7 % du PIB à 79,4 % à l’an 10, puis 31,7 % à l’an 30. Au Québec, le programme pèse −0,54 G$ l’an 1 et −2,62 G$ à terme.\n\nLes preuves étrangères sont mitigées : l’investissement monte, mais moins que le coût. Nous disons nos limites dans le dossier.\n\nNotre dossier complet sur Source d’époque.",
+  "tweetLongEn": "Our business programme: the end of corporate income tax for residents.\n\nThe company would pay 25% of its profit and attribute it each year to its shareholders, distributed or not. A resident shareholder gets those 25% back as a credit and reports their share at the single rate: profit is taxed once. A non-resident gets no credit, and their 25% is final.\n\nAll business aid disappears, €49.5bn a year. Nearly all the other taxes on firms fade out over twenty years: production taxes, payroll taxes and the road fuel tax.\n\nFor you: €259 a year per resident less fuel tax, a credit of €1,200 a year on €60,000 of shares held in a life-insurance policy, and perhaps €290 more in pay. Aided sectors and SME owners who keep their profits lose out.\n\nFor public finances: on its own, the programme improves the balance by €20.4bn in year 1, then costs €69.4bn a year from year 20. All our programmes together hold: a €7.6bn surplus in year 1, and debt falling from 115.7% of GDP to 79.4% in year 10 and 31.7% in year 30. In Quebec, the programme weighs −C$0.54bn in year 1 and −C$2.62bn at steady state.\n\nThe foreign evidence is mixed: investment rises, but by less than the cost. The report sets out our limits.\n\nOur full report on Source d’époque.",
+  "voirAussi": [
+    {
+      "titre": "Programme de l’impôt négatif",
+      "href": "#/politique/a/programme-impot-negatif"
+    },
+    {
+      "titre": "Programme de refonte des retraites",
+      "href": "#/politique/a/programme-retraites"
+    }
+  ]
 }
