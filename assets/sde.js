@@ -264,6 +264,12 @@
     return morceaux;
   }
 
+  // Un point inconnu : texte simple, ou question suivie de sa réponse, dont la nature est toujours dite.
+  function inconnu(x) {
+    if (!x || typeof x !== 'object') return h('li', null, x);
+    const etiquette = x.nature === 'source' ? 'Ce qu’on sait aujourd’hui : ' : 'L’explication la plus probable : ';
+    return h('li', null, h('span', { class: 'question' }, x.question), x.reponse ? h('p', { class: 'reponse' }, h('strong', null, etiquette), x.reponse) : null);
+  }
   function article(id, actualite = false) {
     const index = actualite ? D.rub[actualite].index || [] : D.index;
     const articles = actualite ? D.rub[actualite].articles : D.articles;
@@ -320,7 +326,7 @@
                 (a.documents || []).length ? [h('p', null, h('strong', null, actualite ? RUB[actualite].docs : 'Les documents d’époque lus')),
                   h('ul', null, a.documents.map((d) => h('li', null, urlSure(d.url) ? h('a', { href: d.url, target: '_blank', rel: 'noopener noreferrer' }, d.titre) : d.titre,
                     ' — ', [d.auteur, d.date, d.bibliotheque, d.cote].filter(Boolean).join(' · '))))] : null,
-                (a.inconnus || []).length ? h('details', null, h('summary', null, 'Ce que les documents ne disent pas'), h('ul', null, a.inconnus.map((x) => h('li', null, x)))) : null)
+                (a.inconnus || []).length ? h('details', null, h('summary', null, a.inconnus.some((x) => x && typeof x === 'object') ? 'Ce que les documents ne disent pas, et ce qu’on peut en conclure' : 'Ce que les documents ne disent pas'), h('ul', { class: 'inconnus' }, a.inconnus.map(inconnu))) : null)
             : null),
         h('nav', { class: 'sommaire', 'aria-label': 'Sommaire' }, h('strong', null, actualite ? 'Dans cet article' : 'Dans cette histoire'),
           recit.map((s, i) => h('a', { href: '#' + ancre(i), 'data-ancre': ancre(i), onclick: (ev) => { ev.preventDefault(); document.getElementById(ancre(i)).scrollIntoView({ behavior: 'smooth' }); } }, s.titre)),
