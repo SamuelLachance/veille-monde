@@ -1,7 +1,7 @@
 {
   "id": "comptes-publics-france",
   "titre": "État actuel des comptes publics en France",
-  "chapeau": "En 2025, les administrations publiques (État, sécurité sociale, collectivités locales et organismes divers) ont dépensé 1 714 milliards d’euros, pour 1 562,5 milliards de recettes. Pour 2026, le budget de l’État prévoit 593,9 milliards de crédits de paiement, hors comptes spéciaux : ce dossier montre où ils vont, mission par mission.",
+  "chapeau": "En 2025, les administrations publiques (État, sécurité sociale, collectivités locales et organismes divers) ont dépensé 1 714 milliards d’euros, pour 1 562,5 milliards de recettes. Les retraites en représentent 422,2 milliards, et les collectivités locales 209,5 milliards de dépenses de fonctionnement. Pour 2026, le budget de l’État prévoit 593,9 milliards de crédits de paiement, hors comptes spéciaux : ce dossier montre où ils vont, mission par mission, puis dans les retraites et les collectivités.",
   "date": "2026-12-10",
   "rubrique": "France · Finances publiques",
   "image": {
@@ -34,7 +34,7 @@
         "Le reste des recettes, soit 8,6 points de PIB en 2025, vient d’autres sources. Leur détail ne figure pas dans les documents consultés.",
         "Pour l’État, le projet de loi de finances 2027 prévoit 375,7 milliards d’impôts et de taxes. Il prévoit aussi 16,7 milliards de recettes qui ne sont pas des impôts.",
         "Une partie de ces recettes n’arrive pas au budget. Avant le budget, 74 milliards partent vers l’Union européenne et les collectivités. L’Union en reçoit 30,9 milliards.",
-        "Les collectivités reçoivent 43,1 milliards par ce canal. Ce montant inclut la dotation globale de fonctionnement, de 27,5 milliards, et le FCTVA, de 5,9 milliards. Le FCTVA rembourse aux collectivités une partie de la taxe qu’elles paient.",
+        "Les collectivités reçoivent 43,1 milliards par ce canal. Ce montant inclut la dotation globale de fonctionnement (DGF), de 27,5 milliards, et le fonds de compensation pour la TVA (FCTVA), de 5,9 milliards. Le FCTVA rembourse aux collectivités une partie de la taxe qu’elles paient.",
         "Après ces prélèvements, le budget général reçoit 318,4 milliards.",
         "La sécurité sociale vit surtout de cotisations. Ses régimes de base couvrent la maladie, la retraite, la famille, les accidents du travail et l’autonomie. En 2025, ils ont reçu 643,8 milliards de recettes nettes.",
         "Recettes de l’État, selon le projet de loi de finances 2027 :\n| Recette de l’État, projet 2027 | Montant (Md€) | Par habitant |\n|---|---|---|\n| Impôts et taxes | 375,69 | 5 517 € |\n| Recettes non fiscales | 16,68 | 245 € |\n| Total des recettes avant prélèvements | 392,37 | 5 762 € |\n| Prélèvement au profit de l’Union européenne (retenu avant le budget) | 30,90 | 454 € |\n| Prélèvements au profit des collectivités, FCTVA compris (retenus avant le budget) | 43,10 | 633 € |\n| dont dotation globale de fonctionnement | 27,54 | 404 € |\n| dont fonds de compensation de la TVA (FCTVA) | 5,87 | 86 € |\n| Recettes nettes du budget général, après prélèvements | 318,37 | 4 675 € |"
@@ -205,7 +205,7 @@
         "Certaines dépenses sont suivies à part, dans des comptes spéciaux. Ils ne figurent pas dans les 593,9 milliards du budget général.",
         "Les comptes d’affectation spéciale (CAS) relient une recette à une dépense précise. Les comptes de concours financiers (CCF) regroupent surtout des avances et des prêts. Les budgets annexes forment des budgets distincts, comme celui du contrôle aérien.",
         "Le plus gros CAS est celui des pensions : 69,9 milliards en 2026 et 69,8 milliards en 2027. Il paie les retraites des agents de l’État et des militaires.",
-        "Le budget général y verse 51,8 milliards en 2026, sous forme de contributions employeurs. Ces 51,8 milliards sont déjà comptés dans les missions : il ne faut pas les ajouter une seconde fois.",
+        "Le budget général y verse 51,8 milliards en 2026, sous forme de contributions employeurs. Ces 51,8 milliards sont déjà comptés dans les missions : il ne faut pas les ajouter une seconde fois. Les montants de 2025 sur les retraites de l’État, dans la partie sur le financement, sont d’une autre nature et ne se comparent pas directement.",
         "Les CCF atteignent 150,7 milliards de CP en 2026 et 161,9 milliards dans le projet 2027. La plus grosse ligne, 147,5 milliards en 2027, correspond à des avances sur des impôts qui reviennent aux collectivités.",
         "Ce sont des impôts versés d’avance aux collectivités.",
         "Les CCF de 2026 comptent 150,24 milliards d’AE et 150,72 milliards de CP. Les prêts aux États étrangers pèsent 1,14 milliard de CP. Les prêts aux particuliers et aux organismes privés pèsent 0,52 milliard. Ensemble, ces deux lignes totalisent 1,66 milliard de CP et 1,18 milliard d’AE.",
@@ -245,7 +245,7 @@
         "En 2025, le déficit des régimes de base atteint 22,0 milliards. La maladie en représente la plus grande part, avec 15,9 milliards.",
         "Le total exclut le fonds de solidarité vieillesse (FSV). Avec le FSV, le déficit 2025 est de 21,6 milliards.",
         "La branche famille est excédentaire : 1,2 milliard en 2025, puis 2,1 milliards prévus en 2027.",
-        "La vieillesse, hors fonds de solidarité, perd 7,1 milliards en 2025 et 8,7 milliards en 2027.",
+        "La vieillesse, hors fonds de solidarité vieillesse (FSV), perd 7,1 milliards en 2025 et 8,7 milliards en 2027. Avec le FSV, son déficit est de 6,8 milliards en 2025 ; la CNAV seule perd 6,6 milliards.",
         "Les prévisions de 2026 et 2027 datent d’octobre 2026. Elles ne sont pas les objectifs votés dans la loi de financement pour 2026.",
         "Les produits et les charges par branche ne s’additionnent pas au total. L’écart atteint environ 18,8 milliards en 2025, et sa cause n’est pas identifiée dans les pages lues. Les soldes par branche, eux, s’additionnent à 1 million d’euros près."
       ]
@@ -271,8 +271,8 @@
       "paragraphes": [
         "Les administrations publiques locales (APUL) regroupent les communes, les départements, les régions et des organismes divers. L’OFGL suit leurs comptes.",
         "Soldes de 2025, en milliards d’euros. Les lignes ne viennent pas toutes de la même version des comptes :\n| Entité, solde 2025 | Md€ | Par habitant |\n|---|---|---|\n| État (comptabilité nationale) | −128,1 | −1 881 € |\n| Organismes divers d’administration centrale (ODAC) | −2,2 | −32 € |\n| Administrations publiques centrales (APUC), total | −130,3 | −1 914 € |\n| Administrations publiques locales (APUL), total | −15,6 | −229 € |\n| dont collectivités locales | −9,3 | −137 € |\n| dont communes | −4,4 | −65 € |\n| dont départements | −2,0 | −29 € |\n| dont régions | −2,1 | −31 € |\n| dont organismes divers d’administration locale (ODAL) | −6,2 | −91 € |\n| Administrations de sécurité sociale (ASSO) | −5,8 | −85 € |\n| Ensemble des administrations publiques, rapport de l’Assemblée nationale | −151,6 | −2 226 € |\n| Ensemble des administrations publiques, OFGL | −152,5 | −2 240 € |",
-        "En 2025, les communes accusent 4,4 milliards de déficit, les départements 2,0 milliards et les régions 2,1 milliards.",
-        "Les documents consultés détaillent ces trois niveaux, mais pas le reste des collectivités.",
+        "En 2025, selon la comptabilité nationale, les communes accusent 4,4 milliards de déficit, les départements 2,0 milliards et les régions 2,1 milliards. Dans les budgets principaux, les soldes sont différents : −3,2 milliards pour les communes, −1,5 pour les départements, −1,4 pour les régions, et −8,4 pour l’ensemble des collectivités (voir plus loin). Les deux séries ne se recoupent pas, car la comptabilité nationale suit un autre périmètre que les budgets.",
+        "Les documents consultés détaillent ces trois niveaux. Le reste des collectivités, dont les intercommunalités et les syndicats, est présenté plus loin, dans la section sur les collectivités locales.",
         "Les administrations publiques locales ont investi 70,7 milliards en 2025, selon l’OFGL."
       ]
     },
@@ -322,10 +322,247 @@
       ]
     },
     {
+      "titre": "Les retraites, régime par régime",
+      "paragraphes": [
+        "En 2025, les dépenses de retraite atteignent 422,2 milliards, soit 14,1 % du PIB. En 2024, les pensions représentent 42,4 % des prestations de protection sociale.",
+        "Les montants varient selon le périmètre : régimes de base ou complémentaires, droit direct ou réversion, avant ou après prélèvements. Chaque tableau indique donc son périmètre et son année."
+      ]
+    },
+    {
+      "titre": "La masse des pensions : 422,2 milliards en 2025, soit 14,1 % du PIB",
+      "paragraphes": [
+        "Le Conseil d’orientation des retraites (COR) donne le total le plus large : tous les régimes obligatoires, de base et complémentaires. Ce total se répartit entre 361 milliards de droit direct et 39 milliards de réversion.",
+        "Les autres dépenses, dont la gestion, l’action sociale et l’allocation de solidarité aux personnes âgées (ASPA), pèsent 0,7 % du PIB, soit environ 21 milliards. Les pensions de droit direct représentent 12,1 % du PIB, et la réversion 1,3 %. Le total des pensions de droit direct et de réversion fait 400 milliards ; le COR donne 401 milliards de prestations de base et complémentaires hors ASPA.",
+        "Les mesures ne portent pas sur le même champ. Les prélèvements sur les pensions sont la CSG (contribution sociale généralisée), la CRDS (contribution au remboursement de la dette sociale) et la CASA (contribution additionnelle de solidarité pour l’autonomie). Le tableau présente chaque mesure avec son périmètre et son année :\n| Mesure | Année | Montant | Part du PIB | Source |\n|---|---|---|---|---|\n| Dépenses de retraite, tous régimes obligatoires, base et complémentaires | 2025 | 422,2 Md€ | 14,1 % | COR, rapport annuel 2026 |\n| Dépenses nettes des prélèvements sur les pensions (CSG, CRDS, CASA) | 2025 | 394 Md€ | 13,2 % | COR |\n| Pensions versées par les régimes légalement obligatoires | 2024 | 395,3 Md€ | 13,5 % | Direction de la recherche, des études, de l’évaluation et des statistiques (DREES), comptes de la protection sociale |\n| Prestations légales, ensemble des régimes de base | 2025 | 297,9 Md€ | – | CCSS, octobre 2026 |",
+        "Selon le COR, les dépenses de retraite représentent 24,3 % des dépenses publiques. Rapportées aux 1 714,1 milliards de dépenses publiques du tableau d’ensemble, elles en représentent 24,6 %. En 2024, les pensions versées par les régimes obligatoires atteignent 354,2 milliards en droit direct et 41,1 milliards en droit dérivé."
+      ]
+    },
+    {
+      "titre": "Le financement : 277 milliards de cotisations en 2025",
+      "paragraphes": [
+        "Les cotisations, hors contribution d’équilibre de l’État, financent 65,6 % des ressources du système. Les cotisations employeurs rapportent 154,6 milliards, les cotisations salariales 100,9 milliards, celles des non-salariés 14,5 milliards et celles des opérateurs de l’État 7,1 milliards.",
+        "| Ressource du système de retraite, 2025 | Montant (Md€) | Part des ressources |\n|---|---|---|\n| Cotisations, hors contribution d’équilibre de l’État | 277,0 | 65,6 % |\n| Contribution d’équilibre de l’État employeur | 49,3 | 11,7 % |\n| Subventions d’équilibre des régimes spéciaux | 7,7 | 1,8 % |\n| Impôts et taxes affectés et CSG | 64,7 | 15,3 % |\n| Transferts externes (Caisse nationale d’allocations familiales, CNAF, 11,2 milliards ; Unédic, union de l’assurance chômage, 3,9 milliards) | 16,5 | 3,9 % |\n| Produits financiers | 5,6 | 1,3 % |\n| Écart non détaillé entre les postes et le total | 1,4 | 0,3 % |\n| Total des ressources, produits financiers compris | 422,2 | 100,0 % |",
+        "Les postes du tableau font 420,8 milliards : l’écart de 1,4 milliard avec le total n’est pas détaillé dans les documents consultés. Hors produits financiers, les ressources atteignent 416,6 milliards. La CSG rapporte 21,9 milliards, sur les 64,7 milliards d’impôts affectés et de CSG. Le solde du système est de −5,1 milliards hors charges et produits financiers, et de −1,3 milliard avec elles (COR)."
+      ]
+    },
+    {
+      "titre": "Les régimes de base : 297,9 milliards de prestations en 2025",
+      "paragraphes": [
+        "Le régime général, géré par la Caisse nationale d’assurance vieillesse (CNAV), et la Mutualité sociale agricole (MSA) des salariés forment les régimes alignés. Ensemble, ils versent 175 milliards, soit 58,8 % des prestations de base.",
+        "La fonction publique verse 95,3 milliards, soit 32,0 %. Les régimes spéciaux en versent 17,2 milliards, soit 5,8 %.",
+        "| Groupe de régimes | Prestations brutes 2025 (M€) | Part du total |\n|---|---|---|\n| Régimes alignés (CNAV et MSA salariés) | 175 012 | 58,8 % |\n| Fonction publique (État, CNRACL, ouvriers de l’État) | 95 306 | 32,0 % |\n| Régimes spéciaux (SNCF, RATP, CNIEG, marins, mines, notaires, Banque de France et autres) | 17 158 | 5,8 % |\n| Autres régimes de base (MSA exploitants, professions libérales, avocats, cultes, SASPA) | 10 393 | 3,5 % |\n| Ensemble des régimes de base | 297 871 | 100,0 % |\nLa CCSS donne ce total en brut et en net, pour le même montant.\nLes groupes ne s’additionnent pas exactement au total : l’écart de 2 millions d’euros vient des arrondis."
+      ]
+    },
+    {
+      "titre": "Les régimes complémentaires : 103 milliards de prestations, dont 100,9 pour l’Agirc-Arrco",
+      "paragraphes": [
+        "Les régimes complémentaires versent une retraite qui s’ajoute à la retraite de base. Ils couvrent surtout les salariés du privé, avec l’Agirc-Arrco (Agirc pour les cadres, Arrco pour les autres salariés), et certaines professions. Le COR leur attribue un solde de +1,8 milliard en 2025.",
+        "Les prestations de base et complémentaires, hors ASPA, s’élèvent à 401 milliards selon le COR. En retirant les 297,9 milliards des régimes de base, il reste environ 103 milliards de prestations complémentaires.",
+        "Le total de 422,2 milliards s’explique ainsi : 297,9 milliards de régimes de base, environ 103 milliards de régimes complémentaires et 21,2 milliards de gestion, d’action sociale et d’ASPA. Les 124 milliards d’écart entre 422,2 et 297,9 viennent donc des régimes complémentaires et de ces autres dépenses.",
+        "| Élément, 2025 | Montant (Md€) |\n|---|---|\n| Dépenses de retraite, tous régimes (COR) | 422,2 |\n| Prestations de base et complémentaires, hors ASPA (COR) | 401,0 |\n| Gestion, action sociale et ASPA (différence avec 401) | 21,2 |\n| Régimes de base (CCSS) | 297,9 |\n| Régimes complémentaires (différence avec les régimes de base) | 103,1 |",
+        "L’Agirc-Arrco a versé 100,9 milliards de pensions en 2025, pour 103,3 milliards de ressources. Son résultat global est de +1,4 milliard : +0,3 milliard de résultat technique et +1,1 milliard de résultat financier. Elle compte 14 millions de retraités percevant une allocation chaque mois, et 28 millions de salariés cotisants, dans 1,8 million d’entreprises adhérentes. Ses réserves atteignent 113,6 milliards, soit 14 mois de prestations.",
+        "L’Ircantec, régime des agents non titulaires de l’État et des collectivités publiques, compte 2,1 millions de retraités de droit direct en 2024. Ses réserves atteignent 19,2 milliards, soit 50 mois de prestations. Le régime additionnel de la fonction publique (RAFP) a 44,7 milliards d’actif financier en valeur comptable, pour 36,9 milliards d’engagements.",
+        "Les régimes complémentaires des professions libérales ont 39 milliards de réserves. Leurs dépenses représentent 4,03 % du PIB. Selon la DREES, les régimes complémentaires de salariés représentent 26 % des pensions de retraite en 2024.",
+        "| Régime | Indicateur | Valeur | Année |\n|---|---|---|---|\n| Agirc-Arrco | Pensions versées | 100,9 Md€ | 2025 |\n| Agirc-Arrco | Ressources | 103,3 Md€ | 2025 |\n| Agirc-Arrco | Résultat global | +1,4 Md€ | 2025 |\n| Agirc-Arrco | Retraités percevant une allocation chaque mois | 14 millions | 2025 |\n| Agirc-Arrco | Réserves (14 mois de prestations) | 113,6 Md€ | 2025 |\n| Ircantec | Retraités de droit direct | 2,1 millions | 2024 |\n| Ircantec | Réserves (50 mois de prestations) | 19,2 Md€ | 2025 |\n| RAFP | Actif financier, valeur comptable | 44,7 Md€ | 2025 |\n| RAFP | Engagements (provisions) | 36,9 Md€ | 2025 |\n| Ensemble des régimes complémentaires | Solde | +1,8 Md€ | 2025 |\n| Ensemble des régimes complémentaires | Dépenses, en part du PIB | 4,03 % | 2025 |"
+      ]
+    },
+    {
+      "titre": "Tous les régimes, un par un : pensions, cotisants, retraités et soldes",
+      "paragraphes": [
+        "Le tableau donne, pour chaque régime, les prestations brutes de 2025, les cotisants, les retraités, le ratio publié et le solde. Les montants sont en millions d’euros, sauf mention contraire.",
+        "| Régime | Prestations brutes 2025 (M€) | Cotisants 2025 | Retraités 2025 | Ratio publié (sens indiqué) | Cotisations 2025 (M€) | Solde 2025 (M€) |\n|---|---|---|---|---|---|---|\n| CNAV, régime général (salariés et indépendants) | 167 405 | 21 900 000 | 15 400 000 | 0,52 retraités de 65 ans ou plus par cotisant (2026) | 113 906 | −6 630 |\n| MSA salariés | 7 607 | 780 553 | 2 157 692 | n.d. | 3 639 | 0 |\n| Fonctionnaires civils et militaires de l’État | 64 482 | 1 955 788 | 2 284 818 | n.d. | 14 595 | 0 |\n| CNRACL (fonction publique territoriale et hospitalière) | 28 787 | 2 145 774 | 1 396 350 | 0,56 retraités par cotisant, au sens de la compensation (2026) | 26 983 | −2 342 |\n| FSPOEIE (ouvriers de l’État) | 2 037 | 15 613 | 89 168 | 0,19 cotisant par retraité (2026) | 283 | +13 |\n| CNIEG (industries électriques et gazières) | 6 041 | 128 863 | 181 877 | n.d. | 3 456 | +933 |\n| SNCF | 5 582 | 105 581 | 221 579 | 0,48 cotisant par retraité (2025) | 2 107 | 0 |\n| RATP | 1 417 | 34 840 | 51 948 | 0,67 cotisant par retraité (2025) | 511 | 0 |\n| ENIM (marins) | 1 047 | 30 402 | 107 196 | 0,31 cotisant par retraité (2025) | 133 | +5 |\n| CANSSM (mines) | 1 039 | 586 | 168 404 | n.d. | 5 | 0 |\n| CRPCEN (notaires) | 1 007 | 50 000 | 83 133 | n.d. | 1 047 | +107 |\n| Banque de France | 579 | 6 125 | 17 560 | n.d. | 127 | 0 |\n| Autres régimes spéciaux (Opéra de Paris, Comédie-Française, Assemblée nationale, Sénat, ex-SEITA, sapeurs-pompiers volontaires) | 446 | – | 15 494 | – | – | – |\n| MSA exploitants | 6 698 | 412 451 | 1 106 103 | 2,31 retraités par cotisant (2025) | 1 361 | +104 |\n| CNAVPL (professions libérales, base) | 2 567 | 867 642 | 543 147 | 1,60 cotisants par retraité (2025) | 2 990 | +499 |\n| SASPA | 731 | – | 64 764 | n.d. | – | 0 |\n| CNBF (avocats) | 259 | 79 787 | 21 558 | n.d. | 323 | +136 |\n| CAVIMAC (cultes) | 138 | 17 610 | 30 820 | n.d. | 71 | 0 |\n| Ensemble des régimes de base | 297 871 | – | 23 900 000 | – | – | – |",
+        "Le ratio est celui que chaque régime publie, dans le sens indiqué dans chaque cellule. Pour comparer, le REPSS, rapport d’évaluation des politiques de sécurité sociale, donne en 2024 un rapport de 1,41 cotisant par retraité pour le régime général, de 1,59 pour la CNRACL et de 1,78 pour l’ensemble des régimes de base. Les effectifs de la CNAV et le total des retraités viennent aussi du REPSS, arrondis. Le total de 23,9 millions additionne les bénéficiaires de chaque régime : une même personne peut y être comptée plusieurs fois, car 26 % des retraités sont polypensionnés (2024). Le nombre de retraités de droit direct est de 17,4 millions (COR). Les chiffres des petits régimes (fiche 4.15 de la CCSS) sont en fin d’année et incluent l’invalidité. Le CNAVPL compte 683 700 professionnels libéraux et 183 942 micro-entrepreneurs cotisants. Pour les autres régimes spéciaux, le total des retraités additionne l’Opéra de Paris, la Comédie-Française, l’Assemblée nationale, le Sénat, l’ex-SEITA et les sapeurs-pompiers volontaires ; les cotisants ne sont pas publiés pour l’ex-SEITA et les sapeurs-pompiers volontaires, d’où le tiret. Le symbole n.d. signale un chiffre non publié ; le tiret signale une case sans objet."
+      ]
+    },
+    {
+      "titre": "Le solde de chaque régime, de 2024 à 2027",
+      "paragraphes": [
+        "La CNAV perd 6,6 milliards en 2025. La Commission des comptes de la sécurité sociale (CCSS) prévoit un déficit de 8,9 milliards en 2027.",
+        "La fonction publique et la SNCF sont à l’équilibre, grâce à des versements de l’État ou de la CNAV. Le déficit de la CNRACL diminue, de 2,3 milliards en 2025 à 1,0 milliard en 2027.",
+        "| Régime | 2024 (M€) | 2025 (M€) | 2026, prévision (M€) | 2027, prévision (M€) |\n|---|---|---|---|---|\n| CNAV | −3 648 | −6 630 | −7 863 | −8 926 |\n| MSA salariés, après équilibrage par la CNAV | 0 | 0 | 0 | 0 |\n| MSA exploitants | +113 | +104 | +41 | +72 |\n| Fonctionnaires civils et militaires de l’État | 0 | 0 | 0 | 0 |\n| CNRACL | −3 022 | −2 342 | −1 393 | −1 043 |\n| SNCF, après subvention d’équilibre | 0 | 0 | 0 | 0 |\n| CNIEG | +298 | +933 | +446 | +438 |\n| FSPOEIE | +32 | +13 | +21 | 0 |\n| CNAVPL | +407 | +499 | +448 | +414 |\n| CNBF | +105 | +136 | +137 | +173 |\n| CRPCEN | +154 | +107 | +132 | +214 |\n| RATP | n.d. | 0 | n.d. | n.d. |\n| Mines (CANSSM) | n.d. | 0 | n.d. | n.d. |\n| Banque de France | n.d. | 0 | n.d. | n.d. |\n| SASPA | n.d. | 0 | n.d. | n.d. |\n| CAVIMAC | n.d. | 0 | n.d. | n.d. |\n| ENIM (marins) | n.d. | +5 | n.d. | n.d. |",
+        "Pour la RATP, les mines, la Banque de France, le SASPA et la CAVIMAC, le solde n’est donné que pour 2025 : il est nul après équilibrage. Les marins (ENIM) affichent un excédent de 5 millions, obtenu grâce à une subvention de l’État de 786 millions ; hors subvention, leur solde est de −781 millions. Le solde de la FSPOEIE (+13 millions) inclut une subvention de l’État de 1,7 milliard, et celui du CNIEG (+933 millions) inclut 2,2 milliards de contribution tarifaire d’acheminement. Pour la SNCF, la subvention d’équilibre est de 3,5 milliards. La fonction publique de l’État est à zéro par construction, grâce à la contribution d’équilibre de l’État (49,4 milliards). Le symbole n.d. signale une année non publiée."
+      ]
+    },
+    {
+      "titre": "Les transferts entre régimes : qui comble les déficits",
+      "paragraphes": [
+        "Les transferts entre régimes comblent une grande partie des déficits. En 2025, les principaux sont les suivants :",
+        "– La CNAV verse 6,3 milliards d’équilibrage. Ce montant comprend 5,6 milliards pour les régimes spéciaux fermés intégrés (SNCF, RATP et autres, y compris les 3,5 milliards de la SNCF), 0,6 milliard pour la MSA salariés et 0,1 milliard pour la CAVIMAC.\n– La SNCF reçoit 3,5 milliards de subvention d’équilibre, déjà compris dans les 5,6 milliards ci-dessus. L’État la versait jusqu’en 2024, la CNAV depuis 2025.\n– La CNAV elle-même reçoit de l’État une dotation budgétaire de 4,99 milliards pour financer ces équilibrages.\n– L’État verse 1,7 milliard à la FSPOEIE et 0,8 milliard à l’ENIM.\n– Le CNIEG reçoit 2,2 milliards de contribution tarifaire d’acheminement, prélevée sur les factures d’électricité et de gaz.\n– La compensation démographique entre régimes : la CNAV verse 5,5 milliards, la CNRACL 0,4 milliard, la CNAVPL 0,1 milliard et la CNBF 0,1 milliard. Les deux MSA reçoivent 2,5 et 2,7 milliards, et la fonction publique de l’État 0,8 milliard.",
+        "Ces transferts déplacent une part de la charge d’un régime vers un autre. Ils ne changent pas le montant total des pensions."
+      ]
+    },
+    {
+      "titre": "La pension moyenne : 1 752 euros bruts par mois fin 2024",
+      "paragraphes": [
+        "La pension moyenne de droit direct est de 1 752 euros bruts par mois. Elle atteint 2 186 euros pour les hommes et 1 383 euros pour les femmes.",
+        "Avec la réversion, elle monte à 1 920 euros bruts. Les femmes perçoivent en moyenne 37 % de moins que les hommes en droit direct, et 25 % de moins avec la réversion.",
+        "| Pension mensuelle moyenne, fin 2024 (€ bruts par mois, retraités résidant en France) | Ensemble | Femmes | Hommes |\n|---|---|---|---|\n| Droit direct, y compris majoration pour enfants | 1 752 | 1 383 | 2 186 |\n| Droit direct, net | 1 626 | – | – |\n| Droit direct, hors majoration pour enfants | 1 705 | – | – |\n| Droit direct et réversion, brut | 1 920 | 1 668 | 2 216 |\n| Droit direct et réversion, net | 1 785 | – | – |",
+        "En 2024, l’âge moyen de départ est de 62 ans et 11 mois : 63 ans et 3 mois pour les femmes, 62 ans et 7 mois pour les hommes. Le COR, sur une autre base, retient 63,1 ans pour 2025.",
+        "En 2023, le taux de pauvreté des retraités est de 10,5 % selon le COR, contre 15,4 % pour l’ensemble de la population. La DREES, sur un champ un peu différent, donne 10,1 %. Selon le COR, il atteint 24,8 % pour les femmes retraitées divorcées ou séparées."
+      ]
+    },
+    {
+      "titre": "Le financement par l’État : 49,3 milliards de contribution d’équilibre",
+      "paragraphes": [
+        "La contribution d’équilibre de l’État employeur couvre le régime de la fonction publique. Le COR la chiffre à 49,3 milliards en 2025, soit 11,7 % des ressources.",
+        "La CCSS donne 49 370 millions pour le même régime. L’écart de 0,07 milliard avec le COR n’est pas expliqué par les documents consultés.",
+        "Le taux de cotisation employeur affiché pour les fonctionnaires civils de l’État atteint 82,4 % en 2026. Pour un salarié du privé sous le plafond, il est de 16,67 %.",
+        "Pour la CNRACL, le taux employeur augmente de 3 points par an de 2025 à 2028, par décret. Il atteint 37,65 % en 2026, puis 43,65 % en 2028 selon le COR. La CCSS compte aussi 14,8 milliards de déficits cumulés de 2020 à 2027, financés par l’Agence centrale des organismes de sécurité sociale (ACOSS) et non amortis.",
+        "Le Fonds de réserve pour les retraites (FRR) détient 20,7 milliards d’actif fin 2025. Depuis le 1er janvier 2026, le fonds de solidarité vieillesse (FSV) est supprimé et intégré à la CNAV. Le FSV affichait un solde de 0,4 milliard en 2025."
+      ]
+    },
+    {
+      "titre": "Les projections du COR : le solde passe de −0,17 % à −2,39 % du PIB d’ici 2070",
+      "paragraphes": [
+        "Dans le scénario de référence, les dépenses restent proches de 14 % du PIB jusqu’en 2050. Elles atteignent 15,30 % en 2070.",
+        "Les ressources reculent de 13,95 % à 12,91 % du PIB, si bien que le solde se dégrade. Le rapport entre cotisants et retraités tombe de 1,77 en 2025 à 1,30 en 2070.",
+        "| Indicateur (scénario de référence) | 2025 | 2030 | 2040 | 2045 | 2050 | 2070 |\n|---|---|---|---|---|---|---|\n| Dépenses de retraite, % du PIB | 14,12 % | 14,07 % | 14,04 % | 14,16 % | 14,37 % | 15,30 % |\n| Ressources du système, % du PIB | 13,95 % | 13,87 % | 13,43 % | 13,28 % | 13,15 % | 12,91 % |\n| Solde du système, % du PIB | −0,17 % | −0,20 % | −0,61 % | −0,89 % | −1,22 % | −2,39 % |\n| Cotisants par retraité (rapport publié) | 1,77 | 1,75 | 1,64 | 1,59 | 1,54 | 1,30 |\n| Âge moyen de départ à la retraite (années) | 63,1 | 63,9 | 64,5 | n.d. | 64,5 | 64,6 |\n| Pension moyenne relative au revenu d’activité | 54,6 % | 55,2 % | 51,6 % | 50,6 % | 49,7 % | 45,3 % |",
+        "Toutes les valeurs de ce tableau viennent du fichier de données du COR (figures 2.2, 2.3, 2.5, 2.8 et 2.14 du rapport), et non du texte du rapport."
+      ]
+    },
+    {
+      "titre": "La suspension de la réforme de 2023 : une économie nette de 1,3 milliard par an pour les régimes alignés",
+      "paragraphes": [
+        "L’article 105 de la loi de financement de la sécurité sociale pour 2026 suspend la réforme de 2023. Il gèle l’âge d’ouverture des droits à 62 ans et 9 mois pour les personnes nées entre le 1er janvier 1963 et le 31 mars 1965. La suspension vise les pensions qui prennent effet à partir du 1er septembre 2026. Elle ne s’applique qu’au régime général et aux régimes alignés, comme la MSA salariés.",
+        "Pour les personnes nées en 1963, 62 ans et 9 mois étaient déjà l’âge prévu par la réforme de 2023 : le gel ne change donc rien pour elles. Il change les générations suivantes, jusqu’au premier trimestre 1965. Le tableau donne l’âge d’ouverture des droits après la loi.",
+        "| Année de naissance | Âge d’ouverture des droits |\n|---|---|\n| 1961 (du 1er septembre au 31 décembre) | 62 ans et 3 mois |\n| 1962 | 62 ans et 6 mois |\n| 1963 | 62 ans et 9 mois, déjà prévu par la réforme de 2023 |\n| 1964 à mars 1965 | 62 ans et 9 mois, gelé par la loi |\n| Avril à décembre 1965 | 63 ans |\n| 1966 | 63 ans et 3 mois |\n| 1967 | 63 ans et 6 mois |\n| 1968 | 63 ans et 9 mois |\n| À partir de 1969 | 64 ans |",
+        "Pour les régimes alignés (régime général et MSA salariés), la réforme de 2023 représentait une économie brute de 1,4 milliard en 2026 et de 2,1 milliards en 2027, avant suspension. Le coût de la suspension sur ce champ est de 0,1 milliard en 2026 et de 0,8 milliard en 2027.",
+        "L’économie nette reste donc de 1,3 milliard par an en 2026 et en 2027, selon la CCSS : 1,4 − 0,1 et 2,1 − 0,8.",
+        "Pour l’ensemble du système de retraite, le coût de la suspension est plus élevé : 0,3 milliard en 2026 et 1,9 milliard en 2027, selon le REPSS, parce que la suspension touche aussi d’autres régimes.",
+        "| Élément (Md€) | 2026 | 2027 | Source |\n|---|---|---|---|\n| Économie brute de la réforme avant suspension, régimes alignés | 1,4 | 2,1 | CCSS, fiche 2.5 |\n| Coût de la suspension, régimes alignés | 0,1 | 0,8 | CCSS, fiche 2.5 |\n| Économie nette, régimes alignés | 1,3 | 1,3 | CCSS, fiche 2.5 |\n| Coût de la suspension, ensemble du système | 0,3 | 1,9 | REPSS, indicateur 2.14 |",
+        "Le COR, sur une autre base, retient un coût moyen de 1,8 milliard par an, en année pleine, jusqu’en 2032."
+      ]
+    },
+    {
+      "titre": "Les collectivités locales : régions, départements, communes",
+      "paragraphes": [
+        "En 2025, les communes, les intercommunalités, les départements et les régions ont dépensé 209,5 milliards en fonctionnement. Ces chiffres sont provisoires et portent sur les budgets principaux.",
+        "Les comptes par région, par département et par commune viennent de 2024, année des comptes définitifs. Les budgets votés pour 2025 sont présentés à part, car ce ne sont pas des dépenses réelles.",
+        "Les populations des régions et des départements sont la population totale de 2024 (référence 2021). Celles des intercommunalités et des communes de plus de 100 000 habitants sont au 1er janvier 2026."
+      ]
+    },
+    {
+      "titre": "L’ensemble : 209,5 milliards de dépenses de fonctionnement en 2025",
+      "paragraphes": [
+        "Les dépenses de fonctionnement se répartissent entre les frais de personnel, 78,1 milliards, les dépenses d’intervention, 79,2 milliards, et les achats, 42,0 milliards.",
+        "Les recettes de fonctionnement atteignent 244,4 milliards. Les impôts et taxes en fournissent 167,6 milliards, et les concours de l’État 38,2 milliards.",
+        "| Poste, ensemble des collectivités (budgets principaux) | Montant 2025 (Md€) |\n|---|---|\n| Dépenses de fonctionnement | 209,5 |\n| dont frais de personnel | 78,1 |\n| dont dépenses d’intervention | 79,2 |\n| dont achats et charges externes | 42,0 |\n| dont charges financières | 4,3 |\n| Recettes de fonctionnement | 244,4 |\n| dont impôts et taxes | 167,6 |\n| dont concours de l’État | 38,2 |\n| – dont dotation globale de fonctionnement (DGF) | 27,2 |\n| – dont autres dotations | 2,1 |\n| – dont péréquation et compensations fiscales | 8,9 |\n| Épargne brute | 34,9 |\n| Dépenses d’investissement, hors remboursements de dette | 71,6 |\n| dont dépenses d’équipement | 50,5 |\n| Recettes d’investissement, hors emprunts | 28,4 |\n| dont FCTVA | 6,9 |\n| Emprunts nouveaux | 22,6 |\n| Remboursements de dette | 15,5 |\n| Besoin de financement | −8,4 |\n| Dette au 31 décembre | 175,1 |",
+        "L’épargne brute s’élève à 34,9 milliards, soit 14,3 % des recettes de fonctionnement. La capacité de désendettement est de 5,0 ans.",
+        "Par niveau, en 2025 :\n| Niveau, 2025 (Md€) | Dépenses de fonctionnement | Recettes de fonctionnement | Épargne brute | Dépenses d’investissement | Dette au 31/12 |\n|---|---|---|---|---|---|\n| Communes | 84,0 | 98,7 | 14,6 | 31,8 | 68,6 |\n| Intercommunalités (groupements à fiscalité propre) | 33,6 | 40,9 | 7,4 | 15,0 | 32,9 |\n| Départements | 66,6 | 73,1 | 6,5 | 11,2 | 34,6 |\n| Régions et collectivités territoriales uniques (CTU) | 25,3 | 31,7 | 6,3 | 13,6 | 39,1 |\n| Syndicats | 11,7 | 15,1 | 3,4 | 7,1 | 15,7 |",
+        "Les quatre premiers niveaux, additionnés, donnent le total publié, à l’arrondi près. Les syndicats sont présentés à part."
+      ]
+    },
+    {
+      "titre": "Les régions : 41,0 milliards de budgets votés en 2025",
+      "paragraphes": [
+        "Les régions et les collectivités uniques votent 41,0 milliards de dépenses pour 2025, soit 592 euros par habitant en moyenne.",
+        "Dans les douze régions de France métropolitaine, les budgets votés vont de 411 euros par habitant en Île-de-France à 705 euros dans le Grand Est.",
+        "Le tableau donne, pour chaque région, les ratios 2025 publiés et les budgets votés. Les ratios viennent des comptes provisoires 2025 ; les budgets votés sont des prévisions, et les deux ne sont pas de même nature. La Corse, la Martinique et la Guyane, qui sont des collectivités territoriales uniques (CTU), incluent les compétences départementales.",
+        "| Région | Dépenses réelles de fonctionnement 2025 (€ par habitant) | Encours de dette 2025 (€ par habitant) | Budget primitif 2025 (M€) | Budget primitif 2025 (€ par habitant) |\n|---|---|---|---|---|\n| Île-de-France | 230 | 573 | 5 132 | 411 |\n| Centre-Val de Loire | 376 | 481 | 1 540 | 584 |\n| Bourgogne-Franche-Comté | 414 | 552 | 1 823 | 634 |\n| Normandie | 360 | 407 | 1 974 | 579 |\n| Hauts-de-France | 405 | 630 | 3 831 | 629 |\n| Grand Est | 404 | 515 | 3 993 | 705 |\n| Pays de la Loire | 274 | 572 | 1 766 | 445 |\n| Bretagne | 302 | 488 | 1 814 | 517 |\n| Nouvelle-Aquitaine | 343 | 558 | 3 062 | 490 |\n| Occitanie | 334 | 619 | 3 429 | 553 |\n| Auvergne-Rhône-Alpes | 331 | 315 | 4 887 | 587 |\n| Provence-Alpes-Côte d'Azur | 379 | 578 | 2 893 | 552 |\n| Corse | 3 057 | 3 288 | 1 406 | 3 947 |\n| Guadeloupe | 618 | 1 246 | 482 | 1 241 |\n| Martinique | 2 448 | 2 757 | 1 328 | 3 638 |\n| Guyane | 1 569 | 757 | 678 | 2 333 |\n| La Réunion | 566 | 1 233 | 969 | 1 087 |\n| Total des régions et CTU | – | – | 41 005 | 592 |"
+      ]
+    },
+    {
+      "titre": "Chaque région : dépenses, population et dette en 2024",
+      "paragraphes": [
+        "Les dépenses totales vont de 559 millions d’euros en Guadeloupe à 5,4 milliards en Île-de-France. Par habitant, la Corse dépense 3 916 euros, la Martinique 3 299 euros et la Guyane 2 233 euros.",
+        "Pour la Corse, la Martinique et la Guyane, qui sont des collectivités uniques, les montants incluent les compétences départementales. Mayotte n’a pas de budget régional distinct : ses chiffres figurent avec les départements.",
+        "| Région | Population 2024 | Dépenses totales 2024 (M€) | Dépenses par habitant 2024 (€) | Transports express régionaux, 2024 (M€) | Lycées, 2024 (M€) | Formation professionnelle et apprentissage, 2024 (M€) | Dette au 31/12/2024 (M€) | Dette par habitant 2024 (€) |\n|---|---|---|---|---|---|---|---|---|\n| Île-de-France | 12 427 975 | 5 390 | 434 | 716 | 1 159 | 524 | 6 913 | 556 |\n| Centre-Val de Loire | 2 630 743 | 1 477 | 561 | 322 | 260 | 161 | 1 208 | 459 |\n| Bourgogne-Franche-Comté | 2 872 386 | 1 614 | 562 | 302 | 332 | 158 | 1 470 | 512 |\n| Normandie | 3 398 102 | 2 190 | 645 | 471 | 393 | 230 | 1 312 | 386 |\n| Hauts-de-France | 6 085 665 | 3 901 | 641 | 1 128 | 568 | 355 | 3 671 | 603 |\n| Grand Est | 5 665 457 | 3 724 | 657 | 1 159 | 586 | 234 | 2 765 | 488 |\n| Pays de la Loire | 3 944 100 | 1 756 | 445 | 215 | 395 | 126 | 2 214 | 561 |\n| Bretagne | 3 482 543 | 1 713 | 492 | 159 | 363 | 137 | 1 570 | 451 |\n| Nouvelle-Aquitaine | 6 206 404 | 3 346 | 539 | 451 | 582 | 249 | 3 376 | 544 |\n| Occitanie | 6 144 768 | 3 256 | 530 | 576 | 591 | 228 | 3 686 | 600 |\n| Auvergne-Rhône-Alpes | 8 284 162 | 3 916 | 473 | 810 | 747 | 160 | 2 630 | 318 |\n| Provence-Alpes-Côte d'Azur | 5 201 894 | 2 766 | 532 | 716 | 460 | 107 | 2 885 | 555 |\n| Corse | 352 559 | 1 381 | 3 916 | 29 | 29 | 16 | 1 121 | 3 180 |\n| Guadeloupe | 389 277 | 559 | 1 437 | 0,08 | 68 | 33 | 481 | 1 235 |\n| Martinique | 364 916 | 1 204 | 3 299 | 0,01 | 30 | 21 | 955 | 2 617 |\n| Guyane | 288 739 | 645 | 2 233 | 0 | 106 | 8 | 203 | 704 |\n| La Réunion | 880 875 | 816 | 926 | 0 | 129 | 90 | 1 121 | 1 273 |\n| Total des régions et CTU | – | 39 652,5 | 576 | 7 052 | 6 797 | 2 837 | 37 583 | 546 |",
+        "Le TER pèse 1 159 millions d’euros en Grand Est et 1 128 millions en Hauts-de-France, les deux plus gros postes. Il atteint 810 millions en Auvergne-Rhône-Alpes, et 716 millions en Île-de-France, où ce montant est entièrement de l’investissement, comme en Provence-Alpes-Côte d’Azur. Les régions d’outre-mer consacrent moins de 0,5 million d’euros au TER : 0,08 million en Guadeloupe, 0,01 million en Martinique, et rien en Guyane et à La Réunion."
+      ]
+    },
+    {
+      "titre": "Les départements : 47,3 milliards d’action sociale en 2025",
+      "paragraphes": [
+        "L’action sociale des départements, en fonctionnement et en investissement, atteint 47,3 milliards en 2025.",
+        "L’aide sociale à l’enfance pèse 11,4 milliards, les personnes handicapées 10,8 milliards, le RSA 10,7 milliards et l’allocation personnalisée d’autonomie (APA) 7,0 milliards. Les collèges (5,5 milliards) et les services départementaux d’incendie et de secours (SDIS, 3,3 milliards) ne relèvent pas de l’action sociale : ils sont donnés à part dans le tableau.",
+        "Par département, la Direction générale des collectivités locales (DGCL) ne donne que la part de chaque poste (RSA, APA, aide sociale à l’enfance et prestation de compensation du handicap, PCH), et non le montant : ces postes ne sont donc pas détaillés par département.",
+        "| Action sociale des départements et autres dépenses départementales, 2025 | Montant (M€, fonctionnement et investissement) | Par habitant (€) |\n|---|---|---|\n| Action sociale, ensemble | 47 344 | 732,5 |\n| Famille et enfance (aide sociale à l’enfance) | 11 384 | 176,1 |\n| Personnes handicapées, dont prestation de compensation du handicap (PCH) | 10 839 | 167,7 |\n| Personnes âgées, hors allocation personnalisée d’autonomie (APA) | 2 670 | 41,3 |\n| Allocation personnalisée d’autonomie (APA) | 7 030 | 108,8 |\n| Revenu de solidarité active (RSA) | 10 710 | 165,7 |\n| dont allocations RSA | 9 199 | 142,3 |\n| Santé et protection maternelle et infantile (PMI) | 1 060 | – |\n| Services communs d’action sociale | 3 004 | – |\n| Autres dépenses d’action sociale (solde calculé) | 647 | – |\n| Hors action sociale : collèges | 5 531 | 85,6 |\n| Hors action sociale : services départementaux d’incendie et de secours (SDIS) | 3 305 | 51,1 |"
+      ]
+    },
+    {
+      "titre": "Les départements qui dépensent le plus et le moins par habitant",
+      "paragraphes": [
+        "Guadeloupe, Lozère et Mayotte dépensent le plus par habitant : plus de 1 900 euros en 2024. Moselle, Marne et Maine-et-Loire dépensent le moins, moins de 1 000 euros.",
+        "Le classement exclut Paris, la métropole de Lyon, la Corse, la Martinique et la Guyane, qui ont des statuts particuliers. Il ne porte pas non plus sur le Bas-Rhin, le Haut-Rhin et le Rhône, dont les comptes 2024 ne figurent pas dans les fichiers consultés. Mayotte, à la fois département et région, reste dans le classement.",
+        "Les dix départements qui dépensent le plus :\n| Rang | Département | Dépenses totales 2024 (€ par habitant) | Dette au 31/12/2024 (€ par habitant) |\n|---|---|---|---|\n| 1 | Guadeloupe | 2 103 | 256 |\n| 2 | Lozère | 1 947 | 500 |\n| 3 | Mayotte | 1 904 | 240 |\n| 4 | Hautes-Alpes | 1 775 | 870 |\n| 5 | Cantal | 1 764 | 1 155 |\n| 6 | Creuse | 1 734 | 725 |\n| 7 | Gers | 1 601 | 677 |\n| 8 | Hautes-Pyrénées | 1 599 | 571 |\n| 9 | Nièvre | 1 592 | 957 |\n| 10 | Aude | 1 581 | 571 |",
+        "Les dix départements qui dépensent le moins :\n| Rang | Département | Dépenses totales 2024 (€ par habitant) | Dette au 31/12/2024 (€ par habitant) |\n|---|---|---|---|\n| 1 | Moselle | 910 | 526 |\n| 2 | Marne | 953 | 321 |\n| 3 | Maine-et-Loire | 980 | 340 |\n| 4 | Loire-Atlantique | 983 | 432 |\n| 5 | Deux-Sèvres | 1 000 | 345 |\n| 6 | Morbihan | 1 002 | 96 |\n| 7 | Yvelines | 1 017 | 571 |\n| 8 | Ain | 1 019 | 528 |\n| 9 | Ille-et-Vilaine | 1 034 | 421 |\n| 10 | Oise | 1 049 | 762 |"
+      ]
+    },
+    {
+      "titre": "Les dix départements les plus endettés par habitant",
+      "paragraphes": [
+        "Parmi les dix départements les plus endettés, la dette va de 814 euros par habitant dans l’Essonne à 1 155 euros dans le Cantal. Dans le tableau complet, la dette la plus faible est celle de l’Indre (0 euro), suivie de l’Ariège (4 euros).",
+        "Le classement exclut aussi Paris (4 939 euros par habitant), la métropole de Lyon (1 164), la Corse (3 180) et la Martinique (2 617), plus endettées, ainsi que le Bas-Rhin, le Haut-Rhin et le Rhône, sans donnée de dette 2024.",
+        "| Rang | Département | Dette au 31/12/2024 (€ par habitant) |\n|---|---|---|\n| 1 | Cantal | 1 155 |\n| 2 | Bouches-du-Rhône | 1 072 |\n| 3 | Dordogne | 1 071 |\n| 4 | Aisne | 971 |\n| 5 | Seine-Saint-Denis | 963 |\n| 6 | Nièvre | 957 |\n| 7 | Hautes-Alpes | 870 |\n| 8 | Corrèze | 850 |\n| 9 | Val-de-Marne | 844 |\n| 10 | Essonne | 814 |"
+      ]
+    },
+    {
+      "titre": "Les départements un par un : tableau complet",
+      "paragraphes": [
+        "Le tableau compte 101 lignes, Paris et la métropole de Lyon comprises. Pour le Bas-Rhin, le Haut-Rhin et le Rhône, les fichiers de 2024 ne donnent que la population. Pour la métropole de Lyon, la population n’est pas donnée. Le total publié des départements et des collectivités uniques, 93 293 millions d’euros, dépasse de 2 553 millions la somme des 98 lignes chiffrées (90 740 millions). Cet écart correspond aux trois départements sans comptes 2024 : le total des départements, hors Paris, la métropole de Lyon et les collectivités uniques, est de 77 971 millions, soit 2 554 millions de plus que les lignes correspondantes. Pour les collèges, le total publié (5 961 millions) dépasse de 206 millions la somme des lignes. La Corse, la Martinique et la Guyane figurent aussi dans le tableau des régions, avec les mêmes montants. Les codes sont ceux des fichiers de la DGCL ; le code 20 désigne la Corse.",
+        "Les colonnes « 2024 » sont des comptes définitifs. La colonne « Budget primitif 2025 » donne les dépenses votées. La part du RSA est une part de l’aide sociale obligatoire, pas un montant.",
+        "| Code | Département | Population 2024 | Dépenses totales 2024 (M€) | Dépenses par habitant 2024 (€) | Action sociale 2024 (M€) | Part du RSA dans l’aide sociale obligatoire (%) | Collèges 2024 (M€) | Dette au 31/12/2024 (€ par habitant) | Budget primitif 2025 (M€) |\n|---|---|---|---|---|---|---|---|---|---|\n| 01 | Ain | 678 981 | 692 | 1 019 | 345 | 15,8 | 84 | 528 | 686 |\n| 02 | Aisne | 539 099 | 678 | 1 258 | 376 | 32,6 | 50 | 971 | 685 |\n| 03 | Allier | 343 485 | 498 | 1 449 | 299 | 24,1 | 18 | 767 | 528 |\n| 04 | Alpes-de-Haute-Provence | 170 650 | 265 | 1 553 | 108 | 26,0 | 11 | 422 | 288 |\n| 05 | Hautes-Alpes | 145 357 | 258 | 1 775 | 106 | 19,0 | 14 | 870 | 269 |\n| 06 | Alpes-Maritimes | 1 117 561 | 1 413 | 1 265 | 681 | 18,6 | 92 | 730 | 1 379 |\n| 07 | Ardèche | 340 043 | 428 | 1 259 | 229 | 18,4 | 16 | 807 | 433 |\n| 08 | Ardennes | 274 783 | 378 | 1 376 | 260 | 24,5 | 14 | 518 | 396 |\n| 09 | Ariège | 158 578 | 208 | 1 310 | 90 | 3,5 | 7 | 4 | 221 |\n| 10 | Aube | 318 127 | 429 | 1 347 | 259 | 25,4 | 14 | 196 | 444 |\n| 11 | Aude | 384 450 | 608 | 1 581 | 401 | 28,6 | 33 | 571 | 651 |\n| 12 | Aveyron | 289 766 | 414 | 1 428 | 192 | 16,4 | 15 | 538 | 447 |\n| 13 | Bouches-du-Rhône | 2 080 998 | 2 837 | 1 364 | 1 725 | 29,6 | 265 | 1 072 | 2 955 |\n| 14 | Calvados | 714 356 | 820 | 1 148 | 499 | 18,6 | 54 | 183 | 862 |\n| 15 | Cantal | 149 155 | 263 | 1 764 | 133 | 10,8 | 16 | 1 155 | 270 |\n| 16 | Charente | 359 610 | 499 | 1 388 | 284 | 26,6 | 35 | 497 | 512 |\n| 17 | Charente-Maritime | 677 039 | 827 | 1 222 | 491 | 21,8 | 50 | 588 | 895 |\n| 18 | Cher | 306 465 | 411 | 1 341 | 261 | 25,4 | 18 | 770 | 413 |\n| 19 | Corrèze | 247 459 | 379 | 1 533 | 212 | 28,0 | 12 | 850 | 375 |\n| 20 | Corse | 352 559 | 1 381 | 3 916 | 238 | 19,0 | 25 | 3 180 | 1 406 |\n| 21 | Côte-d'Or | 547 138 | 658 | 1 202 | 353 | 19,2 | 52 | 429 | 667 |\n| 22 | Côtes-d'Armor | 623 633 | 700 | 1 122 | 444 | 16,3 | 50 | 304 | 708 |\n| 23 | Creuse | 119 065 | 206 | 1 734 | 120 | 17,4 | 14 | 725 | 211 |\n| 24 | Dordogne | 424 030 | 587 | 1 385 | 351 | 19,8 | 29 | 1 071 | 619 |\n| 25 | Doubs | 560 754 | 629 | 1 122 | 327 | 27,2 | 43 | 460 | 630 |\n| 26 | Drôme | 532 390 | 706 | 1 326 | 402 | 18,7 | 42 | 167 | 771 |\n| 27 | Eure | 612 288 | 643 | 1 051 | 368 | 24,7 | 45 | 648 | 700 |\n| 28 | Eure-et-Loir | 441 129 | 519 | 1 177 | 300 | 20,4 | 51 | 681 | 545 |\n| 29 | Finistère | 946 331 | 999 | 1 056 | 656 | 16,5 | 73 | 250 | 1 024 |\n| 30 | Gard | 770 043 | 1 029 | 1 337 | 643 | 32,1 | 34 | 622 | 1 012 |\n| 31 | Haute-Garonne | 1 457 716 | 1 846 | 1 267 | 1 020 | 24,9 | 77 | 348 | 1 843 |\n| 32 | Gers | 198 905 | 318 | 1 601 | 177 | 16,3 | 7 | 677 | 335 |\n| 33 | Gironde | 1 680 669 | 1 987 | 1 183 | 1 305 | 21,3 | 183 | 660 | 1 971 |\n| 34 | Hérault | 1 219 776 | 1 720 | 1 410 | 1 095 | 26,9 | 107 | 636 | 1 724 |\n| 35 | Ille-et-Vilaine | 1 122 750 | 1 161 | 1 034 | 792 | 18,0 | 88 | 421 | 1 177 |\n| 36 | Indre | 222 879 | 272 | 1 221 | 156 | 23,6 | 21 | 0 | 309 |\n| 37 | Indre-et-Loire | 624 289 | 656 | 1 051 | 442 | 23,1 | 50 | 381 | 686 |\n| 38 | Isère | 1 309 888 | 1 509 | 1 152 | 843 | 18,3 | 100 | 365 | 1 647 |\n| 39 | Jura | 267 533 | 324 | 1 210 | 177 | 14,7 | 27 | 183 | 351 |\n| 40 | Landes | 435 050 | 541 | 1 242 | 313 | 18,4 | 37 | 296 | 575 |\n| 41 | Loir-et-Cher | 336 885 | 433 | 1 284 | 268 | 21,1 | 22 | 354 | 434 |\n| 42 | Loire | 782 907 | 852 | 1 089 | 594 | 21,6 | 30 | 346 | 901 |\n| 43 | Haute-Loire | 233 980 | 302 | 1 291 | 173 | 11,8 | 13 | 332 | 340 |\n| 44 | Loire-Atlantique | 1 486 833 | 1 461 | 983 | 931 | 23,3 | 125 | 432 | 1 448 |\n| 45 | Loiret | 699 096 | 751 | 1 074 | 452 | 25,7 | 63 | 682 | 763 |\n| 46 | Lot | 180 437 | 283 | 1 570 | 152 | 18,8 | 19 | 371 | 287 |\n| 47 | Lot-et-Garonne | 339 257 | 472 | 1 391 | 295 | 22,9 | 25 | 588 | 485 |\n| 48 | Lozère | 80 081 | 156 | 1 947 | 65 | 14,0 | 4 | 500 | 163 |\n| 49 | Maine-et-Loire | 844 693 | 828 | 980 | 563 | 18,4 | 59 | 340 | 837 |\n| 50 | Manche | 510 539 | 637 | 1 248 | 360 | 15,3 | 42 | 564 | 735 |\n| 51 | Marne | 576 399 | 549 | 953 | 379 | 26,6 | 41 | 321 | 565 |\n| 52 | Haute-Marne | 175 896 | 257 | 1 460 | 138 | 21,9 | 19 | 214 | 259 |\n| 53 | Mayenne | 315 118 | 391 | 1 240 | 191 | 15,0 | 16 | 302 | 398 |\n| 54 | Meurthe-et-Moselle | 743 895 | 844 | 1 134 | 525 | 28,3 | 35 | 198 | 896 |\n| 55 | Meuse | 187 041 | 262 | 1 401 | 156 | 18,9 | 18 | 741 | 274 |\n| 56 | Morbihan | 789 829 | 791 | 1 002 | 480 | 19,4 | 58 | 96 | 855 |\n| 57 | Moselle | 1 068 326 | 973 | 910 | 613 | 26,9 | 46 | 526 | 1 008 |\n| 58 | Nièvre | 207 621 | 330 | 1 592 | 213 | 19,8 | 7 | 957 | 343 |\n| 59 | Nord | 2 641 207 | 3 324 | 1 259 | 2 464 | 27,0 | 242 | 482 | 3 388 |\n| 60 | Oise | 846 339 | 888 | 1 049 | 542 | 29,1 | 71 | 762 | 930 |\n| 61 | Orne | 284 521 | 391 | 1 374 | 216 | 22,9 | 45 | 454 | 375 |\n| 62 | Pas-de-Calais | 1 482 950 | 1 934 | 1 304 | 1 317 | 26,0 | 147 | 536 | 1 946 |\n| 63 | Puy-de-Dôme | 676 534 | 787 | 1 163 | 468 | 23,6 | 46 | 393 | 802 |\n| 64 | Pyrénées-Atlantiques | 711 741 | 821 | 1 154 | 509 | 21,4 | 56 | 513 | 850 |\n| 65 | Hautes-Pyrénées | 236 859 | 379 | 1 599 | 206 | 20,0 | 17 | 571 | 415 |\n| 66 | Pyrénées-Orientales | 495 307 | 622 | 1 255 | 294 | 7,1 | 31 | 312 | 705 |\n| 67 | Bas-Rhin | 1 168 423 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |\n| 68 | Haut-Rhin | 781 133 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |\n| 69 | Rhône | 1 909 568 | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. | n.d. |\n| 69M | Métropole de Lyon | n.d. | 2 890 | 2 007 | 1 130 | 27,2 | 151 | 1 164 | 2 999 |\n| 70 | Haute-Saône | 240 393 | 293 | 1 217 | 152 | 18,3 | 10 | 522 | 298 |\n| 71 | Saône-et-Loire | 564 586 | 682 | 1 208 | 414 | 15,9 | 33 | 551 | 685 |\n| 72 | Sarthe | 579 051 | 676 | 1 167 | 423 | 19,9 | 60 | 283 | 702 |\n| 73 | Savoie | 454 800 | 632 | 1 391 | 294 | 13,4 | 48 | 276 | 765 |\n| 74 | Haute-Savoie | 862 452 | 1 047 | 1 215 | 496 | 11,7 | 97 | 286 | 1 289 |\n| 75 | Ville de Paris | 2 149 216 | 9 203 | 4 282 | 2 578 | 17,7 | 89 | 4 939 | 9 428 |\n| 76 | Seine-Maritime | 1 276 398 | 1 686 | 1 321 | 1 053 | 25,7 | 100 | 547 | 1 745 |\n| 77 | Seine-et-Marne | 1 454 221 | 1 608 | 1 106 | 833 | 27,6 | 154 | 437 | 1 629 |\n| 78 | Yvelines | 1 480 274 | 1 506 | 1 017 | 772 | 22,2 | 147 | 571 | 1 563 |\n| 79 | Deux-Sèvres | 384 784 | 385 | 1 000 | 249 | 19,0 | 29 | 345 | 411 |\n| 80 | Somme | 576 070 | 735 | 1 276 | 455 | 26,7 | 33 | 380 | 764 |\n| 81 | Tarn | 403 762 | 532 | 1 317 | 321 | 22,2 | 32 | 600 | 557 |\n| 82 | Tarn-et-Garonne | 269 088 | 389 | 1 446 | 228 | 20,9 | 28 | 689 | 367 |\n| 83 | Var | 1 112 053 | 1 323 | 1 189 | 830 | 33,9 | 108 | 250 | 1 355 |\n| 84 | Vaucluse | 575 275 | 727 | 1 263 | 417 | 24,9 | 49 | 279 | 739 |\n| 85 | Vendée | 718 405 | 759 | 1 057 | 371 | 12,8 | 47 | 230 | 825 |\n| 86 | Vienne | 449 593 | 497 | 1 106 | 324 | 27,5 | 49 | 445 | 524 |\n| 87 | Haute-Vienne | 378 107 | 461 | 1 218 | 306 | 23,7 | 13 | 96 | 498 |\n| 88 | Vosges | 371 434 | 487 | 1 312 | 258 | 27,6 | 19 | 624 | 527 |\n| 89 | Yonne | 341 738 | 454 | 1 329 | 301 | 20,8 | 22 | 363 | 497 |\n| 90 | Territoire de Belfort | 142 623 | 176 | 1 232 | 106 | 27,5 | 11 | 607 | 198 |\n| 91 | Essonne | 1 327 467 | 1 487 | 1 120 | 895 | 23,3 | 173 | 814 | 1 520 |\n| 92 | Hauts-de-Seine | 1 651 161 | 2 220 | 1 344 | 997 | 20,2 | 240 | 356 | 2 266 |\n| 93 | Seine-Saint-Denis | 1 675 249 | 1 967 | 1 174 | 1 082 | 4,5 | 225 | 963 | 1 968 |\n| 94 | Val-de-Marne | 1 424 088 | 1 672 | 1 174 | 965 | 31,8 | 148 | 844 | 1 679 |\n| 95 | Val-d'Oise | 1 266 299 | 1 382 | 1 092 | 810 | 31,6 | 126 | 544 | 1 446 |\n| 971 | Guadeloupe | 389 277 | 818 | 2 103 | 523 | 53,1 | 64 | 256 | 848 |\n| 972 | Martinique | 364 916 | 1 204 | 3 299 | 468 | 44,3 | 27 | 2 617 | 1 328 |\n| 973 | Guyane | 288 739 | 645 | 2 233 | 119 | 1,5 | 58 | 704 | 678 |\n| 974 | La Réunion | 880 875 | 1 282 | 1 456 | 712 | 3,8 | 95 | 461 | 1 274 |\n| 976 | Mayotte | 262 895 | 501 | 1 904 | 53 | 0,2 | 0 | 240 | 640 |"
+      ]
+    },
+    {
+      "titre": "Les communes par taille : dépenses et dette",
+      "paragraphes": [
+        "En 2025, une commune de moins de 100 habitants dépense 1 151 euros par habitant. Une commune de 200 à 500 habitants en dépense 740. Ces chiffres portent sur la France métropolitaine.",
+        "Les communes de 20 000 à 50 000 habitants dépensent 1 385 euros par habitant, et leur dette atteint 1 014 euros.",
+        "| Strate démographique, 2025 (€ par habitant, France métropolitaine) | Dépenses réelles de fonctionnement | Recettes réelles de fonctionnement | Équipement brut | Dette | DGF |\n|---|---|---|---|---|---|\n| Moins de 100 habitants | 1 151 | 1 529 | 781 | 660 | 269 |\n| 100 à 200 habitants | 847 | 1 098 | 506 | 570 | 217 |\n| 200 à 500 habitants | 740 | 930 | 420 | 519 | 178 |\n| 500 à 2 000 habitants | 766 | 953 | 399 | 572 | 165 |\n| 2 000 à 3 500 habitants | 882 | 1 079 | 422 | 659 | 163 |\n| 3 500 à 5 000 habitants | 999 | 1 225 | 444 | 717 | 164 |\n| 5 000 à 10 000 habitants | 1 103 | 1 326 | 453 | 774 | 161 |\n| 10 000 à 20 000 habitants | 1 242 | 1 461 | 430 | 827 | 176 |\n| 20 000 à 50 000 habitants | 1 385 | 1 593 | 429 | 1 014 | 204 |\n| 50 000 à 100 000 habitants | 1 516 | 1 763 | 468 | 1 381 | 225 |\n| 100 000 habitants ou plus, hors Paris | 1 356 | 1 557 | 329 | 1 153 | 224 |\nParis est exclue de cette strate en 2025.",
+        "En 2024, les 42 communes de 100 000 habitants et plus concentrent 18,4 milliards de dépenses de fonctionnement, sur 82,8 milliards pour l’ensemble des communes, France entière.",
+        "| Strate démographique, 2024 (France entière, millions d’euros) | Nombre de communes | Dépenses de fonctionnement | Dépenses d’investissement | Dette au 31/12 |\n|---|---|---|---|---|\n| Moins de 100 habitants | 3 285 | 236 | 158 | 138 |\n| 100 à 199 habitants | 5 363 | 657 | 411 | 461 |\n| 200 à 499 habitants | 9 466 | 2 231 | 1 248 | 1 565 |\n| 500 à 1 999 habitants | 11 253 | 8 411 | 4 395 | 6 343 |\n| 2 000 à 3 499 habitants | 2 298 | 5 268 | 2 559 | 3 924 |\n| 3 500 à 4 999 habitants | 996 | 4 144 | 1 821 | 2 990 |\n| 5 000 à 9 999 habitants | 1 227 | 9 454 | 3 729 | 6 507 |\n| 10 000 à 19 999 habitants | 553 | 9 446 | 3 074 | 6 068 |\n| 20 000 à 49 999 habitants | 361 | 15 317 | 4 720 | 10 808 |\n| 50 000 à 99 999 habitants | 91 | 9 243 | 2 917 | 8 113 |\n| 100 000 habitants et plus | 42 | 18 395 | 4 825 | 19 615 |\n| Ensemble des communes | 34 935 | 82 802 | 29 855 | 66 532 |\nLes bornes de strate suivent les fichiers de chaque année : 100 à 199 habitants en 2024, 100 à 200 en 2025. En 2024, Paris est comptée dans la strate des 100 000 habitants et plus, où elle pèse 10,6 milliards de dette sur 19,6."
+      ]
+    },
+    {
+      "titre": "Les grandes villes : 42 communes de plus de 100 000 habitants",
+      "paragraphes": [
+        "Paris compte 2 103 778 habitants en 2026, Marseille 886 040 et Lyon 519 127.",
+        "Dans les comptes 2024, Paris, qui est à la fois commune et département, dépense 9,2 milliards et doit 10,6 milliards, soit 4 939 euros par habitant. La métropole de Lyon, qui exerce aussi des compétences départementales, dépense 2,9 milliards et doit 1,7 milliard.",
+        "Les budgets communaux des autres grandes villes ne sont pas repris, faute de données par commune dans les fichiers consultés : Marseille, Lyon (commune), Toulouse, Nice, Nantes, Montpellier, Strasbourg, Bordeaux et Lille. Seules Paris et la métropole de Lyon figurent, avec leurs chiffres départementaux. Les budgets des métropoles du Grand Paris et d’Aix-Marseille-Provence manquent aussi.",
+        "| Commune (code du département) | Population municipale 2026 |\n|---|---|\n| Paris (75) | 2 103 778 |\n| Marseille (13) | 886 040 |\n| Lyon (69) | 519 127 |\n| Toulouse (31) | 514 819 |\n| Nice (06) | 357 737 |\n| Nantes (44) | 327 734 |\n| Montpellier (34) | 310 240 |\n| Strasbourg (67) | 293 771 |\n| Bordeaux (33) | 267 991 |\n| Lille (59) | 238 246 |\n| Rennes (35) | 230 890 |\n| Toulon (83) | 179 116 |\n| Reims (51) | 177 674 |\n| Saint-Étienne (42) | 173 136 |\n| Le Havre (76) | 166 687 |\n| Villeurbanne (69) | 163 684 |\n| Dijon (21) | 161 830 |\n| Angers (49) | 159 022 |\n| Grenoble (38) | 156 140 |\n| Saint-Denis (974) | 155 634 |\n| Nîmes (30) | 151 839 |\n| Aix-en-Provence (13) | 149 695 |\n| Saint-Denis (93) | 149 077 |\n| Clermont-Ferrand (63) | 146 351 |\n| Le Mans (72) | 146 249 |\n| Brest (29) | 142 346 |\n| Tours (37) | 139 259 |\n| Amiens (80) | 136 449 |\n| Annecy (74) | 132 117 |\n| Limoges (87) | 129 937 |\n| Metz (57) | 122 572 |\n| Perpignan (66) | 121 616 |\n| Boulogne-Billancourt (92) | 119 019 |\n| Besançon (25) | 118 489 |\n| Rouen (76) | 117 662 |\n| Orléans (45) | 116 357 |\n| Montreuil (93) | 111 934 |\n| Caen (14) | 109 400 |\n| Saint-Paul (974) | 108 088 |\n| Argenteuil (95) | 106 130 |\n| Mulhouse (68) | 104 978 |\n| Nancy (54) | 103 671 |\nCe tableau ne donne que les populations ; les finances des villes sont dans les paragraphes ci-dessus."
+      ]
+    },
+    {
+      "titre": "Les intercommunalités : 32,9 milliards de dépenses de fonctionnement en 2024",
+      "paragraphes": [
+        "Les groupements à fiscalité propre (GFP) dépensent 32,9 milliards en fonctionnement en 2024. Les métropoles et les communautés urbaines portent 17,4 milliards de dette, soit plus que les autres types réunis.",
+        "| Type de groupement | Dépenses de fonctionnement 2024 (M€) | Dépenses d’investissement 2024 (M€) | Dette au 31/12/2024 (M€) | Dépenses de fonctionnement 2025 (€ par habitant) | Dette 2025 (€ par habitant) |\n|---|---|---|---|---|---|\n| Métropoles et communautés urbaines | 13 029 | 6 872 | 17 389 | 503 | 786 |\n| Communautés d’agglomération | 11 335 | 4 238 | 9 228 | 476 | 398 |\n| Communautés de communes | 8 585 | 2 718 | 4 246 | 403 | 204 |\n| Ensemble des groupements à fiscalité propre | 32 949 | 13 829 | 30 863 | 461 | 458 |\nPour les communautés de communes, les colonnes 2025 par habitant ne portent que sur celles à fiscalité professionnelle unique (403 et 204 euros) ; celles à fiscalité additionnelle sont à 400 et 149 euros.",
+        "Les 21 métropoles de la liste comptent 18 631 120 habitants au 1er janvier 2026. La métropole de Lyon, présentée avec les départements, n’y figure pas.",
+        "| Métropole | Population au 1er janvier 2026 |\n|---|---|\n| Métropole du Grand Paris | 7 190 408 |\n| Métropole d'Aix-Marseille-Provence | 1 961 169 |\n| Métropole Européenne de Lille | 1 206 167 |\n| Bordeaux Métropole | 865 747 |\n| Toulouse Métropole | 851 402 |\n| Nantes Métropole | 700 869 |\n| Métropole Nice Côte d'Azur | 579 965 |\n| Montpellier Méditerranée Métropole | 528 988 |\n| Eurométropole de Strasbourg | 527 727 |\n| Métropole Rouen Normandie | 509 949 |\n| Rennes Métropole | 489 359 |\n| Grenoble-Alpes-Métropole | 456 596 |\n| Métropole Toulon-Provence-Méditerranée | 456 020 |\n| Saint-Étienne Métropole | 413 083 |\n| Tours Métropole Val de Loire | 306 707 |\n| Orléans Métropole | 303 177 |\n| Clermont Auvergne Métropole | 300 969 |\n| Dijon Métropole | 266 083 |\n| Métropole du Grand Nancy | 260 941 |\n| Metz Métropole | 236 399 |\n| Brest Métropole | 219 395 |",
+        "Les 14 communautés urbaines comptent 3 190 068 habitants.",
+        "| Communauté urbaine | Population au 1er janvier 2026 |\n|---|---|\n| CU Grand Paris Seine et Oise | 442 427 |\n| CU Angers Loire Métropole | 319 672 |\n| CU du Grand Reims | 303 136 |\n| CU Caen la Mer | 285 877 |\n| CU Perpignan Méditerranée Métropole | 283 665 |\n| Le Havre Seine Métropole | 270 812 |\n| CU Le Mans Métropole | 214 788 |\n| CU Limoges Métropole | 210 901 |\n| CU du Grand Poitiers | 202 101 |\n| CU Grand Besançon Métropole | 201 908 |\n| CU de Dunkerque | 194 080 |\n| CU d'Arras | 111 970 |\n| CU Le Creusot Montceau-les-Mines | 91 868 |\n| CU d'Alençon | 56 863 |"
+      ]
+    },
+    {
+      "titre": "La fiscalité locale : 179,3 milliards d’impôts et taxes en 2025",
+      "paragraphes": [
+        "La taxe foncière sur le bâti rapporte 43,1 milliards, dont 40,3 milliards pour les communes. La fraction de TVA atteint 52,7 milliards.",
+        "Les droits de mutation à titre onéreux (DMTO) rapportent 16,7 milliards, soit 18,5 % de plus qu’en 2024. Les départements en perçoivent 11,9 milliards.",
+        "| Impôt, 2025 (M€) | Communes | Groupements à fiscalité propre | Départements | Régions et CTU | Syndicats | Ensemble |\n|---|---|---|---|---|---|---|\n| Taxe foncière sur le bâti | 40 275 | 2 654 | – | – | 184 | 43 113 |\n| Cotisation foncière des entreprises (CFE) | 597 | 7 781 | – | – | 2 | 8 381 |\n| Taxe d’habitation sur les résidences secondaires | 2 140 | 861 | – | – | 12 | 3 013 |\n| Taxe d’enlèvement des ordures ménagères (TEOM) | 570 | 8 586 | – | – | 71 | 9 226 |\n| Fraction de TVA | 1 432 | 14 061 | 20 751 | 16 463 | – | 52 708 |\n| Droits de mutation à titre onéreux (DMTO) | 4 325 | 333 | 11 868 | 177 | – | 16 703 |\n| Taxe intérieure sur les consommations de produits énergétiques (TICPE) | 263 | 114 | 5 201 | 6 356 | 0 | 11 934 |\n| Taxe spéciale sur les conventions d’assurance (TSCA) | 108 | 79 | 10 079 | 151 | – | 10 416 |\n| Versement mobilité | 7 | 4 509 | – | 18 | 1 154 | 5 688 |\n| Cartes grises | 0 | 0 | – | 2 595 | – | 2 595 |\n| Autres impôts et taxes, non détaillés ici (solde calculé) | 6 660 | 3 539 | 2 110 | 2 233 | 1 018 | 15 560 |\n| Total des impôts et taxes | 56 377 | 42 517 | 50 009 | 27 993 | 2 441 | 179 338 |",
+        "Les deux totaux ne portent pas sur le même périmètre. Les 179,3 milliards de ce tableau comprennent les syndicats (2,4 milliards). Les impôts et taxes des recettes de fonctionnement, 167,6 milliards, ne concernent que les budgets principaux, hors syndicats : l’écart restant, d’environ 9,3 milliards, n’est pas détaillé dans les documents consultés. Le tableau arrondit chaque montant, si bien que la somme des colonnes peut différer du total de 1 à 2 millions. La dotation globale de fonctionnement (DGF) atteint 27,2 milliards dans les comptes de 2025, dont 12,7 milliards pour les communes ; la loi de finances 2025 la votait à 27,4 milliards."
+      ]
+    },
+    {
+      "titre": "La dette des collectivités : 175,1 milliards fin 2025, hors syndicats",
+      "paragraphes": [
+        "La dette atteint 175,1 milliards au 31 décembre 2025, pour les budgets principaux hors syndicats (à l’arrondi près). Les communes en portent 68,6 milliards, les intercommunalités 32,9 milliards, les régions et les collectivités uniques 39,1 milliards et les départements 34,6 milliards. Les syndicats en ajoutent 15,7 : avec eux, la dette atteint 190,8 milliards. Consolidée avec les budgets annexes, elle atteint 226,6 milliards.",
+        "Par habitant, la dette 2025 des régions métropolitaines va de 315 euros en Auvergne-Rhône-Alpes à 630 euros dans les Hauts-de-France."
+      ]
+    },
+    {
+      "titre": "Les agents de la fonction publique territoriale : 2 059 867 emplois principaux fin 2024",
+      "paragraphes": [
+        "Au 31 décembre 2024, la fonction publique territoriale compte 2 059 867 emplois principaux. Les fonctionnaires en forment 1 420 007, et les contractuels 556 021. Ces deux groupes, soit 1 976 028 agents, sont les emplois permanents ; les 83 839 autres emplois principaux relèvent d’autres statuts.",
+        "Les communes emploient 1 036 495 agents permanents, les intercommunalités 306 627 et les départements 253 854.",
+        "| Employeur, emplois permanents au 31/12/2024 | Nombre |\n|---|---|\n| Communes | 1 036 495 |\n| Intercommunalités à fiscalité propre | 306 627 |\n| Départements | 253 854 |\n| Régions | 97 325 |\n| Services départementaux d’incendie et de secours (SDIS) | 57 835 |\n| Centres communaux et intercommunaux d’action sociale (CCAS et CIAS) | 118 588 |\n| Syndicats | 66 220 |\n| Autres employeurs (solde calculé avec le total des emplois permanents) | 39 084 |\n| Total des emplois permanents | 1 976 028 |"
+      ]
+    },
+    {
       "titre": "Le chemin de l’argent, de bout en bout",
       "paragraphes": [
         "L’argent public passe par l’État, la sécurité sociale, les collectivités locales et des organismes divers. En 2025, l’ensemble de ces administrations a dépensé 1 714,1 milliards d’euros, soit 25 173 euros par habitant.",
-        "– Les administrations ont perçu 1 562,5 milliards de recettes en 2025, surtout des impôts et des cotisations sociales. Les prélèvements obligatoires, c’est-à-dire impôts et cotisations, atteignent 43,6 % du PIB. Pour l’État seul, l’impôt sur le revenu et la TVA rapportent chacun près de 100 milliards en 2026.\n– Le budget de l’État prévoit 593,9 milliards de dépenses payées en 2026, hors comptes spéciaux. Le premier poste, 145,6 milliards, rend de l’argent aux contribuables : ce sont des remboursements et des dégrèvements d’impôts. Les recettes fiscales de l’État sont présentées nettes de ces remboursements. Viennent ensuite l’enseignement scolaire, avec 89,6 milliards, et la défense, avec 66,5 milliards.\n– La sécurité sociale a son propre budget. La loi de financement, votée en décembre 2025, fixe 684,2 milliards de dépenses pour 2026, hors transferts entre branches. Les dépenses de la branche vieillesse atteignent 310,4 milliards, celles de la branche maladie 271,3 milliards. La plus grande part des soins et des retraites passe par la sécurité sociale, et non par le budget de l’État.\n– Les administrations publiques locales, qui regroupent les communes, les départements et les régions, ont investi 70,7 milliards en 2025.",
+        "– Les administrations ont perçu 1 562,5 milliards de recettes en 2025, surtout des impôts et des cotisations sociales. Les prélèvements obligatoires, c’est-à-dire impôts et cotisations, atteignent 43,6 % du PIB. Pour l’État seul, l’impôt sur le revenu et la TVA rapportent chacun près de 100 milliards en 2026.\n– Le budget de l’État prévoit 593,9 milliards de dépenses payées en 2026, hors comptes spéciaux. Le premier poste, 145,6 milliards, rend de l’argent aux contribuables : ce sont des remboursements et des dégrèvements d’impôts. Les recettes fiscales de l’État sont présentées nettes de ces remboursements. Viennent ensuite l’enseignement scolaire, avec 89,6 milliards, et la défense, avec 66,5 milliards.\n– La sécurité sociale a son propre budget. La loi de financement, votée en décembre 2025, fixe 684,2 milliards de dépenses pour 2026, hors transferts entre branches. Les dépenses de la branche vieillesse atteignent 310,4 milliards, celles de la branche maladie 271,3 milliards. La plus grande part des soins et des retraites passe par la sécurité sociale, et non par le budget de l’État.\n– Les administrations publiques locales, qui regroupent les communes, les départements et les régions, ont investi 70,7 milliards en 2025.\n– Les retraites atteignent 422,2 milliards en 2025, soit 14,1 % du PIB. Les régimes de base en versent 297,9 milliards, et les régimes complémentaires, dont l’Agirc-Arrco (100,9 milliards), une part importante du reste.\n– Les communes, les intercommunalités, les départements et les régions dépensent 209,5 milliards en fonctionnement en 2025, à titre provisoire.\n– Les régions votent 41,0 milliards de budgets pour 2025, et les collectivités doivent 175,1 milliards de dette fin 2025.",
         "Ces montants ne s’additionnent pas, car ils ne couvrent pas le même périmètre. Le budget de l’État, par exemple, ne compte ni la sécurité sociale ni les collectivités.",
         "Sur 100 euros de dépenses publiques en 2025, 41,7 euros vont à la protection sociale : retraites, famille et chômage. La santé en reçoit 15,6 euros.",
         "Les dépenses dépassent les recettes. Pour 100 euros de prélèvements obligatoires, les administrations dépensent 131,4 euros. Les 31,4 euros en plus viennent d’autres recettes et de l’emprunt. L’emprunt en couvre 11,7 euros, qui s’ajoutent à une dette brute de 115,7 % du PIB."
@@ -353,7 +590,11 @@
         "La somme des dix fonctions donne 1 714,2 milliards, contre 1 714,1 milliards publiés : c’est l’effet de l’arrondi.",
         "Les intitulés de programmes viennent des états du budget, où certains accents et certains mots étaient tronqués. Ils ont été corrigés ou complétés. Les montants sont exacts.",
         "L’image vient de Wikimedia Commons : le fichier « Paris 75012 Pont de Bercy Ministère des Finances 20100801.jpg », de besopha, sous licence CC BY-SA 2.0. La licence a été vérifiée sur la page du fichier, et la vignette de 1 280 pixels de large vient de upload.wikimedia.org.",
-        "Ce qui manque ou reste incertain :\n| Élément | Ce qui manque ou reste incertain |\n|---|---|\n| Loi de financement de la sécurité sociale pour 2026, version promulguée | Légifrance bloque l’accès automatisé. Le texte adopté le 16 décembre 2025 a été lu à la place. |\n| Rapport économique, social et financier du projet 2027 | Introuvable dans les pages consultées. La dette et les prélèvements obligatoires viennent de l’article liminaire du projet. |\n| Finances publiques locales de 2026 et 2027 | Le rapport de l’Assemblée nationale est endommagé et n’a pas pu être lu. |\n| Recettes non fiscales de l’État | Le total de 2027 est connu : 16,7 milliards, page 21 du projet. Son détail n’est pas repris ici. |\n| Programmes annuels de performance 2027 | 22 documents sur 46 ont été téléchargés. Les chiffres viennent des états du budget, qui donnent les mêmes montants. |\n| Tableaux détaillés de l’Insee (fichiers tableur) | Non téléchargés, car exclus par les règles d’accès automatique du site. |\n| Sites budget.gouv.fr et vie-publique.fr | Protégés contre l’accès automatisé. Non consultés. |\n| Comptes des collectivités locales par la DGFiP | Non trouvés. |\n| Agents des collectivités et des hôpitaux | Les plafonds d’emplois ne couvrent que l’État et ses opérateurs. Les effectifs territoriaux et hospitaliers manquent. |\n| Nombre d’agents publics et salaires par programme | Non donnés par les documents consultés. |\n| Financement du CAS Pensions hors contribution du budget général | Non détaillé dans les documents consultés. |\n| Part de l’État dans le RSA | Non chiffrée dans les documents consultés. |\n| Dépense intérieure d’éducation 2025 | Chiffre provisoire de la DEPP, appelé à être révisé. |\n| Ondam à périmètre constant | Le taux officiel n’est pas repris. Les variations de ce dossier sont calculées sans ajustement de périmètre. |\n| PIB 2025 en euros | Les pages de l’Insee lues ne donnent pas ce montant. La dette en euros reste une estimation. |\n| Total des emplois de l’État dans la loi 2026 | Deux totaux : 2 016 088 à l’article 147, III, et 2 016 588 dans la répartition de l’article 153. L’écart de 500 n’est pas expliqué. |"
+        "Les chiffres des retraites viennent de cinq sources publiques :\n– le rapport annuel 2026 du Conseil d’orientation des retraites (COR), avec sa synthèse et son fichier de données ;\n– les fiches « Les retraités et les retraites » de la DREES, édition 2026 ;\n– le rapport de la Commission des comptes de la sécurité sociale d’octobre 2026 ;\n– l’annexe REPSS du projet de loi d’approbation des comptes de la sécurité sociale 2025 ;\n– les résultats 2025 de l’Agirc-Arrco : communiqué, présentation de la conférence de presse et chiffres clés 2026.",
+        "Pour les collectivités, les agrégats de 2025 sont provisoires. Ils viennent de la DGCL, dans « Les collectivités locales en chiffres 2026 ».",
+        "Les comptes par région, par département et par commune viennent des comptes de gestion de 2024, définitifs. Les budgets votés de 2025 sont des montants prévus, et non des dépenses réelles.",
+        "Les populations viennent du chapitre 2 de « Les collectivités locales en chiffres 2026 ». Les effectifs de la fonction publique territoriale sont au 31 décembre 2024.",
+        "Ce qui manque ou reste incertain :\n| Élément | Ce qui manque ou reste incertain |\n|---|---|\n| Loi de financement de la sécurité sociale pour 2026, version promulguée | Légifrance bloque l’accès automatisé. Le texte adopté le 16 décembre 2025 a été lu à la place. |\n| Rapport économique, social et financier du projet 2027 | Introuvable dans les pages consultées. La dette et les prélèvements obligatoires viennent de l’article liminaire du projet. |\n| Finances publiques locales de 2026 et 2027 | Le rapport de l’Assemblée nationale est endommagé et n’a pas pu être lu. |\n| Recettes non fiscales de l’État | Le total de 2027 est connu : 16,7 milliards, page 21 du projet. Son détail n’est pas repris ici. |\n| Programmes annuels de performance 2027 | 22 documents sur 46 ont été téléchargés. Les chiffres viennent des états du budget, qui donnent les mêmes montants. |\n| Tableaux détaillés de l’Insee (fichiers tableur) | Non téléchargés, car exclus par les règles d’accès automatique du site. |\n| Sites budget.gouv.fr et vie-publique.fr | Protégés contre l’accès automatisé. Non consultés. |\n| Budgets individuels de neuf grandes villes et de deux métropoles | Non repris : Marseille, Lyon, Toulouse, Nice, Nantes, Montpellier, Strasbourg, Bordeaux, Lille, le Grand Paris et Aix-Marseille-Provence. |\n| Agents des hôpitaux | Les effectifs hospitaliers ne sont pas repris. Les effectifs territoriaux sont donnés au 31 décembre 2024. |\n| Nombre d’agents publics et salaires par programme | Non donnés par les documents consultés. |\n| Financement du CAS Pensions hors contribution du budget général | Pour 2025 seulement : retenues salariales des fonctionnaires (7,5 milliards) et cotisations patronales des autres employeurs (7,1 milliards). Le reste n’est pas détaillé. |\n| Part de l’État dans le RSA | Non chiffrée dans les documents consultés. |\n| Dépense intérieure d’éducation 2025 | Chiffre provisoire de la DEPP, appelé à être révisé. |\n| Ondam à périmètre constant | Le taux officiel n’est pas repris. Les variations de ce dossier sont calculées sans ajustement de périmètre. |\n| PIB 2025 en euros | Les pages de l’Insee lues ne donnent pas ce montant. La dette en euros reste une estimation. |\n| Total des emplois de l’État dans la loi 2026 | Deux totaux : 2 016 088 à l’article 147, III, et 2 016 588 dans la répartition de l’article 153. L’écart de 500 n’est pas expliqué. |\n| Ircantec, rapport financier 2025 | Non trouvé. Ses effectifs (2,1 millions de retraités, 2024) et ses réserves (19,2 milliards, 2025) sont repris plus haut. |\n| RAFP, cotisants et prestations | Non trouvés dans les documents consultés. Seuls l’actif (44,7 milliards), les engagements (36,9 milliards) et le rendement technique (3,89 %) figurent. |\n| Régimes complémentaires des professions libérales | Seules leurs réserves agrégées (39,0 milliards) figurent. |\n| Bas-Rhin, Haut-Rhin et Rhône, comptes 2024 | Les fichiers ne donnent que leur population. |\n| Solde de certains régimes, années 2024 à 2027 | Le solde n’est donné que pour 2025 pour quelques régimes ; « n.d. » signale l’année non publiée. |"
       ]
     }
   ],
@@ -441,6 +682,168 @@
       "auteur": "Insee",
       "date": "en vigueur au 1er janvier 2026",
       "url": "https://insee.fr/fr/statistiques/8680740?sommaire=8681011"
+    },
+    {
+      "titre": "Rapport annuel 2026 du Conseil d’orientation des retraites (COR)",
+      "auteur": "Conseil d’orientation des retraites (COR)",
+      "date": "2026",
+      "url": "https://www.cor-retraites.fr/sites/default/files/2026-07/RA_2026_def.pdf"
+    },
+    {
+      "titre": "Synthèse du rapport annuel 2026 du COR",
+      "auteur": "Conseil d’orientation des retraites (COR)",
+      "date": "juin 2026",
+      "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Synth%C3%A8se_RA_2026.pdf"
+    },
+    {
+      "titre": "Données du rapport annuel 2026 du COR, partie 2 (fichier tableur)",
+      "auteur": "Conseil d’orientation des retraites (COR)",
+      "date": "juin 2026",
+      "url": "https://www.cor-retraites.fr/sites/default/files/2026-06/Donn%C3%A9es_RA2026_P2.xlsx"
+    },
+    {
+      "titre": "Les retraités et les retraites, édition 2026, fiche 1 : les effectifs de retraités de droit direct",
+      "auteur": "DREES",
+      "date": "octobre 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2001%20-%20Les%20effectifs%20de%20retrait%C3%A9s%20de%20droit%20direct.pdf"
+    },
+    {
+      "titre": "Les retraités et les retraites, édition 2026, fiche 3 : les effectifs de retraités de droit dérivé",
+      "auteur": "DREES",
+      "date": "octobre 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2003%20-%20Les%20effectifs%20de%20retrait%C3%A9s%20de%20droit%20d%C3%A9riv%C3%A9.pdf"
+    },
+    {
+      "titre": "Les retraités et les retraites, édition 2026, fiche 5 : le niveau des pensions",
+      "auteur": "DREES",
+      "date": "octobre 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2005%20-%20Le%20niveau%20des%20pensions.pdf"
+    },
+    {
+      "titre": "Les retraités et les retraites, édition 2026, fiche 9 : le niveau de vie des retraités",
+      "auteur": "DREES",
+      "date": "octobre 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2009%20-%20Le%20niveau%20de%20vie%20des%20retrait%C3%A9s.pdf"
+    },
+    {
+      "titre": "Les retraités et les retraites, édition 2026, fiche 10 : les masses financières relatives aux pensions de retraite",
+      "auteur": "DREES",
+      "date": "octobre 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2010%20-%20Les%20masses%20financi%C3%A8res%20relatives%20aux%20pensions%20de%20retraite.pdf"
+    },
+    {
+      "titre": "Les retraités et les retraites, édition 2026, fiche 15 : l’âge moyen de départ à la retraite et son évolution",
+      "auteur": "DREES",
+      "date": "octobre 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2015%20-%20L%E2%80%99%C3%A2ge%20moyen%20de%20d%C3%A9part%20%C3%A0%20la%20retraite%20et%20son%20%C3%A9volution.pdf"
+    },
+    {
+      "titre": "Les retraités et les retraites, édition 2026, fiche 27 : les allocataires du minimum vieillesse",
+      "auteur": "DREES",
+      "date": "octobre 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/RR2026%20-%20Fiche%2027%20-%20Les%20allocataires%20du%20minimum%20vieillesse%20et%20les%20allocations%20vers%C3%A9es.pdf"
+    },
+    {
+      "titre": "Annexe 1 au projet de loi d’approbation des comptes de la sécurité sociale 2025 : rapport d’évaluation des politiques de sécurité sociale (REPSS), retraites 2026",
+      "auteur": "Assemblée nationale",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1113003/file/PLACSS%202025%20Annexe%201%20-%20REPSS%20Retraites%202026.pdf"
+    },
+    {
+      "titre": "Résultats 2025 de l’Agirc-Arrco : communiqué de presse",
+      "auteur": "Agirc-Arrco",
+      "date": "mars 2026",
+      "url": "https://www.agirc-arrco.fr/storage/20260331_CP_Resultats-Agirc-Arrco-2025.pdf"
+    },
+    {
+      "titre": "Résultats 2025 de l’Agirc-Arrco : présentation de la conférence de presse",
+      "auteur": "Agirc-Arrco",
+      "date": "mars 2026",
+      "url": "https://www.agirc-arrco.fr/storage/20260331_Presentation_Conference-de-presse.pdf"
+    },
+    {
+      "titre": "Les chiffres clés de l’Agirc-Arrco, 2026",
+      "auteur": "Agirc-Arrco",
+      "date": "2026",
+      "url": "https://www.agirc-arrco.fr/storage/chiffrAA_2026_VF.pdf"
+    },
+    {
+      "titre": "Les collectivités locales en chiffres 2026, chapitre 1 : les chiffres clés",
+      "auteur": "DGCL",
+      "date": "2026",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/CLC/Chapitre%201%20-%20Les%20chiffres%20cl%C3%A9s%20des%20collectivit%C3%A9s-2026.xlsx"
+    },
+    {
+      "titre": "Les collectivités locales en chiffres 2026, chapitre 2 : les collectivités locales et leur population",
+      "auteur": "DGCL",
+      "date": "2026",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/CLC/Chapitre%202%20-%20Les%20collectivit%C3%A9s%20locales%20et%20leur%20population-2026.xlsx"
+    },
+    {
+      "titre": "Les collectivités locales en chiffres 2026, chapitre 3 : les finances des administrations publiques locales",
+      "auteur": "DGCL",
+      "date": "2026",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/CLC/Chapitre%203%20-%20Les%20finances%20des%20administrations%20publiques%20locales-2026.xlsx"
+    },
+    {
+      "titre": "Les collectivités locales en chiffres 2026, chapitre 4 : les finances des collectivités locales, 2022-2025",
+      "auteur": "DGCL",
+      "date": "2026",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/CLC/Chapitre%204%20-%202026-%20Les%20finances%20des%20collectivit%C3%A9s%20locales-2022-2025.xlsx"
+    },
+    {
+      "titre": "Les collectivités locales en chiffres 2026, chapitre 5 : la fiscalité locale",
+      "auteur": "DGCL",
+      "date": "2026",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/CLC/Chapitre%205%20-%20La%20fiscalit%C3%A9%20locale-2026%20.xlsx"
+    },
+    {
+      "titre": "Les collectivités locales en chiffres 2026, chapitre 6 : transferts financiers",
+      "auteur": "DGCL",
+      "date": "2026",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/CLC/Chapitre%206%20-%20Transferts%20financiers%202026.xlsx"
+    },
+    {
+      "titre": "Les collectivités locales en chiffres 2026, chapitre 8 : la fonction publique territoriale",
+      "auteur": "DGCL",
+      "date": "2026",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2026/CLC/Tableaux%20chapitre%208%20-%20La%20fonction%20publique%20territoriale_2026_sans_liens.xlsx"
+    },
+    {
+      "titre": "Comptes de gestion 2024 des régions et collectivités uniques (tableau PubReg)",
+      "auteur": "DGCL",
+      "date": "2024 (comptes)",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Finances-locales-des-regions-et-ctu/PubReg_CG2024.xlsx"
+    },
+    {
+      "titre": "Comptes de gestion 2024 des départements (tableau PubDept)",
+      "auteur": "DGCL",
+      "date": "2024 (comptes)",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Finances-locales-des-regions-et-ctu/PubDept_CG2024.xlsx"
+    },
+    {
+      "titre": "Budgets primitifs 2025 des départements (tableau PubDept)",
+      "auteur": "DGCL",
+      "date": "2025 (budgets votés)",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2025/PubDept_BP2025.xlsx"
+    },
+    {
+      "titre": "Budgets primitifs 2025 des régions et collectivités uniques (tableau PubReg)",
+      "auteur": "DGCL",
+      "date": "2025 (budgets votés)",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/DESL/2025/PubReg_BP2025.xlsx"
+    },
+    {
+      "titre": "Fiche DGF des communes, 2024 (ficom)",
+      "auteur": "DGCL",
+      "date": "2024",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Finances-locales-des-communes/ficom_2024_v1.xlsx"
+    },
+    {
+      "titre": "Fiche DGF des intercommunalités, 2024 (ficgfp)",
+      "auteur": "DGCL",
+      "date": "2024",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/Finances-locales-des-intercommunalites/ficgfp_2024_V1.xlsx"
     }
   ],
   "inconnus": [
@@ -449,7 +852,7 @@
     "Les finances publiques locales de 2026 et 2027 : le rapport de l’Assemblée nationale est endommagé et n’a pas pu être lu.",
     "Le détail des recettes non fiscales de 2027 n’est pas repris ici. Leur total est de 16,7 milliards, page 21 du projet.",
     "Le nombre d’agents publics par programme.",
-    "Le nombre d’agents des collectivités territoriales et des hôpitaux : les plafonds d’emplois ne couvrent que l’État et ses opérateurs.",
+    "Le nombre d’agents des hôpitaux : les plafonds d’emplois ne couvrent que l’État et ses opérateurs. Les effectifs de la fonction publique territoriale sont donnés au 31 décembre 2024.",
     "La cause de l’écart de 18,8 milliards entre les branches et le total de la sécurité sociale, en 2025. Pour 2026, le total est dit hors transferts entre branches, ce qui explique l’écart.",
     "Le taux de l’Ondam à périmètre constant : le taux officiel n’est pas repris.",
     "Le total des emplois de l’État en 2026 : la loi donne 2 016 088 ETPT à l’article 147, III, et 2 016 588 dans la répartition de l’article 153. L’écart de 500 n’est pas expliqué.",
@@ -457,11 +860,17 @@
     "La dépense intérieure d’éducation de 2025, 199,2 milliards, est un chiffre provisoire.",
     "Les prélèvements au profit des collectivités : le tableau de la page 306 du projet les présente « hors FCTVA », alors que l’article 41 les inclut.",
     "La part de l’État dans le financement du RSA n’est pas chiffrée dans les documents consultés.",
-    "Le financement du CAS Pensions hors contribution du budget général n’est pas détaillé.",
-    "Le détail du programme Service public de l’énergie, 9,6 milliards, n’est pas dans les pages lues."
+    "Le financement du CAS Pensions hors contribution du budget général n’est pas détaillé pour 2026 et 2027.",
+    "Le détail du programme Service public de l’énergie, 9,6 milliards, n’est pas dans les pages lues.",
+    "Les budgets individuels de neuf grandes villes, et ceux des métropoles du Grand Paris et d’Aix-Marseille-Provence, ne sont pas repris.",
+    "Ircantec : aucun rapport financier 2025 n’a été trouvé. Seuls ses effectifs et ses réserves sont connus.",
+    "RAFP : seuls l’actif, les engagements et le rendement sont connus, ni les cotisants ni les prestations.",
+    "Les régimes complémentaires des professions libérales : seules leurs réserves agrégées sont connues.",
+    "Les fichiers de 2024 ne donnent que la population du Bas-Rhin, du Haut-Rhin et du Rhône.",
+    "Pour plusieurs régimes, le solde n’est donné que pour 2025, ou pas du tout."
   ],
-  "tweet": "Où va l’argent public en France ? En 2025, les administrations ont dépensé 1 714 milliards d’euros pour 1 562,5 milliards de recettes. Le budget 2026 de l’État : 593,9 milliards, mission par mission.",
-  "tweetEn": "Where does French public money go? In 2025, public administrations spent 1,714 billion euros for 1,562.5 billion of revenue. The 2026 state budget: 593.9 billion euros, mission by mission.",
-  "tweetLong": "Où va l’argent public en France ?\n\nEn 2025, les administrations publiques (État, sécurité sociale, collectivités locales) ont dépensé 1 714,1 milliards et perçu 1 562,5 milliards. Le déficit atteint environ 152 milliards, soit 5,1 % du PIB.\n\nLe budget de l’État voté pour 2026 prévoit 593,9 milliards de crédits de paiement. Le premier poste, 145,6 milliards, ne paie pas de service : ce sont des remboursements et dégrèvements d’impôts. Viennent ensuite l’enseignement scolaire (89,6 milliards), la défense (66,5), les engagements financiers de l’État (60,3, dont 58,6 de charge de la dette), la recherche (31,6), la solidarité (31,3) et la sécurité (25,8).\n\nLes régimes de base de la sécurité sociale ont eu un déficit de 22,0 milliards en 2025, dont 15,9 pour la maladie. Les administrations publiques locales ont eu un déficit de 15,6 milliards.\n\nLa dette brute atteint 115,7 % du PIB. Pour 100 € de prélèvements obligatoires, les administrations dépensent 131 €.\n\nLe dossier complet, mission par mission, avec les sources et leurs limites.",
-  "tweetLongEn": "Where does public money go in France?\n\nIn 2025, public administrations (state, social security, local authorities) spent 1,714.1 billion euros and received 1,562.5 billion. The deficit reached about 152 billion, or 5.1% of GDP.\n\nThe 2026 state budget, as voted, sets 593.9 billion euros of payment appropriations. The largest item, 145.6 billion, pays no service: it covers tax refunds and reliefs. Next come school education (89.6 billion), defence (66.5), state financial commitments (60.3, including 58.6 of debt charges), research (31.6), social solidarity (31.3) and security (25.8).\n\nSocial security’s basic regimes ran a deficit of 22.0 billion euros in 2025, including 15.9 for health insurance. Local public administrations ran a deficit of 15.6 billion.\n\nGross debt stands at 115.7% of GDP. For every 100 euros of compulsory levies, public administrations spend 131 euros.\n\nThe full file, mission by mission, with its sources and their limits."
+  "tweet": "Où va l’argent public en France ? En 2025, les administrations ont dépensé 1 714 milliards d’euros pour 1 562,5 milliards de recettes. Retraites : 422,2 milliards. Budget 2026 de l’État : 593,9 milliards, mission par mission.",
+  "tweetEn": "Where does French public money go? In 2025, public administrations spent 1,714 billion euros for 1,562.5 billion of revenue. Pensions: 422.2 billion euros. The 2026 state budget: 593.9 billion euros, mission by mission.",
+  "tweetLong": "Où va l’argent public en France ?\n\nEn 2025, les administrations publiques (État, sécurité sociale, collectivités locales) ont dépensé 1 714,1 milliards et perçu 1 562,5 milliards. Le déficit atteint environ 152 milliards, soit 5,1 % du PIB.\n\nLe budget de l’État voté pour 2026 prévoit 593,9 milliards de crédits de paiement. Le premier poste, 145,6 milliards, ne paie pas de service : ce sont des remboursements et dégrèvements d’impôts. Viennent ensuite l’enseignement scolaire (89,6 milliards), la défense (66,5), les engagements financiers de l’État (60,3, dont 58,6 de charge de la dette), la recherche (31,6), la solidarité (31,3) et la sécurité (25,8).\n\nLes retraites atteignent 422,2 milliards en 2025, soit 14,1 % du PIB. Les régimes de base en versent 297,9, et l’Agirc-Arrco 100,9.\n\nLes régimes de base de la sécurité sociale ont eu un déficit de 22,0 milliards en 2025, dont 15,9 pour la maladie. Les administrations publiques locales ont eu un déficit de 15,6 milliards.\n\nLes collectivités locales dépensent 209,5 milliards en fonctionnement et doivent 175,1 milliards de dette. Les régions votent 41,0 milliards pour 2025.\n\nLa dette brute atteint 115,7 % du PIB. Pour 100 € de prélèvements obligatoires, les administrations dépensent 131 €.\n\nLe dossier complet, mission par mission, avec les sources et leurs limites.",
+  "tweetLongEn": "Where does public money go in France?\n\nIn 2025, public administrations (state, social security, local authorities) spent 1,714.1 billion euros and received 1,562.5 billion. The deficit reached about 152 billion, or 5.1% of GDP.\n\nThe 2026 state budget, as voted, sets 593.9 billion euros of payment appropriations. The largest item, 145.6 billion, pays no service: it covers tax refunds and reliefs. Next come school education (89.6 billion), defence (66.5), state financial commitments (60.3, including 58.6 of debt charges), research (31.6), social solidarity (31.3) and security (25.8).\n\nPensions reached 422.2 billion euros in 2025, or 14.1% of GDP. The basic regimes paid 297.9 billion, and the Agirc-Arrco complementary scheme 100.9 billion.\n\nSocial security’s basic regimes ran a deficit of 22.0 billion euros in 2025, including 15.9 for health insurance. Local public administrations ran a deficit of 15.6 billion.\n\nLocal authorities spent 209.5 billion euros on running costs and owe 175.1 billion in debt. The regions voted 41.0 billion for 2025.\n\nGross debt stands at 115.7% of GDP. For every 100 euros of compulsory levies, public administrations spend 131 euros.\n\nThe full file, mission by mission, with its sources and their limits."
 }
