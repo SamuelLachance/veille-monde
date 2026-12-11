@@ -1,0 +1,618 @@
+{
+  "id": "programme-criminel-payeur",
+  "titre": "Programme du criminel payeur",
+  "chapeau": "Le criminel devrait payer à l’État, en plus de sa peine de prison, une amende à la mesure de son crime. Les victimes seraient payées en premier, et le barème serait public. Le programme propose aussi de vendre les prisons et de les confier à des exploitants privés, sous le contrôle de l’État. Mais notre chiffrage donne un résultat contraire à l’idée de départ : le travail en prison rembourse peu.",
+  "date": "2026-12-11",
+  "rubrique": "Justice · Programme",
+  "sections": [
+    {
+      "titre": "L’essentiel",
+      "paragraphes": [
+        "En plus de la prison, le criminel devrait une amende à l’État. Elle suivrait la gravité du crime. En France, elle irait de 8 873 € pour un délit mineur à 532 378 € pour un crime de sang ou sexuel.",
+        "L’amende pourrait être payée en travaux d’intérêt général. Elle pourrait aussi être remboursée pendant la détention, par le travail, si possible dans le métier de la personne détenue. Chaque paiement irait d’abord à la victime, et l’État ne recevrait que le reste.",
+        "Pendant la détention, un travail payé au SMIC coûte à l’État plus qu’il ne rapporte en amende. Les détenus ne remboursent que 5,8 à 13 % de leur dette en prison. En France, la part va de 12 à 13 %. Au Québec provincial, elle va de 6,6 à 7,3 %, et au fédéral, de 5,8 à 6,0 %. L’essentiel est recouvré après la sortie, par les retenues sur les revenus et sur l’impôt négatif.",
+        "Pour le volet pénal, la première année est déficitaire : −245,6 millions d’euros en France au scénario central. Après une vingtaine d’années, le solde atteint +593,3 millions d’euros. Au Québec provincial, la courbe a la même forme, sur des montants plus petits.",
+        "L’effet sur la récidive n’est pas établi. La seule étude recensée, sur le programme américain UNICOR, donne une baisse de 24 %. Elle porte sur des participants volontaires, plus motivés que les autres. Le solde n’en tient pas compte.",
+        "Au Québec, la colonne provinciale suppose une compétence que la province n’a sans doute pas : une amende ajoutée à une peine du Code criminel relève d’Ottawa. Les résultats dépendent aussi de réglages par défaut, que l’auteur peut changer.",
+        "Le programme propose aussi de vendre les prisons, et de les confier à des exploitants privés. En France, l’État garderait la direction, la surveillance et le greffe. Au scénario central, l’exploitant ferait un effort de 540 millions d’euros par an. Le chiffrage affiche un gain de 348 millions pour la première année, mais il compte déjà les intérêts, les gros travaux et les PPP évités, alors que les ventes s’étalent sur dix ans.",
+        "Les deux volets ne s’additionnent pas. Ils chiffrent deux façons d’organiser le même travail en détention."
+      ]
+    },
+    {
+      "titre": "Ce que prévoit le programme",
+      "paragraphes": [
+        "Chaque condamné paierait une amende en plus de sa peine. Elle suivrait la gravité du crime, selon cinq classes, de la moins grave à la plus grave. Le barème serait public. Le juge l’appliquerait en tenant compte de ce que la personne peut payer. Le barème chiffré ici, lui, n’en tient pas compte (voir « Objections : l’insolvabilité »).",
+        "L’amende pourrait être payée en travaux d’intérêt général. Une heure de travail effacerait un SMIC brut horaire de dette, soit 12,02 € en 2026. Le plafond de 400 heures par an reprend le plafond actuel d’une peine de TIG.",
+        "Pendant la détention, le programme vise le travail pour les condamnés, autant que possible dans leur domaine : un métier ou une qualification reconnue. Le salaire serait au moins égal au SMIC, ou au salaire minimum du Québec. Dans son domaine, la personne gagnerait 30 % de plus.",
+        "Le salaire brut est partagé. La moitié va à la victime, puis à l’amende. 15 % forment un pécule de sortie, c’est-à-dire l’épargne remise à la libération. 10 % vont à la famille, et 25 % restent à la personne détenue.",
+        "Rien n’est prélevé pour l’hébergement : le coût de la détention est déjà compté dans l’amende. Le partage ne laisse aucune place aux cotisations sociales. Le dossier ne dit pas si l’impôt négatif est versé pendant la détention, ni si la retenue s’y applique.",
+        "Après la sortie, la dette non payée se rembourse par deux retenues : 20 % des revenus d’activité, et 20 % de l’impôt négatif. Ces retenues durent 20 ans au plus. Le reste s’éteint alors. Le dossier ne dit pas encore si cela vaut aussi pour la dette envers la victime : c’est un point à trancher.",
+        "Le programme ne change pas la durée des peines de prison. Il ajoute une dette, et les moyens de la rembourser."
+      ]
+    },
+    {
+      "titre": "Pourquoi changer la sanction",
+      "paragraphes": [
+        "La sanction financière est faible aujourd’hui. En France, l’amende délictuelle ferme moyenne prononcée à titre principal était de 590 € en 2024. La prison, elle, ne rembourse ni la victime ni l’État.",
+        "Les sommes dues après une condamnation sont mal recouvrées. En France, 41,6 % d’entre elles sont recouvrées un an après leur émission, pour les dossiers pris en charge en 2021. Le recouvrement forcé en récupère 31,5 %, pour les dossiers de 2024.",
+        "Les victimes attendent aussi. En 2025, le fonds de garantie français, le FGTI, a versé 495 millions d’euros d’indemnités. Il n’a recouvré que 89 millions auprès des responsables. Ces deux montants ne donnent pas le taux final : à terme, le fonds récupère environ 35 % de ce qu’il verse, après environ 25 ans.",
+        "En France, les personnes libérées en 2025 ont passé 10,6 mois sous écrou en moyenne. Une détention de cette durée laisse peu de temps pour une formation qualifiée. Le modèle suppose pourtant un travail dès le premier jour, 25 heures par semaine.",
+        "Les prisons françaises sont surpeuplées : la densité carcérale globale atteint 144,3 % au 1er novembre 2026. Le travail occupe les détenus, mais il ne règle pas ce problème à lui seul. Le modèle chiffre les ateliers et les surveillants, pas les locaux. Le scénario prudent suppose des constructions."
+      ]
+    },
+    {
+      "titre": "Ce que chacun y gagne : les victimes d’abord",
+      "paragraphes": [
+        "Chaque paiement irait d’abord à la victime, ou au fonds qui l’a indemnisée : le FGTI en France, l’IVAC au Québec. L’État ne serait payé qu’ensuite. Au Québec, l’IVAC, qui indemnise les victimes d’actes criminels, a versé plus de 437 millions de dollars de prestations en un an, selon son rapport 2024-2025. Le dossier ne dit pas si ces fonds survivent à la suppression des prestations. Or le programme fiscal supprime l’IVAC, qui vaut 0,51 milliard de dollars en 2025-2026 : les deux programmes ne peuvent pas tenir ensemble.",
+        "Le tableau donne ce que reçoivent les victimes, au scénario central, chaque année. Les montants sont en millions d’euros pour la France et en dollars canadiens pour le Québec :\n| Victimes, scénario central | France (M€) | Québec provincial (M$) | Pénitenciers fédéraux, part du Québec (M$) |\n|---|---|---|---|\n| Payé pendant la détention | 197,6 | 14,1 | 13,4 |\n| Payé après la sortie, première année | 15,6 | 6,3 | 0,4 |\n| Total, première année | 213,2 | 20,4 | 13,8 |\n| Total, après une vingtaine d’années | 246,0 | 22,6 | 16,6 |",
+        "Ces montants reposent sur un dommage moyen par condamné que le registre ne donne pas. Le dossier retient 500 € en classe 1, et 50 000 € en classe 5. Ce sont des hypothèses."
+      ]
+    },
+    {
+      "titre": "Ce que chacun y gagne : les contribuables",
+      "paragraphes": [
+        "La première année, l’État dépense plus qu’il ne reçoit. Au scénario central, le solde est de −245,6 millions d’euros en France, et de −22,7 millions de dollars au Québec provincial.",
+        "Pour les pénitenciers fédéraux, seule la part du Québec est comptée. Elle est estimée à 22 %, faute de chiffre dans le registre. Son solde de la première année est de −25,0 millions de dollars.",
+        "Après une vingtaine d’années, le solde devient positif : +593,3 millions d’euros en France, et +100,7 millions de dollars au Québec provincial. Au fédéral, il reste proche de zéro, à −4,0 millions de dollars.",
+        "Ces soldes de première année supposent que les détenus déjà condamnés paient aussi. Mais une peine nouvelle ne vaut, en droit, que pour les infractions commises après la loi. La montée en charge réelle serait donc plus lente.",
+        "Une partie du gain vient de l’impôt négatif. En France, la retenue sur ce versement rapporte 285,9 millions d’euros par an. C’est une dépense en moins pour l’État, pas une recette nouvelle.",
+        "Sans cette retenue, le solde permanent tomberait à environ +307 millions d’euros. Les retenues après la sortie rapportent 891,9 millions d’euros par an. L’amende payée en détention n’en rapporte que 149,1.",
+        "Le résultat dépend beaucoup des hypothèses. En France, le solde après une vingtaine d’années va de +169,1 millions d’euros, dans le scénario prudent, à +1 020,7 millions, dans le scénario favorable. Au Québec provincial, il va de +63,5 à +140,4 millions de dollars. Au fédéral, de −20,6 à +25,3 millions.",
+        "Sans hausse de la paie, l’amende et les retenues donneraient +825,6 millions d’euros en France. Le scénario central de la réforme en donne 593,3 : il coûte donc environ 232 millions par an au solde de l’État."
+      ]
+    },
+    {
+      "titre": "Ce que chacun y gagne : les détenus qui veulent se réinsérer",
+      "paragraphes": [
+        "Un détenu qui travaille reçoit un salaire, et peut apprendre un métier. Au scénario central, il travaille 25 heures par semaine, pendant 46 semaines. Son salaire moyen est de 12,92 € de l’heure en France. Cela fait environ 14 860 € brut par an.",
+        "Le partage se fait ainsi, en euros par an, en France et au scénario central :\n| Part du salaire brut | Montant par an |\n|---|---|\n| Victime, puis amende (50 %) | 7 430 € |\n| Pécule de sortie (15 %) | 2 229 € |\n| Famille (10 %) | 1 486 € |\n| Reste au détenu (25 %) | 3 715 € |",
+        "Le pécule sert aux premiers mois après la libération. La part laissée au détenu paie la cantine et le téléphone pendant la détention.",
+        "Le travail dans son domaine rapporte davantage, puisqu’il est payé 30 % de plus. Il apprend aussi un métier utile à la sortie, par exemple dans le bâtiment, la maintenance ou l’informatique.",
+        "Le dossier ne dit pas qui paie les 30 % de plus : l’État dans les ateliers publics, l’entreprise chez un concessionnaire privé. Il ne dit pas non plus comment une personne entre dans son métier.",
+        "Le registre ne dit pas combien de détenus ont déjà un métier. Le dossier retient 25 % de travailleurs dans leur domaine au scénario central, avec une fourchette de 15 % à 35 %."
+      ]
+    },
+    {
+      "titre": "Comment l’amende est calculée",
+      "paragraphes": [
+        "L’amende a deux parties. La première est le coût de la détention : le coût d’une journée, multiplié par la durée moyenne de la peine de la classe. La seconde est un forfait de gravité.",
+        "Pour la classe 5, le coût de la détention représente 472 378 € sur 532 378 €, soit 89 %. Le forfait ajoute une seconde fois la gravité, qui a déjà fixé la durée de la peine.",
+        "En 2024, une journée de détention coûtait 129,33 € en France, selon le registre. Le forfait va de 1 000 € à 60 000 € selon la classe.",
+        "Au Québec, le calcul part d’une dépense de 348,26 $ par personne incarcérée et par jour. Ce chiffre est un majorant, car il inclut la probation. Le dossier n’en retient que 80 %, soit 278,61 $. Au fédéral, le coût moyen est de 428 $ par jour.",
+        "Le forfait québécois vaut 1,5 fois le forfait français. C’est un réglage par défaut. Le salaire minimum québécois, 16,35 $ de l’heure, vient du volet fiscal : le registre pénal ne le donne pas, et sa valeur de 2026 reste à confirmer. En France, il est de 12,02 € de l’heure. Le rapport est de 1,36, un peu moins que 1,5 (sans conversion de change). Le forfait va de 1 500 $ à 90 000 $.",
+        "Le tableau donne l’amende par classe, en France, au scénario central :\n| Classe | Détention retenue | Amende | Dette payée en détention (si elle travaille) | Dette payée en vingt ans |\n|---|---|---|---|---|\n| 1 Délit mineur | 2 mois | 8 873 € | 13,2 % | 100 % |\n| 2 Délit | 6 mois | 28 619 € | 12,1 % | 100 % |\n| 3 Délit grave | 18 mois | 85 857 € | 12,1 % | 47,5 % |\n| 4 Crime | 60 mois | 266 189 € | 13,0 % | 24,3 % |\n| 5 Crime de sang ou sexuel | 120 mois | 532 378 € | 12,8 % | 18,3 % |",
+        "Au Québec, les prisons provinciales reçoivent les peines de moins de deux ans, et le fédéral celles de deux ans ou plus. Les niveaux de gravité ne reprennent pas les catégories légales canadiennes, comme l’acte criminel ou la procédure sommaire. Le tableau donne l’amende par classe. Un tiret signifie que la classe ne relève pas de ce régime :\n| Classe | Prison provinciale : détention retenue | Amende provinciale | Pénitencier fédéral : détention retenue | Amende fédérale |\n|---|---|---|---|---|\n| 1 Léger | 0,75 mois (environ 23 jours) | 7 860 $ | – | – |\n| 2 Moyen | 2,5 mois | 28 700 $ | – | – |\n| 3 Grave | 8 mois | 90 341 $ | 28 mois | 387 263 $ |\n| 4 Très grave | – | – | 60 mois | 826 635 $ |\n| 5 Le plus grave | – | – | 120 mois | 1 653 270 $ |",
+        "La dette est la somme des dommages dus à la victime et de l’amende. Une personne qui travaille rembourse, pendant sa détention, 12 à 13 % de cette dette en France. Au Québec, la part est de 6,6 à 7,3 % en prison provinciale, et de 5,8 à 6,0 % au fédéral.",
+        "Plus la classe est haute, plus la dette dépasse ce que le travail peut rembourser. En France, les classes 3, 4 et 5 ne sont pas soldées en vingt ans. Au Québec provincial, la classe 3 n’est payée qu’à 57,9 % en vingt ans : il faudrait 36,5 ans pour la solder. Au fédéral, elle n’est payée qu’à 18,8 % en vingt ans."
+      ]
+    },
+    {
+      "titre": "Aujourd’hui, un travail mal payé et peu répandu",
+      "paragraphes": [
+        "Selon le registre, la paie en France va de 20 % à 33 % du SMIC au service général, et atteint au moins 45 % en production. Le service général regroupe les tâches d’entretien de la prison, comme la cuisine ou le nettoyage. Au Québec, un règlement fixe la paie à 35 % du salaire minimum.",
+        "Au fédéral, la rétribution maximale est de 6,90 $ par jour. Depuis le 11 septembre 2023, le fédéral ne retient plus 30 % de la paie pour la nourriture, le logement et le téléphone. Une mise à jour de la commissaire du Service correctionnel, datée du 5 septembre 2023, l’annonce.",
+        "En France, 31 % des personnes détenues depuis début 2023 ont eu, à un moment, un travail pénitentiaire rémunéré. Ce chiffre vient d’une réponse ministérielle de 2026. La part qui travaille à un instant donné n’est pas dans le registre. Le modèle traite pourtant ce chiffre comme un taux d’emploi à un instant donné.",
+        "Au Québec, le Fonds de soutien à la réinsertion sociale recensait 514 postes rémunérés en 2022. Le modèle rapporte ces postes à 5 378 personnes détenues en 2024-2025, prévenus compris, alors qu’il exclut les prévenus ailleurs. Rapportés aux 1 998 condamnés de 2024-2025, ces postes donneraient environ 26 %. Les années diffèrent aussi.",
+        "Le modèle porte le salaire au SMIC, ou au salaire minimum au Québec. Il vise une part de 60 à 80 % des condamnés au travail. Son point de départ est de 31 % en France et de 9,6 % au Québec provincial."
+      ]
+    },
+    {
+      "titre": "Après la sortie : retenues et impôt négatif",
+      "paragraphes": [
+        "Après la sortie, la dette non payée se rembourse par deux retenues : 20 % des revenus d’activité, et 20 % de l’impôt négatif. Ces retenues durent 20 ans au plus.",
+        "L’impôt négatif verse la moitié de l’écart entre le revenu et le seuil de pauvreté. Ce seuil est de 16 044 € par an pour une personne seule en France. Pour une personne sans revenu, la retenue ramène le versement de 8 022 € à 6 418 € par an, soit 80 % du montant. Cela fait 535 € par mois.",
+        "Sous le seuil, un sortant qui travaille perd 60 % de chaque euro gagné. Le retrait de l’impôt négatif fait 40 % après la retenue, et la retenue sur les revenus fait 20 %.",
+        "Au-dessus du seuil, il en perd 45 % : 25 % d’impôt au taux unique du programme fiscal, et 20 % de retenue. Un taux si élevé peut pousser au travail non déclaré. Le dossier ne mesure pas cet effet.",
+        "Le modèle suppose qu’un sortant sur deux a un emploi déclaré, pour 17 000 € par an, et que 65 % de la retenue théorique est effectivement encaissée. Dans le scénario central, la retenue rapporte en moyenne 1 626 € par an, dont 521 € d’impôt négatif. Sur vingt ans, cela fait au plus 32 529 € par personne en France, et 50 748 $ au Québec provincial."
+      ]
+    },
+    {
+      "titre": "Les travaux d’intérêt général pour le solde",
+      "paragraphes": [
+        "Le solde peut aussi être payé en travaux d’intérêt général. Une heure efface un SMIC brut horaire de dette, soit 12,02 € en 2026. Ces heures ne remboursent que la part de l’État. Au scénario central, la victime est payée surtout pendant la détention : après la sortie, elle ne reçoit encore que 15,6 millions d’euros la première année.",
+        "Le travail ne peut pas non plus éteindre une dette envers la victime, car il rapporte à l’État et non à elle.",
+        "Le tableau donne les heures nécessaires pour effacer le solde de l’amende après la sortie, en France et au scénario central :\n| Classe | Solde de l’amende à la sortie | Heures de TIG | Années à 400 heures par an |\n|---|---|---|---|\n| 1 Délit mineur | 8 135 € | 677 | 1,7 |\n| 2 Délit | 26 904 € | 2 238 | 5,6 |\n| 3 Délit grave | 80 712 € | 6 715 | 16,8 |\n| 4 Crime | 249 040 € | 20 719 | 51,8 |\n| 5 Crime de sang ou sexuel | 508 079 € | 42 269 | 105,7 |",
+        "Pour les crimes, les travaux d’intérêt général ne suffisent pas. Une dette de classe 4 demanderait plus de cinquante ans, à 400 heures par an.",
+        "Au Code criminel, le paiement d’une amende par des travaux existe déjà, à l’article 736, dans un programme provincial. En France, le TIG est déjà une peine. Il suppose en principe l’accord de la personne condamnée, et le programme en ferait un mode de paiement.",
+        "Au Québec, le programme de travaux compensatoires est progressif. Pour une dette de 12 500 $, il exige 442 heures, soit 28,28 $ de l’heure en moyenne. Au salaire minimum de 16,35 $, la même dette exigerait 765 heures. Le programme en demande 442, soit 1,73 fois moins."
+      ]
+    },
+    {
+      "titre": "Réglages par défaut et contrôle de l’État",
+      "paragraphes": [
+        "Les réglages suivants sont des choix par défaut. L’auteur peut les changer :\n| Réglage | Valeur par défaut |\n|---|---|\n| Victimes d’abord | Chaque paiement éteint d’abord la dette envers la victime, ou envers le fonds qui l’a indemnisée (FGTI en France, IVAC au Québec), puis l’amende due à l’État |\n| Barème | Coût d’une journée de détention × durée moyenne de la classe, plus un forfait de gravité |\n| Forfaits en France, classes 1 à 5 | 1 000 / 5 000 / 15 000 / 30 000 / 60 000 € |\n| Forfaits au Québec, classes 1 à 5 | 1 500 / 7 500 / 22 500 / 45 000 / 90 000 $, soit 1,5 fois les forfaits français |\n| Salaire en détention | 100 % du SMIC, ou du salaire minimum au Québec ; + 30 % pour un détenu qui travaille dans son domaine |\n| Partage du salaire brut | 50 % à la victime puis à l’amende ; 0 % pour l’hébergement ; 15 % pécule de sortie ; 10 % famille, ou pécule à défaut ; 25 % détenu |\n| Après la sortie | 20 % des revenus et 20 % de l’impôt négatif, pendant 20 ans au plus |\n| Travaux d’intérêt général | 1 heure = 1 SMIC ou 1 salaire minimum horaire ; 400 heures par an au plus |\n| Vente des prisons | Prix du marché sous zonage pénitentiaire ; décote de 10 à 20 % ; ventes étalées sur dix ans |\n| Prix de journée | Appel d’offres par lot ; plafond au coût public actuel des fonctions confiées ; place vide non payée |\n| Loyer | Payé par l’exploitant avec ses gains d’efficacité ; le prix de journée ne l’augmente pas |\n| Travail sous contrat | Primes et pénalités selon le taux d’emploi et la part de détenus qui travaillent dans leur domaine |\n| Fonctions confiées | Hôtellerie, restauration, maintenance, travail et formation ; en France, direction, surveillance et greffe restent publics |\n| Transition du personnel | Fonds de transition pris sur le produit net des ventes, dans la limite de 50 % |",
+        "Le contrôle par l’État s’appuie sur des organes qui existent déjà. En France :\n– l’agence du travail d’intérêt général et de l’insertion professionnelle (ATIGIP) ;\n– le juge de l’application des peines ;\n– le Trésor public ;\n– l’inspection du travail ;\n– le Contrôleur général des lieux de privation de liberté.\nAu Québec et au Canada :\n– le Fonds de soutien à la réinsertion sociale ;\n– le Bureau des infractions et amendes ;\n– le Protecteur du citoyen ;\n– l’Enquêteur correctionnel.\nPour le travail en détention, le dossier ne prévoit ni audit, ni recours, ni publication des comptes. Pour la privatisation, il n’ajoute aucun organisme indépendant : les contrôles sont faits par l’État, sauf l’expert qui fixe le prix de réserve des ventes."
+      ]
+    },
+    {
+      "titre": "Ce que ça coûte et ce que ça rapporte",
+      "paragraphes": [
+        "Le tableau donne le scénario central, en millions, par an. Les montants du Québec sont en dollars canadiens, sans conversion. Pour les pénitenciers fédéraux, seule la part du Québec est comptée, estimée à 22 %. Les ventes des ateliers publics couvrent 50 % de leurs salaires au scénario central, ce qui réduit le coût pour l’État.\n| Poste, en millions par an | France (€) | Québec provincial ($) | Pénitenciers fédéraux, part du Québec ($) |\n|---|---|---|---|\n| Salaires supplémentaires payés par l’État, ventes déduites | 289,6 | 13,8 | 23,0 |\n| Encadrement supplémentaire | 95,3 | 7,2 | 10,1 |\n| Ateliers, amortissement annuel | 17,3 | 1,2 | 1,7 |\n| Formation au poste | 45,4 | 10,3 | 0,8 |\n| Coût total | 447,7 | 32,6 | 35,6 |\n| Amende payée en détention, part de l’État | 149,1 | 0 | 9,6 |\n| Après la sortie, première année | 53,0 | 9,8 | 0,9 |\n| Solde pour l’État, première année | −245,6 | −22,7 | −25,0 |\n| Après la sortie, régime permanent | 891,9 | 133,2 | 21,9 |\n| Dont retenue sur l’impôt négatif | 285,9 | 41,1 | 6,8 |\n| Solde pour l’État, après une vingtaine d’années | +593,3 | +100,7 | −4,0 |\n| Investissement initial dans les ateliers, hors solde | 260,0 | 18,1 | 25,1 |",
+        "Au Québec provincial, les victimes absorbent tout ce que le travail rapporte pendant la détention : l’amende reçoit donc 0. Le solde se lit ainsi : l’amende payée en détention et les retenues après la sortie, moins le coût total. Les totaux peuvent différer de 0,1 à cause des arrondis.",
+        "Pendant la détention, l’État verse 289,6 millions d’euros de salaires supplémentaires en France. Il ne reçoit que 149,1 millions d’euros d’amende. Le travail payé au SMIC coûte donc plus qu’il ne rapporte en amende.",
+        "Pour le service général et les ateliers publics, c’est l’État qui paie ces salaires. L’argent versé aux victimes pendant la détention vient donc, pour une grande part, du budget de l’État. Seuls les salaires des entreprises privées et les ventes apportent de l’argent nouveau.",
+        "Plus il y a de détenus au travail, moins le solde est élevé. En France, le solde après une vingtaine d’années passe de +800,2 millions d’euros au taux de 31 % à +593,3 millions au taux de 70 %. Chaque emploi de plus coûte un salaire à l’État, et la victime est payée avant lui sur chaque salaire. Pendant la détention, le total payé aux victimes et à l’État passe de 153,5 à 346,7 millions d’euros.",
+        "Au Québec provincial, le solde passe de 127,9 à 100,7 millions de dollars entre 9,6 % et 70 % de détenus au travail. Au fédéral, il passe de +16,1 à −4,0 millions entre 18,7 % et 70 %.",
+        "Le taux de 18,7 % ne compte que les détenus de CORCAN : 2 770 sur 14 837. Le dossier retient aussi que 80 % des détenus fédéraux touchent déjà une rétribution. La cible de 70 % est donc inférieure au taux fédéral actuel, et la réforme réduirait le nombre de travailleurs, de 2 611 à 2 285."
+      ]
+    },
+    {
+      "titre": "Le travail en détention rembourse peu : les réglages qui font monter la part remboursée",
+      "paragraphes": [
+        "Le chiffrage montre le problème sans détour : les salaires supplémentaires coûtent 289,6 millions d’euros par an, et l’amende payée en détention ne rapporte que 149,1 millions.",
+        "Les détenus ne remboursent que 5,8 à 13 % de leur dette en prison. L’essentiel vient après la sortie. En régime permanent, les retenues sur les revenus et sur l’impôt négatif rapportent 891,9 millions d’euros par an.",
+        "Plusieurs réglages font monter la part remboursée, et chacun a un coût. Le tableau compare les niveaux de salaire en France, pour un crime de classe 4, au scénario central. Le taux d’emploi est de 31 % sur la première ligne, et de 70 % sur les autres :\n| Niveau de salaire | Salaire horaire | Part de la dette payée en détention, classe 4 | Solde permanent de l’État (M€) |\n|---|---|---|---|\n| Aujourd’hui, salaire actuel | 4,25 € | 2,9 % | 825,6 |\n| 45 % du minimum | 5,41 € | 5,4 % | 634,6 |\n| 100 % du minimum, sans supplément | 12,02 € | 12,1 % | 596,0 |\n| Réforme : 25 % des détenus dans leur domaine, en moyenne | 12,92 € | 13,0 % | 593,3 |\n| 100 % plus 30 % pour tous dans leur domaine | 15,63 € | 15,7 % | 585,0 |",
+        "Passer de 45 % à 100 % du minimum plus que double la part remboursée en détention. Le solde permanent de l’État baisse dans le même mouvement.",
+        "Le supplément de 30 % pour un travail dans son domaine fait monter la part remboursée de 12,1 % à 15,7 %. Le solde permanent passe alors de 596,0 à 585,0 millions d’euros.",
+        "Trois autres réglages jouent aussi :\n– Plus de détenus au travail rembourse davantage, mais chaque emploi coûte un salaire à l’État. Au taux d’emploi de 31 %, le solde après une vingtaine d’années vaut 800,2 millions d’euros. Au taux d’emploi de 70 %, il tombe à 593,3 millions.\n– Un barème plus bas ferait monter la part remboursée, car la même paie couvrirait une plus grande partie de la dette. Mais l’État recouvrerait moins au total. Le coût de détention pèse lourd : 89 % de l’amende de classe 5.\n– Un partage plus lourd rembourserait davantage pendant la détention, mais laisserait moins au détenu. Le dossier ne chiffre pas ce cas."
+      ]
+    },
+    {
+      "titre": "Comment les prisons seraient vendues et confiées",
+      "paragraphes": [
+        "Le modèle reprend celui des écoles et des hôpitaux. L’État vend les bâtiments, puis confie le quotidien à un exploitant privé. Il paie à la journée de détention, et il garde le contrôle.",
+        "Les bâtiments seraient vendus au prix du marché, sous un zonage pénitentiaire qui garantit que l’usage reste la détention. Les ventes seraient étalées sur dix ans, par lots régionaux, pour ne pas faire baisser les prix. Un expert indépendant fixerait le prix de réserve, c’est-à-dire le prix minimal accepté.",
+        "La décote serait de 15 % au scénario central. Elle varierait de 20 % dans le scénario prudent à 10 % dans le scénario favorable. Le prix de vente serait donc inférieur à la valeur de marché.",
+        "L’État paierait l’exploitant à la journée de détention, par lot d’établissements, après un appel d’offres. Le prix ne dépasserait jamais le coût public actuel des fonctions confiées. Une place vide ne serait pas payée. Au-delà de la capacité prévue au contrat, la surpopulation serait payée au prix marginal, celui d’une place de plus.",
+        "Le loyer est payé par les gains d’efficacité de l’exploitant, qui le verse à l’investisseur propriétaire. Le prix de journée n’augmente pas pour couvrir le loyer. Le loyer couvre le taux de la dette, une prime pour l’investisseur et les gros travaux, que l’État ne paierait plus.",
+        "L’exploitant organise le travail des détenus : service général, ateliers et concessions, au salaire fixé par le programme. Des primes et des pénalités sur le prix de journée dépendent du taux d’emploi, et de la part des détenus qui travaillent dans leur domaine.",
+        "L’État contrôle directement l’exploitant. Il inspecte, audite le contrat et peut reprendre l’établissement sur-le-champ. Aucun organisme indépendant n’intervient, sauf l’expert qui fixe le prix de réserve. En 2018, après une inspection, le ministère britannique de la Justice a repris la prison de Birmingham. Elle était confiée au groupe G4S."
+      ]
+    },
+    {
+      "titre": "La limite juridique : ce que l’État garde",
+      "paragraphes": [
+        "En France, la loi exclut de la délégation la direction, la surveillance et le greffe. Cette règle date de la loi du 22 juin 1987, modifiée en 2002. La loi pénitentiaire de 2009 reprend cette règle.",
+        "En 2002, le Conseil constitutionnel a jugé que les tâches liées aux missions de souveraineté ne peuvent pas être déléguées. Céder la garde exigerait une révision de la Constitution. Au minimum, il faudrait un revirement de cette jurisprudence.",
+        "Concrètement, l’exploitant ne couvre que l’hôtellerie, la restauration, la maintenance, le travail, la formation et les fonctions administratives et techniques. Sur les 129,33 € d’une journée de détention en 2024, il peut en reprendre 41 à 49 €. Le reste, surtout la surveillance, reste public.",
+        "Au Québec, le cadre juridique reste à vérifier. Le programme suppose que le privé peut assurer la garde, tandis que la direction, le greffe, la discipline et les contrôles resteraient à l’État. Le site LégisQuébec refuse l’accès à la loi sur le système correctionnel. Un juriste doit confirmer ce point.",
+        "Les pénitenciers fédéraux, où vont les peines de deux ans ou plus, relèvent d’Ottawa. Le modèle ne les chiffre pas.",
+        "L’Ontario offre un précédent. Le centre de Penetanguishene a été exploité par le privé pendant un contrat de cinq ans, puis il est revenu au public en novembre 2006. Le rapport 2008 du vérificateur général de l’Ontario indique une hausse de 55 % de l’absentéisme l’année suivant ce retour. Aucune évaluation officielle le comparant à un centre public n’est publiée en ligne."
+      ]
+    },
+    {
+      "titre": "Ce que coûte la privatisation, et ce qu’elle rapporte",
+      "paragraphes": [
+        "Le chiffrage porte sur les 185 établissements français et sur les prisons provinciales du Québec. Les pénitenciers fédéraux sont exclus. Chaque valeur existe en trois cas : bas, central et haut. Le bas est le plus prudent.",
+        "Le tableau donne les montants. Les lignes de loyer, d’effort et d’intérêts sont annuelles, en régime établi, une fois les ventes terminées :\n| Poste | France, bas (M€) | France, central (M€) | France, haut (M€) | Québec, bas (M$) | Québec, central (M$) | Québec, haut (M$) |\n|---|---|---|---|---|---|---|\n| Valeur de marché | 4 500 | 6 000 | 7 500 | 996 | 1 328 | 1 660 |\n| Recettes de la vente (décote de 20, 15 et 10 %) | 3 600 | 5 100 | 6 750 | 797 | 1 129 | 1 494 |\n| Intérêts économisés par an | 71,9 | 132,7 | 214,1 | 27,9 | 45,2 | 67,2 |\n| Loyer : taux de la dette, prime et gros travaux | 383 | 510 | 638 | 95 | 126 | 158 |\n| Effort demandé à l’exploitant : loyer et rabais | 383 | 540 | 703 | 95 | 133 | 176 |\n| Effort par journée de détention (€ en France, $ au Québec) | 11,45 | 16,17 | 21,05 | 48 | 68 | 90 |\n| Effort en part du coût total d’une journée | 8,9 % | 12,5 % | 16,3 % | 14,4 % | 20,3 % | 26,8 % |\n| Effort en part du coût des fonctions confiées | 27,6 % | 35,7 % | 42,9 % | 36,0 % | 36,9 % | 38,3 % |",
+        "L’effort demandé à l’exploitant doit venir des gains d’efficacité : le prix de journée ne monte pas pour couvrir le loyer.",
+        "En 2014, une journée de détention coûtait 92,20 € en gestion déléguée, contre 101,45 € en gestion publique. En euros de 2024, l’écart vaut 11,80 € par journée.",
+        "En France, l’effort vaut 16,17 € par journée au scénario central, soit 1,4 fois cet écart. Sur l’année, l’effort total de 540 millions d’euros vaut 2,7 fois le gain attendu. Ce gain, de 197 millions au central, n’existe que si les journées encore en gestion publique rejoignent le coût de la gestion déléguée.",
+        "L’exploitant ne peut trouver cet effort que sur environ 45 € par journée, car le reste, surtout la surveillance, le greffe et la direction, reste public. Appliqué à toutes les journées, cet écart de 11,80 € ne financerait le loyer qu’au scénario bas. Au central, l’effort par journée atteint 16,17 €, au-dessus de cet écart.",
+        "Au Québec, l’effort vaut 20,3 % du coût total d’une journée au central, contre 12,5 % en France. La garde étant confiée à l’exploitant, la part est plus lourde. Rapportée aux fonctions qu’il gère, l’effort reste voisin : 36,9 % au Québec, 35,7 % en France. Les ratios québécois reposent sur 335 $ par journée et 5 378 personnes détenues, prévenus compris. Le volet pénal retient 278,61 $ et 1 998 condamnés : les deux bases ne sont pas les mêmes.",
+        "Au Québec, l’effort reste au-dessus de l’écart français de 9,1 %, et sous le repère britannique de 29,0 % en coût direct.",
+        "Les repères étrangers ne servent pas au calcul. Ils sont donnés pour comparaison :\n– Royaume-Uni, 2024-2025 : dans le modèle « Manage & Maintain », l’exploitant privé gère un bâtiment public loué. Son coût direct est inférieur de 29,0 % à celui du public, et son coût global, de 38,9 %. Le ministère juge ces écarts difficiles à comparer.\n– États-Unis, 2011-2014 : le coût annuel par détenu est inférieur de 7,9 % en prison sous contrat, par rapport au Bureau fédéral des prisons. L’inspection générale du ministère de la Justice n’en tire aucune conclusion.",
+        "Dans son texte, la réponse ministérielle de 2014 inverse les deux montants de journée. Son tableau, lui, est cohérent : c’est lui qui sert de référence ici.",
+        "Le solde pour l’État reste positif dans les trois scénarios, en France comme au Québec. Les économies viennent des intérêts évités, des gros travaux que l’État ne paie plus, du rabais de l’appel d’offres et des paiements évités de partenariats public-privé (PPP).",
+        "Le tableau donne le solde de l’État par année, pour chaque scénario. L’an 1 compte déjà les intérêts, les gros travaux et les PPP évités, comme si les ventes étaient terminées. Au Québec, la même méthode donne 78 millions de dollars dès la première année. Sans les pensions, le solde France serait de 402 millions d’euros la première année et de 282 millions en année 40 : c’est la version retenue dans le budget France.\n| Solde pour l’État | An 1 | An 10 | An 40 |\n|---|---|---|---|\n| France, scénario central (M€) | 348 | 270 | 321 |\n| France, bas, le plus prudent (M€) | 208 | 135 | 176 |\n| France, haut, le plus favorable (M€) | 533 | 446 | 495 |\n| Québec provincial, scénario central (M$) | 78 | 78 | 78 |\n| Québec provincial, bas (M$) | 38 | 38 | 38 |\n| Québec provincial, haut (M$) | 127 | 127 | 127 |",
+        "Au Québec, le solde reste constant, car il n’y a ni PPP ni effet sur les pensions."
+      ]
+    },
+    {
+      "titre": "Les PPP et le personnel non régalien",
+      "paragraphes": [
+        "En 2016, 14 établissements en partenariat public-privé (PPP) regroupaient 8 910 places. En 2017, la Cour des comptes recommandait d’abandonner ces contrats. Elle préférait la conception-réalisation. Le programme propose de les racheter.",
+        "Dans le scénario bas, le rachat coûterait 724 millions d’euros, payés sur le produit des ventes. Il coûterait 676 millions au central, et 634 au haut. Le tableau détaille ce rachat et son gain, en millions d’euros :\n| Poste, en M€ | Bas | Central | Haut |\n|---|---|---|---|\n| Capital restant, fin 2025 | 604 | 604 | 604 |\n| Indemnité de résiliation | 121 | 72 | 30 |\n| Coût du rachat | 724 | 676 | 634 |\n| Maintenance économisée, par an | 18,5 | 27,1 | 36,4 |\n| Paiements évités la première année | 105,7 | 120,4 | 138,7 |\n| Intérêts perdus sur le rachat, première année | 18,1 | 20,3 | 22,2 |\n| Valeur actuelle nette du rachat | 68,8 | 200,1 | 340,2 |",
+        "Le gain dure jusqu’à la fin des contrats, qui ont encore environ neuf ans à courir. Ensuite, l’État aurait récupéré les bâtiments de toute façon. Les paiements évités tombent à 36 millions d’euros la dixième année, puis à zéro.",
+        "Le personnel non régalien, c’est-à-dire hors surveillance, greffe et direction, serait repris par l’exploitant. Le tableau donne les effectifs et les charges de transition. Les montants sont en millions d’euros pour la France, et en millions de dollars canadiens pour le Québec :\n| Poste | France, bas | France, central | France, haut | Québec, bas | Québec, central | Québec, haut |\n|---|---|---|---|---|---|---|\n| Agents repris (nombre) | 5 103 | 6 958 | 8 504 | 1 320 | 1 936 | 2 617 |\n| Plancher de salaire sur trois ans | 19,5 | 19,6 | 13,3 | 15,0 | 13,9 | 8,9 |\n| Indemnités et reconversion | 11,2 | 10,5 | 7,5 | 7,5 | 6,9 | 4,8 |\n| Fonds de transition, part du produit net des ventes (%) | 1,0 | 0,7 | 0,3 | 2,7 | 1,7 | 0,9 |",
+        "Un plancher de salaire protège pendant trois ans les agents repris à un salaire plus bas. Le modèle suppose que 30 % des agents seraient dans ce cas, avec une baisse moyenne de 13 %. Les agents qu’aucun exploitant ne reprend, soit 3,5 % au central, reçoivent une indemnité d’un an de coût salarial et une reconversion. Ces chiffres sont des hypothèses.",
+        "En France, les pensions coûtent 54,4 millions d’euros la première année au central. Elles deviennent un gain de 39,5 millions en année 40, puis de 101,2 millions à terme, quand les pensions des anciens agents se seront éteintes selon la trajectoire du chiffrage fiscal.",
+        "Au Québec, le régime de retraite des employés du gouvernement et des organismes publics (RREGOP) est déjà financé. Au central, cette charge est nulle."
+      ]
+    },
+    {
+      "titre": "Objections : le travail forcé",
+      "paragraphes": [
+        "L’objection la plus forte porte sur le travail forcé. La Convention n° 29 de l’OIT l’interdit, mais elle admet le travail imposé après une condamnation. Ce travail doit rester sous contrôle public, et ne pas être mis à la disposition d’entreprises privées.",
+        "Le modèle en tire la conséquence. Le travail chez un employeur privé reste volontaire, et payé au SMIC. Un travail obligatoire ne concernerait que les ateliers publics et le service général de l’État. Il supposerait alors de revenir sur la loi française de 1987, pour ces seuls emplois. Avec la privatisation, le service général relèverait de l’exploitant, et ne pourrait donc pas être obligatoire.",
+        "Si le travail chez un employeur privé est volontaire, le consentement doit être réel. Un consentement donné sous la menace d’une dette écrasante ou de la perte de réductions de peine pourrait ne pas être libre, au sens de la Convention n° 29 (article 2, paragraphe 1).",
+        "Pour le privé, la Convention demande des conditions proches d’une relation de travail libre. Le modèle ne retient que le SMIC.",
+        "En 2011, la Grande Chambre de la Cour européenne des droits de l’homme a jugé, dans l’affaire Stummer contre Autriche, qu’un travail pénitentiaire obligatoire, sans droit à la retraite, ne violait pas la Convention. Elle s’appuyait sur l’absence de consensus européen à l’époque. Plusieurs juges ont exprimé leur désaccord.",
+        "Depuis, les Règles pénitentiaires européennes vont vers une rémunération équitable et une protection sociale. Un travail imposé pour rembourser une dette punitive pourrait donc ne pas être « normalement requis ».",
+        "Avec un exploitant privé, la pression monte. Des primes récompensent l’atteinte du taux d’emploi visé. Le modèle n’a pour seule réponse que les contrôles de l’État, et le dossier ne mesure pas leur efficacité."
+      ]
+    },
+    {
+      "titre": "Objections : la concurrence déloyale",
+      "paragraphes": [
+        "Le travail des détenus pourrait gêner les petites entreprises qui vendent les mêmes produits. Le risque est réel surtout pour les produits où le travail pèse lourd dans le prix. Le dossier ne prévoit aucun garde-fou : ni secteurs exclus, ni prix de marché, ni avis des branches professionnelles.",
+        "Le dossier ne chiffre pas ce risque. Il fixe un salaire au SMIC chez les entreprises privées. Il suppose que les ventes des ateliers publics couvrent de 30 % à 70 % de leurs salaires, avec 50 % au scénario central.",
+        "Au Canada, CORCAN a vendu pour 97,0 millions de dollars en 2024-2025, alors que le coût des marchandises vendues atteignait 98,1 millions. La marge brute est donc négative. Son résultat net reste pourtant positif : 6,5 millions de dollars, grâce à 36,3 millions de frais de formation et correctionnels."
+      ]
+    },
+    {
+      "titre": "Objections : l’insolvabilité",
+      "paragraphes": [
+        "Beaucoup de condamnés ne pourront pas payer. Le dossier estime la part de l’amende recouvrable selon la capacité de payer. En France, elle serait de 44 % en classe 3, 19 % en classe 4 et 11 % en classe 5.",
+        "Deux mesures sont en jeu, à ne pas confondre. La première compte la dette totale, victime comprise : 47,5 %, 24,3 % et 18,3 % en vingt ans, en France, pour les classes 3 à 5. La seconde ne compte que l’amende.",
+        "Au Canada, la Cour suprême a jugé en 2018, dans l’arrêt Boudreault, que la suramende obligatoire est contraire à l’article 12 de la Charte lorsqu’elle frappe une personne incapable de payer. Le barème proposé, lui, ne tient pas compte de cette capacité : il part du coût de la détention. Au fédéral, l’amende recouvrable ne serait que 17 % de l’amende théorique en classe 3, et 5 % en classe 5.",
+        "Le programme devrait donc fixer un plafond selon la capacité de payer, et le chiffrer. Le dossier en donne un repère : l’amende recouvrable, qui ne dépasse jamais l’amende théorique.",
+        "La même difficulté existe déjà. Le recouvrement des amendes pénales reste faible, comme le montre la partie « Pourquoi changer la sanction »."
+      ]
+    },
+    {
+      "titre": "Objections : la dignité et la sécurité",
+      "paragraphes": [
+        "Certains diront que faire travailler des détenus heurte leur dignité. Le modèle répond par un salaire réel, et par un travail volontaire chez les employeurs privés. Il ne règle pas pour autant les conditions de détention.",
+        "Sur la sécurité, un atelier donne accès à des outils, à des contacts et à de l’argent. Ce risque doit être encadré. Le modèle prévoit un encadrant supplémentaire pour 15 travailleurs au scénario central, et entre 12 et 20 selon les hypothèses.",
+        "La baisse de la récidive reste une hypothèse. Le dossier retient 5 % au scénario central, et 12 % au scénario favorable. Ces gains ne sont pas comptés dans le solde.",
+        "Une dette élevée peut aussi pousser vers le travail non déclaré. En France, le solde à la sortie va de 80 712 € en classe 3 à 508 079 € en classe 5. Le dossier ne mesure pas cet effet."
+      ]
+    },
+    {
+      "titre": "Objections : la garde confiée au privé",
+      "paragraphes": [
+        "Le premier risque est le profit tiré de la détention. L’exploitant est payé par journée, et ses revenus montent avec le nombre de places remplies. La règle « une place vide n’est pas payée » limite cet intérêt, sans le supprimer.",
+        "Les constats étrangers invitent à la prudence. En 2016, l’inspection générale du ministère de la Justice américain relevait, dans les prisons sous contrat, plus d’incidents par détenu dans six catégories sur huit. Elle y relevait aussi huit fois plus de téléphones saisis.",
+        "Le contrôle de l’État est la seule réponse prévue. Le modèle ne prévoit aucun organisme indépendant, et il ne mesure pas si ce contrôle suffit."
+      ]
+    },
+    {
+      "titre": "Objections : le patrimoine, les coûts et le personnel",
+      "paragraphes": [
+        "Vendre, c’est aussi céder le patrimoine. Une fois vendus, les bâtiments ne sont plus à l’État. Le zonage garantit l’usage pénitentiaire, mais il ne rend pas la propriété. Le dossier ne chiffre pas la valeur future de ces bâtiments.",
+        "Les comparaisons de coûts sont fragiles. Au Royaume-Uni, le ministère juge ses propres écarts difficiles à comparer. Aux États-Unis, une étude du Government Accountability Office, datée de 2007, jugeait qu’une comparaison rigoureuse n’était pas faisable à l’époque, faute de données comparables. En Ontario, deux « super-prisons » de 1 200 lits ont coûté 180 millions de dollars canadiens. Cela s’est fait sans analyse complète de rentabilité.",
+        "Les agents repris peuvent perdre du salaire. Le modèle suppose une baisse moyenne de 13 %, comme dans les hôpitaux. C’est une hypothèse.",
+        "Le cas ontarien, cité plus haut, ne suffit pas à conclure, et le dossier n’en tire aucune conclusion."
+      ]
+    },
+    {
+      "titre": "Ce que le chiffrage ne peut pas établir",
+      "paragraphes": [
+        "Plusieurs données manquent dans le registre. Le dossier les remplace par des hypothèses, qui sont signalées :\n– la durée réelle de détention par classe : le registre ne donne qu’une moyenne de 10,6 mois ;\n– les dommages que les victimes reçoivent réellement ;\n– le taux de récidive de base ;\n– la part des détenus qui pourraient travailler dans leur domaine ;\n– la part du Québec dans la population fédérale, fixée à 22 % ;\n– le taux instantané de détenus qui travaillent en France : le registre ne donne qu’un taux cumulé.",
+        "Au Québec, le coût d’une journée reste un majorant. La part de 80 % retenue pour la détention reste elle aussi une hypothèse.",
+        "Le dossier ne traite pas non plus les condamnés sans prison ferme, les condamnés à perpétuité, les personnes expulsées, les mineurs ni les personnes qui ne peuvent pas travailler. Il ne dit rien des décès ni des héritiers.",
+        "Le programme de la carte santé prévoit que l’État se retourne contre l’auteur pour le coût des soins des victimes. Cette créance n’entre pas dans la dette calculée ici.",
+        "Le recouvrement n’a pas de mécanique précise. Le dossier ne prévoit ni saisie du compte, ni avis à l’employeur ou à la banque, ni sanction du non-paiement. Le programme fiscal supprime les minima sociaux : la retenue porte donc sur l’impôt négatif, et non sur ces prestations.",
+        "Le régime permanent n’est pas actualisé. L’investissement de 260 millions d’euros reste hors du solde. Le coût de l’encadrement des travaux d’intérêt général, et le nombre de postes disponibles, ne sont pas chiffrés.",
+        "Le dossier ne dit pas non plus comment une personne retrouve son métier. Il faudrait prévoir un bilan de compétences à l’entrée. Il faudrait aussi décider du sort des professions réglementées : un informaticien condamné pour piratage, par exemple, pourrait se voir interdire son métier.",
+        "Pour les délits, la retenue de vingt ans dépasserait le délai de prescription de la peine. Ce délai devrait être revu. Un juriste doit le confirmer.",
+        "Pour la privatisation, quatre données manquent. Le dossier les remplace par des hypothèses, qui sont signalées :\n– la valeur récente du parc : seule la valeur comptable de 2017 existe, sans les places livrées depuis ;\n– la part des places en gestion déléguée : seul le nombre d’établissements est publié ;\n– le coût 2024 de la journée, ventilé entre gestion publique et gestion déléguée ;\n– le contrat et le coût du PPP de Sorel-Tracy, au Québec."
+      ]
+    },
+    {
+      "titre": "Détail juridique : la France",
+      "paragraphes": [
+        "Le travail des détenus est volontaire en France depuis la loi n° 87-432 du 22 juin 1987, qui a mis fin au travail obligatoire des condamnés.",
+        "La loi pénitentiaire de 2009 a introduit une obligation d’activité, qui ne se limite pas au travail. Le Code pénitentiaire encadre aujourd’hui le travail des détenus. Un juriste doit encore examiner ces textes en détail.",
+        "La Convention européenne des droits de l’homme exclut du travail forcé le travail normalement requis d’une personne détenue, selon son article 4, paragraphe 3, a. Le guide de la Cour sur cet article le rappelle.",
+        "La Constitution de 1958 ne vise pas directement les amendes. Son article 66 protège contre la détention arbitraire, et son article 34 renvoie à la loi la fixation des peines. Pour une amende, le principe utile est l’article 8 de la Déclaration de 1789 : une peine doit être strictement et évidemment nécessaire.",
+        "Nul ne peut être puni qu’en vertu d’une loi antérieure au délit, selon le même article. L’article 7 de la Convention européenne interdit aussi une peine plus lourde que celle qui était prévue au moment du fait.",
+        "Le barème doit donc laisser au juge la possibilité d’adapter l’amende. Rendre le travail obligatoire dans les ateliers publics ou le service général reviendrait à revenir sur la loi de 1987, pour ces seuls emplois. Un juriste doit examiner ce point."
+      ]
+    },
+    {
+      "titre": "Détail juridique : le Québec et Ottawa",
+      "paragraphes": [
+        "Au Canada, le droit criminel relève du fédéral. Les prisons publiques provinciales relèvent des provinces, et les pénitenciers fédéraux relèvent d’Ottawa. Ce partage figure dans la Loi constitutionnelle de 1867, aux paragraphes 91 et 92. Ottawa décide aussi de la paie des détenus fédéraux et de leur libération conditionnelle.",
+        "Les amendes pour les lois provinciales relèvent des provinces, selon le paragraphe 92(15). Une amende ajoutée à une peine du Code criminel relève du droit criminel, donc d’Ottawa. Le Québec ne peut pas l’imposer seul, même pour une peine de moins de deux ans. Un juriste doit le confirmer.",
+        "Le Code criminel sépare les peines : moins de deux ans en prison provinciale, deux ans ou plus dans un pénitencier fédéral, selon l’article 743.1.",
+        "Ottawa décide aussi de la suramende compensatoire, égale à 30 % de l’amende, selon l’article 737. Un juge peut l’écarter si elle cause un préjudice injustifié.",
+        "Selon le paragraphe 734(2), le juge doit être convaincu que la personne peut payer l’amende, y compris par les travaux prévus à l’article 736. Cette condition ne vaut pas pour une amende minimale. L’article 718.1 exige aussi une peine proportionnée à la gravité de l’infraction.",
+        "La Charte canadienne protège la vie, la liberté et la sécurité, à l’article 7. Elle interdit les peines cruelles et inusitées, à l’article 12. L’article 7 ne joue que si le non-paiement peut mener à la prison. L’article 12 vise la peine elle-même : une amende hors de portée de la personne peut la heurter.",
+        "Le dédommagement de la victime passe avant l’amende, selon l’article 740. La situation financière de la personne ne fait pas obstacle à ce dédommagement, selon l’article 739.1.",
+        "La destination de l’amende pose une autre question. Quand un procureur provincial poursuit, l’amende revient en général à la province, alors que la détention dans un pénitencier fédéral est payée par Ottawa. Cette règle n’est pas dans nos registres : un juriste doit la vérifier."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Ce dossier sépare trois types d’affirmations. Les faits viennent de sources nommées. Les calculs viennent d’un fichier de calcul public, que chacun peut relancer. Les hypothèses donnent une valeur basse, centrale et haute.",
+        "Les chiffres viennent d’un registre, c’est-à-dire de données publiées, sourcées et datées. Le calcul en lit 96. Une donnée n’entre dans le calcul que si elle a une valeur numérique et, quand elle cite un fichier, si ce fichier est présent. Seize d’entre elles renvoient à une page web non archivée.",
+        "Le calcul compte 67 hypothèses et 139 contrôles. Aucun contrôle n’échoue. Le volet pénal exclut les prévenus, présumés innocents, sauf dans le taux de départ québécois. Le volet privatisation compte, lui, tous les détenus, car il chiffre les journées de détention de l’ensemble des établissements.",
+        "Une donnée marquée « non vérifié » est refusée si le calcul la lit. Trois fiches sur Singapour portent cette mention, et le calcul ne les utilise pas. Il n’utilise pas non plus une fiche de 3,2 millions de dollars de suramendes : elle est lue sur un graphique et marquée « à vérifier ».",
+        "Le scénario bas est le plus prudent : recettes faibles, coûts élevés. Le scénario haut est le plus favorable. Le régime permanent, atteint après une vingtaine d’années, n’est pas actualisé.",
+        "Le recouvrement tient compte des départs à l’étranger, des décès et des nouvelles incarcérations, par un taux d’efficacité de 65 % au scénario central. Un facteur évite de compter deux fois les récidivistes.",
+        "Pour le fédéral, le calcul retient deux taux de départ : 18,7 % de détenus chez CORCAN, et 80 % de détenus rétribués. Il faudra harmoniser ces deux taux : le calcul les garde tous deux pour l’instant.",
+        "Quelques articles du Code criminel ont été relus sur le site officiel. Les arrêts Boudreault et Stummer sont cités à partir de fiches et de réponses ministérielles. Les textes sur la privatisation, la loi de 1987, la décision du Conseil constitutionnel de 2002 et la loi pénitentiaire de 2009 viennent de fiches et de textes officiels. Aucun juriste n’a validé l’ensemble. Légifrance refuse l’accès au code pénitentiaire en vigueur : sa rédaction actuelle reste à vérifier."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Mesure mensuelle de la population écrouée au 1er novembre 2026",
+      "auteur": "Ministère de la Justice",
+      "date": "2026",
+      "url": "https://www.justice.gouv.fr/sites/default/files/2026-11/mesure_mensuelle_01112026.pdf"
+    },
+    {
+      "titre": "Coût moyen d’une journée de détention, question écrite n° 13927",
+      "auteur": "Assemblée nationale, réponse ministérielle",
+      "date": "2024",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13927.pdf"
+    },
+    {
+      "titre": "Travail en détention, question écrite n° 13928",
+      "auteur": "Assemblée nationale, réponse ministérielle",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE13928.pdf"
+    },
+    {
+      "titre": "Rémunération des détenus, question écrite n° 7359",
+      "auteur": "Assemblée nationale, réponse ministérielle",
+      "date": "2023",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE7359.pdf"
+    },
+    {
+      "titre": "Étude d’impact du projet de loi n° 4091, XVe législature",
+      "auteur": "Assemblée nationale",
+      "date": "2020",
+      "url": "https://www.assemblee-nationale.fr/dyn/15/textes/l15b4091_etude-impact.pdf"
+    },
+    {
+      "titre": "Recouvrement des amendes, question écrite n° 8564",
+      "auteur": "Assemblée nationale, réponse ministérielle",
+      "date": "XVIe législature",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/questions/QANR5L16QE8564.pdf"
+    },
+    {
+      "titre": "Recouvrement des amendes, question écrite n° 16910",
+      "auteur": "Assemblée nationale, réponse ministérielle",
+      "date": "XVIIe législature",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE16910.pdf"
+    },
+    {
+      "titre": "Fonds de garantie des victimes et CIVI, question écrite n° 15715",
+      "auteur": "Assemblée nationale, réponse ministérielle",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/questions/QANR5L17QE15715.pdf"
+    },
+    {
+      "titre": "Loi n° 87-432 du 22 juin 1987, question écrite n° 45159",
+      "auteur": "Assemblée nationale, réponse ministérielle",
+      "date": "XIIe législature",
+      "url": "https://www.assemblee-nationale.fr/dyn/12/questions/QANR5L12QE45159.pdf"
+    },
+    {
+      "titre": "Rapport annuel sur les condamnations en 2024",
+      "auteur": "Ministère de la Justice",
+      "date": "2026",
+      "url": "https://www.justice.gouv.fr/sites/default/files/2026-02/Rapport%20annuel%20sur%20les%20condamnations%20en%202024.pdf"
+    },
+    {
+      "titre": "Séries statistiques de la probation et de la détention",
+      "auteur": "Ministère de la Justice",
+      "date": "2026",
+      "url": "https://www.justice.gouv.fr/sites/default/files/2026-03/series_statistiques_ppsmj.pdf"
+    },
+    {
+      "titre": "Convention n° 29 de l’OIT, article 2, recueil des traités des Nations unies, volume 39",
+      "auteur": "Organisation internationale du Travail",
+      "date": "1930",
+      "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%2039/volume-39-I-612-French.pdf"
+    },
+    {
+      "titre": "Convention n° 29 de l’OIT sur le travail forcé",
+      "auteur": "Organisation internationale du Travail",
+      "date": "1930",
+      "url": "https://www.ilo.org/fr/media/429996/download"
+    },
+    {
+      "titre": "Guide sur l’article 4 de la Convention européenne des droits de l’homme",
+      "auteur": "Cour européenne des droits de l’homme",
+      "date": "2026",
+      "url": "https://ks.echr.coe.int/documents/d/echr-ks/guide_art_4_fre"
+    },
+    {
+      "titre": "Fiche thématique sur les droits liés au travail (en anglais)",
+      "auteur": "Cour européenne des droits de l’homme",
+      "date": "non précisée",
+      "url": "https://www.echr.coe.int/documents/d/echr/fs_work_eng"
+    },
+    {
+      "titre": "Texte intégral de la Constitution du 4 octobre 1958 en vigueur",
+      "auteur": "Conseil constitutionnel",
+      "date": "1958",
+      "url": "https://www.conseil-constitutionnel.fr/le-bloc-de-constitutionnalite/texte-integral-de-la-constitution-du-4-octobre-1958-en-vigueur"
+    },
+    {
+      "titre": "Loi constitutionnelle de 1867, version consolidée",
+      "auteur": "Ministère de la Justice du Canada",
+      "date": "version consolidée",
+      "url": "https://laws-lois.justice.gc.ca/fra/const/page-3.html"
+    },
+    {
+      "titre": "Charte canadienne des droits et libertés, version consolidée",
+      "auteur": "Ministère de la Justice du Canada",
+      "date": "version consolidée",
+      "url": "https://laws-lois.justice.gc.ca/fra/const/page-12.html"
+    },
+    {
+      "titre": "Code criminel, article 737, suramende compensatoire",
+      "auteur": "Ministère de la Justice du Canada",
+      "date": "version consolidée",
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/c-46/section-737.html"
+    },
+    {
+      "titre": "Code criminel, article 734, amende et capacité de payer",
+      "auteur": "Ministère de la Justice du Canada",
+      "date": "version consolidée",
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/c-46/section-734.html"
+    },
+    {
+      "titre": "Code criminel, article 736, mode facultatif de paiement d’une amende",
+      "auteur": "Ministère de la Justice du Canada",
+      "date": "version consolidée",
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/c-46/section-736.html"
+    },
+    {
+      "titre": "Code criminel, articles 737.1 à 741, dédommagement",
+      "auteur": "Ministère de la Justice du Canada",
+      "date": "version consolidée",
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/c-46/page-134.html"
+    },
+    {
+      "titre": "Code criminel, article 743.1, peines de pénitencier",
+      "auteur": "Ministère de la Justice du Canada",
+      "date": "version consolidée",
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/c-46/page-135.html"
+    },
+    {
+      "titre": "R. c. Boudreault, 2018 CSC 58, document d’information sur le projet de loi C-75, partie 2",
+      "auteur": "Ministère de la Justice du Canada",
+      "date": "2018",
+      "url": "https://www.justice.gc.ca/fra/pr-rp/sjc-csj/sjp-jsp/c75/p2.html"
+    },
+    {
+      "titre": "Directive du commissaire 730, rétribution des détenus",
+      "auteur": "Service correctionnel du Canada",
+      "date": "2026",
+      "url": "https://www.canada.ca/fr/service-correctionnel/organisation/lois-reglements-politiques/directives-commissaire/730.html"
+    },
+    {
+      "titre": "Retenues sur la rétribution, mise à jour de la commissaire du 5 septembre 2023",
+      "auteur": "Service correctionnel du Canada",
+      "date": "2023",
+      "url": "https://www.canada.ca/fr/service-correctionnel/organisation/commissaire/delinquants-familles/delinquants-familles/2023-09-05.html"
+    },
+    {
+      "titre": "Aperçu statistique du système correctionnel 2024",
+      "auteur": "Sécurité publique Canada",
+      "date": "2024",
+      "url": "https://www.publicsafety.gc.ca/cnt/rsrcs/pblctns/ccrso-2024/index-fr.aspx"
+    },
+    {
+      "titre": "Statistiques correctionnelles du Québec 2024-2025",
+      "auteur": "Gouvernement du Québec, ministère de la Sécurité publique",
+      "date": "2024-2025",
+      "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/securite-interieure/publications/statistiques-correctionnelles/statistiques-correctionnelles-quebec-2024-2025"
+    },
+    {
+      "titre": "Travaux compensatoires",
+      "auteur": "Gouvernement du Québec",
+      "date": "2026",
+      "url": "https://www.quebec.ca/justice-et-etat-civil/systeme-judiciaire/processus-judiciaire/processus-judiciaire-au-criminel/programmes-contrevenants/travaux-compensatoires"
+    },
+    {
+      "titre": "Rapport d’activités 2022 du Fonds de soutien à la réinsertion sociale",
+      "auteur": "Gouvernement du Québec",
+      "date": "2022",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/securite-publique/publications-adm/publications-secteurs/services-correctionnels/reinsertion-sociale/2022-rapport-activitee.pdf"
+    },
+    {
+      "titre": "Rapport annuel 2024-2025 de l’IVAC",
+      "auteur": "Ministère de la Justice du Québec",
+      "date": "2024-2025",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/justice/publications-adm/rapports/lapvic/RA_LAPVIC_2024-2025_MJQ.pdf"
+    },
+    {
+      "titre": "Rapport annuel de gestion 2024-2025, ministère de la Sécurité publique",
+      "auteur": "Gouvernement du Québec",
+      "date": "2024-2025",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/securite-publique/publications-adm/rapport-annuel-de-gestion/RA_gestion_MSP_2024-2025.pdf"
+    },
+    {
+      "titre": "Résultats financiers du Fonds renouvelable CORCAN, 2024-2025",
+      "auteur": "Services publics et Approvisionnement Canada",
+      "date": "2025",
+      "url": "https://www.tpsgc-pwgsc.gc.ca/recgen/cpc-pac/2025/vol3/s1/frcorcanrf-eng.html"
+    },
+    {
+      "titre": "Projet annuel de performances 2027, mission Justice",
+      "auteur": "Gouvernement, annexe au projet de loi de finances 2027",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/dossiers/PLF_2027"
+    },
+    {
+      "titre": "Rapport de la Cour des comptes sur l’immobilier du ministère de la Justice",
+      "auteur": "Cour des comptes",
+      "date": "2017",
+      "url": "https://www.ccomptes.fr/sites/default/files/2017-12/20171213-rapport-immobilier-ministere-justice_0.pdf"
+    },
+    {
+      "titre": "Coût d’une journée de détention en gestion déléguée et en gestion publique, question écrite n° 44284",
+      "auteur": "Assemblée nationale, réponse ministérielle",
+      "date": "2014",
+      "url": "https://questions.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE44284.pdf"
+    },
+    {
+      "titre": "Costs per prison place and costs per prisoner, 2024-2025, résumé (en anglais)",
+      "auteur": "Ministère de la Justice du Royaume-Uni",
+      "date": "2025",
+      "url": "https://assets.publishing.service.gov.uk/media/69bbeea2f7b1c24d8e23ce44/costs-per-place-costs-per-prisoner-2024-2025-summary.pdf"
+    },
+    {
+      "titre": "Ministry of Justice takes over running of HMP Birmingham (en anglais)",
+      "auteur": "Ministère de la Justice du Royaume-Uni",
+      "date": "2018",
+      "url": "https://www.gov.uk/government/news/ministry-of-justice-takes-over-running-of-hmp-birmingham"
+    },
+    {
+      "titre": "Prisons fédérales sous contrat, rapport E-1606 (en anglais)",
+      "auteur": "Département de la Justice des États-Unis, inspection générale",
+      "date": "2016",
+      "url": "https://oig.justice.gov/sites/default/files/reports/e1606.pdf"
+    },
+    {
+      "titre": "Coût du placement de détenus fédéraux hors des établissements du Bureau fédéral des prisons, GAO-08-6 (en anglais)",
+      "auteur": "Government Accountability Office",
+      "date": "2007",
+      "url": "https://www.gao.gov/assets/gao-08-6.pdf"
+    },
+    {
+      "titre": "Rapport annuel 2008, services correctionnels pour adultes (en anglais)",
+      "auteur": "Vérificateur général de l’Ontario",
+      "date": "2008",
+      "url": "https://www.auditor.on.ca/en/content/annualreports/arreports/en08/302en08.pdf"
+    },
+    {
+      "titre": "Rapport annuel 2002, établissements pour adultes (en anglais)",
+      "auteur": "Vérificateur général de l’Ontario",
+      "date": "2002",
+      "url": "https://www.auditor.on.ca/en/content/annualreports/arreports/en02/404en02.pdf"
+    },
+    {
+      "titre": "Coût quotidien moyen par détenu, tableau 35-10-0013",
+      "auteur": "Statistique Canada",
+      "date": "2024",
+      "url": "https://www150.statcan.gc.ca/n1/fr/tbl/csv/35100013-fra.zip"
+    },
+    {
+      "titre": "Inauguration du nouvel établissement de détention de Sorel-Tracy",
+      "auteur": "Gouvernement du Québec, communiqué",
+      "date": "2017",
+      "url": "https://www.newswire.ca/fr/news-releases/inauguration-du-nouvel-etablissement-de-detention-de-sorel-tracy-623901554.html"
+    }
+  ],
+  "inconnus": [
+    "La durée réelle de détention pour chaque classe de gravité : le registre ne donne qu’une moyenne.",
+    "Les dommages que les victimes obtiennent réellement, et leur part effectivement payée.",
+    "Le taux de récidive de base, et l’effet réel du travail en détention sur la récidive.",
+    "La part des détenus qui pourraient travailler dans leur domaine.",
+    "La destination exacte de l’amende au Québec, quand le procureur est provincial : à vérifier par un juriste.",
+    "Le taux instantané de détenus qui travaillent en France : le registre ne donne qu’un taux cumulé.",
+    "Le taux de départ québécois : 514 postes en 2022, rapportés à 5 378 personnes en 2024-2025, prévenus compris.",
+    "Le délai de prescription des peines d’amende en France, plus court que les vingt ans de retenue pour les délits.",
+    "Le sort des dommages dus aux victimes, si une partie reste impayée après vingt ans.",
+    "La valeur récente du parc pénitentiaire : seule la valeur comptable de 2017 existe, sans les places livrées depuis.",
+    "La part des places en gestion déléguée : seul le nombre d’établissements est publié.",
+    "Le coût 2024 de la journée, ventilé entre gestion publique, gestion déléguée et partenariats public-privé.",
+    "Le contrat et le coût officiels du PPP de Sorel-Tracy, au Québec.",
+    "L’évaluation officielle de Penetanguishene, comparée à un centre public.",
+    "Le taux de récidive, comparé entre prisons publiques et prisons privées.",
+    "Le cadre légal québécois de la garde confiée au privé : à vérifier par un juriste.",
+    "Le sort de l’IVAC et du FGTI si le programme fiscal supprime les prestations : l’IVAC, 0,51 milliard de dollars en 2025-2026, y est supprimée."
+  ],
+  "voirAussi": [
+    {
+      "titre": "Programme de l’impôt négatif",
+      "href": "#/politique/a/programme-impot-negatif"
+    },
+    {
+      "titre": "Notre budget pour la France",
+      "href": "#/politique/a/notre-budget-france"
+    },
+    {
+      "titre": "Notre budget pour le Québec",
+      "href": "#/politique/a/notre-budget-quebec"
+    }
+  ],
+  "image": {
+    "url": "data/politique/images/programme-criminel-payeur.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Coin_nord-ouest_de_la_prison_de_la_Sant%C3%A9_%C3%A0_Paris_en_2012_1.jpg",
+    "alt": "Le coin nord-ouest de la prison de la Santé, à Paris, en 2012.",
+    "credit": "Lionel Allorge, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  }
+}

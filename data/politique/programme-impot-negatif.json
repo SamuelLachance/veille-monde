@@ -1,0 +1,325 @@
+{
+  "id": "programme-impot-negatif",
+  "titre": "Programme de l’impôt négatif",
+  "chapeau": "Nous remplaçons l’impôt sur le revenu, les cotisations et les prestations sociales, sauf la santé et l’éducation, par deux règles. La première : un taux unique de 25 % sur tous les revenus, après un abattement égal au seuil. La seconde : un impôt négatif, qui verse la moitié de l’écart entre le revenu et le seuil de pauvreté. En France, le taux part de 40 % et ne revient à 25 % qu’en année 48, au scénario central. Au Québec, au scénario central, 25 % suffit dès la première année ; au scénario haut, non.",
+  "date": "2026-12-10",
+  "rubrique": "Fiscalité · Programme",
+  "sections": [
+    {
+      "titre": "L’essentiel",
+      "paragraphes": [
+        "Le programme repose sur deux règles. La première remplace l’impôt sur le revenu et les cotisations sociales par un taux unique. Elle remplace aussi la contribution sociale généralisée et la contribution au remboursement de la dette sociale, dites CSG et CRDS. La seconde remplace les aides par un calcul unique : le revenu est comparé au seuil de pauvreté.",
+        "Les prestations sociales disparaissent, sauf la santé et l’éducation. Les pensions déjà acquises sont honorées, mais le plan les réduit : elles perdent du pouvoir d’achat. Aucun nouveau droit à la retraite n’est créé. Chacun épargne librement pour sa retraite.",
+        "Au Québec, la réforme ne touche que les impôts, les cotisations et les prestations québécois. Les transferts fédéraux restent tels quels. La Société de l’assurance automobile du Québec (SAAQ) reste hors réforme.",
+        "Le taux de 25 % n’est pas atteint dès le début. En France, il part de 40 % : 25 % de taux unique, plus une contribution de transition de 15 points. Cette contribution ne paie que les pensions acquises, et elle baisse chaque année.",
+        "Au scénario central, le taux atteint 25 % en année 48. Pour la plupart des actifs d’aujourd’hui, ce taux n’arrive donc pas pendant leur vie active. Au scénario bas, il l’atteint en année 30. Au scénario haut, il ne l’atteint pas avant l’année 100, et il reste à 36,5 % en année 40.",
+        "Pour laisser le solde inchangé la première année, carte santé comprise, il faudrait 39,8 % si l’on ne touchait pas aux pensions acquises. Selon les hypothèses, ce taux va de 37,8 % à 44,2 %. Le plan part de 40 %, car il réduit aussi le déficit : de 5,1 % à 3,9 % du PIB en année 1.",
+        "Au Québec, le taux de 25 % suffit dès la première année, au scénario central. Le solde s’améliore alors de 5,5 milliards de dollars par rapport à aujourd’hui, carte santé comprise. Au scénario haut, le même taux creuse le solde de 6,8 milliards. Il faudrait alors 27,0 % pour le laisser inchangé.",
+        "Le programme a des perdants, et nous les nommons. En France, une personne seule sans revenu touche moins qu’aujourd’hui. Au taux de 39,8 %, les déciles 1, 2, 3 et 10 perdent en moyenne la première année.",
+        "Au Québec, à 25 %, les déciles 2 à 10 perdent en moyenne. Le retraité au minimum y perd 2 883 dollars. En France, les retraités subissent aussi une sous-indexation de leur pension, et un actif de 45 ans perd une part de ses droits à la retraite, en échange d’un revenu net plus élevé.",
+        "Nos chiffres incluent la carte santé et la transition du personnel de santé. Au centre, la carte santé coûte 18,8 milliards d’euros par an en France. Ce montant comprend 4,9 milliards de majoration dépendance. Au Québec, le surcoût est de 2,6 milliards de dollars."
+      ]
+    },
+    {
+      "titre": "Ce que nous allons faire",
+      "paragraphes": [
+        "Nous instituons un taux unique de 25 % sur tous les revenus. La base comprend les salaires bruts, les revenus des indépendants, les revenus du capital et les pensions versées. Pour le capital, le prélèvement passe à 40 % en année 1, avec la contribution de transition.",
+        "En France, ce taux remplace l’impôt sur le revenu, avec toutes ses tranches. Il remplace aussi la CSG, la CRDS, le prélèvement forfaitaire unique sur le capital, le prélèvement de solidarité sur le capital (15,3 milliards d’euros) et toutes les cotisations sociales. Au Québec, il remplace l’impôt provincial et les cotisations québécoises. L’assurance-emploi reste fédérale.",
+        "Un impôt négatif remplace les aides. L’État verse 50 % de l’écart entre le seuil et le revenu du foyer. Au-dessus du seuil, le foyer paie 25 % de ce qui le dépasse.",
+        "En France, la contribution de transition s’ajoute à ce taux. Le taux part alors de 40 % en année 1, et il ne revient à 25 % qu’en année 48, au scénario central.",
+        "Le seuil est le seuil de pauvreté. En France, il vaut 16 044 euros par an pour une personne seule, selon l’Insee. Au Québec, il vaut 24 074 dollars, selon la mesure du panier de consommation.",
+        "Le seuil dépend de la taille du foyer. Un couple avec deux enfants de moins de 14 ans a un seuil de 33 692 euros en France.",
+        "Le handicap est traité par une majoration du seuil : de 8 748 euros en France, et de 4 726 dollars au Québec. Une personne reconnue handicapée sans revenu touche alors au moins le niveau de l’allocation aux adultes handicapés (AAH) à taux plein, ou celui de l’aide de solidarité sociale au Québec.",
+        "Le seuil est celui du foyer. Le revenu du conjoint réduit donc cette aide, et le programme ne le corrige pas.",
+        "La perte d’autonomie est traitée à part. L’allocation personnalisée d’autonomie (APA) disparaît. Le seuil est majoré pour une personne dépendante : elle touche l’impôt négatif de base, plus le montant de l’APA correspondant à son niveau de dépendance.",
+        "Cette majoration dépendance coûte 4,9 milliards d’euros par an au centre. Elle est comptée une seule fois, dans le chiffrage de la santé.",
+        "Nous supprimons les prestations sociales une par une, sauf la santé et l’éducation. La liste reste la même dans les trois scénarios. Les bourses restent en place, rattachées au bon d’éducation.",
+        "L’aide sociale à l’enfance reste. C’est un service public de protection, ordonné par le juge, et non une prestation. Sa dépense reste au budget : aucune économie n’est comptée.",
+        "Les services de garde subventionnés (CPE au Québec, crèches en France) et les aides aux repas de cantine sont supprimés. Les familles paient au prix réel, et l’impôt négatif, qui tient compte des enfants, sert de filet.",
+        "La transition est payée par la contribution de transition, par le budget général et par un fonds de transition. En France, la décision fixe ce fonds à 194 milliards d’euros. Notre chiffrage y ajoute la vente des Ehpad publics, 9,0 milliards d’euros, pour 203 milliards au scénario central. Ce choix reste à valider. Le fonds réunit :\n– la vente des hôpitaux : 58,9 milliards d’euros ;\n– les réserves techniques de l’Agirc-Arrco : 86,5 milliards d’euros ;\n– le Fonds de réserve pour les retraites (FRR) : 15,0 milliards d’euros ;\n– les participations de l’État : 34,0 milliards d’euros.",
+        "Au bas, le fonds vaut 350 milliards d’euros. Au haut, il vaut 126 milliards.",
+        "Les réserves de l’Agirc-Arrco appartiennent aux partenaires sociaux, et leur usage pose un obstacle juridique. Les participations de l’État, 34 milliards d’euros, restent à confirmer.",
+        "Le programme de la carte santé affecte aussi la vente des hôpitaux à la dette : 29,9 milliards à la dette hospitalière, et 29,0 milliards à la dette publique. Le même montant ne peut pas servir deux fois. Sans aucune vente, le fonds vaut 135,5 milliards d’euros. Avec le produit net restant, 26,5 milliards après la part du fonds du personnel de santé, il vaut environ 162 milliards.",
+        "Une clause de sécurité gèle la baisse des paliers du taux. Elle ne plafonne pas le taux : elle arrête seulement sa baisse. Dans les trois scénarios, les contraintes tiennent sur 40 ans, et la clause ne se déclenche donc pas.",
+        "Au Québec, restent fédéraux :\n– l’impôt fédéral ;\n– la Sécurité de la vieillesse ;\n– le Supplément de revenu garanti ;\n– l’Allocation canadienne pour enfants ;\n– l’assurance-emploi."
+      ]
+    },
+    {
+      "titre": "Pourquoi nous le faisons",
+      "paragraphes": [
+        "L’idée vient de Milton Friedman. Dans Capitalism and Freedom, paru en 1962, il défend l’impôt négatif comme moyen de lutter contre la pauvreté. Dans Free to Choose, en 1980, il défend avec Rose Friedman la liberté de choix des personnes contre le contrôle de l’État.",
+        "Nous reprenons cette inspiration. Friedman n’a pas chiffré ce programme, et il n’en porte pas la responsabilité. Nous ajoutons nos propres choix : la contribution de transition, la majoration pour handicap et les règles sur les pensions. Ces choix sont les nôtres, et nous les chiffrons.",
+        "Pour les retraites, le plan reste dans la ligne Friedman : il ne crée aucun droit nouveau, laisse chacun épargner et finance la transition par le budget général. Nos choix propres s’ajoutent à ce cadre :\n– les pensions acquises sont réduites par quatre règles ;\n– une contribution de transition et un fonds de transition complètent le budget général.",
+        "En France, les impôts et cotisations remplacés rapportent 759 milliards d’euros par an. Les prestations supprimées coûtent 200,5 milliards. Ces deux montants sont au scénario central.",
+        "Au Québec, les impôts et cotisations remplacés rapportent 93,1 milliards de dollars par an. Les prestations supprimées coûtent 23,0 milliards.",
+        "En France, plus de trente prestations ont chacune leurs règles et leurs démarches. Le programme les remplace par un seul calcul, fondé sur le revenu du foyer.",
+        "Ce calcul a un défaut pour le travail. Sous le seuil, chaque euro gagné fait baisser le chèque de 50 centimes. C’est un frein réel, et nous ne le chiffrons pas.",
+        "Au-dessus du seuil, chaque euro gagné coûte 40 centimes d’impôt en année 1, dont 15 de contribution de transition. En année 48, au scénario central, il ne coûte plus que 25 centimes. Le seuil joue le rôle d’un abattement.",
+        "La santé et l’éducation restent des programmes à part, avec leurs propres chiffrages. Ce programme n’en retient que le surcoût. Pour l’éducation, le programme ne compte aucun surcoût avant la vente, car le bon reste à enveloppe constante. Sa transition n’est pas comptée ici. Pour la santé, le surcoût atteint 18,8 milliards d’euros par an au centre."
+      ]
+    },
+    {
+      "titre": "Ce que chacun y gagne : cas types et déciles",
+      "paragraphes": [
+        "Les effets dépendent de la situation de chacun. Les montants sont des revenus disponibles par an, au scénario central. Les colonnes « Après, à 25 % » ne montrent pas l’année 1, où le taux est de 40 %. La dernière colonne montre la variante « 25 % dès le premier euro », qui n’est pas retenue. Aucun cas type ne montre encore le plan retenu avec ses quatre règles sur les pensions.",
+        "En France, quatre cas types, en euros par an :\n| Cas en France | Aujourd’hui | Après, à 25 % | Écart | Variante « 25 % dès le premier euro » |\n|---|---|---|---|---|\n| Personne seule sans revenu | 10 508 | 8 022 | −2 486 | 8 022 |\n| Couple, 2 enfants de moins de 14 ans, un SMIC à temps plein | 26 688 | 28 441 | +1 753 | 22 644 |\n| Couple, 2 enfants de moins de 14 ans, deux SMIC à temps plein | 37 644 | 43 207 | +5 563 | 34 784 |\n| Retraité seul, au minimum vieillesse | 12 540 | 12 222 | −318 | 10 122 |",
+        "Au Québec, quatre cas types, en dollars par an :\n| Cas au Québec | Aujourd’hui | Après, à 25 % | Écart | Variante « 25 % dès le premier dollar » |\n|---|---|---|---|---|\n| Personne seule sans revenu | 11 250 | 12 037 | +787 | 12 037 |\n| Couple, 2 enfants, un salaire minimum à temps plein | 40 999 | 42 778 | +1 779 | 33 426 |\n| Couple, 2 enfants, deux salaires minimum à temps plein | 68 503 | 68 150 | −353 | 56 113 |\n| Retraité seul, au minimum | 26 670 | 23 787 | −2 883 | 17 912 |",
+        "En France, à 25 %, les gains montent avec le revenu à partir du troisième décile. Le dixième le plus aisé gagne 26,3 %, et le premier décile perd 2,0 %. Dans le décile 1, 65 % des personnes perdent ; dans le décile 2, toutes. En euros par unité de consommation (UC) et par an, les moyennes par décile sont les suivantes :\n| Décile | Aujourd’hui | Après, à 25 % | Écart à 25 % | Écart au taux de 39,8 % (solde inchangé, sans les règles sur les pensions) |\n|---|---|---|---|---|\n| 1 | 9 960 | 9 757 | −2,0 % | −2,0 % |\n| 2 | 15 890 | 15 178 | −4,5 % | −4,7 % |\n| 3 | 19 400 | 20 240 | +4,3 % | −0,9 % |\n| 4 | 22 430 | 24 552 | +9,5 % | +0,7 % |\n| 5 | 25 310 | 28 382 | +12,1 % | +1,0 % |\n| 6 | 28 290 | 32 643 | +15,4 % | +2,2 % |\n| 7 | 31 670 | 37 076 | +17,1 % | +1,9 % |\n| 8 | 36 040 | 42 926 | +19,1 % | +1,8 % |\n| 9 | 43 010 | 51 809 | +20,5 % | +0,8 % |\n| 10 | 76 970 | 97 190 | +26,3 % | −0,8 % |",
+        "Au taux qui laisse le solde inchangé en année 1, soit 39,8 %, les gains vont de 0,7 % à 2,2 % pour les déciles 4 à 9. Les déciles 1 et 2 perdent 2,0 % et 4,7 %. Ils perdent surtout à cause des prestations supprimées, pas du taux.",
+        "Ces moyennes cachent des cas plus durs. Les ménages qui vivent surtout de prestations, comme les familles nombreuses ou les personnes handicapées, perdent davantage que la moyenne de leur décile.",
+        "Au Québec, à 25 %, le premier décile gagne 59,3 %. Tous les autres déciles perdent en moyenne, de 0,4 % à 4,8 %. Dans les déciles 2 à 9, entre 19 % et 50 % des personnes gagnent malgré tout. En dollars par UC et par an :\n| Décile | Aujourd’hui | Après, à 25 % | Écart |\n|---|---|---|---|\n| 1 | 9 662 | 15 387 | +59,3 % |\n| 2 | 23 754 | 23 411 | −1,4 % |\n| 3 | 31 330 | 29 913 | −4,5 % |\n| 4 | 38 566 | 37 466 | −2,9 % |\n| 5 | 45 890 | 45 325 | −1,2 % |\n| 6 | 53 797 | 53 492 | −0,6 % |\n| 7 | 63 891 | 63 649 | −0,4 % |\n| 8 | 76 866 | 76 321 | −0,7 % |\n| 9 | 99 267 | 97 396 | −1,9 % |\n| 10 | 203 589 | 193 747 | −4,8 % |",
+        "Un retraité seul, avec une pension moyenne de 1 800 euros bruts par mois, touche 19 246 euros nets la première année. Aujourd’hui, il touche 18 681 euros. Sa pension est sous-indexée : il ne touche plus que 18 171 euros en année 10.",
+        "Une personne âgée sans pension contributive ne touche que le plancher, soit 8 022 euros par an. Aujourd’hui, avec l’Aspa, elle touche 12 540 euros. Elle perd donc 4 518 euros par an. Le cas type ci-dessus suppose 700 euros de pension contributive par mois.",
+        "Un actif de 45 ans, à 3 000 euros bruts par mois, gagne 8 418 euros nets de plus dès la première année. En échange, il n’acquiert plus de droits et doit épargner lui-même. Il perd 32 741 euros de droits acquis, en valeur actuelle, soit 22 % de ses droits.",
+        "Son gain de 8 418 euros est avant l’épargne qu’il doit faire : 8 % de son salaire brut, soit environ 2 880 euros par an. Ce calcul suppose aussi que l’employeur reverse ses cotisations en salaire.",
+        "Dans la variante « 25 % dès le premier euro », non retenue, le retraité perd 18 % dès la première année. Les quatre premiers déciles y perdent de 8 % à 28 %."
+      ]
+    },
+    {
+      "titre": "Comment : le taux, l’impôt négatif, les aides et les retraites",
+      "paragraphes": [
+        "Le taux s’applique à une base de 2 208 milliards d’euros en France, au scénario central. Elle comprend les salaires bruts, les cotisations patronales reversées en salaire, les revenus des indépendants, les revenus du capital et les pensions.",
+        "Nous supposons que les employeurs reversent leurs cotisations en salaire. S’ils les gardent comme marge, le taux qui laisse le solde inchangé la première année passe de 39,8 % à 44,9 %. Les déciles 1 à 7 perdent alors à 25 %. Leur perte va de 0,2 % pour le septième décile à 12,5 % pour le deuxième.",
+        "Le seuil se calcule avec l’échelle de l’OCDE modifiée. Le premier adulte compte pour 1 unité, chaque autre personne de 14 ans et plus pour 0,5, et chaque enfant de moins de 14 ans pour 0,3.",
+        "Au seuil, le revenu net vaut exactement le seuil : il n’y a pas de saut. Une personne sans revenu reçoit la moitié du seuil, soit 8 022 euros par an en France.",
+        "Au Québec, le seuil suit la mesure du panier de consommation. Il est de 24 074 dollars pour une personne seule, et de 48 147 dollars pour un ménage de quatre personnes.",
+        "En France, chaque prestation a un sort. Le tableau indique, en milliards d’euros par an et au scénario central, ce qui arrive à chacune :\n| Prestation | Montant au centre (Md€ par an) | Sort |\n|---|---|---|\n| Chômage et insertion, part publique hors ASS | 39,85 | Supprimé |\n| Indemnités journalières maladie et accidents du travail | 16,80 | Supprimées |\n| Aides au logement : aide personnalisée (APL), allocation de logement à caractère social (ALS) et familiale (ALF) | 16,10 | Supprimées |\n| Allocation aux adultes handicapés (AAH) | 13,80 | Supprimée ; remplacée par l’impôt négatif et la majoration |\n| Allocations familiales | 13,79 | Supprimées |\n| RSA | 11,98 | Supprimé |\n| Dépendance : allocation personnalisée d’autonomie, PCH des 60 ans et plus, aide sociale à l’hébergement | 11,24 | Supprimée dans les trois scénarios |\n| Prime d’activité | 10,56 | Supprimée |\n| Pensions et rentes d’invalidité | 9,67 | Supprimées ; non traitées comme des droits acquis |\n| Crèches (aide en nature) | 7,52 | Supprimées |\n| Aides aux repas de cantine | 0,00 | Supprimées ; part publique non chiffrée, aucune économie comptée |\n| Prestation d’accueil du jeune enfant (Paje), complément de mode de garde | 7,30 | Supprimée |\n| Accidents du travail et maladies professionnelles | 7,20 | Supprimés |\n| Minimum vieillesse (allocation de solidarité aux personnes âgées, Aspa, et allocation supplémentaire de vieillesse, ASV) | 4,94 | Supprimé |\n| Indemnités journalières maternité | 3,33 | Supprimées |\n| Allocation de soutien familial | 3,27 | Supprimée |\n| Paje, allocation de base | 3,03 | Supprimée |\n| Complément familial | 2,53 | Supprimé |\n| Prestations des centres communaux et intercommunaux d’action sociale | 2,48 | Supprimées |\n| Prestation de compensation du handicap (PCH) des moins de 60 ans | 2,45 | Supprimée dans les trois scénarios |\n| Invalidité, reste de la part publique | 2,36 | Supprimée |\n| Allocation de rentrée scolaire | 2,20 | Supprimée |\n| Allocation de solidarité spécifique (ASS) | 1,75 | Supprimée |\n| Allocation d’éducation de l’enfant handicapé (AEEH) | 1,62 | Supprimée dans les trois scénarios |\n| Autres prestations vieillesse | 1,26 | Supprimées |\n| Autres prestations de pauvreté, dont allocation pour demandeur d’asile | 1,10 | Supprimées |\n| Chèque énergie | 0,79 | Supprimé |\n| Prestation partagée d’éducation de l’enfant (PreParE), congé parental | 0,71 | Supprimée |\n| Paje, prime de naissance ou d’adoption | 0,52 | Supprimée |\n| Capitaux décès et autres prestations de survie | 0,41 | Supprimés |\n| Aide sociale à l’enfance (ASE) | 0,00 | Gardée comme service public de protection, ordonné par le juge ; aucune économie comptée |\n| Bourses de l’enseignement primaire et secondaire | 0,00 | Gardées dans les trois scénarios, rattachées au bon d’éducation |\n| Bourses de l’enseignement supérieur | 0,00 | Gardées dans les trois scénarios |\n| Total | 200,5 | Le même montant dans les trois scénarios |\n\nLes montants sont arrondis : leur somme peut différer du total de quelques centièmes.",
+        "Les établissements pour personnes handicapées, 19,2 milliards d’euros, et les soins des Ehpad, 16,2 milliards, relèvent de la santé. Ils ne sont pas traités ici. Les crédits d’impôt, 19,6 milliards, sont déjà déduits de l’impôt remplacé.",
+        "Les hôpitaux et les Ehpad publics sont vendus dans le programme de la carte santé. Le produit de la vente des Ehpad, 9,0 milliards d’euros, est aussi compté dans le fonds de transition. La carte santé l’utilise déjà : 4,0 milliards remboursent la dette des Ehpad, la vente lui fait économiser 0,19 milliard par an, et le fonds du personnel de santé en prend une part. C’est le même double compte que pour les hôpitaux.",
+        "Au Québec, les prestations supprimées sont les suivantes, en milliards de dollars par an, au scénario central. La CNESST indemnise les accidents du travail. Le RQAP est le régime québécois d’assurance parentale, et la RRQ est le Régime de rentes du Québec :\n| Prestation | Montant au centre (G$ par an) | Sort |\n|---|---|---|\n| Assistance sociale (aide sociale, solidarité sociale, revenu de base) | 3,60 | Supprimée |\n| Allocation famille et suppléments | 3,96 | Supprimée |\n| Services de garde subventionnés (CPE), en nature | 4,37 | Supprimés dans les trois scénarios |\n| CNESST : réparation et prestations | 3,67 | Supprimées |\n| RQAP : prestations | 2,67 | Supprimées |\n| Crédit d’impôt pour la solidarité | 1,99 | Supprimé |\n| Crédit pour le soutien aux aînés | 1,74 | Supprimé |\n| Crédit pour frais de garde d’enfants | 1,02 | Supprimé |\n| Crédit pour maintien à domicile des aînés | 0,76 | Supprimé dans les trois scénarios |\n| IVAC, indemnisation des victimes d’actes criminels | 0,51 | Supprimée |\n| Rentes d’invalidité de la RRQ | 0,61 | Supprimées |\n| Rentes d’orphelin et prestations de décès de la RRQ | 0,20 | Supprimées dans les trois scénarios |\n| Allocation-logement | 0,19 | Supprimée |\n| Prime au travail | 0,33 | Supprimée |\n| Crédit pour personnes aidantes | 0,22 | Supprimé |\n| Autres crédits remboursables | 0,16 | Supprimés |\n| Aide juridique | 0,13 | Supprimée dans les trois scénarios |\n| Bourses de l’aide financière aux études | 0,00 | Gardées dans les trois scénarios |\n| Moins : crédits remboursables déjà nets d’impôt | −3,11 | Pas de double compte : 0 au scénario bas, −6,22 au scénario haut |\n| Total | 23,0 | 26,1 au scénario bas ; 19,9 au scénario haut |",
+        "En France, la majoration pour handicap ajoute 8 748 euros par an au seuil d’une personne reconnue handicapée. Une personne seule sans revenu reçoit alors 12 396 euros, soit 1 033 euros par mois. En moyenne, l’AAH versée est de 783 euros par mois.",
+        "Cette majoration coûte 5,03 milliards d’euros par an, entre 3,95 et 6,19 milliards selon le niveau retenu. Elle profite aux 1,35 million de bénéficiaires de l’AAH, selon les données de fin 2023.",
+        "Au Québec, la majoration est de 4 726 dollars. Elle garantit l’aide de solidarité sociale, soit 14 400 dollars, et coûte 0,26 milliard de dollars par an, entre 0,16 et 0,36 milliard.",
+        "Les pensions d’invalidité en cours sont supprimées, comme les rentes d’invalidité de la RRQ. La décision les supprime sans exception, et nous ne les traitons pas comme des droits acquis.",
+        "En France, les pensions acquises coûtent 393 milliards d’euros par an aujourd’hui. Sans règle nouvelle, elles tomberaient à 238 milliards en année 30. Le plan change quatre règles : elles tombent alors à 173 milliards. Le tableau donne l’effet de chaque règle :\n| Règle | Économie en année 1 (Md€ par an) | Économie en année 10 (Md€ par an) | Effet |\n|---|---|---|---|\n| Pensions versées à partir de 67 ans pour les actifs qui ne sont pas encore retraités | 16,8 | 40,4 | Aucune compensation : ceux qui partent entre 64 et 66 ans attendent 67 ans |\n| Sous-indexation de 1 point par an, pendant 10 ans | 3,9 | 35,7 | Perte définitive de 9,6 % du pouvoir d’achat des pensions acquises |\n| Plafond de 3 000 euros bruts par mois | 19,9 | 18,9 | Touche les 10 % de retraités au-dessus du plafond, soit 5,1 % de la masse des pensions |\n| Réversion fermée aux nouveaux cas | 1,7 | 14,8 | Les réversions en cours s’éteignent avec leurs bénéficiaires |",
+        "Avec ces règles, la charge des pensions tombe à 353 milliards d’euros la première année. La contribution de transition ne paie que les pensions acquises. Elle couvre 65 % de leur coût la première année, 84 % en année 10, et 49 % en année 40."
+      ]
+    },
+    {
+      "titre": "Le plan de transition des retraites, année par année",
+      "paragraphes": [
+        "Nous avons écarté tout plan qui créerait un trou de financement visible par les marchés. Le plan retenu doit donc respecter trois contraintes, chaque année :\n– le déficit public ne dépasse pas le déficit actuel, soit 5,1 % du PIB ;\n– le déficit descend à 3 % du PIB en cinq ans au plus, puis reste sous ce seuil ;\n– la dette publique ne monte pas, à partir de 115,7 % du PIB.",
+        "Le plan combine quatre règles sur les pensions acquises, une contribution de transition et le fonds de transition. Il reste compatible avec la ligne Friedman : les droits acquis sont honorés, aucun nouveau droit n’est créé, et la transition est financée par le budget général.",
+        "Les quatre règles sur les pensions acquises sont les suivantes :\n– versement à 67 ans pour les actifs qui ne sont pas encore retraités ;\n– sous-indexation de 1 point par an pendant 10 ans, soit une perte définitive de 9,6 % du pouvoir d’achat des pensions acquises ;\n– plafond de 3 000 euros bruts par mois ;\n– réversion fermée aux nouveaux cas.",
+        "Le taux se présente comme 25 % plus une contribution de transition, affectée aux seules pensions acquises. Il part de 40 %, sous le plafond de 49,5 % qui ferait payer exactement le prélèvement actuel. Puis il baisse par paliers jusqu’à 25 %.",
+        "Le fonds de transition réduit la dette, pas le déficit. Il sert peu au centre : 14,6 milliards d’euros en année 1, puis 0,8 milliard en année 2. Le fonds passe de 203 à 189 milliards après l’année 1, puis à 188 milliards après l’année 2, et il reste à ce niveau. La dette reste à 115,7 % du PIB en années 1 et 2. Le texte ne dit pas encore si ces actifs sont vendus.",
+        "L’épargne retraite privée absorbe une partie de la dette de transition. Les actifs, qui n’acquièrent plus de droits, épargnent 8 % de leur salaire brut, dont 20 % en obligations d’État. Cette part représente 19 milliards d’euros par an en année 1, et 28 milliards en année 40.",
+        "Le tableau suit la combinaison retenue, au scénario central, année par année. Les pensions acquises y sont exprimées en milliards d’euros constants.\n| Année | Taux unique | dont contribution de transition | Déficit (% du PIB) | Cible de déficit | Dette (% du PIB) | Pensions acquises (Md€) | Pensions couvertes par la contribution |\n|---|---|---|---|---|---|---|---|\n| 1 | 40,0 % | 15,0 % | 3,88 % | 4,65 % | 115,7 % | 353 | 65 % |\n| 2 | 40,0 % | 15,0 % | 3,42 % | 4,24 % | 115,7 % | 334 | 69 % |\n| 3 | 40,0 % | 15,0 % | 2,97 % | 3,83 % | 115,3 % | 315 | 74 % |\n| 4 | 40,0 % | 15,0 % | 2,92 % | 3,41 % | 114,8 % | 311 | 76 % |\n| 5 | 40,0 % | 15,0 % | 2,86 % | 3,00 % | 114,3 % | 305 | 78 % |\n| 6 | 40,0 % | 15,0 % | 2,80 % | 3,00 % | 113,8 % | 300 | 80 % |\n| 7 | 40,0 % | 15,0 % | 2,73 % | 3,00 % | 113,2 % | 295 | 82 % |\n| 8 | 40,0 % | 15,0 % | 2,66 % | 3,00 % | 112,5 % | 289 | 85 % |\n| 9 | 39,5 % | 14,5 % | 2,65 % | 3,00 % | 111,9 % | 283 | 84 % |\n| 10 | 39,0 % | 14,0 % | 2,63 % | 3,00 % | 111,2 % | 277 | 84 % |\n| 11 | 38,5 % | 13,5 % | 2,69 % | 3,00 % | 110,6 % | 273 | 83 % |\n| 12 | 38,0 % | 13,0 % | 2,74 % | 3,00 % | 110,1 % | 270 | 81 % |\n| 13 | 37,5 % | 12,5 % | 2,79 % | 3,00 % | 109,7 % | 266 | 80 % |\n| 14 | 37,0 % | 12,0 % | 2,85 % | 3,00 % | 109,3 % | 261 | 79 % |\n| 15 | 37,0 % | 12,0 % | 2,65 % | 3,00 % | 108,8 % | 257 | 81 % |\n| 16 | 36,5 % | 11,5 % | 2,69 % | 3,00 % | 108,3 % | 252 | 80 % |\n| 17 | 36,0 % | 11,0 % | 2,74 % | 3,00 % | 107,8 % | 248 | 79 % |\n| 18 | 35,5 % | 10,5 % | 2,78 % | 3,00 % | 107,5 % | 243 | 77 % |\n| 19 | 35,0 % | 10,0 % | 2,83 % | 3,00 % | 107,1 % | 237 | 76 % |\n| 20 | 35,0 % | 10,0 % | 2,62 % | 3,00 % | 106,6 % | 232 | 78 % |\n| 21 | 34,5 % | 9,5 % | 2,66 % | 3,00 % | 106,2 % | 227 | 77 % |\n| 22 | 34,0 % | 9,0 % | 2,71 % | 3,00 % | 105,8 % | 221 | 75 % |\n| 23 | 33,5 % | 8,5 % | 2,75 % | 3,00 % | 105,4 % | 215 | 74 % |\n| 24 | 33,0 % | 8,0 % | 2,79 % | 3,00 % | 105,1 % | 209 | 72 % |\n| 25 | 33,0 % | 8,0 % | 2,60 % | 3,00 % | 104,6 % | 203 | 75 % |\n| 26 | 32,5 % | 7,5 % | 2,64 % | 3,00 % | 104,2 % | 197 | 73 % |\n| 27 | 32,0 % | 7,0 % | 2,69 % | 3,00 % | 103,8 % | 191 | 71 % |\n| 28 | 31,5 % | 6,5 % | 2,74 % | 3,00 % | 103,5 % | 185 | 68 % |\n| 29 | 31,5 % | 6,5 % | 2,54 % | 3,00 % | 103,0 % | 179 | 71 % |\n| 30 | 31,0 % | 6,0 % | 2,59 % | 3,00 % | 102,6 % | 173 | 69 % |\n| 31 | 30,5 % | 5,5 % | 2,65 % | 3,00 % | 102,2 % | 166 | 66 % |\n| 32 | 30,0 % | 5,0 % | 2,71 % | 3,00 % | 102,0 % | 160 | 63 % |\n| 33 | 30,0 % | 5,0 % | 2,53 % | 3,00 % | 101,5 % | 154 | 66 % |\n| 34 | 29,5 % | 4,5 % | 2,59 % | 3,00 % | 101,1 % | 147 | 63 % |\n| 35 | 29,0 % | 4,0 % | 2,66 % | 3,00 % | 100,8 % | 141 | 59 % |\n| 36 | 28,5 % | 3,5 % | 2,73 % | 3,00 % | 100,6 % | 135 | 54 % |\n| 37 | 28,5 % | 3,5 % | 2,56 % | 3,00 % | 100,2 % | 129 | 57 % |\n| 38 | 28,0 % | 3,0 % | 2,64 % | 3,00 % | 99,9 % | 122 | 52 % |\n| 39 | 27,5 % | 2,5 % | 2,72 % | 3,00 % | 99,7 % | 116 | 46 % |\n| 40 | 27,5 % | 2,5 % | 2,56 % | 3,00 % | 99,3 % | 110 | 49 % |",
+        "Le déficit passe sous 3 % du PIB dès l’année 3. La dette baisse de 115,7 % à 99,3 % du PIB en année 40.",
+        "Les trois scénarios donnent trois trajectoires. Le scénario bas est le plus favorable au solde, et le haut le moins favorable. Le scénario haut suppose une assiette du capital de 104 milliards d’euros au lieu de 191, une croissance de 0,7 % par an et un taux d’emprunt de 3,8 %.\n| Scénario | Taux en année 1 | Taux en année 10 | Taux en année 20 | Taux en année 40 | Année où le taux atteint 25 % | Dette en année 40 |\n|---|---|---|---|---|---|---|\n| Bas | 36,0 % | 34,0 % | 29,0 % | 25,0 % | Année 30 | 83,8 % |\n| Central | 40,0 % | 39,0 % | 35,0 % | 27,5 % | Année 48 | 99,3 % |\n| Haut | 47,0 % | 46,5 % | 43,0 % | 36,5 % | Après l’année 100 | 101,8 % |",
+        "Deux sensibilités comptent. Si la réforme ajoute 0,3 point de croissance par an pendant dix ans, 25 % arrive en année 47. Si le taux de la dette reste à 1,9 %, 25 % arrive en année 38.",
+        "Le taux ne baisse pas tout seul. Deux conditions le font baisser : les règles sur les pensions acquises et une croissance réelle de 1 % par an. La hausse des taux d’intérêt le freine. Le taux apparent de la dette, aujourd’hui de 1,9 %, rejoint en huit ans le taux de marché, supposé à 3,3 %.",
+        "Sans le fonds, le taux part de 41 % et atteint 25 % en année 47. Le fonds baisse le taux de départ d’un point, mais l’arrivée à 25 % recule d’un an, à l’année 48. Nous n’avons pas encore détaillé cet effet.",
+        "La version « 25 % dès le premier euro » part de 28,5 % et atteint 25 % en année 16. Son taux d’équilibre de l’année 1, celui qui laisse le solde inchangé, est de 27,7 %. Elle n’est pas retenue, parce qu’elle fait perdre de 8 % à 28 % aux quatre premiers déciles.",
+        "La transition est longue pour une raison simple. Un actif de 25 ans qui a cotisé trois ans garde des droits, payables à 64 ans, soit dans 39 ans, et pendant toute sa retraite. La règle des 67 ans repousse ce départ pour les actifs qui ne sont pas encore retraités. Ces droits courent plus de soixante ans.",
+        "Nous avons chiffré d’autres façons de garder les droits. Garder ceux des retraités et des actifs de 50 ans ou plus fait atteindre 25 % en année 29. Le plan retenu l’atteint en année 48, et la version où tous les droits sont gardés en année 41. En revanche, 21 millions de personnes perdent des droits.",
+        "Garder les droits des retraités et des actifs ayant cotisé 20 ans ou plus laisse 15 millions de personnes sans droits. La valeur actuelle des droits perdus atteint 859 milliards d’euros. Un bon de reconnaissance à la chilienne, à 100 % pour les actifs, porte le taux d’équilibre de l’année 1 à 58,6 %. Nous ne retenons pas ces variantes pour la France."
+      ]
+    },
+    {
+      "titre": "Ce que ça coûte en France et au Québec",
+      "paragraphes": [
+        "En France, au scénario central, un taux de 25 % dès la première année creuse le solde de 208,8 milliards d’euros par an hors carte santé. Avec la carte santé, le creux atteint 227,7 milliards. C’est pourquoi le taux part de 40 %.",
+        "Le taux qui laisse le solde inchangé la première année est de 39,8 %, carte santé comprise, si l’on ne touche pas aux pensions acquises. En régime permanent, il est de 15,5 %. Pour rendre le solde public nul, y compris le déficit actuel de 151,6 milliards d’euros, il faudrait 49,7 %.",
+        "En France, en milliards d’euros par an :\n| Ligne en France | Bas | Central | Haut |\n|---|---|---|---|\n| Recette nette du taux de 25 %, après impôt négatif | 368,1 | 354,4 | 316,3 |\n| Impôts et cotisations remplacés | 756,6 | 759,0 | 761,4 |\n| Prestations supprimées | 200,5 | 200,5 | 200,5 |\n| Pour mémoire : impôt négatif (coût) | 24,6 | 29,2 | 34,6 |\n| Pour mémoire : majoration pour handicap (coût) | 3,95 | 5,03 | 6,19 |\n| Surcoût de la carte santé, hors majoration dépendance | 6,50 | 13,96 | 11,94 |\n| Majoration dépendance (coût) | 3,17 | 4,87 | 6,92 |\n| Surcoût de la carte santé comptée dans le solde (avec le programme fiscal) | 9,67 | 18,83 | 18,86 |\n| Solde à 25 %, année 1, hors carte santé | −191,6 | −208,8 | −250,5 |\n| Solde à 25 %, année 1, carte santé comprise | −201,3 | −227,7 | −269,4 |\n| Taux qui laisse le solde inchangé, année 1 | 37,8 % | 39,8 % | 44,2 % |\n| Taux qui rend le solde public nul, année 1 | 47,5 % | 49,7 % | 55,0 % |",
+        "Deux calculs mesurent la carte santé. Le premier porte sur la santé seule : 9,4 milliards d’euros au centre. Le second y ajoute le programme fiscal. C’est lui qui entre dans nos chiffres, à 18,8 milliards.",
+        "Avec le programme fiscal, deux choses changent. Les économies sur les contrats collectifs et sur l’adossement des pensions des agents ne jouent plus, car le programme fiscal traite déjà ces deux postes. La majoration dépendance, 4,9 milliards, s’ajoute.",
+        "Au Québec, le taux de 25 % suffit la première année, au scénario central. Le solde s’améliore de 5,5 milliards de dollars avec la carte santé, et de 8,1 milliards sans elle. Le programme garde 25 % : ce surplus de recettes n’est pas justifié par le chiffrage.",
+        "En milliards de dollars par an :\n| Ligne au Québec | Bas | Central | Haut |\n|---|---|---|---|\n| Recette nette du taux de 25 %, après impôt négatif | 89,0 | 82,3 | 72,5 |\n| Impôts et cotisations québécois remplacés | 93,1 | 93,1 | 93,1 |\n| Prestations supprimées | 26,1 | 23,0 | 19,9 |\n| Pour mémoire : impôt négatif (coût) | 3,8 | 6,7 | 11,0 |\n| Pour mémoire : majoration pour handicap (coût) | 0,16 | 0,26 | 0,36 |\n| Pour mémoire : salaire reversé aux employés publics (coût pour le budget) | 3,9 | 3,9 | 3,9 |\n| Surcoût de la carte santé, avec le programme fiscal | 2,32 | 2,58 | 1,83 |\n| Solde à 25 %, année 1, hors carte santé | +18,0 | +8,1 | −4,9 |\n| Solde à 25 %, année 1, carte santé comprise | +15,7 | +5,5 | −6,8 |\n| Solde à 25 %, année 30, carte santé comprise | +28,6 | +15,6 | +0,6 |\n| Solde à 25 %, régime permanent, carte santé comprise | +42,4 | +30,6 | +16,6 |\n| Taux qui laisse le solde inchangé, année 1 | 20,8 % | 23,4 % | 27,0 % |\n| Taux d’équilibre en régime permanent | 13,5 % | 16,2 % | 19,8 % |",
+        "Au Québec, la charge des pensions acquises inclut aussi les régimes publics, comme le RREGOP et le RRPE. Le budget ne paie que 8,19 milliards de dollars des 12,50 milliards de prestations de 2025. Les caisses des employés paient les 4,31 milliards restants.",
+        "La caisse du RREGOP est couverte à 118 %. Le Fonds d’amortissement des régimes de retraite (FARR) et les autres fonds valent 138,2 milliards de dollars. Ils couvrent 96 % de la valeur actuelle de la part du gouvernement au scénario central.",
+        "Le FARR seul paierait environ 17 ans de pensions. Vendre ces actifs réduit la dette, pas le déficit : ils ne sont donc pas comptés dans le solde annuel.",
+        "Au Québec, les pensions acquises représentent 27,5 milliards de dollars la première année, RRQ et régimes publics compris. Elles tombent à 16,5 milliards en année 30, au scénario central.",
+        "Au Québec, les cotisations que l’employeur public verse aux régimes de retraite sont reversées en salaire aux employés, comme pour tous les employeurs. Le budget paie donc environ 3,9 milliards de dollars de plus chaque année. Ce salaire entre dans l’assiette du taux unique, et le taux en rapporte environ 1 milliard. Au centre, l’effet net sur le solde est d’environ −2,9 milliards de dollars par an.",
+        "Le scénario haut comptait déjà ce coût. Son solde ne s’améliore donc que de l’impôt sur ce salaire, soit environ 1 milliard."
+      ]
+    },
+    {
+      "titre": "Les objections les plus fortes",
+      "paragraphes": [
+        "Le taux unique pèse sur les plus modestes, disent ses critiques. Au taux de 25 %, le premier décile français perd 2,0 %, et le deuxième 4,5 %. Mais le taux n’est pas en cause : à 39,8 %, qui laisse le solde inchangé, le premier décile perd encore 2,0 %.",
+        "Les critiques disent que le taux unique avantage les plus riches. En France, à 25 %, le dixième le plus aisé gagne 26,3 %. Au Québec, le dixième perd 4,8 %, et tous les déciles de 2 à 10 perdent. Le programme ne corrige pas cet écart, car le taux est unique par construction.",
+        "Une personne sans revenu y perd, et c’est une perte réelle. En France, elle touche 8 022 euros au lieu de 10 508, soit 2 486 euros de moins par an. Une personne handicapée sans revenu reçoit la majoration, mais perd l’aide au logement et la PCH.",
+        "Les critiques disent que la transition trahit les droits acquis. Les droits changent, et le plan le dit. Un actif de 45 ans perd 32 741 euros de droits en valeur actuelle. Sans les quatre règles sur les pensions ni le fonds de transition, le taux de départ serait de 44,5 %, et 25 % arriverait en année 50 au lieu de 48.",
+        "Certains demandent un taux de 25 % dès la première année. À ce taux, le solde se dégrade de 227,7 milliards d’euros par an, carte santé comprise. La contribution de transition comble ce creux.",
+        "Certains doutent que le fonds suffise. Il vaut 203 milliards d’euros au centre, et 126 milliards au haut. Au centre, il ne sert que 14,6 milliards la première année. Une vente réduit la dette, pas le déficit annuel : elle ne rend pas le budget équilibré.",
+        "Le scénario haut est le risque principal. Le taux y part de 47 %, descend à 36,5 % en année 40, et ne retrouve pas 25 % avant l’année 100. Les contraintes budgétaires y restent tenues, mais avec un taux élevé pendant plus d’un siècle. Ce scénario ne couvre ni les cotisations patronales non reversées, ni l’effet sur l’emploi.",
+        "On dit aussi que l’impôt négatif fait fuir le travail. Le taux de 50 % sous le seuil est un frein réel. Nos calculs ne mesurent pas l’effet sur l’emploi, et nous ne prétendons pas le connaître.",
+        "On craint que la majoration pour handicap coûte plus que prévu. Son coût va de 3,95 à 6,19 milliards d’euros selon le niveau retenu, et le chiffre central est de 5,03 milliards. Le calcul ne tient pas compte d’un effet d’appel : davantage de personnes pourraient demander la reconnaissance. La définition du handicap reste à écrire, et elle n’est pas chiffrée.",
+        "On objecte que le Québec ne peut pas réformer les aides fédérales. C’est exact : le programme ne les touche pas, et il s’arrête aux impôts, aux cotisations et aux prestations québécois."
+      ]
+    },
+    {
+      "titre": "Détail juridique",
+      "paragraphes": [
+        "En France, la réforme passe par la loi. Elle supprime l’impôt sur le revenu, avec ses tranches, la CSG, la CRDS, le prélèvement forfaitaire unique et les cotisations sociales. Elle crée le taux unique et l’impôt négatif.",
+        "Chaque prestation supprimée a ses propres textes, que nous n’avons pas revus un par un.",
+        "Les pensions acquises touchent à la protection des droits acquis. Les quatre règles du plan changent des droits déjà acquis. Un juriste doit dire ce que ces changements permettent, et ce qu’ils exposent.",
+        "La clause de sécurité gèle la baisse des paliers si les contraintes de marché cassent. La mesure précise de cette rupture reste à écrire dans la loi.",
+        "Au Québec, la réforme ne touche que l’impôt, les cotisations et les prestations québécois. L’impôt fédéral, la Sécurité de la vieillesse, le Supplément de revenu garanti, l’Allocation canadienne pour enfants et l’assurance-emploi restent fédéraux. Les transferts fédéraux entrent dans l’assiette québécoise.",
+        "La SAAQ reste hors réforme. Son assurance automobile est gardée telle quelle et financée par les primes des conducteurs. Elle n’est ni supprimée ni comptée.",
+        "Le solde de référence au Québec est celui du budget général, au sens de la Loi sur l’équilibre budgétaire. Nos calculs comptent la RRQ, le RQAP et la CNESST comme si leurs cotisations et leurs rentes passaient par le budget.",
+        "La majoration pour handicap suppose une reconnaissance officielle. En France, elle relève aujourd’hui de la maison départementale des personnes handicapées. Au Québec, la référence est l’aide de solidarité sociale pour contraintes sévères.",
+        "Les pensions d’invalidité en cours représentent 9,7 milliards d’euros en France, et les rentes d’invalidité de la RRQ 0,6 milliard de dollars au Québec. Elles sont supprimées par la décision, et nous ne les traitons pas comme des droits acquis."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Ce programme s’appuie sur des données publiques. Ce sont les comptes de l’Insee, les statistiques de la Direction générale des finances publiques (DGFiP), les comptes de la protection sociale de la DREES, le service statistique du ministère de la santé, les comptes publics du Québec et les données de Statistique Canada.",
+        "Chaque valeur a sa provenance. Les effets sur les ménages viennent de simulations. En France, nous utilisons dix déciles de niveau de vie, à partir de l’enquête sur les revenus fiscaux et sociaux de 2024. Au Québec, nous simulons 100 000 adultes, à partir des données fiscales de 2022.",
+        "Trois hypothèses pèsent lourd. Les employeurs reversent leurs cotisations en salaire brut. La croissance réelle est de 1 % par an. Le taux d’intérêt apparent de la dette, de 1,9 %, rejoint le taux de marché, supposé à 3,3 %, en huit ans.",
+        "Les montants « aujourd’hui » reposent sur des barèmes de 2026 qui ne figurent pas dans nos registres. Ce sont donc des hypothèses.",
+        "Nos calculs ne comptent pas l’effet sur l’emploi. Ils supposent une population stable pour les pensions : pas de baby-boom, pas de croissance démographique, et aucun départ avant 64 ou 65 ans.",
+        "L’impôt négatif est sans doute sous-estimé. Dans la simulation, aucun ménage des déciles 3 à 10 ne passe sous le seuil.",
+        "Les jeux d’hypothèses bas et haut n’encadrent pas toujours le centre. Pour le programme seul de la carte santé, le centre, 16,3 milliards d’euros, dépasse le haut, 13,8 milliards. Les bornes du surcoût avec le programme fiscal, de 9,7 à 18,9 milliards, ne sont pas encore consolidées.",
+        "Au Québec, le solde calculé inclut les caisses, comme la RRQ, tandis que le solde de référence est celui du budget général. La comparaison n’est donc pas parfaitement homogène.",
+        "Nous marquons chaque hypothèse, et nous disons ce qui manque."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Seuils de pauvreté mensuels, euros courants, 2024",
+      "auteur": "Insee",
+      "date": "2024",
+      "url": "https://www.insee.fr/fr/statistiques/2499760"
+    },
+    {
+      "titre": "Niveaux de vie annuels par décile, 2024",
+      "auteur": "Insee",
+      "date": "2024",
+      "url": "https://www.insee.fr/fr/statistiques/2416808"
+    },
+    {
+      "titre": "Impôt net sur le revenu, revenus 2025 (statistique n° 53)",
+      "auteur": "DGFiP",
+      "date": "2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf"
+    },
+    {
+      "titre": "Comptes de la Sécurité sociale, octobre 2026",
+      "auteur": "Commission des comptes de la Sécurité sociale",
+      "date": "octobre 2026",
+      "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf"
+    },
+    {
+      "titre": "Principaux agrégats de finances publiques, dette et solde 2025",
+      "auteur": "Insee",
+      "date": "2026",
+      "url": "https://www.insee.fr/fr/statistiques/8988841?sommaire=8988934"
+    },
+    {
+      "titre": "Dépenses des administrations publiques 2025 par nature (intérêts)",
+      "auteur": "Insee",
+      "date": "2026",
+      "url": "https://www.insee.fr/fr/statistiques/9164148"
+    },
+    {
+      "titre": "Comptes de la protection sociale 2024, partie C : couverture des risques",
+      "auteur": "DREES",
+      "date": "décembre 2025",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/Partie%20C%20-%20La%20couverture%20des%20risques%20de%20la%20protection%20sociale%20en%20France.xlsx"
+    },
+    {
+      "titre": "Minimum social : dépenses d’allocations, fin 2023",
+      "auteur": "DREES",
+      "date": "décembre 2025",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/MS2025_fiche07_Les%20d%C3%A9penses%20d%E2%80%99allocations.xlsx"
+    },
+    {
+      "titre": "Projet de loi de finances pour 2027, état A",
+      "auteur": "Assemblée nationale",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf"
+    },
+    {
+      "titre": "Projet de loi de finances 2027, tome I : avant-propos, solde des administrations publiques",
+      "auteur": "Assemblée nationale",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129345/file/Tome%20I%20-%20Avant%20propos%20pour%20mise%20en%20ligne%2013.10_.pdf"
+    },
+    {
+      "titre": "Comptes publics 2025-2026, volume 1",
+      "auteur": "Gouvernement du Québec",
+      "date": "2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol1-2025-2026.pdf"
+    },
+    {
+      "titre": "Mesure du panier de consommation, base 2023",
+      "auteur": "Statistique Canada",
+      "date": "2025",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/11100066-fra.zip"
+    },
+    {
+      "titre": "Statistiques fiscales des particuliers, revenu total par source, 2022",
+      "auteur": "Ministère des Finances du Québec",
+      "date": "2022",
+      "url": "https://www.budget.finances.gouv.qc.ca/budget/outils/statistiques-fiscales/documents/STAFR_sfp_2022.pdf"
+    },
+    {
+      "titre": "Effectifs des bénéficiaires de pensions de droit direct, tous régimes, 2020 à 2024",
+      "auteur": "DREES",
+      "date": "mai 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/CPS2025%20-%20Tableau%20d%C3%A9taill%C3%A9%203%20-%20Effectifs%20de%20b%C3%A9n%C3%A9ficiaires%20de%202020%20%C3%A0%202024.pdf"
+    },
+    {
+      "titre": "Rapport annuel de gestion 2025 : régimes de retraite du secteur public (Retraite Québec)",
+      "auteur": "Retraite Québec",
+      "date": "2026",
+      "url": "https://www.retraitequebec.gouv.qc.ca/sites/default/files/2026-05/5003f-rapport-annuel-gestion-2025.pdf"
+    }
+  ],
+  "inconnus": [
+    "L’effet sur l’emploi du taux marginal de 50 % sous le seuil. Nos calculs ne le mesurent pas.",
+    "Le coût de la clause de sécurité, et la mesure précise de la rupture des contraintes de marché dans la loi.",
+    "Le taux de marché, supposé à 3,3 %, auquel converge la dette en huit ans. C’est une hypothèse, non une observation.",
+    "La définition de la reconnaissance du handicap, en France comme au Québec.",
+    "Les personnes qui perdent une pension d’invalidité en cours : aucun dispositif de remplacement n’est chiffré.",
+    "La valeur réelle des actifs à vendre, qui fixe la taille véritable du fonds de transition.",
+    "Le comportement d’épargne après la disparition des pensions acquises, qui reste une hypothèse.",
+    "L’effet de la réforme sur la croissance, traité comme une sensibilité et jamais comme un chiffre central.",
+    "Les montants « aujourd’hui », fondés sur des barèmes de 2026 absents des registres.",
+    "La part des pensions de réversion futures, confondues dans nos calculs avec les droits directs.",
+    "La fraude et le travail non déclaré : le taux de 50 % sous le seuil ouvre ce risque, et aucun contrôle n’est décrit.",
+    "Le calendrier du versement de l’impôt négatif, mensuel ou annuel, et le revenu retenu, qui comptent beaucoup en cas de perte d’emploi.",
+    "Les pertes d’emploi, de maladie, de maternité et d’accident : aucun cas type ne les montre, alors que les allocations correspondantes sont supprimées.",
+    "L’effet de la suppression du régime des accidents du travail sur la responsabilité de l’employeur, et le sort des rentes en cours.",
+    "Le statut des indépendants : assiette, sous-déclaration et comparaison avec leurs cotisations actuelles.",
+    "Le statut fiscal des chèques de la carte santé : le chiffrage les exclut du revenu, sans règle écrite.",
+    "Le cumul de deux freins de 50 % : celui du revenu sous le seuil et celui du soin. Ce cumul n’est pas chiffré.",
+    "Les retraités au-dessus du plafond de 3 000 euros bruts par mois : aucun cas type ne les montre.",
+    "Les interactions avec les programmes fédéraux au Québec : Supplément de revenu garanti, Allocation canadienne pour enfants, crédit de TPS.",
+    "L’assiette des revenus du capital : livrets, PEA, assurance-vie, plus-values et résidence principale ne sont pas définis.",
+    "Les impôts non remplacés, comme l’impôt sur les sociétés, la TVA, les taxes locales, les successions et la TVQ, ne sont pas traités.",
+    "La définition du foyer : jeunes de 18 à 25 ans, étudiants et cohabitants ne sont pas tranchés.",
+    "Les familles monoparentales et nombreuses : aucun cas type, alors que l’allocation de soutien familial et les crèches disparaissent.",
+    "Les enfants handicapés : le texte ne dit pas si la majoration vaut pour un enfant.",
+    "Le coût de transition de l’éducation n’est pas compté ici : 1,6 milliard d’euros brut par an pendant trois ans, soit 0,66 milliard net des pensions adossées. Le gain des administrations publiques après la vente, 3,9 milliards par an, et le remplacement des frais des familles, environ 3 milliards, ne le sont pas non plus.",
+    "Le montant des aides aux repas de cantine en France : aucun registre ne le chiffre, et aucune économie n’est comptée.",
+    "Le double compte entre la vente des hôpitaux, placée dans le fonds par la décision, et la dette que la carte santé rembourse avec la même vente : 58,9 milliards d’euros. Il vaut aussi pour les Ehpad publics, 9,0 milliards d’euros dont 4,0 de dette.",
+    "La valeur des Ehpad publics et leur dette, qui sont des hypothèses dans le chiffrage santé."
+  ],
+  "tweet": "Notre programme de l’impôt négatif : un taux unique, qui part de 40 % en France et atteint 25 % en année 48 au scénario central, et une aide qui verse la moitié de l’écart entre le revenu et le seuil de pauvreté.",
+  "tweetEn": "Our negative income tax programme: a single 25% rate, and a benefit that pays half the gap between income and the poverty line. In France, the rate starts at 40% and reaches 25% in year 48, in the central case.",
+  "tweetLong": "Notre programme de l’impôt négatif : un taux unique de 25 % sur tous les revenus, et une aide qui verse la moitié de l’écart entre le revenu et le seuil de pauvreté.\n\nLes prestations sociales disparaissent, sauf la santé et l’éducation. Les pensions déjà acquises sont honorées, mais le plan les réduit : retraite à 67 ans pour les actifs, sous-indexation de 1 point par an pendant 10 ans, plafond de 3 000 euros bruts par mois et réversion fermée aux nouveaux cas.\n\n━━━━━━━━━━\n\nUne personne seule sans revenu touche 8 022 euros par an en France, contre 10 508 aujourd’hui. Une personne handicapée sans revenu touche au moins le niveau de l’AAH à taux plein, grâce à une majoration du seuil.\n\nEn France, le taux part de 40 % et atteint 25 % en année 48, au scénario central. Au Québec, 25 % suffit dès la première année au scénario central, mais pas au scénario haut.\n\n━━━━━━━━━━\n\nLa carte santé ajoute 18,8 milliards d’euros par an en France, au centre, et 2,6 milliards de dollars au Québec.\n\nAu scénario haut, le taux reste au-dessus de 25 % pendant plus d’un siècle.\n\nNotre dossier complet sur Source d’époque.",
+  "tweetLongEn": "Our negative income tax programme: a single 25% rate on all income, and a benefit that pays half the gap between income and the poverty line.\n\nSocial benefits end, except health and education. Pensions already earned are kept, with changes.\n\n━━━━━━━━━━\n\nA single person with no income receives €8,022 a year in France, against €10,508 today. A disabled person with no income receives the full-rate disability allowance (AAH).\n\nIn France, the rate starts at 40% and reaches 25% in year 48, in the central case. In Quebec, 25% is enough from the first year in the central case, but not in the high case.\n\n━━━━━━━━━━\n\nThe health card adds €18.8 billion a year in France, in the central case, and C$2.6 billion in Quebec.\n\nIn the high case, the rate stays above 25% for more than a century.\n\nOur full report on Source d’époque.",
+  "voirAussi": [
+    {
+      "titre": "Un bon d’éducation pour chaque enfant",
+      "href": "#/politique/a/programme-bon-education"
+    },
+    {
+      "titre": "Programme de la carte santé",
+      "href": "#/politique/a/programme-carte-sante"
+    }
+  ],
+  "image": {
+    "url": "data/politique/images/programme-impot-negatif.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_and_Nancy_Reagan_in_The_East_Room_Congratulating_Milton_Friedman_Receiving_The_Presidential_Medal_of_Freedom_-_DPLA_-_185d0a10c1b918fb02b27e4d4d56f2be.jpg",
+    "alt": "Le président Ronald Reagan félicite Milton Friedman, qui reçoit la médaille présidentielle de la Liberté à la Maison-Blanche en 1988.",
+    "credit": "Photographe de la Maison-Blanche, Ronald Reagan Presidential Library (DPLA), Wikimedia Commons",
+    "licence": "Domaine public (œuvre du gouvernement fédéral américain)",
+    "licenceUrl": ""
+  }
+}

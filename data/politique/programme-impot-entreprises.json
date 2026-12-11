@@ -1,0 +1,354 @@
+{
+ "id": "programme-impot-entreprises",
+ "titre": "Programme de l’impôt unique des entreprises",
+ "chapeau": "Nous proposons un taux unique de 25 % sur les bénéfices des entreprises privées. Les autres impôts et taxes disparaîtraient, y compris les taxes sur l’essence, et toutes les aides aussi. Au scénario central, la réforme coûte 47,6 milliards d’euros par an en France et 0,74 milliard de dollars au Québec.",
+ "date": "2026-12-11",
+ "rubrique": "Fiscalité · Programme",
+ "image": {
+  "url": "data/politique/images/programme-impot-entreprises.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Trane_buildings_plant_7.jpg",
+  "alt": "Vue aérienne d’un site industriel Trane à La Crosse, dans le Wisconsin.",
+  "credit": "Wikideas1, Wikimedia Commons",
+  "licence": "CC0 1.0 (domaine public)",
+  "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+ },
+ "sections": [
+  {
+   "titre": "L’essentiel",
+   "paragraphes": [
+    "Chaque entreprise privée paierait 25 % sur son bénéfice. Le calcul porte sur les sociétés : les entreprises individuelles sont déjà imposées à 25 % dans le programme des personnes. Le programme ne prévoit ni niche, ni crédit d’impôt, ni déduction spéciale. Le scénario central garde pourtant deux exceptions : le régime mère-filles et la moitié de l’exonération des plus-values de participation.",
+    "Au Québec, le taux est de 10 %. Il s’ajoute aux 15 % du fédéral, pour 25 % au total. Les PME paient donc 19 %, car le fédéral leur applique 9 %.",
+    "Les autres impôts et taxes sur les entreprises disparaissent, y compris les taxes sur l’essence. Toutes les aides aux entreprises disparaissent aussi. Restent la TVA, les taxes foncières sur les bâtiments, ainsi que les accises, les primes d’assurance et les droits de mutation, sauf sur l’essence.",
+    "Plusieurs choix restent ouverts :\n– le sens du mot « essence », à confirmer ;\n– la règle mère-filles et l’exonération des plus-values de participation ;\n– la garantie des salaires en cas de faillite.\nNous les signalons là où ils se posent."
+   ]
+  },
+  {
+   "titre": "Ce que nous allons faire",
+   "paragraphes": [
+    "En France, le nouvel impôt remplace l’impôt sur les sociétés, la contribution sur les bénéfices et la surtaxe des grandes entreprises. Le taux réduit de 15 % des PME disparaît.",
+    "Au Québec, le taux est de 10 %. Il s’ajoute aux 15 % du fédéral, pour un total de 25 %. Le fédéral reste hors du programme : nous le présentons à part.",
+    "Les autres taxes sur les entreprises disparaissent. Les accises, les primes d’assurance et les droits de mutation restent, sauf les taxes sur l’essence.",
+    "Les cotisations patronales ne sont pas recomptées ici : le programme de l’impôt négatif les supprime déjà. Une réserve porte sur le FNAL et l’AGS, qui pourraient figurer dans ces cotisations et être comptés deux fois.",
+    "Toutes les aides aux entreprises disparaissent :\n– les crédits d’impôt ;\n– les subventions ;\n– les prêts et garanties bonifiés ;\n– les tarifs préférentiels ;\n– les aides sectorielles.\nLe chiffrage ne compte aucune économie sur la PAC, financée par l’Union européenne. Les prêts de Bpifrance aux conditions de marché ne sont pas non plus comptés comme aides."
+   ]
+  },
+  {
+   "titre": "La suppression des taxes sur l’essence",
+   "paragraphes": [
+    "Le programme supprime les taxes sur l’essence, en France comme au Québec. Il vise les carburants routiers, c’est-à-dire l’essence et le gazole. Les autres accises restent.",
+    "En France, cette taxe est la TICPE, la taxe intérieure de consommation sur les produits énergétiques. Selon l’annexe « Voies et moyens » du projet de loi de finances pour 2026, elle a rapporté 31,6 milliards d’euros en 2024.",
+    "Aucune source officielle ne ventile la TICPE par produit. Nous retenons donc une part routière de 93 % au central, 90 % en bas et 96 % en haut. Deux points de pourcentage de plus représentent environ 0,6 milliard d’euros.\n| Perte de recettes en France (Md€) | Bas | Central | Haut |\n|---|---|---|---|\n| Régions, départements et Île-de-France Mobilités | 12,0 | 12,0 | 12,0 |\n| Agence de financement des infrastructures de transport (AFITF) | 1,7 | 1,7 | 1,7 |\n| État, net du remboursement au transport routier | 13,5 | 14,5 | 15,4 |\n| Total supprimé | 27,2 | 28,2 | 29,1 |",
+    "Le remboursement de 1,2 milliard d’euros au transport routier disparaît avec la taxe. Il réduit donc d’autant la perte de l’État. Le reste de la TICPE, de 1,3 à 3,2 milliards d’euros selon les hypothèses, n’est pas supprimé. Il s’agit surtout du fioul domestique et du gazole non routier.",
+    "Au Québec, la taxe sur les carburants a rapporté 2,16 milliards de dollars en 2025-2026, selon les Comptes publics. Nous supposons que 97 % de ce montant vient des carburants routiers : l’essence et le mazout routier. Les Comptes publics ne les séparent pas. Au central, 2,09 milliards de dollars sont donc supprimés.",
+    "Le carburant d’aviation, de train et de navire reste taxé. Le mazout de chauffage est exempté. Le revenu de la taxe va au Fonds des réseaux de transport terrestre : il faudrait le reprendre sur le budget général.",
+    "Les entreprises achètent, selon l’hypothèse retenue, 35 % des carburants routiers. Cela représente 10,3 milliards d’euros de taxes au central. Ces taxes sont déductibles : leur suppression augmente donc le bénéfice imposable des entreprises. Seule cette part entre dans le second tour, dans les deux pays.",
+    "Au scénario central, la suppression réduit les recettes de 28,2 milliards d’euros en France et de 2,09 milliards de dollars au Québec.",
+    "Les tarifs réduits d’accise forment une autre ligne. Hors transport routier, ils valent 4,7 milliards d’euros au central, et ils sont comptés parmi les aides supprimées. Le gazole agricole en fait partie.",
+    "Le sens du mot « essence » reste à confirmer avec l’auteur. Dans cette lecture, le fioul domestique et le gaz restent taxés."
+   ]
+  },
+  {
+   "titre": "Pourquoi nous le faisons",
+   "paragraphes": [
+    "Aujourd’hui, une entreprise française paie l’impôt sur les sociétés, puis plus de vingt autres prélèvements. Les impôts de production ont rapporté 96 milliards d’euros en 2024. Le foncier qui reste, bâti, non bâti et TEOM compris, en représente 18,7.",
+    "Au Québec, l’impôt des sociétés rapporte 14,6 milliards de dollars. Quelques taxes et cotisations s’y ajoutent.",
+    "Les aides compliquent le tableau. Le rapport annexé au budget 2027 sur les aides aux entreprises compte 59,8 milliards d’euros dans son périmètre de base. Le Sénat compte 211 milliards d’euros au sens large. Le chiffrage retient un périmètre plus étroit, sans la PAC ni les prêts de Bpifrance.",
+    "Notre but est simple : un impôt lisible, un taux unique pour toutes les entreprises et aucun traitement de faveur. Au Québec, le taux fédéral réduit des PME reste hors du programme.",
+    "Le programme s’inspire de Milton Friedman. Dans Capitalism and Freedom, au chapitre 10, il propose d’aller plus loin : supprimer l’impôt sur les sociétés et imposer les bénéfices chez les actionnaires. Nous présentons cette version complète comme une piste, pas comme notre programme."
+   ]
+  },
+  {
+   "titre": "Ce que chacun y gagne ou y perd : les PME",
+   "paragraphes": [
+    "En France, les PME à l’impôt sur les sociétés perdent le taux réduit de 15 %, soit 3,1 milliards d’euros, et une partie du crédit d’impôt recherche. Le chiffrage leur attribue un solde de −4,0 milliards d’euros.",
+    "Ce solde ne compte pas la CFE, faute de ventilation entre PME et grandes entreprises. Sa part réelle pour les PME reste à calculer : le solde final peut donc différer.",
+    "Au Québec, le taux des PME passerait de 3,2 % à 10 %. Avec le fédéral, elles paieraient 19 % au total, et non 25 %. Leur solde québécois est de −0,85 milliard de dollars.",
+    "Pour que leur total atteigne 25 %, Québec devrait prélever 16 %. Cela rapporterait 0,75 milliard de dollars de plus. Mais les petites sociétés paieraient alors plus que les grandes, à 16 % contre 10 %. Le programme retient donc 10 % pour toutes les sociétés, PME comprises."
+   ]
+  },
+  {
+   "titre": "Ce que chacun y gagne ou y perd : l’industrie",
+   "paragraphes": [
+    "En France, l’industrie gagne 3,6 milliards d’euros net au scénario central. Elle gagne 11,9 milliards avec la fin des impôts de production, et perd 8,3 milliards d’aides.",
+    "Elle perd le crédit d’impôt recherche, la compensation carbone, l’aide aux énergo-intensives et une partie de France 2030.",
+    "Ce solde repose sur des parts supposées. Le chiffrage attribue 60 % du crédit d’impôt recherche et 50 % de France 2030 à l’industrie, faute de ventilation publiée.",
+    "L’impôt sur les bénéfices de l’industrie, 14,7 milliards d’euros, ne change pas de taux : il est déjà à 25 %. Son assiette, elle, s’élargit, et le chiffrage ne la ventile pas par secteur.",
+    "Au Québec, les mines gagnent 0,30 milliard de dollars si les droits miniers disparaissent. Les alumineries perdraient 0,09 milliard si leurs contrats d’électricité passaient au tarif L. Le risque de départ n’est pas chiffré."
+   ]
+  },
+  {
+   "titre": "Ce que chacun y gagne ou y perd : les salariés",
+   "paragraphes": [
+    "Les taxes sur les salaires disparaissent. En France, la taxe sur les salaires rapporte 17,8 milliards d’euros, et la formation professionnelle 11,8 milliards.",
+    "La garantie des salaires en cas de faillite disparaît avec la cotisation AGS, soit 1,5 milliard d’euros par an. Le solde central compte pourtant cette économie. Elle ne tient pas si la garantie doit être remplacée, ce qu’exige le droit européen. Sans ce gain, le solde central baisserait de 1,5 milliard.",
+    "Le chiffrage ne compte aucune hausse de salaire due à ces suppressions. Un gain pour les salariés reste possible, mais il n’est pas chiffré.",
+    "Les cotisations patronales sont déjà supprimées par le programme de l’impôt négatif, en France comme au Québec. En France, elles représentent 310,6 milliards d’euros ; au Québec, 28,3 milliards de dollars. Le FNAL et l’AGS, soit 4,8 milliards d’euros, pourraient déjà y figurer : ils seraient alors comptés deux fois."
+   ]
+  },
+  {
+   "titre": "Ce que chacun y gagne ou y perd : les contribuables",
+   "paragraphes": [
+    "La TSA, 6,6 milliards d’euros, est payée par les complémentaires santé. Le chiffrage suppose qu’elle est répercutée sur les primes : le gain va alors surtout aux assurés.",
+    "La taxe sur les transactions financières, 3,0 milliards d’euros, est payée par l’acheteur de titres. Sa suppression soulage aussi ces acheteurs. La taxe de l’aviation civile, payée par les passagers, disparaît de même.",
+    "En France, le solde public baisse de 47,6 milliards d’euros au scénario central. Ce solde s’ajoute à celui du programme fiscal des personnes. Le programme fiscal fixe une contrainte de déficit, et l’auteur a rejeté tout trou de financement visible. Ce montant doit donc être couvert par le plan de transition des retraites. Le chiffrage ne dit pas quel levier le couvre.",
+    "Au Québec, le solde est négatif : −0,74 milliard de dollars au central. Le gouvernement du Québec y perd 0,68 milliard, et Hydro-Québec gagne 0,09 milliard. Les autres organismes perdent 0,15 milliard."
+   ]
+  },
+  {
+   "titre": "Ce que chacun y gagne ou y perd : les collectivités",
+   "paragraphes": [
+    "En France, les collectivités perdent 36,2 milliards d’euros de recettes. Une fraction de TVA égale à ce montant les compense, sur le modèle de la CVAE en 2023. Elles gardent aussi les 7,0 milliards d’aides locales aux entreprises qu’elles ne versent plus.\n| Collectivités, France (Md€, central) | Montant |\n|---|---|\n| CFE | −8,7 |\n| Versement mobilité | −12,1 |\n| IFER, Tascom et pylônes | −3,4 |\n| TICPE, fractions des collectivités | −12,0 |\n| Perte de recettes | −36,2 |\n| Fraction de TVA versée par l’État | +36,2 |\n| Aides locales aux entreprises supprimées | +7,0 |\n| Solde final | +7,0 |",
+    "La CVAE ne figure pas dans ce tableau. Depuis 2023, les collectivités ne la perçoivent plus : elles reçoivent une fraction de TVA. C’est donc l’État qui la perd, soit 4,1 milliards d’euros.",
+    "La fraction de TVA représente 17,3 % de la TVA de 2025. Elle est plus stable qu’une part de l’impôt sur les bénéfices, mais elle coûte à l’État la même somme. La répartition de cette fraction entre collectivités reste à trancher.",
+    "Les collectivités gardent la main sur le taux de la taxe foncière. Privées de CFE, elles pourraient le relever.",
+    "Au Québec, les municipalités ne perdent rien. Leurs taxes foncières restent."
+   ]
+  },
+  {
+   "titre": "Comment : le taux et l’assiette",
+   "paragraphes": [
+    "Le taux est de 25 % sur le bénéfice imposable de chaque société. Le calcul part d’un bénéfice positif par société : les pertes d’une autre société ne le réduisent pas. Il n’y a donc plus d’intégration fiscale. Le texte ne dit pas si les déficits propres à chaque société restent reportables.",
+    "En France, l’assiette retenue atteint 350,4 milliards d’euros. Elle comprend les bénéfices positifs, la moitié de la base aux taux réduits, les niches converties en base et le second tour. Les entreprises individuelles n’y entrent pas : leur bénéfice est déjà imposé dans le programme des personnes.\n| Assiette, France | Base (Md€) | Recette à 25 % (Md€) |\n|---|---|---|\n| A. Résultat fiscal net de l’IS, déficits déduits | 176,1 | 44,0 |\n| B. Bénéfices positifs, tous au taux unique | 287,4 | 71,9 |\n| C. B, plus la moitié de la base aux taux réduits | 323,4 | 80,9 |\n| D. C, plus les niches converties en base | 335,0 | 83,7 |\n| E. D, plus le second tour (retenue) | 350,4 | 87,6 |\n| Variante non retenue : D, plus la suppression du régime mère-filles | 451,0 | 112,7 |",
+    "Le taux de 25 % rapporte 87,6 milliards d’euros. L’impôt remplacé rapporte 65,3 milliards. L’écart est de 22,4 milliards au scénario central, surtout à cause de l’élargissement de la base. Les chiffres arrondis donnent 22,3.",
+    "Le repère A, plus bas, compense les déficits d’une société par les bénéfices d’une autre, ce que le programme ne fait pas.",
+    "Le second tour compte aussi. Au central, un quart des impôts supprimés, moins les aides supprimées, reste dans les bénéfices. Le reste passe dans les prix ou les salaires. Le chiffrage l’ajoute à la base : 15,4 milliards d’euros.",
+    "Le régime mère-filles et la moitié de l’exonération des plus-values de participation restent dans le scénario central. Supprimer le seul régime mère-filles rapporterait 112,7 milliards d’euros, contre 83,7 pour le repère D, sans second tour dans les deux cas. Mais cette règle évite d’imposer deux fois le même bénéfice dans un groupe. Reste à décider si « sans niche » vise aussi ces règles.",
+    "Au Québec, la base retenue atteint 134,2 milliards de dollars. Au taux de 10 %, elle rapporte 13,42 milliards. L’impôt des sociétés rapporte aujourd’hui 14,60 milliards. Seules les sociétés entrent dans cette base : les statistiques ne couvrent pas les entreprises individuelles.",
+    "Dans le scénario central, 80 % du coût des niches québécoises est converti en base, par hypothèse : certaines ne font que décaler l’impôt. Elles portent notamment sur les gains en capital, l’amortissement accéléré, les congés fiscaux, les dons et les actions accréditives. Les crédits d’impôt disparaissent aussi.",
+    "Les dirigeants de sociétés fermées auraient intérêt à se verser un salaire, des intérêts ou des redevances, déductibles, plutôt qu’un dividende. Un bénéfice distribué supporte 43,75 %, contre 25 % pour un salaire. Le chiffrage ne tient pas compte de ce transfert."
+   ]
+  },
+  {
+   "titre": "Comment : les taxes supprimées une par une",
+   "paragraphes": [
+    "En France, 126,9 milliards d’euros d’impôts et de taxes disparaissent au scénario central, en plus de l’impôt sur les bénéfices. Ce total comprend 28,2 milliards de taxes sur les carburants routiers.\n| Famille | Impôt ou taxe | Central (Md€) |\n|---|---|---|\n| Impôts de production | CFE | 8,7 |\n| Impôts de production | C3S | 5,3 |\n| Impôts de production | CVAE, part de l’État | 4,1 |\n| Impôts de production | IFER | 2,0 |\n| Impôts de production | Tascom | 1,2 |\n| Impôts de production | Autres : CO₂ des véhicules, pylônes, essieu, CCI et chambres d’agriculture | 2,1 |\n| Masse salariale | Taxe sur les salaires | 17,8 |\n| Masse salariale | Versement mobilité | 12,1 |\n| Masse salariale | Formation professionnelle et apprentissage | 11,8 |\n| Masse salariale | Forfait social | 6,6 |\n| Masse salariale | Contribution FNAL | 3,3 |\n| Masse salariale | Contribution solidarité autonomie (CSA) | 2,5 |\n| Masse salariale | Cotisation AGS | 1,5 |\n| Masse salariale | Participation des employeurs à l’effort de construction, part de l’État | 2,65 |\n| Taxes sectorielles | Taxe de solidarité additionnelle (TSA) | 6,6 |\n| Taxes sectorielles | Taxe sur les transactions financières | 3,0 |\n| Taxes sectorielles | Taxes du secteur assurantiel | 2,4 |\n| Taxes sectorielles | TGAP | 1,3 |\n| Taxes sectorielles | Autres : services numériques, infrastructures de transport, énergie, aviation, rachats d’actions | 3,8 |\n| Carburants routiers | TICPE, fractions des collectivités | 12,0 |\n| Carburants routiers | TICPE, fraction de l’AFITF | 1,7 |\n| Carburants routiers | TICPE, part de l’État | 14,5 |\n| Total | Toutes familles | 126,9 |",
+    "Les cotisations patronales, 310,6 milliards d’euros, ne figurent pas dans ce total. Elles sont déjà supprimées par le programme de l’impôt négatif. Le FNAL et l’AGS, soit 4,8 milliards, sont pourtant comptés dans le central. Leur classement reste à vérifier : s’ils figurent déjà dans ces cotisations, le solde central passe de −47,6 à −44,6 milliards. Ce chiffre vient d’une relance du chiffrage avec ce seul changement.",
+    "Restent gardés :\n– la TVA, 208,8 milliards d’euros en 2025 ;\n– les taxes foncières sur les bâtiments et la TEOM, 18,4 milliards ;\n– le foncier non bâti, 0,3 milliard.\nLa décision garde les taxes foncières sur les bâtiments, et nomme aussi le foncier non bâti et la TEOM : le central les garde toutes.",
+    "Les accises restent gardées, sauf sur l’essence. Hors carburants routiers, elles représentent 34,1 milliards d’euros. Les taxes sur les primes d’assurance rapportent 20,6 milliards, et les droits de mutation 20,2 milliards.",
+    "Une partie des 20,6 milliards de taxes sur les primes recoupe la TSA et les taxes du secteur assurantiel, que le chiffrage supprime. Ce recoupement n’est pas retiré du total gardé.",
+    "La CVAE disparaît complètement d’ici 2030, par une décision déjà votée. Le central la compte quand même, par prudence, pour 4,1 milliards. Le bas ne la compte pas.",
+    "Au Québec, 2,93 milliards de dollars d’impôts et de taxes disparaissent au scénario central. La taxe sur les carburants en représente 2,093.\n| Impôt ou taxe, Québec | Central (G$) |\n|---|---|\n| Taxe sur les carburants | 2,093 |\n| Droits miniers | 0,478 |\n| Taxe sur les opérations forestières | 0,128 |\n| Taxe sur les services publics, hors Hydro-Québec | 0,082 |\n| Cotisation pour les normes du travail | 0,088 |\n| Fonds de développement et de reconnaissance des compétences | 0,065 |\n| Total | 2,934 |",
+    "Gardés au Québec : la TVQ, 25,9 milliards de dollars ; les taxes foncières municipales, 15,0 milliards ; l’impôt foncier scolaire, 1,2 milliard. Les redevances forestières, 0,36 milliard, et le marché du carbone, 1,12 milliard, restent au central. Ces deux éléments restent à trancher, car la décision ne les mentionne pas.",
+    "Les droits miniers disparaissent au central. Ils peuvent aussi être le prix d’une ressource publique : le critère reste à trancher, comme pour les redevances forestières."
+   ]
+  },
+  {
+   "titre": "Comment : les aides supprimées une par une",
+   "paragraphes": [
+    "En France, les économies atteignent 48,0 milliards d’euros au scénario central. Avec 1,5 milliard de garanties de l’AGS qui ne seraient plus versées, le total retenu dans le solde est de 49,5 milliards. Ce 1,5 milliard ne tient pas si la garantie doit être remplacée, ce qu’exige le droit européen.\n| Catégorie d’aide, France | Central (Md€) |\n|---|---|\n| Subventions budgétaires : énergies renouvelables, alternance, France 2030, autres | 21,59 |\n| Formation et alternance, aujourd’hui financées par des taxes supprimées | 10,90 |\n| Dépenses fiscales : tarifs réduits d’accise, allègements de taxe foncière, autres | 5,95 |\n| Aides des collectivités | 7,00 |\n| Prêts et garanties bonifiés : appels en garantie des prêts de l’État, autres | 2,60 |\n| Total des économies | 48,04 |\nLe programme fiscal supprime déjà 39,85 milliards de « chômage et insertion », qui comprend la formation. Les 10,90 milliards de formation et d’alternance et les 4,35 milliards d’aides aux employeurs d’alternants pourraient donc être comptés deux fois. Les garanties de l’AGS pourraient aussi s’y trouver. Le recouvrement n’est pas vérifié.",
+    "Les tarifs réduits d’accise pèsent le plus dans les dépenses fiscales. Hors transport routier, ils valent 4,7 milliards d’euros au central. Le gazole agricole à tarif réduit en fait partie. Des directives européennes fixent des minima d’accise. Une partie de ce montant pourrait donc être imposée par l’Union : c’est à ventiler.",
+    "D’autres aides ne rapportent rien de plus, pour une raison précise chacune.\n| Poste (Md€) | Montant | Traitement dans le chiffrage |\n|---|---|---|\n| Allègements généraux de cotisations | 77,6 | Ils disparaissent avec les cotisations, déjà supprimées |\n| Exonérations ciblées de cotisations | 4,5 | Disparaissent avec les cotisations, déjà supprimées |\n| Dépenses fiscales d’impôt sur les sociétés et d’impôt sur le revenu | 18,7 | Part IS : absorbée par l’assiette sans niches et la fin des crédits d’impôt, déjà dans l’écart d’IS. Part IR des entreprises individuelles : absorbée par le taux unique du programme des personnes. |\n| Taux réduits de TVA | 22,6 | La TVA est gardée |\n| Financements de Bpifrance aux conditions de marché | 23,4 | Des prêts remboursés, pas des aides |\n| Retraites de La Poste et d’Orange | 7,9 | Droits acquis, honorés |\n| Politique agricole commune | 9,4 | Payée par l’Union européenne |",
+    "La PAC vient du budget européen. La France ne peut pas la supprimer seule, et y renoncer n’économiserait rien. Le programme ne dit pas s’il demanderait sa suppression à Bruxelles. Les aides nationales qui cofinancent la PAC, comme l’indemnité compensatoire de handicaps naturels (ICHN), ont une part européenne qui disparaîtrait avec elles.",
+    "Les prêts de Bpifrance aux conditions de marché ne sont pas des aides. Ils restent hors du programme. Une banque publique peut toutefois être contestée comme aide implicite : c’est un point ouvert.",
+    "Au Québec, les économies atteignent 3,37 milliards de dollars au central. Selon les hypothèses, elles vont de 2,31 à 6,47 milliards.\n| Catégorie d’aide, Québec | Central (G$) |\n|---|---|\n| Fonds du développement économique | 1,09 |\n| Autres transferts du ministère de l’Économie | 0,82 |\n| Agriculture, dont la contribution du Québec à La Financière agricole | 0,70 |\n| Aides sectorielles : culture, tourisme, forêts | 0,68 |\n| Tarifs d’Hydro-Québec des grands industriels | 0,09 |\n| Total | 3,37 |",
+    "Au scénario central, les crédits d’impôt, les réductions de cotisations et la part fédérale de La Financière agricole ne rapportent rien de plus au Québec. Au scénario bas, les seuls crédits d’impôt rapportent 1,76 milliard de dollars."
+   ]
+  },
+  {
+   "titre": "Comment : la transition des contrats d’aides en cours",
+   "paragraphes": [
+    "Les contrats déjà signés posent un problème. Le soutien aux énergies renouvelables est signé pour 15 à 20 ans. Les garanties de l’État couvrent des prêts déjà accordés.",
+    "Au central, le chiffrage économise la moitié de ce soutien, soit 3,0 milliards d’euros sur 6,0. Ce taux est une hypothèse : seuls les nouveaux contrats peuvent être supprimés sans indemnité. Au bas, il économise tout, ce qui suppose une renégociation complète, peu réaliste en droit. Au haut, il économise un quart.",
+    "Pour les appels en garantie des prêts garantis par l’État, 1,74 milliard d’euros, le central retient 25 %. Cela fait 0,43 milliard. Une garantie déjà donnée ne se refuse pas : le central suppose donc que ces appels s’éteignent d’eux-mêmes, ce qui reste à préciser.",
+    "Ces contrats sont des engagements juridiques, et non un simple choix politique. Une rupture exposerait l’État à des demandes d’indemnisation et à des arbitrages d’investissement. Chaque option change le solde.",
+    "Au Québec, la suppression ne vise que les nouveaux mandats du fonds de développement économique. Pourtant, le chiffrage compte 1,09 milliard de dollars d’économie annuelle pleine. Les premières années seraient donc surestimées. Passer les contrats d’électricité des alumineries au tarif L reviendrait, pour elles, à rompre ces contrats.",
+    "Ces montants valent en régime de croisière, par an. Le chiffrage ne donne pas de calendrier de montée en charge."
+   ]
+  },
+  {
+   "titre": "Ce que ça coûte et ce que ça rapporte",
+   "paragraphes": [
+    "Au scénario central, la réforme coûte 47,6 milliards d’euros par an en France. Au Québec, elle coûte 0,74 milliard de dollars au même scénario. Ce solde s’ajoute à celui du programme fiscal des personnes.",
+    "La Sécurité sociale perd 38,7 milliards. Le programme n’y prévoit aucune compensation propre : tout son financement passe par le budget général, et cette perte est intégrée au solde global. Une partie de ces recettes finance des prestations que le programme fiscal supprime, comme l’autonomie. Le risque de double compte avec le programme fiscal n’est pas traité.",
+    "En France, le solde se lit ainsi :\n| Poste (Md€, central) | Montant |\n|---|---|\n| Nouvel impôt de 25 % sur les bénéfices | 87,6 |\n| Moins l’impôt sur les sociétés, la contribution sur les bénéfices et la surtaxe remplacés | −65,3 |\n| Moins les autres impôts et taxes supprimés, carburants compris | −126,9 |\n| Plus la part de ces impôts payée par des employeurs publics (hypothèse : non reversée en salaire) | 7,4 |\n| Plus les aides supprimées, économies nettes, dont 1,5 de garanties de l’AGS non versées | 49,5 |\n| Solde | −47,6 |\nLes arrondis expliquent l’écart de 0,1 entre la somme des postes et le solde.\nLe poste de 7,4 suppose que la part des employeurs publics n’est pas reversée en salaire. Or le programme fiscal reverse en salaire les cotisations de l’employeur public québécois : si cette part était reversée, ce gain disparaîtrait. Une partie du poste, 4,44 milliards, est une taxe sur les salaires payée par ces employeurs. Le programme de santé demande pourtant aux établissements vendus 4,2 milliards d’efficacité par an pour payer leur loyer : une même économie peut donc servir deux fois.",
+    "Le bas donne le solde le plus favorable, −20,9 milliards, et le haut le plus défavorable, −62,5 milliards.\n| Périmètre (Md€) | Bas | Central | Haut |\n|---|---|---|---|\n| État, après versement de la fraction de TVA | 2,9 | −21,3 | −33,6 |\n| Sécurité sociale, sans compensation propre | −38,7 | −38,7 | −38,7 |\n| Collectivités, après fraction de TVA | 7,0 | 7,0 | 7,0 |\n| Autres organismes, dont l’AFITF | −2,0 | −2,0 | −2,0 |\n| Employeurs publics | 9,9 | 7,4 | 4,9 |\n| Total | −20,9 | −47,6 | −62,5 |\n| Pour mémoire : budget général consolidé (État et sécurité sociale) | −35,8 | −60,0 | −72,4 |",
+    "Au Québec, le solde va de −6,49 à +3,90 milliards de dollars selon les hypothèses. Au central, il est de −0,74 milliard. La fourchette est large : les données québécoises datent de 2021.\n| Périmètre (G$) | Bas | Central | Haut |\n|---|---|---|---|\n| Gouvernement du Québec | 3,44 | −0,68 | −6,35 |\n| Hydro-Québec | 0,63 | 0,09 | 0,00 |\n| Autres organismes | −0,16 | −0,15 | −0,14 |\n| Municipalités | 0,00 | 0,00 | 0,00 |\n| Total | 3,90 | −0,74 | −6,49 |",
+    "Certains effets ne sont pas comptés dans le solde. La base augmenterait de 2,8 % en France et de 2,7 % au Québec, au central, par localisation et transferts. Ce calcul suppose une baisse du prélèvement moyen sur les bénéfices : 1,4 point en France, 1,3 point au Québec. La recette monte pourtant, grâce à l’élargissement de l’assiette. Aucun risque inverse n’est chiffré.",
+    "En France, les recettes dynamiques vont de 1,2 à 4,5 milliards d’euros. L’investissement augmenterait de 2,7 à 6,8 milliards. Au Québec, les recettes dynamiques vont de 0,18 à 0,67 milliard de dollars, et l’investissement n’est pas chiffré, faute de données.",
+    "La variante de Friedman, chiffrée à part, coûte 46,9 milliards d’euros par an en France au central. Selon les hypothèses, elle coûte entre 41,7 et 55,7 milliards. Au Québec, elle coûte 6,04 milliards de dollars, entre 3,29 et 7,51 milliards. Le programme retenu coûte, lui, 47,6 milliards d’euros en France et 0,74 milliard de dollars au Québec.",
+    "Elle ne tient pas compte de l’impôt minimum mondial. Sans impôt sur les sociétés, d’autres États pourraient prélever 15 % sur les bénéfices français des grands groupes.",
+    "La perte vient surtout des bénéfices détenus par des non-résidents, et de l’impôt personnel sur les dividendes, qui disparaîtrait.",
+    "Un bénéfice distribué supporte aujourd’hui 48,06 % au total : l’impôt sur les sociétés, puis le prélèvement forfaitaire unique. Avec le programme, il supporterait 43,75 %. Un salaire ou un bénéfice d’entreprise individuelle reste à 25 %. Le calcul suppose un prélèvement forfaitaire de 30 %, à revérifier à la date de publication, et omet la contribution sur les hauts revenus."
+   ]
+  },
+  {
+   "titre": "Les objections les plus fortes",
+   "paragraphes": [
+    "Les objections reviennent souvent. Nous y répondons, en chiffres quand le chiffrage le permet."
+   ]
+  },
+  {
+   "titre": "« Les entreprises partiront »",
+   "paragraphes": [
+    "Le chiffrage ne modélise pas de départ en masse. Il calcule un effet de localisation et de transferts, favorable à la base. Au central, la base augmenterait de 2,8 % en France et de 2,7 % au Québec.",
+    "Au Québec, les alumineries pourraient partir si leurs contrats passaient au tarif L. Ce risque n’est pas chiffré. Les secteurs aidés, comme les renouvelables, le cinéma ou l’agriculture, verront aussi leur coût du capital monter, et cet effet non plus n’est pas chiffré."
+   ]
+  },
+  {
+   "titre": "« Les banques en profiteront »",
+   "paragraphes": [
+    "C’est vrai en partie. Les banques et les assurances gagnent 21,8 milliards d’euros net en France au scénario central. Une partie vient de la fin de la taxe sur les salaires, que ces secteurs paient parce qu’ils ne sont pas assujettis à la TVA.",
+    "Sur ce gain, 9,5 milliards viennent de la TSA et de la taxe sur les transactions financières. Le chiffrage suppose qu’ils sont surtout répercutés aux assurés et aux acheteurs de titres. Le reste, 12,3 milliards, n’est pas détaillé."
+   ]
+  },
+  {
+   "titre": "« Les collectivités vont perdre »",
+   "paragraphes": [
+    "Brutes, leurs pertes atteignent 36,2 milliards d’euros en France. Une fraction de TVA égale à ce montant les compense. Leur solde final reste positif, à +7,0 milliards, grâce aux aides qu’elles ne versent plus.",
+    "Les droits de mutation, les taxes sur les primes et une fraction des accises financent aussi les collectivités. Le chiffrage les garde, donc ne compte pas leur perte. Si ces taxes disparaissaient, la perte augmenterait fortement."
+   ]
+  },
+  {
+   "titre": "« Qui paiera les salaires impayés ? »",
+   "paragraphes": [
+    "La cotisation AGS finance aujourd’hui la garantie des salaires en cas de faillite. Elle rapporte 1,5 milliard d’euros par an.",
+    "Sans elle, cette garantie disparaît. Le droit européen impose pourtant une garantie des salaires en cas d’insolvabilité (directive 2008/94/CE). Le programme ne peut donc pas la supprimer sans la remplacer, et ce remplacement n’est pas chiffré."
+   ]
+  },
+  {
+   "titre": "« Les PME paieront davantage »",
+   "paragraphes": [
+    "Au Québec, c’est exact. Le taux provincial des PME passerait de 3,2 % à 10 %. Avec le fédéral, leur total passerait à 19 %.",
+    "En France, les PME perdent le taux réduit de 15 %. Mais elles gagnent la suppression de la CFE, dont la part pour elles n’est pas ventilée. Leur solde final dépend donc de cette ventilation."
+   ]
+  },
+  {
+   "titre": "« Sans niche, on taxe deux fois le même bénéfice »",
+   "paragraphes": [
+    "Le risque est réel. Dans un groupe, un même bénéfice peut être imposé chez la filiale, puis chez la société mère.",
+    "Le chiffrage central garde donc le régime mère-filles et la moitié de l’exonération des plus-values de participation. Ce choix reste à trancher."
+   ]
+  },
+  {
+   "titre": "Détail juridique",
+   "paragraphes": [
+    "La fiscalité directe relève des États, et non de l’Union. Le droit européen encadre en revanche les aides d’État. Un taux général, appliqué à toutes les entreprises, n’en est pas une. Une aide ciblée, elle, reste strictement encadrée.",
+    "La directive « mère-filles » de 2011 impose d’éviter la double imposition des dividendes entre sociétés de l’Union européenne. Le régime français des dividendes en découle en partie. L’exonération des plus-values de participation, elle, est purement nationale. Supprimer le régime toucherait donc une règle européenne.",
+    "Un impôt minimum de 15 % s’applique aux groupes dont le chiffre d’affaires consolidé dépasse 750 millions d’euros. Il porte sur le taux effectif de chaque pays, calculé sur une base comptable retraitée, et non sur le taux nominal. Un taux nominal de 25 % ne suffit donc pas à l’écarter. Les différences temporaires, les déficits et les exonérations peuvent faire tomber le taux effectif sous 15 %.",
+    "En France, cette règle vient de la directive (UE) 2022/2523, transposée dans la loi de finances pour 2024, avec un impôt complémentaire national. Au Canada, une loi fédérale de 2024 la met en œuvre. Cet impôt complémentaire est un autre impôt sur les entreprises, que la France ne peut pas supprimer seule. Le programme ne dit pas ce qu’il devient.",
+    "Au Québec, la part provinciale et la part fédérale se cumulent. Le Québec prélève 10 %, et le fédéral 15 %. Le total de 25 % suppose que le fédéral garde son taux. Pour les PME, le fédéral prélève 9 %. Sa déduction pour petite entreprise s’éteint avec la taille : le taux total varierait donc d’une société à l’autre.",
+    "D’autres taux fédéraux s’appliquent à certaines sociétés : revenus de placement, banques et assureurs, fabricants zéro émission. Le total de 25 % ne vaut donc que pour le taux général.",
+    "Le programme ne touche que les impôts et taxes québécois. Le fédéral reste présenté à part, avec :\n– les crédits fédéraux de recherche et de technologies propres ;\n– les subventions fédérales ;\n– l’assurance-emploi patronale ;\n– la TPS, les accises et les droits de douane fédéraux.\nPour l’entreprise québécoise, le programme ne supprime donc ni les aides ni les taxes fédérales.",
+    "Aucun juriste n’a validé ces points. Ils doivent être revus avant toute loi.",
+    "Certains prélèvements et règles viennent de l’Union européenne, et la France ne peut pas les supprimer seule :\n– les droits de douane ;\n– les quotas carbone européens et le mécanisme d’ajustement carbone aux frontières ;\n– les contributions bancaires au fonds de résolution et à la garantie des dépôts ;\n– les règles anti-abus de la directive 2016/1164 (plafond des intérêts, sociétés étrangères contrôlées, taxe de sortie)."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Ce texte sépare trois types d’affirmations. Les faits viennent de sources nommées. Les calculs sortent d’un script que chacun peut relancer. Les hypothèses sont signalées, avec une valeur basse, centrale et haute. Bas désigne le scénario le plus favorable au solde public.",
+    "Le script s’appelle chiffrage-entreprises.js. Il se trouve dans le dossier des données du projet et se relance avec la commande node chiffrage-entreprises.js. Il écrit deux fichiers : des résultats détaillés et des tableaux.",
+    "Cinquante-huit contrôles vérifient l’arithmétique, et tous passent. Ils refont les sommes et recoupent le résultat fiscal de l’impôt sur les sociétés. Ils ne testent pas les hypothèses. Ils vérifient aussi que les cotisations ne sont pas recomptées, sauf le FNAL et l’AGS, dont le classement reste à vérifier.",
+    "Les chiffres mêlent les années 2024 à 2027, la dernière année publiée pour chaque poste. Les statistiques fiscales des sociétés québécoises datent de 2021 ; elles sont revalorisées de 22 % au central, à partir de la croissance observée.",
+    "Les tableaux arrondissent des valeurs calculées sans arrondi. Une somme affichée peut donc s’écarter de quelques dixièmes de son total.",
+    "Ce chiffrage applique les décisions du programme du 11 décembre 2026. Là où il s’en écarte, le texte le dit. Ce n’est pas une étude économique complète. Les effets sur les prix et les salaires ne sont pas modélisés, sauf le second tour.",
+    "Plusieurs points restent faibles. La part routière de la TICPE, 93 % au central, est estimée : aucune source officielle ne la ventile par produit. La ligne « impôts des sociétés » des Comptes publics du Québec n’a pas pu être vérifiée dans le détail : c’est une hypothèse. Les parts sectorielles sont supposées. Les investissements québécois ne sont pas chiffrés.",
+    "Les points restés ouverts sont :\n– le sens du mot « essence », à confirmer avec l’auteur ;\n– le marché du carbone, gardé au central hors décision ;\n– la règle mère-filles et l’exonération des plus-values de participation ;\n– les contrats d’aides en cours, et les engagements déjà pris (crédit d’impôt recherche acquis, déficits reportables, conventions France 2030, contrats d’alternance) ;\n– les effets sur les autres provinces ;\n– les droits miniers et les redevances forestières, qui peuvent être un impôt ou le prix d’une ressource ;\n– la répartition de la fraction de TVA entre collectivités, et leur autonomie financière ;\n– les autres taxes locales : octroi de mer, taxe d’aménagement, taxe de séjour ;\n– le classement du FNAL et de l’AGS, et la garantie des salaires en cas de faillite ;\n– le périmètre chômage du programme fiscal, qui peut contenir les garanties de l’AGS ;\n– la PAC et les fonds européens ;\n– les entreprises publiques, les associations, les mutuelles, les coopératives et les organismes HLM ;\n– la déduction spéciale : amortissements, provisions, déficits reportés, brevets, taxe au tonnage ;\n– l’impôt minimum mondial et l’impôt complémentaire national ;\n– les retenues à la source et les prix de transfert."
+   ]
+  },
+  {
+   "titre": "Lexique",
+   "paragraphes": [
+    "Sigles et termes :\n– AFITF : Agence de financement des infrastructures de transport de France ;\n– AGS : association pour la gestion du régime de garantie des créances des salariés ;\n– C3S : contribution sociale de solidarité des sociétés ;\n– CCI : chambres de commerce et d’industrie ;\n– CFE : cotisation foncière des entreprises ;\n– CSA : contribution solidarité autonomie ;\n– CVAE : cotisation sur la valeur ajoutée des entreprises ;\n– FNAL : Fonds national d’aide au logement ;\n– ICHN : indemnité compensatoire de handicaps naturels ;\n– IFER : imposition forfaitaire sur les entreprises de réseaux ;\n– mère-filles : régime qui évite de taxer deux fois les dividendes entre une société et sa maison-mère ;\n– PAC : politique agricole commune ;\n– PME : petites et moyennes entreprises ;\n– TEOM : taxe d’enlèvement des ordures ménagères ;\n– Tascom : taxe sur les surfaces commerciales ;\n– TGAP : taxe générale sur les activités polluantes ;\n– TICPE : taxe intérieure de consommation sur les produits énergétiques ;\n– TSA : taxe de solidarité additionnelle, payée par les complémentaires santé ;\n– TVA : taxe sur la valeur ajoutée ;\n– TVQ : taxe de vente du Québec ;\n– second tour : hausse de la base quand une partie des impôts supprimés reste dans les bénéfices ;\n– tarif L : tarif d’Hydro-Québec pour les grandes puissances."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Projet de loi de finances pour 2027, texte n° 3210, dont l’état A des recettes",
+   "auteur": "Assemblée nationale",
+   "date": "octobre 2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf"
+  },
+  {
+   "titre": "Projet de loi de finances pour 2026, annexe « Voies et moyens », tome I, évaluation des recettes",
+   "auteur": "Gouvernement, annexe au PLF 2026",
+   "date": "2025",
+   "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1087930/file/PLF%202026%20-%20V%26M%20TI%20-%20Evaluations%20des%20recettes.pdf"
+  },
+  {
+   "titre": "Rapport relatif aux aides publiques aux entreprises, annexé au projet de loi de finances pour 2027",
+   "auteur": "Gouvernement, annexe au PLF 2027",
+   "date": "2026",
+   "url": "https://www.vie-publique.fr/files/rapport/pdf/305027.pdf"
+  },
+  {
+   "titre": "Jaune « Relations financières avec l’Union européenne », annexé au projet de loi de finances pour 2027",
+   "auteur": "Gouvernement, annexe au PLF 2027",
+   "date": "2026",
+   "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129751/file/13-Jaune%202027%20-%20Relations%20financi%C3%A8res%20avec%20l%27Union%20europ%C3%A9enne.pdf"
+  },
+  {
+   "titre": "Statistiques des impôts de production payés par les entreprises, 2024",
+   "auteur": "DGFiP",
+   "date": "2026",
+   "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num47_05/dgfip_stat_47_2026.xlsx"
+  },
+  {
+   "titre": "Statistiques de l’impôt sur les sociétés, résultats fiscaux 2025",
+   "auteur": "DGFiP",
+   "date": "2026",
+   "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num51_09/dgfip_stat_51_is-2025.xlsx"
+  },
+  {
+   "titre": "Rapport de la commission des comptes de la sécurité sociale, octobre 2026",
+   "auteur": "Commission des comptes de la sécurité sociale",
+   "date": "octobre 2026",
+   "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf"
+  },
+  {
+   "titre": "Note d’analyse n° 157, aides aux entreprises",
+   "auteur": "Haut-Commissariat à la stratégie et au plan",
+   "date": "juillet 2025",
+   "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-07-17%20-%20NA%20157%20-%20Aides%20aux%20entreprises/HCSP-2025-NA157-Aides-entreprises-17juillet-11h.pdf"
+  },
+  {
+   "titre": "Statistiques fiscales des sociétés 2021",
+   "auteur": "Finances Québec",
+   "date": "2021",
+   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/statistiques_fiscales_societes/STAFR_sfs_2021.pdf"
+  },
+  {
+   "titre": "Comptes publics 2025-2026, volume 1",
+   "auteur": "Gouvernement du Québec",
+   "date": "exercice 2025-2026",
+   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol1-2025-2026.pdf"
+  },
+  {
+   "titre": "Dépenses fiscales 2025",
+   "auteur": "Gouvernement du Québec",
+   "date": "2025",
+   "url": "https://www.budget.finances.gouv.qc.ca/Budget/outils/depenses-fiscales/documents/AUTFR_Depenses_fiscales_2025.pdf"
+  },
+  {
+   "titre": "Quantités et valeurs des droits miniers, exercices clos en 2024",
+   "auteur": "Ministère des Ressources naturelles et des Forêts",
+   "date": "2024",
+   "url": "https://cdn-contenu.quebec.ca/cdn-contenu/ressources-naturelles/mines/Documents/donnees/Quantites-valeurs-droits.pdf"
+  }
+ ],
+ "inconnus": [
+  "Le contenu exact de la ligne « impôts des sociétés » des Comptes publics du Québec, notamment la part de la taxe compensatoire des institutions financières et de la taxe sur le capital des assureurs.",
+  "L’investissement des entreprises québécoises : le registre n’en contient pas, donc l’effet sur l’investissement reste non chiffré au Québec.",
+  "La répartition de la CFE, du versement mobilité et des taxes sur les salaires entre PME, grandes entreprises et industries.",
+  "La part des taxes supprimées qui passera dans les prix ou dans les salaires, et donc l’effet exact du second tour.",
+  "Le coût réel des engagements en cours : contrats d’énergies renouvelables et garanties de l’État.",
+  "Qui reprendrait la garantie des salaires en cas de faillite, et qui financerait les chambres consulaires une fois leurs taxes supprimées.",
+  "L’écart d’impôt sur les sociétés non recouvré, environ 6 milliards d’euros par an selon la DGFiP, n’est pas modélisé.",
+  "La part des droits miniers et des redevances forestières qui relève d’un impôt, et celle qui relève du prix d’une ressource publique.",
+  "Le coût pour Hydro-Québec de la préférence tarifaire accordée aux grands industriels, que la société ne publie pas.",
+  "Le classement du FNAL et de l’AGS : cotisations, déjà comptées dans le programme fiscal, ou impôts de production ?",
+  "Le périmètre chômage du programme fiscal (39,85 milliards) : contient-il les garanties de l’AGS ?",
+  "La part routière de la TICPE par produit : aucune source officielle ne la publie. Le chiffrage retient 93 % au central, par hypothèse."
+ ],
+ "tweet": "Notre programme pour les entreprises : un taux unique de 25 % sur les bénéfices, sans niche ni aide, sauf deux règles de groupe au central. Les taxes sur l’essence disparaissent. Coût au central : 47,6 Md€ par an en France, 0,74 G$ au Québec.",
+ "tweetEn": "Our programme for businesses: a single 25% rate on profits, with no niche and no subsidy, except two group rules in the central case. Fuel taxes go. Central case: €47.6bn a year in France, C$0.74bn in Quebec.",
+ "tweetLong": "Notre programme pour les entreprises : un seul taux de 25 % sur les bénéfices.\n\nChaque entreprise privée paierait 25 % sur son bénéfice, sans niche ni crédit d’impôt. Au central, deux exceptions restent : le régime mère-filles et une partie de l’exonération des plus-values. Au Québec, les PME paient 19 % avec le fédéral.\n\nLes autres impôts et taxes sur les entreprises disparaîtraient, les taxes sur l’essence comprises, et toutes les aides aussi. La TVA et les taxes foncières sur les bâtiments restent, ainsi que les accises, les primes d’assurance et les droits de mutation, sauf sur l’essence.\n\nEn France, la TICPE a rapporté 31,6 Md€ en 2024, dont environ 93 % sur les carburants routiers. Au central, 28,2 Md€ disparaissent. Au Québec, la taxe sur les carburants disparaît : 2,09 G$ au central.\n\nUne entreprise française paie l’impôt sur les sociétés, puis plus de vingt autres prélèvements. Les impôts de production ont rapporté 96 Md€ en 2024, dont 18,7 Md€ de foncier qui reste.\n\nFrance, au central : −47,6 Md€ par an. Québec : −0,74 G$ par an. Ce solde s’ajoute à celui du programme fiscal des personnes.\n\nRestent ouverts le sens du mot « essence », la règle mère-filles, les contrats d’aides en cours et la garantie des salaires. Nous les signalons là où ils se posent.\n\nNotre dossier complet sur Source d’époque.",
+ "tweetLongEn": "Our programme for businesses: a single 25% rate on profits.\n\nEvery private company would pay 25% on its profit, with no niche and no tax credit. In the central case, two exceptions remain: the parent-subsidiary regime and part of the capital-gains exemption on shareholdings. In Quebec, SMEs pay 19% with the federal tax.\n\nThe other business taxes and duties would go, fuel taxes included, and so would all subsidies. VAT and property taxes on buildings would stay, along with excise duties, insurance premium taxes and transfer duties, except on fuel.\n\nIn France, the domestic energy tax (TICPE) raised €31.6bn in 2024, about 93% of it on road fuels. In the central case, €28.2bn would go. In Quebec, the fuel tax would go: C$2.09bn in the central case.\n\nA French company pays corporate income tax, then more than twenty other levies. Production taxes raised €96bn in 2024, including €18.7bn of property tax that stays.\n\nFrance, central case: −€47.6bn a year. Quebec: −C$0.74bn a year. This balance adds to that of the personal tax programme.\n\nStill open: which fuels “essence” covers, the parent-subsidiary rule, existing aid contracts and the wage guarantee. We flag them where they arise.\n\nOur full report on Source d’époque.",
+ "voirAussi": [
+  {
+   "titre": "Programme de l’impôt négatif",
+   "href": "#/politique/a/programme-impot-negatif"
+  }
+ ]
+}

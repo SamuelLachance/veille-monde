@@ -1,129 +1,217 @@
 {
   "id": "programme-carte-sante",
   "titre": "Programme de la carte santé",
-  "chapeau": "Nous voulons confier les soins à des établissements privés, en France comme au Québec. Une carte de santé publique paierait les soins de chacun. Si une personne dépense moins que la moyenne de son âge, l’État lui verse la moitié de la différence. Le programme coûte plus cher qu’aujourd’hui. Sans la recommandation ci-dessous, le surcoût est de 66,2 milliards d’euros par an en France et de 12,5 milliards de dollars au Québec. Avec elle, il est de 81,4 milliards et de 15,3 milliards.",
+  "chapeau": "Nous voulons confier les soins à des établissements privés, en France comme au Québec. Une carte de santé publique paierait les soins de chacun. Si une personne dépense moins que la moyenne comptée de son âge, l’État lui verse la moitié de la différence. Avec la transition du personnel, la fin des contrats collectifs et la complémentaire solidaire, le surcoût est de 9,4 milliards d’euros par an en France si l’on ne change que la santé, et de 18,8 milliards avec le programme fiscal retenu. Au Québec, il est de 2,6 milliards de dollars.",
   "date": "2026-12-10",
   "rubrique": "Santé · Programme",
   "sections": [
     {
       "titre": "L’essentiel",
       "paragraphes": [
-        "Tous les hôpitaux, cliniques et établissements de soins passent au privé. Une carte de santé publique paie les soins de chaque personne, inspirée de la carte de Singapour. Le patient choisit son prestataire, et l’État paie la facture.",
-        "Le seuil de chacun est publié en début d’année. Il est égal à la dépense publique moyenne de sa tranche d’âge. À la fin de l’année, l’État compare : si la personne a dépensé moins, il lui verse la moitié de la différence.",
+        "Tous les hôpitaux, cliniques et établissements de soins passent au privé, y compris les Ehpad publics français. Une carte de santé publique paie les soins de chaque personne, inspirée de la carte de Singapour. Le patient choisit son prestataire, et l’État paie la facture.",
+        "Le seuil de chacun est publié en début d’année. Il est égal à la dépense publique moyenne comptée de sa tranche d’âge. À la fin de l’année, l’État compare : si la personne a dépensé moins, il lui verse la moitié de la différence.",
         "Les chèques des enfants sont placés en fiducie jusqu’à 18 ans. Le seuil suit l’inflation chaque année, et l’État le recalcule tous les cinq ans. Les hôpitaux et les établissements publics sont vendus au prix du marché, aux enchères.",
         "La carte n’augmente pas pour payer les loyers. Les établissements doivent gagner en efficacité pour les payer. L’État encaisse le produit de la vente, rembourse la dette hospitalière et ne paie plus l’investissement.",
-        "Nous recommandons de ne pas compter, dans la dépense qui réduit le chèque, la prévention et le suivi des maladies chroniques reconnues. C’est une recommandation, et non une règle déjà décidée : elle coûte plus cher, et nous le chiffrons.",
-        "Sans cette recommandation, le surcoût après la vente est de 66,2 milliards d’euros par an en France et de 12,5 milliards de dollars au Québec. Avec elle, il est de 81,4 milliards et de 15,3 milliards.",
-        "La vente ne rapporte qu’une fois. En France, elle rapporte 58,9 milliards d’euros, soit moins d’un an de surcoût. Au Québec, elle rapporte 27,5 milliards de dollars, soit plus de deux ans de surcoût.",
-        "Ces surcoûts n’incluent pas le coût de la transition du personnel, que nous n’avons pas chiffré : pensions, garanties de salaire, indemnités et caisse de retraite des agents hospitaliers.",
-        "Les Ehpad publics français et les cinq établissements nordiques et autochtones du Québec ne sont pas dans ce chiffrage. Leur sort reste à trancher.",
-        "Le programme ne choisit pas de financement. Il montre ce que représente le surcoût, et comment le réduire."
+        "La prévention, le dépistage, les vaccins et le suivi des maladies chroniques reconnues ne comptent pas dans la dépense qui réduit le chèque. Les soins consécutifs à un acte criminel non plus. L’IVG, la maternité et la santé mentale comptent normalement.",
+        "Pour les adultes, les soins dentaires courants, l’optique et les audioprothèses sortent de la carte, selon la ligne de Milton Friedman : une dépense prévisible se paie de sa poche. La PMA et la FIV sortent aussi. Cette mesure économise 7,1 milliards d’euros par an en France, PMA comprise.",
+        "Le programme seul coûte 16,3 milliards d’euros par an après la vente en France, et 2,4 milliards de dollars au Québec. Si la prévention et le suivi des maladies chroniques étaient comptés dans le chèque, il coûterait 65,1 milliards d’euros et 12,6 milliards de dollars.",
+        "Avec la transition du personnel, la fin des contrats collectifs et la complémentaire solidaire, le surcoût tombe à 9,4 milliards d’euros par an en France, si l’on ne change que la santé. Avec le programme fiscal retenu, il monte à 18,8 milliards. Au Québec, il est de 2,6 milliards de dollars dans les deux cas.",
+        "La vente ne rapporte qu’une fois : 58,9 milliards d’euros pour les hôpitaux en France, et 27,5 milliards de dollars au Québec. Le programme sur l’impôt négatif compte le même montant dans son fonds de transition, avec les Ehpad : un même euro ne peut servir deux fois, et ce double compte reste à corriger. En France, la vente vaut 3,6 fois le surcoût annuel du programme seul. Au Québec, elle en vaut plus de dix fois.",
+        "Les Ehpad publics sont vendus aussi, pour 9,0 milliards d’euros. Les cinq établissements nordiques et autochtones du Québec restent hors réforme.",
+        "Le surcoût est financé par le programme fiscal retenu. Le programme montre ce que représente ce surcoût, et comment le réduire."
       ]
     },
     {
       "titre": "Ce que nous allons faire",
       "paragraphes": [
-        "Chaque personne reçoit une carte de santé publique à son nom. La carte paie ses soins chez le prestataire de son choix : hôpital, clinique ou établissement. L’État suit les dépenses de chacun, et il contrôle lui-même le système.",
-        "Le seuil est publié en début d’année, et l’État compare à la fin. Pour une personne de 70 à 74 ans, le seuil est de 6 453 euros en France. Pour un bébé de moins d’un an, il est de 5 647 euros.",
-        "Si la dépense de l’année est inférieure au seuil, l’État verse la moitié de la différence. Si elle est supérieure, la personne ne reçoit rien. L’autre moitié reste dans le système, pour payer les dépassements. Le tableau montre l’effet pour une personne de 70 à 74 ans :\n| Dépense de l’année | Chèque reçu |\n|---|---|\n| Aucune dépense | environ 3 227 € |\n| La moitié du seuil, soit 3 227 € | 1 613 € |\n| Le seuil, soit 6 453 € | 0 € |\n| Au-delà du seuil | 0 € |",
-        "Prenons deux personnes de 70 à 74 ans, dont le seuil est de 6 453 euros. L’une ne dépense rien et reçoit 3 227 euros. L’autre dépense deux fois le seuil, soit 12 906 euros, et ne reçoit rien.",
-        "Un bébé de moins d’un an dont la famille a dépensé 1 000 euros, pour la naissance, les examens et les vaccins, reçoit environ 2 320 euros, versés en fiducie. Au Québec, le seuil d’un nourrisson est de 15 395 dollars. Les deux seuils ne se comparent pas : ils viennent des dépenses publiques de chaque pays.",
-        "La règle change les comportements. Sous le seuil, chaque euro de soin coûte 50 centimes de chèque. La franchise suisse la plus élevée réduit de 26,9 % la dépense de ceux qui paient chaque euro. Notre hypothèse en prend la moitié : une baisse de 13,5 %, car le chèque ne rend que la moitié de chaque euro.",
-        "Le modèle est inspiré de la carte de Singapour, sans lui être identique. À Singapour, environ 13 % des lits d’hôpitaux aigus sont privés (2025). La cotisation de chacun alimente son compte MediSave, plafonné à 79 000 dollars singapouriens en 2026, dont l’excédent n’est pas versé en espèces. Des dépenses restent à la charge des ménages (25,4 % en 2023). Notre chèque, lui, est versé en argent, et il est financé par l’État.",
-        "En parallèle, l’État vend les hôpitaux et les établissements publics, aux enchères. Le programme reprend la méthode du bon d’éducation : un prix de réserve fixé par un expert indépendant."
+        "Chaque personne reçoit une carte de santé publique à son nom. La carte paie ses soins chez le prestataire de son choix : hôpital, clinique ou établissement. L’État suit les dépenses de chacun, et il contrôle lui-même le système.",
+        "Le seuil est publié en début d’année, et l’État compare à la fin. Pour une personne de 70 à 74 ans, il est de 2 741 euros en France. Pour un bébé de moins d’un an, il est de 2 536 euros.",
+        "Si la dépense de l’année est inférieure au seuil, l’État verse la moitié de la différence. Si elle est supérieure, la personne ne reçoit rien. L’autre moitié reste dans le système, pour payer les dépenses des personnes au-dessus du seuil. Le tableau montre l’effet pour une personne de 70 à 74 ans :\n| Dépense de l’année | Chèque reçu |\n|---|---|\n| Aucune dépense | environ 1 370 € |\n| La moitié du seuil, soit 1 370 € | 685 € |\n| Le seuil, soit 2 741 € | 0 € |\n| Au-delà du seuil | 0 € |",
+        "Prenons deux personnes de 70 à 74 ans, dont le seuil est de 2 741 euros. L’une ne dépense rien et reçoit environ 1 370 euros. L’autre dépense deux fois le seuil, soit 5 482 euros, et ne reçoit rien.",
+        "Un bébé de moins d’un an dont 1 000 euros de soins comptent dans le calcul reçoit environ 770 euros, versés en fiducie. Les vaccins et les examens de suivi ne comptent pas. Au Québec, le seuil d’un nourrisson est de 6 614 dollars : les deux seuils ne se comparent pas, car ils viennent des dépenses publiques de chaque pays.",
+        "La règle change les comportements. Sous le seuil, chaque euro de soin coûte 50 centimes de chèque. La franchise suisse la plus élevée réduit de 26,9 % la dépense de ceux qui paient chaque euro. Notre hypothèse en prend la moitié : une baisse de 13,5 %, car le chèque ne rend que la moitié de chaque euro.",
+        "Le modèle est inspiré de la carte de Singapour, sans lui être identique. À Singapour, environ 13 % des lits d’hôpitaux aigus sont privés (2025). La cotisation de chacun alimente son compte MediSave, plafonné à 79 000 dollars singapouriens en 2026, dont l’excédent n’est pas versé en espèces. Des dépenses restent à la charge des ménages (25,4 % en 2023). Notre chèque est versé en argent, et il est financé par l’État.",
+        "En parallèle, l’État vend les hôpitaux et les établissements publics, aux enchères. Le programme reprend la méthode du bon d’éducation : un prix de réserve fixé par un expert indépendant."
+      ]
+    },
+    {
+      "titre": "Qui a droit à la carte",
+      "paragraphes": [
+        "La carte est ouverte aux citoyens et aux résidents permanents. Les travailleurs temporaires y ont droit après trois mois de résidence.",
+        "Les sans-papiers n’ont droit qu’aux urgences vitales et aux maladies contagieuses. L’aide médicale de l’État (AME), en France, est supprimée. Ses soins urgents, 124,7 millions d’euros en 2025, restent payés.",
+        "L’AME de droit commun coûtait 1,34 milliard d’euros en 2025, pour 454 111 bénéficiaires. Une partie des soins renoncés reviendra aux urgences, à hauteur de 25 % de ce coût, entre 15 % et 40 %. Au net, la suppression économise 1,07 milliard d’euros par an.",
+        "Au Québec, il n’existe pas d’équivalent de l’AME. Les sans-papiers y auraient droit aux urgences vitales et aux maladies contagieuses, pour un coût de 5 millions de dollars par an, dans une fourchette de 0 à 15 millions.",
+        "Les travailleurs temporaires pèsent peu. En France, la règle économise 10 millions d’euros par an. Au Québec, elle coûte environ 36 millions de dollars, pour 8 000 personnes-années supposées."
       ]
     },
     {
       "titre": "Pourquoi nous le faisons",
       "paragraphes": [
-        "En France, la dépense courante de santé atteint 353,2 milliards d’euros en 2025, selon la DREES. Les administrations publiques en financent 77,4 %, soit 273,5 milliards d’euros. Une partie de cet argent est versée directement aux établissements, sans lien avec une personne.",
-        "Quelques personnes concentrent une grande part de la dépense. En France, en 2017, les 10 % de personnes soignées qui dépensent le plus font 65 % de la dépense remboursable. Les personnes en affection de longue durée (ALD), soit 22 % des assurés, représentent 67 % de la dépense remboursable.",
-        "Au Québec, aucune source officielle ne publie cette répartition. Une étude ontarienne (CMAJ, 2016) donne un ordre de grandeur : 1 % des personnes les plus coûteuses font un tiers des coûts. Nous l’utilisons à défaut de mieux.",
-        "L’accès pose aussi problème. Au Québec, 655 094 personnes, soit 7,69 %, attendaient un médecin de famille par le guichet d’accès (GAMF), au 19 février 2025. Le programme veut donner plus de choix à chacun, avec un argent qui suit la personne.",
+        "En France, la dépense courante de santé atteint 353,2 milliards d’euros en 2025, selon la DREES. Les administrations publiques en financent 77,4 %, soit 273,5 milliards d’euros. Une partie de cet argent est versée directement aux établissements, sans lien avec une personne.",
+        "Quelques personnes concentrent une grande part de la dépense. En France, en 2017, les 10 % de personnes soignées qui dépensent le plus font 65 % de la dépense remboursable. Les personnes en affection de longue durée (ALD), soit 22 % des assurés, représentent 67 % de la dépense remboursable.",
+        "Au Québec, aucune source officielle ne publie cette répartition. Une étude ontarienne (CMAJ, 2016) donne un ordre de grandeur : 1 % des personnes les plus coûteuses font un tiers des coûts. Nous l’utilisons à défaut de mieux.",
+        "L’accès pose aussi problème. Au Québec, 655 094 personnes, soit 7,69 %, attendaient un médecin de famille par le guichet d’accès (GAMF), au 19 février 2025. Le programme veut donner plus de choix à chacun, avec un argent qui suit la personne.",
         "Avec la carte, une personne qui dépense peu reçoit une part de ce qu’elle ne dépense pas. Ce choix a un coût."
       ]
     },
     {
-      "titre": "Ce que chacun y gagne : les patients",
+      "titre": "Ce que chacun y gagne : les patients",
       "paragraphes": [
-        "Le patient choisit son prestataire. La carte paie les soins chez celui qu’il a choisi : hôpital, clinique ou établissement. Le modèle ne crée aucun reste à charge nouveau : la carte paie ce que l’assurance publique paie aujourd’hui. Les complémentaires santé et les dépassements d’honoraires ne sont pas traités. Nous ne savons pas encore ce qu’ils deviennent.",
-        "Une personne qui dépense peu reçoit un chèque. En France, dans notre scénario central, 80 % des moins de 20 ans, 86 % des 20 à 64 ans et 73 % des 65 ans et plus en reçoivent un. Au Québec, ces parts sont de 82 %, 88 % et 75 %. Ce sont des estimations par modèle, non des mesures.",
-        "Le chèque change aussi les comportements. Sous le seuil, un euro de soin coûte 50 centimes de chèque. Cette incitation peut retenir des soins utiles. Nous recommandons de protéger la prévention et les maladies chroniques suivies, et le chiffrage en tient compte."
+        "Le patient choisit son prestataire. La carte paie les soins chez celui qu’il a choisi : hôpital, clinique ou établissement. Le modèle ne crée aucun reste à charge nouveau sur les soins remboursés aujourd’hui, sauf pour les soins courants des adultes, la PMA et les dépassements d’honoraires.",
+        "Une personne qui dépense peu reçoit un chèque. En France, dans notre scénario central, entre 70 % et 82 % des personnes en reçoivent un, selon leur âge. Au Québec, la part va de 73 % à 83 %. Ce sont des estimations par modèle, non des mesures.",
+        "Le chèque change aussi les comportements. Sous le seuil, un euro de soin coûte 50 centimes de chèque. Cette incitation peut retenir des soins utiles. C’est pourquoi la prévention et le suivi des maladies chroniques ne comptent pas : on ne paie personne pour arrêter son traitement.",
+        "Les soins de grossesse, l’IVG et la santé mentale comptent normalement dans le chèque. Une femme enceinte dont les soins comptent voit donc son chèque baisser, comme tout autre patient sous le seuil. Les victimes d’actes criminels, elles, ne voient pas leur chèque baisser à cause de leurs soins."
       ]
     },
     {
       "titre": "Ce qui change pour les personnes très malades",
       "paragraphes": [
-        "Une personne très malade dépense souvent au-dessus de son seuil. Elle ne reçoit donc pas de chèque. Sa carte paie ses soins, sans reste à charge nouveau.",
-        "En France, 15 millions d’assurés sont en affection de longue durée (ALD), soit 22 % des assurés. Ils représentent 67 % de la dépense remboursable, soit 127 milliards d’euros. Ce montant porte sur la dépense remboursable, d’environ 190 milliards, et non sur les 273,5 milliards de dépense publique. Le modèle ne fixe aucun plafond de dépense pour eux.",
-        "La recommandation protège leur suivi : la prévention, le dépistage recommandé et le suivi des maladies chroniques reconnues ne réduisent pas le chèque. Ce choix coûte 15,2 milliards d’euros par an en France, et 2,7 milliards de dollars au Québec.",
-        "Prenons un exemple, avec des chiffres inventés pour l’illustration. Une personne de 60 à 64 ans a un seuil de 4 211 euros. Elle dépense 6 000 euros, dont 2 000 euros de suivi de sa maladie. Sans la recommandation, elle ne reçoit rien. Avec elle, sa dépense comptée tombe à 4 000 euros, et elle reçoit environ 105 euros. Pourtant, elle coûte plus que la moyenne de son âge.",
+        "Une personne très malade dépense souvent au-dessus de son seuil. Elle ne reçoit donc pas de chèque. Sa carte paie ses soins, sans reste à charge nouveau, et sans dépassement possible pour les maladies chroniques reconnues.",
+        "En France, 15 millions d’assurés sont en affection de longue durée (ALD), soit 22 % des assurés. Ils représentent 67 % de la dépense remboursable, soit 127 milliards d’euros. Ce montant porte sur la dépense remboursable, d’environ 190 milliards, et non sur les 273,5 milliards de dépense publique. Le modèle ne fixe aucun plafond de dépense pour eux.",
+        "Le suivi de leur maladie ne compte pas dans le calcul du chèque, et le seuil est recalculé sans lui. Si ce suivi était compté, le surcoût serait supérieur de 41,7 milliards d’euros par an en France, et de 9,5 milliards de dollars au Québec. Ces chiffres ne comprennent pas la ligne Friedman.",
+        "Sans recalcul du seuil, la même exclusion coûterait 57,0 milliards d’euros de plus par an en France, et 12,2 milliards de dollars au Québec. Le seuil et la dépense comptée doivent porter sur les mêmes soins.",
+        "Prenons une femme diabétique de 60 à 64 ans, dont le seuil est de 1 808 euros. Ses soins de suivi coûtent 1 000 euros dans l’année, et elle ne dépense rien d’autre qui compte. Ce suivi ne compte pas : sa dépense comptée est nulle, et elle reçoit la moitié de son seuil, soit 904 euros.",
+        "Si ce suivi comptait, à seuil égal, son chèque tomberait à 404 euros. Chaque euro de suivi lui ferait perdre 50 centimes de chèque : on la paierait pour arrêter son traitement.",
         "Au Québec, nos données ne donnent pas la part des malades chroniques. Nous reprenons donc les parts françaises. C’est une hypothèse, pas une mesure.",
-        "En France, la Cnam compte 10 millions de personnes polypathologiques, soit 15 % de la population. Une personne polypathologique, qui cumule plusieurs maladies, coûte 8 800 euros de plus par an qu’une autre, selon l’audition de la Cnam devant l’Assemblée nationale, le 15 juillet 2026."
+        "En France, la Cnam compte 10 millions de personnes polypathologiques, soit 15 % de la population. Une personne polypathologique, qui cumule plusieurs maladies, coûte 8 800 euros de plus par an qu’une autre, selon l’audition de la Cnam devant l’Assemblée nationale, le 15 juillet 2026."
       ]
     },
     {
-      "titre": "Ce qui change pour les personnels et les médecins",
+      "titre": "Les soins courants des adultes sortent de la carte",
       "paragraphes": [
-        "Les personnels publics passent au contrat de l’établissement qui les reprend. Pendant trois ans, le salaire de chacun ne peut pas baisser. Les droits à la retraite acquis sont conservés. Ces règles reprennent celles du programme sur l’éducation ; l’auteur doit les confirmer.",
-        "Ceux qu’aucun établissement ne reprend reçoivent une indemnité d’environ un an de salaire, et une formation de reconversion.",
-        "Le secteur compte beaucoup de personnes. En France, les hôpitaux publics emploient 1 087 608 salariés fin 2024, dont 95 082 médecins, 267 414 infirmiers et 227 505 aides-soignants. Au Québec, Santé Québec comptait 327 585 personnes au 31 mars 2025. Le Québec compte aussi 23 660 médecins en 2025, selon l’ICIS.",
-        "Le coût de cette transition n’est pas chiffré. Ni les pensions des agents publics, ni la garantie de salaire, ni les indemnités ne figurent dans le surcoût.",
-        "La caisse de retraite des agents hospitaliers perd ses cotisants, mais elle continue de verser des pensions. Ce coût n’est pas chiffré.",
-        "Les médecins sont rémunérés autrement d’un pays à l’autre : au Québec, la RAMQ paie une grande partie d’entre eux, tandis qu’en France beaucoup exercent en libéral. Le modèle ne dit pas comment ils seront payés après la réforme. C’est à trancher."
+        "Nous suivons ici Milton Friedman. Une dépense prévisible se paie de sa poche, et l’assurance ne doit couvrir que les gros risques. Pour les adultes, les soins dentaires courants, l’optique et les audioprothèses sortent donc de la carte.",
+        "Chaque adulte paie désormais ces soins avec son chèque ou son épargne. En France, cela représente en moyenne 98 euros par an, que la carte payait auparavant. Au Québec, le montant est de 64 dollars.",
+        "Les mineurs restent couverts, pour leurs dents et leur vue. Restent aussi dans la carte les soins lourds liés à un accident, un cancer ou une chirurgie, ainsi que ceux des personnes handicapées. Pour les adultes, les soins courants sortent aussi du seuil, pour comparer la même chose des deux côtés.",
+        "Le seuil de l’adulte baisse d’autant, et son chèque baisse au plus de la moitié de cette somme s’il est sous le seuil. Le nombre de bénéficiaires ne change pas. Le chèque moyen par bénéficiaire passe de 598 à 566 euros.",
+        "Le tableau donne l’économie pour l’État, au scénario central. Entre crochets, les deux bornes du chiffrage. La ligne inclut la PMA, traitée plus bas.\n| Ligne | France (Md€ par an) | Québec (G$ par an) |\n|---|---|---|\n| Dépense sortie de la carte (soins courants et PMA) | 5,68 [6,44 ; 4,97] | 0,51 [0,78 ; 0,31] |\n| Baisse des chèques (le seuil des adultes baisse aussi) | 1,63 [1,66 ; 1,36] | 0,16 [0,22 ; 0,09] |\n| Moindres économies d’incitation | −0,17 [−0,30 ; −0,06] | −0,01 [−0,03 ; 0,00] |\n| Économie totale pour l’État | 7,13 [7,80 ; 6,27] | 0,65 [0,96 ; 0,39] |",
+        "Pour que ces soins coûtent moins cher, il faut ouvrir les métiers. Nous proposons d’élargir les actes des hygiénistes dentaires, des denturologistes, des opticiens et des audioprothésistes : détartrage et soins de base, prothèses amovibles, renouvellement et adaptation des lunettes, appareillage auditif.",
+        "Friedman critiquait aussi les licences professionnelles, qui réservent certains actes à certains diplômés. Nous proposons donc d’ouvrir l’accès à ces métiers : plus de formations, reconnaissance des diplômes étrangers, fin des quotas.",
+        "Cette mesure n’est pas chiffrée. Elle baisserait les prix payés de leur poche par les adultes, sans effet compté sur le solde public."
       ]
     },
     {
-      "titre": "Les contribuables : ce qu’ils paient, ce qu’ils récupèrent",
+      "titre": "La PMA et la FIV sortent de la carte",
       "paragraphes": [
-        "Les contribuables paient le surcoût. Il est de 66,2 milliards d’euros par an en France après la vente, et de 12,5 milliards de dollars par an au Québec. Avec la recommandation, il monte à 81,4 milliards et à 15,3 milliards. C’est le principal coût du programme.",
-        "La vente rapporte aussi, une seule fois. En France, elle rapporte 58,9 milliards d’euros. Sur ce montant, 29,9 milliards remboursent la dette hospitalière, et 29,0 milliards le reste de la dette publique. Au Québec, elle rapporte 27,5 milliards de dollars : 14,6 milliards pour la dette hospitalière, et 12,8 milliards pour le reste de la dette publique.",
-        "L’État ne paie plus l’investissement hospitalier : 1,5 milliard d’euros par an en France, 2,5 milliards de dollars au Québec. Il économise aussi 0,9 milliard d’euros d’intérêts en France. Au Québec, il économise 0,9 milliard de dollars d’intérêts, dont 0,4 milliard de dette de Santé Québec."
+        "La PMA et la FIV sortent de la carte, selon la ligne de Milton Friedman. C’est une dépense choisie et prévisible. Elle se paie de sa poche, ou avec une assurance privée. Comme les soins courants des adultes, elle sort du seuil des adultes concernés.",
+        "En France, aucune source accessible ne donne le coût public de la PMA. Nous l’estimons à partir des volumes de l’Agence de la biomédecine pour 2024, et de coûts par acte que nous supposons. Le tableau montre ces hypothèses.\n| Acte | Volume en 2024 | Coût public supposé, en euros (central) |\n|---|---|---|\n| Insémination | 46 851 | 900 |\n| Ponction, FIV ou ICSI | 55 408 | 4 000 |\n| Transfert d’embryon congelé | 62 017 | 1 100 |\n| Autres tentatives | 7 666 | Moyenne des deux premiers actes |\n| Total des volumes, après 5 % maintenus dans la carte | 171 942 | Voir le coût total ci-dessous |\n\nLe coût public total est de 0,33 milliard d’euros, dans une fourchette de 0,24 à 0,45.",
+        "Une petite part reste dans la carte : la préservation de la fertilité avant un traitement du cancer, soit 5 % de la dépense. Ces coûts sont des hypothèses, et la fourchette en tient compte.",
+        "Au Québec, le coût public de la PMA est publié : 37,9 millions de dollars en 2024-2025, médicaments compris. Le sortir de la carte économise 36 millions de dollars par an, la même part de 5 % restant dans la carte."
+      ]
+    },
+    {
+      "titre": "Les prix, les dépassements et les complémentaires",
+      "paragraphes": [
+        "La carte paie un tarif de référence, fixé par l’État pour chaque acte. Les soignants et les établissements fixent librement leurs prix. C’est la proposition retenue par défaut, dans la ligne de Milton Friedman.",
+        "L’écart entre le prix et le tarif de référence, le dépassement, est payé par le patient : de sa poche, avec son chèque, son épargne ou une complémentaire libre. Ce dépassement n’est pas une dépense de la carte. Il ne réduit donc pas le chèque.",
+        "Le prix doit être affiché avant le soin. Un dépassement non annoncé n’est pas dû. Il n’y a pas de dépassement pour les urgences vitales, ni pour les soins des maladies chroniques reconnues et des victimes d’actes criminels.",
+        "Au Québec, la Loi canadienne sur la santé retire à la province, dollar pour dollar, sa part du Transfert canadien en matière de santé pour toute surfacturation d’un service assuré. Par défaut, il n’y a donc pas de dépassement pour ces services. Ils sont payés au tarif de la carte. Les prix sont libres pour tout ce qui est hors carte.",
+        "Si la surfacturation des services assurés était permise, à hauteur de 5 % à 20 % des paiements aux médecins, la perte de transferts irait de 0,45 à 1,79 milliard de dollars par an. Reste une décision : accepter cette perte, ou non.",
+        "En France, les complémentaires santé deviennent libres et facultatives. Elles couvrent ce que la carte ne paie pas : les dépassements, les soins dentaires et la vue des adultes, la PMA.",
+        "La mutuelle d’entreprise obligatoire et ses avantages fiscaux et sociaux sont supprimés. Dans la vue de la seule santé, cette suppression rapporte 3,9 milliards d’euros par an au centre. Avec le programme fiscal, cet avantage disparaît déjà avec les cotisations et l’impôt : il n’est pas compté deux fois.",
+        "La complémentaire santé solidaire (CSS) est supprimée avec les autres prestations. Elle coûte 2,96 milliards d’euros (2024). Le chiffrage en économise 2,5 milliards au centre, car une partie de ses dépenses reste à la carte. L’impôt négatif sert de filet.",
+        "Les dépassements d’honoraires atteignaient 4,5 milliards d’euros en 2024, selon le Haut Conseil pour l’avenir de l’assurance maladie (HCAAM). Le chiffrage ne les compte pas dans la carte : ils pèsent sur les ménages, pas sur le budget."
+      ]
+    },
+    {
+      "titre": "Ce qui change pour les personnels",
+      "paragraphes": [
+        "Les agents des hôpitaux et des Ehpad publics passent au contrat de l’établissement qui les reprend. Pendant trois ans, un fonds de transition paie l’écart si le nouvel employeur offre un salaire plus bas : 100 % la première année, deux tiers la deuxième, un tiers la troisième. Ces règles reprennent celles du programme sur l’éducation.",
+        "Ceux qu’aucun établissement ne reprend reçoivent une indemnité d’environ un an de salaire, et une formation de reconversion. Au centre, ils seraient 41 882 en France, soit 3,5 % du périmètre. Ce nombre est une hypothèse.",
+        "Le secteur compte beaucoup de personnes. En France, le périmètre compte 1 196 623 agents, hôpitaux et Ehpad publics réunis, médecins compris. Au Québec, Santé Québec comptait 327 585 personnes au 31 mars 2025. Le Québec compte aussi 23 660 médecins en 2025, selon l’ICIS.",
+        "Le coût de la transition est chiffré. Au centre, les planchers et les indemnités valent 7,5 milliards d’euros en valeur actuelle. Le fonds les paie par annuités de 0,32 milliard d’euros par an pendant 40 ans. Il est doté d’une part du produit net des ventes : 22 % au centre.",
+        "Les pensions déjà dues sont adossées. Les cotisations de retraite de droit commun des agents transférés sont versées à la CNAV et à l’Agirc-Arrco. Ces régimes les reversent à la CNRACL et à l’Ircantec, qui paient les pensions. Au centre, l’adossement réduit le surcoût de 0,7 milliard d’euros la première année, et de 3,8 milliards à long terme.",
+        "Sans l’adossement, les pensions déjà dues coûteraient 7,7 milliards d’euros la première année, et la santé seule coûterait 24,2 milliards. L’adossement évite donc une charge de plus de 14 milliards la première année.",
+        "Au Québec, les médecins ne sont pas salariés : ils n’ont ni RREGOP ni plancher salarial. Pour les salariés, les droits acquis du RREGOP sont déjà financés par la caisse capitalisée des employés et par le FARR. Aucune nouvelle charge n’apparaît au centre.",
+        "Au Québec, un fonds de transition, doté d’une part du produit net de la vente de Santé Québec (25 % au centre), paie les planchers et les indemnités : 3,3 milliards de dollars en valeur actuelle au centre."
+      ]
+    },
+    {
+      "titre": "Ce qui change pour les médecins",
+      "paragraphes": [
+        "Les médecins sont payés selon un seul principe : la carte paie l’acte ou le séjour au tarif de référence de l’État, à n’importe quel prestataire agréé. Médecin libéral, clinique ou hôpital privé : l’argent suit le patient.",
+        "Le médecin choisit son statut : libéral, payé à l’acte, ou salarié d’un établissement. L’établissement touche le tarif et le paie comme il veut.",
+        "En France, les praticiens hospitaliers deviennent salariés des exploitants ou libéraux. Leurs droits acquis à l’Ircantec et à la retraite sont honorés, comme pour les autres agents. Les dépassements sont libres, sauf pour les urgences vitales, les maladies chroniques reconnues et les victimes d’actes criminels.",
+        "Au Québec, la RAMQ et les ententes négociées avec les fédérations médicales (FMOQ et FMSQ) sont remplacées par le tarif de référence. Un médecin peut se désaffilier et facturer librement, mais ses patients ne sont alors pas remboursés.",
+        "Pour le suivi des maladies chroniques, le tarif peut être un forfait annuel par patient, plutôt qu’un paiement à l’acte. Ce forfait évite de multiplier les visites.",
+        "L’accès à la profession s’ouvre, selon Friedman (chapitre 9) : fin des quotas d’admission en médecine, reconnaissance plus rapide des diplômes étrangers, et plus d’actes pour les infirmières praticiennes et les pharmaciens.",
+        "Le chiffrage ne compte aucun effet de ces choix de statut sur le solde public."
+      ]
+    },
+    {
+      "titre": "Le plan de transition des retraites",
+      "paragraphes": [
+        "Le plan de transition des retraites du programme fiscal est retenu. En France, il s’applique à tous les retraités, agents hospitaliers compris. Les droits acquis sont honorés, mais le plan les modifie comme ceux des autres retraités.",
+        "Le taux total part de 40 % en France, sous le prélèvement actuel, et baisse par paliers jusqu’à 25 %, qu’il atteint en année 48 au scénario central. Le plan repose sur les éléments suivants :\n– une contribution de transition, affectée aux seules pensions acquises. Elle s’ajoute au taux unique de 25 % et s’éteint avec ces pensions ;\n– le versement des pensions à 67 ans pour ceux qui ne sont pas encore retraités ;\n– une sous-indexation de 1 point par an pendant 10 ans ;\n– un plafond de 3 000 euros bruts par mois pour les pensions ;\n– la réversion fermée aux nouveaux cas ;\n– un fonds de transition de 194 milliards d’euros, qui réunit la vente des hôpitaux, les réserves de l’Agirc-Arrco et du FRR et les participations de l’État. Il réduit la dette, et l’épargne retraite privée en absorbe une partie.",
+        "Les contraintes de marché sont fixées. Le déficit ne dépasse pas son niveau actuel, et il descend à 3 % du PIB en 5 ans au plus. La dette en pourcentage du PIB ne monte pas. Une clause de sécurité gèle la baisse des paliers si ces contraintes cassent.",
+        "Ce plan reste dans la ligne Friedman : les droits acquis sont honorés, aucun nouveau droit n’est créé, et la transition est financée par le budget général.",
+        "Au Québec, les pensions acquises des régimes publics (RREGOP, RRPE et autres) sont comptées à côté de la RRQ. La caisse capitalisée du RREGOP et le FARR couvrent une partie de ces droits."
+      ]
+    },
+    {
+      "titre": "Les contribuables : ce qu’ils paient, ce qu’ils récupèrent",
+      "paragraphes": [
+        "Les contribuables paient le surcoût. Après la vente, le programme seul coûte 16,3 milliards d’euros par an en France, et 2,4 milliards de dollars au Québec. Avec la transition du personnel, la santé seule coûte 9,4 milliards d’euros, et 2,6 milliards de dollars au Québec. Avec le programme fiscal retenu, le surcoût atteint 18,8 milliards d’euros. Les chèques sont le principal coût du programme.",
+        "La vente rapporte aussi, une seule fois. En France, elle rapporte 58,9 milliards d’euros pour les hôpitaux. Sur ce montant, 29,9 milliards remboursent la dette hospitalière, et 29,0 milliards restent. Les Ehpad publics rapportent 9,0 milliards d’euros, dont 4,0 milliards remboursent leur dette. Le fonds de transition du personnel prend 22 % du produit net, soit 7,5 milliards sur 34,0 milliards, Ehpad compris. Il reste 26,5 milliards pour la dette publique.",
+        "Au Québec, la vente rapporte 27,5 milliards de dollars : 14,6 milliards pour la dette hospitalière, et 12,8 milliards de produit net. Le fonds du personnel prend 25 %, soit 3,3 milliards, et il reste 9,5 milliards pour la dette publique (chiffres arrondis).",
+        "L’État ne paie plus l’investissement hospitalier : 1,5 milliard d’euros par an en France, 2,5 milliards de dollars au Québec. Il économise aussi 0,9 milliard d’euros d’intérêts en France. Au Québec, il économise 0,9 milliard de dollars d’intérêts, dont 0,4 milliard de dette de Santé Québec. Au Québec, ce montant est un flux d’investissement : les comptes publics comptent l’amortissement, pas l’investissement. En comptabilité publique, le surcoût serait donc plus élevé, l’amortissement évité restant à chiffrer."
       ]
     },
     {
       "titre": "Comment nous calculerons le seuil",
       "paragraphes": [
-        "Le seuil de chaque personne est la dépense publique moyenne de sa tranche d’âge, hors prévention collective, frais de gestion et, au Québec, immobilisations. En France, il vient des dépenses de santé par âge publiées par la DREES. Au Québec, il vient de la table de l’ICIS sur les dépenses par âge.",
-        "Ce montant est la dépense publique individualisable. En France, c’est 92,4 % de la dépense publique, soit une moyenne de 3 712 euros par personne. Pour toute la dépense publique, la moyenne est de 4 017 euros. Au Québec, la part est de 86,8 % : le seuil moyen est de 5 963 dollars, contre 6 873 dollars de dépense publique par habitant.",
-        "Au seuil moyen, la somme des écarts sous le seuil est égale à la somme des dépassements. Verser la moitié des écarts crée donc une dépense nouvelle. Il ne reste que la moitié pour payer les dépassements.",
-        "Le seuil suit l’inflation, sans vote. Dans notre scénario central, elle est de 2 % par an, la cible de la Banque centrale européenne et de la Banque du Canada. À l’année 18, après 17 indexations, le seuil moyen d’un habitant passe de 3 712 euros à 5 197 euros, en euros courants. Au Québec, il passe de 5 963 à 8 350 dollars.",
-        "L’État recalcule les seuils tous les cinq ans, aux années 1, 6, 11 et 16. Chaque révision reprend les dépenses constatées. Si la dépense réelle augmente de 1 % par an de plus que les prix, le seuil prend du retard entre deux révisions.",
-        "En France, si la dépense réelle augmente de 1 % par an de plus que les prix, l’ensemble des chèques, adultes et fiducie, passe de 75,8 à 74,7 milliards d’euros en euros constants, à l’année 5. La révision de l’année 6 le relève à 79,6 milliards. C’est un autre scénario que celui du tableau principal.",
-        "Le tableau donne les chèques moyens de notre scénario central, en euros par an, pour la France. Il est extrait : il ne montre que onze tranches d’âge sur une vingtaine.\n| Tranche d’âge | Seuil (€) | Part qui reçoit un chèque | Chèque moyen par habitant (€) |\n|---|---|---|---|\n| Moins d’un an | 5 647 | 80 % | 1 781 |\n| 1 à 4 ans | 983 | 80 % | 310 |\n| 10 à 14 ans | 1 276 | 80 % | 402 |\n| 20 à 24 ans | 1 347 | 86 % | 494 |\n| 35 à 39 ans | 1 946 | 86 % | 714 |\n| 60 à 64 ans | 4 211 | 86 % | 1 544 |\n| 65 à 69 ans | 5 199 | 73 % | 1 315 |\n| 70 à 74 ans | 6 453 | 73 % | 1 633 |\n| 80 à 84 ans | 10 581 | 73 % | 2 677 |\n| 90 à 94 ans | 23 311 | 73 % | 5 897 |\n| 95 ans et plus | 33 317 | 73 % | 8 428 |",
-        "Au Québec, en dollars par an, pour les tranches principales. Ces parts sont des estimations par modèle :\n| Tranche d’âge | Seuil ($) | Part qui reçoit un chèque | Chèque moyen par habitant ($) |\n|---|---|---|---|\n| Moins d’un an | 15 395 | 82 % | 5 163 |\n| 1 à 19 ans | 2 434 | 82 % | 816 |\n| 20 à 64 ans | 3 846 | 88 % | 1 485 |\n| 65 à 79 ans | 10 439 | 75 % | 2 837 |\n| 80 ans et plus | 27 897 | 75 % | 7 581 |"
+        "Le seuil de chaque personne est la dépense publique moyenne comptée de sa tranche d’âge. Cette dépense exclut la prévention collective, les frais de gestion et, au Québec, les immobilisations. Elle exclut aussi la prévention, le suivi des maladies chroniques reconnues et les soins consécutifs à un acte criminel. Pour les adultes, elle exclut encore les soins dentaires courants, l’optique, les audioprothèses et la PMA.",
+        "En France, le seuil vient des dépenses de santé par âge publiées par la DREES. Au Québec, il vient de la table de l’ICIS sur les dépenses par âge. Ce montant est la dépense publique individualisable : 92,4 % de la dépense publique en France, et 86,8 % au Québec.",
+        "En France, la moyenne passe de 3 712 euros à 1 694 euros par habitant, une fois la prévention et les maladies chroniques retirées. Avec la ligne Friedman, elle tombe à 1 610 euros. Au Québec, elle passe de 5 963 à 2 721 dollars, puis à 2 665 dollars avec la ligne Friedman.",
+        "Le seuil et la dépense comptée doivent mesurer la même chose. Si l’on retire les soins de suivi de la dépense d’une personne, il faut aussi les retirer de la moyenne de sa tranche. Sinon, le seuil est trop haut, et l’État paie des chèques en trop.",
+        "L’IVG, la contraception, la grossesse et l’accouchement, la santé mentale et les soins palliatifs comptent normalement dans le chèque. Hors ligne Friedman, il n’y a pas d’autre exception que la prévention, les maladies chroniques et les actes criminels.",
+        "Sans ce recalcul, la même exclusion coûterait 57,0 milliards d’euros de plus par an en France, et 12,2 milliards de dollars au Québec. On ne paie jamais quelqu’un pour arrêter son traitement. Si le suivi d’une maladie réduisait le chèque, chaque euro de soins lui ferait perdre 50 centimes de chèque.",
+        "Au seuil moyen, la somme des écarts sous le seuil est égale à la somme des dépenses au-dessus du seuil. Verser la moitié des écarts crée donc une dépense nouvelle. Il ne reste que la moitié pour payer les dépenses au-dessus du seuil.",
+        "Le seuil suit l’inflation, sans vote. Dans notre scénario central, elle est de 2 % par an, la cible de la Banque centrale européenne et de la Banque du Canada. À l’année 18, après 17 indexations, le seuil moyen d’un habitant passe de 1 610 euros à 2 255 euros, en euros courants. Au Québec, il passe de 2 665 à 3 731 dollars.",
+        "L’État recalcule les seuils tous les cinq ans, aux années 1, 6, 11 et 16. Chaque révision reprend les dépenses constatées. Si la dépense réelle augmente de 1 % par an de plus que les prix, le seuil prend du retard entre deux révisions.",
+        "En France, dans ce scénario à 1 % de croissance réelle, les chèques adultes et fiducie tombent de 29,3 à 28,7 milliards d’euros constants à l’année 5. À la révision de l’année 6, ils remontent à 30,8 milliards.",
+        "Le tableau donne les seuils et les chèques moyens de notre scénario central, en euros par an, pour la France. Le tableau ne montre que onze tranches d’âge sur une vingtaine. Pour les adultes, le seuil exclut les soins courants et la PMA. Pour les 15 à 19 ans, le seuil est de 781 euros avant 18 ans, et de 691 euros ensuite.\n| Tranche d’âge | Seuil (€) | Part qui reçoit un chèque | Chèque moyen par habitant (€) |\n|---|---|---|---|\n| Moins d’un an | 2 536 | 81 % | 690 |\n| 1 à 4 ans | 620 | 72 % | 168 |\n| 10 à 14 ans | 760 | 71 % | 202 |\n| 20 à 24 ans | 605 | 78 % | 194 |\n| 35 à 39 ans | 864 | 77 % | 273 |\n| 60 à 64 ans | 1 808 | 82 % | 578 |\n| 65 à 69 ans | 2 283 | 74 % | 471 |\n| 70 à 74 ans | 2 741 | 76 % | 598 |\n| 80 à 84 ans | 4 265 | 74 % | 1 008 |\n| 90 à 94 ans | 9 112 | 73 % | 2 272 |\n| 95 ans et plus | 12 986 | 73 % | 3 265 |",
+        "Au Québec, en dollars par an, pour les tranches principales. Ces parts sont des estimations par modèle :\n| Tranche d’âge | Seuil ($) | Part qui reçoit un chèque | Chèque moyen par habitant ($) |\n|---|---|---|---|\n| Moins d’un an | 6 614 | 83 % | 2 082 |\n| 1 à 19 ans | 1 334 avant 18 ans, 1 270 ensuite | 73 % | 376 |\n| 20 à 64 ans | 1 755 | 81 % | 598 |\n| 65 à 79 ans | 4 587 | 77 % | 1 114 |\n| 80 ans et plus | 11 428 | 75 % | 3 037 |"
+      ]
+    },
+    {
+      "titre": "Les victimes d’actes criminels ne réduisent pas le chèque",
+      "paragraphes": [
+        "Les soins consécutifs à un acte criminel sont payés par la carte, hors du calcul du chèque et hors du seuil. Cela vaut pour une agression, des violences conjugales, un viol, et une IVG consécutive à un viol.",
+        "Une attestation médicale suffit. Le dépôt d’une plainte n’est pas exigé. L’État se retourne ensuite contre l’auteur des faits, pour récupérer le coût des soins quand il est identifié. Ce recouvrement n’est pas compté.",
+        "Ces soins pèsent peu : une hypothèse de 0,3 % de la dépense de chacun. Ils représentent 0,08 milliard d’euros par an en France, et 0,02 milliard de dollars au Québec. Pour ces personnes, aucun dépassement n’est possible."
       ]
     },
     {
       "titre": "Comment les enfants seront protégés",
       "paragraphes": [
-        "Les chèques des enfants de 0 à 17 ans ne vont pas aux parents. Ils sont placés en fiducie jusqu’à leurs 18 ans. À 18 ans, le capital revient à la personne. Le texte ne dit pas encore qui gère cette fiducie : c’est une question à trancher, dans le cadre du contrôle direct de l’État.",
-        "Le placement est supposé rapporter 2,5 % par an en termes réels, hors inflation, soit un portefeuille équilibré. Le chiffrage présente aussi les cas de 1 % et de 4 %.",
-        "En France, un enfant qui ne dépense rien reçoit au total 12 310 euros. Son capital vaut 22 511 euros à 18 ans, en euros courants. Un enfant qui dépense la médiane de sa tranche reçoit 9 786 euros, et son capital vaut 17 896 euros.",
-        "Au Québec, un enfant qui ne dépense rien reçoit 28 391 dollars au total. Son capital vaut 53 002 dollars à 18 ans, en dollars courants.",
+        "Les chèques des enfants de 0 à 17 ans ne vont pas aux parents. Ils sont placés en fiducie jusqu’à leurs 18 ans. À 18 ans, le capital revient à la personne. L’État seul gère cette fiducie, dans un fonds public unique : la Caisse des dépôts en France, la Caisse de dépôt et placement du Québec au Québec.",
+        "Le placement est supposé rapporter 2,5 % par an en termes réels, hors inflation, soit un portefeuille équilibré. Le chiffrage présente aussi les cas de 1 % et de 4 %.",
+        "En France, un enfant qui ne dépense rien reçoit au total 7 076 euros. Son capital vaut 8 972 euros à 18 ans, en euros constants, soit 12 815 euros en euros courants. Un enfant qui dépense la médiane de sa tranche reçoit 4 585 euros, et son capital vaut 5 783 euros en euros constants, soit 8 260 euros en euros courants.",
+        "Au Québec, un enfant qui ne dépense rien reçoit au total 14 648 dollars. Son capital vaut 18 951 dollars à 18 ans, en dollars constants, soit 27 067 dollars en dollars courants.",
         "Le sort d’un enfant très malade est traité à part. Sa dépense est soignée sans reste à charge, mais son chèque reste petit, et sa fiducie à 18 ans aussi."
       ]
     },
     {
       "titre": "Comment nous vendrons les hôpitaux et les établissements",
       "paragraphes": [
-        "Les hôpitaux et les établissements publics sont vendus aux enchères, au prix du marché que l’État vise. Le prix de réserve est fixé par un expert indépendant. C’est le seul organisme indépendant du dispositif.",
-        "Les murs et l’équipement sont vendus. Les établissements, qui gardent leur activité, paient ensuite un loyer aux acheteurs. Le modèle ne dit pas encore qui reprend l’exploitation, ni à quel prix : c’est une décision à prendre avant la loi.",
-        "En France, la valeur comptable des hôpitaux publics est estimée à 65,4 milliards d’euros. C’est une approximation à partir de la dette, faute de bilan agrégé. Au Québec, la valeur nette comptable de Santé Québec est de 30,5 milliards de dollars.",
-        "Le chiffrage prend une valeur de marché égale à la valeur comptable, moins une décote de 10 % dans notre scénario central. Cette valeur est une estimation prudente, et non un prix constaté : elle varie de 80 % à 120 % de la valeur comptable selon les scénarios. La vente rapporte donc 58,9 milliards d’euros en France, et 27,5 milliards de dollars au Québec.",
-        "Les établissements paient un loyer aux nouveaux propriétaires. En France, ce loyer brut atteint 9,1 milliards d’euros par an. Il couvre 5,5 milliards de gros travaux déjà payés aujourd’hui, dont environ 4 milliards par les hôpitaux et 1,5 milliard par l’État.",
-        "La carte n’augmente pas pour payer ce loyer. Les établissements doivent gagner en efficacité. En France, l’effort est de 4,2 milliards d’euros par an, soit 3,9 % de leur budget. Le calcul : 9,1 moins 4,0 moins 0,9 égale 4,2. Il retire les travaux déjà payés par les hôpitaux et leurs intérêts. Les intérêts, 0,9 milliard, viennent d’une source secondaire non vérifiée : le résultat financier 2023 des hôpitaux publics, relevé dans le Regard financier de la FHF et de La Banque Postale (2025).",
-        "Au Québec, l’effort, en part du budget, est plus de deux fois et demie celui de la France : 10,3 % contre 3,9 %. En montant, il est plus petit : 4,5 milliards de dollars contre 4,2 milliards d’euros. L’État y paie aujourd’hui tout l’investissement des établissements, soit 2,5 milliards de dollars par an. Aucun repère documenté ne montre qu’un tel gain est atteignable.",
-        "Si ces gains n’arrivent pas, la règle de la carte qui n’augmente pas ne tient plus. Le chiffrage donne alors la solution de repli, où la carte paie le loyer. En France, la carte augmenterait de 4,2 milliards d’euros, et le surcoût passerait de 66,2 à 70,5 milliards. Au Québec, nous jugeons ce repli probable, faute de repère : le surcoût passerait de 12,5 à 17,0 milliards de dollars.",
+        "Les hôpitaux et les établissements publics sont vendus aux enchères, au prix du marché. Le prix de réserve est fixé par un expert indépendant. C’est le seul organisme indépendant du dispositif.",
+        "Les murs et l’équipement sont vendus. Les établissements, qui gardent leur activité, paient ensuite un loyer aux acheteurs. Le modèle ne dit pas encore qui reprend l’exploitation, ni à quel prix : c’est une décision à prendre avant la loi.",
+        "En France, la valeur comptable des hôpitaux publics est estimée à 65,4 milliards d’euros. C’est une approximation à partir de la dette, faute de bilan agrégé. Pour les Ehpad publics, la valeur est estimée à partir du nombre de places : 10,0 milliards d’euros au centre. Au Québec, la valeur nette comptable de Santé Québec est de 30,5 milliards de dollars.",
+        "Le chiffrage prend une valeur de marché égale à la valeur comptable, moins une décote de 10 % dans notre scénario central. Cette valeur est une estimation prudente, et non un prix constaté. La valeur de marché varie de 80 % à 120 % de la valeur comptable selon les scénarios ; après décote, la vente rapporte de 76 % à 102 % de la valeur comptable. Au centre, elle rapporte 58,9 milliards d’euros en France, et 27,5 milliards de dollars au Québec. Les Ehpad publics rapportent 9,0 milliards d’euros.",
+        "Les établissements paient un loyer aux nouveaux propriétaires. En France, ce loyer brut atteint 9,1 milliards d’euros par an pour les hôpitaux, et 0,8 milliard pour les Ehpad. Pour les hôpitaux, il couvre 5,5 milliards de gros travaux déjà payés aujourd’hui, dont environ 4 milliards par les hôpitaux et 1,5 milliard par l’État.",
+        "La carte n’augmente pas pour payer ce loyer. Les établissements doivent gagner en efficacité. En France, l’effort est de 4,2 milliards d’euros par an, soit 3,9 % de leur budget. Le calcul : 9,1 moins 4,0 moins 0,9 égale 4,2. Il retire les travaux déjà payés par les hôpitaux et leurs intérêts. Les intérêts que paient aujourd’hui les hôpitaux, 0,9 milliard, viennent d’une source secondaire non vérifiée : le résultat financier 2023 des hôpitaux publics, relevé dans le Regard financier de la FHF et de La Banque Postale (2025).",
+        "Au Québec, l’effort, en part du budget, est plus de deux fois et demie celui de la France : 10,3 % contre 3,9 %. En montant, il est de 4,5 milliards de dollars, contre 4,2 milliards d’euros en France : les deux montants ne sont pas dans la même monnaie. L’État y paie aujourd’hui tout l’investissement des établissements, soit 2,5 milliards de dollars par an. Aucun repère documenté ne montre qu’un tel gain est atteignable.",
+        "Si ces gains n’arrivent pas, la règle de la carte qui n’augmente pas ne tient plus. Le chiffrage donne alors la solution de repli, où la carte paie le loyer. En France, la carte augmenterait de 4,2 milliards d’euros, et le surcoût du programme seul passerait de 16,3 à environ 20,6 milliards. Au Québec, ce repli est aussi possible, faute de repère documenté : la carte augmenterait de 4,5 milliards de dollars, et le surcoût passerait de 2,4 à environ 6,9 milliards. Nos totaux ne le retiennent pas.",
         "Le texte ne prévoit pas encore ce qui se passe si aucune enchère n’atteint le prix de réserve. C’est une règle à écrire avant la loi."
       ]
     },
     {
       "titre": "Comment les urgences et les soins non programmés seront payés",
       "paragraphes": [
-        "Dans le modèle, une urgence compte comme un soin ordinaire : la carte la paie, et elle entre dans la dépense de chacun. En France, les urgences ont accueilli 21,5 millions de passages en 2025.",
-        "Les soins non programmés suivent la même règle. Une personne qui consulte en urgence, sans rendez-vous, peut donc voir son chèque baisser si elle est sous le seuil.",
-        "Nous recommandons d’exclure du calcul les urgences suivies d’une hospitalisation, comme la prévention. Le chiffrage ne mesure pas l’effet de ce choix sur la fréquentation des urgences : nous ne l’avons pas chiffré.",
+        "Dans le modèle, une urgence compte comme un soin ordinaire : la carte la paie, et elle entre dans la dépense de chacun. En France, les urgences ont accueilli 21,5 millions de passages en 2025.",
+        "Les soins non programmés suivent la même règle. Une personne qui consulte en urgence, sans rendez-vous, peut donc voir son chèque baisser si elle est sous le seuil. Pour les sans-papiers, seules les urgences vitales sont payées.",
+        "Une partie des soins renoncés par les anciens bénéficiaires de l’AME reviendra aux urgences. Nous supposons qu’elle représente 25 % du coût de l’AME, entre 15 % et 40 %. La carte paie ces soins.",
+        "Le programme ne fait aucune exception pour les urgences suivies d’une hospitalisation : elles comptent dans le chèque comme les autres soins. Le chiffrage ne mesure pas l’effet de cette règle sur la fréquentation des urgences.",
         "Les établissements qui tiennent un service d’urgences doivent le maintenir. Nous recommandons un contrat de service obligatoire, qui inclut le SAMU et la permanence des soins, à inscrire dans la loi."
       ]
     },
@@ -131,7 +219,7 @@
       "titre": "Comment nous traiterons les régions éloignées",
       "paragraphes": [
         "Le seuil est un chiffre national, par tranche d’âge. Il ne tient pas compte du coût des soins dans une région isolée. Un hôpital éloigné coûte plus cher par patient, et le chiffrage ne modélise pas cet écart.",
-        "Au Québec, cinq établissements desservent des populations nordiques et autochtones. Le chiffrage de la vente exclut ces cinq établissements.",
+        "Au Québec, cinq établissements desservent des populations nordiques et autochtones. Ils restent hors réforme : leur gestion ne change pas. Leur budget, 1,3 milliard de dollars, sort du périmètre sans double compte. Leurs résidents, environ 34 500 personnes, gardent leur régime actuel et n’entrent pas dans la carte. Cette exception est inscrite dans les règles d’ayants droit, sur le modèle des commissions scolaires crie et Kativik.",
         "Nous recommandons une majoration pour l’éloignement, chiffrée comme le transport du bon d’éducation, et une continuité de service imposée. Si un seul acheteur détient le seul hôpital d’une région, l’État doit pouvoir reprendre l’établissement en cas de défaillance.",
         "Ce point reste ouvert. La majoration doit être chiffrée avant la loi. Sans elle, une fermeture reste possible, et notre chiffrage ne la mesure pas."
       ]
@@ -140,61 +228,79 @@
       "titre": "Comment l’État contrôlera le système",
       "paragraphes": [
         "L’État contrôle directement les établissements, les facturations et les dépenses de chaque personne. Il n’y a pas d’organisme indépendant de contrôle. La seule exception est l’expert qui fixe le prix de réserve des ventes.",
-        "Le risque de sélection existe : un établissement a intérêt à accueillir les patients peu coûteux. L’État doit donc contrôler les refus de soins. Nous recommandons aussi une obligation d’accueil, des tarifs ajustés à la gravité, des sanctions et la publication des refus. Ce contrôle n’est pas chiffré.",
-        "Les tarifs que la carte paie sont fixés par l’État. Nous recommandons d’interdire les dépassements d’honoraires, ou de les sortir de la carte. Sans cela, au-dessus du seuil, le patient ne paie rien, et le prestataire est payé à l’acte : la dépense n’est pas freinée.",
-        "Le système peut aussi être détourné. Les risques suivants ne sont pas chiffrés :\n– le prêt de carte : des soins ou des médicaments sont passés sur la carte d’un proche déjà au-dessus du seuil, pour qui ils ne coûtent rien ;\n– les actes fictifs ou surfacturés sur les patients au-dessus du seuil ;\n– le codage abusif en « prévention » ou en « ALD », pour préserver le chèque ;\n– le report des soins d’une année sur l’autre ;\n– le paiement hors carte.\nNous recommandons une identification à chaque acte, un contrôle statistique des profils, des sanctions et un lissage sur plusieurs années."
+        "Le risque de sélection existe : un établissement a intérêt à accueillir les patients peu coûteux. L’État doit donc contrôler les refus de soins. Nous recommandons aussi une obligation d’accueil, des tarifs ajustés à la gravité, des sanctions et la publication des refus. Ce contrôle n’est pas chiffré.",
+        "L’État fixe le tarif de référence que la carte paie. Le dépassement reste à la charge du patient, et il doit être affiché avant le soin. L’État doit suivre ce tarif de près, car il détermine ce que la carte paie.",
+        "Le système peut aussi être détourné. Les risques suivants ne sont pas chiffrés :\n– le prêt de carte : des soins ou des médicaments sont passés sur la carte d’un proche déjà au-dessus du seuil, pour qui ils ne coûtent rien ;\n– les actes fictifs ou surfacturés sur les patients au-dessus du seuil ;\n– le codage abusif en « prévention » ou en « ALD », pour préserver le chèque ;\n– le report des soins d’une année sur l’autre ;\n– le paiement hors carte.\nNous recommandons une identification à chaque acte, un contrôle statistique des profils, des sanctions et un lissage sur plusieurs années."
       ]
     },
     {
-      "titre": "Ce que ça coûte : la France",
+      "titre": "Ce que ça coûte : la France",
       "paragraphes": [
-        "Avant la vente, le système coûte 68,6 milliards d’euros de plus par an qu’aujourd’hui. Après la vente, le surcoût tombe à 66,2 milliards. La vente rapporte par ailleurs 58,9 milliards d’euros, une seule fois.",
-        "Le surcoût vient des chèques. Les adultes reçoivent 69,8 milliards d’euros par an, et la fiducie des enfants 5,9 milliards. En face, la dépense de soins baisse de 7,1 milliards, à cause de l’effet sur les comportements.",
-        "L’État économise aussi 0,9 milliard d’intérêts, et ne paie plus 1,5 milliard d’investissement hospitalier. Ces économies ne couvrent qu’une petite partie des chèques.",
-        "Par habitant, le surcoût est de 973 euros par an, pour 68,1 millions d’habitants (Insee). Il représente 24 % de la dépense publique de santé.",
-        "Une partie de la dépense publique n’est liée à aucune personne : la prévention collective, la gestion et d’autres postes. En France, elle représente 20,8 milliards d’euros, que le modèle laisse à la charge de l’État comme aujourd’hui. Au Québec, l’écart est de 8,2 milliards de dollars.",
-        "En milliards d’euros par an, en euros de 2025. Entre crochets : le scénario bas, puis le scénario haut. L’écart est la colonne « après la vente » moins « aujourd’hui ».\n| Ligne | Aujourd’hui | Après la réforme, avant la vente | Après la vente | Écart après la vente |\n|---|---|---|---|---|\n| Dépense de soins publics | 273,5 | 266,4 [263,9 ; 270,6] | 266,4 [263,9 ; 270,6] | −7,1 [−9,6 ; −2,9] |\n| Chèques aux adultes (18 ans et plus) | 0 | 69,8 [53,9 ; 76,0] | 69,8 [53,9 ; 76,0] | +69,8 [+53,9 ; +76,0] |\n| Fiducie des mineurs (0 à 17 ans) | 0 | 5,9 [4,5 ; 6,5] | 5,9 [4,5 ; 6,5] | +5,9 [+4,5 ; +6,5] |\n| Intérêts économisés sur la dette publique | 0 | 0 | −0,9 [−0,5 ; −1,3] | −0,9 [−0,5 ; −1,3] |\n| Investissement hospitalier que l’État ne paie plus | 0 | 0 | −1,5 [−2,2 ; −0,8] | −1,5 [−2,2 ; −0,8] |\n| **Total pour l’État** | 273,5 | 342,1 [322,3 ; 353,1] | 339,7 [319,6 ; 351,0] | **+66,2 [+46,1 ; +77,5]** |",
-        "La vente et les loyers ne figurent pas dans ce tableau. La vente rapporte 58,9 milliards d’euros une seule fois [49,7 ; 66,7]. Les établissements paient 9,1 milliards de loyer par an [7,6 ; 11,0], qui ne sont pas des dépenses de l’État.",
-        "Avec la recommandation, le surcoût atteint 81,4 milliards d’euros par an [58,4 ; 99,2], contre 66,2 sans elle. La recommandation ajoute 15,2 milliards [12,3 ; 21,7].",
-        "Le chiffrage présente deux variantes pour la recommandation, à trancher par l’auteur. Garder le seuil par tranche d’âge : 81,4 milliards. Recalculer le seuil sur la seule dépense comptée, hors prévention et maladies chroniques : 24,6 milliards. Dans ce second cas, le seuil ne serait plus la dépense publique moyenne de la tranche d’âge, comme le prévoit le programme. Les bornes de ce calcul restent à consolider.",
-        "Les totaux sont arrondis au dixième près. D’où de petits écarts entre les colonnes."
+        "Avant la vente, le programme seul coûte 18,8 milliards d’euros par an. Après la vente, il tombe à 16,3 milliards, grâce aux intérêts et à l’investissement que l’État ne paie plus. La vente rapporte aussi 58,9 milliards d’euros, une seule fois.",
+        "Le surcoût vient des chèques. Les adultes reçoivent 26,4 milliards d’euros par an, et la fiducie des enfants 2,9 milliards. En face, les dépenses de soins baissent de 10,5 milliards. Le tableau détaille ces économies.",
+        "L’État économise aussi 0,9 milliard d’euros d’intérêts sur la dette publique, et ne paie plus 1,5 milliard d’investissement hospitalier. Au total, ces économies font 12,9 milliards d’euros, contre 29,3 milliards de chèques.",
+        "Par habitant, le surcoût après la vente est de 240 euros par an, pour 68,1 millions d’habitants (Insee). Il représente 6,0 % de la dépense publique de santé. Selon les scénarios bas et haut, le programme seul, après la vente, coûte entre 9,4 et 13,8 milliards d’euros. Le scénario haut est inférieur au central en France, et le chiffrage ne l’explique pas encore.",
+        "En milliards d’euros par an, en euros de 2025. Les lignes de dépense donnent des niveaux ; les lignes de variation sont des écarts. L’écart est la colonne « après la vente » moins « aujourd’hui ». Les totaux sont arrondis au dixième près, d’où de petits écarts.\n| Ligne | Aujourd’hui | Après la réforme, avant la vente | Après la vente | Écart après la vente |\n|---|---|---|---|---|\n| Dépense de soins publics, après effet incitatif | 273,5 | 269,7 | 269,7 | −3,8 |\n| Soins courants des adultes sortis de la carte | 0,0 | −5,3 | −5,3 | −5,3 |\n| PMA sortie de la carte | 0,0 | −0,3 | −0,3 | −0,3 |\n| AME supprimée, nette des soins reportés | 0,0 | −1,1 | −1,1 | −1,1 |\n| Chèques aux adultes (18 ans et plus) | 0,0 | 26,4 | 26,4 | +26,4 |\n| Fiducie des mineurs (0 à 17 ans) | 0,0 | 2,9 | 2,9 | +2,9 |\n| Intérêts économisés sur la dette publique | 0,0 | 0,0 | −0,9 | −0,9 |\n| Investissement hospitalier que l’État ne paie plus | 0,0 | 0,0 | −1,5 | −1,5 |\n| **Total pour l’État** | 273,5 | 292,3 | 289,8 | **+16,3** |",
+        "La vente et les loyers ne figurent pas dans ce tableau. La vente rapporte 58,9 milliards d’euros une seule fois, entre 49,7 et 66,7 selon les scénarios. Les établissements paient 9,1 milliards de loyer par an pour les hôpitaux. Ce loyer n’est pas une dépense de l’État."
       ]
     },
     {
-      "titre": "Ce que ça coûte : le Québec",
+      "titre": "Ce que ça coûte : le Québec",
       "paragraphes": [
-        "Avant la vente, le surcoût est de 15,9 milliards de dollars par an. Après la vente, il tombe à 12,5 milliards. La vente rapporte 27,5 milliards de dollars, une seule fois.",
-        "Ce surcoût représente 20 % de la dépense publique de santé, soit 1 395 dollars par habitant et par an. La vente rapporte donc 2,2 fois le surcoût d’une année.",
-        "Les chèques des adultes coûtent 15,5 milliards de dollars, et la fiducie des enfants 1,7 milliard. La dépense de soins baisse de 1,3 milliard.",
-        "La recommandation ajoute 2,7 milliards de dollars [1,5 ; 4,4]. Avec elle, le surcoût atteint 15,3 milliards [10,5 ; 19,4].",
-        "En milliards de dollars par an, en dollars de 2024. Entre crochets : le scénario bas, puis le scénario haut. L’écart est la colonne « après la vente » moins « aujourd’hui ». L’investissement est le même dans les trois scénarios.\n| Ligne | Aujourd’hui | Après la réforme, avant la vente | Après la vente | Écart après la vente |\n|---|---|---|---|---|\n| Dépense de soins publics | 61,8 | 60,5 [60,0 ; 61,2] | 60,5 [60,0 ; 61,2] | −1,3 [−1,8 ; −0,6] |\n| Chèques aux adultes (18 ans et plus) | 0 | 15,5 [12,5 ; 17,3] | 15,5 [12,5 ; 17,3] | +15,5 [+12,5 ; +17,3] |\n| Fiducie des mineurs (0 à 17 ans) | 0 | 1,7 [1,5 ; 1,9] | 1,7 [1,5 ; 1,9] | +1,7 [+1,5 ; +1,9] |\n| Intérêts économisés, dette publique et Santé Québec | 0 | 0 | −0,9 [−0,7 ; −1,1] | −0,9 [−0,7 ; −1,1] |\n| Investissement hospitalier que l’État ne paie plus | 0 | 0 | −2,5 (fixe) | −2,5 (fixe) |\n| **Total pour l’État** | 61,8 | 77,7 [74,0 ; 80,5] | 74,4 [70,9 ; 76,9] | **+12,5 [+9,1 ; +15,1]** |",
-        "La vente et les loyers ne figurent pas dans ce tableau. La vente rapporte 27,5 milliards de dollars une seule fois [23,2 ; 31,1]. Les établissements paient 4,5 milliards de loyer par an [3,7 ; 5,4].",
-        "Les totaux sont arrondis au dixième près, d’où de petits écarts entre les colonnes. La somme des lignes après la vente donne 74,3, et le total exact est 74,4."
+        "Avant la vente, le programme seul coûte 5,8 milliards de dollars par an. Après la vente, il tombe à 2,4 milliards. La vente rapporte 27,5 milliards de dollars, une seule fois.",
+        "Ce surcoût représente 3,9 % de la dépense publique de santé, soit 270 dollars par habitant et par an. La vente rapporte plus de dix fois le surcoût d’une année.",
+        "Les chèques des adultes coûtent 6,2 milliards de dollars, et la fiducie des enfants 0,8 milliard. En face, les dépenses de soins baissent de 1,2 milliard. Le tableau détaille ces économies.",
+        "L’État économise aussi 0,9 milliard de dollars d’intérêts, dont 0,4 milliard de dette de Santé Québec. Il ne paie plus 2,5 milliards d’investissement hospitalier. Ce montant est un flux : les comptes publics comptent l’amortissement, et le surcoût serait donc plus élevé en comptabilité publique, l’amortissement évité restant à chiffrer. Au total, ces économies font 4,6 milliards de dollars, contre 7,0 milliards de chèques.",
+        "En milliards de dollars par an, en dollars de 2024. Les lignes de dépense donnent des niveaux ; les lignes de variation sont des écarts. L’écart est la colonne « après la vente » moins « aujourd’hui ». Les totaux sont arrondis au dixième près, d’où de petits écarts.\n| Ligne | Aujourd’hui | Après la réforme, avant la vente | Après la vente | Écart après la vente |\n|---|---|---|---|---|\n| Dépense de soins publics, après effet incitatif | 61,8 | 61,1 | 61,1 | −0,7 |\n| Soins courants des adultes sortis de la carte | 0,0 | −0,5 | −0,5 | −0,5 |\n| PMA sortie de la carte | 0,0 | −0,04 | −0,04 | −0,04 |\n| Sans-papiers et travailleurs temporaires | 0,0 | +0,04 | +0,04 | +0,04 |\n| Chèques aux adultes (18 ans et plus) | 0,0 | 6,2 | 6,2 | +6,2 |\n| Fiducie des mineurs (0 à 17 ans) | 0,0 | 0,8 | 0,8 | +0,8 |\n| Intérêts économisés (dette publique et Santé Québec) | 0,0 | 0,0 | −0,9 | −0,9 |\n| Investissement hospitalier que l’État ne paie plus | 0,0 | 0,0 | −2,5 | −2,5 |\n| **Total pour l’État** | 61,8 | 67,6 | 64,3 | **+2,4** |",
+        "La vente et les loyers ne figurent pas dans ce tableau. La vente rapporte 27,5 milliards de dollars une seule fois, entre 23,2 et 31,1 selon les scénarios. Les établissements paient 4,5 milliards de loyer par an.",
+        "Selon les scénarios bas et haut, le programme seul coûte entre 1,5 et 2,3 milliards de dollars. Le scénario central, à 2,4 milliards, est au-dessus de ces deux bornes, et le chiffrage ne l’explique pas encore. Sans recalcul du seuil, le surcoût serait de 15,3 milliards de dollars, sans la ligne Friedman. Avec le recalcul, il est de 3,1 milliards sans cette ligne, et de 2,4 milliards avec elle."
+      ]
+    },
+    {
+      "titre": "Le surcoût final, avec la transition du personnel",
+      "paragraphes": [
+        "Le surcoût final tient compte de la transition du personnel, de la fin des contrats collectifs et de la complémentaire solidaire. Il se lit de deux façons. La vue « santé seule » ne change que la santé. La vue « avec le programme fiscal » y ajoute ce programme.",
+        "En milliards d’euros par an, en France, pour l’année 1 et au scénario central.\n| Ligne | Santé seule | Avec le programme fiscal |\n|---|---|---|\n| Programme retenu, après la vente | 16,3 | 16,3 |\n| Fonds de transition du personnel, annuité | 0,3 | 0,3 |\n| Pensions adossées (CNRACL et Ircantec) | −0,7 | 0,0 |\n| Ehpad publics vendus | −0,2 | −0,2 |\n| Avantages des contrats collectifs supprimés | −3,9 | 0,0 |\n| Complémentaire santé solidaire supprimée | −2,5 | −2,5 |\n| Majoration pour dépendance (APA supprimée) | 0,0 | 4,9 |\n| **Surcoût total, année 1** | **9,4** | **18,8** |",
+        "Selon les scénarios bas et haut, le surcoût santé seule va de 1,1 à 8,0 milliards d’euros. Avec le programme fiscal, il va de 9,7 à 18,9 milliards. Pour la santé seule, le scénario haut est aussi inférieur au central, et le chiffrage ne l’explique pas encore. Les totaux sont arrondis au dixième près.",
+        "Au Québec, le programme seul coûte 2,4 milliards de dollars. L’annuité du fonds ajoute 0,2 milliard, et les établissements nordiques hors réforme réduisent le total de 0,01 milliard. Le surcoût est de 2,6 milliards dans les deux vues.",
+        "Sans la transition du personnel, la santé seule coûterait 24,2 milliards d’euros la première année, et 4,7 milliards de dollars au Québec.",
+        "Au centre, le surcoût évolue peu dans le temps.\n| Surcoût au centre, par année | Année 1 | Année 3 | Année 10 | Année 20 | Année 40 |\n|---|---|---|---|---|---|\n| France, santé seule (Md€) | 9,4 | 9,4 | 9,3 | 8,9 | 7,5 |\n| France, avec le programme fiscal (Md€) | 18,8 | 18,8 | 18,8 | 18,8 | 18,8 |\n| Québec, dans les deux vues (G$) | 2,6 | 2,6 | 2,6 | 2,6 | 2,6 |"
+      ]
+    },
+    {
+      "titre": "Les Ehpad publics et la dépendance",
+      "paragraphes": [
+        "Les Ehpad publics sont vendus au prix du marché, comme les hôpitaux. Un zonage garantit leur usage : la résidence pour personnes âgées dépendantes. Les soins restent payés par la carte, dans le forfait soins déjà compté. L’hébergement reste payé par le résident.",
+        "En France, les Ehpad publics comptent 3 270 établissements et 292 840 places. Leur vente rapporte 9,0 milliards d’euros, dont 4,0 milliards remboursent leur dette. L’État économise 0,2 milliard d’euros par an, en investissement et en intérêts.",
+        "L’APA est supprimée par le programme fiscal. Pour une personne dépendante sans ressources, le seuil de l’impôt négatif est majoré. La majoration vaut deux fois l’APA annuelle : une personne sans ressources garde ainsi la moitié de son seuil, plus son APA actuelle.",
+        "L’APA coûtait 7,0 milliards d’euros en 2023. Elle était versée à 816 000 personnes à domicile, et à 549 000 en établissement. La majoration coûte 4,9 milliards d’euros par an au centre, entre 3,2 et 6,9 milliards selon les scénarios. Le tableau donne le centre par lieu de vie et par GIR, le niveau de perte d’autonomie. Le coût retranche l’APA versée aujourd’hui, et ne compte que la part des bénéficiaires qui touchent la majoration : 49 % à 70 % selon le lieu et le GIR.\n| Lieu et GIR | Bénéficiaires | Majoration annuelle (€) | Coût (Md€ par an) |\n|---|---|---|---|\n| À domicile, GIR 1 et 2 | 163 200 | 20 164 | 1,14 |\n| À domicile, GIR 3 | 179 520 | 13 324 | 0,73 |\n| À domicile, GIR 4 | 473 280 | 8 883 | 1,14 |\n| En établissement, GIR 1 et 2 | 312 930 | 14 088 | 1,38 |\n| En établissement, GIR 3 | 104 310 | 9 309 | 0,27 |\n| En établissement, GIR 4 | 131 760 | 6 206 | 0,20 |",
+        "Cette majoration est comptée une seule fois, dans la vue avec le programme fiscal. Elle est affichée à part."
       ]
     },
     {
       "titre": "Ce que représente le surcoût et comment le réduire",
       "paragraphes": [
-        "Le chèque moyen est d’environ 1 110 euros par habitant, en moyenne sur toute la population, pour 75,8 milliards d’euros de chèques. Le surcoût net, de 973 euros par habitant, est ce qui reste après les économies de soins, d’intérêts et d’investissement. Les contribuables paient donc l’essentiel de leur propre chèque.",
-        "Le tableau compare des variantes déjà chiffrées. Il donne le coût brut des chèques, avec effet sur la consommation, dans notre scénario central, avant les économies de soins, d’intérêts et d’investissement.\n| Variante | France (Md€ par an) | Québec (G$ par an) |\n|---|---|---|\n| a) Seuil unique = dépense moyenne, 50 % | 87,9 | 19,2 |\n| b) Seuil = moyenne de la tranche d’âge, 50 % (variante retenue) | 75,8 | 17,2 |\n| c1) Seuil unique = dépense médiane, 50 % | 5,7 | 1,0 |\n| c2) Seuil = médiane de la tranche d’âge, 50 % | 12,7 | 2,3 |\n| d) Chèque plafonné à 500 € ou à 750 $ par an | 27,8 | 5,6 |\n| e) Seuil unique = moyenne, 25 % versés | 43,4 | 9,5 |\n| Seuil recalculé sur la dépense comptée (recommandation) | 31,0 | 7,2 |",
-        "Le seuil par tranche d’âge (b) coûte moins que le seuil unique (a) : 75,8 contre 87,9 milliards d’euros. Le plafond à 500 euros (d) ramène le coût à 27,8 milliards, contre 87,9 pour le seuil unique (a). Le versement de 25 % (e) le ramène à 43,4 milliards.",
-        "Ces variantes réduisent le coût, mais elles réduisent aussi le chèque de chacun. Le choix relève de l’auteur."
+        "Le chèque coûte 29,3 milliards d’euros par an en France, soit 566 euros par bénéficiaire en moyenne. Les économies de soins, d’intérêts et d’investissement en paient une partie. Le surcoût net, de 16,3 milliards d’euros, soit 240 euros par habitant, reste à financer. Il représente plus de la moitié du coût brut des chèques.",
+        "Le tableau compare des variantes déjà chiffrées. Il donne le coût brut des chèques, avec effet sur la consommation, dans notre scénario central, avant les économies de soins, d’intérêts et d’investissement.\n| Variante | France (Md€ par an) | Québec (G$ par an) |\n|---|---|---|\n| a) Seuil unique = dépense moyenne, 50 % | 87,9 | 19,2 |\n| b) Seuil = moyenne de la tranche d’âge, 50 %, tout compté | 75,8 | 17,2 |\n| c1) Seuil unique = dépense médiane, 50 % | 5,7 | 1,0 |\n| c2) Seuil = médiane de la tranche d’âge, 50 % | 12,7 | 2,3 |\n| d) Chèque plafonné à 500 € ou à 750 $ par an | 27,8 | 5,6 |\n| e) Seuil unique = moyenne, 25 % versés | 43,4 | 9,5 |\n| **Programme : seuil recalculé hors prévention et maladies chroniques, ligne Friedman** | **29,3** | **7,0** |",
+        "Le programme coûte moins que la variante b, et protège les soins utiles. Le prix : des chèques plus petits pour tous. Le chèque moyen par bénéficiaire est de 566 euros avec la ligne Friedman, et de 598 euros sans elle.",
+        "Les autres variantes réduisent aussi le chèque de chacun. Le programme retient celle qui protège les soins utiles."
       ]
     },
     {
       "titre": "Ce que ça coûtera avec l’inflation",
       "paragraphes": [
-        "Le surcoût augmente avec les prix, car le seuil suit l’inflation. Dans notre scénario central, à 2 % par an et à dépense réelle constante, l’écart passe de 66,2 à 71,7 milliards d’euros courants à l’année 5, puis à 92,7 milliards à l’année 18. En euros d’aujourd’hui, il reste à 66,2.",
-        "Au Québec, il passe de 12,5 à 13,6 milliards de dollars courants à l’année 5, puis à 17,6 milliards à l’année 18. En dollars d’aujourd’hui, il reste à 12,5.\n| Année | France, euros courants (Md€) | France, euros constants (Md€) | Québec, dollars courants (G$) | Québec, dollars constants (G$) |\n|---|---|---|---|---|\n| Année 1 | +66,2 | +66,2 | +12,5 | +12,5 |\n| Année 5 | +71,7 | +66,2 | +13,6 | +12,5 |\n| Année 18 | +92,7 | +66,2 | +17,6 | +12,5 |",
-        "Ces projections gardent la population constante, sans vieillissement. Le vieillissement, non projeté, augmenterait le coût. Si les salaires montent plus vite que les prix, la dépense dépassera ces chiffres."
+        "Le surcoût augmente avec les prix, car le seuil suit l’inflation. Dans notre scénario central, à 2 % par an et à dépense réelle constante, l’écart passe de 16,3 à 17,7 milliards d’euros courants à l’année 5. À l’année 18, il atteint 22,9 milliards. En euros d’aujourd’hui, il reste à 16,3 milliards.",
+        "Au Québec, il passe de 2,4 à 2,6 milliards de dollars courants à l’année 5, puis à 3,4 milliards à l’année 18. En dollars d’aujourd’hui, il reste à 2,4 milliards.\n| Année | France, euros courants (Md€) | France, euros constants (Md€) | Québec, dollars courants (G$) | Québec, dollars constants (G$) |\n|---|---|---|---|---|\n| Année 1 | +16,3 | +16,3 | +2,4 | +2,4 |\n| Année 5 | +17,7 [17,3 ; 18,0] | +16,3 | +2,6 [2,6 ; 2,7] | +2,4 |\n| Année 18 | +22,9 [21,0 ; 24,9] | +16,3 | +3,4 [3,1 ; 3,7] | +2,4 |",
+        "Ces projections gardent la population constante, sans vieillissement. Le vieillissement, non projeté, augmenterait le coût. Si la dépense réelle par habitant croît plus vite que les prix, le coût remonte à chaque révision."
       ]
     },
     {
       "titre": "Ce que nous n’avons pas pu chiffrer",
       "paragraphes": [
-        "Le coût de la transition du personnel n’est pas chiffré. Il comprend les pensions des agents publics, la garantie de salaire de trois ans et les indemnités. Pour l’éducation, nous avons estimé le fonds de transition à 1,6 milliard d’euros par an pendant trois ans. Pour la santé, aucun chiffre n’est établi.",
-        "Les urgences, les régions éloignées et les personnes très malades ne sont pas chiffrées au-delà de ce qui précède. Le calendrier des ventes, les coûts ponctuels de la réforme et la caisse de retraite des agents hospitaliers ne le sont pas non plus. Ces coûts ne sont pas inclus dans les 66,2 milliards.",
-        "La part de prévention en cabinet, fixée à 1 % de la dépense de chacun, est une hypothèse. Aucune de nos sources ne la mesure."
+        "La transition du personnel est chiffrée, mais ses coûts ponctuels ne le sont pas : plateforme, services de l’État, conversion juridique des établissements. Le calendrier des ventes n’est pas chiffré non plus.",
+        "Les urgences, les régions éloignées et les personnes très malades ne sont pas chiffrées au-delà de ce qui précède. Les fermetures possibles d’hôpitaux isolés ne le sont pas non plus.",
+        "Les soins courants des adultes reposent sur des hypothèses, car aucune ventilation par âge n’est publiée. Le tableau donne les parts retenues.\n| Hypothèse | France | Québec |\n|---|---|---|\n| Part de la dépense qui va aux adultes | Dentaire 80 %, optique 70 %, audioprothèses 97 % | 70 % des 1 869 millions de dollars d’autres professionnels vont aux dents, à la vue et à l’audition, dont 45 % aux adultes |\n| Part des soins qui reste dans la carte pour les adultes | 10 % | 20 % |\n| Coût public de la PMA | Estimé à partir des volumes et de coûts supposés | Publié : 37,9 millions de dollars en 2024-2025 |\n| Part de la dépense due aux victimes d’actes criminels | 0,3 % | 0,3 % |",
+        "La part de prévention en cabinet, fixée à 1 % de la dépense de chacun, est une hypothèse. Aucune de nos sources ne la mesure."
       ]
     },
     {
@@ -206,24 +312,24 @@
     {
       "titre": "« Les personnes vont renoncer à des soins utiles »",
       "paragraphes": [
-        "C’est le risque principal, et le chiffrage ne le nie pas. Sous le seuil, un euro de soin coûte 50 centimes de chèque. En Suisse, la franchise la plus élevée réduit la dépense de 26,9 % pour une personne qui paie chaque euro. Pour les seuls soins hospitaliers, la baisse atteint 19,8 %, et elle ne touche pas que les soins évitables.",
-        "Ces écarts mêlent effet incitatif et sélection : les personnes en bonne santé choisissent souvent la haute franchise. Ils majorent donc l’effet causal. À Singapour, 62,6 % des personnes de 40 à 74 ans se font dépister pour le diabète, l’hypertension ou le cholestérol. Elles ne sont que 51,6 % chez celles qui n’ont que le niveau primaire, contre 67,6 % chez celles qui ont fait des études post-secondaires. Cet écart joue contre la réforme : les personnes les moins diplômées se dépistent moins.",
-        "La recommandation protège la prévention et les maladies chroniques suivies. Nous ne savons pas encore si la baisse touche surtout les soins inutiles. Les bornes de notre hypothèse vont de 5,3 % à 18,4 %."
+        "C’est le risque principal, et le chiffrage ne le nie pas. Sous le seuil, un euro de soin coûte 50 centimes de chèque. En Suisse, la franchise la plus élevée réduit la dépense de 26,9 % pour une personne qui paie chaque euro. Pour les seuls soins hospitaliers, la baisse atteint 19,8 %, et elle ne touche pas que les soins évitables.",
+        "Ces écarts mêlent effet incitatif et sélection : les personnes en bonne santé choisissent souvent la haute franchise. Ils majorent donc l’effet causal. À Singapour, 62,6 % des personnes de 40 à 74 ans se font dépister pour le diabète, l’hypertension ou le cholestérol. Elles ne sont que 51,6 % chez celles qui n’ont que le niveau primaire, contre 67,6 % chez celles qui ont fait des études post-secondaires. Cet écart joue contre la réforme : les personnes les moins diplômées se dépistent moins.",
+        "La prévention et le suivi des maladies chroniques ne comptent pas dans le chèque : c’est le principal garde-fou contre ce risque. Nous ne savons pas encore si la baisse touche surtout les soins inutiles. Les bornes de notre hypothèse vont de 5,3 % à 18,4 %."
       ]
     },
     {
       "titre": "« Rien ne prouve que les hôpitaux gagneront assez en efficacité »",
       "paragraphes": [
-        "En France, l’effort demandé est de 3,9 % du budget des établissements. Des sources secondaires, non vérifiées, citent des écarts de 45 % en moyenne (IGAS, 2006) et de 42 % pour une opération du ménisque (ATIH, 2012). Ils sont anciens, et ils ne tiennent pas compte des missions du public, comme les urgences.",
-        "Au Québec, l’effort de 10,3 % n’a aucun repère documenté. Nous le disons : il est beaucoup plus exigeant qu’en France, et il n’est pas démontré."
+        "En France, l’effort demandé est de 3,9 % du budget des établissements. Des sources secondaires, non vérifiées, citent des écarts de 45 % en moyenne (IGAS, 2006) et de 42 % pour une opération du ménisque (ATIH, 2012). Ils sont anciens, et ils ne tiennent pas compte des missions du public, comme les urgences.",
+        "Au Québec, l’effort de 10,3 % n’a aucun repère documenté. Nous le disons : il est beaucoup plus exigeant qu’en France, et il n’est pas démontré."
       ]
     },
     {
       "titre": "« Les malades chroniques vont payer le prix »",
       "paragraphes": [
-        "Dans le modèle, les malades chroniques ne paient rien de plus. Avec la recommandation, leur suivi n’entre pas dans le calcul qui réduit le chèque. Sans elle, ce suivi compterait : il faut choisir.",
-        "L’expérience américaine montre pourtant le risque sur les médicaments. Après un passage à une franchise élevée, 20,5 % des patients ne renouvellent pas leur antidiabétique de marque, contre 14,0 % des témoins (étude HDHP).",
-        "Selon l’Irdes, près d’un tiers des 10 % de personnes qui avaient le reste à charge le plus élevé en 2010 l’avaient encore en 2012. Ce point doit être suivi après la réforme."
+        "Avec la règle retenue, leur suivi n’entre pas dans le calcul qui réduit le chèque. Le chèque ne baisse donc pas quand ils se soignent. Sans cette règle, chaque euro de suivi ferait perdre 50 centimes de chèque.",
+        "L’expérience américaine montre pourtant le risque sur les médicaments. Après un passage à une franchise élevée, 20,5 % des patients ne renouvellent pas leur antidiabétique de marque, contre 14,0 % des témoins (étude HDHP).",
+        "Selon l’Irdes, près d’un tiers des 10 % de personnes qui avaient le reste à charge le plus élevé en 2010 l’avaient encore en 2012. Ce point doit être suivi après la réforme."
       ]
     },
     {
@@ -244,49 +350,49 @@
       "titre": "« La vente bradera les hôpitaux »",
       "paragraphes": [
         "Les ventes se font aux enchères, au-dessus d’un prix de réserve fixé par un expert indépendant. C’est la première protection contre une vente à bas prix.",
-        "Le chiffrage retient une décote de 10 % dans notre scénario central, de 5 % à 15 %. La valeur de marché varie de 80 % à 120 % de la valeur comptable, faute de transaction comparable. Le produit de la vente va donc de 49,7 à 66,7 milliards d’euros, selon la décote et la valeur de marché."
+        "Le chiffrage retient une décote de 10 % dans notre scénario central, de 5 % à 15 %. La valeur de marché varie de 80 % à 120 % de la valeur comptable, faute de transaction comparable. Après décote, le produit de la vente va de 76 % à 102 % de la valeur comptable, soit de 49,7 à 66,7 milliards d’euros."
       ]
     },
     {
       "titre": "« La facture va exploser »",
       "paragraphes": [
-        "Le surcoût existe, et il est grand. En euros d’aujourd’hui, il reste stable si la dépense réelle reste stable, car le seuil suit l’inflation.",
-        "Si la dépense réelle augmente plus vite que les prix, le seuil prend du retard entre deux révisions, et les chèques baissent un temps. Mais la révision de l’année 6 les relève : dans notre scénario, les chèques passent de 74,7 à 79,6 milliards d’euros. Le vieillissement, non projeté, les augmenterait aussi."
+        "Le surcoût existe : 16,3 milliards d’euros par an pour le programme seul, après la vente, et 9,4 milliards avec la transition, santé seule. Avec le programme fiscal retenu, il atteint 18,8 milliards. En euros constants, il reste stable si la dépense réelle reste stable, car le seuil suit l’inflation.",
+        "Si la dépense réelle augmente plus vite que les prix, le seuil prend du retard entre deux révisions, et les chèques baissent un temps. Mais la révision de l’année 6 les relève. Dans notre scénario à 1 % de croissance réelle, les chèques passent de 28,7 à 30,8 milliards d’euros constants. Le vieillissement, non projeté, les augmenterait aussi."
       ]
     },
     {
       "titre": "« Le système transfère l’argent des malades vers les bien-portants »",
       "paragraphes": [
-        "Le chiffrage contient un constat qui va dans ce sens. En Ontario, 96 % des personnes sous la médiane de dépense restent sous le 90e centile deux ans plus tard. Les chèques vont donc durablement aux mêmes personnes en bonne santé.",
+        "Le chiffrage contient un constat qui va dans ce sens. En Ontario, 96 % des personnes sous la médiane de dépense restent sous le 90e centile deux ans plus tard. Les chèques vont donc durablement aux mêmes personnes en bonne santé.",
         "Cette objection est sérieuse. Nous ne proposons pas encore de correction chiffrée à ce transfert."
       ]
     },
     {
-      "titre": "Pour aller plus loin : le détail juridique et technique",
+      "titre": "Pour aller plus loin : le détail juridique et technique",
       "paragraphes": [
         "Ce détail ne remplace pas l’avis d’un juriste. Il liste les points à trancher avant la loi."
       ]
     },
     {
-      "titre": "France : la Constitution et la loi",
+      "titre": "France : la Constitution et la loi",
       "paragraphes": [
         "Le préambule de la Constitution du 27 octobre 1946 garantit à tous la protection de la santé. La loi-cadre doit donc organiser la carte dans ce cadre.",
         "Les ventes obéissent aux règles de cession des biens publics. Un juriste doit dire quelles règles s’appliquent aux hôpitaux, et comment garantir qu’un lieu reste un établissement de soins après la vente.",
-        "Les Ehpad publics français restent hors du chiffrage de la vente, faute de bilan agrégé. Leur statut reste à établir."
+        "Les Ehpad publics français sont vendus dans le chiffrage, sur une valeur estimée faute de bilan agrégé. Leur statut juridique, et la façon de garantir leur usage, restent à établir."
       ]
     },
     {
-      "titre": "Québec : les transferts fédéraux et la loi",
+      "titre": "Québec : les transferts fédéraux et la loi",
       "paragraphes": [
         "Les transferts fédéraux pour la santé atteignent 8,4 milliards de dollars dans les comptes du Québec. Ils sont soumis à des conditions fixées par la loi fédérale.",
-        "La Loi canadienne sur la santé fixe ces conditions. Notre chiffrage ne modélise pas une perte de transferts. Un juriste doit dire si la carte les respecte."
+        "La Loi canadienne sur la santé fixe ces conditions. Une surfacturation d’un service assuré est déduite des transferts, dollar pour dollar. Notre chiffrage ne prévoit donc pas de surfacturation, et il ne modélise pas une perte de transferts. Un juriste doit dire si la carte respecte ces conditions."
       ]
     },
     {
-      "titre": "Québec : Santé Québec et ses établissements",
+      "titre": "Québec : Santé Québec et ses établissements",
       "paragraphes": [
         "Santé Québec regroupe 30 établissements publics depuis le 1er décembre 2024, avec les CHSLD publics et les CLSC. Le passage au privé doit être prévu par la loi, et l’État doit dire quel organisme reprend chaque établissement.",
-        "Les cinq établissements nordiques et autochtones restent hors du chiffrage. Leur statut juridique reste à établir."
+        "Les cinq établissements nordiques et autochtones restent hors réforme. Ils sont gérés comme aujourd’hui, en vertu des conventions qui les encadrent, dont celle de la Baie-James (1975). Un juriste doit confirmer ce point."
       ]
     },
     {
@@ -294,11 +400,14 @@
       "paragraphes": [
         "Les chiffres viennent de bases de données constituées à partir de sources officielles, collectées le 10 décembre 2026. En France, ils viennent de la DREES, avec les comptes de la santé 2025 publiés en septembre 2026, et des statistiques des établissements de 2024. La population vient de l’Insee.",
         "Au Québec, ils viennent de l’ICIS, des comptes publics, du plan québécois des infrastructures et des comptes de la santé du ministère. Singapour est documenté par le CPF Board, le ministère de la Santé et la Banque mondiale.",
-        "Le modèle est reproductible. Il subit 152 contrôles de cohérence, et tous réussissent. Chaque hypothèse est déclarée avec ses bornes : la part de la dépense individuelle, l’effet sur les comportements, la valeur des établissements, le taux de la dette et l’inflation.",
+        "Le modèle est reproductible. Il subit 290 contrôles de cohérence, et tous réussissent. Chaque hypothèse est déclarée avec ses bornes : la part de la dépense individuelle, l’effet sur les comportements, la valeur des établissements, le taux de la dette, l’inflation, la part des soins courants des adultes, le coût de la PMA et la part des victimes.",
         "Certaines données manquent. Le Québec ne publie pas la répartition de ses coûts par personne, ni la part de ses malades chroniques. Nous reprenons donc des études ontariennes et des chiffres français, et nous le signalons chaque fois.",
+        "La DREES ne publie pas directement la part de la Sécurité sociale dans chaque poste de soins dentaires, d’optique et d’audioprothèses. Nous l’avons déduite de ses comptes. Pour l’optique, le calcul retrouve les 4,4 % qu’elle imprime.",
         "L’effet de la franchise suisse sert de repère pour la baisse des dépenses. Les études américaines sur les franchises élevées servent de repère pour les médicaments. Aucune d’elles ne mesure directement une carte de santé comme celle-ci.",
         "Les tranches de 15 à 19 ans en France et de 1 à 19 ans au Québec chevauchent 18 ans. Le chiffrage répartit ces effectifs également par année d’âge (3/5 et 17/19).",
-        "Les parts qui reçoivent un chèque sont des estimations par modèle. Au Québec, elles s’appuient sur des courbes de dépense ontariennes, d’où un écart avec la France."
+        "Les parts qui reçoivent un chèque sont des estimations par modèle. Au Québec, elles s’appuient sur des courbes de dépense ontariennes, d’où un écart avec la France.",
+        "Le coût public de la PMA en France n’est pas publié. Nous l’estimons à partir des volumes de l’Agence de la biomédecine pour 2024, et de coûts par acte supposés. Le total varie de 0,24 à 0,45 milliard d’euros.",
+        "Les effectifs de la fonction publique hospitalière viennent de l’Insee. Le coût de l’AME vient du rapport du Sénat sur la santé dans le projet de loi de finances pour 2027 : 1,34 milliard d’euros en 2025."
       ]
     }
   ],
@@ -310,31 +419,31 @@
       "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/CNS2026%20-%20Vue%20d%27ensemble.pdf"
     },
     {
-      "titre": "Comptes de la santé 2025, fiche 05 : le financement par les administrations publiques",
+      "titre": "Comptes de la santé 2025, fiche 05 : le financement par les administrations publiques",
       "auteur": "DREES",
       "date": "septembre 2026",
       "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/CNS2026%20-%20Fiche%2005%20-%20Le%20financement%20par%20les%20administrations%20publiques.pdf"
     },
     {
-      "titre": "Comptes de la santé 2025, fiche 31 : les dépenses de santé par âge et sexe",
+      "titre": "Comptes de la santé 2025, fiche 31 : les dépenses de santé par âge et sexe",
       "auteur": "DREES",
       "date": "septembre 2026",
       "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/CNS2026%20-%20Fiche%2031%20-%20Les%20d%C3%A9penses%20de%20sant%C3%A9%20par%20%C3%A2ge%20et%20sexe.pdf"
     },
     {
-      "titre": "Comptes de la santé 2025, fiche 09 : les soins hospitaliers privés",
+      "titre": "Comptes de la santé 2025, fiche 09 : les soins hospitaliers privés",
       "auteur": "DREES",
       "date": "septembre 2026",
       "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/CNS2026%20-%20Fiche%2009%20-%20Les%20soins%20hospitaliers%20priv%C3%A9s.pdf"
     },
     {
-      "titre": "Comptes de la santé 2025, fiche 07 : le reste à charge des ménages",
+      "titre": "Comptes de la santé 2025, fiche 07 : le reste à charge des ménages",
       "auteur": "DREES",
       "date": "septembre 2026",
       "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/CNS2026%20-%20Fiche%2007%20-%20Le%20reste%20%C3%A0%20charge%20des%20m%C3%A9nages.pdf"
     },
     {
-      "titre": "Comptes de la santé 2025, fiche 10 : le secteur hospitalier (passages aux urgences)",
+      "titre": "Comptes de la santé 2025, fiche 10 : le secteur hospitalier (passages aux urgences)",
       "auteur": "DREES",
       "date": "septembre 2026",
       "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-09/CNS2026%20-%20Fiche%2010%20-%20Le%20secteur%20hospitalier.pdf"
@@ -346,16 +455,40 @@
       "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-07/Les%20%C3%A9tablissements%20de%20sant%C3%A9%20en%202024%20-%20%C3%89dition%202026.pdf"
     },
     {
-      "titre": "Études et résultats n° 1388 : bénéficiaires de l’ALD (exonération)",
+      "titre": "Études et résultats n° 1388 : bénéficiaires de l’ALD (exonération)",
       "auteur": "DREES",
       "date": "octobre 2026",
       "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-10/ER1388_ALD.pdf"
     },
     {
-      "titre": "Études et résultats n° 1251 : part de la population ayant reçu des soins remboursables (SNDS 2017)",
+      "titre": "Études et résultats n° 1251 : part de la population ayant reçu des soins remboursables (SNDS 2017)",
       "auteur": "DREES",
       "date": "décembre 2022",
       "url": "https://www.drees.solidarites-sante.gouv.fr/sites/default/files/2022-12/ER1251.pdf"
+    },
+    {
+      "titre": "Études et résultats n° 1351 : les Ehpad (enquête EHPA 2023)",
+      "auteur": "DREES",
+      "date": "novembre 2025",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-11/ER%201351%20EHPA-MEL.pdf"
+    },
+    {
+      "titre": "Agence de la biomédecine : rapport 2024 sur l’assistance médicale à la procréation (volumes de PMA et de FIV)",
+      "auteur": "Agence de la biomédecine",
+      "date": "données 2024",
+      "url": "https://rams-back.agence-biomedecine.fr/uploads/ABM_PE_Gh_RAMS_AMP_2024_706f16fe29_49240c7960.pdf"
+    },
+    {
+      "titre": "Insee, IP n° 2094 : effectifs de la fonction publique hospitalière",
+      "auteur": "Insee",
+      "date": "données fin 2024",
+      "url": "https://insee.fr/fr/statistiques/fichier/8732435/IP2094.pdf"
+    },
+    {
+      "titre": "Loi canadienne sur la santé, rapport annuel 2024-2025",
+      "auteur": "Santé Canada",
+      "date": "2025",
+      "url": "https://www.canada.ca/fr/sante-canada/services/publications/systeme-et-services-sante/loi-canadienne-sante-rapport-annuel-2024-2025.html"
     },
     {
       "titre": "Audition de la Cnam, base de dépenses d’assurance maladie (commission des affaires sociales)",
@@ -364,7 +497,7 @@
       "url": "https://www.assemblee-nationale.fr/dyn/17/comptes-rendus/cion-soc/l17cion-soc2526097_compte-rendu.pdf"
     },
     {
-      "titre": "Regard financier des hôpitaux publics 2025 (résultat financier 2023 ; source secondaire non ouverte)",
+      "titre": "Regard financier des hôpitaux publics 2025 (résultat financier 2023 ; source secondaire non ouverte)",
       "auteur": "FHF et La Banque Postale",
       "date": "2025",
       "url": "https://www.labanquepostale.com/content/dam/lbp/documents/etudes/finances-locales/2025/regard-financier-hopitaux-publics2025.pdf"
@@ -382,7 +515,7 @@
       "url": "https://www.cihi.ca/sites/default/files/document/supply-distribution-migration-physicians-in-canada-2025-data-tables-en.xlsx"
     },
     {
-      "titre": "Part des coûts attribuables au 1 % le plus coûteux (Wodchis, Austin, Henry), CMAJ 2016;188(3):182-188",
+      "titre": "Part des coûts attribuables au 1 % le plus coûteux (Wodchis, Austin, Henry), CMAJ 2016;188(3):182-188",
       "auteur": "Wodchis et al., CMAJ",
       "date": "2016",
       "url": "https://www.cmaj.ca/content/188/3/182"
@@ -400,7 +533,7 @@
       "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC6826641/fullTextXML"
     },
     {
-      "titre": "Irdes, Questions d’économie de la santé n° 217 : restes à charge élevés, profils des assurés et persistance dans le temps",
+      "titre": "Irdes, Questions d’économie de la santé n° 217 : restes à charge élevés, profils des assurés et persistance dans le temps",
       "auteur": "Irdes",
       "date": "données 2010-2012",
       "url": "https://www.irdes.fr/recherche/questions-d-economie-de-la-sante/217-restes-a-charge-eleves-profils-assures-et-persistance-dans-le-temps.pdf"
@@ -436,19 +569,19 @@
       "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/secretariat-du-conseil-du-tresor/publications-adm/budgets/2026-2027/6_plan_quebecois_infrastructures.pdf"
     },
     {
-      "titre": "Comptes publics 2025-2026, volume 1 : états financiers consolidés du gouvernement du Québec",
+      "titre": "Comptes publics 2025-2026, volume 1 : états financiers consolidés du gouvernement du Québec",
       "auteur": "Gouvernement du Québec, ministère des Finances",
       "date": "juillet 2026",
       "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol1-2025-2026.pdf"
     },
     {
-      "titre": "MediSave : limites de retrait (1er avril 2025)",
+      "titre": "MediSave : limites de retrait (1er avril 2025)",
       "auteur": "CPF Board, Singapour",
       "date": "avril 2025",
       "url": "https://cpf.gov.sg/content/dam/web/member/healthcare/documents/MediSave%20Withdrawal%20Limits_1%20April%202025.pdf"
     },
     {
-      "titre": "MediShield Life : tableau des primes",
+      "titre": "MediShield Life : tableau des primes",
       "auteur": "CPF Board, Singapour",
       "date": "avril 2025",
       "url": "https://cpf.gov.sg/content/dam/web/member/healthcare/documents/MediShield%20Life%20Premium%20Table.pdf"
@@ -460,7 +593,7 @@
       "url": "https://www.moh.gov.sg/newsroom/cpf-interest-rates-from-1-january-to-31-march-2026-and-basic-healthcare-sum-for-2026/"
     },
     {
-      "titre": "Dépense courante de santé en % du PIB, Singapour, France et Canada (OMS, via la Banque mondiale)",
+      "titre": "Dépense courante de santé en % du PIB, Singapour, France et Canada (OMS, via la Banque mondiale)",
       "auteur": "Banque mondiale",
       "date": "consulté en décembre 2026",
       "url": "https://api.worldbank.org/v2/country/SGP;FRA;CAN/indicator/SH.XPD.CHEX.GD.ZS?format=json&date=2015:2025&per_page=200"
@@ -479,36 +612,40 @@
     }
   ],
   "inconnus": [
-    "Le coût de la transition du personnel hospitalier : pensions des agents publics, garantie de salaire de trois ans, indemnités et reconversion.",
-    "Le coût de la caisse de retraite des agents hospitaliers, qui perd ses cotisants mais garde ses pensions.",
-    "Le nombre de personnes qu’aucun établissement ne reprendrait, et le coût de leur indemnité.",
-    "La part des urgences et des soins non programmés dans le calcul : le chiffrage les compte comme les autres soins.",
-    "Le surcoût de l’éloignement, et le nombre de territoires où un établissement risquerait de fermer.",
-    "La valeur de marché réelle des hôpitaux et des établissements, faute de transaction comparable et de chiffre publié.",
-    "La valeur comptable des hôpitaux publics français, approchée à partir de la dette, faute de bilan agrégé.",
-    "Les Ehpad publics français et les cinq établissements nordiques et autochtones du Québec, exclus du chiffrage de la vente.",
+    "Le coût ponctuel de la transition : plateforme, services de l’État, conversion juridique des établissements.",
+    "Le calendrier des ventes, et la règle à appliquer si aucune enchère n’atteint le prix de réserve.",
     "Qui reprend l’exploitation des établissements vendus, et à quel prix.",
-    "La règle à appliquer si aucune enchère n’atteint le prix de réserve.",
-    "Qui gère la fiducie des mineurs.",
-    "Le sort des complémentaires santé et des dépassements d’honoraires, qui ne sont pas traités.",
-    "La rémunération des médecins après la réforme.",
-    "Le traitement de la maternité : une grossesse réduit le chèque des femmes de 20 à 40 ans, à âge égal.",
+    "La valeur de marché réelle des hôpitaux et des Ehpad publics, faute de transaction comparable et de bilan agrégé.",
+    "La valeur comptable des hôpitaux publics français, approchée à partir de la dette, faute de bilan agrégé.",
+    "Le nombre réel d’agents qu’aucun établissement ne reprendrait : 3,5 % du périmètre au centre, par hypothèse.",
+    "Le surcoût de l’éloignement, et le nombre de territoires où un établissement risquerait de fermer.",
+    "L’effet de la règle sur les urgences suivies d’une hospitalisation, qui comptent dans le chèque, sur la fréquentation des urgences.",
+    "L’effet d’une grossesse sur le chèque des femmes de 20 à 40 ans : la maternité compte normalement dans le chèque, et son effet à âge égal n’est pas mesuré.",
     "Le coût des fraudes et des contrôles, non chiffré.",
-    "Les cas limites : naissance ou décès en cours d’année, changement de tranche, résidence partielle, soins à l’étranger, fiscalité du chèque.",
-    "Le calendrier des ventes, et le coût ponctuel de la transition : plateforme, services de l’État, conversion juridique des établissements.",
-    "La baisse réelle des dépenses sous le seuil : l’hypothèse de 13,5 % vient de la franchise suisse, et non d’une mesure française.",
-    "La part des malades chroniques au Québec, faute de donnée, et la part de la prévention en cabinet, fixée à 1 % par hypothèse.",
+    "Les cas limites : naissance ou décès en cours d’année, changement de tranche, résidence partielle, soins à l’étranger, fiscalité du chèque.",
+    "La baisse réelle des dépenses sous le seuil : l’hypothèse de 13,5 % vient de la franchise suisse, et non d’une mesure française.",
+    "La part des malades chroniques au Québec, faute de donnée, et la part de la prévention en cabinet, fixée à 1 % par hypothèse.",
     "L’effet du vieillissement de la population, qui n’est pas projeté.",
-    "Le coût d’une éventuelle perte de transferts fédéraux au Québec, si la carte ne respecte pas les conditions fédérales."
+    "La surfacturation des services assurés au Québec : une décision reste à prendre, selon qu’on accepte la perte de transferts fédéraux.",
+    "Le coût d’une éventuelle perte de transferts fédéraux au Québec, si la carte ne respecte pas les conditions fédérales.",
+    "La part des adultes dans les soins dentaires, d’optique et d’audioprothèses, faute de ventilation publiée par âge.",
+    "La part des soins lourds qui reste dans la carte pour les adultes (accident, cancer, chirurgie, handicap) : 10 % en France et 20 % au Québec, par hypothèse.",
+    "Le coût de l’ouverture des métiers (hygiénistes, denturologistes, opticiens, audioprothésistes), non chiffré.",
+    "Les bornes du chèque et du surcoût total, qui restent à consolider.",
+    "Le double usage de la vente des hôpitaux et des Ehpad publics : le même montant de 58,9 milliards d’euros sert à la dette dans ce programme et au fonds de transition du programme sur l’impôt négatif. Les 9,0 milliards des Ehpad, dont 4,0 de dette, suivent le même chemin."
   ],
-  "tweet": "Notre programme santé : une carte de santé publique paie les soins, inspirée de la carte de Singapour. Si vous dépensez moins que la moyenne de votre tranche d’âge, l’État vous verse la moitié de la différence. Le programme coûte plus cher qu’aujourd’hui : nous le chiffrons.",
-  "tweetEn": "Our health programme: a public health card pays for care, inspired by Singapore's card. If you spend less than the average for your age group, the state pays you half the difference. The programme costs more than today, and we put a figure on it.",
-  "tweetLong": "Notre programme pour la santé : une carte paie les soins, et l’argent suit la personne.\n\nChaque personne reçoit une carte de santé publique. Elle paie ses soins chez le prestataire de son choix.\n\nSi votre dépense de l’année est inférieure à la moyenne de votre tranche d’âge, l’État vous verse la moitié de la différence. Pour les enfants, ce chèque est placé en fiducie jusqu’à 18 ans.\n\n━━━━━━━━━━\n\nLES HÔPITAUX\n\nTous les hôpitaux, cliniques et établissements passent au privé, sauf les Ehpad publics et les établissements nordiques. Ils sont vendus aux enchères, au-dessus d’un prix de réserve fixé par un expert indépendant.\n\n━━━━━━━━━━\n\nLE COÛT, SANS RIEN CACHER\n\nSans la recommandation : +66,2 milliards d’euros par an en France, +12,5 milliards de dollars au Québec.\nAvec la recommandation (prévention et suivi des maladies chroniques hors calcul) : +81,4 milliards d’euros en France, +15,3 milliards de dollars au Québec.\nLa vente rapporte 58,9 milliards d’euros une fois en France, 27,5 milliards de dollars au Québec.\nLe programme ne choisit pas de financement. Il montre ce que représente le surcoût.\n\n━━━━━━━━━━\n\nLES LIMITES\n\nSous le seuil, un euro de soin coûte 50 centimes de chèque. Notre hypothèse : la dépense baisse de 13,5 % sous le seuil. Ce risque pour les soins utiles est réel.\nSi la recommandation est retenue, la prévention, le dépistage et le suivi des maladies chroniques ne réduisent pas le chèque.\n\nNotre dossier complet sur Source d’époque.",
-  "tweetLongEn": "Our health programme: a card pays for care, and the money follows the person.\n\nEvery person receives a public health card. It pays for their care at the provider of their choice.\n\nIf your spending for the year is below the average for your age group, the state pays you half the difference. For children, the cheque goes into a trust until age 18.\n\n━━━━━━━━━━\n\nHOSPITALS\n\nAll hospitals, clinics and establishments go private, except the public Ehpad homes and the Nordic establishments. They are sold at auction, above a reserve price set by an independent expert.\n\n━━━━━━━━━━\n\nTHE COST, WITH NOTHING HIDDEN\n\nWithout the recommendation: +€66.2 billion a year in France, +C$12.5 billion in Quebec.\nWith the recommendation (prevention and follow-up of chronic diseases kept out of the calculation): +€81.4 billion in France, +C$15.3 billion in Quebec.\nThe sale brings in €58.9 billion once in France, C$27.5 billion once in Quebec.\nThe programme does not choose a funding source. It shows what the extra cost represents.\n\n━━━━━━━━━━\n\nTHE LIMITS\n\nBelow the threshold, each euro of care costs 50 cents of cheque. Our assumption: spending falls by 13.5% below the threshold. The risk to useful care is real.\nIf the recommendation is adopted, prevention, screening and follow-up of recognised chronic diseases do not reduce the cheque.\n\nOur full report on Source d’époque.",
+  "tweet": "Notre programme santé : une carte publique paie les soins, inspirée de Singapour. Si vous dépensez moins que la moyenne de votre tranche d’âge, l’État vous verse la moitié de la différence. Coût : 9,4 milliards d’euros par an en France si l’on ne change que la santé, 18,8 avec le programme fiscal.",
+  "tweetEn": "Our health programme: a public health card pays for care, inspired by Singapore. If you spend less than the average for your age group, the state pays you half the difference. Cost: €9.4 billion a year in France for health alone, €18.8 billion with the fiscal programme.",
+  "tweetLong": "Notre programme pour la santé : une carte paie les soins, et l’argent suit la personne.\n\nChaque personne reçoit une carte de santé publique. Elle paie ses soins chez le prestataire de son choix.\n\nSi votre dépense de l’année est inférieure à la moyenne comptée de votre tranche d’âge, l’État vous verse la moitié de la différence. Pour les enfants, ce chèque est placé en fiducie jusqu’à 18 ans.\n\n━━━━━━━━━━\n\nLES HÔPITAUX\n\nTous les hôpitaux, cliniques et établissements passent au privé, y compris les Ehpad publics. Ils sont vendus aux enchères, au-dessus d’un prix de réserve fixé par un expert indépendant. Les cinq établissements nordiques et autochtones du Québec restent hors réforme.\n\n━━━━━━━━━━\n\nLES SOINS\n\nPour les adultes, les soins dentaires, les lunettes et les audioprothèses sortent de la carte, comme la PMA. Restent couverts : les mineurs, les soins lourds après un accident, un cancer ou une chirurgie, et les personnes handicapées. Les victimes d’actes criminels sont soignées hors du calcul.\n\n━━━━━━━━━━\n\nLE COÛT, SANS RIEN CACHER\n\nAvec la transition du personnel : +9,4 milliards d’euros par an en France, si l’on ne change que la santé, et +18,8 milliards avec le programme fiscal retenu. Au Québec : +2,6 milliards de dollars.\nLe programme seul, avant la transition : +16,3 milliards d’euros en France, +2,4 milliards de dollars au Québec.\nLa vente rapporte 58,9 milliards d’euros une fois en France, 27,5 milliards de dollars au Québec.\nLe surcoût est financé par le programme fiscal retenu. Il montre ce que représente la carte.\n\n━━━━━━━━━━\n\nLES LIMITES\n\nSous le seuil, un euro de soin coûte 50 centimes de chèque. Notre hypothèse : la dépense baisse de 13,5 % sous le seuil. Ce risque pour les soins utiles est réel.\nLa prévention et le suivi des maladies chroniques ne comptent pas dans le chèque : on ne paie personne pour arrêter son traitement.\n\nNotre dossier complet sur Source d’époque.",
+  "tweetLongEn": "Our health programme: a card pays for care, and the money follows the person.\n\nEvery person receives a public health card. It pays for their care at the provider of their choice.\n\nIf your spending for the year is below the average for your age group, the state pays you half the difference. For children, the cheque goes into a trust until age 18.\n\n━━━━━━━━━━\n\nHOSPITALS\n\nAll hospitals, clinics and establishments go private, including the public Ehpad homes. They are sold at auction, above a reserve price set by an independent expert. The five Nordic and Indigenous establishments in Quebec stay outside the reform.\n\n━━━━━━━━━━\n\nROUTINE CARE\n\nFor adults, dental care, glasses and hearing aids leave the card, as does IVF. Children, serious care after an accident, cancer or surgery, and disabled people stay covered. Care for victims of criminal acts is paid outside the calculation.\n\n━━━━━━━━━━\n\nTHE COST, WITH NOTHING HIDDEN\n\nWith the transition of staff: +€9.4 billion a year in France, if only health changes, and +€18.8 billion with the retained fiscal programme. In Quebec: +C$2.6 billion.\nThe programme alone, before the transition: +€16.3 billion in France, +C$2.4 billion in Quebec.\nThe sale brings in €58.9 billion once in France, C$27.5 billion once in Quebec.\nThe extra cost is financed by the retained fiscal programme. It shows what the extra cost represents.\n\n━━━━━━━━━━\n\nTHE LIMITS\n\nBelow the threshold, each euro of care costs 50 cents of cheque. Our assumption: spending falls by 13.5% below the threshold. The risk to useful care is real.\nPrevention and the follow-up of chronic diseases do not reduce the cheque: no one is paid to stop their treatment.\n\nOur full report on Source d’époque.",
   "voirAussi": [
     {
       "titre": "Un bon d’éducation pour chaque enfant",
       "href": "#/politique/a/programme-bon-education"
+    },
+    {
+      "titre": "Programme de l’impôt négatif",
+      "href": "#/politique/a/programme-impot-negatif"
     }
   ],
   "image": {
