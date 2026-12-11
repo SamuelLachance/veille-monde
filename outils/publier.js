@@ -58,6 +58,52 @@ if (fs.existsSync(redactionPolitique)) fs.cpSync(redactionPolitique, dossierPoli
 fs.writeFileSync(path.join(dossierPolitique, 'index.json'), JSON.stringify(politique));
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
+// Pages d'aperçu : une vraie adresse par article, avec les balises Open Graph lues par
+// les robots des réseaux et des messageries (ils n'exécutent pas le JavaScript et ne
+// voient jamais ce qui suit le « # »). Le lecteur est aussitôt renvoyé vers l'article.
+const SITE = (process.env.SITE_URL || 'https://sourcedepoque.ca').replace(/\/$/, '');
+const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+const court = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim(); return s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)) + '…'; };
+function apercu(prefixe, e) {
+  if (!e || !/^[a-z0-9-]+$/.test(e.id || '')) return 0;
+  const chemin = prefixe + 'a/' + e.id + '/';
+  const retour = '../'.repeat(chemin.split('/').length - 1) + '#/' + chemin.slice(0, -1);
+  const url = SITE + '/' + chemin;
+  const image = typeof e.image === 'string' && e.image ? (/^https?:\/\//.test(e.image) ? e.image : SITE + '/' + e.image.replace(/^\/+/, '')) : '';
+  const titre = esc(e.titre), desc = esc(court(e.chapeau, 220));
+  const html = `<!doctype html>
+<html lang="fr-CA">
+<head>
+<meta charset="utf-8" />
+<title>${titre} — Source d'époque</title>
+<meta name="description" content="${desc}" />
+<link rel="canonical" href="${esc(url)}" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Source d'époque" />
+<meta property="og:locale" content="fr_CA" />
+<meta property="og:title" content="${titre}" />
+<meta property="og:description" content="${desc}" />
+<meta property="og:url" content="${esc(url)}" />
+${image ? `<meta property="og:image" content="${esc(image)}" />
+<meta name="twitter:image" content="${esc(image)}" />
+` : ''}<meta name="twitter:card" content="${image ? 'summary_large_image' : 'summary'}" />
+<meta name="twitter:title" content="${titre}" />
+<meta name="twitter:description" content="${desc}" />
+<script>location.replace(${JSON.stringify(retour)});</script>
+</head>
+<body><p><a href="${esc(retour)}">${titre}</a></p></body>
+</html>
+`;
+  fs.mkdirSync(path.join(sortie, chemin), { recursive: true });
+  fs.writeFileSync(path.join(sortie, chemin, 'index.html'), html);
+  return 1;
+}
+const indexHistoire = path.join(racine, 'data', 'histoire', 'index.json');
+let apercus = 0;
+if (fs.existsSync(indexHistoire)) for (const e of JSON.parse(fs.readFileSync(indexHistoire, 'utf8'))) apercus += apercu('', e);
+for (const e of actualites) apercus += apercu('actualites/', e);
+for (const e of politique) apercus += apercu('politique/', e);
+
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.
 const version = Date.now().toString(36);
 for (const nom of ['index.html', 'veille.html']) {
@@ -67,5 +113,5 @@ for (const nom of ['index.html', 'veille.html']) {
 
 console.log(
   `Version publique construite dans ${path.relative(racine, sortie) || sortie} : ` +
-    `${instantane.evenements.length} événement(s), ${instantane.dossiers.length} dossier(s).`
+    `${instantane.evenements.length} événement(s), ${instantane.dossiers.length} dossier(s), ${apercus} page(s) d'aperçu.`
 );

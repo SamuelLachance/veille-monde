@@ -129,9 +129,27 @@
         actions ? h('div', { class: 'une-actions' }, actions) : null));
   }
 
-  function enteteLecture({ visuel, surtitre, titre, meta }) {
+  function enteteLecture({ visuel, surtitre, titre, meta, lien }) {
     return h('header', { class: 'art-une' + (visuel ? '' : ' sans-image') }, visuel,
-      h('div', { class: 'art-tete' }, surtitre, h('h1', { dir: 'auto' }, titre), h('span', { class: 'meta' }, meta)));
+      h('div', { class: 'art-tete' }, surtitre, h('h1', { dir: 'auto' }, titre), h('span', { class: 'meta' }, meta),
+        lien ? h('button', { class: 'partage', type: 'button', onclick: () => copierLien(lien) }, 'Copier le lien') : null));
+  }
+  // Adresse partageable : une vraie page par article, avec son aperçu (titre, résumé, image).
+  const lienPartage = (id, rub) => new URL((rub ? rub + '/' : '') + 'a/' + id + '/', location.href.split('#')[0]).href;
+  function copierLien(url) {
+    const ok = () => avis('Lien copié');
+    const repli = () => {
+      const z = h('textarea', { readonly: '', style: { position: 'fixed', top: '-1000px' } });
+      z.value = url;
+      document.body.append(z);
+      z.select();
+      let fait = false;
+      try { fait = document.execCommand('copy'); } catch (e) { fait = false; }
+      z.remove();
+      if (fait) ok(); else window.prompt('Copiez ce lien :', url);
+    };
+    if (navigator.clipboard && window.isSecureContext) navigator.clipboard.writeText(url).then(ok, repli);
+    else repli();
   }
   function teteSection(titre, lien, texteLien) {
     return h('div', { class: 'section-tete' }, h('h2', null, titre), lien ? h('a', { href: lien }, texteLien) : null);
@@ -285,7 +303,7 @@
         visuel: img ? h('div', { class: 'une-img', style: fond(img.url), role: 'img', 'aria-label': img.alt || '' }) : null,
         surtitre: h('a', { class: 'surtitre', href: actualite ? '#/' + actualite : ep ? '#/epoques/' + ep : '#/epoques', style: { textDecoration: 'none' } },
           (actualite ? [a.rubrique, RUB[actualite].date && a.date ? dateTexte(a.date) : null] : [nomEpoque(ep), annee(a.annee)]).filter(Boolean).join(' · ')),
-        titre: a.titre, meta: `${minutes} min de lecture · ${documents} ${actualite ? (documents === 1 ? 'document' : 'documents') : 'documents d’époque'}`
+        titre: a.titre, lien: lienPartage(id, actualite), meta: `${minutes} min de lecture · ${documents} ${actualite ? (documents === 1 ? 'document' : 'documents') : 'documents d’époque'}`
       }),
       img ? h('p', { class: 'credit' }, [img.alt, img.credit].filter(Boolean).join(' — '),
         img.licence ? ' — ' : null,

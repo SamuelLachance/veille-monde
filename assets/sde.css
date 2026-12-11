@@ -267,3 +267,7 @@ a.cal-jour:hover { background: var(--papier-2); }
 .texte ul.liste { margin: 0 0 22px; padding-left: 1.2em; font: 400 19px/1.65 var(--serif); }
 .texte ul.liste li { margin: 0 0 6px; }
 .texte th:not(:first-child) { text-align: right; }
+
+.art-tete .partage { margin-left: 14px; padding: 3px 12px; border: 1px solid currentColor; border-radius: 999px; background: none; color: #d6c6a6; font: inherit; font-size: 13px; cursor: pointer; vertical-align: middle; }
+.art-tete .partage:hover { color: #fff; }
+.art-une.sans-image .partage { color: var(--encre-3); }
