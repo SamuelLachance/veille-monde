@@ -1,0 +1,279 @@
+{
+  "id": "notre-budget-quebec",
+  "titre": "Notre budget pour le Québec",
+  "chapeau": "Notre budget pour le Québec chiffre sept programmes, dont un plan de retraite qui coupe à 50 ans. Au centre, le déficit de la première année passe de 7,6 à 6,6 milliards de dollars, et le solde devient positif en année 21. Les scénarios bas et central tiennent les contraintes de marché. Le scénario haut ne les tient pas : une clause d’économies de 22,2 milliards par an les rétablit.",
+  "date": "2026-12-11",
+  "rubrique": "Politique · Budget",
+  "image": {
+    "url": "data/politique/images/comptes-publics-quebec.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Assembl%C3%A9e_nationale_du_Qu%C3%A9bec,_l%27H%C3%B4tel_du_Parlement,_fa%C3%A7ade_avec_ancien_entr%C3%A9_principal.jpg",
+    "alt": "Façade de l’Hôtel du Parlement à Québec, siège de l’Assemblée nationale du Québec, avec son ancienne entrée principale au centre.",
+    "credit": "Marc-Lautenbacher, Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "titre": "Le déficit reste sous son niveau de départ, puis le solde devient positif en année 21",
+      "paragraphes": [
+        "Au départ, le solde du gouvernement est de −7,8 milliards de dollars, soit 1,21 % du PIB. Il inclut les régimes que le programme fond dans le budget : RRQ, RQAP, CNESST et FSS.",
+        "Sans réforme, il serait de −7,6 milliards l’année 1 et de −12,6 milliards l’année 40. Avec les sept programmes, il est de −6,6 milliards l’année 1, soit 1,02 % du PIB.",
+        "Le déficit reste sous son niveau de départ chaque année. Le solde devient positif en année 21, puis atteint +25,0 milliards en année 40.",
+        "La dette brute passe de 41,1 % du PIB au départ à 37,1 % en année 1, et elle ne remonte jamais. En année 40, elle est négative, à −13,6 % du PIB : le gouvernement a des actifs nets.",
+        "Les scénarios bas et central tiennent les contraintes de marché. Le scénario haut ne les tient pas, et une clause de sauvegarde le ramène sous les contraintes.\n| Scénario | Solde an 1 (G$) | Solde an 10 (G$) | Solde an 40 (G$) | Dette an 1 (% du PIB) | Dette an 40 (% du PIB) | Contraintes de marché |\n|---|---|---|---|---|---|---|\n| Sans réforme, central | −7,59 | −8,46 | −12,57 | 41,5 % | 62,5 % | — |\n| Avec les sept programmes, bas | +15,06 | +22,28 | +77,79 | 32,6 % | −185,2 % | tenues |\n| Avec les sept programmes, central | −6,61 | −7,47 | +25,04 | 37,1 % | −13,6 % | tenues |\n| Avec les sept programmes, haut | −27,62 | −38,53 | −73,82 | 41,1 % | 220,3 % | non tenues (60 années sur 60) |"
+      ]
+    },
+    {
+      "titre": "Ce que le Québec change, programme par programme",
+      "paragraphes": [
+        "Chaque programme a son chiffrage. Le total les additionne une seule fois.\n– Un taux unique de 25 % s’applique au-dessus d’un seuil de 24 074 dollars. Il remplace l’impôt québécois et les cotisations du FSS, de la RRQ, du RQAP et de la CNESST, soit 93,1 milliards par an.\n– Les prestations sociales québécoises disparaissent, pour 23,0 milliards par an. L’impôt négatif verse la moitié de l’écart sous le seuil : 6,7 milliards l’année 1, et 7,0 avec la majoration pour handicap.\n– La carte santé paie les soins. Son surcoût net est de 2,6 milliards par an au centre, de −1,5 au bas à +7,4 au haut, hors fraude, contrôles, lignes ajoutées et repli. Les hôpitaux sont vendus, pour 27,5 milliards l’année 1, à leur valeur de marché avant le test du loyer de la carte santé : les hypothèses disent l’écart.\n– Le bon d’éducation garde l’enveloppe actuelle, et l’État y gagne 0,86 milliard par an, de 0,68 à 1,02. Les écoles sont vendues en année 3, pour 21,2 milliards.\n– Les entreprises paient 10 % au Québec, soit 25 % avec les 15 % du fédéral. Leurs aides, 3,4 milliards, sont supprimées. Le solde des entreprises est de −2,6 milliards au centre.\n– Le criminel payeur ajoute une amende à la peine de prison. L’amende et le travail à l’extérieur rapportent 104 millions par an en régime permanent, avec la journée de détention à 335 dollars. Les prisons provinciales sont vendues à un exploitant privé, pour 1,1 milliard net sur dix ans.\n– L’immigration pèse peu au Québec. Sa part provinciale rapporte 0,16 milliard par an à l’année 10.\n– Le plan de retraite verse en capital, au fonds national, les droits des moins de 50 ans. Il garantit à terme 70 % du revenu médian à un salarié au salaire minimum.",
+        "Les services de garde subventionnés, ou CPE, sont supprimés. Les familles paient le prix réel, et l’impôt négatif leur sert de filet.",
+        "Les cotisations de retraite des employeurs publics, 3,9 milliards par an, deviennent du salaire, comme pour tous les employeurs.",
+        "Le fiscal et la santé, pris seuls, laissent un solde de +5,5 milliards l’année 1 au taux de 25 %. Le taux d’équilibre est de 23,4 %. Le taux reste pourtant à 25 %, plancher commun avec la France, et les excédents vont au Fonds des générations."
+      ]
+    },
+    {
+      "titre": "Les retraites : une coupure à 50 ans, des droits versés en capital",
+      "paragraphes": [
+        "Les retraités et les actifs de 50 ans ou plus gardent leur pension, indexée sur les prix. Les droits acquis des moins de 50 ans sont versés en capital dans leur compte du fonds national, en 40 annuités.",
+        "Ce capital vaut 123 milliards de dollars au centre, soit 19 % du PIB. L’annuité est de 4,5 milliards par an, soit 0,70 % du PIB.",
+        "Le fonds de transition vaut 271,3 milliards : 140,4 pour le RRQ et 130,9 pour le FARR. Il est tiré avant tout autre levier. Au centre, il baisse de 32,5 milliards en 15 ans, puis reste à 238,8.",
+        "Le taux total est de 25,5 % l’année 1 au centre, avec 0,5 point de contribution de transition, puis de 25 %. Il est de 25 % au bas. Au haut, il est de 27,9 %, le niveau du prélèvement actuel.",
+        "La transition prend fin quand la charge des droits acquis reste sous 5 % de son niveau de départ. Cette année est la 43e au centre, la 42e au bas et la 45e au haut.\nLe plan de retraite, en milliards de dollars.\n| Scénario | Capital converti (G$) | Annuité (G$ par an) | Taux total an 1 | Fonds restant an 10 (G$) | Fonds restant an 20 (G$) | Fin de la transition |\n|---|---|---|---|---|---|---|\n| bas | 81 | 3,22 | 25,0 % | 271,3 | 271,3 | année 42 |\n| central | 123 | 4,49 | 25,5 % | 251,2 | 238,8 | année 43 |\n| haut | 188 | 6,29 | 27,9 % | 48,3 | 0,0 | année 45 |"
+      ]
+    },
+    {
+      "titre": "Le minimum garanti de 70 % du revenu médian, atteint à partir de l’année 42",
+      "paragraphes": [
+        "Chaque actif cotise au fonds national, au palier de son choix. Le minimum doit donner, après une carrière complète au salaire minimum, 70 % du revenu médian.",
+        "Le registre du Québec ne donne pas de revenu médian. Le seuil de 70 % est donc approché par 70/60 de la mesure du panier de consommation, soit 28 086 dollars. Le seuil de pauvreté est de 24 074 dollars.",
+        "Le taux minimal sort du script : 13,01 % du revenu d’activité, avec des frais de 0,15 % et une rente nette du taux unique. Le palier minimum du barème est de 13,5 %, suivi de paliers à 16, 20 et 25 %.",
+        "Pendant la transition, la charge totale d’un actif ne dépasse jamais la charge actuelle, soit 22,8 % du revenu d’activité. La cotisation minimale est donc de 4,0 % l’année 1, puis de 4,5 %. Elle passe à 13,5 % en année 43, quand la transition est finie.\nLa cotisation minimale année par année, au centre.\n| Année | Taux total | Cotisation minimale | Charge totale d’un actif | Charge actuelle | Marge restante |\n|---|---|---|---|---|---|\n| 1 | 25,5 % | 4,0 % | 22,3 % | 22,8 % | 0,5 % |\n| 2 | 25,0 % | 4,5 % | 22,4 % | 22,8 % | 0,3 % |\n| 10 | 25,0 % | 4,5 % | 22,4 % | 22,8 % | 0,4 % |\n| 40 | 25,0 % | 4,5 % | 22,3 % | 22,8 % | 0,4 % |\n| 50, transition finie | 25,0 % | 13,5 % | 31,3 % | 22,8 % | −8,5 % |",
+        "Les salariés au salaire minimum qui entrent dans l’emploi à partir de l’année 42 reçoivent au moins 70 % du revenu médian. C’est l’année 41 au bas et l’année 44 au haut. La génération de 22 ans à la réforme en reçoit 37 %, et l’impôt négatif complète jusqu’au seuil de pauvreté.",
+        "Ce choix a un prix, que le programme assume. Après l’année 43, la charge totale d’un actif passe de 22,3 % à 31,3 % du revenu d’activité, contre 22,8 % aujourd’hui. En échange, l’impôt négatif reste le filet unique, et le coût pour l’État est nul.",
+        "Un complément d’impôt négatif garantirait aussi 70 % du revenu médian aux générations déjà en activité. Il est chiffré, mais pas retenu. Il coûterait de 10 879 à 25 381 dollars par an par retraité au salaire minimum. Pour 100 000 retraités, cela fait de 1,09 à 2,54 milliards.",
+        "Le complément d’impôt négatif des retraités à carrière au salaire minimum atteint 1,2 milliard par an au pic. L’éventail va de 0,6 à 3,0 milliards selon le scénario. Ce coût n’est pas compté dans le solde."
+      ]
+    },
+    {
+      "titre": "Les contraintes de marché : tenues au bas et au centre, pas au haut",
+      "paragraphes": [
+        "Deux contraintes valent chaque année. Le déficit ne dépasse pas son niveau de départ, soit 1,21 % du PIB. La dette, en pourcentage du PIB, ne monte pas d’une année sur l’autre.",
+        "Au bas et au centre, elles tiennent sans clause pendant 60 ans. Au centre, la dette plafonne à 37,1 % du PIB, dès l’année 1.",
+        "Au haut, elles ne tiennent aucune année sur 60. Le déficit atteint 4,28 % du PIB l’année 1, et la dette monterait à 386 % du PIB. Le taux est plafonné à 27,9 %, le prélèvement québécois actuel dans ce scénario. Sans ce plafond, il faudrait 34,5 %.",
+        "Le taux de conversion de 2 %, fixé par la loi, ne suffit pas seul. Avec lui, le scénario haut reste hors contraintes pendant les 60 années.",
+        "Une clause de sauvegarde s’applique si le scénario haut se réalise. Elle plafonne le taux à 27,9 % et gèle la baisse des paliers. Elle tire le fonds de transition en premier, et elle ne réduit aucune pension ni aucun droit converti.",
+        "Après deux ans, une loi de finances rectificative impose des économies. Elles valent 3,45 % du PIB québécois, soit 22,2 milliards par an, de l’année 3 à l’année 45. C’est 13,4 % des dépenses de départ. Les contraintes tiennent alors dès l’année 3, et la dette maximale tombe de 386 % à 41 % du PIB.",
+        "La clause a un prix : un déficit de 4,28 % du PIB l’année 1, puis de 4,33 % l’année 2. Sans elle, la dette atteindrait 3,9 fois le PIB, et aucun marché ne la financerait. Son coût fait l’objet d’un vote, jamais d’une pension réduite.\nLes trois scénarios face aux contraintes.\n| Scénario | Tient sans clause | Années hors contraintes (sur 60) | Taux an 1 | Solde an 1 (% du PIB) | Dette maximale (% du PIB) | Économies (% du PIB) | Économies (G$ par an) | Années d’application | Tient avec la clause dès l’année 3 | Dette maximale avec la clause |\n|---|---|---|---|---|---|---|---|---|---|---|\n| bas | oui | 0 | 25,0 % | +2,33 % | 32,6 % | 0,00 % | 0,0 | — | oui | 32,6 % |\n| central | oui | 0 | 25,5 % | −1,02 % | 37,1 % | 0,00 % | 0,0 | — | oui | 37,1 % |\n| haut | non | 60 | 27,9 % | −4,28 % | 386 % | 3,45 % | 22,2 | 3 à 45 | oui | 41,1 % |"
+      ]
+    },
+    {
+      "titre": "Entreprises : un crédit de 10 % imputable aux résidents, et 36,25 % au total",
+      "paragraphes": [
+        "La part québécoise de l’impôt sur les bénéfices, 10 %, devient un crédit imputable et remboursable aux résidents du Québec. Elle vaut pour toutes les sociétés : les PME paient aussi 10 %, soit 19 % avec le taux fédéral réduit de 9 %.",
+        "Le bénéfice attribué à un résident est imposé au taux unique, net de l’impôt fédéral de 15 %. Le résident paie 36,25 % au total, que le bénéfice soit distribué ou non : 15 % au fédéral et 21,25 % au Québec.",
+        "Avant la réforme, le même bénéfice pesait 43,75 % s’il était distribué, et 25 % s’il restait en réserve. Le taux n’est pas ramené à 25 %, car il faudrait un crédit fédéral. Le fédéral reste à Ottawa, et la réforme n’y touche pas.",
+        "La contribution de transition s’applique aux bénéfices attribués comme à tout revenu, alors que le crédit de 10 % reste fixe. Au Québec, elle ne pèse presque rien : 0,5 point l’année 1 au centre.",
+        "Le crédit est remboursé en entier aux REER, aux CELI et aux régimes de retraite, y compris le fonds national. Leurs retraits sont imposés au taux unique. Ce remboursement coûte 2,0 milliards par an au centre, de 1,7 à 2,1 selon le scénario.",
+        "La part québécoise de l’intégration coûte 3,0 milliards par an au centre. Elle va de 2,0 milliards au bas à 4,0 milliards au haut. La fin de l’impôt séparé sur les dividendes en compte 1,6 milliard.",
+        "Au total, le programme des entreprises coûte 0,5 milliard l’année 1, puis 2,6 milliards par an dès l’année 10 au centre. Son solde va de +3,1 milliards au bas à −9,5 milliards au haut."
+      ]
+    },
+    {
+      "titre": "Recettes, dépenses et solde, avant et après",
+      "paragraphes": [
+        "Les tableaux de postes prennent pour référence un budget où tous les droits acquis restent payés en pensions. Le plan de retraite en change le solde, comme le montre le tableau de cette section.",
+        "Les impôts et cotisations remplacés rapportent 93,1 milliards par an. Le taux unique en rapporte 89,0 milliards l’année 1, au-dessus du seuil.",
+        "Les recettes des postes touchés passent de 107,4 à 99,4 milliards l’année 1. Les dépenses passent de 136,1 à 124,4 milliards, puis à 118,9 milliards en année 10.",
+        "En année 40, les dépenses tombent à 86,9 milliards. Les retraites acquises baissent, et les intérêts économisés atteignent 19,6 milliards.",
+        "Par rapport à l’absence de réforme, le solde de référence progresse de 3,7 milliards l’année 1. Il progresse de 7,1 milliards l’année 10 et de 37,8 milliards l’année 40.",
+        "Le plan de retraite retenu retire une partie de ce gain. Il verse chaque année 4,5 milliards de capital aux comptes des moins de 50 ans. En échange, les pensions à payer baissent, de plus en plus vite après l’année 20.\n| Solde, central (G$) | An 1 | An 5 | An 10 | An 20 | An 40 |\n|---|---|---|---|---|---|\n| Sans réforme | −7,59 | −7,96 | −8,46 | −9,59 | −12,57 |\n| Avec les programmes, tous les droits payés en pensions (référence) | −3,92 | −1,48 | −1,37 | 3,95 | 25,20 |\n| Effet du plan de retraite retenu | −2,69 | −5,12 | −6,10 | −4,47 | −0,16 |\n| Avec le plan de retraite retenu | −6,61 | −6,61 | −7,47 | −0,52 | 25,04 |",
+        "Pour les impôts supprimés par étapes, la colonne « avant » donne la part supprimée l’année considérée. Elle n’est donc pas la même d’une année sur l’autre."
+      ]
+    },
+    {
+      "titre": "Les ventes et le fonds de transition, chiffrés à part",
+      "paragraphes": [
+        "Les ventes ne sont pas des recettes annuelles. Leur produit réduit la dette une seule fois, et les intérêts économisés ne sont pas comptés deux fois.",
+        "Les hôpitaux rapportent 27,5 milliards l’année 1, à leur valeur de marché. Les écoles rapportent 21,2 milliards en année 3. Les prisons rapportent 1,1 milliard net sur dix ans.",
+        "Au Québec, le fonds de transition de l’éducation coûte 0,5 milliard l’année 1, puis s’arrête après l’année 3.",
+        "Le fonds de transition des retraites vaut 271,3 milliards. Il est tiré avant tout autre levier, et seulement pour tenir la dette. Au centre, il reste à 238,8 milliards dès l’année 16. Au haut, sans clause, il est épuisé en année 12.",
+        "Aucun autre levier n’est ajouté. La clause de sauvegarde est la seule parade au scénario haut."
+      ]
+    },
+    {
+      "titre": "Ce qui reste à Ottawa",
+      "paragraphes": [
+        "L’impôt fédéral sur le revenu et l’impôt fédéral des sociétés restent inchangés. Pour mémoire, la recette fédérale de 15 % sur les sociétés vaut 20,1 milliards.",
+        "Le transfert canadien en santé reste tel quel. La surfacturation des services assurés est interdite, donc le Québec ne perd aucun transfert.",
+        "La détention des personnes refusées et leurs renvois relèvent d’Ottawa. Ils coûtent 0,9 milliard par an au début, environ 1,0 milliard à l’année 10, puis 0,4 milliard après l’année 20. Ce coût est présenté à part.",
+        "La taxe de vente du Québec (TVQ) reste entière. La Sécurité de la vieillesse, le supplément de revenu garanti et l’assurance-emploi entrent dans la base du taux unique. Ils s’ajoutent à la rente du fonds.",
+        "Ottawa doit reconnaître le régime du fonds national avant son entrée en vigueur, au titre de la Loi sur le Régime de pensions du Canada. Sans reconnaissance, le RRQ continue et le programme québécois n’entre pas en vigueur."
+      ]
+    },
+    {
+      "titre": "Les hypothèses et les limites du chiffrage",
+      "paragraphes": [
+        "Chaque hypothèse a une valeur basse, centrale et haute. Le bas est favorable au solde, le haut défavorable.\n– Éducation, entreprises et pénal sont statiques : ils suivent le PIB, sans effet de second tour.\n– Le chiffrage ne compte ni l’effet sur l’investissement, ni celui sur l’offre de travail, les prix ou les salaires.\n– L’économie est stationnaire, en dollars constants. Les intérêts sur l’écart de dette sont au taux apparent : 3,82 % au centre, 2,82 % au bas et 4,82 % au haut.\n– Le registre n’a pas de revenu médian : le seuil de 70 % vaut 70/60 de la mesure du panier de consommation.\n– La part des retraités à carrière au salaire minimum est de 5 %, 10 % et 20 %. La part de l’impôt sur le revenu payée sur le travail est de 60 %, 70 % et 80 %. Elle place la cotisation minimale de l’année 1 entre 3,0 % et 5,5 %.\n– La journée de détention, 335 dollars, vaut pour l’amende comme pour la privatisation. Le budget recalcule l’amende à ce montant, au lieu des 278,61 dollars du chiffrage pénal. Il retient donc un seul jeu de chiffres : l’amende et le travail rapportent 104 millions par an en régime permanent (0,106 milliard de recette, moins 0,003 de coûts), contre 89,9 millions dans le chiffrage pénal, et les détenus fédéraux laissent un solde de −10 millions à partir de l’année 20, contre −2,7 millions.\n– Le prix de vente des hôpitaux et des écoles suit le sens inverse du solde. Le bas, favorable au solde annuel, retient la vente la plus faible. Seule la dette en tient compte.\n– Les hôpitaux sont comptés à leur valeur de marché, 27,5 milliards, comme dans tout le chiffrage fiscal. La carte santé y ajoute un test du loyer : au centre, les gains atteignables (4,5 %) n’atteignent pas l’effort demandé (10,3 %), et la vente rapporte zéro. Elle coûte alors un repli de 1,6 milliard par an. Le budget ne compte ni le repli ni la perte de la vente. Au premier ordre, la dette de l’année 1 monterait de 4,3 points de PIB (27,5 sur 645,4) et le solde baisserait de 1,6 milliard par an, plus 1,0 milliard d’intérêts. Il faudrait environ un point de taux de plus, que le plafond de 27,9 % permet : un point rapporte 3,6 milliards. C’est une hypothèse déclarée, que le chiffrage ne calcule pas.\n– Le surcoût de la carte santé lu par le budget, 2,6 milliards, ne compte pas 0,4 milliard de fraude, de contrôles, de soins renoncés et de lignes ajoutées. Avec eux et le repli de 1,6 milliard, le programme santé donne 4,6 milliards.\n– Les Cris et les Kativik sont hors du bon d’éducation, mais le bon de 13 311 dollars ne les retire pas de sa base. Leur retrait le ramènerait à 13 114 dollars, soit 1,5 % de moins.\n– Le crédit fédéral pour dividendes et l’impôt fédéral personnel sur les dividendes restent hors champ."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le chiffrage consolidé lit les résultats des chiffrages de l’éducation, de la santé, du fiscal, des entreprises, du pénal, de l’immigration et des retraites. Il lit aussi les décisions écrites et les comptes publics 2025-2026.",
+        "Il ne fait aucune recherche sur le web. Le solde de départ, −7,8 milliards, et la dette brute, 265,5 milliards, viennent des comptes publics.",
+        "Chaque script passe tous ses contrôles. Une deuxième passe donne les mêmes résultats.\n| Chiffrage | Résultat des contrôles |\n|---|---|\n| Fiscal | 74 contrôles, 0 échec |\n| Santé | 387 contrôles, 0 échec |\n| Éducation | 0 échec |\n| Entreprises | 194 contrôles, 0 échec |\n| Pénal | 429 contrôles, 0 échec |\n| Immigration | 195 contrôles, 0 échec |\n| Retraites | 112 contrôles sur 112 |\n| Budget consolidé | 136 contrôles sur 136 |",
+        "Les interactions sont corrigées sans double compte. Les montants sont en dollars constants."
+      ]
+    },
+    {
+      "titre": "Tableaux détaillés",
+      "paragraphes": [
+        "Les recettes, en milliards de dollars par an, avec tous les droits acquis payés en pensions. Seuls les postes touchés sont présentés.\n| Recettes (G$) | Avant | An 1 après | An 10 après | An 40 après |\n|---|---|---|---|---|\n| Prélèvements remplacés (impôt du Québec, FSS, RRQ, RQAP, CNESST) | 93,088 | 0,000 | 0,000 | 0,000 |\n| Taux unique de 25 % (recette brute, au-dessus du seuil) | 0,000 | 89,017 | 88,897 | 87,548 |\n| Impôt québécois sur les bénéfices (10 %, acompte imputable aux résidents du Québec) | 13,456 | 13,401 | 13,422 | 13,422 |\n| Intégration de Friedman (crédit de 10 %, taux unique sur le bénéfice attribué, fin de l’impôt séparé sur les dividendes, fuites ; au calendrier retenu) | 0,000 | −3,020 | −3,024 | −3,024 |\n| Autres impôts et taxes sur les entreprises supprimés (dont carburants) | 0,839 | 0,000 | 0,000 | 0,000 |\n| Amendes pénales, prisons provinciales (part de l’État, hors retenue sur l’impôt négatif) | 0,000 | 0,013 | 0,057 | 0,106 |\n| Total des postes touchés | 107,38 | 99,41 | 99,35 | 98,05 |",
+        "Les dépenses, en milliards de dollars par an, avec la même référence. Seuls les postes touchés sont présentés.\n| Dépenses (G$) | Avant | An 1 après | An 10 après | An 40 après |\n|---|---|---|---|---|\n| Retraites acquises (RRQ et régimes publics) | 27,560 | 27,545 | 26,127 | 10,203 |\n| Prestations sociales supprimées | 23,013 | 0,000 | 0,000 | 0,000 |\n| Impôt négatif (avec majoration handicap, net des retenues pénales) | 0,000 | 6,958 | 6,941 | 6,980 |\n| Cotisations de l’employeur public reversées en salaire | 0,000 | 3,873 | 3,873 | 3,873 |\n| Santé (intérêts de la vente retirés) | 61,826 | 65,282 | 65,282 | 65,282 |\n| Éducation (fonds de transition des années 1 à 3) | 20,287 | 20,774 | 20,287 | 20,287 |\n| Aides et subventions aux entreprises | 3,369 | 0,000 | 0,000 | 0,000 |\n| Prisons provinciales (privatisation, coûts du travail des détenus) | 0,000 | −0,003 | −0,003 | 0,011 |\n| Immigration, part du Québec (enfants, impôt négatif après 5 ans ; détention et renvois fédéraux à part) | 0,000 | −0,021 | −0,161 | −0,157 |\n| Intérêts : écart avec la trajectoire sans réforme | 0,000 | 0,000 | −3,499 | −19,619 |\n| Écart de reconstitution du fiscal | 0,000 | 0,000 | 0,000 | 0,000 |\n| Total des postes touchés | 136,05 | 124,41 | 118,85 | 86,86 |",
+        "Le plan de retraite retenu, scénario par scénario. Pour le solde, un chiffre négatif est un déficit. Pour la dette, il signifie des actifs nets.\n| Indicateur | Scénario | An 1 | An 5 | An 10 | An 20 | An 30 | An 40 |\n|---|---|---|---|---|---|---|---|\n| Taux total (taux unique + contribution) | bas | 25,0 % | 25,0 % | 25,0 % | 25,0 % | 25,0 % | 25,0 % |\n| Pensions acquises payées (G$) | bas | 27,54 | 27,08 | 25,71 | 17,46 | 7,52 | 1,82 |\n| Versements en capital au fonds national (G$) | bas | 3,22 | 3,22 | 3,22 | 3,22 | 3,22 | 3,22 |\n| Solde sans réforme (G$) | bas | −4,99 | −4,96 | −4,93 | −4,87 | −4,79 | −4,71 |\n| Solde avec le plan de retraite retenu (G$) | bas | +15,06 | +19,23 | +22,28 | +37,80 | +58,35 | +77,79 |\n| Dette brute sans réforme (% du PIB) | bas | 41,1 % | 41,0 % | 40,8 % | 40,4 % | 40,0 % | 39,6 % |\n| Dette brute avec le plan de retraite retenu (% du PIB ; négatif = actifs nets) | bas | 32,6 % | 16,9 % | −0,5 % | −43,1 % | −105,6 % | −185,2 % |\n| Fonds de transition restant (RRQ + FARR, G$) | bas | 271,3 | 271,3 | 271,3 | 271,3 | 271,3 | 271,3 |\n| Taux total (taux unique + contribution) | central | 25,5 % | 25,0 % | 25,0 % | 25,0 % | 25,0 % | 25,0 % |\n| Pensions acquises payées (G$) | central | 27,55 | 27,19 | 26,13 | 18,47 | 8,48 | 2,32 |\n| Versements en capital au fonds national (G$) | central | 4,49 | 4,49 | 4,49 | 4,49 | 4,49 | 4,49 |\n| Solde sans réforme (G$) | central | −7,59 | −7,96 | −8,46 | −9,59 | −10,95 | −12,57 |\n| Solde avec le plan de retraite retenu (G$) | central | −6,61 | −6,61 | −7,47 | −0,52 | +12,29 | +25,04 |\n| Dette brute sans réforme (% du PIB) | central | 41,5 % | 43,1 % | 45,2 % | 49,9 % | 55,6 % | 62,5 % |\n| Dette brute avec le plan de retraite retenu (% du PIB ; négatif = actifs nets) | central | 37,1 % | 34,2 % | 34,2 % | 32,9 % | 17,4 % | −13,6 % |\n| Fonds de transition restant (RRQ + FARR, G$) | central | 271,3 | 264,6 | 251,2 | 238,8 | 238,8 | 238,8 |\n| Taux total (taux unique + contribution) | haut | 27,9 % | 27,9 % | 27,9 % | 27,9 % | 27,9 % | 27,9 % |\n| Pensions acquises payées (G$) | haut | 27,55 | 27,29 | 26,49 | 19,41 | 9,44 | 2,86 |\n| Versements en capital au fonds national (G$) | haut | 6,29 | 6,29 | 6,29 | 6,29 | 6,29 | 6,29 |\n| Solde sans réforme (G$) | haut | −10,20 | −11,18 | −12,57 | −15,99 | −20,48 | −26,38 |\n| Solde avec le plan de retraite retenu (G$) | haut | −27,62 | −30,39 | −38,53 | −49,78 | −59,18 | −73,82 |\n| Dette brute sans réforme (% du PIB) | haut | 41,9 % | 45,2 % | 49,9 % | 61,4 % | 76,6 % | 96,4 % |\n| Dette brute avec le plan de retraite retenu (% du PIB ; négatif = actifs nets) | haut | 41,1 % | 40,4 % | 40,4 % | 91,6 % | 152,9 % | 220,3 % |\n| Fonds de transition restant (RRQ + FARR, G$) | haut | 269,7 | 198,1 | 48,3 | 0,0 | 0,0 | 0,0 |",
+        "La variation du solde au centre, programme par programme, en milliards de dollars.\n| Élément de la variation du solde, central (G$) | An 1 | An 5 | An 10 | An 20 | An 40 |\n|---|---|---|---|---|---|\n| Fiscal et carte santé | +5,539 | +6,113 | +6,831 | +10,436 | +21,341 |\n| Intérêts de la vente des hôpitaux, retirés (la vente réduit la dette) | −0,874 | −0,874 | −0,874 | −0,874 | −0,874 |\n| Entreprises, y compris l’intégration | −0,545 | −1,468 | −2,622 | −2,622 | −2,622 |\n| Éducation | −0,487 | 0,000 | 0,000 | 0,000 | 0,000 |\n| Pénal : amendes et prisons provinciales | −0,031 | −0,003 | +0,033 | +0,104 | +0,104 |\n| Pénal : prisons privatisées (hors intérêts) | +0,051 | +0,051 | +0,051 | +0,051 | +0,038 |\n| Immigration, part du Québec | +0,021 | +0,150 | +0,161 | +0,157 | +0,157 |\n| Retenue sur l’impôt négatif des sortants des pénitenciers fédéraux | 0,000 | +0,002 | +0,003 | +0,007 | +0,007 |\n| Intérêts sur l’écart de dette | 0,000 | +2,503 | +3,499 | +6,288 | +19,619 |\n| Total, tous les droits payés en pensions (référence) | +3,675 | +6,475 | +7,082 | +13,546 | +37,769 |\n| Effet du plan de retraite retenu | −2,693 | −5,122 | −6,098 | −4,474 | −0,160 |\n| Total avec le plan de retraite retenu | +0,982 | +1,353 | +0,984 | +9,073 | +37,610 |",
+        "Le fédéral, présenté à part, en milliards de dollars, au centre.\n| Poste fédéral (G$, central) | An 1 | An 10 | An 20 et après | Remarque |\n|---|---|---|---|---|\n| Amendes des détenus des pénitenciers fédéraux, coûts déduits | −0,025 | −0,018 | −0,010 | compétence d’Ottawa |\n| Immigration fédérale : détention des refusés, renvois, PFSI | −0,896 | −0,971 | −0,434 | hors du solde du Québec |\n| Transfert canadien en matière de santé | 0,000 | 0,000 | 0,000 | pas de surfacturation : aucune perte |\n| Impôt fédéral sur le revenu et impôt fédéral des sociétés (15 %), inchangés | 0,000 | 0,000 | 0,000 | recette fédérale de 15 % sur les sociétés, pour mémoire : 20,1 G$ |",
+        "Le minimum garanti de 70 % du revenu médian, par scénario. La part du seuil digne est celle de la rente nette du taux unique d’un salarié au salaire minimum à carrière complète.\n| Scénario | Taux minimal calculé | Minimum du barème | Fin de la transition | Entrants garantis à partir de l’année | Part du seuil digne, entrant année 1 | année 11 | année 21 | année 31 | année 41 |\n|---|---|---|---|---|---|---|---|---|---|\n| bas | 13,01 % | 13,5 % | année 42 | 41 | 34 % | 43 % | 57 % | 77 % | 100 % |\n| central | 13,01 % | 13,5 % | année 43 | 42 | 37 % | 46 % | 58 % | 77 % | 98 % |\n| haut | 13,01 % | 13,5 % | année 45 | 44 | 29 % | 37 % | 50 % | 69 % | 93 % |",
+        "Ce que reçoit une personne au salaire minimum à 65 ans, selon sa génération, au centre. Le seuil digne vaut 28 086 dollars d’aujourd’hui, revalorisés comme les salaires.\n| Génération (salaire minimum, carrière complète) | Retraite à 65 ans en | Rente du fonds par an | Pension de l’ancien système par an | Part du seuil digne | Impôt négatif par an | Complément pour garantir 70 % du revenu médian, non retenu, par an |\n|---|---|---|---|---|---|---|\n| 22 ans à la réforme | année 44 | 14 031 $ | — | 37 % | 4 769 $ | 23 616 $ |\n| 30 ans à la réforme | année 36 | 11 286 $ | — | 32 % | 5 265 $ | 24 317 $ |\n| 40 ans à la réforme | année 26 | 8 444 $ | — | 25 % | 5 659 $ | 24 761 $ |\n| 49 ans à la réforme | année 17 | 5 803 $ | — | 19 % | 6 113 $ | 25 381 $ |\n| 50 ans à la réforme | année 16 | 2 168 $ | 6 199 $ | 27 % | 4 738 $ | 22 601 $ |\n| 60 ans à la réforme | année 6 | 550 $ | 8 373 $ | 31 % | 3 566 $ | 19 957 $ |\n| Entre dans l’emploi l’année 11 | année 54 | 18 500 $ | — | 46 % | 3 700 $ | 21 867 $ |\n| Entre dans l’emploi l’année 21 | année 64 | 25 317 $ | — | 58 % | 1 541 $ | 17 966 $ |\n| Entre dans l’emploi l’année 31 | année 74 | 35 531 $ | — | 77 % | 0 $ | 10 879 $ |",
+        "Ce que donne chaque palier du barème sur une carrière complète de 22 à 64 ans, au salaire minimum. Le rendement réel central est de 4,5 % et les frais sont de 0,15 %.\n| Palier | Versement annuel au départ (salaire minimum) | Capital à 65 ans | Rente par mois | Rente / seuil digne à 2 % | à 4,5 % | à 6 % |\n|---|---|---|---|---|---|---|\n| Minimum de l’année 1 (4,0 %) | 1 496 $ | 204 811 $ | 1 010 $ | 18 % | 32 % | 48 % |\n| Minimum du barème (13,5 %) | 5 050 $ | 691 236 $ | 3 410 $ | 59 % | 103 % | 143 % |\n| Palier 2 (16,0 %) | 5 985 $ | 819 242 $ | 4 041 $ | 70 % | 118 % | 165 % |\n| Palier 3 (20,0 %) | 7 482 $ | 1 024 053 $ | 5 051 $ | 87 % | 142 % | 201 % |\n| Palier 4 (25,0 %) | 9 352 $ | 1 280 066 $ | 6 314 $ | 104 % | 172 % | 246 % |",
+        "Les interactions corrigées, en milliards de dollars. Un signe + améliore le solde consolidé, et un signe − le dégrade. Les effets sont donnés pour l’an 1, sauf les intérêts sur les ventes, donnés en régime établi.\n| Interaction | Traitement retenu | Effet an 1 (G$) |\n|---|---|---|\n| Cotisations patronales | Comptées une fois, dans le fiscal | 0,000 |\n| Retenue pénale sur l’impôt négatif | Comptée une fois, en moindre dépense | 0,000 |\n| Fonds de transition des retraites | Un seul montant, 271,3 G$ (RRQ et FARR), compté une fois | 0,000 |\n| Plan de retraite | Pensions et versements en capital lus dans le chiffrage des retraites, comptés une fois | 0,000 |\n| Fonds de transition du personnel | Annuité gardée ; produit entier au fonds ou à la dette | 0,000 |\n| Intérêts sur le produit des ventes (hôpitaux, écoles, prisons), en régime établi | Retirés des soldes, car la dette les porte déjà ; l’an 1, seuls les intérêts des hôpitaux (−0,874) sont retirés | −1,780 |\n| Investissements évités (2,47 G$) | Comptés une fois, dans le solde | 0,000 |\n| Coût de la journée de détention | 335 dollars dans les deux volets | 0,000 |\n| Calendrier des entreprises (option combinée) | Par dixièmes sur 10 ans, au lieu d’un coup l’année 1 | +2,078 |\n| Intégration de Friedman : fin de l’impôt séparé sur les dividendes | Retire 25 % des dividendes (−1,63 G$), compris dans l’intégration | 0,000 |\n| Intégration : calendrier | Crédit porté à sa valeur complète dès l’année 1 | 0,000 |\n| Immigration et pénal | Populations disjointes ; aucune ligne commune | 0,000 |"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Comptes publics 2025-2026, volume 1 : états financiers consolidés",
+      "auteur": "Gouvernement du Québec, ministère des Finances",
+      "date": "exercice 2025-2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol1-2025-2026.pdf"
+    },
+    {
+      "titre": "Comptes publics 2025-2026, volume 2",
+      "auteur": "Gouvernement du Québec, ministère des Finances",
+      "date": "exercice 2025-2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Comptes-publics/FR/CPTFR_vol2-2025-2026.pdf"
+    },
+    {
+      "titre": "Plan budgétaire 2026-2027",
+      "auteur": "Gouvernement du Québec, ministère des Finances",
+      "date": "mars 2026",
+      "url": "https://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/budget/documents/Budget2627_PlanBudgetaire.pdf"
+    },
+    {
+      "titre": "Budget de dépenses 2026-2027, volume 2 : plans annuels de gestion des dépenses",
+      "auteur": "Gouvernement du Québec, Secrétariat du Conseil du trésor",
+      "date": "mars 2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/secretariat-du-conseil-du-tresor/publications-adm/budgets/2026-2027/2_plans_annuels_gestion_depenses_mo.pdf"
+    },
+    {
+      "titre": "Budget de dépenses 2026-2027, volume 3 : crédits et dépenses des portefeuilles",
+      "auteur": "Gouvernement du Québec, Secrétariat du Conseil du trésor",
+      "date": "mars 2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/secretariat-du-conseil-du-tresor/publications-adm/budgets/2026-2027/3_credits_depenses_portefeuilles.pdf"
+    },
+    {
+      "titre": "Plan québécois des infrastructures 2026-2036, volume 6",
+      "auteur": "Gouvernement du Québec, Secrétariat du Conseil du trésor",
+      "date": "2026-2036",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/secretariat-du-conseil-du-tresor/publications-adm/budgets/2026-2027/6_plan_quebecois_infrastructures.pdf"
+    },
+    {
+      "titre": "Rapport annuel de gestion 2025, Retraite Québec",
+      "auteur": "Retraite Québec",
+      "date": "publié en 2026",
+      "url": "https://www.retraitequebec.gouv.qc.ca/sites/default/files/2026-05/5003f-rapport-annuel-gestion-2025.pdf"
+    },
+    {
+      "titre": "Mesure du panier de consommation, base 2023",
+      "auteur": "Statistique Canada",
+      "date": "2025",
+      "url": "https://www150.statcan.gc.ca/n1/tbl/csv/11100066-fra.zip"
+    },
+    {
+      "titre": "Statistiques correctionnelles du Québec 2024-2025",
+      "auteur": "Gouvernement du Québec, ministère de la Sécurité publique",
+      "date": "2024-2025",
+      "url": "https://www.quebec.ca/gouvernement/ministeres-organismes/securite-interieure/publications/statistiques-correctionnelles/statistiques-correctionnelles-quebec-2024-2025"
+    },
+    {
+      "titre": "Rapport annuel de gestion 2024-2025, ministère de la Sécurité publique",
+      "auteur": "Gouvernement du Québec",
+      "date": "2024-2025",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/securite-publique/publications-adm/rapport-annuel-de-gestion/RA_gestion_MSP_2024-2025.pdf"
+    },
+    {
+      "titre": "Évaluation actuarielle du Régime de rentes du Québec au 31 décembre 2024",
+      "auteur": "Retraite Québec",
+      "date": "2026",
+      "url": "https://www.retraitequebec.gouv.qc.ca/sites/default/files/2026-10/1004f-evaluation-actuarielle-rrq-2024-complet.pdf"
+    },
+    {
+      "titre": "Statistiques fiscales des sociétés 2021",
+      "auteur": "Gouvernement du Québec, ministère des Finances",
+      "date": "2021",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/statistiques_fiscales_societes/STAFR_sfs_2021.pdf"
+    },
+    {
+      "titre": "Dépenses fiscales 2025",
+      "auteur": "Gouvernement du Québec, ministère des Finances",
+      "date": "2025",
+      "url": "https://www.budget.finances.gouv.qc.ca/Budget/outils/depenses-fiscales/documents/AUTFR_Depenses_fiscales_2025.pdf"
+    },
+    {
+      "titre": "Loi sur le Régime de pensions du Canada",
+      "auteur": "Gouvernement du Canada",
+      "date": "2026",
+      "url": "https://laws-lois.justice.gc.ca/fra/lois/c-8/"
+    },
+    {
+      "titre": "Loi canadienne sur la santé, rapport annuel 2024-2025",
+      "auteur": "Santé Canada",
+      "date": "2025",
+      "url": "https://www.canada.ca/fr/sante-canada/services/publications/systeme-et-services-sante/loi-canadienne-sante-rapport-annuel-2024-2025.html"
+    }
+  ],
+  "inconnus": [],
+  "tweet": "Notre budget pour le Québec : au centre, le déficit passe de 7,6 à 6,6 milliards de dollars l’année 1 et devient un excédent en année 21. Le scénario haut ne tient pas les contraintes : une clause de 22,2 milliards par an.",
+  "tweetEn": "Our Quebec budget: at the central scenario, the deficit goes from $7.6 billion to $6.6 billion in year 1 and turns into a surplus in year 21. The high scenario misses the market constraints: a $22.2 billion yearly safeguard clause.",
+  "tweetLong": "Notre budget pour le Québec, sept programmes chiffrés : impôt négatif, carte santé, bon d’éducation, entreprises, criminel payeur, immigration et retraites.\n\n━━━━━━━━━━\n\nAu centre, le solde passe de −7,6 à −6,6 milliards de dollars l’année 1, devient positif en année 21 et atteint +25,0 milliards en année 40. La dette brute passe de 41,1 % du PIB à 37,1 %, puis à −13,6 %.\n\n━━━━━━━━━━\n\nLe plan de retraite verse en capital, au fonds national, les droits des moins de 50 ans : 123 milliards au centre. Il garantit à terme 70 % du revenu médian à un salarié au salaire minimum.\n\n━━━━━━━━━━\n\nLes scénarios bas et central tiennent les contraintes de marché. Le haut ne les tient pas : une clause d’économies de 22,2 milliards par an les rétablit dès l’année 3.\n\n━━━━━━━━━━\n\nLe dossier complet, avec ses tableaux et ses hypothèses.",
+  "tweetLongEn": "Our Quebec budget, seven costed programmes: negative income tax, health card, education voucher, business tax, criminal payer, immigration and pensions.\n\n━━━━━━━━━━\n\nAt the central scenario, the balance goes from −$7.6 billion to −$6.6 billion in year 1, turns positive in year 21 and reaches +$25.0 billion in year 40. Gross debt falls from 41.1% of GDP to 37.1%, then to −13.6%.\n\n━━━━━━━━━━\n\nThe pension plan pays the accrued rights of people under 50 into the national fund as capital: $123 billion at the central scenario. In time, it guarantees 70% of the median income to a minimum-wage worker.\n\n━━━━━━━━━━\n\nThe low and central scenarios meet the market constraints. The high scenario does not: a safeguard clause of $22.2 billion a year of savings restores them from year 3.\n\n━━━━━━━━━━\n\nThe full file, with its tables and its assumptions.",
+  "voirAussi": [
+    {
+      "titre": "Programme de l’impôt négatif",
+      "href": "#/politique/a/programme-impot-negatif"
+    },
+    {
+      "titre": "Programme de la carte santé",
+      "href": "#/politique/a/programme-carte-sante"
+    },
+    {
+      "titre": "Un bon d’éducation pour chaque enfant",
+      "href": "#/politique/a/programme-bon-education"
+    },
+    {
+      "titre": "Programme de la fin de l’impôt sur les sociétés",
+      "href": "#/politique/a/programme-impot-entreprises"
+    },
+    {
+      "titre": "Programme d’immigration",
+      "href": "#/politique/a/programme-immigration"
+    },
+    {
+      "titre": "Programme du criminel payeur",
+      "href": "#/politique/a/programme-criminel-payeur"
+    },
+    {
+      "titre": "Programme de refonte des retraites",
+      "href": "#/politique/a/programme-retraites"
+    },
+    {
+      "titre": "État actuel des comptes publics au Québec",
+      "href": "#/politique/a/comptes-publics-quebec"
+    },
+    {
+      "titre": "Notre budget pour la France",
+      "href": "#/politique/a/notre-budget-france"
+    }
+  ]
+}

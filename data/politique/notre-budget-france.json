@@ -1,0 +1,383 @@
+{
+  "id": "notre-budget-france",
+  "titre": "Notre budget pour la France",
+  "chapeau": "Notre budget pour la France réunit sept programmes chiffrés : éducation, santé, impôt négatif, entreprises, criminel payeur, immigration et retraites. Au centre, le déficit de la première année tombe de 157,1 à 3,5 milliards d’euros. Les scénarios bas et central tiennent les contraintes de marché. Le scénario haut ne les tient pas, et une clause de sauvegarde chiffrée les rétablit.",
+  "date": "2026-12-11",
+  "rubrique": "Politique · Budget",
+  "image": {
+    "url": "data/politique/images/comptes-publics-france.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_75012_Pont_de_Bercy_Minist%C3%A8re_des_Finances_20100801.jpg",
+    "alt": "Le pont de Bercy et les bâtiments du ministère des Finances, à Paris, en 2010.",
+    "credit": "besopha (Flickr), Wikimedia Commons, image redimensionnée",
+    "licence": "CC BY-SA 2.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+  },
+  "sections": [
+    {
+      "titre": "Le déficit tombe à 3,5 milliards d’euros dès la première année",
+      "paragraphes": [
+        "Sans réforme, le déficit public de la première année atteindrait 157,1 milliards d’euros, soit 5,2 % du PIB. Avec les sept programmes, au centre, il tombe à 3,5 milliards, soit 0,12 % du PIB.",
+        "La cible baisse de 4,65 % à 3 % du PIB entre l’année 1 et l’année 5. Au centre, le déficit reste sous cette cible chaque année. Il vaut 1,25 % du PIB en année 5 et 2,23 % en année 10, sans jamais dépasser 2,38 %.",
+        "La dette publique passe de 115,7 % du PIB au départ à 112,4 % en année 1. Elle tombe à 95,4 % en année 10, puis à 83,9 % en année 40.",
+        "Le taux total de prélèvement part de 49,0 % et reste à ce niveau dix ans. Il baisse ensuite jusqu’à 44,0 % en année 20 et 31,0 % en année 40.",
+        "Les scénarios bas et central tiennent les contraintes de marché sans aucune clause. Le scénario haut ne les tient pas, et une clause de sauvegarde chiffrée les rétablit dès l’année 3.\n| Scénario | Taux total, année 1 | Déficit, année 1 (% du PIB) | Dette maximale (% du PIB) | Dette en année 40 (% du PIB) | Contraintes sans clause |\n|---|---|---|---|---|---|\n| Bas | 41,0 % | 1,70 % | 113,7 % | 84,6 % | tenues |\n| Central | 49,0 % | 0,12 % | 112,4 % | 83,9 % | tenues |\n| Haut | 49,5 % | 4,51 % | 284,1 % | 283,8 % | non tenues, 39 années sur 40 |"
+      ]
+    },
+    {
+      "titre": "Sept programmes, un seul budget",
+      "paragraphes": [
+        "Chaque programme a son chiffrage. Le budget les additionne une seule fois et corrige les doubles comptes.\n– L’éducation : un bon d’éducation suit chaque élève, et les écoles sont vendues puis louées.\n– La santé : une carte santé paie les soins, et les hôpitaux sont vendus.\n– L’impôt négatif : un taux unique de 25 % remplace l’impôt sur le revenu, la CSG, la CRDS, le prélèvement forfaitaire unique et les cotisations sociales.\n– Les entreprises : l’impôt sur les sociétés devient un crédit pour les actionnaires résidents, et les aides disparaissent.\n– Le criminel payeur : une amende s’ajoute à la peine, les détenus travaillent à l’extérieur, et les prisons sont vendues.\n– L’immigration : l’expulsion passe d’abord, et la prison attend ceux que leur pays refuse de reprendre.\n– Les retraites : les droits des moins de 40 ans sont convertis en capital, et un minimum garantit 70 % du revenu médian.",
+        "Le tableau résume l’effet de chaque programme sur le solde, au centre, en milliards d’euros par an. Un chiffre positif améliore le solde. Les montants, arrondis au dixième, suivent le PIB, alors que les chiffrages sont en euros de 2025. Chaque fiche ci-dessous détaille les recettes, les dépenses et le solde du programme.",
+        "La contribution de transition, qui porte le taux de 25 % à 49,0 %, est rangée avec les retraites : elle paie les pensions. Les intérêts de la dette ne dépendent d’aucun programme, car ils suivent la dette. Ajouté au solde sans réforme des tableaux de postes, soit −153,1 milliards, le total de l’année 1 donne −3,5 milliards.\n| Effet sur le solde (Md€ par an, centre) | Année 1 | Année 10 | Année 40 |\n|---|---|---|---|\n| Éducation | −2,4 | 0,0 | 0,0 |\n| Santé | −14,5 | −15,9 | −21,4 |\n| Impôt négatif | −216,0 | −237,8 | −346,5 |\n| Entreprises | +15,8 | −76,7 | −103,3 |\n| Criminel payeur | 0,0 | +0,2 | +0,6 |\n| Immigration | −2,5 | −12,8 | −16,2 |\n| Retraites (avec la contribution de transition) | +373,2 | +465,6 | +635,4 |\n| Intérêts de la dette | −4,0 | −28,9 | −22,0 |\n| Total | +149,6 | +93,7 | +126,6 |"
+      ]
+    },
+    {
+      "titre": "Éducation : le bon suit l’élève, les écoles sont vendues puis louées",
+      "paragraphes": [
+        "Le bon d’éducation paie les écoles à la place de l’État, et il suit chaque élève. Sa valeur de base est de 5 652 euros au premier degré et de 6 361 au collège. Elle atteint 7 936 euros au lycée général et 8 771 au lycée professionnel.",
+        "Les écoles sont vendues, puis elles paient leur loyer sur ce même bon, qui ne monte pas. Le budget place la vente en année 3 : elle rapporte 97,0 milliards d’euros et réduit la dette des collectivités. Le programme l’étale sur douze ans.",
+        "Le programme seul fait gagner 2,95 milliards par an aux collectivités, de 2,28 à 3,19 selon le scénario. Ce gain est l’intérêt de la dette que la vente rembourse, et il leur revient. Le budget ne le compte pas une seconde fois, car la dette le porte déjà.",
+        "Il reste un fonds de transition de 4,8 milliards sur trois ans, pour passer au bon. C’est une dépense d’enseignement : 2,4 milliards l’année 1, 1,6 l’année 2 et 0,8 l’année 3. Après, le budget ne compte plus rien pour l’éducation, alors que le programme ajoute une dépense publique, dite plus bas.",
+        "Les pensions des enseignants transférés restent dans les retraites acquises. Le budget retire donc de l’éducation le gain de 0,95 milliard que donnerait un adossement à une caisse.\nLe programme du bon d’éducation ajoute une dépense publique de 4,98 milliards d’euros par an, de 4,12 à 5,90, qui remplace la dépense des familles. Avec les intérêts économisés, elle pèse 0,07 point de PIB sur le déficit en régime établi, et 0,18 point au plus à l’année 5. Il étale la vente sur douze ans (3 %, 7 %, puis 10 % par an, et 15 % aux années 11 et 12) et la dette baisse de 1,8 point de PIB à l’année 14. Le budget ne lit pas ce profil : sa ligne Éducation est nulle dès l’année 4. Avec le profil du programme, le budget central tient encore les contraintes : le déficit reste sous 2,3 % du PIB et la dette baisse chaque année. Mais le taux monterait d’un demi-point, à 49,5 % l’année 1, 44,5 % en année 20 et 31,5 % en année 40, et la dette serait de 81,5 % en année 40. Le plafond de 49,5 % laisse la place à cet écart, déclaré ici.\n| Milliards d’euros par an, au centre, avec la croissance du PIB | Année 1 | Année 10 | Année 40 |\n|---|---|---|---|\n| Recettes (variation) | 0,0 | 0,0 | 0,0 |\n| Dépenses (variation) | +2,4 | 0,0 | 0,0 |\n| Solde (effet) | −2,4 | 0,0 | 0,0 |"
+      ]
+    },
+    {
+      "titre": "Santé : la carte santé coûte plus qu’elle n’économise",
+      "paragraphes": [
+        "La carte santé paie les soins au tarif de référence de l’État, et un chèque est versé aux personnes sous leur seuil. Avec la transition du personnel et la majoration pour dépendance, il coûte 18,8 milliards d’euros de plus par an au centre, de 0,0 en bas à 34,5 en haut. Ce montant ne compte pas 1,6 milliard de fraude, de contrôles, de soins renoncés et de lignes ajoutées (plateforme, handicap, soins sans consentement, Mayotte) : le budget les exclut, et le programme santé donne 20,4 milliards avec eux.",
+        "Dans le budget, la ligne de santé passe de 270,3 à 284,8 milliards l’année 1. La majoration pour dépendance, 4,9 milliards, est comptée avec l’impôt négatif et non ici.",
+        "La vente se fait en trois lots régionaux, aux années 1, 2 et 3. Les hôpitaux rapportent 58,9 milliards une seule fois, et les Ehpad, qui hébergent les personnes âgées dépendantes, 9,0 milliards.",
+        "La santé rembourse d’abord les dettes des hôpitaux et des Ehpad et le fonds du personnel. Il reste 26,5 milliards, qui vont au fonds de transition des retraites. Les mutuelles d’entreprise deviennent facultatives, et l’aide médicale de l’État disparaît.\n| Milliards d’euros par an, au centre, avec la croissance du PIB | Année 1 | Année 10 | Année 40 |\n|---|---|---|---|\n| Recettes (variation) | 0,0 | 0,0 | 0,0 |\n| Dépenses (variation) | +14,5 | +15,9 | +21,4 |\n| Solde (effet) | −14,5 | −15,9 | −21,4 |"
+      ]
+    },
+    {
+      "titre": "Impôt négatif : un taux unique de 25 % remplace les prélèvements",
+      "paragraphes": [
+        "Le taux unique de 25 % remplace l’impôt sur le revenu, la CSG, la CRDS, le prélèvement forfaitaire unique et toutes les cotisations. Il rapporte 383,6 milliards d’euros l’année 1, à la place de 759,0 milliards de prélèvements.",
+        "Les prestations sociales disparaissent, soit 200,5 milliards la première année dans le chiffrage du budget, et 197,9 après les choix du 11 décembre. L’impôt négatif verse la moitié de l’écart entre le revenu et le seuil de 16 044 euros. Il coûte 29,2 milliards dans le chiffrage du budget, et 33,7 après ces choix, hors majorations pour handicap (5,0) et dépendance (4,9). Les tableaux, qui suivent le PIB, donnent 387,5 ; 766,6 ; 202,5 et 39,5 milliards.",
+        "Tous les revenus du capital sont imposés au même taux, sans exonération. Les chèques santé et les bons d’éducation ne comptent pas dans le revenu de l’impôt négatif.",
+        "Le taux unique seul réduit le solde de 216,0 milliards la première année. La contribution de transition, rangée avec les retraites, rattrape cette perte.\n| Milliards d’euros par an, au centre, avec la croissance du PIB | Année 1 | Année 10 | Année 40 |\n|---|---|---|---|\n| Recettes (variation) | −379,1 | −416,2 | −585,4 |\n| Dépenses (variation) | −163,1 | −178,4 | −239,0 |\n| Solde (effet) | −216,0 | −237,8 | −346,5 |"
+      ]
+    },
+    {
+      "titre": "Entreprises : l’impôt sur les sociétés devient un crédit pour les actionnaires",
+      "paragraphes": [
+        "La société paie 25 % sur son bénéfice. Chaque actionnaire résident reçoit un crédit égal à sa part, et il est remboursé s’il est sous le seuil de l’impôt négatif. Pour un résident, il n’y a donc qu’une seule imposition, chez la personne.",
+        "Le bénéfice attribué est un revenu comme un autre. La contribution de transition s’y applique au taux de l’année, alors que le crédit de 25 % reste fixe. Chaque point de contribution rapporte environ 1,08 milliard d’euros de plus au centre.",
+        "Un actionnaire non résident n’a pas de crédit, et ses 25 % sont définitifs. Aucune retenue de plus ne frappe les dividendes. Les enveloppes d’épargne, comme l’assurance-vie, reçoivent le crédit en entier, et le retrait est imposé au taux unique.",
+        "Au régime complet, l’intégration coûte 30,2 milliards par an au centre, 24,7 en bas et 36,4 en haut. Elle est complète dès l’année 1. Un calendrier plus lent ne baisserait le taux de départ que d’un demi-point.",
+        "Les impôts de production et la TICPE routière, la taxe sur les carburants routiers, disparaissent par dixièmes sur dix ans. Les collectivités reçoivent une fraction de TVA égale à ce qu’elles perdent, sur le modèle de la CVAE en 2023. La TVA, les taxes foncières, les accises et les taxes sur les contrats d’assurance restent.",
+        "Les aides et subventions aux entreprises, 49,5 milliards l’année 1 (50,0 dans les tableaux, qui suivent le PIB), sont supprimées. La garantie des salaires en cas de faillite, l’AGS, est remplacée par une assurance privée obligatoire. L’État n’y dépense rien.",
+        "Le solde des entreprises passe de +15,7 milliards l’année 1 à −69,4 milliards à partir de l’année 10, en euros de 2025. Il atteint −40,4 en bas et −89,9 en haut. L’intégration en représente −30,2.\n| Milliards d’euros par an, au centre, avec la croissance du PIB | Année 1 | Année 10 | Année 40 |\n|---|---|---|---|\n| Recettes (variation) | −34,9 | −139,5 | −188,1 |\n| Dépenses (variation) | −50,8 | −62,9 | −84,7 |\n| Solde (effet) | +15,8 | −76,7 | −103,3 |"
+      ]
+    },
+    {
+      "titre": "Criminel payeur : amendes, travail à l’extérieur et prisons vendues",
+      "paragraphes": [
+        "Chaque condamné paie une amende qui s’ajoute à sa peine. Elle ne descend jamais sous le barème de gravité, et elle monte avec la richesse du condamné.",
+        "Au centre, 21 012 détenus travaillent dehors, chez de vrais employeurs, et reviennent chaque soir en prison. Le solde de l’État est de −0,32 milliard d’euros l’année 1. Il atteint +0,50 milliard par an en régime permanent, de −0,07 à +1,06 selon les hypothèses.",
+        "Les prisons sont vendues au prix du marché, puis gérées par un exploitant privé payé à la journée de détention, soit 129,33 euros. La vente rapporte 5,2 milliards nets sur dix ans, après le rachat des contrats de partenariat. La privatisation dégage 0,31 milliard l’année 1, hors intérêts et pensions.",
+        "L’État garde l’inspection et les sanctions. Les pensions des agents transférés restent dans les retraites acquises, ce qui retire 0,43 milliard de coût du chiffrage pénal.\n| Milliards d’euros par an, au centre, avec la croissance du PIB | Année 1 | Année 10 | Année 40 |\n|---|---|---|---|\n| Recettes (variation) | +0,35 | +0,67 | +1,33 |\n| Dépenses (variation) | +0,37 | +0,49 | +0,72 |\n| Solde (effet) | −0,02 | +0,17 | +0,61 |"
+      ]
+    },
+    {
+      "titre": "Immigration : l’expulsion d’abord, dix ans de prison pour ceux que leur pays refuse",
+      "paragraphes": [
+        "Un sans-papiers est d’abord expulsé vers son pays d’origine. Ceux que leur pays refuse de reprendre vont dix ans en prison, au régime à bas risque. Ils travaillent à l’extérieur et remboursent leur coût.",
+        "Au centre, le solde annuel est de −2,4 milliards d’euros l’année 1 et de −11,6 milliards l’année 10. Il se stabilise ensuite autour de −10,9 milliards.",
+        "Le scénario haut lit l’hypothèse prudente : beaucoup de pays refusent de reprendre leurs ressortissants. Le solde atteint alors −63,1 milliards l’année 10, puis −67,4 milliards à partir de l’année 20. Dans le scénario bas, il reste positif.",
+        "Le solde réunit l’État, la sécurité sociale et les départements. L’aide médicale de l’État et l’aide aux demandeurs d’asile sont déjà comptées avec la santé et l’impôt négatif. Les détenus de l’immigration et ceux du pénal forment deux populations distinctes.\n| Milliards d’euros par an, au centre, avec la croissance du PIB | Année 1 | Année 10 | Année 40 |\n|---|---|---|---|\n| Recettes (variation) | 0,0 | 0,0 | 0,0 |\n| Dépenses (variation) | +2,5 | +12,8 | +16,2 |\n| Solde (effet) | −2,5 | −12,8 | −16,2 |"
+      ]
+    },
+    {
+      "titre": "Retraites : coupure à 40 ans et minimum à 70 % du revenu médian",
+      "paragraphes": [
+        "Les retraités et les actifs de 40 ans ou plus gardent leur pension, indexée sur les prix. Les droits acquis des moins de 40 ans sont versés en capital dans leur compte du fonds national, en 30 annuités. Ce capital vaut 651 milliards d’euros au centre, de 345 en bas à 1 199 en haut.",
+        "Le budget paie 392,9 milliards de pensions l’année 1 et 29,1 milliards d’annuités au fonds. Les pensions tombent à 373,4 milliards en année 10 et à 90,1 milliards en année 40.",
+        "Une contribution de transition finance ces pensions. Elle vaut le taux total moins 25 points, soit 24,0 points l’année 1 au centre. Elle s’applique aussi au bénéfice attribué aux actionnaires résidents. Les retraités la paient comme tout revenu : aucune pension n’est réduite, mais leur revenu net baisse.",
+        "La cotisation au fonds national est obligatoire, et son minimum garantit 70 % du revenu médian, soit 18 718 euros par an. Le taux minimal calculé est de 14,35 % du revenu, arrondi au palier de 14,5 %. La cotisation commence plus bas et monte à mesure que la contribution baisse.",
+        "Pendant la transition, la charge totale d’un actif ne dépasse jamais la charge actuelle. Mesurée sur l’actif au revenu moyen, elle est de 41,1 % l’année 1, contre 41,3 % aujourd’hui. Une fois la transition passée, le minimum s’applique à tous.",
+        "Les salariés au salaire minimum qui entrent dans l’emploi à partir de l’année 26 reçoivent au moins 70 % du revenu médian. Cette date est l’année 12 en bas et l’année 54 en haut. La transition finit en année 52 au centre.",
+        "Les générations déjà en activité cotisent moins que le minimum pendant la transition, et l’impôt négatif complète leur retraite jusqu’au seuil de pauvreté. Au pic, ce complément coûte 5,3 milliards par an au centre, de 1,7 à 11,3. Le budget ne le compte pas.",
+        "Un complément qui garantirait aussi 70 % du revenu médian à ces générations est chiffré, mais non retenu. L’impôt négatif reste le filet unique, le coût pour l’État reste nul, et la règle est la même au Québec.\n| Milliards d’euros par an, au centre, avec la croissance du PIB | Année 1 | Année 10 | Année 40 |\n|---|---|---|---|\n| Recettes (variation) | +398,1 | +433,9 | +140,3 |\n| Dépenses (variation) | +24,9 | −31,7 | −495,1 |\n| Solde (effet) | +373,2 | +465,6 | +635,4 |"
+      ]
+    },
+    {
+      "titre": "Le taux total baisse de 49,0 % à 31,0 % en quarante ans",
+      "paragraphes": [
+        "Les contraintes de marché fixent trois règles. Le déficit ne dépasse pas son niveau actuel, soit 5,07 % du PIB. Il descend à 3 % du PIB en cinq ans au plus. La dette, à partir de 115,7 % du PIB, ne monte pas d’une année sur l’autre.",
+        "Le taux de transition est le taux unique augmenté d’une contribution. Le taux total est plafonné au prélèvement actuel, soit 49,5 %. Au centre, il part de 49,0 % et reste à ce niveau dix ans. Il passe à 44,0 % en année 20, à 37,5 % en année 30 et à 31,0 % en année 40.",
+        "Au centre, le taux ne revient pas à 25 % en cent ans. L’excédent de long terme disparaît en grande partie avec la perte permanente des entreprises, soit 69,4 milliards d’euros par an, ou 2,3 % du PIB. Même en année 100, le taux minimal reste de 27,6 %.",
+        "Dans le scénario bas, le taux part de 41,0 %, tombe à 35,0 % en année 20 et atteint 25,0 % en année 35. Sans le plafond, les contraintes demanderaient dès le départ 41,0 % en bas, 49,0 % au centre et 63,5 % en haut.",
+        "Les paliers du taux ne remontent pas. Une clause de sécurité gèle leur baisse si les contraintes cassent. Le calendrier central, appliqué au scénario haut, les casse 40 années sur 40. Appliqué au scénario bas, il les tient.",
+        "Sans l’éducation, les entreprises, le pénal et l’immigration, le taux serait de 46,5 % l’année 1, avec un retour à 25 % en année 43. Ces quatre programmes ajoutent donc 2,5 points au taux de départ. Cette trajectoire est celle du chiffrage fiscal avant les choix du 11 décembre. Avec ces choix, que lit le programme de l’impôt négatif, elle est de 46,0 % à l’année 8, 40,0 % en année 20, 33,0 % en année 30 et 26,0 % en année 40, avec un déficit de 2,79 % du PIB l’année 1 et une dette de 96,8 % en année 40. Les deux colonnes figurent dans le tableau annuel."
+      ]
+    },
+    {
+      "titre": "Le scénario haut ne tient pas : la clause de sauvegarde",
+      "paragraphes": [
+        "Dans le scénario haut, 39 années sur 40 sont hors contraintes. Le taux plafonne à 49,5 % dès l’année 1, le déficit atteint 4,51 % du PIB, et la dette monte jusqu’à 284 % du PIB.",
+        "Ce scénario suppose un taux de conversion des droits de 1,5 %, soit 1 199 milliards d’euros de capital converti. Il retient aussi les hypothèses les plus défavorables de chaque programme. La loi fixe le taux de conversion à 2 % pour trente ans. Cette parade ne suffit pas seule : 59 années sur 60 restent hors contraintes avec elle.",
+        "Aucun calendrier d’intégration de 1 à 40 ans ne répare le scénario haut. Sans immigration, l’intégration immédiate casse encore 34 années. Avec l’immigration lue dans son hypothèse prudente, sans intégration, 39 années cassent. Aucune part du crédit, par pas de 5 %, ne tient les contraintes.",
+        "La clause de sauvegarde applique quatre règles.\n– Le taux total est plafonné à 49,5 %, et la baisse des paliers est gelée tant que les contraintes ne tiennent pas.\n– Le fonds de transition, 54,0 milliards dans ce scénario, est tiré en premier.\n– Une loi de finances rectificative d’économies s’applique après deux ans, donc dès l’année 3.\n– Aucune pension et aucun droit converti n’est réduit.",
+        "Les économies nécessaires valent 6,75 % du PIB, soit 202 milliards d’euros par an en euros de 2025. Elles courent de l’année 3 à l’année 54 et représentent 11,8 % de la dépense publique de 2025. Avec elles, les trois contraintes tiennent dès l’année 3, et la dette maximale tombe de 284 % à 118 % du PIB.",
+        "Le prix est un déficit de 4,51 % du PIB l’année 1, avec un taux de 49,5 %. Sans les économies, la dette atteindrait 2,8 fois le PIB, et aucun marché ne la financerait. Le coût de la clause fait l’objet d’un vote, jamais d’une pension réduite.\n| Scénario | Tient sans clause | Années hors contraintes | Taux, année 1 | Déficit, année 1 (% du PIB) | Dette maximale (% du PIB) | Économies (% du PIB) | Économies (Md€ par an) | Années d’application | Dette maximale avec clause | Années hors contraintes avec clause |\n|---|---|---|---|---|---|---|---|---|---|---|\n| Bas | oui | 0 | 41,0 % | 1,70 % | 114 % | 0,00 % | 0 | — | 114 % | aucune |\n| Central | oui | 0 | 49,0 % | 0,12 % | 112 % | 0,00 % | 0 | — | 112 % | aucune |\n| Haut | non | 39 | 49,5 % | 4,51 % | 284 % | 6,75 % | 202 | 3 à 54 | 118 % | 2 |"
+      ]
+    },
+    {
+      "titre": "Les ventes et le fonds de transition de 128 milliards",
+      "paragraphes": [
+        "Les ventes rapportent une seule fois. Elles réduisent la dette, pas le déficit annuel.",
+        "Les écoles rapportent 97,0 milliards d’euros en année 3, et les prisons 5,2 milliards nets sur dix ans. Ces deux ventes réduisent la dette. Celles des hôpitaux et des Ehpad nourrissent le fonds de transition, après remboursement des dettes qui les accompagnent.",
+        "Le fonds de transition n’a qu’un seul montant : 128,0 milliards au centre, 222,1 en bas et 54,0 en haut. Il réunit le reste net des ventes de la santé, les réserves de l’Agirc-Arrco et le fonds de réserve pour les retraites, le FRR. Les participations de l’État, 34,0 milliards, ne sont pas vendues.",
+        "Le même montant sert au fiscal, aux retraites et au budget. Au centre, le fonds n’est jamais tiré : la dette baisse sans lui. Il reste un coussin, tiré avant tout autre levier. Le reste net de 26,5 milliards est calculé avant la part des communes (2,9) et les coûts ponctuels de la vente (2,9) : l’écart de 5,8 milliards est déclaré, et il ajoute au plus 0,1 point de PIB de dette. Avec un fonds réduit d’autant, un seul palier change d’un demi-point, à l’année 22 au centre et à l’année 24 au bas, et la clause du haut garde ses 202 milliards d’euros par an.\n| Élément du fonds (Md€) | Bas | Central | Haut |\n|---|---|---|---|\n| Reste net des ventes de la santé | 51,7 | 26,5 | 3,6 |\n| Réserves techniques de l’Agirc-Arrco | 150,0 | 86,5 | 43,0 |\n| Fonds de réserve pour les retraites (FRR) | 20,4 | 15,0 | 7,4 |\n| Total du fonds | 222,1 | 128,0 | 54,0 |\n| Pour mémoire : participations de l’État, non vendues | 100,0 | 34,0 | 20,0 |"
+      ]
+    },
+    {
+      "titre": "Recettes, dépenses et solde, avant et après",
+      "paragraphes": [
+        "Les montants « avant » reprennent les comptes de 2025, qui suivent le PIB. Les programmes sont chiffrés en euros de 2025.",
+        "Les recettes passent de 1 578,1 à 1 562,6 milliards d’euros la première année. En année 10, elles atteignent 1 604,9 milliards après réforme, contre 1 726,0 avant.",
+        "Les dépenses passent de 1 731,2 à 1 566,1 milliards la première année. En année 10, elles sont de 1 678,6 milliards, contre 1 893,4 avant.",
+        "Les pensions acquises passent de 397,0 à 392,9 milliards la première année, puis à 90,1 milliards en année 40.",
+        "Le solde passe de −157,1 milliards sans réforme à −3,5 milliards la première année. En année 10, il est de −73,7 milliards, contre −241,8. En année 40, il est de −99,1 milliards, contre −470,4.",
+        "Les tableaux de postes donnent un solde avant réforme de −153,1 milliards l’année 1. Ils gardent les intérêts de 2025, qui suivent le PIB. La trajectoire sans réforme, plus dégradée, sert de référence.",
+        "Pour 100 euros de recettes, la dépense passe de 109,7 à 100,2 euros la première année. L’emprunt couvre alors 0,2 euro, au lieu de 9,7."
+      ]
+    },
+    {
+      "titre": "Les leviers chiffrés, mais non retenus",
+      "paragraphes": [
+        "Deux leviers sont chiffrés et ne sont pas appliqués. Le premier vendrait les participations de l’État, 34 milliards d’euros de plus au fonds. Au centre, les contraintes tiennent déjà sans lui, et dans le scénario haut elles cassent toujours 39 années.",
+        "Le second sert de comparaison. Supprimer d’un coup la TICPE routière et les impôts de production coûterait 85,1 milliards l’année 1, au lieu de les supprimer par dixièmes. Cette suppression immédiate n’est pas retenue."
+      ]
+    },
+    {
+      "titre": "Les interactions corrigées, sans double compte",
+      "paragraphes": [
+        "Dix-sept interactions entre programmes sont corrigées, pour ne rien compter deux fois. Les cotisations patronales, les amendes, le coût de la journée de détention et le fonds de transition sont comptés une seule fois.",
+        "Quatre corrections pèsent sur le solde. Les intérêts sur le produit des ventes sont retirés, soit −3,11 milliards d’euros, car la dette les porte déjà. Les pensions des enseignants transférés retirent 0,95 milliard, et celles des agents pénitentiaires ajoutent 0,43 milliard. Le calendrier des entreprises, par dixièmes, améliore le solde de 85,09 milliards par rapport à une suppression d’un coup."
+      ]
+    },
+    {
+      "titre": "Ce qui ne change pas",
+      "paragraphes": [
+        "L’éducation et la santé restent financées, mais autrement : un bon d’éducation et une carte santé.",
+        "Les autres dépenses gardent leur montant, 539,4 milliards la première année. Elles comprennent la protection sociale gardée, la défense, les services généraux et les affaires économiques.",
+        "Les retraites déjà acquises restent versées, et aucun nouveau droit n’est créé. La protection de l’enfance reste un service public ordonné par le juge. Elle n’est pas une prestation.",
+        "La TVA, les taxes foncières et les accises restent en place, sauf la TICPE routière."
+      ]
+    },
+    {
+      "titre": "Ce que le chiffrage ne compte pas",
+      "paragraphes": [
+        "Le chiffrage laisse volontairement de côté plusieurs effets, et il les déclare.\n– L’éducation, les entreprises et le pénal suivent le PIB. Le chiffrage ne compte ni l’effet sur l’offre de travail, ni celui sur les prix, ni celui sur l’investissement.\n– Les taxes sur la masse salariale, 58,2 milliards d’euros, ne sont pas reversées en salaire, contrairement aux cotisations. Le chiffrage ne les compte qu’en sensibilité.\n– Le complément d’impôt négatif des retraités à carrière au salaire minimum n’entre pas dans le solde : 1,7, 5,3 ou 11,3 milliards au pic.\n– La reprise de 25 % au retrait des enveloppes d’épargne n’est pas comptée. Elle arrive après vingt ans ou plus, pour 2,2 milliards par an au plus.\n– Les ventes d’écoles et de prisons suivent un calendrier simplifié. Les gros travaux du pénal comptent dès l’année 1.\n– La journée de détention coûte 129,33 euros, pour l’amende comme pour la privatisation. Ce coût n’est pas recalculé après la privatisation.\n– Le programme du bon d’éducation ajoute une dépense publique de 4,98 milliards d’euros par an, et étale la vente sur douze ans. Le budget les ignore : avec eux, le taux central serait d’un demi-point plus haut (voir la section Éducation).\n– Le budget lit le chiffrage fiscal avant les choix du 11 décembre. Ces choix (rentes de réparation, revenus du capital, cantines) changent le solde de l’année 1 de −5,7 milliards d’euros au centre, de +5,1 en bas à −33,4 en haut, au taux de référence de 40 %.\n– Le surcoût de la santé exclut 1,6 milliard de fraude, de contrôles et de lignes ajoutées.",
+        "Sans renégociation des traités européens, le crédit dû aux dividendes venant d’autres pays de l’Union coûterait de 1,9 à 3,0 milliards par an, hors solde. Le programme prévoit cette renégociation."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Les chiffres de cette page viennent d’un chiffrage consolidé, généré le 11 décembre 2026. Un script reproductible le produit.",
+        "Il lit les chiffrages de l’éducation, de la santé, du fiscal, des entreprises, du pénal, de l’immigration et des retraites. Il lit aussi les décisions écrites et les registres des comptes publics.",
+        "Aucune recherche sur le web n’a été faite pour ce chiffrage. Le point de départ est le PIB de 2025, soit 2 991,1 milliards d’euros, et un déficit de 151,6 milliards.",
+        "Le script du budget passe 136 contrôles sur 136. Chaque chiffrage passe aussi ses propres contrôles, sans aucun échec.\n– Éducation : aucun échec.\n– Fiscal : 74 contrôles.\n– Santé : 387 contrôles.\n– Entreprises : 194 contrôles.\n– Pénal : 429 contrôles.\n– Immigration : 195 contrôles.\n– Retraites : 112 contrôles sur 112.",
+        "Une seconde exécution de la chaîne donne les mêmes résultats.",
+        "Sans l’éducation, les entreprises, le pénal et l’immigration, le moteur retrouve le déficit et la dette du plan du chiffrage fiscal, avant les choix du 11 décembre, sur cent ans. Ces choix donnent le plan consolidé du programme de l’impôt négatif, plus bas d’au plus un demi-point de taux : les deux trajectoires figurent dans le tableau annuel. Le chiffrage a trois scénarios : bas, central et haut. Le bas est le plus favorable au solde, et le haut le plus défavorable.",
+        "Plusieurs hypothèses n’ont pas de source publiée : les parts de détention, l’origine des dividendes, la part des enveloppes d’épargne et les fuites. Chacune a une valeur basse, centrale et haute. Les prix de vente des hôpitaux, des Ehpad, des écoles et des prisons sont aussi des fourchettes.",
+        "La qualification des 25 % de l’impôt de la société comme impôt d’imputation couvert par le pilier 2 de l’OCDE est l’hypothèse retenue. Le budget ne compte donc aucun impôt complémentaire à l’étranger.",
+        "Les textes publics listés ci-dessous servent de référence pour les comptes et les lois de finances."
+      ]
+    },
+    {
+      "titre": "Tableaux détaillés",
+      "paragraphes": [
+        "Les recettes, en milliards d’euros par an, au centre. Pour les taxes supprimées par étapes, la colonne « avant » donne la part supprimée l’année considérée. « Autres recettes » absorbe le reste.\n| Recettes | Année 1 avant | Année 1 après | Année 10 avant | Année 10 après | Année 40 avant | Année 40 après |\n|---|---|---|---|---|---|---|\n| Prélèvements remplacés (IR, CSG, CRDS, PFU, toutes les cotisations) | 766,6 | 0,0 | 838,4 | 0,0 | 1 130,0 | 0,0 |\n| Taux unique de 25 % (au-dessus du seuil, version Friedman) | 0,0 | 387,5 | 0,0 | 422,2 | 0,0 | 544,6 |\n| Contribution de transition (taux − 25 %) sur le revenu de l’assiette, affectée aux droits acquis | 0,0 | 372,0 | 0,0 | 405,3 | 0,0 | 130,7 |\n| Contribution de transition sur le bénéfice attribué aux actionnaires résidents (même taux, comme tout revenu) | 0,0 | 26,1 | 0,0 | 28,6 | 0,0 | 9,6 |\n| Impôt de 25 % payé par les sociétés (avant : IS, CSB, CEBGE) | 65,9 | 83,4 | 72,1 | 96,1 | 97,2 | 129,6 |\n| Intégration de Friedman : crédits imputables des résidents, taux unique sur le bénéfice attribué, fin de l’impôt séparé sur les dividendes, fuites (net, au calendrier retenu) | 0,0 | −29,4 | 0,0 | −33,4 | 0,0 | −45,0 |\n| Autres impôts et taxes sur les entreprises supprimés (dont TICPE routière) | 23,0 | 0,0 | 130,2 | 0,0 | 175,5 | 0,0 |\n| Amendes pénales (part de l’État, hors retenue sur l’impôt négatif) | 0,0 | 0,3 | 0,0 | 0,7 | 0,0 | 1,3 |\n| Autres recettes (TVA, accises gardées, taxes foncières, recettes non fiscales ; après : moins les rendements des actifs cédés) | 722,6 | 722,6 | 685,3 | 685,3 | 923,7 | 923,7 |\n| Total des recettes | 1 578,1 | 1 562,6 | 1 726,0 | 1 604,9 | 2 326,3 | 1 694,5 |",
+        "Les dépenses, en milliards d’euros par an, au centre. Pour la taxe sur la masse salariale, la colonne « avant » ne donne que la part supprimée l’année considérée.\n| Dépenses | Année 1 avant | Année 1 après | Année 10 avant | Année 10 après | Année 40 avant | Année 40 après |\n|---|---|---|---|---|---|---|\n| Pensions acquises (après : retraités et actifs de 40 ans ou plus ; plan retenu) | 397,0 | 392,9 | 434,2 | 373,4 | 585,2 | 90,1 |\n| Versements en capital au fonds national (droits acquis des moins de 40 ans, 30 annuités) | 0,0 | 29,1 | 0,0 | 29,1 | 0,0 | 0,0 |\n| Prestations sociales supprimées | 202,5 | 0,0 | 221,5 | 0,0 | 298,6 | 0,0 |\n| Impôt négatif (avec majorations handicap et dépendance, net de la retenue pénale) | 0,0 | 39,5 | 0,0 | 43,1 | 0,0 | 59,6 |\n| Santé (carte, chèques, vente des hôpitaux ; intérêts de la vente retirés) | 270,3 | 284,8 | 295,6 | 311,5 | 398,4 | 419,8 |\n| Enseignement (bon ; fonds de transition des années 1 à 3) | 151,1 | 153,5 | 165,3 | 165,3 | 222,7 | 222,7 |\n| Ordre et sécurité publics (prisons privatisées ; coûts du travail des détenus) | 53,6 | 54,0 | 58,7 | 59,1 | 79,1 | 79,8 |\n| Immigration, solde net (détention des refusés, éloignements, enfants, moins travail des détenus et économies d’asile et d’hébergement) | 0,0 | 2,5 | 0,0 | 12,8 | 0,0 | 16,2 |\n| Aides et subventions aux entreprises (dont dépenses fiscales) | 50,0 | 0,0 | 54,7 | 0,0 | 73,8 | 0,0 |\n| Taxes sur la masse salariale payées par les employeurs publics (flux interne) | 0,7 | 0,0 | 8,1 | 0,0 | 11,0 | 0,0 |\n| Intérêts de la dette | 66,5 | 70,4 | 72,7 | 101,6 | 98,0 | 120,0 |\n| Autres dépenses (protection sociale gardée, défense, services généraux, affaires économiques…) | 539,4 | 539,4 | 582,7 | 582,7 | 785,3 | 785,3 |\n| Écart de reconstitution du modèle fiscal | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |\n| Total des dépenses | 1 731,2 | 1 566,1 | 1 893,4 | 1 678,6 | 2 552,1 | 1 793,6 |",
+        "Le solde et la dette, pour l’ensemble des administrations publiques. Un chiffre négatif est un déficit.\n| Indicateur | Scénario | Année 1 avant | Année 1 après | Année 10 avant | Année 10 après | Année 40 avant | Année 40 après |\n|---|---|---|---|---|---|---|---|\n| Solde public (Md€) | bas | −155,2 | −51,5 | −219,6 | −92,0 | −406,8 | −72,2 |\n| Solde public (% du PIB) | bas | −5,12 % | −1,70 % | −6,45 % | −2,70 % | −8,11 % | −1,44 % |\n| Dette publique (% du PIB) | bas | 117,1 % | 113,7 % | 134,5 % | 101,1 % | 195,4 % | 84,6 % |\n| Taux total (taux unique + contribution) | bas | — | 41,0 % | — | 40,5 % | — | 25,0 % |\n| Solde public (Md€) | central | −157,1 | −3,5 | −241,8 | −73,7 | −470,4 | −99,1 |\n| Solde public (% du PIB) | central | −5,20 % | −0,12 % | −7,32 % | −2,23 % | −10,56 % | −2,22 % |\n| Dette publique (% du PIB) | central | 117,5 % | 112,4 % | 142,1 % | 95,4 % | 243,7 % | 83,9 % |\n| Taux total (taux unique + contribution) | central | — | 49,0 % | — | 49,0 % | — | 31,0 % |\n| Solde public (Md€) | haut | −159,0 | −135,8 | −265,0 | −359,3 | −553,0 | −287,1 |\n| Solde public (% du PIB) | haut | −5,28 % | −4,51 % | −8,26 % | −11,20 % | −13,99 % | −7,26 % |\n| Dette publique (% du PIB) | haut | 117,9 % | 115,7 % | 150,2 % | 156,2 % | 306,6 % | 283,8 % |\n| Taux total (taux unique + contribution) | haut | — | 49,5 % | — | 49,5 % | — | 49,5 % |",
+        "Le taux de transition année par année, avec le déficit, la dette et les pensions du scénario central. Les deux dernières colonnes donnent le taux sans l’éducation, les entreprises, le pénal et l’immigration : la première avant les choix du 11 décembre (plan du chiffrage fiscal, repris par le moteur), la seconde avec ces choix (plan consolidé du programme de l’impôt négatif).\n| Année | Bas | Central | Haut | Central : contribution | Central : déficit (% PIB) | Cible | Central : dette (% PIB) | Pensions acquises (Md€) | Sans les quatre programmes, avant les choix du 11 décembre (central) | Sans les quatre programmes, avec les choix du 11 décembre (central) |\n|---|---|---|---|---|---|---|---|---|---|---|\n| 1 | 41,0 % | 49,0 % | 49,5 % | 24,0 % | 0,12 % | 4,65 % | 112,4 % | 393 | 46,5 % | 46,5 % |\n| 2 | 41,0 % | 49,0 % | 49,5 % | 24,0 % | 0,48 % | 4,24 % | 109,6 % | 392 | 46,5 % | 46,5 % |\n| 3 | 41,0 % | 49,0 % | 49,5 % | 24,0 % | 0,77 % | 3,83 % | 104,0 % | 391 | 46,5 % | 46,5 % |\n| 4 | 41,0 % | 49,0 % | 49,5 % | 24,0 % | 0,97 % | 3,41 % | 101,9 % | 390 | 46,5 % | 46,5 % |\n| 5 | 41,0 % | 49,0 % | 49,5 % | 24,0 % | 1,25 % | 3,00 % | 100,1 % | 388 | 46,5 % | 46,5 % |\n| 6 | 41,0 % | 49,0 % | 49,5 % | 24,0 % | 1,52 % | 3,00 % | 98,7 % | 386 | 46,5 % | 46,5 % |\n| 7 | 41,0 % | 49,0 % | 49,5 % | 24,0 % | 1,79 % | 3,00 % | 97,6 % | 383 | 46,5 % | 46,5 % |\n| 8 | 41,0 % | 49,0 % | 49,5 % | 24,0 % | 2,05 % | 3,00 % | 96,7 % | 380 | 46,5 % | 46,0 % |\n| 9 | 40,5 % | 49,0 % | 49,5 % | 24,0 % | 2,14 % | 3,00 % | 96,0 % | 377 | 46,0 % | 45,5 % |\n| 10 | 40,5 % | 49,0 % | 49,5 % | 24,0 % | 2,23 % | 3,00 % | 95,4 % | 373 | 45,5 % | 45,5 % |\n| 11 | 40,0 % | 48,5 % | 49,5 % | 23,5 % | 2,26 % | 3,00 % | 94,9 % | 369 | 45,0 % | 45,0 % |\n| 12 | 39,5 % | 48,0 % | 49,5 % | 23,0 % | 2,28 % | 3,00 % | 94,4 % | 365 | 44,5 % | 44,5 % |\n| 13 | 39,0 % | 47,5 % | 49,5 % | 22,5 % | 2,29 % | 3,00 % | 93,9 % | 360 | 44,0 % | 44,0 % |\n| 14 | 38,5 % | 47,0 % | 49,5 % | 22,0 % | 2,31 % | 3,00 % | 93,5 % | 355 | 43,5 % | 43,5 % |\n| 15 | 38,0 % | 46,5 % | 49,5 % | 21,5 % | 2,32 % | 3,00 % | 93,1 % | 350 | 43,0 % | 43,0 % |\n| 16 | 37,5 % | 46,0 % | 49,5 % | 21,0 % | 2,34 % | 3,00 % | 92,7 % | 344 | 42,5 % | 42,5 % |\n| 17 | 37,0 % | 45,5 % | 49,5 % | 20,5 % | 2,35 % | 3,00 % | 92,3 % | 338 | 42,0 % | 42,0 % |\n| 18 | 36,0 % | 45,0 % | 49,5 % | 20,0 % | 2,36 % | 3,00 % | 91,9 % | 332 | 41,5 % | 41,5 % |\n| 19 | 35,5 % | 44,5 % | 49,5 % | 19,5 % | 2,36 % | 3,00 % | 91,6 % | 325 | 41,0 % | 41,0 % |\n| 20 | 35,0 % | 44,0 % | 49,5 % | 19,0 % | 2,37 % | 3,00 % | 91,3 % | 318 | 40,5 % | 40,0 % |\n| 21 | 34,5 % | 43,5 % | 49,5 % | 18,5 % | 2,38 % | 3,00 % | 91,0 % | 311 | 40,0 % | 39,5 % |\n| 22 | 34,0 % | 43,0 % | 49,5 % | 18,0 % | 2,38 % | 3,00 % | 90,7 % | 304 | 39,5 % | 39,0 % |\n| 23 | 33,5 % | 43,0 % | 49,5 % | 18,0 % | 2,11 % | 3,00 % | 90,2 % | 296 | 39,0 % | 38,5 % |\n| 24 | 32,5 % | 42,5 % | 49,5 % | 17,5 % | 2,11 % | 3,00 % | 89,6 % | 289 | 38,5 % | 38,0 % |\n| 25 | 32,0 % | 41,5 % | 49,5 % | 16,5 % | 2,19 % | 3,00 % | 89,2 % | 273 | 37,5 % | 37,0 % |\n| 26 | 31,0 % | 40,5 % | 49,5 % | 15,5 % | 2,29 % | 3,00 % | 88,9 % | 259 | 36,5 % | 36,5 % |\n| 27 | 30,5 % | 40,0 % | 49,5 % | 15,0 % | 2,13 % | 3,00 % | 88,4 % | 244 | 35,5 % | 35,5 % |\n| 28 | 29,5 % | 39,0 % | 49,5 % | 14,0 % | 2,26 % | 3,00 % | 88,1 % | 230 | 35,0 % | 34,5 % |\n| 29 | 29,0 % | 38,5 % | 49,5 % | 13,5 % | 2,14 % | 3,00 % | 87,6 % | 216 | 34,0 % | 34,0 % |\n| 30 | 28,5 % | 37,5 % | 49,5 % | 12,5 % | 2,30 % | 3,00 % | 87,3 % | 203 | 33,5 % | 33,0 % |\n| 31 | 27,0 % | 35,5 % | 49,5 % | 10,5 % | 2,29 % | 3,00 % | 87,1 % | 189 | 31,0 % | 31,0 % |\n| 32 | 26,5 % | 35,0 % | 49,5 % | 10,0 % | 2,23 % | 3,00 % | 86,7 % | 177 | 30,5 % | 30,5 % |\n| 33 | 26,0 % | 34,5 % | 49,5 % | 9,5 % | 2,18 % | 3,00 % | 86,4 % | 164 | 30,0 % | 29,5 % |\n| 34 | 25,5 % | 34,0 % | 49,5 % | 9,0 % | 2,14 % | 3,00 % | 86,0 % | 152 | 29,5 % | 29,0 % |\n| 35 | 25,0 % | 33,5 % | 49,5 % | 8,5 % | 2,11 % | 3,00 % | 85,6 % | 141 | 28,5 % | 28,5 % |\n| 36 | 25,0 % | 33,0 % | 49,5 % | 8,0 % | 2,10 % | 3,00 % | 85,2 % | 130 | 28,0 % | 28,0 % |\n| 37 | 25,0 % | 32,5 % | 49,5 % | 7,5 % | 2,11 % | 3,00 % | 84,8 % | 119 | 27,5 % | 27,5 % |\n| 38 | 25,0 % | 32,0 % | 49,5 % | 7,0 % | 2,13 % | 3,00 % | 84,4 % | 109 | 27,0 % | 27,0 % |\n| 39 | 25,0 % | 31,5 % | 49,5 % | 6,5 % | 2,17 % | 3,00 % | 84,1 % | 99 | 26,5 % | 26,5 % |\n| 40 | 25,0 % | 31,0 % | 49,5 % | 6,0 % | 2,22 % | 3,00 % | 83,9 % | 90 | 26,5 % | 26,0 % |",
+        "L’effet de chaque programme sur le solde, dans les trois scénarios, en milliards d’euros par an. Un chiffre positif améliore le solde. Les lignes sont arrondies au dixième, et leur somme peut différer du total de 0,1.\n| Effet sur le solde (Md€) | Bas, année 1 | Bas, année 10 | Bas, année 40 | Central, année 1 | Central, année 10 | Central, année 40 | Haut, année 1 | Haut, année 10 | Haut, année 40 |\n|---|---|---|---|---|---|---|---|---|---|\n| Éducation | −1,2 | 0,0 | 0,0 | −2,4 | 0,0 | 0,0 | −3,7 | 0,0 | 0,0 |\n| Santé | +2,8 | +3,2 | +4,7 | −14,5 | −15,9 | −21,4 | −27,9 | −29,7 | −36,6 |\n| Impôt négatif | −197,5 | −222,5 | −338,8 | −216,0 | −237,8 | −346,5 | −259,4 | −278,1 | −375,0 |\n| Entreprises | +34,6 | −45,9 | −67,7 | +15,8 | −76,7 | −103,3 | +1,7 | −96,4 | −118,8 |\n| Criminel payeur | +0,6 | +1,0 | +2,0 | 0,0 | +0,2 | +0,6 | −0,5 | −0,5 | −0,4 |\n| Immigration | +0,1 | +1,3 | +2,7 | −2,5 | −12,8 | −16,2 | −8,4 | −67,6 | −89,1 |\n| Retraites (avec la contribution de transition) | +264,4 | +362,5 | +585,6 | +373,2 | +465,6 | +635,4 | +321,3 | +383,5 | +863,6 |\n| Intérêts de la dette | −1,7 | −18,9 | −6,5 | −4,0 | −28,9 | −22,0 | −6,3 | −106,1 | −328,5 |\n| Rendement des actifs cédés | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | −1,9 | −1,9 |\n| Total | +102,1 | +80,5 | +182,0 | +149,6 | +93,7 | +126,6 | +16,8 | −196,7 | −86,7 |",
+        "Le calendrier de l’intégration. Tous les calendriers tiennent les contraintes en bas et au centre, et aucun ne les tient dans le scénario haut.\n| Calendrier de l’intégration | Faisable : bas / central / haut | Taux an 1 : bas / central / haut | Années hors contraintes, haut |\n|---|---|---|---|\n| Sans intégration (repère, avec l’immigration) | oui / oui / non | 40,5 % / 48,5 % / 49,5 % | 39 |\n| Intégration en 1 an (retenue) | oui / oui / non | 41,0 % / 49,0 % / 49,5 % | 39 |\n| Intégration en 3 ans | oui / oui / non | 41,0 % / 49,0 % / 49,5 % | 39 |\n| Intégration en 5 ans | oui / oui / non | 41,0 % / 49,0 % / 49,5 % | 39 |\n| Intégration en 10 ans | oui / oui / non | 40,5 % / 49,0 % / 49,5 % | 39 |\n| Intégration en 15 ans | oui / oui / non | 40,5 % / 49,0 % / 49,5 % | 39 |\n| Intégration en 20 ans | oui / oui / non | 40,5 % / 48,5 % / 49,5 % | 39 |\n| Intégration en 30 ans | oui / oui / non | 40,5 % / 48,5 % / 49,5 % | 39 |\n| Intégration en 40 ans | oui / oui / non | 40,5 % / 48,5 % / 49,5 % | 39 |",
+        "Les quatre programmes ajoutés, au centre, en milliards d’euros de 2025, avant la croissance du PIB. La colonne des ventes ne compte pas dans le solde annuel.\n| Année | Entreprises (fin de l’impôt sur les sociétés) | dont intégration | Éducation | Pénal : amendes | Pénal : prisons | Immigration | Total | Ventes qui réduisent la dette |\n|---|---|---|---|---|---|---|---|---|\n| 1 | +15,69 | −29,09 | −2,42 | −0,316 | +0,314 | −2,44 | +10,83 | 0,52 |\n| 2 | +6,23 | −29,22 | −1,61 | −0,274 | +0,311 | −5,47 | −0,82 | 0,52 |\n| 3 | −3,22 | −29,34 | −0,81 | −0,231 | +0,308 | −7,02 | −10,97 | 97,55 |\n| 4 | −12,68 | −29,47 | 0,00 | −0,188 | +0,297 | −7,99 | −20,56 | 0,52 |\n| 5 | −22,13 | −29,59 | 0,00 | −0,145 | +0,286 | −8,86 | −30,85 | 0,52 |\n| 10 | −69,41 | −30,22 | 0,00 | +0,069 | +0,230 | −11,61 | −80,72 | 0,52 |\n| 20 | −69,41 | −30,22 | 0,00 | +0,498 | +0,194 | −10,88 | −79,60 | 0,00 |\n| 30 | −69,41 | −30,22 | 0,00 | +0,498 | +0,194 | −10,88 | −79,60 | 0,00 |\n| 40 | −69,41 | −30,22 | 0,00 | +0,498 | +0,194 | −10,88 | −79,60 | 0,00 |",
+        "Le solde des entreprises, années 1 à 10, en milliards d’euros de 2025. Il baisse parce que la TICPE routière et les impôts de production disparaissent par dixièmes.\n| Année | Bas | Central | Haut |\n|---|---|---|---|\n| 1 | +34,2 | +15,7 | +1,7 |\n| 2 | +25,9 | +6,2 | −8,5 |\n| 3 | +17,6 | −3,2 | −18,6 |\n| 4 | +9,3 | −12,7 | −28,8 |\n| 5 | +1,0 | −22,1 | −39,0 |\n| 6 | −7,2 | −31,6 | −49,2 |\n| 7 | −15,5 | −41,0 | −59,3 |\n| 8 | −23,8 | −50,5 | −69,5 |\n| 9 | −32,1 | −60,0 | −79,7 |\n| 10 | −40,4 | −69,4 | −89,9 |",
+        "Le solde annuel de l’immigration, en milliards d’euros de 2025. Le scénario haut lit l’hypothèse prudente.\n| Scénario | Année 1 | Année 10 | Année 20 et après |\n|---|---|---|---|\n| Bas | +0,1 | +1,1 | +1,6 |\n| Central | −2,4 | −11,6 | −10,9 |\n| Haut | −8,4 | −63,1 | −67,4 |",
+        "Le solde du pénal : amendes et travail à l’extérieur, en millions d’euros. Les trois lignes suivent les hypothèses prudente, centrale et favorable du chiffrage pénal.\n| Hypothèse | Année 1 | Régime permanent |\n|---|---|---|\n| Prudente | −681,5 | −69,7 |\n| Centrale | −316,4 | +498,1 |\n| Favorable | +127,6 | +1 062,2 |",
+        "Les retraites en chiffres, en France.\n| Élément | Bas | Central | Haut |\n|---|---|---|---|\n| Capital converti en comptes du fonds national (Md€) | 345 | 651 | 1 199 |\n| Fonds de transition (Md€) | 222,1 | 128,0 | 54,0 |\n| Année où les entrants au salaire minimum atteignent 70 % du revenu médian | 12 | 26 | 54 |\n| Fin de la transition (année) | 50 | 52 | 54 |\n| Complément d’impôt négatif au pic, non compté dans le budget (Md€ par an) | 1,7 | 5,3 | 11,3 |",
+        "Les leviers chiffrés, ajoutés un par un au plan. Aucun n’est retenu.\n| Levier | Gain année 1 (Md€) | Gain année 5 (Md€) | Cumul sur 40 ans (Md€) | Central : faisable, taux année 1, année à 25 % | Haut : faisable (années hors contraintes), taux année 1 | Bas : année à 25 % |\n|---|---|---|---|---|---|---|\n| Vendre les participations de l’État (APE), qui s’ajouteraient au fonds | +34 (fonds) | 0,0 | 0 | oui, 49,0 %, après l’année 100 | non (39), 49,5 % | 35 |\n| Pour comparaison, non retenu : supprimer d’un coup la TICPE routière et les impôts de production | −85,1 | −47,3 | −425 | oui, 49,5 %, après l’année 100 | non (40), 49,5 % | 35 |",
+        "Pour 100 euros de recettes publiques, au centre. L’écart de reconstitution du modèle fiscal est inclus dans « autres dépenses ».\n| Pour 100 € de recettes, € dépensés en | Année 1 avant | Année 1 après | Année 10 avant | Année 10 après | Année 40 avant | Année 40 après |\n|---|---|---|---|---|---|---|\n| Pensions acquises (après : retraités et actifs de 40 ans ou plus ; plan retenu) | 25,2 | 25,1 | 25,2 | 23,3 | 25,2 | 5,3 |\n| Versements en capital au fonds national (droits acquis des moins de 40 ans, 30 annuités) | 0,0 | 1,9 | 0,0 | 1,8 | 0,0 | 0,0 |\n| Prestations sociales supprimées | 12,8 | 0,0 | 12,8 | 0,0 | 12,8 | 0,0 |\n| Impôt négatif (avec majorations handicap et dépendance, net de la retenue pénale) | 0,0 | 2,5 | 0,0 | 2,7 | 0,0 | 3,5 |\n| Santé (carte, chèques, vente des hôpitaux ; intérêts de la vente retirés) | 17,1 | 18,2 | 17,1 | 19,4 | 17,1 | 24,8 |\n| Enseignement (bon ; fonds de transition des années 1 à 3) | 9,6 | 9,8 | 9,6 | 10,3 | 9,6 | 13,1 |\n| Ordre et sécurité publics (prisons privatisées ; coûts du travail des détenus) | 3,4 | 3,5 | 3,4 | 3,7 | 3,4 | 4,7 |\n| Immigration, solde net (détention des refusés, éloignements, enfants, moins travail des détenus et économies d’asile et d’hébergement) | 0,0 | 0,2 | 0,0 | 0,8 | 0,0 | 1,0 |\n| Aides et subventions aux entreprises (dont dépenses fiscales) | 3,2 | 0,0 | 3,2 | 0,0 | 3,2 | 0,0 |\n| Taxes sur la masse salariale payées par les employeurs publics (flux interne) | 0,0 | 0,0 | 0,5 | 0,0 | 0,5 | 0,0 |\n| Intérêts de la dette | 4,2 | 4,5 | 4,2 | 6,3 | 4,2 | 7,1 |\n| Autres dépenses (protection sociale gardée, défense, services généraux, affaires économiques…) | 34,2 | 34,5 | 33,8 | 36,3 | 33,8 | 46,3 |\n| Dépense totale pour 100 € de recettes | 109,7 | 100,2 | 109,7 | 104,6 | 109,7 | 105,8 |\n| dont financé par l’emprunt (déficit) | 9,7 | 0,2 | 9,7 | 4,6 | 9,7 | 5,8 |",
+        "Les interactions corrigées sans double compte. Un signe + améliore le solde consolidé, et un signe − le dégrade. Les effets sont donnés pour l’année 1, sauf les intérêts sur les ventes, donnés en régime établi.\n| Interaction | Traitement retenu | Effet année 1 (Md€) |\n|---|---|---|\n| Cotisations patronales | Comptées une fois, dans le programme de l’impôt négatif | 0,00 |\n| Taxes sur la masse salariale | Gardées ; non reversées en salaire (sensibilité seulement) | 0,00 |\n| Retenue pénale sur l’impôt négatif | Comptée une fois, en moindre dépense d’impôt négatif | 0,00 |\n| Pensions des enseignants transférés | Retirées de l’éducation ; déjà dans les retraites acquises | −0,95 |\n| Pensions des personnels hospitaliers | Inchangées ; déjà honorées | 0,00 |\n| Pensions des agents pénitentiaires transférés | Retirées du pénal ; déjà dans les retraites acquises | +0,43 |\n| Fonds de transition | Un seul montant, 128,0 Md€ au centre, compté une fois | 0,00 |\n| Amendes, travail à l’extérieur, privatisation totale des prisons | Recettes et coûts comptés une fois, sans recouvrement | 0,00 |\n| Coût de la journée de détention | 129,33 euros partout | 0,00 |\n| Intérêts sur le produit des ventes | Retirés des soldes : la dette les porte déjà | −3,11 |\n| Fonds de transition du personnel | Annuité gardée ; produit entier au fonds ou à la dette | 0,00 |\n| Taxes d’assurance et AGS | Taxes gardées ; AGS remplacée par une assurance privée | 0,00 |\n| Calendrier des entreprises | Par dixièmes sur dix ans, au lieu d’un coup l’année 1 | +85,09 |\n| Fin de l’impôt séparé sur les dividendes | Retire une fois 25 % des dividendes (−12,1 Md€) | 0,00 |\n| Intégration : calendrier | Crédit porté à sa valeur complète dès l’année 1 | 0,00 |\n| Immigration et pénal | Populations disjointes ; aucune ligne commune | 0,00 |\n| Immigration, santé et impôt négatif | AME, ADA et aide sociale comptées une fois | 0,00 |"
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Projet de loi de finances pour 2026, texte définitif (texte adopté n° 227 rect.)",
+      "auteur": "Assemblée nationale",
+      "date": "2 février 2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0227_texte-adopte-seance.pdf"
+    },
+    {
+      "titre": "Projet de loi de finances pour 2027 (n° 3210) : article liminaire, état B, états C et D et tableau d’équilibre",
+      "auteur": "Assemblée nationale",
+      "date": "enregistré le 1er octobre 2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17b3210_projet-loi.pdf"
+    },
+    {
+      "titre": "Rapport fait au nom de la commission des finances sur le projet de loi de finances pour 2027, tome I (n° 3291)",
+      "auteur": "Assemblée nationale, commission des finances",
+      "date": "enregistré le 10 octobre 2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1129345/file/Tome%20I%20-%20Avant%20propos%20pour%20mise%20en%20ligne%2013.10_.pdf"
+    },
+    {
+      "titre": "Projet de loi de financement de la sécurité sociale pour 2026, texte définitif (texte adopté n° 199 rect.)",
+      "auteur": "Assemblée nationale",
+      "date": "16 décembre 2025",
+      "url": "https://www.assemblee-nationale.fr/dyn/17/textes/l17t0199_texte-adopte-seance.pdf"
+    },
+    {
+      "titre": "Rapport à la Commission des comptes de la sécurité sociale : résultats 2025, prévisions 2026 et 2027",
+      "auteur": "Commission des comptes de la sécurité sociale",
+      "date": "octobre 2026",
+      "url": "https://www.securite-sociale.fr/files/live/sites/SSFR/files/medias/CCSS/2026/CCSS-octobre-2026_assemble_VDEF.pdf"
+    },
+    {
+      "titre": "Finances publiques en 2025 (Les comptes de la Nation en 2025)",
+      "auteur": "Insee",
+      "date": "29 mai 2026",
+      "url": "https://www.insee.fr/fr/statistiques/8988841?sommaire=8988934"
+    },
+    {
+      "titre": "Usage de l’argent public : les dépenses publiques par fonction en 2025 (Insee Première n° 2140)",
+      "auteur": "Insee",
+      "date": "2 décembre 2026",
+      "url": "https://www.insee.fr/fr/statistiques/9164148"
+    },
+    {
+      "titre": "Les finances des collectivités locales, édition 2026 (version provisoire du 18 août 2026)",
+      "auteur": "Observatoire des finances et de la gestion publique locales (OFGL)",
+      "date": "2026",
+      "url": "https://www.collectivites-locales.gouv.fr/files/files/Etudes-et-statistiques/OFGL/2026/Rapport%20OFGL%202026%20complet%20V24ao%C3%BBt2026.pdf"
+    },
+    {
+      "titre": "DGFiP Statistiques : l’impôt sur le revenu 2025, une progression de 1,0 %, comparable à l’inflation",
+      "auteur": "Direction générale des finances publiques (DGFiP)",
+      "date": "10 novembre 2026",
+      "url": "https://www.impots.gouv.fr/node/28753"
+    },
+    {
+      "titre": "Note d’information n° 26.42 de la DEPP : « En 2025, 199,2 milliards d’euros consacrés à l’éducation »",
+      "auteur": "Ministère de l’Éducation nationale, DEPP",
+      "date": "septembre 2026",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/educationnationaledepp-ni-2026-42pdf-520993.pdf"
+    },
+    {
+      "titre": "Populations de référence 2023, recensement de la population : France hors Mayotte",
+      "auteur": "Insee",
+      "date": "en vigueur au 1er janvier 2026",
+      "url": "https://insee.fr/fr/statistiques/8680740?sommaire=8681011"
+    },
+    {
+      "titre": "Seuils de pauvreté mensuels, euros courants, 2024",
+      "auteur": "Insee",
+      "date": "2024",
+      "url": "https://www.insee.fr/fr/statistiques/2499760"
+    },
+    {
+      "titre": "Niveaux de vie annuels par décile, 2024",
+      "auteur": "Insee",
+      "date": "2024",
+      "url": "https://www.insee.fr/fr/statistiques/2416808"
+    },
+    {
+      "titre": "Impôt net sur le revenu, revenus 2025 (statistique n° 53)",
+      "auteur": "DGFiP",
+      "date": "2026",
+      "url": "https://www.impots.gouv.fr/sites/default/files/media/9_statistiques/0_etudes_et_stats/0_publications/dgfip_statistiques/2026/num53_11/dgfip_stat_53_ir_2025.pdf"
+    },
+    {
+      "titre": "Comptes de la protection sociale 2024, partie C : couverture des risques",
+      "auteur": "DREES",
+      "date": "décembre 2025",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/Partie%20C%20-%20La%20couverture%20des%20risques%20de%20la%20protection%20sociale%20en%20France.xlsx"
+    },
+    {
+      "titre": "Minimum social : dépenses d’allocations, fin 2023",
+      "auteur": "DREES",
+      "date": "décembre 2025",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2025-12/MS2025_fiche07_Les%20d%C3%A9penses%20d%E2%80%99allocations.xlsx"
+    },
+    {
+      "titre": "Effectifs des bénéficiaires de pensions de droit direct, tous régimes, 2020 à 2024",
+      "auteur": "DREES",
+      "date": "mai 2026",
+      "url": "https://drees.solidarites-sante.gouv.fr/sites/default/files/2026-05/CPS2025%20-%20Tableau%20d%C3%A9taill%C3%A9%203%20-%20Effectifs%20de%20b%C3%A9n%C3%A9ficiaires%20de%202020%20%C3%A0%202024.pdf"
+    },
+    {
+      "titre": "PLF 2026, Voies et moyens, tome I : évaluation des recettes",
+      "auteur": "Assemblée nationale",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/contenu/visualisation/1087930/file/PLF%202026%20-%20V%26M%20TI%20-%20Evaluations%20des%20recettes.pdf"
+    },
+    {
+      "titre": "Rapport sur l’immobilier du ministère de la Justice",
+      "auteur": "Cour des comptes",
+      "date": "décembre 2017",
+      "url": "https://www.ccomptes.fr/sites/default/files/2017-12/20171213-rapport-immobilier-ministere-justice_0.pdf"
+    },
+    {
+      "titre": "Projet annuel de performances 2026, mission Justice",
+      "auteur": "Assemblée nationale (annexe au projet de loi de finances 2026)",
+      "date": "2026",
+      "url": "https://www.assemblee-nationale.fr/dyn/dyn/contenu/visualisation/1088005/file/PAP2026_BG_Justice_JA.pdf"
+    },
+    {
+      "titre": "Aides aux entreprises, note d’analyse n° 157",
+      "auteur": "Haut-Commissariat à la Stratégie et au Plan",
+      "date": "juillet 2025",
+      "url": "https://www.strategie-plan.gouv.fr/files/files/Publications/2025/2025-07-17%20-%20NA%20157%20-%20Aides%20aux%20entreprises/HCSP-2025-NA157-Aides-entreprises-17juillet-11h.pdf"
+    }
+  ],
+  "inconnus": [],
+  "tweet": "Notre budget pour la France, sept programmes chiffrés : au centre, le déficit de la première année tombe de 157 à 3,5 milliards d’euros. Les scénarios bas et central tiennent les contraintes. Le haut exige 202 milliards d’économies par an.",
+  "tweetEn": "Our budget for France, seven costed programmes: at the central scenario, the first-year deficit falls from 157 to 3.5 billion euros. The low and central scenarios meet the market constraints. The high one needs 202 billion euros of savings a year.",
+  "tweetLong": "Notre budget pour la France, sept programmes chiffrés : éducation, santé, impôt négatif, entreprises, criminel payeur, immigration et retraites.\n\n━━━━━━━━━━\n\nAu centre, le déficit passe de 157 à 3,5 milliards d’euros l’année 1. Le taux total part de 49,0 % pendant dix ans, puis baisse jusqu’à 31,0 % en année 40. La dette tombe de 115,7 % à 83,9 % du PIB.\n\n━━━━━━━━━━\n\nLes retraités et les actifs de 40 ans ou plus gardent leur pension. Les droits des moins de 40 ans sont convertis en capital, et un minimum garantit 70 % du revenu médian. Un fonds de transition de 128 milliards couvre le risque.\n\n━━━━━━━━━━\n\nLes scénarios bas et central tiennent les contraintes de marché. Le scénario haut ne les tient pas : une clause de sauvegarde chiffrée demande 202 milliards d’économies par an, de l’année 3 à l’année 54, sans réduire aucune pension.\n\n━━━━━━━━━━\n\nLe dossier complet, avec ses tableaux, ses hypothèses et ses fiches par programme.",
+  "tweetLongEn": "Our budget for France, seven costed programmes: education, health, negative income tax, business taxation, the criminal payer, immigration and pensions.\n\n━━━━━━━━━━\n\nAt the central scenario, the deficit falls from 157 to 3.5 billion euros in year 1. The total rate starts at 49.0% for ten years, then falls to 31.0% in year 40. Debt falls from 115.7% to 83.9% of GDP.\n\n━━━━━━━━━━\n\nRetirees and workers aged 40 or over keep their pensions. The rights of those under 40 are converted into capital, and a minimum guarantees 70% of median income. A transition fund of 128 billion covers the risk.\n\n━━━━━━━━━━\n\nThe low and central scenarios meet the market constraints. The high scenario does not: a costed safeguard clause requires 202 billion euros of savings a year, from year 3 to year 54, without cutting any pension.\n\n━━━━━━━━━━\n\nThe full file, with its tables, assumptions and one sheet per programme.",
+  "voirAussi": [
+    {
+      "titre": "Programme de l’impôt négatif",
+      "href": "#/politique/a/programme-impot-negatif"
+    },
+    {
+      "titre": "Programme de la carte santé",
+      "href": "#/politique/a/programme-carte-sante"
+    },
+    {
+      "titre": "Un bon d’éducation pour chaque enfant",
+      "href": "#/politique/a/programme-bon-education"
+    },
+    {
+      "titre": "Programme de la fin de l’impôt sur les sociétés",
+      "href": "#/politique/a/programme-impot-entreprises"
+    },
+    {
+      "titre": "Programme d’immigration",
+      "href": "#/politique/a/programme-immigration"
+    },
+    {
+      "titre": "Programme du criminel payeur",
+      "href": "#/politique/a/programme-criminel-payeur"
+    },
+    {
+      "titre": "Programme de refonte des retraites",
+      "href": "#/politique/a/programme-retraites"
+    },
+    {
+      "titre": "Notre budget pour le Québec",
+      "href": "#/politique/a/notre-budget-quebec"
+    },
+    {
+      "titre": "État actuel des comptes publics en France",
+      "href": "#/politique/a/comptes-publics-france"
+    }
+  ]
+}
