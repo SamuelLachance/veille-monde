@@ -1,200 +1,246 @@
 {
- "id": "imperatrice-eugenie",
- "titre": "Eugénie, une impératrice en fuite",
- "chapeau": "En janvier 1853, Napoléon III épouse en une semaine une comtesse espagnole, Eugénie de Montijo. Dix-sept ans plus tard, régente d'un empire qui s'écroule, elle fuit Paris cachée par son dentiste américain. Voici son histoire, racontée par les documents de son temps, et le monde qui l'explique.",
- "annee": 1870,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "data/histoire/images/imperatrice-eugenie.jpg",
-  "page": "https://gallica.bnf.fr/ark:/12148/btv1b530197705/f1.item",
-  "credit": "Napoléon Thomas (1804-1881), Mariage de l'Empereur Napoléon III avec l'Impératrice Eugénie de Gusman, célébré à l'église Notre-Dame de Paris, le 30 janvier 1853, lithographie, Paris, Riboni, BnF, département Estampes et photographie, RESERVE QB-370 (136)-FT4 (Gallica)",
-  "licence": "Domaine public (auteur mort en 1881)",
-  "alt": "Lithographie de 1853 : dans Notre-Dame, Napoléon III en uniforme passe l'anneau au doigt d'Eugénie en robe blanche et voile, devant un archevêque en mitre, entourés de dignitaires agenouillés."
- },
- "methode": "Les faits du récit viennent de documents d'époque lus : le récit officiel du mariage imprimé en 1853 (avec le discours de Napoléon III), les Mémoires du dentiste Thomas Evans pour la fuite de 1870, et des articles de presse de 1872, 1879-1880, 1903 et 1920 lus sur Papers Past. Le contexte général (Second Empire, guerre de 1870, Troisième République) s'appuie sur des connaissances de référence. Les jugements tardifs sur le rôle politique d'Eugénie sont présentés comme tels.",
- "sections": [
-  {
-   "titre": "Un empereur sorti des urnes cherche une épouse",
-   "paragraphes": [
-    "Fin 1848, les Français élisent pour la première fois un président au suffrage universel masculin : Louis-Napoléon Bonaparte, neveu de Napoléon Ier. Un demi-siècle après Napoléon Ier, la France a connu en soixante ans une révolution, une république, un empire, deux rois et une nouvelle révolution, en 1848. Le 2 décembre 1851, il s'empare de tous les pouvoirs par un coup d'État. Un an plus tard, il se fait proclamer empereur sous le nom de Napoléon III.",
-    "Ce Second Empire durera jusqu'en 1870. Paris se couvre de chantiers, et la cour, installée aux Tuileries à côté du Louvre, veut briller comme celle des anciens rois.",
-    "Mais le régime reste fragile. Les vieilles dynasties d'Europe regardent de haut ce Bonaparte sorti des urnes, et un empire sans héritier ne dure pas.",
-    "Napoléon III a quarante-quatre ans en 1853. Il a connu l'exil et la prison, et il veut fonder une dynastie, une famille qui se transmet le trône. Il lui faut une épouse, et vite.",
-    "Eugénie de Montijo, comtesse de Teba, est née à Grenade en 1826. Son père, noble espagnol, avait combattu pour Napoléon Ier. Elle a vingt-six ans, elle est belle. Elle n'appartient à aucune famille royale."
-   ]
+  "id": "imperatrice-eugenie",
+  "titre": "Eugénie, une impératrice en fuite",
+  "chapeau": "En janvier 1853, Napoléon III épouse en une semaine une comtesse espagnole, Eugénie de Montijo. Dix-sept ans plus tard, régente d'un empire qui s'écroule, elle fuit Paris cachée par son dentiste américain. Voici son histoire, racontée par les documents de son temps, et le monde qui l'explique.",
+  "annee": 1870,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "data/histoire/images/imperatrice-eugenie.jpg",
+    "page": "https://gallica.bnf.fr/ark:/12148/btv1b530197705/f1.item",
+    "credit": "Napoléon Thomas (1804-1881), Mariage de l'Empereur Napoléon III avec l'Impératrice Eugénie de Gusman, célébré à l'église Notre-Dame de Paris, le 30 janvier 1853, lithographie, Paris, Riboni, BnF, département Estampes et photographie, RESERVE QB-370 (136)-FT4 (Gallica)",
+    "licence": "Domaine public (auteur mort en 1881)",
+    "alt": "Lithographie de 1853 : dans Notre-Dame, Napoléon III en uniforme passe l'anneau au doigt d'Eugénie en robe blanche et voile, devant un archevêque en mitre, entourés de dignitaires agenouillés."
   },
-  {
-   "titre": "Un « parvenu » épouse une Espagnole en une semaine",
-   "paragraphes": [
-    "Le 22 janvier 1853, Napoléon III réunit aux Tuileries les grands corps de l'État : sénateurs, députés, conseillers d'État. Il leur annonce qu'il va épouser Eugénie. Le lendemain, le Moniteur, journal officiel du régime, publie son nom.",
-    "Le discours, imprimé la même année, assume ce choix. Plutôt que de chercher une princesse étrangère, l'empereur veut prendre « franchement, vis-à-vis de l'Europe, la position de parvenu ». Un parvenu, c'est quelqu'un qui s'est élevé sans naissance illustre.",
-    "Napoléon III retourne l'insulte : le titre est « glorieux », dit-il, quand on le doit au vote d'un grand peuple. Il présente sa fiancée comme « Française par le cœur ». Il ajoute un argument politique : « comme Espagnole », elle n'a pas en France de famille à couvrir d'honneurs.",
-    "Entre l'annonce et la noce, une semaine s'écoule. La cathédrale Notre-Dame n'est livrée aux ouvriers que le 22 janvier, le jour même de l'annonce. Ils travaillent jour et nuit pour la tendre d'étoffes, de bannières et de lumières.",
-    "Le mariage civil a lieu aux Tuileries le 29 janvier au soir. Le mariage religieux est célébré à Notre-Dame le lendemain, 30 janvier 1853. L'empereur passe l'anneau au doigt d'Eugénie : « Je vous donne cet anneau en signe du Mariage que nous contractons ». En une semaine, une comtesse espagnole est devenue la souveraine d'un pays de 36 millions d'habitants."
-   ]
-  },
-  {
-   "titre": "Un fils, puis la guerre et la régence",
-   "paragraphes": [
-    "Pendant dix-sept ans, la vie d'Eugénie se passe en cérémonies, en réceptions et en voyages. Elle lance des modes, et sa cour fait parler toute l'Europe.",
-    "Le 16 mars 1856 naît l'héritier, Louis, que l'on appelle le Prince impérial. Pendant quelques heures, la vie de l'impératrice « trembla dans la balance », rapporte un journal de 1920. Ce sera le seul enfant du couple.",
-    "Catholique fervente, elle veut garder les soldats français qui protègent le pape à Rome. Son rôle politique fait débat dès son vivant.",
-    "En juillet 1870, la France déclare la guerre à la Prusse, le plus puissant des États allemands. Napoléon III part pour le front avec son fils de quatorze ans. Eugénie reste à Paris comme régente : elle exerce le pouvoir au nom de l'empereur absent.",
-    "L'armée française va de défaite en défaite. Le 2 septembre, à Sedan, près de la frontière belge, l'empereur capitule et se rend prisonnier avec toute une armée.",
-    "Le dimanche 4 septembre, la foule envahit la Chambre des députés. Des républicains se rendent à l'Hôtel de Ville pour proclamer la République. Il reste une femme seule aux Tuileries."
-   ]
-  },
-  {
-   "titre": "« Pas une goutte de sang », puis la fuite en fiacre",
-   "paragraphes": [
-    "Ce dimanche-là, le chef du gouvernement vient la prévenir : l'Assemblée a été chassée, la République est proclamée. Selon un récit publié en 1872, il se dit prêt à tenter quelque chose, s'il trouve des troupes sûres. L'impératrice répond que pas une goutte de sang ne doit couler pour elle ou pour sa famille.",
-    "Elle refuse d'abord de partir. Thomas Evans, son dentiste américain et ami du couple impérial, rapporte sa réponse aux ministres qui la pressent de fuir : « Ici l'Empereur m'a placée, et ici je resterai ». Elle craint qu'en abandonnant son poste elle ne laisse la France sans autorité, « à la merci de M. de Bismarck », le chef du gouvernement prussien.",
-    "Vers trois heures, les cris « Aux Tuileries ! » se rapprochent. Elle traverse en robe noire les galeries désertes du Louvre, avec une dame de sa suite et deux ambassadeurs amis. Devant le Radeau de la Méduse, l'immense tableau d'un naufrage, elle s'arrête quelques secondes : « Comme c'est étrange », murmure-t-elle, selon le récit de son dentiste.",
-    "Derrière la porte entrouverte, des manifestants défilent et crient « À bas l'Espagnole ! ». Nigra, l'ambassadeur d'Italie, qui lui donne le bras, lui demande si elle a peur. Il racontera plus tard sa réponse à Evans : « Pas du tout. Vous me tenez le bras ; sentez-vous que je tremble ? »",
-    "L'ambassadeur veut encore attendre. « Non, non, il faut de l'audace ! », répond-elle, et elle ouvre la porte. Un fiacre fermé attend. Au moment où elle monte, un gamin crie « Voilà l'Impératrice ! » : Nigra le retient et lui parle pour le faire taire.",
-    "Le fiacre les emmène chez un ami, boulevard Haussmann. Personne ne répond, et elles attendent un quart d'heure dans l'escalier. Un second fiacre les conduit chez Thomas Evans, au coin de l'avenue de l'Impératrice.",
-    "Le dentiste, rentré vers le soir, les trouve dans sa bibliothèque. « Vous voyez, lui dit-elle, je ne suis plus heureuse. Les mauvais jours sont venus, et je reste seule. » Elle se met à pleurer."
-   ]
-  },
-  {
-   "titre": "De Deauville à Hastings, la mère retrouve son fils",
-   "paragraphes": [
-    "Le lendemain matin, Evans conduit sa voiture vers la porte Maillot, l'une des sorties de Paris. Au poste, un officier se penche. Evans dit qu'il est Américain et bien connu dans le quartier.",
-    "Il tient un journal ouvert contre la vitre, du côté où l'impératrice est assise, pour cacher son visage. « Allez », dit l'officier.",
-    "Commencent plusieurs jours de route en Normandie, de voiture en voiture et d'auberge en auberge, jusqu'à Deauville. Là, un Anglais accepte de la prendre sur son petit yacht, la Gazelle.",
-    "La traversée de la Manche tourne à la tempête. Le bateau roule, l'eau passe par-dessus le pont, et le capitaine parle de rebrousser chemin. Elle dira plus tard : « J'étais sûre que nous étions perdus, mais je n'avais pas peur ».",
-    "Le 8 septembre, vers quatre heures du matin, la Gazelle jette l'ancre devant Ryde. Ryde se trouve sur l'île de Wight. Le Prince impérial, quatorze ans, a quitté le front par la Belgique. Il se trouve en Angleterre, dans un hôtel d'Hastings.",
-    "Evans le trouve le premier. Le garçon le presse de questions : « Cela fait quatre jours que personne ne sait ce qu'elle est devenue ! » Evans voulait préparer la rencontre en douceur. Mais l'impératrice ne l'écoute pas : il la retrouve assise, son petit sac à la main, prête à partir.",
-    "La mère et le fils se retrouvent le soir même. La famille s'installe ensuite dans une maison de Chislehurst, au sud de Londres. Libéré par les Prussiens, Napoléon III les y rejoint. Il y meurt en janvier 1873."
-   ]
-  },
-  {
-   "titre": "La mort du Prince impérial, puis cinquante ans d'après",
-   "paragraphes": [
-    "Le fils grandit en Angleterre et devient officier. En 1879, il obtient de suivre l'armée britannique en Afrique australe, en guerre contre le royaume zoulou.",
-    "Le 1er juin 1879, il commande une petite patrouille de reconnaissance. Les cavaliers mettent pied à terre près d'un hameau. Ce hameau est abandonné. Une quarantaine de guerriers zoulous, cachés dans les hautes herbes, ouvrent le feu.",
-    "Son cheval, affolé, l'empêche de remonter en selle. Ses compagnons s'enfuient. Plus tard, des Zoulous qui ont pris part à l'attaque racontent à un général anglais qu'il s'est battu seul, « comme un lion acculé », avant de tomber sous leurs lances.",
-    "Il avait vingt-trois ans. Eugénie a perdu son trône, son mari et son seul enfant.",
-    "La chute de l'Empire a fait naître la Troisième République, qui durera jusqu'en 1940. La France ne reviendra plus à la monarchie. Avec la mort du Prince impérial, les partisans des Bonaparte perdent l'héritier qui pouvait relancer leur cause.",
-    "Eugénie vit encore plus de quarante ans. Elle s'installe à Farnborough, dans le Hampshire, et passe l'hiver au cap Martin, près de Monaco. Un journal de 1903 la décrit en vieille dame en noir, au train de vie modeste, qui visite les malades pauvres du voisinage.",
-    "À sa mort, une partie de la presse anglophone l'accusera d'avoir poussé son mari vers le Mexique, puis vers la guerre. Ce sont des jugements de journalistes, rédigés cinquante ans après les faits, pas des preuves.",
-    "Elle meurt le 11 juillet 1920 en Espagne, son pays natal, à quatre-vingt-quatorze ans. La presse du monde entier salue la « dernière impératrice des Français ». Une femme qui avait vu Napoléon III monter sur le trône a vécu assez longtemps pour voir la fin de la Première Guerre mondiale."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Le mariage est connu par la Relation générale des cérémonies, publiée en 1853 par l'Imprimerie impériale. C'est un récit officiel, précis sur le décor, muet sur les coulisses et forcément flatteur.",
-    "La fuite de 1870 vient surtout des Mémoires de Thomas Evans, publiés en 1905. Il est témoin direct à partir de son domicile ; les scènes du Louvre, il les tient de Nigra et de l'impératrice elle-même. Un récit de presse de 1872 donne la réponse au chef du gouvernement.",
-    "La mort du Prince impérial est connue par les dépêches de 1879 et 1880 : un correspondant de guerre, le lieutenant qui l'accompagnait, et les Zoulous interrogés par un général anglais. Leurs versions divergent sur les détails. Les jugements sévères sur le rôle politique d'Eugénie viennent de nécrologies de 1920, pas de documents de son règne."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Relation générale des cérémonies relatives au mariage de sa majesté l'empereur Napoléon III avec son excellence Mlle Eugénie de Gusman, comtesse de Téba",
-   "auteur": "Imprimerie impériale (récit officiel)",
-   "date": "1853",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "4-LB56-61 (bpt6k5448570x)",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5448570x/f10.item"
-  },
-  {
-   "titre": "The Memoirs of Dr. Thomas W. Evans: Recollections of the Second French Empire, vol. II",
-   "auteur": "Thomas W. Evans (éd. Edward A. Crane)",
-   "date": "1905 (écrits avant 1897)",
-   "bibliotheque": "Internet Archive",
-   "cote": "memoirsofdrthoma02evanuoft",
-   "langue": "anglais",
-   "url": "https://archive.org/details/memoirsofdrthoma02evanuoft"
-  },
-  {
-   "titre": "How the ex-Empress Eugenie escaped from France",
-   "auteur": "The Star (Christchurch), reprise d'un récit anglais",
-   "date": "9 janvier 1872",
-   "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
-   "cote": "TS18720109.2.12",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TS18720109.2.12"
-  },
-  {
-   "titre": "Death of the Prince Imperial",
-   "auteur": "Otago Daily Times (correspondant du Daily Telegraph)",
-   "date": "22 juillet 1879",
-   "bibliotheque": "Papers Past",
-   "cote": "ODT18790722.2.30",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT18790722.2.30"
-  },
-  {
-   "titre": "The Death of the Prince Imperial (récit du lieutenant Carey)",
-   "auteur": "Timaru Herald",
-   "date": "30 août 1879",
-   "bibliotheque": "Papers Past",
-   "cote": "THD18790830.2.21",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/THD18790830.2.21"
-  },
-  {
-   "titre": "The Death of the Prince Imperial (déclaration de Sir Evelyn Wood au Times)",
-   "auteur": "Marlborough Express",
-   "date": "8 octobre 1880",
-   "bibliotheque": "Papers Past",
-   "cote": "MEX18801008.2.11",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/MEX18801008.2.11"
-  },
-  {
-   "titre": "The Empress Eugenie. An unrecorded incident",
-   "auteur": "The Star (Christchurch), d'après le Paris-Journal",
-   "date": "19 mars 1903",
-   "bibliotheque": "Papers Past",
-   "cote": "TS19030319.2.12",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TS19030319.2.12"
-  },
-  {
-   "titre": "The ex-Empress Eugenie",
-   "auteur": "Wairarapa Daily Times",
-   "date": "6 juillet 1903",
-   "bibliotheque": "Papers Past",
-   "cote": "WDT19030706.2.31",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19030706.2.31"
-  },
-  {
-   "titre": "The ex-Empress Eugenie. A link with the past (nécrologie)",
-   "auteur": "Otago Daily Times",
-   "date": "13 juillet 1920",
-   "bibliotheque": "Papers Past",
-   "cote": "ODT19200713.2.52",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19200713.2.52"
-  },
-  {
-   "titre": "Empress Eugenie. A tragic figure (nécrologie)",
-   "auteur": "Taranaki Daily News",
-   "date": "22 juillet 1920",
-   "bibliotheque": "Papers Past",
-   "cote": "TDN19200722.2.85",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TDN19200722.2.85"
-  }
- ],
- "inconnus": [
-  "La naissance pendant un tremblement de terre, en plein air : simple « tradition » selon la nécrologie de 1920 ; aucun document de 1826 lu.",
-  "Les scènes du Louvre (Méduse, « il faut de l'audace », le gamin qui la reconnaît) : Evans ne les a pas vues ; il les tient de Nigra et de l'impératrice, et les écrit des années plus tard.",
-  "La phrase à Palikao (« pas une goutte de sang ») vient d'un récit de presse de 1872 d'auteur inconnu, non d'un témoin identifié.",
-  "L'influence d'Eugénie sur la guerre du Mexique et la guerre de 1870 : affirmée par des nécrologies de 1920, contestée ; aucun document de l'époque lu ne la prouve.",
-  "L'anecdote du conseil des ministres sur Rome provient d'un journaliste (M. Bruno) cité en 1903, invérifiable.",
-  "L'heure exacte des étapes du 4 septembre : Evans donne environ quatre heures au boulevard Haussmann et cinq heures chez lui, de mémoire.",
-  "Les détails de la mort du Prince impérial varient selon le correspondant, Carey et le récit zoulou recueilli par Evelyn Wood.",
-  "Contexte (coup d'État de 1851, Sedan, Troisième République, mort de Napoléon III en 1873) tiré de connaissances de référence ; la date du 11 juillet 1920 vient des dépêches datées de Londres le 11 juillet."
- ],
- "tweet": "🏛️ HISTOIRE | 4 septembre 1870 : une femme en noir traverse le Louvre pendant que la foule crie « Aux Tuileries ! ». C'est l'impératrice Eugénie. Elle fuit Paris, cachée par son dentiste américain. Espagnole devenue impératrice en une semaine, elle meurt en 1920.",
- "tweetEn": "🏛️ HISTORY | On 4 September 1870, a woman in black hurries through the empty Louvre while a mob outside chants “To the Tuileries!” It is Empress Eugénie, fleeing Paris, hidden by her American dentist. A Spanish countess who became empress within a week, she died in 1920.",
- "tweetLong": "UN EMPEREUR SORTI DES URNES CHERCHE UNE ÉPOUSE\n\nFin 1848, les Français élisent pour la première fois un président au suffrage universel masculin : Louis-Napoléon Bonaparte, neveu de Napoléon Ier. Un demi-siècle après Napoléon Ier, la France a connu en soixante ans une révolution, une république, un empire, deux rois et une nouvelle révolution, en 1848. Le 2 décembre 1851, il s'empare de tous les pouvoirs par un coup d'État. Un an plus tard, il se fait proclamer empereur sous le nom de Napoléon III.\n\nCe Second Empire durera jusqu'en 1870. Paris se couvre de chantiers, et la cour, installée aux Tuileries à côté du Louvre, veut briller comme celle des anciens rois.\n\nMais le régime reste fragile. Les vieilles dynasties d'Europe regardent de haut ce Bonaparte sorti des urnes, et un empire sans héritier ne dure pas.\n\nNapoléon III a quarante-quatre ans en 1853. Il a connu l'exil et la prison, et il veut fonder une dynastie, une famille qui se transmet le trône. Il lui faut une épouse, et vite.\n\nEugénie de Montijo, comtesse de Teba, est née à Grenade en 1826. Son père, noble espagnol, avait combattu pour Napoléon Ier. Elle a vingt-six ans, elle est belle. Elle n'appartient à aucune famille royale.\n\n━━━━━━━━━━\n\nUN « PARVENU » ÉPOUSE UNE ESPAGNOLE EN UNE SEMAINE\n\nLe 22 janvier 1853, Napoléon III réunit aux Tuileries les grands corps de l'État : sénateurs, députés, conseillers d'État. Il leur annonce qu'il va épouser Eugénie. Le lendemain, le Moniteur, journal officiel du régime, publie son nom.\n\nLe discours, imprimé la même année, assume ce choix. Plutôt que de chercher une princesse étrangère, l'empereur veut prendre « franchement, vis-à-vis de l'Europe, la position de parvenu ». Un parvenu, c'est quelqu'un qui s'est élevé sans naissance illustre.\n\nNapoléon III retourne l'insulte : le titre est « glorieux », dit-il, quand on le doit au vote d'un grand peuple. Il présente sa fiancée comme « Française par le cœur ». Il ajoute un argument politique : « comme Espagnole », elle n'a pas en France de famille à couvrir d'honneurs.\n\nEntre l'annonce et la noce, une semaine s'écoule. La cathédrale Notre-Dame n'est livrée aux ouvriers que le 22 janvier, le jour même de l'annonce. Ils travaillent jour et nuit pour la tendre d'étoffes, de bannières et de lumières.\n\nLe mariage civil a lieu aux Tuileries le 29 janvier au soir. Le mariage religieux est célébré à Notre-Dame le lendemain, 30 janvier 1853. L'empereur passe l'anneau au doigt d'Eugénie : « Je vous donne cet anneau en signe du Mariage que nous contractons ». En une semaine, une comtesse espagnole est devenue la souveraine d'un pays de 36 millions d'habitants.\n\n━━━━━━━━━━\n\nUN FILS, PUIS LA GUERRE ET LA RÉGENCE\n\nPendant dix-sept ans, la vie d'Eugénie se passe en cérémonies, en réceptions et en voyages. Elle lance des modes, et sa cour fait parler toute l'Europe.\n\nLe 16 mars 1856 naît l'héritier, Louis, que l'on appelle le Prince impérial. Pendant quelques heures, la vie de l'impératrice « trembla dans la balance », rapporte un journal de 1920. Ce sera le seul enfant du couple.\n\nCatholique fervente, elle veut garder les soldats français qui protègent le pape à Rome. Son rôle politique fait débat dès son vivant.\n\nEn juillet 1870, la France déclare la guerre à la Prusse, le plus puissant des États allemands. Napoléon III part pour le front avec son fils de quatorze ans. Eugénie reste à Paris comme régente : elle exerce le pouvoir au nom de l'empereur absent.\n\nL'armée française va de défaite en défaite. Le 2 septembre, à Sedan, près de la frontière belge, l'empereur capitule et se rend prisonnier avec toute une armée.\n\nLe dimanche 4 septembre, la foule envahit la Chambre des députés. Des républicains se rendent à l'Hôtel de Ville pour proclamer la République. Il reste une femme seule aux Tuileries.\n\n━━━━━━━━━━\n\n« PAS UNE GOUTTE DE SANG », PUIS LA FUITE EN FIACRE\n\nCe dimanche-là, le chef du gouvernement vient la prévenir : l'Assemblée a été chassée, la République est proclamée. Selon un récit publié en 1872, il se dit prêt à tenter quelque chose, s'il trouve des troupes sûres. L'impératrice répond que pas une goutte de sang ne doit couler pour elle ou pour sa famille.\n\nElle refuse d'abord de partir. Thomas Evans, son dentiste américain et ami du couple impérial, rapporte sa réponse aux ministres qui la pressent de fuir : « Ici l'Empereur m'a placée, et ici je resterai ». Elle craint qu'en abandonnant son poste elle ne laisse la France sans autorité, « à la merci de M. de Bismarck », le chef du gouvernement prussien.\n\nVers trois heures, les cris « Aux Tuileries ! » se rapprochent. Elle traverse en robe noire les galeries désertes du Louvre, avec une dame de sa suite et deux ambassadeurs amis. Devant le Radeau de la Méduse, l'immense tableau d'un naufrage, elle s'arrête quelques secondes : « Comme c'est étrange », murmure-t-elle, selon le récit de son dentiste.\n\nDerrière la porte entrouverte, des manifestants défilent et crient « À bas l'Espagnole ! ». Nigra, l'ambassadeur d'Italie, qui lui donne le bras, lui demande si elle a peur. Il racontera plus tard sa réponse à Evans : « Pas du tout. Vous me tenez le bras ; sentez-vous que je tremble ? »\n\nL'ambassadeur veut encore attendre. « Non, non, il faut de l'audace ! », répond-elle, et elle ouvre la porte. Un fiacre fermé attend. Au moment où elle monte, un gamin crie « Voilà l'Impératrice ! » : Nigra le retient et lui parle pour le faire taire.\n\nLe fiacre les emmène chez un ami, boulevard Haussmann. Personne ne répond, et elles attendent un quart d'heure dans l'escalier. Un second fiacre les conduit chez Thomas Evans, au coin de l'avenue de l'Impératrice.\n\nLe dentiste, rentré vers le soir, les trouve dans sa bibliothèque. « Vous voyez, lui dit-elle, je ne suis plus heureuse. Les mauvais jours sont venus, et je reste seule. » Elle se met à pleurer.\n\n━━━━━━━━━━\n\nDE DEAUVILLE À HASTINGS, LA MÈRE RETROUVE SON FILS\n\nLe lendemain matin, Evans conduit sa voiture vers la porte Maillot, l'une des sorties de Paris. Au poste, un officier se penche. Evans dit qu'il est Américain et bien connu dans le quartier.\n\nIl tient un journal ouvert contre la vitre, du côté où l'impératrice est assise, pour cacher son visage. « Allez », dit l'officier.\n\nCommencent plusieurs jours de route en Normandie, de voiture en voiture et d'auberge en auberge, jusqu'à Deauville. Là, un Anglais accepte de la prendre sur son petit yacht, la Gazelle.\n\nLa traversée de la Manche tourne à la tempête. Le bateau roule, l'eau passe par-dessus le pont, et le capitaine parle de rebrousser chemin. Elle dira plus tard : « J'étais sûre que nous étions perdus, mais je n'avais pas peur ».\n\nLe 8 septembre, vers quatre heures du matin, la Gazelle jette l'ancre devant Ryde. Ryde se trouve sur l'île de Wight. Le Prince impérial, quatorze ans, a quitté le front par la Belgique. Il se trouve en Angleterre, dans un hôtel d'Hastings.\n\nEvans le trouve le premier. Le garçon le presse de questions : « Cela fait quatre jours que personne ne sait ce qu'elle est devenue ! » Evans voulait préparer la rencontre en douceur. Mais l'impératrice ne l'écoute pas : il la retrouve assise, son petit sac à la main, prête à partir.\n\nLa mère et le fils se retrouvent le soir même. La famille s'installe ensuite dans une maison de Chislehurst, au sud de Londres. Libéré par les Prussiens, Napoléon III les y rejoint. Il y meurt en janvier 1873.\n\n━━━━━━━━━━\n\nLA MORT DU PRINCE IMPÉRIAL, PUIS CINQUANTE ANS D'APRÈS\n\nLe fils grandit en Angleterre et devient officier. En 1879, il obtient de suivre l'armée britannique en Afrique australe, en guerre contre le royaume zoulou.\n\nLe 1er juin 1879, il commande une petite patrouille de reconnaissance. Les cavaliers mettent pied à terre près d'un hameau. Ce hameau est abandonné. Une quarantaine de guerriers zoulous, cachés dans les hautes herbes, ouvrent le feu.\n\nSon cheval, affolé, l'empêche de remonter en selle. Ses compagnons s'enfuient. Plus tard, des Zoulous qui ont pris part à l'attaque racontent à un général anglais qu'il s'est battu seul, « comme un lion acculé », avant de tomber sous leurs lances.\n\nIl avait vingt-trois ans. Eugénie a perdu son trône, son mari et son seul enfant.\n\nLa chute de l'Empire a fait naître la Troisième République, qui durera jusqu'en 1940. La France ne reviendra plus à la monarchie. Avec la mort du Prince impérial, les partisans des Bonaparte perdent l'héritier qui pouvait relancer leur cause.\n\nEugénie vit encore plus de quarante ans. Elle s'installe à Farnborough, dans le Hampshire, et passe l'hiver au cap Martin, près de Monaco. Un journal de 1903 la décrit en vieille dame en noir, au train de vie modeste, qui visite les malades pauvres du voisinage.\n\nÀ sa mort, une partie de la presse anglophone l'accusera d'avoir poussé son mari vers le Mexique, puis vers la guerre. Ce sont des jugements de journalistes, rédigés cinquante ans après les faits, pas des preuves.\n\nElle meurt le 11 juillet 1920 en Espagne, son pays natal, à quatre-vingt-quatorze ans. La presse du monde entier salue la « dernière impératrice des Français ». Une femme qui avait vu Napoléon III monter sur le trône a vécu assez longtemps pour voir la fin de la Première Guerre mondiale.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe mariage est connu par la Relation générale des cérémonies, publiée en 1853 par l'Imprimerie impériale. C'est un récit officiel, précis sur le décor, muet sur les coulisses et forcément flatteur.\n\nLa fuite de 1870 vient surtout des Mémoires de Thomas Evans, publiés en 1905. Il est témoin direct à partir de son domicile ; les scènes du Louvre, il les tient de Nigra et de l'impératrice elle-même. Un récit de presse de 1872 donne la réponse au chef du gouvernement.\n\nLa mort du Prince impérial est connue par les dépêches de 1879 et 1880 : un correspondant de guerre, le lieutenant qui l'accompagnait, et les Zoulous interrogés par un général anglais. Leurs versions divergent sur les détails. Les jugements sévères sur le rôle politique d'Eugénie viennent de nécrologies de 1920, pas de documents de son règne.\n\nSources : Relation générale des cérémonies du mariage (1853) · Mémoires de Thomas W. Evans (1905) · presse de 1872, 1879-1880, 1903 et 1920 (Papers Past).\nImage : Napoléon Thomas, Mariage de l'Empereur Napoléon III avec l'Impératrice Eugénie, lithographie, 1853, BnF (domaine public).",
- "tweetLongEn": "AN EMPEROR FROM THE BALLOT BOX LOOKS FOR A WIFE\n\nIn late 1848, the French elect their first president by universal male suffrage: Louis-Napoleon Bonaparte, Napoleon I’s nephew. Half a century after Napoleon I, France has seen, in sixty years, a revolution, a republic, an empire, two kings and another revolution, in 1848. On 2 December 1851, he seizes all power in a coup. A year later, he has himself proclaimed emperor under the name Napoleon III.\n\nThe Second Empire will last until 1870. Paris fills with building sites, and the court, installed at the Tuileries next to the Louvre, wants to shine like the court of the old kings.\n\nBut the regime remains fragile. Europe’s old dynasties look down on this Bonaparte who came out of the ballot box, and an empire without an heir does not last.\n\nNapoleon III is forty-four in 1853. He has known exile and prison, and he wants to found a dynasty, a family that passes on the throne. He needs a wife, and quickly.\n\nEugénie de Montijo, Countess of Teba, was born in Granada in 1826. Her father, a Spanish nobleman, had fought for Napoleon I. She is twenty-six, beautiful. She belongs to no royal family.\n\n━━━━━━━━━━\n\nAN “PARVENU” MARRIES A SPANIARD WITHIN A WEEK\n\nOn 22 January 1853, Napoleon III gathers the great bodies of the state at the Tuileries: senators, deputies, councillors of state. He announces that he will marry Eugénie. The next day, the Moniteur, the official journal of the regime, publishes her name.\n\nThe speech, printed the same year, defends this choice. Rather than seek a foreign princess, the emperor wants to take, “frankly, towards Europe, the position of a parvenu”. A parvenu is someone who has risen without an illustrious birth.\n\nNapoleon III turns the insult around: the title is “glorious”, he says, when it is owed to the vote of a great people. He presents his bride as “French at heart”. He adds a political argument: “as a Spaniard”, she has no family in France to heap honours on.\n\nBetween the announcement and the wedding, a week passes. Notre-Dame is handed over to the workmen only on 22 January, the very day of the announcement. They work day and night to drape it with fabrics, banners and lights.\n\nThe civil wedding takes place at the Tuileries on the evening of 29 January. The religious ceremony is held at Notre-Dame the next day, 30 January 1853. The emperor slips the ring onto Eugénie’s finger: “I give you this ring as a sign of the Marriage that we contract.” Within a week, a Spanish countess has become sovereign of a country of 36 million people.\n\n━━━━━━━━━━\n\nA SON, THEN WAR AND REGENCY\n\nFor seventeen years, Eugénie’s life is made of ceremonies, receptions and journeys. She sets fashions, and her court is talked about across Europe.\n\nOn 16 March 1856, the heir is born, Louis, known as the Prince Imperial. For a few hours, the empress’s life “trembled in the balance”, a newspaper reports in 1920. He will be the couple’s only child.\n\nA fervent Catholic, she wants the French soldiers who protect the pope in Rome to stay there. Her political role is debated even in her lifetime.\n\nIn July 1870, France declares war on Prussia, the most powerful of the German states. Napoleon III leaves for the front with his fourteen-year-old son. Eugénie stays in Paris as regent: she exercises power in the absent emperor’s name.\n\nThe French army goes from defeat to defeat. On 2 September, at Sedan, near the Belgian border, the emperor capitulates and is taken prisoner with a whole army.\n\nOn Sunday 4 September, the crowd invades the Chamber of Deputies. Republicans head to the City Hall to proclaim the Republic. One woman alone remains at the Tuileries.\n\n━━━━━━━━━━\n\n“NOT ONE DROP OF BLOOD”, THEN A FLIGHT BY CAB\n\nThat Sunday, the head of government comes to warn her: the Assembly has been driven out, and the Republic is proclaimed. According to an account published in 1872, he says he is ready to try something if he finds reliable troops. The empress replies that not one drop of blood should be shed for her or for her family.\n\nAt first, she refuses to leave. Thomas Evans, her American dentist and a friend of the imperial couple, reports her answer to the ministers who press her to flee: “Here the Emperor placed me, and here I shall stay.” She fears that by abandoning her post she would leave France without authority, “at the mercy of M. de Bismarck”, the head of the Prussian government.\n\nAround three o’clock, the cries of “To the Tuileries!” come closer. She crosses the Louvre galleries in a black dress, with a lady of her household and two friendly ambassadors. Before the Raft of the Medusa, the huge painting of a shipwreck, she stops for a few seconds: “How strange,” she murmurs, according to her dentist’s account.\n\nBehind the half-open door, protesters march and shout “Down with the Spaniard!”. Nigra, the Italian ambassador, who gives her his arm, asks whether she is afraid. He later tells Evans his answer: “Not at all. You are holding my arm; do you feel me tremble?”\n\nThe ambassador wants to wait. “No, no, we must be bold!” she says, and she opens the door. A closed cab is waiting. As she climbs in, a boy shouts “There’s the Empress!”: Nigra holds him back and talks to him to keep him quiet.\n\nThe cab takes them to a friend’s home on the Boulevard Haussmann. No one answers, and they wait a quarter of an hour on the stairs. A second cab takes them to Thomas Evans, at the corner of the Avenue de l’Impératrice.\n\nThe dentist, back toward evening, finds them in his library. “You see,” she tells him, “I am no longer happy. The bad days have come, and I am left alone.” She bursts into tears.\n\n━━━━━━━━━━\n\nFROM DEAUVILLE TO HASTINGS, A MOTHER FINDS HER SON\n\nThe next morning, Evans drives his carriage towards the Porte Maillot, one of the city’s exits. At the checkpoint, an officer leans down. Evans says he is American and well known in the neighbourhood.\n\nHe holds an open newspaper against the window, on the side where the empress is sitting, to hide her face. “Go on,” says the officer.\n\nSeveral days of travel follow, from carriage to carriage and inn to inn, as far as Deauville. There, an Englishman agrees to take her aboard his small yacht, the Gazelle.\n\nThe crossing of the Channel turns into a storm. The boat rolls, water washes over the deck, and the captain talks of turning back. She will later say: “I was sure we were lost, but I was not afraid.”\n\nOn 8 September, at about four in the morning, the Gazelle drops anchor off Ryde. Ryde is on the Isle of Wight. The Prince Imperial, fourteen years old, has left the front by way of Belgium. He is in England, at a hotel in Hastings.\n\nEvans finds him first. The boy bombards him with questions: “It has been four days now that no one knows what has become of her!” Evans wanted to prepare the meeting gently. But the empress does not listen to him: he finds her seated, her small bag in hand, ready to leave.\n\nMother and son are reunited that same evening. The family then settles in a house in Chislehurst, south of London. Freed by the Prussians, Napoleon III joins them there. He dies there in January 1873.\n\n━━━━━━━━━━\n\nTHE PRINCE IMPERIAL’S DEATH, THEN FIFTY YEARS ON\n\nThe son grows up in England and becomes an officer. In 1879, he secures permission to join the British army in southern Africa, at war with the Zulu kingdom.\n\nOn 1 June 1879, he commands a small reconnaissance patrol. The troopers dismount near a hamlet. The hamlet is abandoned. About forty Zulu warriors, hidden in the tall grass, open fire.\n\nHis horse, panicked, prevents him from remounting. His companions flee. Later, Zulus who took part in the attack tell a British general that he fought alone, “like a lion at bay”, before falling beneath their spears.\n\nHe was twenty-three. Eugénie has lost her throne, her husband and her only child.\n\nThe fall of the Empire gives birth to the Third Republic, which will last until 1940. France never returns to monarchy. With the Prince Imperial’s death, the Bonapartists lose the heir who could have revived their cause.\n\nEugénie lives on for more than forty years. She settles at Farnborough, in Hampshire, and spends winters at Cap Martin, near Monaco. A newspaper of 1903 describes her as an old lady in black, of modest means, who visits the poor sick of the neighbourhood.\n\nAfter her death, part of the English-language press accuses her of having pushed her husband towards Mexico, then towards war. These are journalists’ verdicts, written fifty years after the facts, not proof.\n\nShe dies on 11 July 1920 in Spain, her native country, aged ninety-four. The press around the world hails her as “the last Empress of the French”. A woman who had seen Napoleon III take the throne lived long enough to see the end of the First World War.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe marriage is known through the General Account of the Ceremonies, published in 1853 by the Imperial Printing Office. It is an official account, precise about the decor, silent about what went on behind the scenes, and bound to flatter.\n\nThe flight of 1870 comes above all from the memoirs of Thomas Evans, published in 1905. He is a direct witness from his own home; the Louvre scenes he got from Nigra and from the empress herself. A press account from 1872 gives the reply to the head of government.\n\nThe death of the Prince Imperial is known through dispatches of 1879 and 1880: a war correspondent, the lieutenant who was with him, and the Zulus questioned by a British general. Their versions differ on the details. The harsh judgements of Eugénie’s political role come from obituaries of 1920, not from documents of her reign.\n\nSources: General Account of the Imperial Wedding Ceremonies (1853) · Memoirs of Thomas W. Evans (1905) · press of 1872, 1879-1880, 1903 and 1920 (Papers Past).\nImage: Napoléon Thomas, The Marriage of Napoleon III and Empress Eugénie, lithograph, 1853, BnF (public domain)."
+  "methode": "Les faits du récit viennent de documents d'époque lus : le récit officiel du mariage imprimé en 1853 (avec le discours de Napoléon III), les Mémoires du dentiste Thomas Evans pour la fuite de 1870, et des articles de presse de 1872, 1879-1880, 1903 et 1920 lus sur Papers Past. Le contexte général (Second Empire, guerre de 1870, Troisième République) s'appuie sur des connaissances de référence. Les jugements tardifs sur le rôle politique d'Eugénie sont présentés comme tels.",
+  "sections": [
+    {
+      "titre": "Un empereur sorti des urnes cherche une épouse",
+      "paragraphes": [
+        "Fin 1848, les Français élisent pour la première fois un président au suffrage universel masculin : Louis-Napoléon Bonaparte, neveu de Napoléon Ier. Un demi-siècle après Napoléon Ier, la France a connu en soixante ans une révolution, une république, un empire, deux rois et une nouvelle révolution, en 1848. Le 2 décembre 1851, il s'empare de tous les pouvoirs par un coup d'État. Un an plus tard, il se fait proclamer empereur sous le nom de Napoléon III.",
+        "Ce Second Empire durera jusqu'en 1870. Paris se couvre de chantiers, et la cour, installée aux Tuileries à côté du Louvre, veut briller comme celle des anciens rois.",
+        "Mais le régime reste fragile. Les vieilles dynasties d'Europe regardent de haut ce Bonaparte sorti des urnes, et un empire sans héritier ne dure pas.",
+        "Napoléon III a quarante-quatre ans en 1853. Il a connu l'exil et la prison, et il veut fonder une dynastie, une famille qui se transmet le trône. Il lui faut une épouse, et vite.",
+        "Eugénie de Montijo, comtesse de Teba, est née à Grenade en 1826. Son père, noble espagnol, avait combattu pour Napoléon Ier. Elle a vingt-six ans, elle est belle. Elle n'appartient à aucune famille royale."
+      ]
+    },
+    {
+      "titre": "Un « parvenu » épouse une Espagnole en une semaine",
+      "paragraphes": [
+        "Le 22 janvier 1853, Napoléon III réunit aux Tuileries les grands corps de l'État : sénateurs, députés, conseillers d'État. Il leur annonce qu'il va épouser Eugénie. Le lendemain, le Moniteur, journal officiel du régime, publie son nom.",
+        "Dans son discours, l'empereur assume ce choix. Plutôt que de chercher une princesse étrangère, il veut prendre « franchement, vis-à-vis de l'Europe, la position de parvenu ». Un parvenu, c'est quelqu'un qui s'est élevé sans naissance illustre.",
+        "Napoléon III retourne l'insulte : le titre est « glorieux », dit-il, quand on le doit au vote d'un grand peuple. Il présente sa fiancée comme « Française par le cœur ». Il ajoute un argument politique : « comme Espagnole », elle n'a pas en France de famille à couvrir d'honneurs.",
+        "Entre l'annonce et la noce, une semaine s'écoule. La cathédrale Notre-Dame n'est livrée aux ouvriers que le 22 janvier, le jour même de l'annonce. Ils travaillent jour et nuit pour la tendre d'étoffes, de bannières et de lumières.",
+        "Le mariage civil a lieu aux Tuileries le 29 janvier au soir. Le mariage religieux est célébré à Notre-Dame le lendemain, 30 janvier 1853. L'empereur passe l'anneau au doigt d'Eugénie : « Je vous donne cet anneau en signe du Mariage que nous contractons ». En une semaine, une comtesse espagnole est devenue la souveraine d'un pays de 36 millions d'habitants."
+      ]
+    },
+    {
+      "titre": "Un fils, puis la guerre et la régence",
+      "paragraphes": [
+        "Pendant dix-sept ans, la vie d'Eugénie se passe en cérémonies, en réceptions et en voyages. Elle lance des modes, et sa cour fait parler toute l'Europe.",
+        "Le 16 mars 1856 naît l'héritier, Louis, que l'on appelle le Prince impérial. Pendant quelques heures, la vie de l'impératrice « trembla dans la balance ». Ce sera le seul enfant du couple.",
+        "Catholique fervente, elle veut garder les soldats français qui protègent le pape à Rome. Son rôle politique fait débat dès son vivant.",
+        "En juillet 1870, la France déclare la guerre à la Prusse, le plus puissant des États allemands. Napoléon III part pour le front avec son fils de quatorze ans. Eugénie reste à Paris comme régente : elle exerce le pouvoir au nom de l'empereur absent.",
+        "L'armée française va de défaite en défaite. Le 2 septembre, à Sedan, près de la frontière belge, l'empereur capitule et se rend prisonnier avec toute une armée.",
+        "Le dimanche 4 septembre, la foule envahit la Chambre des députés. Des républicains se rendent à l'Hôtel de Ville pour proclamer la République. Il reste une femme seule aux Tuileries."
+      ]
+    },
+    {
+      "titre": "« Pas une goutte de sang », puis la fuite en fiacre",
+      "paragraphes": [
+        "Ce dimanche-là, le chef du gouvernement vient la prévenir : l'Assemblée a été chassée, la République est proclamée. Il se dit prêt à tenter quelque chose, s'il trouve des troupes sûres. L'impératrice répond que pas une goutte de sang ne doit couler pour elle ou pour sa famille.",
+        "Elle refuse d'abord de partir. Thomas Evans, son dentiste américain et ami du couple impérial, est auprès d'elle. Aux ministres qui la pressent de fuir, elle répond : « Ici l'Empereur m'a placée, et ici je resterai ». Elle craint qu'en abandonnant son poste elle ne laisse la France sans autorité, « à la merci de M. de Bismarck », le chef du gouvernement prussien.",
+        "Vers trois heures, les cris « Aux Tuileries ! » se rapprochent. Elle traverse en robe noire les galeries désertes du Louvre, avec une dame de sa suite et deux ambassadeurs amis. Devant le Radeau de la Méduse, l'immense tableau d'un naufrage, elle s'arrête quelques secondes : « Comme c'est étrange », murmure-t-elle.",
+        "Derrière la porte entrouverte, des manifestants défilent et crient « À bas l'Espagnole ! ». Nigra, l'ambassadeur d'Italie, qui lui donne le bras, lui demande si elle a peur. « Pas du tout. Vous me tenez le bras ; sentez-vous que je tremble ? »",
+        "L'ambassadeur veut encore attendre. « Non, non, il faut de l'audace ! », répond-elle, et elle ouvre la porte. Un fiacre fermé attend. Au moment où elle monte, un gamin crie « Voilà l'Impératrice ! » : Nigra le retient et lui parle pour le faire taire.",
+        "Le fiacre les emmène chez un ami, boulevard Haussmann. Personne ne répond, et elles attendent un quart d'heure dans l'escalier. Un second fiacre les conduit chez Thomas Evans, au coin de l'avenue de l'Impératrice.",
+        "Le dentiste, rentré en fin de journée, les trouve dans sa bibliothèque. « Vous voyez, lui dit-elle, je ne suis plus heureuse. Les mauvais jours sont venus, et je reste seule. » Elle se met à pleurer."
+      ]
+    },
+    {
+      "titre": "De Deauville à Hastings, la mère retrouve son fils",
+      "paragraphes": [
+        "Le lendemain matin, Evans conduit sa voiture vers la porte Maillot, l'une des sorties de Paris. Au poste, un officier se penche. Evans dit qu'il est Américain et bien connu dans le quartier.",
+        "Il tient un journal ouvert contre la vitre, du côté où l'impératrice est assise, pour cacher son visage. « Allez », dit l'officier.",
+        "Commencent plusieurs jours de route en Normandie, de voiture en voiture et d'auberge en auberge, jusqu'à Deauville. Là, un Anglais accepte de la prendre sur son petit yacht, la Gazelle.",
+        "La traversée de la Manche tourne à la tempête. Le bateau roule, l'eau passe par-dessus le pont, et le capitaine parle de rebrousser chemin. Elle dira plus tard : « J'étais sûre que nous étions perdus, mais je n'avais pas peur ».",
+        "Le 8 septembre, vers quatre heures du matin, la Gazelle jette l'ancre devant Ryde. Ryde se trouve sur l'île de Wight. Le Prince impérial, quatorze ans, a quitté le front par la Belgique. Il se trouve en Angleterre, dans un hôtel d'Hastings.",
+        "Evans le trouve le premier. Le garçon le presse de questions : « Cela fait quatre jours que personne ne sait ce qu'elle est devenue ! » Evans voulait préparer la rencontre en douceur. Mais l'impératrice ne l'écoute pas : il la retrouve assise, son petit sac à la main, prête à partir.",
+        "La mère et le fils se retrouvent le soir même. La famille s'installe ensuite dans une maison de Chislehurst, au sud de Londres. Libéré par les Prussiens, Napoléon III les y rejoint. Il y meurt en janvier 1873."
+      ]
+    },
+    {
+      "titre": "La mort du Prince impérial, puis cinquante ans d'après",
+      "paragraphes": [
+        "Le fils grandit en Angleterre et devient officier. En 1879, il obtient de suivre l'armée britannique en Afrique australe, en guerre contre le royaume zoulou.",
+        "Le 1er juin 1879, il commande une petite patrouille de reconnaissance. Les cavaliers mettent pied à terre près d'un hameau. Ce hameau est abandonné. Une quarantaine de guerriers zoulous, cachés dans les hautes herbes, ouvrent le feu.",
+        "Son cheval, affolé, l'empêche de remonter en selle. Ses compagnons s'enfuient. Il se bat seul, « comme un lion acculé », avant de tomber sous les lances des Zoulous.",
+        "Il avait vingt-trois ans. Eugénie a perdu son trône, son mari et son seul enfant.",
+        "La chute de l'Empire a fait naître la Troisième République, qui durera jusqu'en 1940. La France ne reviendra plus à la monarchie. Avec la mort du Prince impérial, les partisans des Bonaparte perdent l'héritier qui pouvait relancer leur cause.",
+        "Eugénie vit encore plus de quarante ans. Elle s'installe à Farnborough, dans le Hampshire, et passe l'hiver au cap Martin, près de Monaco. Vieille dame en noir, au train de vie modeste, elle visite les malades pauvres du voisinage.",
+        "Son rôle dans la politique de l'Empire reste discuté. À sa mort, on lui reproche encore d'avoir poussé son mari vers le Mexique, puis vers la guerre. Elle a sans doute pesé sur certaines décisions, comme la garde du pape à Rome, mais c'est l'empereur qui tranche.",
+        "Elle meurt le 11 juillet 1920 en Espagne, son pays natal, à quatre-vingt-quatorze ans. La presse du monde entier salue la « dernière impératrice des Français ». Une femme qui avait vu Napoléon III monter sur le trône a vécu assez longtemps pour voir la fin de la Première Guerre mondiale."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le mariage est connu par la Relation générale des cérémonies, publiée en 1853 par l'Imprimerie impériale. C'est un récit officiel, précis sur le décor, muet sur les coulisses et forcément flatteur.",
+        "La fuite de 1870 vient surtout des Mémoires de Thomas Evans, publiés en 1905. Il est témoin direct à partir de son domicile ; les scènes du Louvre, il les tient de Nigra et de l'impératrice elle-même. Un récit de presse de 1872 donne la réponse au chef du gouvernement.",
+        "La mort du Prince impérial est connue par les dépêches de 1879 et 1880 : un correspondant de guerre, le lieutenant qui l'accompagnait, et les Zoulous interrogés par un général anglais. Leurs versions divergent sur les détails. Les jugements sévères sur le rôle politique d'Eugénie viennent de nécrologies de 1920, pas de documents de son règne."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit, là où les faits attestés ne suffisent pas :",
+        "– La naissance sous un tremblement de terre est une tradition, pas un fait. Les destins exceptionnels attirent ce genre de légende. Appui : l'absence de toute trace de 1826.",
+        "– Les scènes du Louvre sont fiables dans leur trame. Les témoins directs, Nigra et l'impératrice, les ont racontées peu après. Appui : la cohérence des gestes de la sortie des Tuileries.",
+        "– La phrase sur le sang épargné est plausible. Elle suit son refus de partir et son choix de ne pas armer la foule. Appui : sa fuite sans troupes.",
+        "– Eugénie a pesé sur certaines décisions, sans les dicter. L'empereur tranche, mais elle défend le pape. Appui : son attitude sur Rome et l'absence de preuves de l'époque pour le Mexique ou la guerre.",
+        "– L'anecdote du conseil sur Rome n'est pas retenue comme fait. Elle cadre avec sa piété, mais rien ne la vérifie. Appui : sa fermeté connue sur la garde du pape.",
+        "– Les heures du 4 septembre sont approximatives. Le récit les donne de mémoire. Appui : l'ordre des étapes, de l'escalier au second fiacre.",
+        "– Le Prince impérial est mort seul, en se battant. Son cheval l'empêche de remonter en selle et ses compagnons fuient. Appui : les récits qui divergent sur les détails mais s'accordent sur cette trame.",
+        "– Eugénie est morte le 11 juillet 1920 ou la veille. Les dépêches datées de ce jour annoncent la nouvelle aussitôt. Appui : la date des dépêches de Londres."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Relation générale des cérémonies relatives au mariage de sa majesté l'empereur Napoléon III avec son excellence Mlle Eugénie de Gusman, comtesse de Téba",
+      "auteur": "Imprimerie impériale (récit officiel)",
+      "date": "1853",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "4-LB56-61 (bpt6k5448570x)",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5448570x/f10.item"
+    },
+    {
+      "titre": "The Memoirs of Dr. Thomas W. Evans: Recollections of the Second French Empire, vol. II",
+      "auteur": "Thomas W. Evans (éd. Edward A. Crane)",
+      "date": "1905 (écrits avant 1897)",
+      "bibliotheque": "Internet Archive",
+      "cote": "memoirsofdrthoma02evanuoft",
+      "langue": "anglais",
+      "url": "https://archive.org/details/memoirsofdrthoma02evanuoft"
+    },
+    {
+      "titre": "How the ex-Empress Eugenie escaped from France",
+      "auteur": "The Star (Christchurch), reprise d'un récit anglais",
+      "date": "9 janvier 1872",
+      "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
+      "cote": "TS18720109.2.12",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TS18720109.2.12"
+    },
+    {
+      "titre": "Death of the Prince Imperial",
+      "auteur": "Otago Daily Times (correspondant du Daily Telegraph)",
+      "date": "22 juillet 1879",
+      "bibliotheque": "Papers Past",
+      "cote": "ODT18790722.2.30",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/ODT18790722.2.30"
+    },
+    {
+      "titre": "The Death of the Prince Imperial (récit du lieutenant Carey)",
+      "auteur": "Timaru Herald",
+      "date": "30 août 1879",
+      "bibliotheque": "Papers Past",
+      "cote": "THD18790830.2.21",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/THD18790830.2.21"
+    },
+    {
+      "titre": "The Death of the Prince Imperial (déclaration de Sir Evelyn Wood au Times)",
+      "auteur": "Marlborough Express",
+      "date": "8 octobre 1880",
+      "bibliotheque": "Papers Past",
+      "cote": "MEX18801008.2.11",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/MEX18801008.2.11"
+    },
+    {
+      "titre": "The Empress Eugenie. An unrecorded incident",
+      "auteur": "The Star (Christchurch), d'après le Paris-Journal",
+      "date": "19 mars 1903",
+      "bibliotheque": "Papers Past",
+      "cote": "TS19030319.2.12",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TS19030319.2.12"
+    },
+    {
+      "titre": "The ex-Empress Eugenie",
+      "auteur": "Wairarapa Daily Times",
+      "date": "6 juillet 1903",
+      "bibliotheque": "Papers Past",
+      "cote": "WDT19030706.2.31",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19030706.2.31"
+    },
+    {
+      "titre": "The ex-Empress Eugenie. A link with the past (nécrologie)",
+      "auteur": "Otago Daily Times",
+      "date": "13 juillet 1920",
+      "bibliotheque": "Papers Past",
+      "cote": "ODT19200713.2.52",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19200713.2.52"
+    },
+    {
+      "titre": "Empress Eugenie. A tragic figure (nécrologie)",
+      "auteur": "Taranaki Daily News",
+      "date": "22 juillet 1920",
+      "bibliotheque": "Papers Past",
+      "cote": "TDN19200722.2.85",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TDN19200722.2.85"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Eugénie est-elle née en 1826 pendant un tremblement de terre, en plein air ?",
+      "reponse": "On ne peut pas l'affirmer : l'histoire d'une naissance sous la secousse et hors de la maison relève de la tradition qui entoure souvent les destins exceptionnels. Le récit retient seulement la naissance à Grenade en 1826.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les scènes du Louvre (Méduse, « il faut de l'audace », le gamin qui la reconnaît) se sont-elles passées ainsi ?",
+      "reponse": "Dans l'ensemble, oui : les témoins directs sont l'impératrice, l'ambassadeur Nigra et la dame de sa suite, et leur récit est transmis au dentiste quelques jours plus tard. Les mots exacts ont pu s'adoucir ou s'embellir, mais la suite des gestes (galeries, porte, fiacre) est cohérente.",
+      "nature": "deduction"
+    },
+    {
+      "question": "L'impératrice a-t-elle vraiment dit que pas une goutte de sang ne devait couler pour elle ?",
+      "reponse": "C'est plausible : elle refuse d'abord de partir, craint de laisser la France sans autorité, puis s'enfuit sans demander de troupes. Cette phrase cadre avec son choix de ne pas faire tirer sur la foule, mais on ne la tient pas d'un témoin identifié.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Eugénie a-t-elle poussé son mari vers le Mexique et vers la guerre de 1870 ?",
+      "reponse": "Elle a sans doute pesé sur certaines décisions, comme la protection du pape à Rome, mais l'empereur tranche. Les accusations viennent d'articles écrits à sa mort, cinquante ans après, et rien de l'époque ne les prouve.",
+      "nature": "deduction"
+    },
+    {
+      "question": "L'anecdote du conseil des ministres sur Rome, rapportée par un journaliste, est-elle exacte ?",
+      "reponse": "Elle cadre avec la fermeté d'une catholique fervente sur la protection du pape, mais on ne peut pas la vérifier. Le récit se borne à ce qui est établi : elle veut garder les soldats français à Rome.",
+      "nature": "deduction"
+    },
+    {
+      "question": "À quelle heure se déroulent les étapes du 4 septembre ?",
+      "reponse": "Vers trois heures pour la sortie des Tuileries, quatre heures boulevard Haussmann, cinq heures chez Evans, selon l'ordre des faits : sortie, attente d'un quart d'heure dans l'escalier, deuxième fiacre. Ces heures sont approximatives et le récit parle de « fin de journée ».",
+      "nature": "deduction"
+    },
+    {
+      "question": "Comment le Prince impérial meurt-il exactement, le 1er juin 1879 ?",
+      "reponse": "Une patrouille mise à pied tombe dans une embuscade, le cheval affolé l'empêche de remonter en selle, ses compagnons fuient, et il se bat seul avant de tomber sous les lances. Les récits varient sur les détails, mais cette trame ressort de tous.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quel jour meurt Eugénie en 1920 ?",
+      "reponse": "Le 11 juillet 1920 : c'est la date des dépêches de Londres, qui annoncent le décès. La nouvelle d'une mort aussi célèbre voyage le jour même, de sorte que le décès date du 11 ou de la veille.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 4 septembre 1870 : une femme en noir traverse le Louvre pendant que la foule crie « Aux Tuileries ! ». C'est l'impératrice Eugénie. Elle fuit Paris, cachée par son dentiste américain. Espagnole devenue impératrice en une semaine, elle meurt en 1920.",
+  "tweetEn": "🏛️ HISTORY | On 4 September 1870, a woman in black hurries through the empty Louvre while a mob outside chants “To the Tuileries!” It is Empress Eugénie, fleeing Paris, hidden by her American dentist. A Spanish countess who became empress within a week, she died in 1920.",
+  "tweetLong": "UN EMPEREUR SORTI DES URNES CHERCHE UNE ÉPOUSE\n\nFin 1848, les Français élisent pour la première fois un président au suffrage universel masculin : Louis-Napoléon Bonaparte, neveu de Napoléon Ier. Un demi-siècle après Napoléon Ier, la France a connu en soixante ans une révolution, une république, un empire, deux rois et une nouvelle révolution, en 1848. Le 2 décembre 1851, il s'empare de tous les pouvoirs par un coup d'État. Un an plus tard, il se fait proclamer empereur sous le nom de Napoléon III.\n\nCe Second Empire durera jusqu'en 1870. Paris se couvre de chantiers, et la cour, installée aux Tuileries à côté du Louvre, veut briller comme celle des anciens rois.\n\nMais le régime reste fragile. Les vieilles dynasties d'Europe regardent de haut ce Bonaparte sorti des urnes, et un empire sans héritier ne dure pas.\n\nNapoléon III a quarante-quatre ans en 1853. Il a connu l'exil et la prison, et il veut fonder une dynastie, une famille qui se transmet le trône. Il lui faut une épouse, et vite.\n\nEugénie de Montijo, comtesse de Teba, est née à Grenade en 1826. Son père, noble espagnol, avait combattu pour Napoléon Ier. Elle a vingt-six ans, elle est belle. Elle n'appartient à aucune famille royale.\n\n━━━━━━━━━━\n\nUN « PARVENU » ÉPOUSE UNE ESPAGNOLE EN UNE SEMAINE\n\nLe 22 janvier 1853, Napoléon III réunit aux Tuileries les grands corps de l'État : sénateurs, députés, conseillers d'État. Il leur annonce qu'il va épouser Eugénie. Le lendemain, le Moniteur, journal officiel du régime, publie son nom.\n\nLe discours, imprimé la même année, assume ce choix. Plutôt que de chercher une princesse étrangère, l'empereur veut prendre « franchement, vis-à-vis de l'Europe, la position de parvenu ». Un parvenu, c'est quelqu'un qui s'est élevé sans naissance illustre.\n\nNapoléon III retourne l'insulte : le titre est « glorieux », dit-il, quand on le doit au vote d'un grand peuple. Il présente sa fiancée comme « Française par le cœur ». Il ajoute un argument politique : « comme Espagnole », elle n'a pas en France de famille à couvrir d'honneurs.\n\nEntre l'annonce et la noce, une semaine s'écoule. La cathédrale Notre-Dame n'est livrée aux ouvriers que le 22 janvier, le jour même de l'annonce. Ils travaillent jour et nuit pour la tendre d'étoffes, de bannières et de lumières.\n\nLe mariage civil a lieu aux Tuileries le 29 janvier au soir. Le mariage religieux est célébré à Notre-Dame le lendemain, 30 janvier 1853. L'empereur passe l'anneau au doigt d'Eugénie : « Je vous donne cet anneau en signe du Mariage que nous contractons ». En une semaine, une comtesse espagnole est devenue la souveraine d'un pays de 36 millions d'habitants.\n\n━━━━━━━━━━\n\nUN FILS, PUIS LA GUERRE ET LA RÉGENCE\n\nPendant dix-sept ans, la vie d'Eugénie se passe en cérémonies, en réceptions et en voyages. Elle lance des modes, et sa cour fait parler toute l'Europe.\n\nLe 16 mars 1856 naît l'héritier, Louis, que l'on appelle le Prince impérial. Pendant quelques heures, la vie de l'impératrice « trembla dans la balance », rapporte un journal de 1920. Ce sera le seul enfant du couple.\n\nCatholique fervente, elle veut garder les soldats français qui protègent le pape à Rome. Son rôle politique fait débat dès son vivant.\n\nEn juillet 1870, la France déclare la guerre à la Prusse, le plus puissant des États allemands. Napoléon III part pour le front avec son fils de quatorze ans. Eugénie reste à Paris comme régente : elle exerce le pouvoir au nom de l'empereur absent.\n\nL'armée française va de défaite en défaite. Le 2 septembre, à Sedan, près de la frontière belge, l'empereur capitule et se rend prisonnier avec toute une armée.\n\nLe dimanche 4 septembre, la foule envahit la Chambre des députés. Des républicains se rendent à l'Hôtel de Ville pour proclamer la République. Il reste une femme seule aux Tuileries.\n\n━━━━━━━━━━\n\n« PAS UNE GOUTTE DE SANG », PUIS LA FUITE EN FIACRE\n\nCe dimanche-là, le chef du gouvernement vient la prévenir : l'Assemblée a été chassée, la République est proclamée. Selon un récit publié en 1872, il se dit prêt à tenter quelque chose, s'il trouve des troupes sûres. L'impératrice répond que pas une goutte de sang ne doit couler pour elle ou pour sa famille.\n\nElle refuse d'abord de partir. Thomas Evans, son dentiste américain et ami du couple impérial, rapporte sa réponse aux ministres qui la pressent de fuir : « Ici l'Empereur m'a placée, et ici je resterai ». Elle craint qu'en abandonnant son poste elle ne laisse la France sans autorité, « à la merci de M. de Bismarck », le chef du gouvernement prussien.\n\nVers trois heures, les cris « Aux Tuileries ! » se rapprochent. Elle traverse en robe noire les galeries désertes du Louvre, avec une dame de sa suite et deux ambassadeurs amis. Devant le Radeau de la Méduse, l'immense tableau d'un naufrage, elle s'arrête quelques secondes : « Comme c'est étrange », murmure-t-elle, selon le récit de son dentiste.\n\nDerrière la porte entrouverte, des manifestants défilent et crient « À bas l'Espagnole ! ». Nigra, l'ambassadeur d'Italie, qui lui donne le bras, lui demande si elle a peur. Il racontera plus tard sa réponse à Evans : « Pas du tout. Vous me tenez le bras ; sentez-vous que je tremble ? »\n\nL'ambassadeur veut encore attendre. « Non, non, il faut de l'audace ! », répond-elle, et elle ouvre la porte. Un fiacre fermé attend. Au moment où elle monte, un gamin crie « Voilà l'Impératrice ! » : Nigra le retient et lui parle pour le faire taire.\n\nLe fiacre les emmène chez un ami, boulevard Haussmann. Personne ne répond, et elles attendent un quart d'heure dans l'escalier. Un second fiacre les conduit chez Thomas Evans, au coin de l'avenue de l'Impératrice.\n\nLe dentiste, rentré vers le soir, les trouve dans sa bibliothèque. « Vous voyez, lui dit-elle, je ne suis plus heureuse. Les mauvais jours sont venus, et je reste seule. » Elle se met à pleurer.\n\n━━━━━━━━━━\n\nDE DEAUVILLE À HASTINGS, LA MÈRE RETROUVE SON FILS\n\nLe lendemain matin, Evans conduit sa voiture vers la porte Maillot, l'une des sorties de Paris. Au poste, un officier se penche. Evans dit qu'il est Américain et bien connu dans le quartier.\n\nIl tient un journal ouvert contre la vitre, du côté où l'impératrice est assise, pour cacher son visage. « Allez », dit l'officier.\n\nCommencent plusieurs jours de route en Normandie, de voiture en voiture et d'auberge en auberge, jusqu'à Deauville. Là, un Anglais accepte de la prendre sur son petit yacht, la Gazelle.\n\nLa traversée de la Manche tourne à la tempête. Le bateau roule, l'eau passe par-dessus le pont, et le capitaine parle de rebrousser chemin. Elle dira plus tard : « J'étais sûre que nous étions perdus, mais je n'avais pas peur ».\n\nLe 8 septembre, vers quatre heures du matin, la Gazelle jette l'ancre devant Ryde. Ryde se trouve sur l'île de Wight. Le Prince impérial, quatorze ans, a quitté le front par la Belgique. Il se trouve en Angleterre, dans un hôtel d'Hastings.\n\nEvans le trouve le premier. Le garçon le presse de questions : « Cela fait quatre jours que personne ne sait ce qu'elle est devenue ! » Evans voulait préparer la rencontre en douceur. Mais l'impératrice ne l'écoute pas : il la retrouve assise, son petit sac à la main, prête à partir.\n\nLa mère et le fils se retrouvent le soir même. La famille s'installe ensuite dans une maison de Chislehurst, au sud de Londres. Libéré par les Prussiens, Napoléon III les y rejoint. Il y meurt en janvier 1873.\n\n━━━━━━━━━━\n\nLA MORT DU PRINCE IMPÉRIAL, PUIS CINQUANTE ANS D'APRÈS\n\nLe fils grandit en Angleterre et devient officier. En 1879, il obtient de suivre l'armée britannique en Afrique australe, en guerre contre le royaume zoulou.\n\nLe 1er juin 1879, il commande une petite patrouille de reconnaissance. Les cavaliers mettent pied à terre près d'un hameau. Ce hameau est abandonné. Une quarantaine de guerriers zoulous, cachés dans les hautes herbes, ouvrent le feu.\n\nSon cheval, affolé, l'empêche de remonter en selle. Ses compagnons s'enfuient. Plus tard, des Zoulous qui ont pris part à l'attaque racontent à un général anglais qu'il s'est battu seul, « comme un lion acculé », avant de tomber sous leurs lances.\n\nIl avait vingt-trois ans. Eugénie a perdu son trône, son mari et son seul enfant.\n\nLa chute de l'Empire a fait naître la Troisième République, qui durera jusqu'en 1940. La France ne reviendra plus à la monarchie. Avec la mort du Prince impérial, les partisans des Bonaparte perdent l'héritier qui pouvait relancer leur cause.\n\nEugénie vit encore plus de quarante ans. Elle s'installe à Farnborough, dans le Hampshire, et passe l'hiver au cap Martin, près de Monaco. Un journal de 1903 la décrit en vieille dame en noir, au train de vie modeste, qui visite les malades pauvres du voisinage.\n\nÀ sa mort, une partie de la presse anglophone l'accusera d'avoir poussé son mari vers le Mexique, puis vers la guerre. Ce sont des jugements de journalistes, rédigés cinquante ans après les faits, pas des preuves.\n\nElle meurt le 11 juillet 1920 en Espagne, son pays natal, à quatre-vingt-quatorze ans. La presse du monde entier salue la « dernière impératrice des Français ». Une femme qui avait vu Napoléon III monter sur le trône a vécu assez longtemps pour voir la fin de la Première Guerre mondiale.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe mariage est connu par la Relation générale des cérémonies, publiée en 1853 par l'Imprimerie impériale. C'est un récit officiel, précis sur le décor, muet sur les coulisses et forcément flatteur.\n\nLa fuite de 1870 vient surtout des Mémoires de Thomas Evans, publiés en 1905. Il est témoin direct à partir de son domicile ; les scènes du Louvre, il les tient de Nigra et de l'impératrice elle-même. Un récit de presse de 1872 donne la réponse au chef du gouvernement.\n\nLa mort du Prince impérial est connue par les dépêches de 1879 et 1880 : un correspondant de guerre, le lieutenant qui l'accompagnait, et les Zoulous interrogés par un général anglais. Leurs versions divergent sur les détails. Les jugements sévères sur le rôle politique d'Eugénie viennent de nécrologies de 1920, pas de documents de son règne.\n\nSources : Relation générale des cérémonies du mariage (1853) · Mémoires de Thomas W. Evans (1905) · presse de 1872, 1879-1880, 1903 et 1920 (Papers Past).\nImage : Napoléon Thomas, Mariage de l'Empereur Napoléon III avec l'Impératrice Eugénie, lithographie, 1853, BnF (domaine public).",
+  "tweetLongEn": "AN EMPEROR FROM THE BALLOT BOX LOOKS FOR A WIFE\n\nIn late 1848, the French elect their first president by universal male suffrage: Louis-Napoleon Bonaparte, Napoleon I’s nephew. Half a century after Napoleon I, France has seen, in sixty years, a revolution, a republic, an empire, two kings and another revolution, in 1848. On 2 December 1851, he seizes all power in a coup. A year later, he has himself proclaimed emperor under the name Napoleon III.\n\nThe Second Empire will last until 1870. Paris fills with building sites, and the court, installed at the Tuileries next to the Louvre, wants to shine like the court of the old kings.\n\nBut the regime remains fragile. Europe’s old dynasties look down on this Bonaparte who came out of the ballot box, and an empire without an heir does not last.\n\nNapoleon III is forty-four in 1853. He has known exile and prison, and he wants to found a dynasty, a family that passes on the throne. He needs a wife, and quickly.\n\nEugénie de Montijo, Countess of Teba, was born in Granada in 1826. Her father, a Spanish nobleman, had fought for Napoleon I. She is twenty-six, beautiful. She belongs to no royal family.\n\n━━━━━━━━━━\n\nAN “PARVENU” MARRIES A SPANIARD WITHIN A WEEK\n\nOn 22 January 1853, Napoleon III gathers the great bodies of the state at the Tuileries: senators, deputies, councillors of state. He announces that he will marry Eugénie. The next day, the Moniteur, the official journal of the regime, publishes her name.\n\nThe speech, printed the same year, defends this choice. Rather than seek a foreign princess, the emperor wants to take, “frankly, towards Europe, the position of a parvenu”. A parvenu is someone who has risen without an illustrious birth.\n\nNapoleon III turns the insult around: the title is “glorious”, he says, when it is owed to the vote of a great people. He presents his bride as “French at heart”. He adds a political argument: “as a Spaniard”, she has no family in France to heap honours on.\n\nBetween the announcement and the wedding, a week passes. Notre-Dame is handed over to the workmen only on 22 January, the very day of the announcement. They work day and night to drape it with fabrics, banners and lights.\n\nThe civil wedding takes place at the Tuileries on the evening of 29 January. The religious ceremony is held at Notre-Dame the next day, 30 January 1853. The emperor slips the ring onto Eugénie’s finger: “I give you this ring as a sign of the Marriage that we contract.” Within a week, a Spanish countess has become sovereign of a country of 36 million people.\n\n━━━━━━━━━━\n\nA SON, THEN WAR AND REGENCY\n\nFor seventeen years, Eugénie’s life is made of ceremonies, receptions and journeys. She sets fashions, and her court is talked about across Europe.\n\nOn 16 March 1856, the heir is born, Louis, known as the Prince Imperial. For a few hours, the empress’s life “trembled in the balance”, a newspaper reports in 1920. He will be the couple’s only child.\n\nA fervent Catholic, she wants the French soldiers who protect the pope in Rome to stay there. Her political role is debated even in her lifetime.\n\nIn July 1870, France declares war on Prussia, the most powerful of the German states. Napoleon III leaves for the front with his fourteen-year-old son. Eugénie stays in Paris as regent: she exercises power in the absent emperor’s name.\n\nThe French army goes from defeat to defeat. On 2 September, at Sedan, near the Belgian border, the emperor capitulates and is taken prisoner with a whole army.\n\nOn Sunday 4 September, the crowd invades the Chamber of Deputies. Republicans head to the City Hall to proclaim the Republic. One woman alone remains at the Tuileries.\n\n━━━━━━━━━━\n\n“NOT ONE DROP OF BLOOD”, THEN A FLIGHT BY CAB\n\nThat Sunday, the head of government comes to warn her: the Assembly has been driven out, and the Republic is proclaimed. According to an account published in 1872, he says he is ready to try something if he finds reliable troops. The empress replies that not one drop of blood should be shed for her or for her family.\n\nAt first, she refuses to leave. Thomas Evans, her American dentist and a friend of the imperial couple, reports her answer to the ministers who press her to flee: “Here the Emperor placed me, and here I shall stay.” She fears that by abandoning her post she would leave France without authority, “at the mercy of M. de Bismarck”, the head of the Prussian government.\n\nAround three o’clock, the cries of “To the Tuileries!” come closer. She crosses the Louvre galleries in a black dress, with a lady of her household and two friendly ambassadors. Before the Raft of the Medusa, the huge painting of a shipwreck, she stops for a few seconds: “How strange,” she murmurs, according to her dentist’s account.\n\nBehind the half-open door, protesters march and shout “Down with the Spaniard!”. Nigra, the Italian ambassador, who gives her his arm, asks whether she is afraid. He later tells Evans his answer: “Not at all. You are holding my arm; do you feel me tremble?”\n\nThe ambassador wants to wait. “No, no, we must be bold!” she says, and she opens the door. A closed cab is waiting. As she climbs in, a boy shouts “There’s the Empress!”: Nigra holds him back and talks to him to keep him quiet.\n\nThe cab takes them to a friend’s home on the Boulevard Haussmann. No one answers, and they wait a quarter of an hour on the stairs. A second cab takes them to Thomas Evans, at the corner of the Avenue de l’Impératrice.\n\nThe dentist, back toward evening, finds them in his library. “You see,” she tells him, “I am no longer happy. The bad days have come, and I am left alone.” She bursts into tears.\n\n━━━━━━━━━━\n\nFROM DEAUVILLE TO HASTINGS, A MOTHER FINDS HER SON\n\nThe next morning, Evans drives his carriage towards the Porte Maillot, one of the city’s exits. At the checkpoint, an officer leans down. Evans says he is American and well known in the neighbourhood.\n\nHe holds an open newspaper against the window, on the side where the empress is sitting, to hide her face. “Go on,” says the officer.\n\nSeveral days of travel follow, from carriage to carriage and inn to inn, as far as Deauville. There, an Englishman agrees to take her aboard his small yacht, the Gazelle.\n\nThe crossing of the Channel turns into a storm. The boat rolls, water washes over the deck, and the captain talks of turning back. She will later say: “I was sure we were lost, but I was not afraid.”\n\nOn 8 September, at about four in the morning, the Gazelle drops anchor off Ryde. Ryde is on the Isle of Wight. The Prince Imperial, fourteen years old, has left the front by way of Belgium. He is in England, at a hotel in Hastings.\n\nEvans finds him first. The boy bombards him with questions: “It has been four days now that no one knows what has become of her!” Evans wanted to prepare the meeting gently. But the empress does not listen to him: he finds her seated, her small bag in hand, ready to leave.\n\nMother and son are reunited that same evening. The family then settles in a house in Chislehurst, south of London. Freed by the Prussians, Napoleon III joins them there. He dies there in January 1873.\n\n━━━━━━━━━━\n\nTHE PRINCE IMPERIAL’S DEATH, THEN FIFTY YEARS ON\n\nThe son grows up in England and becomes an officer. In 1879, he secures permission to join the British army in southern Africa, at war with the Zulu kingdom.\n\nOn 1 June 1879, he commands a small reconnaissance patrol. The troopers dismount near a hamlet. The hamlet is abandoned. About forty Zulu warriors, hidden in the tall grass, open fire.\n\nHis horse, panicked, prevents him from remounting. His companions flee. Later, Zulus who took part in the attack tell a British general that he fought alone, “like a lion at bay”, before falling beneath their spears.\n\nHe was twenty-three. Eugénie has lost her throne, her husband and her only child.\n\nThe fall of the Empire gives birth to the Third Republic, which will last until 1940. France never returns to monarchy. With the Prince Imperial’s death, the Bonapartists lose the heir who could have revived their cause.\n\nEugénie lives on for more than forty years. She settles at Farnborough, in Hampshire, and spends winters at Cap Martin, near Monaco. A newspaper of 1903 describes her as an old lady in black, of modest means, who visits the poor sick of the neighbourhood.\n\nAfter her death, part of the English-language press accuses her of having pushed her husband towards Mexico, then towards war. These are journalists’ verdicts, written fifty years after the facts, not proof.\n\nShe dies on 11 July 1920 in Spain, her native country, aged ninety-four. The press around the world hails her as “the last Empress of the French”. A woman who had seen Napoleon III take the throne lived long enough to see the end of the First World War.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe marriage is known through the General Account of the Ceremonies, published in 1853 by the Imperial Printing Office. It is an official account, precise about the decor, silent about what went on behind the scenes, and bound to flatter.\n\nThe flight of 1870 comes above all from the memoirs of Thomas Evans, published in 1905. He is a direct witness from his own home; the Louvre scenes he got from Nigra and from the empress herself. A press account from 1872 gives the reply to the head of government.\n\nThe death of the Prince Imperial is known through dispatches of 1879 and 1880: a war correspondent, the lieutenant who was with him, and the Zulus questioned by a British general. Their versions differ on the details. The harsh judgements of Eugénie’s political role come from obituaries of 1920, not from documents of her reign.\n\nSources: General Account of the Imperial Wedding Ceremonies (1853) · Memoirs of Thomas W. Evans (1905) · press of 1872, 1879-1880, 1903 and 1920 (Papers Past).\nImage: Napoléon Thomas, The Marriage of Napoleon III and Empress Eugénie, lithograph, 1853, BnF (public domain)."
 }

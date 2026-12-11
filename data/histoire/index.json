@@ -27,7 +27,7 @@
   "date": "2026-12-05",
   "annee": 1932,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "de-gaulle-bombe-atomique-1960",
@@ -37,7 +37,7 @@
   "date": "2026-12-05",
   "annee": 1960,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "draft-riots-new-york",
@@ -47,7 +47,7 @@
   "date": "2026-12-05",
   "annee": 1863,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "dvorak-new-york",
@@ -57,7 +57,7 @@
   "date": "2026-12-05",
   "annee": 1893,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "le-verrier-neptune",
@@ -67,7 +67,7 @@
   "date": "2026-12-05",
   "annee": 1846,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "louis-xvi-chateaubriand",
@@ -77,7 +77,7 @@
   "date": "2026-12-05",
   "annee": 1787,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "turandot-inachevee",
@@ -87,7 +87,7 @@
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "assassinat-jfk-dallas-1963",
@@ -97,7 +97,7 @@
   "date": "2026-12-05",
   "annee": 1963,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "assurbanipal",
@@ -107,7 +107,7 @@
   "date": "2026-12-05",
   "annee": -650,
   "epoque": "antiquite",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "gracques",
@@ -117,7 +117,7 @@
   "date": "2026-12-05",
   "annee": -133,
   "epoque": "antiquite",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "jeune-benjamin-constant",
@@ -127,7 +127,7 @@
   "date": "2026-12-05",
   "annee": 1787,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "jeune-charles-quint",
@@ -142,22 +142,22 @@
  {
   "id": "joseph-le-bon-arras",
   "titre": "Les « formes acerbes » de Joseph Le Bon",
-  "chapeau": "En 1794, un ancien prêtre devenu député fait régner la Terreur dans sa ville natale, Arras. Guillotine devant le théâtre, jurés menacés, familles endeuillées : voici l'histoire de Joseph Le Bon, racontée par ses accusateurs et par le gouvernement qui le défendait. Et la rumeur d'un changement de nom d'Arras : aucun document lu ne l'atteste.",
+  "chapeau": "En 1794, un ancien prêtre devenu député fait régner la Terreur dans sa ville natale, Arras. Guillotine devant le théâtre, jurés menacés, familles endeuillées : voici l'histoire de Joseph Le Bon, que ses accusateurs dénoncent et que le gouvernement défend. Arras, elle, n'a jamais changé de nom, malgré la rumeur.",
   "image": "data/histoire/images/joseph-le-bon-arras.jpg",
   "date": "2026-12-05",
   "annee": 1794,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "madame-roland",
   "titre": "Madame Roland, la plume du ministre",
-  "chapeau": "Fille d'un graveur parisien, nourrie de Plutarque et de Rousseau, Marie-Jeanne Roland n'a jamais été élue ni ministre. Elle a pourtant, à l'en croire, écrit les textes de son mari, ministre de l'Intérieur, et animé le salon des Girondins. Arrêtée en juin 1793, elle est guillotinée en novembre. Son histoire, racontée par ses propres Mémoires, par les pièces de son procès et par un codétenu.",
+  "chapeau": "Fille d'un graveur parisien, nourrie de Plutarque et de Rousseau, Marie-Jeanne Roland n'a jamais été élue ni ministre. Elle a pourtant écrit les textes de son mari, ministre de l'Intérieur, et animé le salon des Girondins. Arrêtée en juin 1793, elle est guillotinée en novembre.",
   "image": "data/histoire/images/madame-roland.jpg",
   "date": "2026-12-05",
   "annee": 1793,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "miserables-boule-de-neige",
@@ -167,7 +167,7 @@
   "date": "2026-12-05",
   "annee": 1862,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "guerre-du-whisky",
@@ -177,7 +177,7 @@
   "date": "2026-12-05",
   "annee": 1794,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "jack-london-ecrivain",
@@ -187,17 +187,17 @@
   "date": "2026-12-05",
   "annee": 1899,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "joseph-mosneron-negrier",
   "titre": "Joseph Mosneron, une fortune négrière",
-  "chapeau": "Au XVIIIe siècle, Nantes est le premier port négrier de France. Joseph Mosneron, fils d'armateur, arme des navires négriers. Quand la Révolution menace la traite, sa famille se bat pour la sauver. Voici cette histoire, racontée par les textes que les Mosneron ont eux-mêmes écrits ou signés.",
+  "chapeau": "Au XVIIIe siècle, Nantes est le premier port négrier de France. Joseph Mosneron, fils d'armateur, arme des navires négriers. Quand la Révolution menace la traite, sa famille se bat pour la sauver. Voici cette histoire.",
   "image": "data/histoire/images/joseph-mosneron-negrier.jpg",
   "date": "2026-12-05",
   "annee": 1790,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "kubilai-khan-marco-polo",
@@ -207,7 +207,7 @@
   "date": "2026-12-05",
   "annee": 1275,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "mirabeau-baionnettes",
@@ -217,7 +217,7 @@
   "date": "2026-12-05",
   "annee": 1789,
   "epoque": "xixe",
-  "minutes": 8
+  "minutes": 10
  },
  {
   "id": "traite-aix-la-chapelle",
@@ -227,7 +227,7 @@
   "date": "2026-12-05",
   "annee": 1748,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "vermeer-thore-burger",
@@ -237,7 +237,7 @@
   "date": "2026-12-05",
   "annee": 1866,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "wagner-ring-tetralogie",
@@ -247,17 +247,17 @@
   "date": "2026-12-05",
   "annee": 1857,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "debuts-paul-newman",
   "titre": "Paul Newman, vendeur d'articles de sport",
-  "chapeau": "Peu après son mariage, Paul Newman, ancien marin, reprend le magasin d’articles de sport de son père à Cleveland. Sept ans après sa sortie de l’université, il est la nouvelle vedette de Hollywood. Entre les deux : Yale, une audition qui n’était pas la sienne (selon Photoplay), une nuit de terreur à Broadway, un premier film raté.",
+  "chapeau": "Peu après son mariage, Paul Newman, ancien marin, reprend le magasin d’articles de sport de son père à Cleveland. Sept ans après sa sortie de l’université, il est la nouvelle vedette de Hollywood. Entre les deux : Yale, une audition qui n’était pas la sienne, une nuit de terreur à Broadway, un premier film raté.",
   "image": null,
   "date": "2026-12-05",
   "annee": 1954,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "ecole-de-fontainebleau",
@@ -267,7 +267,7 @@
   "date": "2026-12-05",
   "annee": 1540,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "gustave-moreau",
@@ -277,7 +277,7 @@
   "date": "2026-12-05",
   "annee": 1876,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "huysmans-vieux-paris",
@@ -287,12 +287,12 @@
   "date": "2026-12-05",
   "annee": 1890,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "josephine-avant-bonaparte",
   "titre": "Rose, avant de devenir Joséphine",
-  "chapeau": "Avant d'être Joséphine, l'impératrice s'appelait Rose. Née à la Martinique en 1763, mariée à seize ans à un vicomte qui s'en prend bientôt à sa réputation, elle passe par un procès en séparation, la prison de la Terreur et le veuvage, avant de rencontrer un général de vingt-six ans. Son histoire, racontée à partir de lettres de l'époque et de souvenirs tardifs.",
+  "chapeau": "Avant d'être Joséphine, l'impératrice s'appelait Rose. Née à la Martinique en 1763, mariée à seize ans à un vicomte qui s'en prend bientôt à sa réputation, elle passe par un procès en séparation, la prison de la Terreur et le veuvage, avant de rencontrer un général de vingt-six ans.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Alexandre_Beauharnais_-_commandant_en_chef_l%27arm%C3%A9e_de_la_Moselle_l%27an_2.me_de_la_R%C3%A9publique_fran%C3%A7aise_-_estampe_-_F._Bonneville_del._%3B_B._Gautier_sculp._-_btv1b84122865.jpg/960px-Alexandre_Beauharnais_-_commandant_en_chef_l%27arm%C3%A9e_de_la_Moselle_l%27an_2.me_de_la_R%C3%A9publique_fran%C3%A7aise_-_estampe_-_F._Bonneville_del._%3B_B._Gautier_sculp._-_btv1b84122865.jpg",
   "date": "2026-12-05",
   "annee": 1794,
@@ -307,27 +307,27 @@
   "date": "2026-12-05",
   "annee": 1721,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "louise-de-marillac",
   "titre": "Louise de Marillac, la mère des pauvres",
-  "chapeau": "En 1633, une veuve de la bonne société parisienne réunit chez elle quelques filles de la campagne pour soigner les pauvres à domicile. Avec Vincent de Paul, Louise de Marillac fonde les Filles de la Charité, des femmes consacrées qui ne vivent pas cloîtrées. Son histoire, racontée par sa première biographie et par les lettres de son temps.",
+  "chapeau": "En 1633, une veuve de la bonne société parisienne réunit chez elle quelques filles de la campagne pour soigner les pauvres à domicile. Avec Vincent de Paul, Louise de Marillac fonde les Filles de la Charité, des femmes consacrées qui ne vivent pas cloîtrées.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Anonymous_-_Portrait_de_Louise_Legras%2C_n%C3%A9e_de_Marillac_%281591-1622%29._-_P849_-_Mus%C3%A9e_Carnavalet.jpg/800px-Anonymous_-_Portrait_de_Louise_Legras%2C_n%C3%A9e_de_Marillac_%281591-1622%29._-_P849_-_Mus%C3%A9e_Carnavalet.jpg",
   "date": "2026-12-05",
   "annee": 1633,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "regent-philippe-orleans",
   "titre": "Philippe d'Orléans, le Régent mal aimé",
-  "chapeau": "De 1715 à 1723, pendant l'enfance de Louis XV, la France est gouvernée par le neveu de Louis XIV, un prince brillant, noceur et soupçonné de tout. Il casse le testament du Roi-Soleil, il mise sur le papier-monnaie de John Law et meurt foudroyé à Versailles. Son histoire, racontée par deux témoins de l'époque.",
+  "chapeau": "De 1715 à 1723, pendant l'enfance de Louis XV, la France est gouvernée par le neveu de Louis XIV, un prince brillant, noceur et soupçonné de tout. Il casse le testament du Roi-Soleil, il mise sur le papier-monnaie de John Law et meurt foudroyé à Versailles. Voici son histoire.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Santerre%2C_after_-_Philippe_of_Orl%C3%A9ans%2C_Regent_of_France_-_Versailles%2C_MV7920.jpg",
   "date": "2026-12-05",
   "annee": 1715,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "cargo-marseille-martinique-1941",
@@ -337,7 +337,7 @@
   "date": "2026-12-05",
   "annee": 1941,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "crise-de-suez-1956",
@@ -347,7 +347,7 @@
   "date": "2026-12-05",
   "annee": 1956,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "errances-de-lindbergh",
@@ -357,7 +357,7 @@
   "date": "2026-12-05",
   "annee": 1938,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "grand-dauphin",
@@ -367,7 +367,7 @@
   "date": "2026-12-05",
   "annee": 1700,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "louis-ii-de-baviere",
@@ -377,17 +377,17 @@
   "date": "2026-12-05",
   "annee": 1886,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "maitresse-de-morny",
   "titre": "La maîtresse de Morny",
-  "chapeau": "Pendant vingt ans, la comtesse Fanny Le Hon a tenu l'un des salons les plus puissants de Paris et partagé la vie et la fortune de Morny, demi-frère de Napoléon III. En 1857, il épouse une princesse russe, âgée de dix-huit ans selon un témoin. Elle menace d'un procès, l'empereur arbitre, des millions changent de main. Récit d'après les témoins de l'époque.",
+  "chapeau": "Pendant vingt ans, la comtesse Fanny Le Hon a tenu l'un des salons les plus puissants de Paris et partagé la vie et la fortune de Morny, demi-frère de Napoléon III. En 1857, il épouse une princesse russe, âgée de dix-huit ans. Elle menace d'un procès, l'empereur arbitre, des millions changent de main.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Fanny_Le_Hon_%C3%A0_vingt-trois_ans.jpg",
   "date": "2026-12-05",
   "annee": 1857,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "siege-de-paris-885",
@@ -397,7 +397,7 @@
   "date": "2026-12-05",
   "annee": 885,
   "epoque": "moyen-age",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "tour-de-france-charles-ix",
@@ -407,7 +407,7 @@
   "date": "2026-12-05",
   "annee": 1565,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "antonio-gramsci",
@@ -417,7 +417,7 @@
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "entree-etats-unis-guerre-1917",
@@ -427,7 +427,7 @@
   "date": "2026-12-05",
   "annee": 1917,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "gide-bambio",
@@ -437,7 +437,7 @@
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "journal-anne-frank",
@@ -447,7 +447,7 @@
   "date": "2026-12-05",
   "annee": 1944,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "liancourt-nuit-4-aout",
@@ -457,7 +457,7 @@
   "date": "2026-12-05",
   "annee": 1789,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "livre-de-la-jungle",
@@ -467,17 +467,17 @@
   "date": "2026-12-05",
   "annee": 1894,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "reine-margot",
   "titre": "La reine Margot et la corde en feu",
-  "chapeau": "Fille d'Henri II, sœur de trois rois, mariée de force au chef des protestants en 1572, Marguerite de Valois a aidé son frère à s'enfuir du Louvre, été chassée de la cour, réfugiée dix-neuf ans en Auvergne, puis démariée. Bien avant le roman de Dumas, ses propres Mémoires et les témoins de son temps racontent sa vie.",
+  "chapeau": "Fille d'Henri II, sœur de trois rois, mariée de force au chef des protestants en 1572, Marguerite de Valois a aidé son frère à s'enfuir du Louvre, été chassée de la cour, réfugiée dix-neuf ans en Auvergne, puis démariée. Voici sa vie, bien avant le roman de Dumas.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Marguerite_de_Valois%2C_seconde_reine_de_Navarre_-_dessin_-_Fran%C3%A7ois_Clouet_-_btv1b10544180b.jpg",
   "date": "2026-12-05",
   "annee": 1572,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "zita-de-bourbon-parme",
@@ -487,7 +487,7 @@
   "date": "2026-12-05",
   "annee": 1918,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "festival-salzbourg-1920",
@@ -507,17 +507,17 @@
   "date": "2026-12-05",
   "annee": 1889,
   "epoque": "xixe",
-  "minutes": 4
+  "minutes": 5
  },
  {
   "id": "madeleine-malraux",
   "titre": "Madeleine Malraux, pianiste entre deux frères",
-  "chapeau": "Premier prix de piano à Paris, veuve à trente et un ans d'un résistant mort en déportation, elle épouse en 1948 le demi-frère de son mari, André Malraux. Son histoire, racontée par les journaux de son temps, dit aussi quelque chose du siècle tourmenté qui l'a façonnée.",
+  "chapeau": "Premier prix de piano à Paris, veuve à trente et un ans d'un résistant mort en déportation, elle épouse en 1948 le demi-frère de son mari, André Malraux. Son histoire dit aussi quelque chose du siècle tourmenté qui l'a façonnée.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Malraux_Dinner_-_President_and_First_Lady%2C_Mme._Malraux%2C_and_Isaac_Stern%2C_11_May_1962.jpg",
   "date": "2026-12-05",
   "annee": 1948,
   "epoque": "xxe",
-  "minutes": 4
+  "minutes": 5
  },
  {
   "id": "mort-de-napoleon",
@@ -527,7 +527,7 @@
   "date": "2026-12-05",
   "annee": 1821,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "pour-madame-de-grignan",
@@ -537,7 +537,7 @@
   "date": "2026-12-05",
   "annee": 1671,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "ronsard-amours",
@@ -547,7 +547,7 @@
   "date": "2026-12-05",
   "annee": 1552,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "sevigne-enfance",
@@ -557,7 +557,7 @@
   "date": "2026-12-05",
   "annee": 1633,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "sevigne-maisons",
@@ -567,7 +567,7 @@
   "date": "2026-12-05",
   "annee": 1677,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "bertrade-de-montfort",
@@ -577,7 +577,7 @@
   "date": "2026-12-05",
   "annee": 1092,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "christian-berard",
@@ -587,7 +587,7 @@
   "date": "2026-12-05",
   "annee": 1949,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "francis-garnier-hanoi",
@@ -597,7 +597,7 @@
   "date": "2026-12-05",
   "annee": 1873,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "ile-de-montecristo",
@@ -607,7 +607,7 @@
   "date": "2026-12-05",
   "annee": 1842,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "mort-ramses-iii",
@@ -617,17 +617,17 @@
   "date": "2026-12-05",
   "annee": -1155,
   "epoque": "antiquite",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "prince-imperial-zoulouland",
   "titre": "Un Napoléon tombé chez les Zoulous",
-  "chapeau": "Le 1er juin 1879, le fils unique de Napoléon III, héritier des Bonaparte, meurt dans une embuscade au Zoulouland, sous l'uniforme anglais, abandonné par son escorte. Comment un prince exilé s'est-il retrouvé au fond de l'Afrique australe ? Le récit s'appuie sur le lieutenant qui l'accompagnait, les rapports militaires et ceux qui l'ont connu.",
+  "chapeau": "Le 1er juin 1879, le fils unique de Napoléon III, héritier des Bonaparte, meurt dans une embuscade au Zoulouland, sous l'uniforme anglais, abandonné par son escorte. Comment un prince exilé s'est-il retrouvé au fond de l'Afrique australe ?",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Mort_du_prince_imperial.jpg/960px-Mort_du_prince_imperial.jpg",
   "date": "2026-12-05",
   "annee": 1879,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "sevigne-lettres",
@@ -637,7 +637,7 @@
   "date": "2026-12-05",
   "annee": 1726,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "simone-signoret-oscar-1960",
@@ -657,7 +657,7 @@
   "date": "2026-12-05",
   "annee": -334,
   "epoque": "antiquite",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "lacarriere-ete-grec",
@@ -667,7 +667,7 @@
   "date": "2026-12-05",
   "annee": 1960,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "maison-tellier-maupassant",
@@ -687,7 +687,7 @@
   "date": "2026-12-05",
   "annee": 1909,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "mort-de-moliere",
@@ -697,7 +697,7 @@
   "date": "2026-12-05",
   "annee": 1673,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "neron-en-grece",
@@ -707,27 +707,27 @@
   "date": "2026-12-05",
   "annee": 67,
   "epoque": "antiquite",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "raymond-radiguet",
   "titre": "Radiguet, le romancier mort à vingt ans",
-  "chapeau": "En mars 1923, Le Diable au corps, un roman d'amour sur fond de Grande Guerre, fait déjà parler de lui. Son auteur l'aurait écrit à dix-sept ans, selon Radiguet et son éditeur. En décembre, la fièvre typhoïde l'emporte à vingt ans, les épreuves de son second livre dans ses bagages. L'histoire de Raymond Radiguet, racontée par les journaux de son temps.",
+  "chapeau": "En mars 1923, Le Diable au corps, un roman d'amour sur fond de Grande Guerre, fait déjà parler de lui. Son auteur l'a écrit entre seize et dix-sept ans. En décembre, la fièvre typhoïde l'emporte à vingt ans, les épreuves de son second livre dans ses bagages. L'histoire de Raymond Radiguet.",
   "image": "data/histoire/images/raymond-radiguet.jpg",
   "date": "2026-12-05",
   "annee": 1923,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "renee-de-ferrare",
   "titre": "Renée de France, la duchesse hérétique",
-  "chapeau": "Fille du roi Louis XII, mariée en 1528 au futur duc de Ferrare, Renée de France protège les partisans de la Réforme, est enfermée pour hérésie en 1554, puis fait de son château de Montargis un refuge pour les protestants pendant les guerres de Religion. Calvin, Brantôme et quelques lettres de Renée, citées par l'éditeur de Calvin, racontent son histoire.",
+  "chapeau": "Fille du roi Louis XII, mariée en 1528 au futur duc de Ferrare, Renée de France protège les partisans de la Réforme, est enfermée pour hérésie en 1554, puis fait de son château de Montargis un refuge pour les protestants pendant les guerres de Religion. Voici son histoire.",
   "image": "data/histoire/images/renee-de-ferrare.jpg",
   "date": "2026-12-05",
   "annee": 1554,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "alexandre-farnese",
@@ -737,7 +737,7 @@
   "date": "2026-12-05",
   "annee": 1585,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "bernard-herrmann",
@@ -747,7 +747,7 @@
   "date": "2026-12-05",
   "annee": 1960,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "boece",
@@ -757,7 +757,7 @@
   "date": "2026-12-05",
   "annee": 524,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "docteur-gachet",
@@ -767,7 +767,7 @@
   "date": "2026-12-05",
   "annee": 1890,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "emmanuel-chabrier",
@@ -777,7 +777,7 @@
   "date": "2026-12-05",
   "annee": 1883,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "fausse-imperatrice-elbe",
@@ -787,7 +787,7 @@
   "date": "2026-12-05",
   "annee": 1814,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "menchikov-favori-pierre-le-grand",
@@ -797,7 +797,7 @@
   "date": "2026-12-05",
   "annee": 1709,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "sainte-blandine-lyon",
@@ -807,17 +807,17 @@
   "date": "2026-12-05",
   "annee": 177,
   "epoque": "antiquite",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "kennedy-gene-tierney",
   "titre": "Kennedy et Gene Tierney, l’amour caché",
-  "chapeau": "En 1946, selon ses mémoires, une star de Hollywood séparée de son mari a vécu une liaison avec un jeune héros de guerre tout juste élu au Congrès : John Kennedy. Aucun journal n'en parle. Cet article croise les documents de l'époque, le récit que l'actrice en a fait plus tard et le monde qui rendait cet amour impossible.",
+  "chapeau": "En 1946, une star de Hollywood séparée de son mari vit une liaison avec un jeune héros de guerre tout juste élu au Congrès : John Kennedy. Aucun journal n'en parle. Voici cet amour caché, et le monde qui le rendait impossible.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Oleg_Cassini_and_Gene_Tierney_at_the_Stork_Club.jpg",
   "date": "2026-12-05",
   "annee": 1946,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "chopin-george-sand",
@@ -827,7 +827,7 @@
   "date": "2026-12-05",
   "annee": 1838,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "couple-straus-titanic",
@@ -837,7 +837,7 @@
   "date": "2026-12-05",
   "annee": 1912,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "fuite-ile-d-elbe-campbell",
@@ -847,7 +847,7 @@
   "date": "2026-12-05",
   "annee": 1815,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "heinrich-von-kleist",
@@ -857,7 +857,7 @@
   "date": "2026-12-05",
   "annee": 1811,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "jeune-franz-liszt",
@@ -867,7 +867,7 @@
   "date": "2026-12-05",
   "annee": 1825,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "premier-vendee-globe",
@@ -877,7 +877,7 @@
   "date": "2026-12-05",
   "annee": 1989,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "veronique-fusee",
@@ -887,7 +887,7 @@
   "date": "2026-12-05",
   "annee": 1959,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "arthur-miller",
@@ -897,7 +897,7 @@
   "date": "2026-12-05",
   "annee": 1956,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "avicenne",
@@ -907,7 +907,7 @@
   "date": "2026-12-05",
   "annee": 1020,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "bal-beistegui-venise-1951",
@@ -917,7 +917,7 @@
   "date": "2026-12-05",
   "annee": 1951,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "beausoleil-broussard",
@@ -927,17 +927,17 @@
   "date": "2026-12-05",
   "annee": 1755,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "josephine-malmaison",
   "titre": "Les cygnes noirs de Joséphine",
-  "chapeau": "En 1799, Joséphine achète une maison de campagne près de Paris pendant que son mari conquiert l'Égypte. Elle en fait un jardin que son botaniste Ventenat dit égaler ce que l'Angleterre, l'Allemagne et l'Espagne ont de plus curieux, avec serres chauffées, plantes de Chine et cygnes noirs d'Australie, puis le refuge d'une impératrice répudiée. Récit d'après les lettres de Napoléon, les livres de ses botanistes et les souvenirs d'une jeune femme de sa suite.",
+  "chapeau": "En 1799, Joséphine achète une maison de campagne près de Paris pendant que son mari conquiert l'Égypte. Elle en fait un jardin que son botaniste Ventenat dit égaler ce que l'Angleterre, l'Allemagne et l'Espagne ont de plus curieux, avec serres chauffées, plantes de Chine et cygnes noirs d'Australie, puis le refuge d'une impératrice répudiée.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ed/Interieur_de_la_galerie_de_musique_de_la_Malmaison_%28Auguste_Garneray_et_Pauline_Garneray%29.jpg/960px-Interieur_de_la_galerie_de_musique_de_la_Malmaison_%28Auguste_Garneray_et_Pauline_Garneray%29.jpg",
   "date": "2026-12-05",
   "annee": 1806,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "michel-debre",
@@ -947,7 +947,7 @@
   "date": "2026-12-05",
   "annee": 1958,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "mort-de-seneque",
@@ -957,7 +957,7 @@
   "date": "2026-12-05",
   "annee": 65,
   "epoque": "antiquite",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "vies-eric-tabarly",
@@ -967,7 +967,7 @@
   "date": "2026-12-05",
   "annee": 1964,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "bataille-de-platees",
@@ -977,7 +977,7 @@
   "date": "2026-12-05",
   "annee": -479,
   "epoque": "antiquite",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "bonaparte-fbi",
@@ -987,7 +987,7 @@
   "date": "2026-12-05",
   "annee": 1908,
   "epoque": "xixe",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "lorenzaccio-assassinat-alexandre-de-medicis",
@@ -997,17 +997,17 @@
   "date": "2026-12-05",
   "annee": 1537,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "marechal-lyautey",
   "titre": "Lyautey, conquérir en bâtissant",
-  "chapeau": "En 1912, un général lorrain arrive à Fès pour gouverner le Maroc au nom de la France et s'y retrouve assiégé dès son arrivée. Pendant treize ans, Hubert Lyautey va appliquer une méthode apprise au Tonkin et à Madagascar : avancer « en tache d'huile », avec des routes, des marchés et le sultan à ses côtés. Son parcours est raconté à partir de ses propres écrits, avec leurs limites.",
+  "chapeau": "En 1912, un général lorrain arrive à Fès pour gouverner le Maroc au nom de la France et s'y retrouve assiégé dès son arrivée. Pendant treize ans, Hubert Lyautey va appliquer une méthode apprise au Tonkin et à Madagascar : avancer « en tache d'huile », avec des routes, des marchés et le sultan à ses côtés.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Marshal_Hubert_Lyautey%2C_May_1927.jpg",
   "date": "2026-12-05",
   "annee": 1912,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "mort-tchaikovski",
@@ -1017,7 +1017,7 @@
   "date": "2026-12-05",
   "annee": 1893,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "olivia-de-havilland",
@@ -1027,7 +1027,7 @@
   "date": "2026-12-05",
   "annee": 1944,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "thomas-more-henri-viii",
@@ -1037,7 +1037,7 @@
   "date": "2026-12-05",
   "annee": 1535,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "vauban-dime-royale",
@@ -1047,7 +1047,7 @@
   "date": "2026-12-05",
   "annee": 1707,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "andree-viollis-indochine-1931",
@@ -1057,7 +1057,7 @@
   "date": "2026-12-05",
   "annee": 1931,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "anna-pavlova-cygne",
@@ -1067,7 +1067,7 @@
   "date": "2026-12-05",
   "annee": 1907,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "derniers-jours-henri-iv",
@@ -1077,7 +1077,7 @@
   "date": "2026-12-05",
   "annee": 1610,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 8
  },
  {
   "id": "duc-du-maine",
@@ -1087,7 +1087,7 @@
   "date": "2026-12-05",
   "annee": 1714,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "hayworth-welles",
@@ -1097,7 +1097,7 @@
   "date": "2026-12-05",
   "annee": 1943,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "mere-claire-carmel-cavaillon",
@@ -1107,27 +1107,27 @@
   "date": "2026-12-05",
   "annee": 1668,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "reine-mere-elizabeth",
   "titre": "La reine qui ne voulait pas l'être",
-  "chapeau": "En 1923, une jeune Écossaise refuse d'abord d'épouser le fils du roi, par peur, selon la presse, des responsabilités. Treize ans plus tard, une abdication la fait reine, puis la guerre la met sous les bombes. Les journaux de son temps racontent l'histoire de la future reine mère.",
+  "chapeau": "En 1923, une jeune Écossaise refuse d'abord d'épouser le fils du roi, par peur des responsabilités. Treize ans plus tard, une abdication la fait reine, puis la guerre la met sous les bombes. Voici l'histoire de la future reine mère.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Wedding_portrait_of_Duke_and_Duchess_of_York.jpg",
   "date": "2026-12-05",
   "annee": 1937,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "reines-angkor-thom",
   "titre": "Les reines oubliées d'Angkor",
-  "chapeau": "Au XIIe siècle, deux sœurs épousent tour à tour Jayavarman VII, le roi qui bâtit Angkor Thom. L'une attend son mari parti à la guerre, l'autre écrit leur histoire dans un poème gravé dans la pierre. Un siècle plus tard, un voyageur chinois aperçoit une reine à la fenêtre d'or. Les textes disent ce qu'ils savent de ces femmes dont on a perdu les visages.",
+  "chapeau": "Au XIIe siècle, deux sœurs épousent tour à tour Jayavarman VII, le roi qui bâtit Angkor Thom. L'une attend son mari parti à la guerre, l'autre écrit leur histoire dans un poème gravé dans la pierre. Un siècle plus tard, un voyageur chinois aperçoit une reine à la fenêtre d'or. Voici ce qu'on sait de ces femmes dont on a perdu les visages.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cambogia%2C_prajnaparamita_o_tara%2C_da_preah_khan%2C_stile_di_bayon%2C_1190-1210_ca..JPG",
   "date": "2026-12-05",
   "annee": 1190,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "dernier-exil-charles-x",
@@ -1137,7 +1137,7 @@
   "date": "2026-12-05",
   "annee": 1833,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "herzog-annapurna",
@@ -1147,7 +1147,7 @@
   "date": "2026-12-05",
   "annee": 1950,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "houdini",
@@ -1157,7 +1157,7 @@
   "date": "2026-12-05",
   "annee": 1904,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "moshe-dayan-naissance-chef",
@@ -1167,17 +1167,17 @@
   "date": "2026-12-05",
   "annee": 1941,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "raid-gothas-le-havre-1918",
   "titre": "La nuit où les bombes ont frappé Le Havre",
-  "chapeau": "Pendant presque quatre ans, Le Havre a vécu la Grande Guerre de loin, à l'abri derrière le front. Dans la nuit du 31 juillet au 1er août 1918, des avions allemands survolent la Normandie et lâchent leurs bombes. Bilan officiel : un mort, un médecin du Havre. Les journaux de l'époque, censurés, n'en disent que peu.",
+  "chapeau": "Pendant presque quatre ans, Le Havre a vécu la Grande Guerre de loin, à l'abri derrière le front. Dans la nuit du 31 juillet au 1er août 1918, des avions allemands survolent la Normandie et lâchent leurs bombes. Bilan officiel : un mort, un médecin du Havre. La censure empêche d'en dire plus.",
   "image": "data/histoire/images/raid-gothas-le-havre-1918.jpg",
   "date": "2026-12-05",
   "annee": 1918,
   "epoque": "xxe",
-  "minutes": 4
+  "minutes": 5
  },
  {
   "id": "saint-simon-ecrit-ses-memoires",
@@ -1187,7 +1187,7 @@
   "date": "2026-12-05",
   "annee": 1743,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "soeurs-mirabal",
@@ -1197,7 +1197,7 @@
   "date": "2026-12-05",
   "annee": 1960,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "theodose-christianisme-religion-etat",
@@ -1207,17 +1207,17 @@
   "date": "2026-12-05",
   "annee": 380,
   "epoque": "antiquite",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "alienor-d-aquitaine",
   "titre": "Aliénor, reine de France et d’Angleterre",
-  "chapeau": "Héritière à treize ou quinze ans du plus vaste duché du royaume, Aliénor épouse le roi de France et le quitte. Moins de deux mois plus tard, elle se remarie avec le futur roi d’Angleterre. Elle se révolte, passe une quinzaine d’années sous surveillance et, à environ soixante-dix ans, va libérer son fils Richard Cœur de Lion.",
+  "chapeau": "Héritière à quinze ans du plus vaste duché du royaume, Aliénor épouse le roi de France et le quitte. Moins de deux mois plus tard, elle se remarie avec le futur roi d’Angleterre. Elle se révolte, passe une quinzaine d’années sous surveillance et, à environ soixante-dix ans, va libérer son fils Richard Cœur de Lion.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Donor_portrait_-_A_noble_lady_kneeling_-_Psalter_of_Eleanor_of_Aquitaine_%28ca._1185%29_-_KB_76_F_13%2C_folium_028v.jpg",
   "date": "2026-12-05",
   "annee": 1152,
   "epoque": "moyen-age",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "anne-de-beaujeu",
@@ -1227,17 +1227,17 @@
   "date": "2026-12-05",
   "annee": 1484,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "cresus-roi-de-lydie",
   "titre": "Riche comme Crésus, ruiné en quatorze jours",
-  "chapeau": "Vers 560 avant notre ère, un roi d’Asie Mineure tire de l’or d’une rivière et couvre de dons d’or les sanctuaires grecs. Son peuple, selon Hérodote, frappe les premières pièces de monnaie. En quatorze jours de siège, il perd tout.",
+  "chapeau": "Vers 560 avant notre ère, un roi d’Asie Mineure tire de l’or d’une rivière et couvre de dons d’or les sanctuaires grecs. Son peuple frappe les premières pièces de monnaie. En quatorze jours de siège, il perd tout.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Kroisos_stake_Louvre_G197.jpg",
   "date": "2026-12-05",
   "annee": -547,
   "epoque": "antiquite",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "jeune-aragon",
@@ -1247,7 +1247,7 @@
   "date": "2026-12-05",
   "annee": 1921,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "mary-baker-eddy",
@@ -1257,7 +1257,7 @@
   "date": "2026-12-05",
   "annee": 1866,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "nuage-tchernobyl-1986",
@@ -1267,7 +1267,7 @@
   "date": "2026-12-05",
   "annee": 1986,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "salieri",
@@ -1277,7 +1277,7 @@
   "date": "2026-12-05",
   "annee": 1788,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "vie-paysans-ancien-regime",
@@ -1287,7 +1287,7 @@
   "date": "2026-12-05",
   "annee": 1700,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "chute-des-ming-1644",
@@ -1297,7 +1297,7 @@
   "date": "2026-12-05",
   "annee": 1644,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "debat-kennedy-nixon-1960",
@@ -1307,7 +1307,7 @@
   "date": "2026-12-05",
   "annee": 1960,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "destin-jean-jacques-rousseau",
@@ -1317,7 +1317,7 @@
   "date": "2026-12-05",
   "annee": 1762,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "disraeli-diplomatie-empire",
@@ -1327,7 +1327,7 @@
   "date": "2026-12-05",
   "annee": 1878,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "intimite-richelieu",
@@ -1347,7 +1347,7 @@
   "date": "2026-12-05",
   "annee": 1944,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "mozart-genie",
@@ -1357,17 +1357,17 @@
   "date": "2026-12-05",
   "annee": 1781,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "rembrandt-clair-obscur",
   "titre": "Rembrandt, de la gloire à la faillite",
-  "chapeau": "Fils d'un meunier de Leyde, Rembrandt a fait de la lumière jaillie de l'ombre sa signature, peint la Ronde de nuit, puis tout perdu dans une faillite. Son histoire est racontée par un de ses élèves, par deux biographes du XVIIe et du XVIIIe siècle et par les actes d'Amsterdam, avec le contexte de l'époque.",
+  "chapeau": "Fils d'un meunier de Leyde, Rembrandt a fait de la lumière jaillie de l'ombre sa signature, peint la Ronde de nuit, puis tout perdu dans une faillite. Voici son histoire.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg/960px-La_ronda_de_noche%2C_por_Rembrandt_van_Rijn.jpg",
   "date": "2026-12-05",
   "annee": 1642,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "enrico-dandolo-1204",
@@ -1377,7 +1377,7 @@
   "date": "2026-12-05",
   "annee": 1204,
   "epoque": "moyen-age",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "la-castiglione",
@@ -1387,7 +1387,7 @@
   "date": "2026-12-05",
   "annee": 1856,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "lincoln-en-guerre",
@@ -1397,7 +1397,7 @@
   "date": "2026-12-05",
   "annee": 1863,
   "epoque": "xixe",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "livingstone-je-presume",
@@ -1407,7 +1407,7 @@
   "date": "2026-12-05",
   "annee": 1871,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "louis-xiv-fontainebleau",
@@ -1417,7 +1417,7 @@
   "date": "2026-12-05",
   "annee": 1685,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "stanislas-dantzig-1734",
@@ -1427,7 +1427,7 @@
   "date": "2026-12-05",
   "annee": 1734,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "trahison-connetable-bourbon",
@@ -1437,7 +1437,7 @@
   "date": "2026-12-05",
   "annee": 1523,
   "epoque": "temps-modernes",
-  "minutes": 9
+  "minutes": 11
  },
  {
   "id": "tristan-et-iseut",
@@ -1447,7 +1447,7 @@
   "date": "2026-12-05",
   "annee": 1170,
   "epoque": "moyen-age",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "antonin-careme",
@@ -1457,7 +1457,7 @@
   "date": "2026-12-05",
   "annee": 1815,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "elvire-popesco",
@@ -1467,7 +1467,7 @@
   "date": "2026-12-05",
   "annee": 1923,
   "epoque": "xxe",
-  "minutes": 4
+  "minutes": 5
  },
  {
   "id": "imperatrice-eugenie",
@@ -1477,7 +1477,7 @@
   "date": "2026-12-05",
   "annee": 1870,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "kissinger-chine-1971",
@@ -1487,17 +1487,17 @@
   "date": "2026-12-05",
   "annee": 1971,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "magellan-elcano-tour-du-monde",
   "titre": "Cinq navires partis, un seul revenu",
-  "chapeau": "En 1519, cinq navires quittent Séville pour atteindre les îles aux épices par l'ouest. Trois ans plus tard, un seul revient, avec dix-huit hommes. Entre-temps, une mutinerie, un détroit bordé de neige, un océan sans fin et la mort du capitaine. C'est le premier tour du monde, raconté par ceux qui l'ont vécu.",
+  "chapeau": "En 1519, cinq navires quittent Séville pour atteindre les îles aux épices par l'ouest. Trois ans plus tard, un seul revient, avec dix-huit hommes. Entre-temps, une mutinerie, un détroit bordé de neige, un océan sans fin et la mort du capitaine. C'est le premier tour du monde.",
   "image": "data/histoire/images/magellan-elcano-tour-du-monde.jpg",
   "date": "2026-12-05",
   "annee": 1521,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "mehemet-ali",
@@ -1507,17 +1507,17 @@
   "date": "2026-12-05",
   "annee": 1811,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "rabelais-rieur-et-sage",
   "titre": "Rabelais : « Fay ce que vouldras »",
-  "chapeau": "Vers 1532, un médecin de l'hôpital de Lyon publie sous un faux nom les aventures d'un géant. François Rabelais fera rire la France, sera censuré par les théologiens, protégé par le roi Henri II, et laissera une devise : « Fay ce que vouldras ». Cette histoire s'appuie sur ses propres textes et sur ceux de son temps.",
+  "chapeau": "Vers 1532, un médecin de l'hôpital de Lyon publie sous un faux nom les aventures d'un géant. François Rabelais fera rire la France, sera censuré par les théologiens, protégé par le roi Henri II, et laissera une devise : « Fay ce que vouldras ».",
   "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Pantagruel_1532_tp.jpg",
   "date": "2026-12-05",
   "annee": 1532,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "vote-des-femmes-1944",
@@ -1527,7 +1527,7 @@
   "date": "2026-12-05",
   "annee": 1944,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "de-gaulle-fille-anne",
@@ -1537,7 +1537,7 @@
   "date": "2026-12-05",
   "annee": 1948,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "dernier-ete-coligny",
@@ -1547,7 +1547,7 @@
   "date": "2026-12-05",
   "annee": 1572,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 10
  },
  {
   "id": "dictature-primo-de-rivera",
@@ -1557,7 +1557,7 @@
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "julie-victoire-daubie",
@@ -1567,17 +1567,17 @@
   "date": "2026-12-05",
   "annee": 1861,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "manuel-de-falla",
   "titre": "Manuel de Falla, l’Andalousie en musique",
-  "chapeau": "Né à Cadix en 1876, Manuel de Falla part pour Paris avec un opéra primé à Madrid et qu'aucun théâtre ne monte. Debussy lui montre comment rendre l'esprit de la musique andalouse sans la copier. Suivent La Vie brève, L'Amour sorcier, Le Tricorne avec Picasso et les marionnettes de Don Quichotte. Son histoire, racontée par les documents de son temps.",
+  "chapeau": "Né à Cadix en 1876, Manuel de Falla part pour Paris avec un opéra primé à Madrid et qu'aucun théâtre ne monte. Debussy lui montre comment rendre l'esprit de la musique andalouse sans la copier. Suivent La Vie brève, L'Amour sorcier, Le Tricorne avec Picasso et les marionnettes de Don Quichotte.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/1928-05-04%2C_El_Sol%2C_El_maestro_Falla%2C_Bagar%C3%ADa.jpg/960px-1928-05-04%2C_El_Sol%2C_El_maestro_Falla%2C_Bagar%C3%ADa.jpg",
   "date": "2026-12-05",
   "annee": 1919,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "naufrage-pourquoi-pas",
@@ -1587,17 +1587,17 @@
   "date": "2026-12-05",
   "annee": 1936,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "prokofiev-retour-urss",
   "titre": "Prokofiev rentre chez Staline",
-  "chapeau": "En 1936, Sergueï Prokofiev, célèbre à Paris et à New York, s'installe pour de bon à Moscou avec sa famille. Quelques mois plus tôt, la Pravda avait publié contre l'opéra de Chostakovitch un éditorial d'une grande violence. Cette histoire de retour à contre-courant se lit dans les mots du compositeur et dans les journaux de son temps.",
+  "chapeau": "En 1936, Sergueï Prokofiev, célèbre à Paris et à New York, s'installe pour de bon à Moscou avec sa famille. Quelques mois plus tôt, la Pravda avait publié contre l'opéra de Chostakovitch un éditorial d'une grande violence. Pourquoi revenir à contre-courant ?",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg",
   "date": "2026-12-05",
   "annee": 1936,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "tolstoi-iasnaia-poliana",
@@ -1607,7 +1607,7 @@
   "date": "2026-12-05",
   "annee": 1910,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "affaire-laconia",
@@ -1617,7 +1617,7 @@
   "date": "2026-12-05",
   "annee": 1942,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "bailly-premier-maire-paris",
@@ -1627,7 +1627,7 @@
   "date": "2026-12-05",
   "annee": 1789,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "conclave-viterbe",
@@ -1637,7 +1637,7 @@
   "date": "2026-12-05",
   "annee": 1270,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "duchesse-de-chateauroux",
@@ -1647,7 +1647,7 @@
   "date": "2026-12-05",
   "annee": 1744,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "genie-de-raphael",
@@ -1657,7 +1657,7 @@
   "date": "2026-12-05",
   "annee": 1510,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "guerre-apollinaire",
@@ -1667,7 +1667,7 @@
   "date": "2026-12-05",
   "annee": 1916,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "heroines-de-stalingrad",
@@ -1677,17 +1677,17 @@
   "date": "2026-12-05",
   "annee": 1942,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "prosper-merimee",
   "titre": "Mérimée, faussaire et sauveur",
-  "chapeau": "Il a commencé par se déguiser en comédienne espagnole et par tromper Pouchkine avec de faux chants slaves. Il a fini sénateur, ami d'une impératrice, après avoir passé vingt ans à inspecter et à faire protéger les vieux monuments de France. Voici Prosper Mérimée, l'auteur de Carmen, raconté par ses propres rapports et par ceux qui l'ont connu.",
+  "chapeau": "Il a commencé par se déguiser en comédienne espagnole et par tromper Pouchkine avec de faux chants slaves. Il a fini sénateur, ami d'une impératrice, après avoir passé vingt ans à inspecter et à faire protéger les vieux monuments de France. Voici Prosper Mérimée, l'auteur de Carmen.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Prosper_M%C3%A9rim%C3%A9e_par_Simon-Jacques_Rochard.jpg",
   "date": "2026-12-05",
   "annee": 1834,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "cinquieme-symphonie-beethoven",
@@ -1697,7 +1697,7 @@
   "date": "2026-12-05",
   "annee": 1808,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "depouille-saint-louis",
@@ -1707,7 +1707,7 @@
   "date": "2026-12-05",
   "annee": 1270,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "eau-lourde-norvege-1943",
@@ -1717,7 +1717,7 @@
   "date": "2026-12-05",
   "annee": 1943,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "imperatrice-des-indes-1877",
@@ -1727,7 +1727,7 @@
   "date": "2026-12-05",
   "annee": 1877,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "petain-senile-proces-1945",
@@ -1737,17 +1737,17 @@
   "date": "2026-12-05",
   "annee": 1945,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "preparatifs-debarquement-1944",
   "titre": "Où et quand débarquer ?",
-  "chapeau": "Au début de 1944, tout le monde sait que les Alliés vont traverser la Manche. Personne ne sait où ni quand. Comment prépare-t-on en secret la plus grande invasion par mer de l'histoire, avec des ports en béton, une île coupée du monde et une météo capricieuse ? Récit à partir des journaux de l'époque.",
+  "chapeau": "Au début de 1944, tout le monde sait que les Alliés vont traverser la Manche. Personne ne sait où ni quand. Comment prépare-t-on en secret la plus grande invasion par mer de l'histoire, avec des ports en béton, une île coupée du monde et une météo capricieuse ?",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Eisenhower_d-day.jpg",
   "date": "2026-12-05",
   "annee": 1944,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "robert-merle-goncourt-1949",
@@ -1757,7 +1757,7 @@
   "date": "2026-12-05",
   "annee": 1949,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "velocipede-1868",
@@ -1767,7 +1767,7 @@
   "date": "2026-12-05",
   "annee": 1868,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "amelia-earhart",
@@ -1777,7 +1777,7 @@
   "date": "2026-12-05",
   "annee": 1932,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "balzac-visionnaire",
@@ -1787,7 +1787,7 @@
   "date": "2026-12-05",
   "annee": 1842,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "brazzaville-1940",
@@ -1797,7 +1797,7 @@
   "date": "2026-12-05",
   "annee": 1940,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "gaekwar-baroda-durbar-1911",
@@ -1807,7 +1807,7 @@
   "date": "2026-12-05",
   "annee": 1911,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "mesmer-magnetisme-animal",
@@ -1817,7 +1817,7 @@
   "date": "2026-12-05",
   "annee": 1784,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "michele-sindona",
@@ -1827,7 +1827,7 @@
   "date": "2026-12-05",
   "annee": 1979,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "tsutomu-yamaguchi",
@@ -1837,7 +1837,7 @@
   "date": "2026-12-05",
   "annee": 1945,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "verdi-risorgimento",
@@ -1847,17 +1847,17 @@
   "date": "2026-12-05",
   "annee": 1859,
   "epoque": "xixe",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "abbe-dubois",
   "titre": "L’abbé Dubois, de valet à cardinal",
-  "chapeau": "Guillaume Dubois, fils d’un chirurgien de province selon l’avocat Barbier, ancien domestique de collège, devient le précepteur du futur régent. Puis il devient son ministre, archevêque, cardinal et premier ministre de France. Son ascension, que ses admirateurs comme ses ennemis ont jugée différemment, éclaire le monde de la Régence.",
+  "chapeau": "Guillaume Dubois, fils d’un homme de santé de province, ancien domestique de collège, devient le précepteur du futur régent. Puis il devient son ministre, archevêque, cardinal et premier ministre de France. Son ascension, que ses admirateurs comme ses ennemis ont jugée différemment, éclaire le monde de la Régence.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/48/Hyacinthe_Rigaud_-_Portrait_of_Cardinal_Guillaume_Dubois_-_1967.17_-_Cleveland_Museum_of_Art.jpg",
   "date": "2026-12-05",
   "annee": 1720,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "coup-etat-chili-1973",
@@ -1867,17 +1867,17 @@
   "date": "2026-12-05",
   "annee": 1973,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "domaine-de-trianon",
   "titre": "Trianon, l'échappée des rois",
-  "chapeau": "En 1668, Louis XIV rase un village pour y bâtir une maison de repos. En un siècle, Trianon devient un palais de faïence, puis de marbre, une maison des serres et enfin le domaine privé de Marie-Antoinette. Voici l'histoire de ce lieu, racontée par des témoins de l'époque, et le contexte qui l'explique.",
+  "chapeau": "En 1668, Louis XIV rase un village pour y bâtir une maison de repos. En un siècle, Trianon devient un palais de faïence, puis de marbre, une maison des serres et enfin le domaine privé de Marie-Antoinette. Voici l'histoire de ce lieu et le contexte qui l'explique.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Vue_en_perspective_du_Trianon_de_Porcelaine%2C_du_c%C3%B4t%C3%A9_de_l%27entr%C3%A9e_par_une_membre_du_Famille_des_Perelle.jpg",
   "date": "2026-12-05",
   "annee": 1774,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "duel-pouchkine",
@@ -1887,7 +1887,7 @@
   "date": "2026-12-05",
   "annee": 1837,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "gudrid-exploratrice-viking",
@@ -1897,17 +1897,17 @@
   "date": "2026-12-05",
   "annee": 1005,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "kamikazes-1944-1945",
   "titre": "Kamikazes, le « vent divin »",
-  "chapeau": "À l'automne 1944, le Japon perd la guerre du Pacifique. Sa marine invente alors une arme désespérée : des pilotes qui s'écrasent volontairement sur les navires ennemis. L'histoire des kamikazes est racontée par un officier de l'état-major japonais, par le bilan américain d'après-guerre et par la presse de l'époque.",
+  "chapeau": "À l'automne 1944, le Japon perd la guerre du Pacifique. Sa marine invente alors une arme désespérée : des pilotes qui s'écrasent volontairement sur les navires ennemis.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b6/USS_Bunker_Hill_hit_by_two_Kamikazes.jpg",
   "date": "2026-12-05",
   "annee": 1945,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "kessel-druon-chant-des-partisans",
@@ -1917,7 +1917,7 @@
   "date": "2026-12-05",
   "annee": 1943,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "marie-de-medicis",
@@ -1927,7 +1927,7 @@
   "date": "2026-12-05",
   "annee": 1617,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "alain-poher-interim",
@@ -1937,7 +1937,7 @@
   "date": "2026-12-05",
   "annee": 1969,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "castrats-frasques-legendes",
@@ -1947,7 +1947,7 @@
   "date": "2026-12-05",
   "annee": 1737,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "faux-eveque-agra",
@@ -1957,7 +1957,7 @@
   "date": "2026-12-05",
   "annee": 1793,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "grand-smog-londres-1952",
@@ -1967,7 +1967,7 @@
   "date": "2026-12-05",
   "annee": 1952,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "la-condamine-amazone-1743",
@@ -1977,7 +1977,7 @@
   "date": "2026-12-05",
   "annee": 1743,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "laetitia-toureaux",
@@ -1987,7 +1987,7 @@
   "date": "2026-12-05",
   "annee": 1937,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "schubert-ami-franz",
@@ -1997,7 +1997,7 @@
   "date": "2026-12-05",
   "annee": 1828,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "vigee-le-brun",
@@ -2007,7 +2007,7 @@
   "date": "2026-12-05",
   "annee": 1789,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "andre-tardieu",
@@ -2017,7 +2017,7 @@
   "date": "2026-12-05",
   "annee": 1933,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "chevalier-bayard",
@@ -2027,7 +2027,7 @@
   "date": "2026-12-05",
   "annee": 1515,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "jeunesse-proust",
@@ -2047,7 +2047,7 @@
   "date": "2026-12-05",
   "annee": 1981,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "naufrage-semillante",
@@ -2057,17 +2057,17 @@
   "date": "2026-12-05",
   "annee": 1855,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "princesse-palatine",
   "titre": "La Palatine, une Allemande à Versailles",
-  "chapeau": "En 1671, une princesse allemande de dix-neuf ans épouse Monsieur, le frère unique de Louis XIV, un homme qui préfère les bijoux et les jeunes gens. Un demi-siècle de cour, une gifle restée célèbre, des milliers de lettres d'une franchise rare : c'est l'histoire de la Princesse Palatine, racontée avec ses propres mots et ceux de Saint-Simon.",
+  "chapeau": "En 1671, une princesse allemande de dix-neuf ans épouse Monsieur, le frère unique de Louis XIV, un homme qui préfère les bijoux et les jeunes gens. Un demi-siècle de cour, une gifle restée célèbre, des milliers de lettres d'une franchise rare : c'est l'histoire de la Princesse Palatine.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Portrait_of_Elisabeth_Charlotte_of_the_Palatinate%2C_Duchess_of_Orl%C3%A9ans_%28Rigaud%2C_1713%29.jpg",
   "date": "2026-12-05",
   "annee": 1671,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "revolte-cabochiens-1413",
@@ -2077,7 +2077,7 @@
   "date": "2026-12-05",
   "annee": 1413,
   "epoque": "moyen-age",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "tresor-tubantia",
@@ -2087,7 +2087,7 @@
   "date": "2026-12-05",
   "annee": 1916,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "augustus-earle-tristan-da-cunha",
@@ -2097,7 +2097,7 @@
   "date": "2026-12-05",
   "annee": 1824,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "derniers-mois-churchill",
@@ -2107,7 +2107,7 @@
   "date": "2026-12-05",
   "annee": 1965,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "gengis-khan-horde-d-or",
@@ -2117,7 +2117,7 @@
   "date": "2026-12-05",
   "annee": 1240,
   "epoque": "moyen-age",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "grimod-de-la-reyniere",
@@ -2127,7 +2127,7 @@
   "date": "2026-12-05",
   "annee": 1803,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "naissance-de-venus-botticelli",
@@ -2137,7 +2137,7 @@
   "date": "2026-12-05",
   "annee": 1485,
   "epoque": "moyen-age",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "pari-lenine-1917",
@@ -2147,17 +2147,17 @@
   "date": "2026-12-05",
   "annee": 1917,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "prince-de-ligne",
   "titre": "Le prince de Ligne, charmeur d'Europe",
-  "chapeau": "Soldat à vingt ans, familier de Marie-Antoinette, compagnon de voyage de Catherine II, privé d'une grande partie de sa fortune par les révolutions de son temps, il meurt à Vienne en plein congrès des rois. Ce récit s'appuie sur ses propres lettres et sur les souvenirs de deux proches, dont l'un était là à sa mort.",
+  "chapeau": "Soldat à vingt ans, familier de Marie-Antoinette, compagnon de voyage de Catherine II, privé d'une grande partie de sa fortune par les révolutions de son temps, il meurt à Vienne en plein congrès des rois.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Josef_Grassi_%281758-1838%29_-_Charles_Joseph%2C_prince_de_Ligne_-_P599_-_The_Wallace_Collection.jpg",
   "date": "2026-12-05",
   "annee": 1787,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "shakespeare-retraite",
@@ -2167,7 +2167,7 @@
   "date": "2026-12-05",
   "annee": 1613,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "claude-des-armoises",
@@ -2177,7 +2177,7 @@
   "date": "2026-12-05",
   "annee": 1436,
   "epoque": "moyen-age",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "duc-duchesse-bourgogne",
@@ -2187,7 +2187,7 @@
   "date": "2026-12-05",
   "annee": 1712,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "fragonard",
@@ -2197,7 +2197,7 @@
   "date": "2026-12-05",
   "annee": 1767,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "helie-de-saint-marc",
@@ -2207,7 +2207,7 @@
   "date": "2026-12-05",
   "annee": 1961,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "jacquerie-des-pitauds",
@@ -2217,7 +2217,7 @@
   "date": "2026-12-05",
   "annee": 1548,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "messie-haendel-dublin",
@@ -2227,7 +2227,7 @@
   "date": "2026-12-05",
   "annee": 1742,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "mort-josephine-malmaison",
@@ -2237,7 +2237,7 @@
   "date": "2026-12-05",
   "annee": 1814,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "mort-marilyn-monroe-1962",
@@ -2247,7 +2247,7 @@
   "date": "2026-12-05",
   "annee": 1962,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "cite-interdite-1420",
@@ -2257,7 +2257,7 @@
   "date": "2026-12-05",
   "annee": 1420,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "clara-haskil",
@@ -2267,7 +2267,7 @@
   "date": "2026-12-05",
   "annee": 1960,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "esther-athalie-saint-cyr",
@@ -2277,7 +2277,7 @@
   "date": "2026-12-05",
   "annee": 1689,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "freres-lumiere-cinematographe",
@@ -2287,7 +2287,7 @@
   "date": "2026-12-05",
   "annee": 1895,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "melbourne-1956-guerre-froide",
@@ -2297,7 +2297,7 @@
   "date": "2026-12-05",
   "annee": 1956,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "olympiade-populaire-barcelone-1936",
@@ -2307,7 +2307,7 @@
   "date": "2026-12-05",
   "annee": 1936,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "racine-sensibilite",
@@ -2317,7 +2317,7 @@
   "date": "2026-12-05",
   "annee": 1677,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "rose-delaunay-bastille",
@@ -2327,7 +2327,7 @@
   "date": "2026-12-05",
   "annee": 1719,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 10
  },
  {
   "id": "antoine-galland-mille-et-une-nuits",
@@ -2337,7 +2337,7 @@
   "date": "2026-12-05",
   "annee": 1704,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "erreur-grouchy-waterloo",
@@ -2347,7 +2347,7 @@
   "date": "2026-12-05",
   "annee": 1815,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "felix-feneon",
@@ -2357,7 +2357,7 @@
   "date": "2026-12-05",
   "annee": 1894,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "harding-kerrigan-1994",
@@ -2367,7 +2367,7 @@
   "date": "2026-12-05",
   "annee": 1994,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "hypatie-alexandrie",
@@ -2377,7 +2377,7 @@
   "date": "2026-12-05",
   "annee": 415,
   "epoque": "antiquite",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "pompidou-1969-1972",
@@ -2387,7 +2387,7 @@
   "date": "2026-12-05",
   "annee": 1970,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "sissi-geneve-1898",
@@ -2397,7 +2397,7 @@
   "date": "2026-12-05",
   "annee": 1898,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "trahison-biron",
@@ -2407,7 +2407,7 @@
   "date": "2026-12-05",
   "annee": 1602,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "affaire-petlioura",
@@ -2417,17 +2417,17 @@
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "alexandra-david-neel",
   "titre": "Alexandra David-Néel à Lhassa",
-  "chapeau": "En 1924, une orientaliste française de cinquante-cinq ans, le visage noirci au cacao et au charbon, entre à pied dans Lhassa, capitale d’un Tibet fermé à tous les étrangers. Elle y reste deux mois sans être reconnue, si l’on en croit son propre témoignage.",
+  "chapeau": "En 1924, une orientaliste française de cinquante-cinq ans, le visage noirci au cacao et au charbon, entre à pied dans Lhassa, capitale d’un Tibet fermé à tous les étrangers. Elle y reste deux mois sans être reconnue.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Alexandra_David-Neel_in_Lhassa_1924.jpg",
   "date": "2026-12-05",
   "annee": 1924,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "chanteur-de-jazz-1927",
@@ -2437,7 +2437,7 @@
   "date": "2026-12-05",
   "annee": 1927,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "corneille-sous-estime",
@@ -2447,17 +2447,17 @@
   "date": "2026-12-05",
   "annee": 1637,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "diego-velazquez",
   "titre": "Velázquez, peintre à côté du roi",
-  "chapeau": "En 1623, un jeune peintre de Séville conquiert, selon son maître, le palais de Madrid en une heure. Plus de trente ans plus tard, il se peint au milieu de la famille royale dans Les Ménines.",
+  "chapeau": "En 1623, un jeune peintre de Séville conquiert le palais de Madrid en une heure. Plus de trente ans plus tard, il se peint au milieu de la famille royale dans Les Ménines.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg/960px-Las_Meninas%2C_by_Diego_Vel%C3%A1zquez%2C_from_Prado_in_Google_Earth.jpg",
   "date": "2026-12-05",
   "annee": 1656,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "isadora-duncan",
@@ -2467,7 +2467,7 @@
   "date": "2026-12-05",
   "annee": 1913,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "menuhin-reconciliateur",
@@ -2477,17 +2477,17 @@
   "date": "2026-12-05",
   "annee": 1947,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "quatre-sergents-la-rochelle",
   "titre": "Les quatre sergents de La Rochelle",
-  "chapeau": "En 1822, sous le roi Louis XVIII, quatre jeunes sous-officiers affiliés à une société secrète sont condamnés à mort pour avoir préparé un soulèvement de leur régiment. Ils refusent de parler jusqu'à l'échafaud, selon un coaccusé ; le Journal des débats dit au contraire qu'ils ont demandé à faire des déclarations. Récit d'après ce coaccusé, l'accusateur et la presse de l'époque.",
+  "chapeau": "En 1822, sous le roi Louis XVIII, quatre jeunes sous-officiers affiliés à une société secrète sont condamnés à mort pour avoir préparé un soulèvement de leur régiment. Ils refusent de parler jusqu'à l'échafaud.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/4_sergents_de_La_Rochelle.jpg",
   "date": "2026-12-05",
   "annee": 1822,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "bresil-coup-1964",
@@ -2497,7 +2497,7 @@
   "date": "2026-12-05",
   "annee": 1964,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "figures-vieux-montmartre",
@@ -2507,7 +2507,7 @@
   "date": "2026-12-05",
   "annee": 1889,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "gaudi-sagrada-familia",
@@ -2517,7 +2517,7 @@
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "helena-rubinstein",
@@ -2527,7 +2527,7 @@
   "date": "2026-12-05",
   "annee": 1906,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "louis-viii",
@@ -2537,7 +2537,7 @@
   "date": "2026-12-05",
   "annee": 1223,
   "epoque": "moyen-age",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "perkin-warbeck",
@@ -2547,7 +2547,7 @@
   "date": "2026-12-05",
   "annee": 1497,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 9
  },
  {
   "id": "saint-just-archange",
@@ -2557,7 +2557,7 @@
   "date": "2026-12-05",
   "annee": 1794,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "stortebeker-freres-vitailliers",
@@ -2567,7 +2567,7 @@
   "date": "2026-12-05",
   "annee": 1401,
   "epoque": "moyen-age",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "anne-de-kiev",
@@ -2577,7 +2577,7 @@
   "date": "2026-12-05",
   "annee": 1051,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "assassinat-sadi-carnot",
@@ -2587,7 +2587,7 @@
   "date": "2026-12-05",
   "annee": 1894,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "cartouche-1721",
@@ -2602,12 +2602,12 @@
  {
   "id": "kahina-reine-berbere",
   "titre": "La Kahina, la reine qui défia les califes",
-  "chapeau": "Vers l'an 700, dans les montagnes de l'Aurès, une reine berbère que les Arabes surnomment « la devineresse » bat l'armée du calife. Selon le chroniqueur Ibn Idhari, elle règne ensuite cinq ans sur le Maghreb. Puis, d'après le même auteur, un prisonnier qu'elle avait adopté la trahit. Les chroniqueurs arabes qui la racontent écrivent tous des siècles après les faits.",
+  "chapeau": "Vers l'an 700, dans les montagnes de l'Aurès, une reine berbère que les Arabes surnomment « la devineresse » bat l'armée du calife. Elle règne ensuite cinq ans sur le Maghreb. Puis un prisonnier qu'elle avait adopté la trahit.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/4/42/Dihya_Berber_Queen_of_the_Aur%C3%A8s_by_Vernet-Lecomte.jpg",
   "date": "2026-12-05",
   "annee": 698,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "marie-henry-pouldu",
@@ -2617,7 +2617,7 @@
   "date": "2026-12-05",
   "annee": 1890,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "mort-albert-ier",
@@ -2627,7 +2627,7 @@
   "date": "2026-12-05",
   "annee": 1934,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "offenbach-gai-paris",
@@ -2637,17 +2637,17 @@
   "date": "2026-12-05",
   "annee": 1867,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "princes-de-la-tour",
   "titre": "Qui a tué les princes de la Tour ?",
-  "chapeau": "Au printemps 1483, un roi d'Angleterre de douze ans et son petit frère entrent dans la Tour de Londres. Leur oncle prend la couronne, et les deux garçons ne reparaissent jamais. Les textes de l'époque racontent une partie de l'histoire et se taisent sur le reste. Le monde où elle se joue aide à comprendre l'un des plus vieux mystères de l'histoire anglaise.",
+  "chapeau": "Au printemps 1483, un roi d'Angleterre de douze ans et son petit frère entrent dans la Tour de Londres. Leur oncle prend la couronne, et les deux garçons ne reparaissent jamais. Le monde où cette histoire se joue aide à comprendre l'un des plus vieux mystères de l'histoire anglaise.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/9/97/Edward_V._Royal_Window_Canterbury_Cathedral.jpg",
   "date": "2026-12-05",
   "annee": 1483,
   "epoque": "moyen-age",
-  "minutes": 8
+  "minutes": 9
  },
  {
   "id": "arrestation-jean-moulin-caluire",
@@ -2657,7 +2657,7 @@
   "date": "2026-12-05",
   "annee": 1943,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "carrier-noyades-nantes",
@@ -2667,7 +2667,7 @@
   "date": "2026-12-05",
   "annee": 1793,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "charles-peguy",
@@ -2677,7 +2677,7 @@
   "date": "2026-12-05",
   "annee": 1914,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "delphes-pythie",
@@ -2687,7 +2687,7 @@
   "date": "2026-12-05",
   "annee": -480,
   "epoque": "antiquite",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "edvard-grieg",
@@ -2697,7 +2697,7 @@
   "date": "2026-12-05",
   "annee": 1876,
   "epoque": "xixe",
-  "minutes": 9
+  "minutes": 10
  },
  {
   "id": "jacquemart-andre",
@@ -2707,7 +2707,7 @@
   "date": "2026-12-05",
   "annee": 1881,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "noor-inayat-khan",
@@ -2717,7 +2717,7 @@
   "date": "2026-12-05",
   "annee": 1943,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "sophie-arnould",
@@ -2727,7 +2727,7 @@
   "date": "2026-12-05",
   "annee": 1774,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "bessie-coleman",
@@ -2737,7 +2737,7 @@
   "date": "2026-12-05",
   "annee": 1921,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "debarquement-normandie-1944",
@@ -2747,7 +2747,7 @@
   "date": "2026-12-05",
   "annee": 1944,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "deux-18-juin",
@@ -2757,7 +2757,7 @@
   "date": "2026-12-05",
   "annee": 1815,
   "epoque": "xixe",
-  "minutes": 9
+  "minutes": 10
  },
  {
   "id": "marie-stuart-trois-maris",
@@ -2767,17 +2767,17 @@
   "date": "2026-12-05",
   "annee": 1567,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "racine-uzes",
   "titre": "Racine, presque prêtre à Uzès",
-  "chapeau": "En 1661, Jean Racine a vingt et un ans, des dettes et aucun métier. Sa famille l'envoie chez un oncle chanoine, au fond du Languedoc, pour y décrocher un poste d'Église. Huit mois plus tard, le plan a échoué. Ses lettres, écrites sur place, racontent cette histoire.",
+  "chapeau": "En 1661, Jean Racine a vingt et un ans, des dettes et aucun métier. Sa famille l'envoie chez un oncle chanoine, au fond du Languedoc, pour y décrocher un poste d'Église. Huit mois plus tard, le plan a échoué.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Jean_Racine_%28G%C3%A9rard_Edelinck%29.jpg",
   "date": "2026-12-05",
   "annee": 1661,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 10
  },
  {
   "id": "scipion-hannibal-zama",
@@ -2787,7 +2787,7 @@
   "date": "2026-12-05",
   "annee": -202,
   "epoque": "antiquite",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "saint-exupery-new-york",
@@ -2797,7 +2797,7 @@
   "date": "2026-12-05",
   "annee": 1941,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "piratage-telegraphe-chappe",
@@ -2807,7 +2807,7 @@
   "date": "2026-12-05",
   "annee": 1834,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "montoire-1940",
@@ -2817,7 +2817,7 @@
   "date": "2026-12-05",
   "annee": 1940,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "louis-de-funes",
@@ -2827,27 +2827,27 @@
   "date": "2026-12-05",
   "annee": 1950,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "croix-anjou-lorraine",
   "titre": "La croix de Lorraine venait d'Anjou",
-  "chapeau": "La croix à deux traverses de la France libre n’est pas née en Lorraine. Selon l’éditeur d’un inventaire de 1903, elle vient d’une relique gardée par des moines d’Anjou, devenue l’emblème d’un duc au XIVe siècle, puis le signe de ralliement d’un duc de Lorraine contre Charles le Téméraire en 1477. Ce voyage de cinq siècles part d’Anjou et passe par Nancy, Londres et Beyrouth.",
+  "chapeau": "La croix à deux traverses de la France libre n’est pas née en Lorraine. Elle vient d’une relique gardée par des moines d’Anjou, devenue l’emblème d’un duc au XIVe siècle, puis le signe de ralliement d’un duc de Lorraine contre Charles le Téméraire en 1477. Ce voyage de cinq siècles part d’Anjou et passe par Nancy, Londres et Beyrouth.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/b/b2/This_truck%2C_proudly_displaying_the_symbols_of_Free_France%2C_aroused_great_interest_in_Beirut.jpg",
   "date": "2026-12-05",
   "annee": 1477,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "constance-robert-pieux",
   "titre": "Constance, la reine de l'an mil",
-  "chapeau": "Vers l’an 1000, le deuxième roi de la nouvelle dynastie capétienne épouse une femme du Sud, qu’un moine dit fille de duc. Pendant trente ans, elle impose un fils et combat les deux autres. Selon un moine, elle crève l’œil d’un hérétique à la porte d’une église.",
+  "chapeau": "Vers l’an 1000, le deuxième roi de la nouvelle dynastie capétienne épouse une femme du Sud, fille d’un grand seigneur du Midi. Pendant trente ans, elle impose un fils et combat les deux autres. À Orléans, elle crève l’œil d’un hérétique à la porte d’une église.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/1/12/Robert_le_Pieux_-_Grandes_Chroniques_de_France_-_BNF_Fr2609_f144v.jpg",
   "date": "2026-12-05",
   "annee": 1000,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "place-des-vosges",
@@ -2857,7 +2857,7 @@
   "date": "2026-12-05",
   "annee": 1612,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "marianne-icone-republicaine",
@@ -2867,17 +2867,17 @@
   "date": "2026-12-05",
   "annee": 1792,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 9
  },
  {
   "id": "marguerite-des-marguerites",
   "titre": "Marguerite des marguerites",
-  "chapeau": "Au XVIe siècle, la sœur du roi de France écrit des poèmes religieux que l'Université de Paris fit censurer, selon l'éditeur de 1873, et des nouvelles qu'elle n'achèvera jamais, composées, dit Brantôme, souvent en litière. Qui était Marguerite de Navarre, que racontent ses livres, et d'où vient le surnom de « Marguerite des marguerites » ? Récit d'après les imprimés de 1547 et 1559 et les souvenirs de Brantôme.",
+  "chapeau": "Au XVIe siècle, la sœur du roi de France écrit des poèmes religieux que l'Université de Paris fit censurer, et des nouvelles qu'elle n'achèvera jamais, composées souvent en litière. Qui était Marguerite de Navarre, que racontent ses livres, et d'où vient le surnom de « Marguerite des marguerites » ? Récit d'après les imprimés de 1547 et 1559 et les souvenirs de Brantôme.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Jean_Clouet_%28Attributed%29_-_Portrait_of_Marguerite_of_Navarre_-_Google_Art_Project.jpg",
   "date": "2026-12-05",
   "annee": 1547,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "deschanel-1920",
@@ -2887,17 +2887,17 @@
   "date": "2026-12-05",
   "annee": 1920,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "cristeros",
   "titre": "Le jour où le Mexique n’eut plus de messe",
-  "chapeau": "Le 31 juillet 1926, plus aucune messe n’est dite au Mexique. Selon la lettre des évêques, les églises ne seront pas fermées : ce sont eux qui rappellent leurs prêtres, pour protester contre une loi. Trois ans de crise suivent, puis une guerre et une paix négociée en coulisses, avec l’intermédiaire d’un ambassadeur américain.",
+  "chapeau": "Le 31 juillet 1926, plus aucune messe n’est dite au Mexique. Les églises ne sont pas fermées : ce sont les évêques qui rappellent leurs prêtres, pour protester contre une loi. Trois ans de crise suivent, puis une guerre et une paix négociée en coulisses, avec l’intermédiaire d’un ambassadeur américain.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Cristero-leaders-and-their-banner.jpg",
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "agatha-christie-tour-du-monde-1922",
@@ -2907,17 +2907,17 @@
   "date": "2026-12-05",
   "annee": 1922,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "raymonde-de-laroche",
   "titre": "Raymonde de Laroche, première pilote",
-  "chapeau": "En 1909, six ans à peine après le premier vol des frères Wright, une Française prend seule les commandes d'un aéroplane au camp de Châlons. En mars 1910, l'Aéro-Club de France lui délivre le brevet de pilote. Voici l'histoire de Raymonde de Laroche, telle que la raconte Flight, un hebdomadaire britannique qui suivait l'aviation française de loin.",
+  "chapeau": "En 1909, six ans à peine après le premier vol des frères Wright, une Française prend seule les commandes d'un aéroplane au camp de Châlons. En mars 1910, l'Aéro-Club de France lui délivre le brevet de pilote. Voici l'histoire de Raymonde de Laroche.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Les_Maitres_de_l%27aviation._Mme._la_Baronne_de_Laroche%2C_aviatrice%2C_au_poste_de_direction_d%27un_biplan_Voisin._cph.3c07402.jpg",
   "date": "2026-12-05",
   "annee": 1909,
   "epoque": "xixe",
-  "minutes": 5
+  "minutes": 7
  },
  {
   "id": "normands-en-resistance",
@@ -2927,7 +2927,7 @@
   "date": "2026-12-05",
   "annee": 1944,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "franco-guerre-rif",
@@ -2937,17 +2937,17 @@
   "date": "2026-12-05",
   "annee": 1923,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "ella-fitzgerald",
   "titre": "Ella Fitzgerald, cheffe d’orchestre",
-  "chapeau": "Dans le Harlem des années 1930, une orpheline perd concours sur concours avant qu'un batteur, selon une brochure publiée des années plus tard, la remarque. Quelques années plus tard, il meurt, et le nom de la chanteuse se retrouve en tête de l'affiche de son orchestre. La presse musicale de 1938 et 1939 raconte la chanteuse avant qu'on la surnomme « First Lady ».",
+  "chapeau": "Dans le Harlem des années 1930, une orpheline perd concours sur concours avant qu'un batteur, selon une brochure publiée des années plus tard, la remarque. Quelques années plus tard, il meurt, et le nom de la chanteuse se retrouve en tête de l'affiche de son orchestre. La presse musicale de 1938 et 1939 raconte la chanteuse avant qu'on la surnomme « First Lady ».",
   "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Ella_Fitzgerald%2C_Dizzy_Gillespie%2C_Ray_Brown%2C_Milt_Jackson%2C_and_Timmie_Rosenkrantz%2C_Downbeat%2C_New_York%2C_N.Y.%2C_ca._Sept._1947_%28William_P._Gottlieb%29.jpg",
   "date": "2026-12-05",
   "annee": 1930,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "dickens-lectures-publiques",
@@ -2957,17 +2957,17 @@
   "date": "2026-12-05",
   "annee": 1853,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "clostermann-duels",
   "titre": "Clostermann, l'as à l'épreuve des archives",
-  "chapeau": "Été 1944, en Normandie, quelques semaines après le Débarquement. Un jeune pilote de la France libre et son camarade britannique rentrent d’une sortie du soir. Selon la légende officielle de la RAF, chacun a abattu un avion allemand. Ce Français sera présenté plus tard, dans une actualité norvégienne, comme le plus grand pilote de chasse du pays.",
+  "chapeau": "Été 1944, en Normandie, quelques semaines après le Débarquement. Un jeune pilote de la France libre et son camarade britannique rentrent d’une sortie du soir. Chacun a abattu un avion allemand. Ce Français sera présenté plus tard, dans une actualité norvégienne, comme le plus grand pilote de chasse de France.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Royal_Air_Force-_2nd_Tactical_Air_Force%2C_1943-1945._CL552.jpg",
   "date": "2026-12-05",
   "annee": 1944,
   "epoque": "xxe",
-  "minutes": 4
+  "minutes": 5
  },
  {
   "id": "yakovlev-ombre-gorbatchev",
@@ -2977,7 +2977,7 @@
   "date": "2026-12-05",
   "annee": 1985,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "pompidou-giscard-1974",
@@ -2987,7 +2987,7 @@
   "date": "2026-12-05",
   "annee": 1974,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "macha-ravine",
@@ -2997,7 +2997,7 @@
   "date": "2026-12-05",
   "annee": 1943,
   "epoque": "xxe",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "isabelle-de-hainaut",
@@ -3007,17 +3007,17 @@
   "date": "2026-12-05",
   "annee": 1180,
   "epoque": "moyen-age",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "don-quichotte",
   "titre": "Don Quichotte, fou de romans",
-  "chapeau": "En 1605, un vieux soldat espagnol pauvre publie un livre censé ridiculiser les romans de chevaliers, les best-sellers de son temps. Son héros, un petit noble que, selon le roman, la lecture a rendu fou, connaît un succès qui franchit les frontières, se fait voler par un imitateur anonyme et meurt devant notaire.",
+  "chapeau": "En 1605, un vieux soldat espagnol pauvre publie un livre censé ridiculiser les romans de chevaliers, les best-sellers de son temps. Son héros, un petit noble que la lecture a rendu fou, connaît un succès qui franchit les frontières, se fait voler par un imitateur anonyme et meurt devant notaire.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/El_ingenioso_hidalgo_don_Quijote_de_la_Mancha.jpg",
   "date": "2026-12-05",
   "annee": 1605,
   "epoque": "temps-modernes",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "albert-londres-chine-1922",
@@ -3027,7 +3027,7 @@
   "date": "2026-12-05",
   "annee": 1922,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "la-perouse",
@@ -3037,7 +3037,7 @@
   "date": "2026-12-05",
   "annee": 1785,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 9
  },
  {
   "id": "martin-guerre",
@@ -3047,7 +3047,7 @@
   "date": "2026-12-05",
   "annee": 1560,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 10
  },
  {
   "id": "rollon",
@@ -3057,7 +3057,7 @@
   "date": "2026-12-05",
   "annee": 911,
   "epoque": "moyen-age",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "chute-constantinople-1453",
@@ -3067,17 +3067,17 @@
   "date": "2026-12-05",
   "annee": 1453,
   "epoque": "moyen-age",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "juifs-de-blois-1171",
   "titre": "Blois, 1171, la rumeur et le bûcher",
-  "chapeau": "Au printemps 1171, dans une petite ville de la Loire, un cheval recule devant une tache blanche. Quelques jours plus tard, une trentaine de Juifs de la ville périssent sur un bûcher, sur ordre du comte. Retour sur l'affaire de Blois, d'après les lettres juives écrites dans la foulée, et sur le monde qui permet de la comprendre.",
+  "chapeau": "Au printemps 1171, dans une petite ville de la Loire, un cheval recule devant une tache blanche. Quelques jours plus tard, une trentaine de Juifs de la ville périssent sur un bûcher, sur ordre du comte. Retour sur l'affaire de Blois, et sur le monde qui permet de la comprendre.",
   "image": null,
   "date": "2026-12-05",
   "annee": 1171,
   "epoque": "moyen-age",
-  "minutes": 5
+  "minutes": 6
  },
  {
   "id": "rhinoceros-durer",
@@ -3087,7 +3087,7 @@
   "date": "2026-12-05",
   "annee": 1515,
   "epoque": "temps-modernes",
-  "minutes": 6
+  "minutes": 7
  },
  {
   "id": "feu-gregeois",

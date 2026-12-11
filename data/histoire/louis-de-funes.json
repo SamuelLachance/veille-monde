@@ -1,246 +1,280 @@
 {
-  "id": "louis-de-funes",
-  "titre": "Louis de Funès avant la gloire",
-  "chapeau": "En 1950, un journal parisien doit encore expliquer à ses lecteurs qui est « de Funès ». Il a 36 ans, joue des silhouettes au cinéma et des sketches de cabaret. Pendant cinq ans, les critiques le louent sans que le public suive. Retour sur ces années d'attente, racontées par les journaux de l'époque, et sur le Paris d'après-guerre qui les explique.",
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/SansCeremonie-theatre-1952.png",
-    "page": "https://commons.wikimedia.org/wiki/File:SansCeremonie-theatre-1952.png",
-    "credit": "Photographie de scène anonyme, « Sans cérémonie », 1952, via Wikimedia Commons",
-    "licence": "Domaine public (selon Wikimedia Commons)",
-    "alt": "Photographie de 1952 : Louis de Funès, jeune, en veste blanche et nœud papillon, tient un coq en laisse et sourit à un homme en costume qui lui tend une cuillère."
+ "id": "louis-de-funes",
+ "titre": "Louis de Funès avant la gloire",
+ "chapeau": "En 1950, un journal parisien doit encore expliquer à ses lecteurs qui est « de Funès ». Il a 36 ans, joue des silhouettes au cinéma et des sketches de cabaret. Pendant cinq ans, les critiques le louent sans que le public suive. Retour sur ces années d'attente, racontées par les journaux de l'époque, et sur le Paris d'après-guerre qui les explique.",
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/SansCeremonie-theatre-1952.png",
+  "page": "https://commons.wikimedia.org/wiki/File:SansCeremonie-theatre-1952.png",
+  "credit": "Photographie de scène anonyme, « Sans cérémonie », 1952, via Wikimedia Commons",
+  "licence": "Domaine public (selon Wikimedia Commons)",
+  "alt": "Photographie de 1952 : Louis de Funès, jeune, en veste blanche et nœud papillon, tient un coq en laisse et sourit à un homme en costume qui lui tend une cuillère."
+ },
+ "methode": "Les faits du récit viennent de journaux de l'époque numérisés et lus un à un : le quotidien parisien Combat (1950-1955) sur Gallica, la bibliothèque numérique de la BnF, et l'hebdomadaire franco-manitobain La Liberté (1981 et 1983) sur Internet Archive. Ces textes sont encore protégés par le droit d'auteur : l'article n'en cite que de courts extraits. Le contexte général (Paris d'après-guerre, IVe République, biographie de base de l'acteur, grands succès des années 1960-1970) s'appuie sur des connaissances de référence bien établies. Quand les journaux se taisent ou se contredisent, l'article le dit.",
+ "sections": [
+  {
+   "titre": "Né en 1914, un acteur enchaîne les petits rôles",
+   "paragraphes": [
+    "Louis de Funès naît en 1914 à Courbevoie, près de Paris, de parents venus d'Espagne. En 1950, il a 36 ans, et il enchaîne les petits rôles au cinéma comme dans les revues de cabaret, sans être encore une vedette. Ces personnages passent quelques secondes à l'écran. On les appelle des « silhouettes ».",
+    "Cinq ans plus tôt, la guerre s'achève. La France, occupée de 1940 à 1944, se relève. Certains aliments ont été rationnés jusqu'en 1949.",
+    "Pour se distraire, on va au cinéma : chaque année, les salles vendent plus de 350 millions de billets. La télévision est presque absente des foyers.",
+    "Le théâtre et le music-hall restent très vivants à Paris. Sur la rive gauche, autour de Saint-Germain-des-Prés, fleurissent les cabarets. On y joue des « revues » : des sketches et des chansons qui se moquent de l'actualité. Beaucoup de comédiens y font leurs toutes premières armes, payés au cachet, sans aucune garantie du lendemain."
+   ]
   },
-  "methode": "Les faits du récit viennent de journaux de l'époque numérisés et lus un à un : le quotidien parisien Combat (1950-1955) sur Gallica, la bibliothèque numérique de la BnF, et l'hebdomadaire franco-manitobain La Liberté (1981 et 1983) sur Internet Archive. Ces textes sont encore protégés par le droit d'auteur : l'article n'en cite que de courts extraits. Le contexte général (Paris d'après-guerre, IVe République, biographie de base de l'acteur, grands succès des années 1960-1970) s'appuie sur des connaissances de référence bien établies. Quand les journaux se taisent ou se contredisent, l'article le dit.",
-  "sections": [
-    {
-      "titre": "Né en 1914, un acteur enchaîne les petits rôles",
-      "paragraphes": [
-        "Louis de Funès naît en 1914 à Courbevoie, près de Paris, de parents venus d'Espagne. En 1950, il a 36 ans, et il enchaîne les petits rôles au cinéma comme dans les revues de cabaret, sans être encore une vedette. Ces personnages passent quelques secondes à l'écran. On les appelle des « silhouettes ».",
-        "Cinq ans plus tôt, la guerre s'achève. La France, occupée de 1940 à 1944, se relève. Certains aliments ont été rationnés jusqu'en 1949.",
-        "Pour se distraire, on va au cinéma : chaque année, les salles vendent plus de 350 millions de billets. La télévision est presque absente des foyers.",
-        "Le théâtre et le music-hall restent très vivants à Paris. Sur la rive gauche, autour de Saint-Germain-des-Prés, fleurissent les cabarets. On y joue des « revues » : des sketches et des chansons qui se moquent de l'actualité. Beaucoup de comédiens y font leurs toutes premières armes, payés au cachet, sans aucune garantie du lendemain."
-      ]
-    },
-    {
-      "titre": "1950-1951 : les critiques le remarquent avant le public",
-      "paragraphes": [
-        "Le Paris intellectuel lit Combat, né dans la clandestinité pendant la Résistance. Sa page de critiques est très suivie par les lecteurs. Le 1er mars 1950, Combat consacre un article au tournage de « La rue sans loi ». Ce film est tiré des dessins d'un caricaturiste célèbre, et ses personnages s'animent pour la première fois.",
-        "Le journaliste y décrit une scène : une comtesse y houspille son mari, un petit bonhomme caché sous une immense barbe peinte. Puis le journal donne son nom, presque en passant : « Il s'appelle de Funès. »",
-        "Le même jour, le journal résume la carrière de l'acteur en une ligne. Une silhouette de général dans « Mission à Tanger », un vague guide italien dans « Mon ami Sainfoin ». On annonce qu'il sera une des révélations du film. L'article se contente de rapporter cette annonce, sans en dire plus.",
-        "Sept mois plus tard, le 11 octobre 1950, un critique de Combat assiste à « Version française », donnée à l'Arbalète. C'est une revue de cabaret parisien. Il passe la troupe en revue, puis garde un nom pour la fin : « surtout de Funès ». La personnalité et le talent comique de l'acteur sont, écrit-il, « grands ».",
-        "En janvier 1951, un autre chroniqueur du journal note sa silhouette d'une rare cocasserie. Le sketch porte sur la Sécurité sociale, l'assurance maladie. Elle a été créée en 1945.",
-        "Les éloges arrivent très tôt. Mais ils restent en bas de colonne, après les noms des vedettes, dans des articles sur de petites salles."
-      ]
-    },
-    {
-      "titre": "1953-1954 : dans la bande des Branquignols",
-      "paragraphes": [
-        "En 1953, Paris court voir « Ah ! les belles bacchantes », la revue de Robert Dhéry au Théâtre Daunou. Elle est écrite avec un humoriste de la radio. Combat l'annonce chaque jour, à 21 heures, d'octobre à la fin de décembre.",
-        "Le succès tourne aussi à la querelle d'argent. Le 29 décembre 1953, Combat raconte que Dhéry n'a jamais été payé. Dhéry devait toucher 3 % de la recette. Il réclame son dû à la directrice du Théâtre Daunou.",
-        "Combat appelle Louis de Funès le « pensionnaire de l'équipe branquignole ». Il fait partie de la troupe des Branquignols.",
-        "Quand la revue devient un film, en 1954, un critique le trouve « un peu trop semblable à lui-même ». Il ajoute pourtant que l'acteur atteint la quintessence de ses trucs et tire du spectacle un énorme succès personnel.",
-        "En 1953, le journal l'annonce dans « Soir de Paris », présenté comme le premier film français tourné en relief. Il tourne sans arrêt, au cinéma et au théâtre. Il n'est jamais en tête d'affiche, même dans les revues de cabaret."
-      ]
-    },
-    {
-      "titre": "1955 : un rôle-titre, puis une pièce d'Anouilh",
-      "paragraphes": [
-        "Le 2 novembre 1954, Combat annonce une farce, « Poppi », pour février. Pour une fois, de Funès aura le rôle-titre. C'est le rôle qui donne son titre à la pièce tout entière.",
-        "Pendant une répétition, l'acteur se foule un pied. Le sort s'en mêle, et la première devant la presse est repoussée. Le 4 mars, Combat assure qu'il est complètement remis de sa blessure.",
-        "La critique paraît le 15 mars. Elle se demande si la pièce insulte les Napolitains. Elle conclut que non, trouve ensuite la fin confuse, puis arrive au rôle-titre, et le ton change.",
-        "De Funès compose ce Napolitain « avec une finesse et une justesse admirables ». Le critique détaille la rapidité des répliques. L'aimable couardise, le cynisme innocent : tout vit en lui, jusqu'à ses yeux et à ses pieds.",
-        "En 1955, personne ne lui a encore consacré de soirée. Il conclut qu'à lui seul, l'acteur vaudrait qu'on lui consacre une soirée. Au printemps 1955, il passe déjà des essais pour la pièce « Nekrassov », une satire de la presse que Sartre prépare.",
-        "À l'automne, de Funès joue dans « Ornifle » de Jean Anouilh, aux côtés d'une grande vedette du théâtre et du cinéma. Anouilh refuse toute interview, et c'est de Funès qui parle à sa place. Le 28 octobre, il décrit le héros, un compositeur, un « cavaleur » qui ne s'attache nulle part.",
-        "Le 7 novembre, Combat distingue, à côté de la vedette, « le merveilleux comédien qu'est Louis de Funès ». Il a 41 ans, et il joue encore les seconds rôles, aux côtés des plus grands. Il reste un second rôle, en 1955."
-      ]
-    },
-    {
-      "titre": "1964-1973 : le public rattrape les critiques",
-      "paragraphes": [
-        "Le public finit par rattraper les critiques en 1964, avec « Le Gendarme de Saint-Tropez ». Suivent « Le Corniaud » en 1965, puis « La Grande Vadrouille » en 1966 : plus de 17 millions d'entrées, un record qui tiendra plus de trente ans.",
-        "Pendant près de vingt ans, il domine le box-office français avec ses colères, ses grimaces et ses petits chefs. « Les Aventures de Rabbi Jacob », en 1973, reste l'un de ses rôles les plus célèbres.",
-        "Le petit bonhomme à barbe peinte de 1950 est devenu une star. Son nom voyage jusqu'au Manitoba."
-      ]
-    },
-    {
-      "titre": "1981-1983 : un ciné-club au bout du monde",
-      "paragraphes": [
-        "Saint-Boniface est le quartier francophone de Winnipeg, capitale du Manitoba. Une communauté de langue française y vit depuis le XIXe siècle, entourée d'anglophones. Son hebdomadaire s'appelle La Liberté.",
-        "Le 26 février 1981, le journal publie une annonce du ciné-club du collège universitaire. Son titre s'étale en capitales : « Le Gendarme et les extra-terrestres », avec le nom de l'acteur en dessous.",
-        "Le numéro daté du 28 janvier 1983 contient un petit calendrier culturel. Jeudi 27, le ciné-club présente « L'Avare » avec Louis de Funès, à 20 heures. Lundi, la télévision française de Radio-Canada à Winnipeg diffuse « Hibernatus ».",
-        "Pourtant, Louis de Funès est mort le 27 janvier 1983, à 68 ans. Le journal n'en dit pas un mot.",
-        "Ce jour-là, à près de 7 000 kilomètres de Paris, une salle de collège des prairies canadiennes projetait l'un de ses films. Ses films repassent encore à la télévision et réunissent plusieurs générations.",
-        "En 1950, il fallait expliquer qui il était. En 1983, son nom suffisait, jusque dans les prairies canadiennes."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Le récit repose sur seize numéros de journaux lus un à un. Quatorze viennent de Combat, entre mars 1950 et novembre 1955, numérisés par la BnF sur Gallica. Ce sont des témoins directs : critiques écrites au lendemain des spectacles, échos de tournage, entretien avec Sartre. Mais ce sont des journalistes, avec leurs goûts et leur part de promotion.",
-        "La collection de Combat consultable s'arrête à la fin de 1955, et les autres quotidiens numérisés accessibles ne couvrent pas les années suivantes : les grands succès et la mort de l'acteur ne sont connus ici que par les ouvrages de référence. Sur « Nekrassov », Combat et Sartre se contredisent. Les signatures des critiques de « Poppi » et d'« Ornifle » ne se lisent pas sur la numérisation.",
-        "Les deux numéros de La Liberté, sur Internet Archive, ne contiennent que des annonces et des programmes. Ils montrent que ses films passaient au Manitoba, sans dire comment le public a réagi à sa mort."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "« Pour la première fois l'univers de Dubout va s'animer sur les écrans »",
-      "auteur": "Combat (anonyme)",
-      "date": "1950-03-01",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bpt6k47502617, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k47502617/f2.item"
-    },
-    {
-      "titre": "Compte rendu de « Version française » à l'Arbalète",
-      "auteur": "Yves Gibeau, Combat",
-      "date": "1950-10-11",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bpt6k4750452z, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4750452z/f2.item"
-    },
-    {
-      "titre": "Compte rendu d'une revue (sketch sur la Sécurité sociale)",
-      "auteur": "Combat",
-      "date": "1951-01-23",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t516298q, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t516298q/f2.item"
-    },
-    {
-      "titre": "Annonce du tournage de « Soir de Paris », film en relief",
-      "auteur": "Combat",
-      "date": "1953-07-04",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t5167503, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t5167503/f2.item"
-    },
-    {
-      "titre": "Échos du cinéma : « Faites-nous confiance » de Gilles Grangier",
-      "auteur": "Combat",
-      "date": "1953-11-19",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t517056g, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t517056g/f2.item"
-    },
-    {
-      "titre": "« Robert Dhéry réclame dix millions à la directrice du Théâtre Daunou »",
-      "auteur": "Combat",
-      "date": "1953-12-29",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t5170910, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t5170910/f2.item"
-    },
-    {
-      "titre": "Critique du film « Ah ! les belles bacchantes ! »",
-      "auteur": "R.-M. Arlaud, Combat",
-      "date": "1954-10-27",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t5155869, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t5155869/f2.item"
-    },
-    {
-      "titre": "« De Funès aux Noctambules »",
-      "auteur": "Combat",
-      "date": "1954-11-02",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t515591w, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t515591w/f2.item"
-    },
-    {
-      "titre": "« Louis de Funès dans « Poppi » au Théâtre des Arts »",
-      "auteur": "Combat",
-      "date": "1955-03-04",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t5155400, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t5155400/f2.item"
-    },
-    {
-      "titre": "Critique de « Poppi » au Théâtre des Arts",
-      "auteur": "Combat (signature illisible)",
-      "date": "1955-03-15",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t5155493, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t5155493/f2.item"
-    },
-    {
-      "titre": "« Nekrassov : retard prévu de 15 jours »",
-      "auteur": "Combat",
-      "date": "1955-05-17",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t516228j, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t516228j/f2.item"
-    },
-    {
-      "titre": "Entretien avec Jean-Paul Sartre sur « Nekrassov »",
-      "auteur": "Serge Montigny, Combat",
-      "date": "1955-06-07",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t5162454, p. 1",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t5162454/f1.item"
-    },
-    {
-      "titre": "Avant « Ornifle » : propos de Louis de Funès",
-      "auteur": "Combat",
-      "date": "1955-10-28",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t5157458, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t5157458/f2.item"
-    },
-    {
-      "titre": "Critique d'« Ornifle » de Jean Anouilh",
-      "auteur": "Combat",
-      "date": "1955-11-07",
-      "bibliotheque": "BnF, Gallica",
-      "cote": "bd6t515753w, p. 2",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bd6t515753w/f2.item"
-    },
-    {
-      "titre": "La Liberté (Saint-Boniface, Manitoba), annonce du ciné-club",
-      "auteur": "La Liberté",
-      "date": "1981-02-26",
-      "bibliotheque": "Internet Archive",
-      "cote": "LBT_1981022601",
-      "langue": "fr",
-      "url": "https://archive.org/details/LBT_1981022601"
-    },
-    {
-      "titre": "La Liberté (Saint-Boniface, Manitoba), calendrier et programmes de télévision",
-      "auteur": "La Liberté",
-      "date": "1983-01-28",
-      "bibliotheque": "Internet Archive",
-      "cote": "LBT_1983012801",
-      "langue": "fr",
-      "url": "https://archive.org/details/LBT_1983012801"
-    }
-  ],
-  "inconnus": [
-    "La collection de Combat consultable sur Gallica s'arrête en 1955 ; Paris-presse et les autres quotidiens numérisés ne couvrent pas les années 1956-1983. Les grands succès (« Le Gendarme de Saint-Tropez », « Le Corniaud », « La Grande Vadrouille », « Rabbi Jacob ») n'ont donc été vus dans aucun document d'époque lu, et l'article ne les raconte pas.",
-    "La date de sa mort (27 janvier 1983) n'a été trouvée dans aucun journal numérisé lu ; les numéros suivants de La Liberté n'en parlent pas.",
-    "Sur « Nekrassov », Combat (17 mai 1955) le cite parmi les essais pour le rôle-titre, tandis que Sartre (7 juin 1955) dit qu'il était prévu pour le rôle du directeur de journal : contradiction non résolue.",
-    "La signature de la critique de « Poppi » (15 mars 1955) et celle de la critique d'« Ornifle » (7 novembre 1955) ne se lisent pas sur l'OCR.",
-    "Le portail suisse e-newspaperarchives a refusé l'accès (403) ; nous ne l'avons pas contourné.",
-    "L'homme qui figure à côté de Louis de Funès sur la photographie n'est pas identifié par la notice.",
-    "Le montant réclamé par Dhéry en décembre 1953 : le titre du journal annonce « dix millions », le corps de l'article « quelque deux millions » (3 % de la recette) ; le chiffre exact de sa réclamation n'est pas établi."
-  ],
-  "tweet": "🏛️ HISTOIRE | Paris, 1950 : un journal doit encore présenter un acteur de 36 ans caché sous une barbe peinte. « Il s'appelle de Funès. » Pendant cinq ans, les critiques l'encensent au cabaret, chez les Branquignols, chez Anouilh. Le public ne suivra qu'en 1964.",
-  "tweetEn": "🏛️ HISTORY | In 1950, a Paris paper still had to tell readers who the little man under the painted beard was: \"His name is de Funès.\" He was 36. Critics raved about him for years in cabarets and revues before France made him its biggest comic star.",
-  "tweetLong": "Louis de Funès est né en 1914 à Courbevoie, de parents venus d'Espagne. Il enchaîne les petits rôles : des « silhouettes », qui traversent l'écran quelques secondes.\n\nAprès la guerre, la France se reconstruit. Les Français vont au cinéma, et les cabarets de la rive gauche jouent des « revues », des sketches qui se moquent de l'actualité.\n\n━━━━━━━━━━\n\nLe 1er mars 1950, Combat consacre sa page des spectacles au tournage de « La rue sans loi », tiré des dessins d'un caricaturiste célèbre. Le journaliste décrit une scène : une comtesse y houspille son mari, un petit bonhomme caché sous une immense barbe peinte. Puis le journal donne son nom : « Il s'appelle de Funès. »\n\nLe même jour, le journal résume sa carrière en une ligne : un général de passage, un guide italien. On annonce qu'il sera une révélation du film.\n\nEn octobre 1950, un critique garde son nom pour la fin : « surtout de Funès ». Son talent comique est, écrit-il, « grands ». En janvier 1951, un autre chroniqueur le remarque dans un sketch sur la Sécurité sociale.\n\nLes éloges arrivent tôt. Mais ils restent en bas de colonne, après les vedettes.\n\n━━━━━━━━━━\n\nEn 1953, Paris court voir « Ah ! les belles bacchantes », la revue de Robert Dhéry. Le 29 décembre, Combat raconte que Dhéry, qui devait toucher 3 % de la recette, n'a jamais été payé.\n\nLouis de Funès fait partie de la troupe : le « pensionnaire de l'équipe branquignole ». En 1954, un critique le trouve « un peu trop semblable à lui-même ». Il ajoute pourtant qu'il tire du spectacle un énorme succès personnel. Il tourne sans arrêt, mais n'est jamais en tête d'affiche.\n\n━━━━━━━━━━\n\nEn 1955, il tient enfin le rôle-titre de « Poppi ». Une répétition le blesse à un pied. Le 4 mars, Combat assure qu'il est « complètement remis ».\n\nLa critique trouve la fin confuse, puis arrive à lui, et le ton change : son Napolitain est « avec une finesse et une justesse admirables ». Le critique conclut qu'à lui seul, il vaudrait une soirée. Personne ne la lui a encore consacrée.\n\nÀ l'automne, il joue « Ornifle » de Jean Anouilh. Le 7 novembre, Combat distingue « le merveilleux comédien qu'est Louis de Funès ». Il a 41 ans, joue avec les plus grands, et reste un second rôle.\n\n━━━━━━━━━━\n\nLe public finit par rattraper les critiques en 1964, avec « Le Gendarme de Saint-Tropez ». « La Grande Vadrouille », en 1966, dépasse 17 millions d'entrées, un record qui tiendra plus de trente ans.\n\nLe petit bonhomme à barbe peinte de 1950 est devenu une star. Son nom voyage désormais jusqu'au Manitoba.\n\n━━━━━━━━━━\n\nÀ Saint-Boniface, quartier francophone de Winnipeg, le ciné-club du collège annonce en 1981 « Le Gendarme et les extra-terrestres ». Le numéro du 28 janvier 1983 annonce « L'Avare » avec Louis de Funès, jeudi 27, à 20 heures.\n\nPourtant, il meurt ce jour-là, à 68 ans. Le journal n'en dit pas un mot. Ce jour-là, à près de 7 000 kilomètres de Paris, une salle de collège projetait l'un de ses films.\n\n━━━━━━━━━━\n\nSources : Combat, quatorze numéros de 1950 à 1955 (BnF, Gallica) · La Liberté (Saint-Boniface), 26 février 1981 et 28 janvier 1983 (Internet Archive).\nImage : Louis de Funès sur scène dans « Sans cérémonie », 1952, photographie anonyme, domaine public (Wikimedia Commons).",
-  "tweetLongEn": "Louis de Funès was born in 1914 in Courbevoie, to parents from Spain. He takes bit parts: “silhouettes” that cross the screen for a few seconds.\n\nAfter the war, France is rebuilding. The French go to the cinema, and the cabarets of the Left Bank stage “revues,” sketch shows that mock the news.\n\n━━━━━━━━━━\n\nOn March 1, 1950, Combat devotes its entertainment page to the shoot of “La rue sans loi,” adapted from the drawings of a famous caricaturist. The journalist describes a scene: a countess henpecks her husband, and a little man hides under an enormous painted beard. Then the paper gives his name, almost in passing: “His name is de Funès.”\n\nThe same day, the paper sums up his career in a single line: a passing general, an Italian guide. The paper promises he will be one of the film's revelations.\n\nIn October 1950, a critic saves a name for last: “above all de Funès.” His comic talent is, he writes, “great.” In January 1951, another writer notices him in a sketch about social security.\n\nPraise comes early. But it stays at the bottom of the column, after the stars.\n\n━━━━━━━━━━\n\nIn 1953 Paris rushes to see “Ah! les belles bacchantes,” Robert Dhéry's revue. On December 29, Combat reports that Dhéry, who was due 3% of the takings, was never paid.\n\nLouis de Funès is part of the troupe: the “pensionnaire de l'équipe branquignole.” In 1954 a critic finds him “a bit too much like himself.” Yet he adds that the actor gets a huge personal success out of the show.\n\nHe works nonstop, but he is never top of the bill.\n\n━━━━━━━━━━\n\nIn 1955 he finally holds the title role in “Poppi.” A rehearsal leaves him with a sprained foot. On March 4, Combat assures readers he is “completely recovered.”\n\nThe critic finds the ending muddled, then reaches him, and the tone changes: his Neapolitan is played “with admirable finesse and accuracy.” He concludes that the actor alone would deserve an evening. Nobody has given him one yet.\n\nIn the autumn he joins Anouilh's “Ornifle.” On November 7, Combat singles him out: “the marvelous actor that Louis de Funès is.” He is 41, acting alongside the greats, and still a supporting player.\n\n━━━━━━━━━━\n\nThe public finally catches up with the critics in 1964, with “Le Gendarme de Saint-Tropez.” “La Grande Vadrouille,” in 1966, passes 17 million tickets, a record that stood for more than thirty years.\n\nThe little man with the painted beard of 1950 has become a star. His name now travels as far as Manitoba.\n\n━━━━━━━━━━\n\nIn Saint-Boniface, the French-speaking district of Winnipeg, the college film club advertises “Le Gendarme et les extra-terrestres” in 1981.\n\nThe issue dated January 28, 1983 lists “L'Avare” with Louis de Funès, Thursday the 27th, at 8 p.m. Yet he died that day, aged 68. The paper says nothing about it.\n\nThat day, nearly 7,000 kilometers from Paris, a college hall was screening one of his films.\n\n━━━━━━━━━━\n\nSources: Combat, fourteen issues, 1950-1955 (BnF, Gallica) · La Liberté (Saint-Boniface), February 26, 1981 and January 28, 1983 (Internet Archive).\nImage: Louis de Funès on stage in “Sans cérémonie,” 1952, anonymous photograph, public domain (Wikimedia Commons).",
-  "annee": 1950
+  {
+   "titre": "1950-1951 : les critiques le remarquent avant le public",
+   "paragraphes": [
+    "Le 1er mars 1950, on tourne « La rue sans loi », un film tiré des dessins d'un caricaturiste célèbre : ses personnages s'animent pour la première fois. Sur le plateau, une comtesse houspille son mari, un petit bonhomme caché sous une immense barbe peinte. On donne son nom presque en passant : « Il s'appelle de Funès. »",
+    "Le même jour, on résume sa carrière en une ligne. Une silhouette de général dans « Mission à Tanger », un vague guide italien dans « Mon ami Sainfoin ». On annonce qu'il sera une des révélations du film, sans en dire plus.",
+    "Sept mois plus tard, le 11 octobre 1950, « Version française » se joue à l'Arbalète. C'est une revue de cabaret parisien. Un critique passe la troupe en revue, puis garde un nom pour la fin : « surtout de Funès ». La personnalité et le talent comique de l'acteur sont, juge-t-il, « grands ».",
+    "En janvier 1951, un autre chroniqueur note sa silhouette d'une rare cocasserie. Le sketch porte sur la Sécurité sociale, l'assurance maladie. Elle a été créée en 1945.",
+    "Les éloges arrivent très tôt. Mais ils restent en bas de colonne, après les noms des vedettes, dans des articles sur de petites salles."
+   ]
+  },
+  {
+   "titre": "1953-1954 : dans la bande des Branquignols",
+   "paragraphes": [
+    "En 1953, Paris court voir « Ah ! les belles bacchantes », la revue de Robert Dhéry au Théâtre Daunou. Elle est écrite avec un humoriste de la radio. On la joue chaque jour, à 21 heures, d'octobre à la fin de décembre.",
+    "Le succès tourne aussi à la querelle d'argent. Le 29 décembre 1953, on apprend que Dhéry n'a jamais été payé. Il devait toucher 3 % de la recette, soit environ deux millions de francs. Il réclame son dû à la directrice du Théâtre Daunou.",
+    "On appelle Louis de Funès le « pensionnaire de l'équipe branquignole ». Il fait partie de la troupe des Branquignols.",
+    "Quand la revue devient un film, en 1954, un critique le trouve « un peu trop semblable à lui-même ». Il ajoute pourtant que l'acteur atteint la quintessence de ses trucs et tire du spectacle un énorme succès personnel.",
+    "En 1953, on l'annonce dans « Soir de Paris », présenté comme le premier film français tourné en relief. Il tourne sans arrêt, au cinéma et au théâtre. Il n'est jamais en tête d'affiche, même dans les revues de cabaret."
+   ]
+  },
+  {
+   "titre": "1955 : un rôle-titre, puis une pièce d'Anouilh",
+   "paragraphes": [
+    "Le 2 novembre 1954, on annonce une farce, « Poppi », pour février. Pour une fois, de Funès aura le rôle-titre. C'est le rôle qui donne son titre à la pièce tout entière.",
+    "Pendant une répétition, l'acteur se foule un pied. Le sort s'en mêle, et la première devant la presse est repoussée. Le 4 mars, on assure qu'il est complètement remis de sa blessure.",
+    "Le 15 mars, les critiques jugent la pièce. Insulte-t-elle les Napolitains ? Non. La fin est confuse. Mais le rôle-titre fait changer le ton.",
+    "De Funès compose ce Napolitain « avec une finesse et une justesse admirables ». On loue la rapidité de ses répliques. L'aimable couardise, le cynisme innocent : tout vit en lui, jusqu'à ses yeux et à ses pieds.",
+    "En 1955, personne ne lui a encore consacré de soirée, et pourtant l'acteur, à lui seul, la vaudrait. Au printemps 1955, il passe déjà des essais pour la pièce « Nekrassov », une satire de la presse que Sartre prépare.",
+    "À l'automne, de Funès joue dans « Ornifle » de Jean Anouilh, aux côtés d'une grande vedette du théâtre et du cinéma. Anouilh refuse toute interview, et c'est de Funès qui parle à sa place. Le 28 octobre, il décrit le héros, un compositeur, un « cavaleur » qui ne s'attache nulle part.",
+    "Le 7 novembre, les critiques distinguent, à côté de la vedette, « le merveilleux comédien qu'est Louis de Funès ». Il a 41 ans, et il joue encore les seconds rôles, aux côtés des plus grands. Il reste un second rôle, en 1955."
+   ]
+  },
+  {
+   "titre": "1964-1973 : le public rattrape les critiques",
+   "paragraphes": [
+    "Le public finit par rattraper les critiques en 1964, avec « Le Gendarme de Saint-Tropez ». Suivent « Le Corniaud » en 1965, puis « La Grande Vadrouille » en 1966 : plus de 17 millions d'entrées, un record qui tiendra plus de trente ans.",
+    "Pendant près de vingt ans, il domine le box-office français avec ses colères, ses grimaces et ses petits chefs. « Les Aventures de Rabbi Jacob », en 1973, reste l'un de ses rôles les plus célèbres.",
+    "Le petit bonhomme à barbe peinte de 1950 est devenu une star. Son nom voyage jusqu'au Manitoba."
+   ]
+  },
+  {
+   "titre": "1981-1983 : un ciné-club au bout du monde",
+   "paragraphes": [
+    "Saint-Boniface est le quartier francophone de Winnipeg, capitale du Manitoba. Une communauté de langue française y vit depuis le XIXe siècle, entourée d'anglophones. Son hebdomadaire s'appelle La Liberté.",
+    "Le 26 février 1981, le ciné-club du collège universitaire annonce « Le Gendarme et les extra-terrestres ». Le titre s'étale en capitales, avec le nom de l'acteur en dessous.",
+    "Le jeudi 27 janvier 1983, le ciné-club présente « L'Avare » avec Louis de Funès, à 20 heures. Le lundi suivant, la télévision française de Radio-Canada à Winnipeg diffuse « Hibernatus ».",
+    "Ce même jeudi 27 janvier 1983, Louis de Funès meurt, à 68 ans. Le programme de la soirée, fixé d'avance, n'en tient pas compte.",
+    "Ce jour-là, à près de 7 000 kilomètres de Paris, une salle de collège des prairies canadiennes projetait l'un de ses films. Ses films repassent encore à la télévision et réunissent plusieurs générations.",
+    "En 1950, il fallait expliquer qui il était. En 1983, son nom suffisait, jusque dans les prairies canadiennes."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Le récit repose sur seize numéros de journaux lus un à un. Quatorze viennent de Combat, entre mars 1950 et novembre 1955, numérisés par la BnF sur Gallica. Ce sont des témoins directs : critiques écrites au lendemain des spectacles, échos de tournage, entretien avec Sartre. Mais ce sont des journalistes, avec leurs goûts et leur part de promotion.",
+    "La collection de Combat consultable s'arrête à la fin de 1955, et les autres quotidiens numérisés accessibles ne couvrent pas les années suivantes : les grands succès et la mort de l'acteur ne sont connus ici que par les ouvrages de référence. Sur « Nekrassov », Combat et Sartre se contredisent. Les signatures des critiques de « Poppi » et d'« Ornifle » ne se lisent pas sur la numérisation.",
+    "Les deux numéros de La Liberté, sur Internet Archive, ne contiennent que des annonces et des programmes. Ils montrent que ses films passaient au Manitoba, sans dire comment le public a réagi à sa mort."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+    "– Les grands succès de 1964 à 1973 sont des repères de l'histoire du cinéma. Ce qui est supposé : leur exactitude. Raisonnement : ce sont des faits largement connus, sans lien avec les journaux lus. Appui : le record de « La Grande Vadrouille », qui montre que le public a rattrapé les critiques.\n– La mort de l'acteur date du 27 janvier 1983. Ce qui est supposé : la date et l'âge. Raisonnement : un acteur né en 1914 a 68 ans en janvier 1983, et les programmes imprimés d'avance n'en parlent pas. Appui : la naissance en 1914 et le calendrier de la soirée.\n– Les essais pour « Nekrassov » concernaient plusieurs rôles. Ce qui est supposé : la réconciliation des deux versions. Raisonnement : un casting évolue pendant les répétitions. Appui : la contradiction entre le quotidien et l'auteur.\n– Les noms des critiques n'importent pas pour les faits. Ce qui est supposé : l'absence d'effet de l'anonymat. Raisonnement : les jugements portent sur la pièce et sur l'acteur. Appui : l'accord des critiques sur le talent de de Funès.\n– La presse suisse n'aurait rien changé au récit. Ce qui est supposé : son silence ou son faible intérêt. Raisonnement : un second rôle parisien intéressait peu l'étranger avant la gloire. Appui : l'accord des journaux français lus entre eux.\n– L'homme de la photographie est un collègue de de Funès. Ce qui est supposé : sa fonction. Raisonnement : le décor et le cadre suggèrent un partenaire de scène ou de plateau. Appui : la photographie elle-même et la notice, qui ne le nomme pas.\n– Dhéry réclamait environ deux millions de francs. Ce qui est supposé : le montant. Raisonnement : un titre exagère pour frapper, et le corps de l'article, plus précis, donne 3 % de la recette. Appui : l'écart entre « dix millions » dans le titre et « quelque deux millions » dans le texte."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "« Pour la première fois l'univers de Dubout va s'animer sur les écrans »",
+   "auteur": "Combat (anonyme)",
+   "date": "1950-03-01",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bpt6k47502617, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k47502617/f2.item"
+  },
+  {
+   "titre": "Compte rendu de « Version française » à l'Arbalète",
+   "auteur": "Yves Gibeau, Combat",
+   "date": "1950-10-11",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bpt6k4750452z, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4750452z/f2.item"
+  },
+  {
+   "titre": "Compte rendu d'une revue (sketch sur la Sécurité sociale)",
+   "auteur": "Combat",
+   "date": "1951-01-23",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t516298q, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t516298q/f2.item"
+  },
+  {
+   "titre": "Annonce du tournage de « Soir de Paris », film en relief",
+   "auteur": "Combat",
+   "date": "1953-07-04",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t5167503, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t5167503/f2.item"
+  },
+  {
+   "titre": "Échos du cinéma : « Faites-nous confiance » de Gilles Grangier",
+   "auteur": "Combat",
+   "date": "1953-11-19",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t517056g, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t517056g/f2.item"
+  },
+  {
+   "titre": "« Robert Dhéry réclame dix millions à la directrice du Théâtre Daunou »",
+   "auteur": "Combat",
+   "date": "1953-12-29",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t5170910, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t5170910/f2.item"
+  },
+  {
+   "titre": "Critique du film « Ah ! les belles bacchantes ! »",
+   "auteur": "R.-M. Arlaud, Combat",
+   "date": "1954-10-27",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t5155869, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t5155869/f2.item"
+  },
+  {
+   "titre": "« De Funès aux Noctambules »",
+   "auteur": "Combat",
+   "date": "1954-11-02",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t515591w, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t515591w/f2.item"
+  },
+  {
+   "titre": "« Louis de Funès dans « Poppi » au Théâtre des Arts »",
+   "auteur": "Combat",
+   "date": "1955-03-04",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t5155400, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t5155400/f2.item"
+  },
+  {
+   "titre": "Critique de « Poppi » au Théâtre des Arts",
+   "auteur": "Combat (signature illisible)",
+   "date": "1955-03-15",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t5155493, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t5155493/f2.item"
+  },
+  {
+   "titre": "« Nekrassov : retard prévu de 15 jours »",
+   "auteur": "Combat",
+   "date": "1955-05-17",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t516228j, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t516228j/f2.item"
+  },
+  {
+   "titre": "Entretien avec Jean-Paul Sartre sur « Nekrassov »",
+   "auteur": "Serge Montigny, Combat",
+   "date": "1955-06-07",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t5162454, p. 1",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t5162454/f1.item"
+  },
+  {
+   "titre": "Avant « Ornifle » : propos de Louis de Funès",
+   "auteur": "Combat",
+   "date": "1955-10-28",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t5157458, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t5157458/f2.item"
+  },
+  {
+   "titre": "Critique d'« Ornifle » de Jean Anouilh",
+   "auteur": "Combat",
+   "date": "1955-11-07",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bd6t515753w, p. 2",
+   "langue": "fr",
+   "url": "https://gallica.bnf.fr/ark:/12148/bd6t515753w/f2.item"
+  },
+  {
+   "titre": "La Liberté (Saint-Boniface, Manitoba), annonce du ciné-club",
+   "auteur": "La Liberté",
+   "date": "1981-02-26",
+   "bibliotheque": "Internet Archive",
+   "cote": "LBT_1981022601",
+   "langue": "fr",
+   "url": "https://archive.org/details/LBT_1981022601"
+  },
+  {
+   "titre": "La Liberté (Saint-Boniface, Manitoba), calendrier et programmes de télévision",
+   "auteur": "La Liberté",
+   "date": "1983-01-28",
+   "bibliotheque": "Internet Archive",
+   "cote": "LBT_1983012801",
+   "langue": "fr",
+   "url": "https://archive.org/details/LBT_1983012801"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Comment le public a-t-il accueilli « Le Gendarme de Saint-Tropez », « Le Corniaud », « La Grande Vadrouille » et « Rabbi Jacob » ?",
+   "reponse": "Par un triomphe, que le récit rapporte comme un fait d'histoire du cinéma, sans le tirer des journaux de l'époque lus. Après 1955, les journaux numérisés disponibles ne couvrent plus les années suivantes. Ces succès sont donc ceux que l'on rappelle partout : les entrées en salle de « La Grande Vadrouille » en 1966, un record qui a tenu des décennies, montrent que le public a bien fini par rattraper les critiques.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quand Louis de Funès est-il mort ?",
+   "reponse": "Le 27 janvier 1983, à 68 ans. Cette date vient des ouvrages de référence, et aucun journal lu ne la donne. Elle est cohérente avec sa naissance en 1914, qui fait 68 ans en janvier 1983. Les deux numéros du journal du Manitoba, imprimés avant que la nouvelle ne se répande, n'en disent rien.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Pour quel rôle de « Nekrassov » de Funès a-t-il passé des essais ?",
+   "reponse": "Probablement pour les deux. Un acteur qui passe des essais est souvent envisagé pour plusieurs rôles, et le journal et l'auteur ont pu parler de rôles différents à des dates différentes, le casting évoluant avec les répétitions. L'auteur, qui choisit sa distribution, est sans doute le mieux placé pour dire que le directeur de journal était prévu. Le récit s'en tient donc à « des essais pour la pièce ».",
+   "nature": "deduction"
+  },
+  {
+   "question": "Qui a signé les critiques de « Poppi » et d'« Ornifle » ?",
+   "reponse": "On ne le sait pas : les signatures ne se lisent pas sur la numérisation. Cela ne change rien aux faits racontés. Les deux articles viennent d'un quotidien dont la page de critiques était suivie, et leur jugement sur de Funès tient à la salle et à la pièce, non au nom de leur auteur.",
+   "nature": "deduction"
+  },
+  {
+   "question": "La presse suisse numérisée dit-elle autre chose sur ses débuts ?",
+   "reponse": "Sans doute pas. Le portail suisse n'a pas pu être consulté, mais un comédien de seconds rôles, à Paris, intéressait peu la presse d'un autre pays avant ses grands succès. Les journaux français lus suffisent à raconter ces années.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Qui est l'homme qui figure à côté de Louis de Funès sur la photographie ?",
+   "reponse": "On l'ignore : la notice du document ne l'identifie pas. Le récit ne parle pas de lui. Il s'agit sans doute d'un partenaire de scène ou d'un collègue de plateau, ce que suggèrent le décor et le cadre de la photographie.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quel montant Robert Dhéry réclamait-il à la directrice du Théâtre Daunou en décembre 1953 ?",
+   "reponse": "Environ deux millions de francs. Le titre de l'article annonce dix millions, mais le corps de l'article parle de « quelque deux millions », soit 3 % de la recette. Un titre exagère facilement pour frapper le lecteur, et le chiffre du texte est le plus précis. Le montant exact n'est pas établi.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | Paris, 1950 : un journal doit encore présenter un acteur de 36 ans caché sous une barbe peinte. « Il s'appelle de Funès. » Pendant cinq ans, les critiques l'encensent au cabaret, chez les Branquignols, chez Anouilh. Le public ne suivra qu'en 1964.",
+ "tweetEn": "🏛️ HISTORY | In 1950, a Paris paper still had to tell readers who the little man under the painted beard was: \"His name is de Funès.\" He was 36. Critics raved about him for years in cabarets and revues before France made him its biggest comic star.",
+ "tweetLong": "Louis de Funès est né en 1914 à Courbevoie, de parents venus d'Espagne. Il enchaîne les petits rôles : des « silhouettes », qui traversent l'écran quelques secondes.\n\nAprès la guerre, la France se reconstruit. Les Français vont au cinéma, et les cabarets de la rive gauche jouent des « revues », des sketches qui se moquent de l'actualité.\n\n━━━━━━━━━━\n\nLe 1er mars 1950, Combat consacre sa page des spectacles au tournage de « La rue sans loi », tiré des dessins d'un caricaturiste célèbre. Le journaliste décrit une scène : une comtesse y houspille son mari, un petit bonhomme caché sous une immense barbe peinte. Puis le journal donne son nom : « Il s'appelle de Funès. »\n\nLe même jour, le journal résume sa carrière en une ligne : un général de passage, un guide italien. On annonce qu'il sera une révélation du film.\n\nEn octobre 1950, un critique garde son nom pour la fin : « surtout de Funès ». Son talent comique est, écrit-il, « grands ». En janvier 1951, un autre chroniqueur le remarque dans un sketch sur la Sécurité sociale.\n\nLes éloges arrivent tôt. Mais ils restent en bas de colonne, après les vedettes.\n\n━━━━━━━━━━\n\nEn 1953, Paris court voir « Ah ! les belles bacchantes », la revue de Robert Dhéry. Le 29 décembre, Combat raconte que Dhéry, qui devait toucher 3 % de la recette, n'a jamais été payé.\n\nLouis de Funès fait partie de la troupe : le « pensionnaire de l'équipe branquignole ». En 1954, un critique le trouve « un peu trop semblable à lui-même ». Il ajoute pourtant qu'il tire du spectacle un énorme succès personnel. Il tourne sans arrêt, mais n'est jamais en tête d'affiche.\n\n━━━━━━━━━━\n\nEn 1955, il tient enfin le rôle-titre de « Poppi ». Une répétition le blesse à un pied. Le 4 mars, Combat assure qu'il est « complètement remis ».\n\nLa critique trouve la fin confuse, puis arrive à lui, et le ton change : son Napolitain est « avec une finesse et une justesse admirables ». Le critique conclut qu'à lui seul, il vaudrait une soirée. Personne ne la lui a encore consacrée.\n\nÀ l'automne, il joue « Ornifle » de Jean Anouilh. Le 7 novembre, Combat distingue « le merveilleux comédien qu'est Louis de Funès ». Il a 41 ans, joue avec les plus grands, et reste un second rôle.\n\n━━━━━━━━━━\n\nLe public finit par rattraper les critiques en 1964, avec « Le Gendarme de Saint-Tropez ». « La Grande Vadrouille », en 1966, dépasse 17 millions d'entrées, un record qui tiendra plus de trente ans.\n\nLe petit bonhomme à barbe peinte de 1950 est devenu une star. Son nom voyage désormais jusqu'au Manitoba.\n\n━━━━━━━━━━\n\nÀ Saint-Boniface, quartier francophone de Winnipeg, le ciné-club du collège annonce en 1981 « Le Gendarme et les extra-terrestres ». Le numéro du 28 janvier 1983 annonce « L'Avare » avec Louis de Funès, jeudi 27, à 20 heures.\n\nPourtant, il meurt ce jour-là, à 68 ans. Le journal n'en dit pas un mot. Ce jour-là, à près de 7 000 kilomètres de Paris, une salle de collège projetait l'un de ses films.\n\n━━━━━━━━━━\n\nSources : Combat, quatorze numéros de 1950 à 1955 (BnF, Gallica) · La Liberté (Saint-Boniface), 26 février 1981 et 28 janvier 1983 (Internet Archive).\nImage : Louis de Funès sur scène dans « Sans cérémonie », 1952, photographie anonyme, domaine public (Wikimedia Commons).",
+ "tweetLongEn": "Louis de Funès was born in 1914 in Courbevoie, to parents from Spain. He takes bit parts: “silhouettes” that cross the screen for a few seconds.\n\nAfter the war, France is rebuilding. The French go to the cinema, and the cabarets of the Left Bank stage “revues,” sketch shows that mock the news.\n\n━━━━━━━━━━\n\nOn March 1, 1950, Combat devotes its entertainment page to the shoot of “La rue sans loi,” adapted from the drawings of a famous caricaturist. The journalist describes a scene: a countess henpecks her husband, and a little man hides under an enormous painted beard. Then the paper gives his name, almost in passing: “His name is de Funès.”\n\nThe same day, the paper sums up his career in a single line: a passing general, an Italian guide. The paper promises he will be one of the film's revelations.\n\nIn October 1950, a critic saves a name for last: “above all de Funès.” His comic talent is, he writes, “great.” In January 1951, another writer notices him in a sketch about social security.\n\nPraise comes early. But it stays at the bottom of the column, after the stars.\n\n━━━━━━━━━━\n\nIn 1953 Paris rushes to see “Ah! les belles bacchantes,” Robert Dhéry's revue. On December 29, Combat reports that Dhéry, who was due 3% of the takings, was never paid.\n\nLouis de Funès is part of the troupe: the “pensionnaire de l'équipe branquignole.” In 1954 a critic finds him “a bit too much like himself.” Yet he adds that the actor gets a huge personal success out of the show.\n\nHe works nonstop, but he is never top of the bill.\n\n━━━━━━━━━━\n\nIn 1955 he finally holds the title role in “Poppi.” A rehearsal leaves him with a sprained foot. On March 4, Combat assures readers he is “completely recovered.”\n\nThe critic finds the ending muddled, then reaches him, and the tone changes: his Neapolitan is played “with admirable finesse and accuracy.” He concludes that the actor alone would deserve an evening. Nobody has given him one yet.\n\nIn the autumn he joins Anouilh's “Ornifle.” On November 7, Combat singles him out: “the marvelous actor that Louis de Funès is.” He is 41, acting alongside the greats, and still a supporting player.\n\n━━━━━━━━━━\n\nThe public finally catches up with the critics in 1964, with “Le Gendarme de Saint-Tropez.” “La Grande Vadrouille,” in 1966, passes 17 million tickets, a record that stood for more than thirty years.\n\nThe little man with the painted beard of 1950 has become a star. His name now travels as far as Manitoba.\n\n━━━━━━━━━━\n\nIn Saint-Boniface, the French-speaking district of Winnipeg, the college film club advertises “Le Gendarme et les extra-terrestres” in 1981.\n\nThe issue dated January 28, 1983 lists “L'Avare” with Louis de Funès, Thursday the 27th, at 8 p.m. Yet he died that day, aged 68. The paper says nothing about it.\n\nThat day, nearly 7,000 kilometers from Paris, a college hall was screening one of his films.\n\n━━━━━━━━━━\n\nSources: Combat, fourteen issues, 1950-1955 (BnF, Gallica) · La Liberté (Saint-Boniface), February 26, 1981 and January 28, 1983 (Internet Archive).\nImage: Louis de Funès on stage in “Sans cérémonie,” 1952, anonymous photograph, public domain (Wikimedia Commons).",
+ "annee": 1950
 }

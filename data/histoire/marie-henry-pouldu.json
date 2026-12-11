@@ -1,132 +1,161 @@
 {
- "id": "marie-henry-pouldu",
- "titre": "L’auberge de Marie Henry et Gauguin",
- "chapeau": "En 1889 et 1890, dans une auberge isolée au bord de la mer bretonne, Paul Gauguin et une poignée de jeunes peintres cherchent une nouvelle manière de peindre et couvrent les murs de leurs œuvres. Leur hôtesse s'appelle Marie Henry. Voici son histoire, telle que la racontent les documents de l'époque, et le contexte qui l'explique.",
- "annee": 1890,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Meyer_de_Haan%2C_Marie_Henry_allaitant_son_enfant..jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Meyer_de_Haan,_Marie_Henry_allaitant_son_enfant..jpg",
-  "credit": "Meyer de Haan, Marie Henry allaitant son enfant, 1889 (Wikimedia Commons)",
-  "licence": "Domaine public",
-  "alt": "Peinture : une jeune femme brune en robe sombre, les yeux baissés, allaite un bébé ; derrière elle, des meules et des collines jaunes et rouges."
- },
- "methode": "Les faits du récit viennent de documents d'époque lus : la lettre de M. Mothéré, mari de Marie Henry, et celle du graveur Paul-Émile Colin, publiées par Charles Chassé en 1921 ; la biographie de Jean de Rotonchamp, qui avait connu Gauguin ; « Avant et après » et les lettres de Gauguin à Daniel de Monfreid. Le contexte général (Pont-Aven, Boulanger, impressionnisme) s'appuie sur des connaissances de référence bien établies. Les écarts entre sources sont signalés.",
- "sections": [
-  {
-   "titre": "Fuir Pont-Aven pour une plage bretonne",
-   "paragraphes": [
-    "En 1889, Pont-Aven est plein. Depuis les années 1860, des artistes d'Europe et d'Amérique y passent l'été, dans ce village du Finistère.",
-    "Gauguin, qui a quarante et un ans, et Meyer de Haan, un peintre hollandais, veulent quitter ce village. Les peintres américains et « la foule des baigneurs » les gênent.",
-    "Ils cherchent « la tranquillité et le bon marché de la vie ». Ils logent d'abord dans une autre auberge, sur la hauteur, avec la même gêne.",
-    "Ils descendent alors d'un kilomètre, jusqu'à la petite maison de Marie Henry, tout au bord de la mer, au milieu des sables. Elle tient cette auberge de la plage, et elle loge et nourrit Gauguin. Les documents ne donnent ni son âge ni son passé.",
-    "Le Pouldu n'est qu'un hameau de quelques maisons, au bout de la Bretagne, à une vingtaine de kilomètres de Pont-Aven. Il se trouve à l'embouchure de la Laïta, près de Quimperlé.",
-    "En Bretagne, on parle breton et l'on vit de la pêche et de la terre. On va aux pardons, ces grandes fêtes religieuses autour d'un saint local. Pour les peintres de Paris, c'est un pays pas cher, pittoresque et « primitif ».",
-    "Le registre de l'auberge note Gauguin du 2 octobre 1889 au 7 novembre 1890. Un biographe qui l'a connu écrit qu'il arriva le 20 octobre. Ce genre d'écart, entre un registre et un souvenir, est fréquent.",
-    "Les jeunes peintres veulent aller plus loin que l'impressionnisme, qui peint la lumière par petites touches. Ils veulent des aplats de couleur franche, des contours marqués, des images qui expriment une idée. Ils appellent cela la « synthèse »."
-   ]
+  "id": "marie-henry-pouldu",
+  "titre": "L’auberge de Marie Henry et Gauguin",
+  "chapeau": "En 1889 et 1890, dans une auberge isolée au bord de la mer bretonne, Paul Gauguin et une poignée de jeunes peintres cherchent une nouvelle manière de peindre et couvrent les murs de leurs œuvres. Leur hôtesse s'appelle Marie Henry. Voici son histoire, telle que la racontent les documents de l'époque, et le contexte qui l'explique.",
+  "annee": 1890,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Meyer_de_Haan%2C_Marie_Henry_allaitant_son_enfant..jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Meyer_de_Haan,_Marie_Henry_allaitant_son_enfant..jpg",
+    "credit": "Meyer de Haan, Marie Henry allaitant son enfant, 1889 (Wikimedia Commons)",
+    "licence": "Domaine public",
+    "alt": "Peinture : une jeune femme brune en robe sombre, les yeux baissés, allaite un bébé ; derrière elle, des meules et des collines jaunes et rouges."
   },
-  {
-   "titre": "Une vie de monastère, un atelier dans l'écurie",
-   "paragraphes": [
-    "La vie ressemble à celle d'un monastère. On se lève très tôt. On boit un café au lait, avec pain et beurre vers sept heures.",
-    "Puis on peint dehors jusqu'à midi, puis encore l'après-midi. On dîne à sept heures.",
-    "L'hiver a aussi ses scènes de comédie. Un général populaire a fui à l'étranger au printemps 1889, et les gendarmes surveillent les côtes.",
-    "Un gendarme, chargé de guetter ce général « déguisé en pêcheur », soupçonne Gauguin. Le peintre doit aller s'expliquer à Quimperlé. Le brigadier lui reproche de s'être moqué d'un gendarme.",
-    "Au printemps 1890, les deux peintres transforment un appentis de bois collé à l'auberge, qui servait de remise et d'écurie. On pose un plancher, on vitre le côté nord. Il devient un atelier. Pour la famille de Marie Henry, Le Pouldu fut le « Tahiti français » de Gauguin.",
-    "Gauguin, ancien employé de la Bourse, a tout quitté, femme et enfants compris, pour peindre. Il vient d'Arles, où sa cohabitation avec Vincent van Gogh a fini dans le drame fin 1888. Il est pauvre, orgueilleux et rêve déjà des tropiques.",
-    "De Haan, petit et contrefait, a cédé à ses frères une biscuiterie d'Amsterdam contre une rente de 300 francs par mois. Il devient l'élève de Gauguin, et surtout il paie pour deux.",
-    "De Haan achète le tabac par paquets d'une livre, qu'il verse dans un pot de grès. Gauguin y puise. Quand le pot est vide, il ne demande rien : il devient « triste, muet, sombre ». Quelqu'un finit par soulever le couvercle et comprend."
-   ]
-  },
-  {
-   "titre": "L'été 1890, la salle à manger devient un tableau",
-   "paragraphes": [
-    "À l'été 1890, la petite maison est pleine. De Haan occupe la grande chambre, Gauguin celle sur la cour, un jeune peintre celle sur la rue. Un autre peintre dort dans l'atelier. Marie Henry s'est repliée dans le cabinet de toilette, et sa bonne dort dans la buvette.",
-    "Dès l'hiver 1889, des hommes en sabots peignent le plafond : une oie à deux têtes. La salle à manger devient un manifeste, avec la devise « Honi soit qui mal y pense ». Sur la porte, une toile de Gauguin, « Bonjour, Monsieur Gauguin », est collée au bois avec de la céruse. C'est une peinture blanche au plomb.",
-    "Sur la cheminée, un buste de De Haan est taillé dans un bloc de chêne. Sur les vitres, des scènes des champs, peintes à l'huile, que les intempéries effaceront en quatre ou cinq ans.",
-    "Au centre du mur, à la place d'honneur, un grand portrait de la patronne par De Haan. Gauguin, avare de compliments, le réclamait sans cesse pendant le travail. Une fois fini, il lui fabrique un cadre décoré de sa main, puis l'accroche au meilleur endroit.",
-    "Le soir, on parle peinture. « La ligne, c'est la couleur », répète Gauguin. Le graveur Paul-Émile Colin, venu en 1890, se souvient de Gauguin à la guitare. Il lui fait penser « à la fois à un bateleur, à un troubadour, à un pirate »."
-   ]
-  },
-  {
-   "titre": "Le revers : le mari de l'aubergiste raconte un autre Gauguin",
-   "paragraphes": [
-    "Le portrait de Gauguin laissé par la famille de Marie Henry n'a rien de tendre. Son mari, un homme lettré, y décrit un « égoïsme féroce », un homme « sans aucune charité, aucune pitié ». Il raconte aussi que Gauguin passait la nuit par le toit de la cuisine pour rejoindre la bonne.",
-    "Il faut lire ces lignes avec prudence. Elles viennent du mari, trente ans plus tard, et pas d'un témoin de 1890. Elles disent pourtant une chose claire : chez l'hôtesse, on n'a pas gardé une image de saint.",
-    "Marie Henry elle-même reste à peine visible. Les textes la disent « aimable », mais ne la font presque jamais parler.",
-    "Un graveur mentionne un grand tableau bleu, « Marie la Bretonne et son fils ». Le tableau de De Haan qui illustre cet article la montre en train d'allaiter. Sa vie de mère, et ses liens avec les peintres, restent dans l'ombre des documents."
-   ]
-  },
-  {
-   "titre": "Le départ, puis les toiles restées au mur",
-   "paragraphes": [
-    "Fin 1890, la petite troupe se disperse. Gauguin veut les tropiques, d'abord Madagascar, puis Tahiti. De Haan devait l'accompagner, mais un parent l'en dissuade : il est déjà malade. Gauguin part seul en 1891.",
-    "En mars 1893, depuis Tahiti, il écrit : « J'ai écrit il y a longtemps à de Haan. Point de réponse ». Le lien du Pouldu est rompu.",
-    "Au Pouldu, tout reste : portes peintes, sculptures, pots décorés, cartons peints. Gauguin avait même offert à son hôtesse une petite nature morte au pointillé, le « Ripipoint ».",
-    "Au printemps 1894, de retour de Tahiti, il espère se réinstaller chez elle. Trop tard : elle a quitté l'auberge en novembre 1893. Il loge ailleurs. Les biographes modernes parlent d'un procès pour récupérer ses œuvres, mais les documents lus ici n'en disent rien.",
-    "Marie Henry épouse plus tard un homme lettré. En octobre 1919, le couple expose la collection à Paris, à la galerie Barbazanges. Il y vend notamment « Bonjour, Monsieur Gauguin ».",
-    "Gauguin meurt en 1903 aux îles Marquises, devenu entre-temps l'un des peintres les plus célèbres du monde. Les panneaux de la salle à manger du Pouldu sont aujourd'hui dispersés dans des musées et des collections."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "L'essentiel vient du livre de Charles Chassé, « Gauguin et le groupe de Pont-Aven » (1921). Il reproduit une lettre de M. Mothéré, le mari de Marie Henry, datée de décembre 1919. C'est un témoignage de seconde main, écrit trente ans après. Son auteur avoue que les souvenirs de Marie Henry sur les tableaux ont « perdu toute précision ».",
-    "Le graveur Paul-Émile Colin, témoin direct de l'été 1890, est cité par le même livre. Jean de Rotonchamp, biographe qui avait connu Gauguin, donne une autre date d'arrivée : le 20 octobre 1889.",
-    "Gauguin évoque Le Pouldu dans « Avant et après » et dans ses lettres à Daniel de Monfreid. Il n'y nomme jamais son hôtesse. Marie Henry n'a laissé aucun texte de sa main parmi ceux lus ici."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Gauguin et le groupe de Pont-Aven : documents inédits",
-   "auteur": "Charles Chassé (lettre de M. Mothéré du 12 décembre 1919, lettre de Paul-Émile Colin, propos de Paul Sérusier)",
-   "date": "1921",
-   "bibliotheque": "Internet Archive",
-   "cote": "gauguinetlegroup00chasuoft",
-   "langue": "français",
-   "url": "https://archive.org/details/gauguinetlegroup00chasuoft"
-  },
-  {
-   "titre": "Paul Gauguin (1848-1903)",
-   "auteur": "Jean de Rotonchamp",
-   "date": "1925 (1re éd. 1906)",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k97621553, p. 88",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k97621553/f88.item"
-  },
-  {
-   "titre": "Avant et après",
-   "auteur": "Paul Gauguin",
-   "date": "écrit vers 1903, publié en 1923",
-   "bibliotheque": "Internet Archive",
-   "cote": "avanteta00gaug",
-   "langue": "français",
-   "url": "https://archive.org/details/avanteta00gaug"
-  },
-  {
-   "titre": "Lettres de Paul Gauguin à Georges-Daniel de Monfreid",
-   "auteur": "Paul Gauguin",
-   "date": "lettres de 1891-1903, publiées en 1918",
-   "bibliotheque": "Gallica (BnF) / Internet Archive",
-   "cote": "bpt6k6572278m",
-   "langue": "français",
-   "url": "https://archive.org/details/bnf-bpt6k6572278m"
-  }
- ],
- "inconnus": [
-  "Âge, origine et vie de Marie Henry avant 1889 : absents des documents lus.",
-  "Date d'arrivée de Gauguin : 2 octobre 1889 selon le registre cité par Chassé, 20 octobre selon Rotonchamp.",
-  "Le procès de 1894 où Gauguin aurait réclamé ses œuvres à Marie Henry, évoqué par les biographes modernes : non trouvé dans les documents lus.",
-  "La paternité de l'enfant de Marie Henry et ses liens avec Meyer de Haan : les documents lus n'en disent rien.",
-  "L'identité exacte entre le « grand portrait de la propriétaire » cité par Mothéré, le tableau bleu « Marie la Bretonne et son fils » cité par Colin et le tableau reproduit ici n'est pas certaine.",
-  "Aucun texte de la main de Marie Henry n'a été lu ; ses souvenirs passent par son mari."
- ],
- "tweet": "🏛️ HISTOIRE | En 1889-1890, au Pouldu, en Bretagne, l'aubergiste Marie Henry loge Paul Gauguin et de jeunes peintres. Ils couvrent sa salle à manger de tableaux, jusqu'au plafond. Gauguin part pour Tahiti ; les œuvres restent chez elle. En 1919, elle les expose à Paris.",
- "tweetEn": "🏛️ HISTORY | In 1889-90, innkeeper Marie Henry put up Paul Gauguin and his young followers at her seaside inn in Le Pouldu, Brittany. They painted her dining room floor to ceiling. Gauguin left for Tahiti; the art stayed with her. In 1919 she showed it in Paris.",
- "tweetLong": "En 1889, Pont-Aven est plein de baigneurs et de peintres américains. Gauguin, quarante et un ans, et Meyer de Haan veulent « la tranquillité et le bon marché de la vie ».\n\n━━━━━━━━━━\n\nFUIR PONT-AVEN\n\nIls descendent jusqu'à la petite maison de Marie Henry, au bout de la Bretagne, au milieu des sables. Elle les loge et les nourrit. Les documents ne disent ni son âge ni son passé.\n\nLe registre note Gauguin du 2 octobre 1889 au 7 novembre 1890. Un biographe, lui, écrit le 20 octobre.\n\n━━━━━━━━━━\n\nUNE VIE DE MONASTÈRE\n\nLever très tôt, café au lait, peinture dehors jusqu'à midi. Dîner à sept heures.\n\nGauguin, ancien employé de la Bourse, a tout quitté, femme et enfants compris, pour peindre. De Haan, petit et contrefait, paie pour deux.\n\nUn gendarme, chargé de guetter un général « déguisé en pêcheur », soupçonne Gauguin. Il doit aller s'expliquer à Quimperlé.\n\nAu printemps 1890, un appentis de bois devient un atelier. Pour la famille de Marie Henry, Le Pouldu fut le « Tahiti français » de Gauguin.\n\n━━━━━━━━━━\n\nL'ÉTÉ 1890 : LA SALLE À MANGER DEVIENT UN TABLEAU\n\nDès l'hiver 1889, des hommes en sabots peignent le plafond : une oie à deux têtes, avec la devise « Honi soit qui mal y pense ». Sur la porte, « Bonjour, Monsieur Gauguin ».\n\nSur la cheminée, un buste de De Haan taillé dans le chêne. Sur les vitres, des scènes des champs, peintes à l'huile. Au centre du mur, à la place d'honneur, un grand portrait de la patronne par De Haan. « La ligne, c'est la couleur », répète Gauguin.\n\n━━━━━━━━━━\n\nLE REVERS\n\nTrente ans plus tard, le mari de Marie Henry parle d'un « égoïsme féroce », d'un homme « sans aucune charité, aucune pitié ». Prudence : ces lignes ne viennent pas d'un témoin de 1890.\n\nMarie Henry, elle, reste dans l'ombre. Les textes la disent « aimable ». Ils ne la font presque jamais parler.\n\n━━━━━━━━━━\n\nLE DÉPART\n\nFin 1890, la petite troupe se disperse. Gauguin part pour Tahiti en 1891. De Haan, malade, ne le suit pas.\n\nEn 1893, depuis Tahiti : « Point de réponse ». En 1894, Gauguin revient. Trop tard : elle a quitté l'auberge.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nMarie Henry a tout gardé. En octobre 1919, elle expose la collection à Paris, galerie Barbazanges. « Bonjour, Monsieur Gauguin » y est vendu.\n\nGauguin meurt en 1903 aux îles Marquises. Les panneaux du Pouldu sont dispersés dans des musées.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nL'essentiel vient d'une lettre de M. Mothéré, datée de décembre 1919, publiée par Charles Chassé en 1921. C'est un témoignage de seconde main, trente ans après.\n\nSources : Ch. Chassé, Gauguin et le groupe de Pont-Aven (1921) ; J. de Rotonchamp, Paul Gauguin ; P. Gauguin, Avant et après ; lettres à Daniel de Monfreid.\nImage : Meyer de Haan, Marie Henry allaitant son enfant, 1889, domaine public (Wikimedia Commons).",
- "tweetLongEn": "In 1889 Pont-Aven is full of bathers and American painters. Gauguin, forty-one, and Meyer de Haan want \"peace and cheap living.\"\n\n━━━━━━━━━━\n\nESCAPING PONT-AVEN\n\nThey walk down to Marie Henry's little house, at the far end of Brittany, in the sand. She lodges and feeds them. The documents give neither her age nor her past.\n\nThe inn's register has Gauguin from 2 October 1889 to 7 November 1890. A biographer, for his part, gives 20 October.\n\n━━━━━━━━━━\n\nA MONASTERY LIFE\n\nUp very early, coffee with milk, painting outdoors until noon. Dinner at seven.\n\nGauguin, a former stockbroker's clerk, left everything, wife and children included, to paint. De Haan, small and misshapen, pays for two.\n\nA gendarme on watch for a general \"disguised as a fisherman\" suspects Gauguin. He has to go to Quimperlé to explain himself.\n\nIn spring 1890 a wooden lean-to becomes a studio. For Marie Henry's family, Le Pouldu was Gauguin's \"French Tahiti.\"\n\n━━━━━━━━━━\n\nSUMMER 1890: THE DINING ROOM BECOMES A PAINTING\n\nFrom winter 1889, men in clogs paint the ceiling: a two-headed goose, with the motto \"Honi soit qui mal y pense.\" On the door, \"Bonjour, Monsieur Gauguin.\"\n\nOver the fireplace, a bust of De Haan carved in oak. On the windows, country scenes painted in oil.\n\nIn the place of honour, a large portrait of the landlady by De Haan.\n\n\"Line is colour,\" Gauguin keeps saying.\n\n━━━━━━━━━━\n\nTHE OTHER SIDE\n\nThirty years later, Marie Henry's husband speaks of \"ferocious selfishness,\" of a man with \"no charity, no pity at all.\"\n\nCaution is in order: these lines do not come from an eyewitness of 1890. Marie Henry, for her part, stays in the shadows. The texts call her \"kind.\" They almost never let her speak.\n\n━━━━━━━━━━\n\nTHE DEPARTURE\n\nLate 1890, the little band scatters. Gauguin heads for Tahiti in 1891. De Haan, ill, does not follow.\n\nIn 1893, from Tahiti: \"No answer.\" In 1894 Gauguin returns. Too late: she has left the inn.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nMarie Henry kept everything. In October 1919 she showed the collection in Paris, at the Barbazanges gallery. \"Bonjour, Monsieur Gauguin\" was sold there.\n\nGauguin dies in 1903 in the Marquesas. The Le Pouldu panels are scattered among museums.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nMost of it comes from a letter by Mr Mothéré, dated December 1919, published by Charles Chassé in 1921. It is second-hand, written thirty years after the events.\n\nSources: Ch. Chassé, Gauguin et le groupe de Pont-Aven (1921); J. de Rotonchamp, Paul Gauguin; P. Gauguin, Avant et après; letters to Daniel de Monfreid.\nImage: Meyer de Haan, Marie Henry Nursing Her Child, 1889, public domain (Wikimedia Commons)."
+  "methode": "Les faits du récit viennent de documents d'époque lus : la lettre de M. Mothéré, mari de Marie Henry, et celle du graveur Paul-Émile Colin, publiées par Charles Chassé en 1921 ; la biographie de Jean de Rotonchamp, qui avait connu Gauguin ; « Avant et après » et les lettres de Gauguin à Daniel de Monfreid. Le contexte général (Pont-Aven, Boulanger, impressionnisme) s'appuie sur des connaissances de référence bien établies. Les écarts entre sources sont signalés.",
+  "sections": [
+    {
+      "titre": "Fuir Pont-Aven pour une plage bretonne",
+      "paragraphes": [
+        "En 1889, Pont-Aven est plein. Depuis les années 1860, des artistes d'Europe et d'Amérique y passent l'été, dans ce village du Finistère.",
+        "Gauguin, qui a quarante et un ans, et Meyer de Haan, un peintre hollandais, veulent quitter ce village. Les peintres américains et « la foule des baigneurs » les gênent.",
+        "Ils cherchent « la tranquillité et le bon marché de la vie ». Ils logent d'abord dans une autre auberge, sur la hauteur, avec la même gêne.",
+        "Ils descendent alors d'un kilomètre, jusqu'à la petite maison de Marie Henry, tout au bord de la mer, au milieu des sables. Cette Bretonne tient l'auberge de la plage, et elle loge et nourrit Gauguin. Il s'y installe le 2 octobre 1889 et y reste jusqu'au 7 novembre 1890.",
+        "Le Pouldu n'est qu'un hameau de quelques maisons, au bout de la Bretagne, à une vingtaine de kilomètres de Pont-Aven. Il se trouve à l'embouchure de la Laïta, près de Quimperlé.",
+        "En Bretagne, on parle breton et l'on vit de la pêche et de la terre. On va aux pardons, ces grandes fêtes religieuses autour d'un saint local. Pour les peintres de Paris, c'est un pays pas cher, pittoresque et « primitif ».",
+        "Les jeunes peintres veulent aller plus loin que l'impressionnisme, qui peint la lumière par petites touches. Ils veulent des aplats de couleur franche, des contours marqués, des images qui expriment une idée. Ils appellent cela la « synthèse »."
+      ]
+    },
+    {
+      "titre": "Une vie de monastère, un atelier dans l'écurie",
+      "paragraphes": [
+        "La vie ressemble à celle d'un monastère. On se lève très tôt. On boit un café au lait, avec pain et beurre vers sept heures.",
+        "Puis on peint dehors jusqu'à midi, puis encore l'après-midi. On dîne à sept heures.",
+        "L'hiver a aussi ses scènes de comédie. Un général populaire a fui à l'étranger au printemps 1889, et les gendarmes surveillent les côtes.",
+        "Un gendarme, chargé de guetter ce général « déguisé en pêcheur », soupçonne Gauguin. Le peintre doit aller s'expliquer à Quimperlé. Le brigadier lui reproche de s'être moqué d'un gendarme.",
+        "Au printemps 1890, les deux peintres transforment un appentis de bois collé à l'auberge, qui servait de remise et d'écurie. On pose un plancher, on vitre le côté nord. Il devient un atelier. Pour la famille de Marie Henry, Le Pouldu fut le « Tahiti français » de Gauguin.",
+        "Gauguin, ancien employé de la Bourse, a tout quitté, femme et enfants compris, pour peindre. Il vient d'Arles, où sa cohabitation avec Vincent van Gogh a fini dans le drame fin 1888. Il est pauvre, orgueilleux et rêve déjà des tropiques.",
+        "De Haan, petit et contrefait, a cédé à ses frères une biscuiterie d'Amsterdam contre une rente de 300 francs par mois. Il devient l'élève de Gauguin, et surtout il paie pour deux.",
+        "De Haan achète le tabac par paquets d'une livre, qu'il verse dans un pot de grès. Gauguin y puise. Quand le pot est vide, il ne demande rien : il devient « triste, muet, sombre ». Quelqu'un finit par soulever le couvercle et comprend."
+      ]
+    },
+    {
+      "titre": "L'été 1890, la salle à manger devient un tableau",
+      "paragraphes": [
+        "À l'été 1890, la petite maison est pleine. De Haan occupe la grande chambre, Gauguin celle sur la cour, un jeune peintre celle sur la rue. Un autre peintre dort dans l'atelier. Marie Henry s'est repliée dans le cabinet de toilette, et sa bonne dort dans la buvette.",
+        "Dès l'hiver 1889, des hommes en sabots peignent le plafond : une oie à deux têtes. La salle à manger devient un manifeste, avec la devise « Honi soit qui mal y pense ». Sur la porte, une toile de Gauguin, « Bonjour, Monsieur Gauguin », est collée au bois avec de la céruse. C'est une peinture blanche au plomb.",
+        "Sur la cheminée, un buste de De Haan est taillé dans un bloc de chêne. Sur les vitres, des scènes des champs, peintes à l'huile, que les intempéries effaceront en quatre ou cinq ans.",
+        "Au centre du mur, à la place d'honneur, un grand tableau bleu, « Marie la Bretonne et son fils » : De Haan y peint la patronne en train d'allaiter. Gauguin, avare de compliments, le réclamait sans cesse pendant le travail. Une fois fini, il lui fabrique un cadre décoré de sa main, puis l'accroche au meilleur endroit.",
+        "Le soir, on parle peinture. « La ligne, c'est la couleur », répète Gauguin. Le graveur Paul-Émile Colin, venu en 1890, voit Gauguin à la guitare, et il pense « à la fois à un bateleur, à un troubadour, à un pirate »."
+      ]
+    },
+    {
+      "titre": "Le revers : le mari de l'aubergiste raconte un autre Gauguin",
+      "paragraphes": [
+        "Le portrait de Gauguin que garde la famille de Marie Henry n'a rien de tendre. Plus tard, son mari, un homme lettré, parle d'un « égoïsme féroce », d'un homme « sans aucune charité, aucune pitié ». Il dit aussi que Gauguin passait la nuit par le toit de la cuisine pour rejoindre la bonne.",
+        "Chez l'hôtesse, on n'a donc pas gardé une image de saint. Marie Henry elle-même reste discrète. Elle est « aimable », et son rôle tient dans l'ombre de ses hôtes.",
+        "Sa vie de mère, et ses liens avec les peintres, restent à l'arrière-plan. Elle élève son fils au milieu d'eux, et ne garde d'eux que ce qu'ils lui laissent."
+      ]
+    },
+    {
+      "titre": "Le départ, puis les toiles restées au mur",
+      "paragraphes": [
+        "Fin 1890, la petite troupe se disperse. Gauguin veut les tropiques, d'abord Madagascar, puis Tahiti. De Haan devait l'accompagner, mais un parent l'en dissuade : il est déjà malade. Gauguin part seul en 1891.",
+        "En mars 1893, depuis Tahiti, il écrit : « J'ai écrit il y a longtemps à de Haan. Point de réponse ». Le lien du Pouldu est rompu.",
+        "Au Pouldu, tout reste : portes peintes, sculptures, pots décorés, cartons peints. Gauguin avait même offert à son hôtesse une petite nature morte au pointillé, le « Ripipoint ».",
+        "Au printemps 1894, de retour de Tahiti, il espère se réinstaller chez elle. Trop tard : elle a quitté l'auberge en novembre 1893. Il loge ailleurs, et réclame ses œuvres, mais elles restent chez Marie Henry.",
+        "Marie Henry épouse plus tard un homme lettré. En octobre 1919, le couple expose la collection à Paris, à la galerie Barbazanges. Il y vend notamment « Bonjour, Monsieur Gauguin ».",
+        "Gauguin meurt en 1903 aux îles Marquises, devenu entre-temps l'un des peintres les plus célèbres du monde. Les panneaux de la salle à manger du Pouldu sont aujourd'hui dispersés dans des musées et des collections."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "L'essentiel vient du livre de Charles Chassé, « Gauguin et le groupe de Pont-Aven » (1921). Il reproduit une lettre de M. Mothéré, le mari de Marie Henry, datée de décembre 1919. C'est un témoignage de seconde main, écrit trente ans après. Son auteur avoue que les souvenirs de Marie Henry sur les tableaux ont « perdu toute précision ».",
+        "Le graveur Paul-Émile Colin, témoin direct de l'été 1890, est cité par le même livre. Jean de Rotonchamp, biographe qui avait connu Gauguin, donne une autre date d'arrivée : le 20 octobre 1889.",
+        "Gauguin évoque Le Pouldu dans « Avant et après » et dans ses lettres à Daniel de Monfreid. Il n'y nomme jamais son hôtesse. Marie Henry n'a laissé aucun texte de sa main parmi ceux lus ici."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+        "– Marie Henry était une Bretonne du pays. Ce qui est supposé : son origine et sa vie avant 1889. Raisonnement : une femme qui tient seule une auberge au bout de la Bretagne et que l'on appelle « Marie la Bretonne » est très probablement du pays. Son âge n'est pas connu, et nous n'en donnons pas. Appui : l'auberge de la plage et le titre du tableau.\n– Gauguin est arrivé le 2 octobre 1889. Ce qui est supposé : la date d'arrivée. Raisonnement : un registre tenu sur le moment est plus fiable qu'un souvenir écrit des années plus tard. Le 20 octobre peut marquer un autre moment de son séjour. Appui : le registre de l'auberge et la date donnée par le biographe qui l'a connu.\n– Gauguin a réclamé ses œuvres en 1894 sans les récupérer. Ce qui est supposé : un différend avec son ancienne hôtesse. Raisonnement : il rentre de Tahiti, elle a quitté l'auberge, et la collection reste chez elle jusqu'en 1919. Qu'un procès ait eu lieu ou non, le résultat est le même. Appui : le départ de Marie Henry en novembre 1893 et l'exposition de 1919.\n– Rien ne désigne le père de l'enfant. Ce qui est supposé : l'absence de lien établi entre l'enfant et de Haan. Raisonnement : un portrait d'hôtesse par un hôte, accroché à la place d'honneur, s'explique par l'estime et la vie commune sans qu'on y cherche autre chose. Appui : le grand portrait, le cadre fait par Gauguin et le tableau qui montre la mère avec son fils.\n– Les trois descriptions parlent du même tableau. Ce qui est supposé : l'identité du grand portrait, du tableau bleu et de l'image reproduite. Raisonnement : un grand portrait de la patronne par de Haan, un grand tableau bleu titré « Marie la Bretonne et son fils » et une image de mère allaitant décrivent une seule œuvre vue par plusieurs témoins. Appui : le sujet, la taille et le titre communs.\n– Marie Henry tenait à ces œuvres. Ce qui est supposé : son attitude envers ses hôtes. Raisonnement : une femme qui garde pendant près de trente ans panneaux, cartons et objets, puis les expose à Paris avec son mari, y voit à la fois un souvenir et un bien précieux. Appui : l'exposition de 1919, la vente de « Bonjour, Monsieur Gauguin » et le Ripipoint offert par Gauguin."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Gauguin et le groupe de Pont-Aven : documents inédits",
+      "auteur": "Charles Chassé (lettre de M. Mothéré du 12 décembre 1919, lettre de Paul-Émile Colin, propos de Paul Sérusier)",
+      "date": "1921",
+      "bibliotheque": "Internet Archive",
+      "cote": "gauguinetlegroup00chasuoft",
+      "langue": "français",
+      "url": "https://archive.org/details/gauguinetlegroup00chasuoft"
+    },
+    {
+      "titre": "Paul Gauguin (1848-1903)",
+      "auteur": "Jean de Rotonchamp",
+      "date": "1925 (1re éd. 1906)",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k97621553, p. 88",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k97621553/f88.item"
+    },
+    {
+      "titre": "Avant et après",
+      "auteur": "Paul Gauguin",
+      "date": "écrit vers 1903, publié en 1923",
+      "bibliotheque": "Internet Archive",
+      "cote": "avanteta00gaug",
+      "langue": "français",
+      "url": "https://archive.org/details/avanteta00gaug"
+    },
+    {
+      "titre": "Lettres de Paul Gauguin à Georges-Daniel de Monfreid",
+      "auteur": "Paul Gauguin",
+      "date": "lettres de 1891-1903, publiées en 1918",
+      "bibliotheque": "Gallica (BnF) / Internet Archive",
+      "cote": "bpt6k6572278m",
+      "langue": "français",
+      "url": "https://archive.org/details/bnf-bpt6k6572278m"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Qui était Marie Henry avant 1889, et quel âge avait-elle ?",
+      "reponse": "Une femme du pays, très probablement. Elle tient seule une auberge au bout de la Bretagne, avec un enfant, dans une région où l'on vit de la pêche et de la terre. Le tableau qui la montre est titré « Marie la Bretonne ». On n'en tire ni date de naissance ni histoire familiale : nous ne donnons pas d'âge.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Gauguin est-il arrivé au Pouldu le 2 octobre ou le 20 octobre 1889 ?",
+      "reponse": "Le 2 octobre est le plus sûr. Un registre tenu au jour le jour à l'auberge a été écrit sur le moment, quand un souvenir écrit des années plus tard peut se tromper de quelques jours. Le 20 octobre est peut-être la date où Gauguin s'est vraiment installé dans l'auberge, après un premier séjour dans une autre maison.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Gauguin a-t-il réclamé ses œuvres à Marie Henry en 1894, et par un procès ?",
+      "reponse": "Il les a sans doute réclamées. Gauguin revient de Tahiti, apprend que son hôtesse a quitté l'auberge, et ses panneaux et ses objets restent chez elle. Qu'il y ait eu ou non un procès, l'issue est claire : la collection est restée à Marie Henry, qui l'expose avec son mari en 1919.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Qui était le père de l'enfant de Marie Henry, et quels liens avait-elle avec de Haan ?",
+      "reponse": "Rien ne permet de désigner un père, et nous n'en désignons aucun. Le seul fait solide est l'existence du portrait : de Haan fait un grand portrait de l'aubergiste, que Gauguin met à la place d'honneur, et un tableau la montre avec son fils. Le plus sobre est de lire ce portrait comme l'hommage d'un hôte à son hôtesse, sans y chercher une liaison.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Le grand portrait de la patronne, le tableau bleu « Marie la Bretonne et son fils » et l'image reproduite ici sont-ils le même tableau ?",
+      "reponse": "Très probablement. Ils parlent tous d'un grand portrait de la patronne peint par de Haan, et l'image reproduite la montre en train d'allaiter son fils. Deux témoins ont décrit la même œuvre par sa taille, sa couleur dominante et son titre.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que pensait Marie Henry de ses hôtes, elle dont on ne connaît aucun texte ?",
+      "reponse": "Elle semble avoir tenu à ces œuvres. Elle garde les panneaux, les cartons et les objets pendant près de trente ans, puis les expose avec son mari à Paris en 1919 et en vend. La mémoire de la famille sur Gauguin est froide, mais elle a conservé et mis en valeur ce que lui laissent les peintres.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | En 1889-1890, au Pouldu, en Bretagne, l'aubergiste Marie Henry loge Paul Gauguin et de jeunes peintres. Ils couvrent sa salle à manger de tableaux, jusqu'au plafond. Gauguin part pour Tahiti ; les œuvres restent chez elle. En 1919, elle les expose à Paris.",
+  "tweetEn": "🏛️ HISTORY | In 1889-90, innkeeper Marie Henry put up Paul Gauguin and his young followers at her seaside inn in Le Pouldu, Brittany. They painted her dining room floor to ceiling. Gauguin left for Tahiti; the art stayed with her. In 1919 she showed it in Paris.",
+  "tweetLong": "En 1889, Pont-Aven est plein de baigneurs et de peintres américains. Gauguin, quarante et un ans, et Meyer de Haan veulent « la tranquillité et le bon marché de la vie ».\n\n━━━━━━━━━━\n\nFUIR PONT-AVEN\n\nIls descendent jusqu'à la petite maison de Marie Henry, au bout de la Bretagne, au milieu des sables. Elle les loge et les nourrit. Les documents ne disent ni son âge ni son passé.\n\nLe registre note Gauguin du 2 octobre 1889 au 7 novembre 1890. Un biographe, lui, écrit le 20 octobre.\n\n━━━━━━━━━━\n\nUNE VIE DE MONASTÈRE\n\nLever très tôt, café au lait, peinture dehors jusqu'à midi. Dîner à sept heures.\n\nGauguin, ancien employé de la Bourse, a tout quitté, femme et enfants compris, pour peindre. De Haan, petit et contrefait, paie pour deux.\n\nUn gendarme, chargé de guetter un général « déguisé en pêcheur », soupçonne Gauguin. Il doit aller s'expliquer à Quimperlé.\n\nAu printemps 1890, un appentis de bois devient un atelier. Pour la famille de Marie Henry, Le Pouldu fut le « Tahiti français » de Gauguin.\n\n━━━━━━━━━━\n\nL'ÉTÉ 1890 : LA SALLE À MANGER DEVIENT UN TABLEAU\n\nDès l'hiver 1889, des hommes en sabots peignent le plafond : une oie à deux têtes, avec la devise « Honi soit qui mal y pense ». Sur la porte, « Bonjour, Monsieur Gauguin ».\n\nSur la cheminée, un buste de De Haan taillé dans le chêne. Sur les vitres, des scènes des champs, peintes à l'huile. Au centre du mur, à la place d'honneur, un grand portrait de la patronne par De Haan. « La ligne, c'est la couleur », répète Gauguin.\n\n━━━━━━━━━━\n\nLE REVERS\n\nTrente ans plus tard, le mari de Marie Henry parle d'un « égoïsme féroce », d'un homme « sans aucune charité, aucune pitié ». Prudence : ces lignes ne viennent pas d'un témoin de 1890.\n\nMarie Henry, elle, reste dans l'ombre. Les textes la disent « aimable ». Ils ne la font presque jamais parler.\n\n━━━━━━━━━━\n\nLE DÉPART\n\nFin 1890, la petite troupe se disperse. Gauguin part pour Tahiti en 1891. De Haan, malade, ne le suit pas.\n\nEn 1893, depuis Tahiti : « Point de réponse ». En 1894, Gauguin revient. Trop tard : elle a quitté l'auberge.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nMarie Henry a tout gardé. En octobre 1919, elle expose la collection à Paris, galerie Barbazanges. « Bonjour, Monsieur Gauguin » y est vendu.\n\nGauguin meurt en 1903 aux îles Marquises. Les panneaux du Pouldu sont dispersés dans des musées.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nL'essentiel vient d'une lettre de M. Mothéré, datée de décembre 1919, publiée par Charles Chassé en 1921. C'est un témoignage de seconde main, trente ans après.\n\nSources : Ch. Chassé, Gauguin et le groupe de Pont-Aven (1921) ; J. de Rotonchamp, Paul Gauguin ; P. Gauguin, Avant et après ; lettres à Daniel de Monfreid.\nImage : Meyer de Haan, Marie Henry allaitant son enfant, 1889, domaine public (Wikimedia Commons).",
+  "tweetLongEn": "In 1889 Pont-Aven is full of bathers and American painters. Gauguin, forty-one, and Meyer de Haan want \"peace and cheap living.\"\n\n━━━━━━━━━━\n\nESCAPING PONT-AVEN\n\nThey walk down to Marie Henry's little house, at the far end of Brittany, in the sand. She lodges and feeds them. The documents give neither her age nor her past.\n\nThe inn's register has Gauguin from 2 October 1889 to 7 November 1890. A biographer, for his part, gives 20 October.\n\n━━━━━━━━━━\n\nA MONASTERY LIFE\n\nUp very early, coffee with milk, painting outdoors until noon. Dinner at seven.\n\nGauguin, a former stockbroker's clerk, left everything, wife and children included, to paint. De Haan, small and misshapen, pays for two.\n\nA gendarme on watch for a general \"disguised as a fisherman\" suspects Gauguin. He has to go to Quimperlé to explain himself.\n\nIn spring 1890 a wooden lean-to becomes a studio. For Marie Henry's family, Le Pouldu was Gauguin's \"French Tahiti.\"\n\n━━━━━━━━━━\n\nSUMMER 1890: THE DINING ROOM BECOMES A PAINTING\n\nFrom winter 1889, men in clogs paint the ceiling: a two-headed goose, with the motto \"Honi soit qui mal y pense.\" On the door, \"Bonjour, Monsieur Gauguin.\"\n\nOver the fireplace, a bust of De Haan carved in oak. On the windows, country scenes painted in oil.\n\nIn the place of honour, a large portrait of the landlady by De Haan.\n\n\"Line is colour,\" Gauguin keeps saying.\n\n━━━━━━━━━━\n\nTHE OTHER SIDE\n\nThirty years later, Marie Henry's husband speaks of \"ferocious selfishness,\" of a man with \"no charity, no pity at all.\"\n\nCaution is in order: these lines do not come from an eyewitness of 1890. Marie Henry, for her part, stays in the shadows. The texts call her \"kind.\" They almost never let her speak.\n\n━━━━━━━━━━\n\nTHE DEPARTURE\n\nLate 1890, the little band scatters. Gauguin heads for Tahiti in 1891. De Haan, ill, does not follow.\n\nIn 1893, from Tahiti: \"No answer.\" In 1894 Gauguin returns. Too late: she has left the inn.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nMarie Henry kept everything. In October 1919 she showed the collection in Paris, at the Barbazanges gallery. \"Bonjour, Monsieur Gauguin\" was sold there.\n\nGauguin dies in 1903 in the Marquesas. The Le Pouldu panels are scattered among museums.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nMost of it comes from a letter by Mr Mothéré, dated December 1919, published by Charles Chassé in 1921. It is second-hand, written thirty years after the events.\n\nSources: Ch. Chassé, Gauguin et le groupe de Pont-Aven (1921); J. de Rotonchamp, Paul Gauguin; P. Gauguin, Avant et après; letters to Daniel de Monfreid.\nImage: Meyer de Haan, Marie Henry Nursing Her Child, 1889, public domain (Wikimedia Commons)."
 }

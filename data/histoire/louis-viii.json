@@ -1,151 +1,198 @@
 {
-  "id": "louis-viii",
-  "titre": "Louis VIII, un roi de France à Londres",
-  "chapeau": "En 1216, un prince français entre dans Londres, appelé par les barons anglais contre leur roi. Dix ans plus tard, devenu Louis VIII, il a chassé les Anglais de l'Ouest et atteint la Méditerranée, avant de mourir à trente-neuf ans. Ce roi oublié, pris entre Philippe Auguste et Saint Louis, est raconté ici par les chroniqueurs de son temps.",
-  "annee": 1223,
-  "date": "2026-12-05",
-  "categorie": "histoire",
-  "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Louis_VIII_a_londres_02.jpg",
-    "page": "https://commons.wikimedia.org/wiki/File:Louis_VIII_a_londres_02.jpg",
-    "credit": "Miniature de La Toison d'or, XVe siècle, Bibliothèque nationale de France (Gallica, btv1b10022321c), via Wikimedia Commons",
-    "licence": "Domaine public",
-    "alt": "Miniature du XVe siècle : au premier plan, un navire accoste et des seigneurs accueillent un prince couronné ; au fond, des clercs en procession sortent d'une ville fortifiée au bord de l'eau."
+ "id": "louis-viii",
+ "titre": "Louis VIII, un roi de France à Londres",
+ "chapeau": "En 1216, un prince français entre dans Londres, appelé par les barons anglais contre leur roi. Dix ans plus tard, devenu Louis VIII, il a chassé les Anglais de l'Ouest et atteint la Méditerranée, avant de mourir à trente-neuf ans. Ce roi oublié, pris entre Philippe Auguste et Saint Louis, est raconté ici par les chroniqueurs de son temps.",
+ "annee": 1223,
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Louis_VIII_a_londres_02.jpg",
+  "page": "https://commons.wikimedia.org/wiki/File:Louis_VIII_a_londres_02.jpg",
+  "credit": "Miniature de La Toison d'or, XVe siècle, Bibliothèque nationale de France (Gallica, btv1b10022321c), via Wikimedia Commons",
+  "licence": "Domaine public",
+  "alt": "Miniature du XVe siècle : au premier plan, un navire accoste et des seigneurs accueillent un prince couronné ; au fond, des clercs en procession sortent d'une ville fortifiée au bord de l'eau."
+ },
+ "methode": "Les faits du récit viennent de quatre textes de l'époque lus dans leurs éditions numérisées : Rigord et Guillaume le Breton, historiens de Philippe Auguste, l'Anonyme de Béthune, chroniqueur en ancien français de l'expédition anglaise, et les Gestes de Louis VIII, chronique anonyme accompagnée du testament du roi. Le contexte général (Plantagenêts, Magna Carta, Bouvines, Henri III, croisade albigeoise, régence de Blanche) s'appuie sur des connaissances de référence bien établies. Les désaccords et les silences des textes sont signalés. La miniature, peinte plus de deux siècles après les faits, n'est pas un portrait.",
+ "sections": [
+  {
+   "titre": "1200 : un mariage pour signer la paix",
+   "paragraphes": [
+    "Louis naît en 1187, fils de Philippe Auguste, roi de France depuis 1180. Son père, patient et rusé, passe sa vie à reprendre aux Plantagenêts leurs terres françaises.",
+    "En mai 1200, Philippe Auguste et Jean sans Terre, roi d'Angleterre depuis 1199, font la paix au Goulet, sur la Seine. Le lundi suivant, Louis, treize ans, épouse Blanche, « fille d'Alphonse roi de Castille, nièce de Jean roi d'Angleterre ».",
+    "Le mariage fait partie du traité. Pour ces noces, le roi d'Angleterre abandonne à Louis les villes et châteaux que le roi de France lui avait pris. Il promet même que, s'il meurt sans héritier légitime, ses terres de ce côté-ci de la Manche iront à Louis.",
+    "Deux enfants scellent ainsi un accord entre deux rois. Personne ne se doute encore que ce gendre français prétendra un jour à la couronne d'Angleterre."
+   ]
   },
-  "methode": "Les faits du récit viennent de quatre textes de l'époque lus dans leurs éditions numérisées : Rigord et Guillaume le Breton, historiens de Philippe Auguste, l'Anonyme de Béthune, chroniqueur en ancien français de l'expédition anglaise, et les Gestes de Louis VIII, chronique anonyme accompagnée du testament du roi. Le contexte général (Plantagenêts, Magna Carta, Bouvines, Henri III, croisade albigeoise, régence de Blanche) s'appuie sur des connaissances de référence bien établies. Les désaccords et les silences des textes sont signalés. La miniature, peinte plus de deux siècles après les faits, n'est pas un portrait.",
-  "sections": [
-    {
-      "titre": "1200 : un mariage pour signer la paix",
-      "paragraphes": [
-        "Louis naît en 1187, fils de Philippe Auguste, roi de France depuis 1180. Son père, patient et rusé, passe sa vie à reprendre aux Plantagenêts leurs terres françaises.",
-        "En mai 1200, Philippe Auguste et Jean sans Terre, roi d'Angleterre depuis 1199, font la paix au Goulet, sur la Seine. Le lundi suivant, Louis, treize ans, épouse Blanche, « fille d'Alphonse roi de Castille, nièce de Jean roi d'Angleterre ». Le moine Rigord, historien du roi, rapporte la scène.",
-        "Le mariage fait partie du traité. Pour ces noces, selon Rigord, le roi d'Angleterre abandonne à Louis les villes et châteaux que le roi de France lui avait pris. Il promet même que, s'il meurt sans héritier légitime, ses terres de ce côté-ci de la Manche iront à Louis.",
-        "Deux enfants scellent ainsi un accord entre deux rois. Personne ne se doute encore que ce gendre français prétendra un jour à la couronne d'Angleterre."
-      ]
-    },
-    {
-      "titre": "1214-1215 : Jean fuit devant Louis, puis les barons l'appellent",
-      "paragraphes": [
-        "En 1214, la guerre reprend. Jean sans Terre débarque dans l'ouest de la France et assiège la Roche-aux-Moines, un château près d'Angers. Les assiégés tiennent trois semaines, selon Guillaume le Breton, chapelain de Philippe Auguste.",
-        "Pendant ce temps, Philippe Auguste défend le nord du royaume. C'est donc Louis, vingt-six ans, qui rassemble une armée à Chinon et marche au secours du château.",
-        "Il n'a même pas besoin de combattre. Quand Louis n'est plus qu'à une journée de marche, Jean refuse de l'attendre. Il abandonne ses machines de siège et repasse la Loire en désordre, et une partie de ses hommes se noie ou est tuée.",
-        "Quelques jours plus tard, le 27 juillet, Philippe Auguste remporte la célèbre bataille de Bouvines. En Angleterre, Jean est à bout de crédit. En 1215, ses barons révoltés lui imposent une charte qui limite son pouvoir, la Magna Carta.",
-        "Il la jure, puis obtient du pape qu'elle soit déclarée nulle. La guerre civile éclate.",
-        "Les barons et les bourgeois de Londres prennent alors une décision inouïe. Selon Guillaume le Breton, ils « convoquèrent Louis, fils aîné du roi Philippe », lui remettent des otages et le prennent pour seigneur.",
-        "Louis accepte « contre l'avis total de son père ». Le roi hésite, sans doute parce que Jean s'est déclaré vassal du pape en 1213 : attaquer Jean, c'est désormais défier Rome."
-      ]
-    },
-    {
-      "titre": "1216 : Jean s'enfuit, Louis entre dans Londres",
-      "paragraphes": [
-        "Jean prévoit de bloquer la flotte française à Calais. Mais une tempête, raconte l'Anonyme de Béthune, disperse ses bateaux. Le samedi 21 mai, Louis aborde à l'île de Thanet, dans le Kent.",
-        "On prévient Jean qu'une flotte arrive. Il répond que ce sont ses propres navires qui reviennent de Romney. Il se trompe.",
-        "Le lendemain, Jean voit les voiles françaises depuis la côte de Sandwich. Il chevauche le long du rivage, fait sonner ses trompettes, puis s'éclipse vers Douvres. Il « pierdi moult le cuer », écrit l'Anonyme, et ses chevaliers flamands le rattrapent « tout plourant ».",
-        "Guillaume le Breton, lui, raconte la scène à la gloire de Louis. Les deux récits s'accordent sur l'essentiel : le roi d'Angleterre n'a pas combattu.",
-        "Le légat du pape, Gualo, excommunie Louis et tous ses partisans. L'Angleterre qui le suit est frappée d'interdit.",
-        "Louis prend Sandwich, puis Canterbury, qui ne se défend pas. À Rochester, les grands barons anglais viennent lui faire hommage, à genoux, mains jointes dans les siennes.",
-        "Le 2 juin 1216, un jeudi, il entre dans Londres. Les chanoines de la cathédrale Saint-Paul viennent à sa rencontre en procession. Les bourgeois sortent l'accueillir : ils « orent grant joie de sa venue », note un chroniqueur qui l'accompagne. Malgré l'interdit, seules cinq églises de la ville cessent de célébrer la messe, note l'Anonyme.",
-        "Le roi d'Écosse lui rend hommage. Même le demi-frère de Jean, Guillaume Longue-Épée, passe dans son camp. Il ne lui manque que quelques forteresses. La plus importante, Douvres, la clé de la Manche, ne tombe pas."
-      ]
-    },
-    {
-      "titre": "1216-1217 : la mort de Jean, et la fin du rêve anglais",
-      "paragraphes": [
-        "En octobre 1216, Jean sans Terre meurt de maladie. Sa mort aurait pu servir Louis ; elle tourne au désastre pour lui. Le légat fait aussitôt couronner son fils, Henri III, un enfant de neuf ans.",
-        "Les barons anglais détestaient le père, pas le fils. Ils abandonnent Louis, « et abandonnèrent complètement Louis », écrit Guillaume le Breton.",
-        "L'argent manque, et les vivres aussi. Son père, « craignant d'être excommunié », n'envoie aucune aide. Louis négocie une trêve et rentre en France chercher des renforts.",
-        "Il croise son père. Selon l'Anonyme de Béthune, il ne lui parle pas : « mais onques à son père n'i parla ».",
-        "Au printemps 1217, Louis repasse en Angleterre avec de l'argent emprunté, « insuffisant cependant ». En mai, son armée est écrasée à Lincoln par les partisans du jeune Henri III.",
-        "En France, une flotte de secours part de Calais. Son navire amiral se lance seul contre quatre bateaux anglais et il est pris. À bord se trouve Eustache le Moine, un corsaire célèbre ; les Anglais lui tranchent la tête. Les autres navires français font demi-tour.",
-        "Coupé de tout secours, Louis traite. Il quitte l'Angleterre contre de l'argent, quinze mille marcs selon Guillaume le Breton. Il obtient la levée de l'excommunication. En septembre 1217, il rentre en France.",
-        "L'aventure a duré un peu plus d'un an. Aucun manuel anglais ne compte Louis parmi les rois d'Angleterre. Pourtant, pendant quelques mois, une bonne partie du pays l'avait reconnu comme son seigneur."
-      ]
-    },
-    {
-      "titre": "1223-1226 : roi à trente-six ans, La Rochelle, Avignon, puis la mort",
-      "paragraphes": [
-        "Philippe Auguste meurt le 14 juillet 1223. Louis est sacré à Reims le 6 août suivant, avec Blanche. Il a trente-six ans.",
-        "Par sa mère, Louis descend de Charlemagne. Avec lui, écrit un chroniqueur, « le royaume est revenu à la lignée de Charlemagne ».",
-        "En juin 1224, il part vers le Poitou, encore tenu par les Anglais. Niort se rend sous les pierres de ses machines de guerre, et Saint-Jean-d'Angély ouvre ses portes sans combattre.",
-        "Reste La Rochelle, le grand port anglais de la côte atlantique. Selon le chroniqueur, ses défenseurs attendaient de l'argent d'Henri III. Quand ils ouvrent les coffres, ils les trouvent « pleins de pierres et de son », à ce qu'on dit.",
-        "Le lendemain, La Rochelle se rend. Les Anglais, « chassés de cette queue de l'Aquitaine », ne gardent plus que la Gascogne.",
-        "En 1225, un homme se fait passer en Flandre pour le comte Baudouin, oncle du roi. Louis le convoque à Péronne. L'homme refuse de répondre, et le roi, « violemment irrité », lui ordonne de quitter le royaume. Il est capturé, rendu à la comtesse, puis pendu.",
-        "La même année, Louis rédige son testament. L'aîné aura le royaume, le deuxième l'Artois, le troisième l'Anjou et le Maine, le quatrième le Poitou et l'Auvergne. Ces parts confiées aux cadets s'appelleront des « apanages ». Elles évitent les guerres entre frères, mais elles créeront plus tard de puissantes familles princières.",
-        "Dans le Midi, l'Église combat depuis 1209 les cathares, des chrétiens jugés hérétiques. En janvier 1226, Louis prend la croix : il s'engage à partir en croisade contre eux.",
-        "L'armée arrive à Avignon, qui avait promis de la laisser passer, mais la ville ferme ses portes. Une épidémie ravage le camp : environ deux mille hommes meurent, de maladie ou sous les projectiles. Les Avignonnais finissent par céder vers la mi-août.",
-        "Sur le chemin du retour, le roi tombe malade. Il meurt le 8 novembre 1226 à Montpensier, en Auvergne, à trente-neuf ans. On l'enterre à Saint-Denis, à côté de son père."
-      ]
-    },
-    {
-      "titre": "Après sa mort : un fils de douze ans, qui deviendra Saint Louis",
-      "paragraphes": [
-        "Louis VIII n'a régné que trois ans et trois mois. En si peu de temps, il a pris aux Anglais le Poitou et la côte atlantique, et posé pied dans le Languedoc. Le domaine royal touche désormais la Méditerranée.",
-        "Son fils aîné, Louis, a douze ans à sa mort. Blanche de Castille gouverne en son nom et tient tête aux barons révoltés. Ce garçon deviendra Saint Louis, le roi le plus vénéré du Moyen Âge.",
-        "L'Angleterre a gardé le petit Henri III, qui régnera cinquante-six ans. La Grande Charte, réécrite et confirmée sous ce jeune roi, pour regagner les barons partis chez Louis. Elle est devenue l'un des textes fondateurs des libertés anglaises."
-      ]
-    },
-    {
-      "titre": "Comment on le sait",
-      "paragraphes": [
-        "Quatre textes de l'époque, lus dans leurs éditions numérisées, racontent cette vie. Rigord, moine de Saint-Denis, rapporte le mariage de 1200. Guillaume le Breton, chapelain de Philippe Auguste, raconte la Roche-aux-Moines et l'aventure anglaise ; il écrit pour la gloire de son roi et embellit parfois les scènes, comme la fuite de Jean à Thanet.",
-        "L'Anonyme de Béthune, auteur en ancien français d'une « Histoire des ducs de Normandie et des rois d'Angleterre », suit l'expédition de près et donne les dates les plus précises. Il écrit pour des seigneurs flamands qui combattaient dans le camp du roi Jean : c'est un regard de l'autre côté.",
-        "Enfin, les « Gestes de Louis VIII », chronique latine anonyme, racontent le règne de 1223 à 1226, avec le texte de plusieurs actes : la trêve du vicomte de Thouars, l'accord avec la comtesse de Flandre, le testament du roi. L'auteur est très favorable au roi : il prend les prophéties au sérieux et rapporte l'histoire des coffres remplis de pierres comme un « on-dit ».",
-        "Les textes divergent sur des points précis. Le montant payé à Louis en 1217 varie selon les sources, et la date de la reddition d'Avignon aussi. Ils se taisent sur la maladie qui l'a emporté."
-      ]
-    }
-  ],
-  "documents": [
-    {
-      "titre": "Gesta Philippi Augusti (Œuvres de Rigord et de Guillaume le Breton, éd. H.-F. Delaborde, t. I, 1882)",
-      "auteur": "Rigord, moine de Saint-Denis",
-      "date": "fin du XIIe - début du XIIIe siècle",
-      "bibliotheque": "Internet Archive",
-      "cote": "uvresderigordetd01rigouoft",
-      "langue": "latin",
-      "url": "https://archive.org/details/uvresderigordetd01rigouoft"
-    },
-    {
-      "titre": "Gesta Philippi Augusti et continuation du manuscrit latin 5925 (même volume, éd. H.-F. Delaborde, 1882)",
-      "auteur": "Guillaume le Breton, chapelain de Philippe Auguste",
-      "date": "vers 1220",
-      "bibliotheque": "Internet Archive",
-      "cote": "uvresderigordetd01rigouoft",
-      "langue": "latin",
-      "url": "https://archive.org/details/uvresderigordetd01rigouoft"
-    },
-    {
-      "titre": "Histoire des ducs de Normandie et des rois d'Angleterre (éd. F. Michel, 1840)",
-      "auteur": "Anonyme de Béthune",
-      "date": "vers 1220",
-      "bibliotheque": "Internet Archive",
-      "cote": "histoiredesducsd00michuoft",
-      "langue": "ancien français",
-      "url": "https://archive.org/details/histoiredesducsd00michuoft"
-    },
-    {
-      "titre": "Gesta Ludovici VIII, Francorum regis, auctore anonymo, avec le testament de Louis VIII (Recueil des historiens des Gaules et de la France, t. XVII, éd. Brial, 1818, p. 302-311)",
-      "auteur": "Anonyme",
-      "date": "XIIIe siècle",
-      "bibliotheque": "Internet Archive",
-      "cote": "RecueilDesHistoriensDesGaulesEtDe17",
-      "langue": "latin",
-      "url": "https://archive.org/details/RecueilDesHistoriensDesGaulesEtDe17"
-    }
-  ],
-  "inconnus": [
-    "La position réelle de Philippe Auguste en 1215-1216 : Guillaume le Breton parle d'un refus total, mais l'éditeur moderne cite Matthieu Paris (non lu ici) selon qui le roi aurait consenti en secret.",
-    "La confiscation des terres de Louis par son père n'est rapportée que par Guillaume le Breton ; on ignore si elle fut appliquée.",
-    "Le récit de Thanet diffère : Guillaume le Breton montre Jean fuyant devant Louis en armes, l'Anonyme de Béthune un Jean découragé qui s'éclipse ; le détail des « trois fois plus nombreux » est propre à Guillaume.",
-    "La somme payée à Louis en 1217 : 15 000 marcs selon Guillaume le Breton, 17 000 selon l'Anonyme de Béthune d'après la note de l'éditeur (passage non relu directement).",
-    "Le rôle de Blanche de Castille dans la flotte de secours de 1217 vient d'une note de l'éditeur renvoyant à l'Anonyme de Béthune, passage non lu ; il n'est pas affirmé dans l'article.",
-    "Les coffres remplis de pierres à La Rochelle : le chroniqueur lui-même écrit « ut dicitur », « à ce qu'on dit ».",
-    "La présence du futur Saint Louis à la procession de 1224 est une déduction : le texte dit seulement que Blanche était là « avec ses fils ».",
-    "La date de la reddition d'Avignon varie selon les auteurs anciens, comme le note l'éditeur.",
-    "La nature de la maladie mortelle de Louis VIII n'est pas précisée par les textes lus.",
-    "La date du 20 mai pour Lincoln et la date de la mort de Jean (octobre 1216) viennent des notes de l'éditeur et des ouvrages de référence ; le contexte général (Magna Carta, Bouvines, Henri III, apanages, régence de Blanche) relève des connaissances de référence."
-  ],
-  "tweet": "🏛️ HISTOIRE | 1216 : appelé par les barons anglais contre Jean sans Terre, le prince Louis de France entre dans Londres. Il échoue à Douvres, puis devient Louis VIII en 1223. Il meurt en 1226, et son fils deviendra Saint Louis.",
-  "tweetEn": "🏛️ HISTORY | In 1216 England's rebel barons invited Prince Louis of France to take King John's crown. He held London for months, then lost it all. As Louis VIII he took La Rochelle from the English and died in 1226. His son became Saint Louis.",
-  "tweetLong": "Louis naît en 1187, fils de Philippe Auguste. En 1200, la paix du Goulet est scellée par un mariage : Louis, treize ans, épouse Blanche de Castille.\n\n━━━━━━━━━━\n\n1214 : Jean sans Terre fuit devant l'armée de Louis, pendant que son père gagne Bouvines. 1215 : les barons anglais imposent la Grande Charte à Jean, qui la renie.\n\nIls appellent alors Louis. Il accepte « contre l'avis total de son père ».\n\n━━━━━━━━━━\n\nMai 1216 : Louis aborde dans le Kent. Jean s'éclipse devant ses voiles. Le légat du pape excommunie Louis.\n\nCanterbury ne se défend pas, Rochester tombe, et Londres ouvre ses portes. Seules cinq églises de la ville cessent de célébrer la messe. Douvres, la clé de la Manche, ne tombe pas.\n\n━━━━━━━━━━\n\nOctobre 1216 : Jean meurt. Son fils, Henri III, neuf ans, est couronné. Les barons anglais abandonnent Louis. Son père ne lui envoie aucune aide.\n\n1217 : ses alliés sont écrasés à Lincoln. Son navire amiral est pris, et Eustache le Moine, à bord, est décapité. Louis négocie son départ et rentre en France.\n\n━━━━━━━━━━\n\n1223 : Louis VIII. 1224 : Niort, Saint-Jean-d'Angély, puis La Rochelle tombent.\n\n1225 : un faux comte Baudouin est pendu. Louis écrit son testament, qui pose les bases des apanages.\n\n1226 : croisade contre les cathares. Avignon capitule après deux mois de siège. Au retour, le roi meurt à Montpensier, à trente-neuf ans.\n\n━━━━━━━━━━\n\nTrois ans de règne. Son fils a douze ans, et il deviendra Saint Louis.\n\n━━━━━━━━━━\n\nSources : Rigord, Gesta Philippi Augusti (v. 1200) · Guillaume le Breton, Gesta Philippi Augusti (v. 1220) · Anonyme de Béthune, Histoire des ducs de Normandie et des rois d'Angleterre (v. 1220) · Gesta Ludovici VIII (XIIIe s.).\nImage : Louis de France reçu par les seigneurs anglais, 1216, miniature de La Toison d'or, XVe siècle, BnF (domaine public).",
-  "tweetLongEn": "Louis is born in 1187, son of Philip Augustus. In 1200 the peace of Le Goulet is sealed with a marriage: thirteen-year-old Louis weds Blanche of Castile.\n\n━━━━━━━━━━\n\nIn 1214 John flees before Louis's army, while his father wins at Bouvines.\n\nIn 1215 the English barons force Magna Carta on John, who repudiates it. They then call on Louis, who accepts “against his father's wishes entirely.”\n\n━━━━━━━━━━\n\nMay 1216: Louis lands in Kent. John slips away at the sight of his sails. The papal legate excommunicates Louis. Canterbury does not resist, Rochester falls, and London opens its gates. Only five churches in the city stop saying Mass.\n\nDover, the key to the Channel, never falls.\n\n━━━━━━━━━━\n\nOctober 1216: John dies. His son, Henry III, aged nine, is crowned. The English barons desert Louis. His father sends him no help.\n\n1217: his allies are crushed at Lincoln. His flagship is captured, and Eustace the Monk, aboard, is beheaded. Louis negotiates his departure and sails home.\n\n━━━━━━━━━━\n\n1223: Louis VIII. 1224: Niort, Saint-Jean-d'Angély, then La Rochelle fall.\n\n1225: a false Count Baldwin is hanged. Louis writes his will, which lays the foundations of the appanages.\n\n1226: crusade against the Cathars. Avignon surrenders after a two-month siege. On the way home the king dies at Montpensier, aged thirty-nine.\n\n━━━━━━━━━━\n\nThree years on the throne. His son is twelve, and will become Saint Louis.\n\n━━━━━━━━━━\n\nSources: Rigord, Gesta Philippi Augusti (c. 1200) · William the Breton, Gesta Philippi Augusti (c. 1220) · Anonymous of Béthune, Histoire des ducs de Normandie et des rois d'Angleterre (c. 1220) · Gesta Ludovici VIII (13th c.).\nImage: Prince Louis received by the English lords, 1216, miniature from La Toison d'or, 15th century, BnF (public domain)."
+  {
+   "titre": "1214-1215 : Jean fuit devant Louis, puis les barons l'appellent",
+   "paragraphes": [
+    "En 1214, la guerre reprend. Jean sans Terre débarque dans l'ouest de la France et assiège la Roche-aux-Moines, un château près d'Angers. Les assiégés tiennent trois semaines.",
+    "Pendant ce temps, Philippe Auguste défend le nord du royaume. C'est donc Louis, vingt-six ans, qui rassemble une armée à Chinon et marche au secours du château.",
+    "Il n'a même pas besoin de combattre. Quand Louis n'est plus qu'à une journée de marche, Jean refuse de l'attendre. Il abandonne ses machines de siège et repasse la Loire en désordre, et une partie de ses hommes se noie ou est tuée.",
+    "Quelques jours plus tard, le 27 juillet, Philippe Auguste remporte la célèbre bataille de Bouvines. En Angleterre, Jean est à bout de crédit. En 1215, ses barons révoltés lui imposent une charte qui limite son pouvoir, la Magna Carta.",
+    "Il la jure, puis obtient du pape qu'elle soit déclarée nulle. La guerre civile éclate.",
+    "Les barons et les bourgeois de Londres prennent alors une décision inouïe. Ils « convoquèrent Louis, fils aîné du roi Philippe », lui remettent des otages et le prennent pour seigneur.",
+    "Louis accepte « contre l'avis total de son père ». Le roi hésite, sans doute parce que Jean s'est déclaré vassal du pape en 1213 : attaquer Jean, c'est désormais défier Rome. Officiellement, il désavoue l'entreprise et menace de confisquer les terres de son fils. Mais il laisse Louis lever sa flotte : la menace sert surtout à sauver les apparences."
+   ]
+  },
+  {
+   "titre": "1216 : Jean s'enfuit, Louis entre dans Londres",
+   "paragraphes": [
+    "Jean prévoit de bloquer la flotte française à Calais. Mais une tempête disperse ses bateaux. Le samedi 21 mai, Louis aborde à l'île de Thanet, dans le Kent.",
+    "On prévient Jean qu'une flotte arrive. Il répond que ce sont ses propres navires qui reviennent de Romney. Il se trompe.",
+    "Le lendemain, Jean voit les voiles françaises depuis la côte de Sandwich. Il chevauche le long du rivage, fait sonner ses trompettes, puis s'éclipse vers Douvres. Il « pierdi moult le cuer », il perd tout courage, et ses chevaliers flamands le rattrapent « tout plourant », en pleurs.",
+    "Dans tous les cas, le roi d'Angleterre n'a pas combattu.",
+    "Le légat du pape, Gualo, excommunie Louis et tous ses partisans. L'Angleterre qui le suit est frappée d'interdit.",
+    "Louis prend Sandwich, puis Canterbury, qui ne se défend pas. À Rochester, les grands barons anglais viennent lui faire hommage, à genoux, mains jointes dans les siennes.",
+    "Le 2 juin 1216, un jeudi, il entre dans Londres. Les chanoines de la cathédrale Saint-Paul viennent à sa rencontre en procession. Les bourgeois sortent l'accueillir : ils « orent grant joie de sa venue », ils se réjouissent de son arrivée. Malgré l'interdit, seules cinq églises de la ville cessent de célébrer la messe.",
+    "Le roi d'Écosse lui rend hommage. Même le demi-frère de Jean, Guillaume Longue-Épée, passe dans son camp. Il ne lui manque que quelques forteresses. La plus importante, Douvres, la clé de la Manche, ne tombe pas."
+   ]
+  },
+  {
+   "titre": "1216-1217 : la mort de Jean, et la fin du rêve anglais",
+   "paragraphes": [
+    "En octobre 1216, Jean sans Terre meurt de maladie. Sa mort aurait pu servir Louis ; elle tourne au désastre pour lui. Le légat fait aussitôt couronner son fils, Henri III, un enfant de neuf ans.",
+    "Les barons anglais détestaient le père, pas le fils. Ils « abandonnèrent complètement Louis ».",
+    "L'argent manque, et les vivres aussi. Son père, « craignant d'être excommunié », n'envoie aucune aide. Louis négocie une trêve et rentre en France chercher des renforts.",
+    "Il croise son père, mais ne lui adresse pas la parole : « mais onques à son père n'i parla ».",
+    "Au printemps 1217, Louis repasse en Angleterre avec de l'argent emprunté, « insuffisant cependant ». En mai, son armée est écrasée à Lincoln par les partisans du jeune Henri III.",
+    "En France, on prépare une flotte de secours, sans doute à l'instigation de Blanche, l'épouse de Louis. Cette flotte part de Calais. Son navire amiral se lance seul contre quatre bateaux anglais et il est pris. À bord se trouve Eustache le Moine, un corsaire célèbre ; les Anglais lui tranchent la tête. Les autres navires français font demi-tour.",
+    "Coupé de tout secours, Louis traite. Il quitte l'Angleterre contre quinze mille marcs environ. Il obtient la levée de l'excommunication. En septembre 1217, il rentre en France.",
+    "L'aventure a duré un peu plus d'un an. Aucun manuel anglais ne compte Louis parmi les rois d'Angleterre. Pourtant, pendant quelques mois, une bonne partie du pays l'avait reconnu comme son seigneur."
+   ]
+  },
+  {
+   "titre": "1223-1226 : roi à trente-six ans, La Rochelle, Avignon, puis la mort",
+   "paragraphes": [
+    "Philippe Auguste meurt le 14 juillet 1223. Louis est sacré à Reims le 6 août suivant, avec Blanche. Il a trente-six ans.",
+    "Par sa mère, Louis descend de Charlemagne. Avec lui, « le royaume est revenu à la lignée de Charlemagne ».",
+    "En juin 1224, il part vers le Poitou, encore tenu par les Anglais. Niort se rend sous les pierres de ses machines de guerre, et Saint-Jean-d'Angély ouvre ses portes sans combattre.",
+    "Reste La Rochelle, le grand port anglais de la côte atlantique. Ses défenseurs attendaient de l'argent d'Henri III. Quand ils ouvrent les coffres, ils les trouvent, dit-on, « pleins de pierres et de son ».",
+    "Le lendemain, La Rochelle se rend. Les Anglais, « chassés de cette queue de l'Aquitaine », ne gardent plus que la Gascogne.",
+    "En 1225, un homme se fait passer en Flandre pour le comte Baudouin, oncle du roi. Louis le convoque à Péronne. L'homme refuse de répondre, et le roi, « violemment irrité », lui ordonne de quitter le royaume. Il est capturé, rendu à la comtesse, puis pendu.",
+    "La même année, Louis rédige son testament. L'aîné aura le royaume, le deuxième l'Artois, le troisième l'Anjou et le Maine, le quatrième le Poitou et l'Auvergne. Ces parts confiées aux cadets s'appelleront des « apanages ». Elles évitent les guerres entre frères, mais elles créeront plus tard de puissantes familles princières.",
+    "Dans le Midi, l'Église combat depuis 1209 les cathares, des chrétiens jugés hérétiques. En janvier 1226, Louis prend la croix : il s'engage à partir en croisade contre eux.",
+    "L'armée arrive à Avignon, qui avait promis de la laisser passer, mais la ville ferme ses portes. Une épidémie ravage le camp : environ deux mille hommes meurent, de maladie ou sous les projectiles. Les Avignonnais finissent par céder vers la mi-août.",
+    "Sur le chemin du retour, le roi tombe malade, sans doute de l'épidémie qui ravageait le camp. Il meurt le 8 novembre 1226 à Montpensier, en Auvergne, à trente-neuf ans. On l'enterre à Saint-Denis, à côté de son père."
+   ]
+  },
+  {
+   "titre": "Après sa mort : un fils de douze ans, qui deviendra Saint Louis",
+   "paragraphes": [
+    "Louis VIII n'a régné que trois ans et trois mois. En si peu de temps, il a pris aux Anglais le Poitou et la côte atlantique, et posé pied dans le Languedoc. Le domaine royal touche désormais la Méditerranée.",
+    "Son fils aîné, Louis, a douze ans à sa mort. Blanche de Castille gouverne en son nom et tient tête aux barons révoltés. Ce garçon deviendra Saint Louis, le roi le plus vénéré du Moyen Âge.",
+    "L'Angleterre a gardé le petit Henri III, qui régnera cinquante-six ans. La Grande Charte est réécrite et confirmée sous ce jeune roi, pour regagner les barons partis chez Louis. Elle est devenue l'un des textes fondateurs des libertés anglaises."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Quatre textes de l'époque, lus dans leurs éditions numérisées, racontent cette vie. Rigord, moine de Saint-Denis, rapporte le mariage de 1200. Guillaume le Breton, chapelain de Philippe Auguste, raconte la Roche-aux-Moines et l'aventure anglaise ; il écrit pour la gloire de son roi et embellit parfois les scènes, comme la fuite de Jean à Thanet.",
+    "L'Anonyme de Béthune, auteur en ancien français d'une « Histoire des ducs de Normandie et des rois d'Angleterre », suit l'expédition de près et donne les dates les plus précises. Il écrit pour des seigneurs flamands qui combattaient dans le camp du roi Jean : c'est un regard de l'autre côté.",
+    "Enfin, les « Gestes de Louis VIII », chronique latine anonyme, racontent le règne de 1223 à 1226, avec le texte de plusieurs actes : la trêve du vicomte de Thouars, l'accord avec la comtesse de Flandre, le testament du roi. L'auteur est très favorable au roi : il prend les prophéties au sérieux et rapporte l'histoire des coffres remplis de pierres comme un « on-dit ».",
+    "Les textes divergent sur des points précis. Le montant payé à Louis en 1217 varie selon les sources, et la date de la reddition d'Avignon aussi. Ils se taisent sur la maladie qui l'a emporté."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+    "– Philippe Auguste a désavoué son fils sans l'arrêter. Ce qui est supposé : un désaveu de façade. Raisonnement : Jean était vassal du pape, mais Louis a pu lever sa flotte sans obstacle. Appui : le refus officiel de l'aide, la menace de confiscation et l'embarquement de la flotte.\n– La confiscation des terres est restée une menace. Ce qui est supposé : l'absence de saisie réelle. Raisonnement : la menace sert à rassurer le pape. Appui : l'absence de trace d'une saisie et le maintien des moyens de Louis.\n– Jean s'est découragé seul à Thanet. Ce qui est supposé : l'état d'esprit de Jean. Raisonnement : le roi est abandonné de ses chevaliers et ne combat pas. Appui : l'accord de tous les récits sur l'absence de combat.\n– Louis a reçu environ quinze mille marcs. Ce qui est supposé : le montant. Raisonnement : deux chiffres proches se discutent dans une négociation. Appui : les deux sommes, quinze et dix-sept mille marcs.\n– Blanche a aidé à lever les secours de 1217. Ce qui est supposé : son rôle. Raisonnement : seule l'épouse de Louis a intérêt et moyens d'agir en France. Appui : sa future régence et l'absence d'aide du roi.\n– L'histoire des coffres est une anecdote. Ce qui est supposé : l'embellissement. Raisonnement : elle humilie le roi anglais. Appui : la formule « à ce qu'on dit » de la chronique.\n– Le futur Saint Louis était à la procession de 1224. Ce qui est supposé : sa présence. Raisonnement : la mère et ses fils sont ensemble, et l'aîné est le premier. Appui : la formule « avec ses fils ». Ce détail n'est pas repris dans le récit.\n– Avignon s'est rendue vers la mi-août. Ce qui est supposé : l'époque de la reddition. Raisonnement : les auteurs divergent mais la placent en été, après plusieurs semaines. Appui : l'épidémie et le siège.\n– Le roi est mort de l'épidémie du camp. Ce qui est supposé : la nature de sa maladie. Raisonnement : un camp ravagé et un roi malade peu après. Appui : les quelque deux mille morts d'Avignon et la date du 8 novembre.\n– Les repères généraux sont solides. Ce qui est supposé : leur exactitude. Raisonnement : ce sont des faits largement admis de l'histoire médiévale. Appui : les notes des éditeurs modernes et la cohérence avec les chroniques."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Gesta Philippi Augusti (Œuvres de Rigord et de Guillaume le Breton, éd. H.-F. Delaborde, t. I, 1882)",
+   "auteur": "Rigord, moine de Saint-Denis",
+   "date": "fin du XIIe - début du XIIIe siècle",
+   "bibliotheque": "Internet Archive",
+   "cote": "uvresderigordetd01rigouoft",
+   "langue": "latin",
+   "url": "https://archive.org/details/uvresderigordetd01rigouoft"
+  },
+  {
+   "titre": "Gesta Philippi Augusti et continuation du manuscrit latin 5925 (même volume, éd. H.-F. Delaborde, 1882)",
+   "auteur": "Guillaume le Breton, chapelain de Philippe Auguste",
+   "date": "vers 1220",
+   "bibliotheque": "Internet Archive",
+   "cote": "uvresderigordetd01rigouoft",
+   "langue": "latin",
+   "url": "https://archive.org/details/uvresderigordetd01rigouoft"
+  },
+  {
+   "titre": "Histoire des ducs de Normandie et des rois d'Angleterre (éd. F. Michel, 1840)",
+   "auteur": "Anonyme de Béthune",
+   "date": "vers 1220",
+   "bibliotheque": "Internet Archive",
+   "cote": "histoiredesducsd00michuoft",
+   "langue": "ancien français",
+   "url": "https://archive.org/details/histoiredesducsd00michuoft"
+  },
+  {
+   "titre": "Gesta Ludovici VIII, Francorum regis, auctore anonymo, avec le testament de Louis VIII (Recueil des historiens des Gaules et de la France, t. XVII, éd. Brial, 1818, p. 302-311)",
+   "auteur": "Anonyme",
+   "date": "XIIIe siècle",
+   "bibliotheque": "Internet Archive",
+   "cote": "RecueilDesHistoriensDesGaulesEtDe17",
+   "langue": "latin",
+   "url": "https://archive.org/details/RecueilDesHistoriensDesGaulesEtDe17"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Philippe Auguste s'est-il vraiment opposé à l'expédition de son fils en Angleterre ?",
+   "reponse": "Officiellement oui, mais pas jusqu'au bout. Jean sans Terre, vassal du pape depuis 1213, était protégé par Rome, et attaquer Jean revenait à défier le pape : le roi avait donc intérêt à se désolidariser publiquement de son fils. Pourtant, Louis a pu lever et embarquer une flotte sans que son père l'en empêche, ce que fait sans doute un roi qui, tout en niant, ne veut pas perdre l'occasion. Un autre récit parle même d'un consentement en secret.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Philippe Auguste a-t-il vraiment confisqué les terres de son fils ?",
+   "reponse": "Probablement pas dans les faits. La menace de confiscation sert à rassurer le pape et à sauver les apparences. Aucune trace d'une saisie réellement appliquée, et Louis garde ensuite ses moyens et ses terres.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Que s'est-il passé à Thanet : Jean a-t-il fui devant Louis, ou s'est-il découragé seul ?",
+   "reponse": "La version la plus plausible est celle d'un Jean découragé, abandonné de ses chevaliers et de ses barons. Le récit favorable à Louis, qui montre un Jean fuyant devant une armée trois fois plus nombreuse, ajoute un détail qui flatte le vainqueur. Les deux versions s'accordent sur l'essentiel : le roi d'Angleterre n'a pas combattu.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Combien Louis a-t-il reçu en 1217 pour quitter l'Angleterre : quinze ou dix-sept mille marcs ?",
+   "reponse": "Environ quinze mille marcs. Deux versions donnent deux chiffres proches, et l'écart d'à peine deux mille marcs n'a rien d'étonnant dans une négociation où les sommes se discutent et se marchandent. Le récit retient donc l'ordre de grandeur, avec un « environ ».",
+   "nature": "deduction"
+  },
+  {
+   "question": "Blanche de Castille a-t-elle joué un rôle dans la flotte de secours de 1217 ?",
+   "reponse": "Sans doute. Louis est en Angleterre, son père ne veut pas l'aider, et Blanche, son épouse, est la mieux placée pour réunir l'argent et les navires. Elle sera plus tard une régente énergique. Aucun document lu ne l'affirme directement, et le récit reste prudent.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les coffres de La Rochelle étaient-ils vraiment remplis de pierres ?",
+   "reponse": "Probablement pas. L'histoire est présentée par le chroniqueur comme une rumeur, « à ce qu'on dit », et elle a l'allure d'une anecdote destinée à humilier le roi anglais en montrant son manque d'argent. Elle exprime surtout le manque de secours que les assiégés ont ressenti.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Le futur Saint Louis était-il présent à la procession de 1224 ?",
+   "reponse": "C'est probable. Blanche y est « avec ses fils », donc Louis, l'aîné, âgé d'une dizaine d'années, devait s'y trouver. Le texte ne le nomme pas, et l'affirmer serait une déduction. Le récit ne reprend pas ce détail.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quand Avignon s'est-elle rendue ?",
+   "reponse": "Vers la mi-août 1226. Les auteurs anciens ne donnent pas la même date, mais tous placent la reddition après un siège de plusieurs semaines pendant l'été. Le récit s'en tient à « vers la mi-août ».",
+   "nature": "deduction"
+  },
+  {
+   "question": "De quelle maladie Louis VIII est-il mort ?",
+   "reponse": "Sans doute de l'épidémie qui frappait l'armée. Le camp devant Avignon est ravagé par la maladie, et le roi tombe malade sur le chemin du retour, quelques mois plus tard. Les textes ne disent rien de plus précis sur la nature de son mal.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Sur quoi reposent les repères généraux (Magna Carta, Bouvines, Henri III, apanages, régence de Blanche) et les dates du 20 ou 21 mai et d'octobre 1216 ?",
+   "reponse": "Sur des connaissances de référence et sur les notes des éditeurs modernes, non sur les chroniques lues. Pour le débarquement, l'écart d'un jour entre le 20 et le 21 mai s'explique par une arrivée de nuit ou à la marée. Pour la mort de Jean, octobre 1216 est bien établi.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | 1216 : appelé par les barons anglais contre Jean sans Terre, le prince Louis de France entre dans Londres. Il échoue à Douvres, puis devient Louis VIII en 1223. Il meurt en 1226, et son fils deviendra Saint Louis.",
+ "tweetEn": "🏛️ HISTORY | In 1216 England's rebel barons invited Prince Louis of France to take King John's crown. He held London for months, then lost it all. As Louis VIII he took La Rochelle from the English and died in 1226. His son became Saint Louis.",
+ "tweetLong": "Louis naît en 1187, fils de Philippe Auguste. En 1200, la paix du Goulet est scellée par un mariage : Louis, treize ans, épouse Blanche de Castille.\n\n━━━━━━━━━━\n\n1214 : Jean sans Terre fuit devant l'armée de Louis, pendant que son père gagne Bouvines. 1215 : les barons anglais imposent la Grande Charte à Jean, qui la renie.\n\nIls appellent alors Louis. Il accepte « contre l'avis total de son père ».\n\n━━━━━━━━━━\n\nMai 1216 : Louis aborde dans le Kent. Jean s'éclipse devant ses voiles. Le légat du pape excommunie Louis.\n\nCanterbury ne se défend pas, Rochester tombe, et Londres ouvre ses portes. Seules cinq églises de la ville cessent de célébrer la messe. Douvres, la clé de la Manche, ne tombe pas.\n\n━━━━━━━━━━\n\nOctobre 1216 : Jean meurt. Son fils, Henri III, neuf ans, est couronné. Les barons anglais abandonnent Louis. Son père ne lui envoie aucune aide.\n\n1217 : ses alliés sont écrasés à Lincoln. Son navire amiral est pris, et Eustache le Moine, à bord, est décapité. Louis négocie son départ et rentre en France.\n\n━━━━━━━━━━\n\n1223 : Louis VIII. 1224 : Niort, Saint-Jean-d'Angély, puis La Rochelle tombent.\n\n1225 : un faux comte Baudouin est pendu. Louis écrit son testament, qui pose les bases des apanages.\n\n1226 : croisade contre les cathares. Avignon capitule après deux mois de siège. Au retour, le roi meurt à Montpensier, à trente-neuf ans.\n\n━━━━━━━━━━\n\nTrois ans de règne. Son fils a douze ans, et il deviendra Saint Louis.\n\n━━━━━━━━━━\n\nSources : Rigord, Gesta Philippi Augusti (v. 1200) · Guillaume le Breton, Gesta Philippi Augusti (v. 1220) · Anonyme de Béthune, Histoire des ducs de Normandie et des rois d'Angleterre (v. 1220) · Gesta Ludovici VIII (XIIIe s.).\nImage : Louis de France reçu par les seigneurs anglais, 1216, miniature de La Toison d'or, XVe siècle, BnF (domaine public).",
+ "tweetLongEn": "Louis is born in 1187, son of Philip Augustus. In 1200 the peace of Le Goulet is sealed with a marriage: thirteen-year-old Louis weds Blanche of Castile.\n\n━━━━━━━━━━\n\nIn 1214 John flees before Louis's army, while his father wins at Bouvines.\n\nIn 1215 the English barons force Magna Carta on John, who repudiates it. They then call on Louis, who accepts “against his father's wishes entirely.”\n\n━━━━━━━━━━\n\nMay 1216: Louis lands in Kent. John slips away at the sight of his sails. The papal legate excommunicates Louis. Canterbury does not resist, Rochester falls, and London opens its gates. Only five churches in the city stop saying Mass.\n\nDover, the key to the Channel, never falls.\n\n━━━━━━━━━━\n\nOctober 1216: John dies. His son, Henry III, aged nine, is crowned. The English barons desert Louis. His father sends him no help.\n\n1217: his allies are crushed at Lincoln. His flagship is captured, and Eustace the Monk, aboard, is beheaded. Louis negotiates his departure and sails home.\n\n━━━━━━━━━━\n\n1223: Louis VIII. 1224: Niort, Saint-Jean-d'Angély, then La Rochelle fall.\n\n1225: a false Count Baldwin is hanged. Louis writes his will, which lays the foundations of the appanages.\n\n1226: crusade against the Cathars. Avignon surrenders after a two-month siege. On the way home the king dies at Montpensier, aged thirty-nine.\n\n━━━━━━━━━━\n\nThree years on the throne. His son is twelve, and will become Saint Louis.\n\n━━━━━━━━━━\n\nSources: Rigord, Gesta Philippi Augusti (c. 1200) · William the Breton, Gesta Philippi Augusti (c. 1220) · Anonymous of Béthune, Histoire des ducs de Normandie et des rois d'Angleterre (c. 1220) · Gesta Ludovici VIII (13th c.).\nImage: Prince Louis received by the English lords, 1216, miniature from La Toison d'or, 15th century, BnF (public domain)."
 }

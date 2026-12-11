@@ -1,208 +1,235 @@
 {
- "id": "mary-baker-eddy",
- "titre": "Mary Baker Eddy, guérir par la pensée",
- "chapeau": "En 1866, une femme malade glisse sur la glace près de Boston. Neuf ans plus tard, elle publie un livre qui affirme que la maladie est une erreur de la pensée. Elle fonde ensuite la Science chrétienne, une Église américaine qui soigne par la prière. Mais le récit de sa guérison miraculeuse a été contesté par son propre médecin.",
- "date": "2026-12-05",
- "categorie": "histoire",
- "annee": 1866,
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mary_Baker_Eddy.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Mary_Baker_Eddy.jpg",
-  "credit": "Photographe inconnu, portrait de Mary Baker Eddy publié le 4 mai 1916, Library of Congress (Wikimedia Commons)",
-  "licence": "Domaine public (publié aux États-Unis avant 1930)",
-  "alt": "Photographie en noir et blanc d'une femme d'âge mûr, cheveux sombres bouclés, assise, vêtue d'une robe de satin noir à col de dentelle, les mains croisées."
- },
- "methode": "Les faits du récit viennent de documents d'époque lus : le livre de Mary Baker Eddy, Science and Health, l'enquête de Georgine Milmine (1907-1909), qui transcrit des lettres de 1866 et 1871 et la déclaration sous serment du médecin de 1907, et des dépêches de presse de 1906 à 1913 conservées par la Bibliothèque nationale de Nouvelle-Zélande. Le contexte général s'appuie sur des connaissances de référence. Quand les sources se contredisent, l'article le dit.",
- "sections": [
-  {
-   "titre": "Une femme malade consulte un guérisseur du Maine",
-   "paragraphes": [
-    "Mary Baker est née en 1821 dans le New Hampshire, la dernière de six enfants d'un fermier. Sa santé est mauvaise depuis l'enfance, et elle se mariera trois fois. Son premier mari meurt peu après les noces, et elle ne peut pas élever seule son fils unique.",
-    "En 1866, Mary, épouse d'un dentiste, souffre du dos depuis des années. Les États-Unis sortent à peine de la guerre de Sécession, qui a fait plus de 600 000 morts. On saigne les malades, on donne du mercure ou de l'opium.",
-    "Quimby est un guérisseur de Portland, dans le Maine, ancien horloger passé par le magnétisme. Il affirme que la maladie naît d'une croyance fausse, et qu'on la guérit en changeant la pensée du malade. Mary le consulte à partir de 1862. Quimby meurt en janvier 1866.",
-    "Le docteur Alvin Cushing, médecin de Lynn, pratique l'homéopathie, une médecine de remèdes très dilués, alors à la mode. Quelques semaines après la mort de Quimby, le 1er février 1866, Mary Patterson, 44 ans, glisse sur un trottoir gelé de Lynn, près de Boston.",
-    "On la porte chez un industriel du coin, à moitié inconsciente. Selon le docteur Cushing, il lui donne des remèdes toutes les quinze minutes, puis revient à minuit. Le lendemain, elle exige d'être ramenée chez elle, allongée dans un traîneau, sous des couvertures."
-   ]
+  "id": "mary-baker-eddy",
+  "titre": "Mary Baker Eddy, guérir par la pensée",
+  "chapeau": "En 1866, une femme malade glisse sur la glace près de Boston. Neuf ans plus tard, elle publie un livre qui affirme que la maladie est une erreur de la pensée. Elle fonde ensuite la Science chrétienne, une Église américaine qui soigne par la prière. Mais le récit de sa guérison miraculeuse a été contesté par son propre médecin.",
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "annee": 1866,
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mary_Baker_Eddy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Mary_Baker_Eddy.jpg",
+    "credit": "Photographe inconnu, portrait de Mary Baker Eddy publié le 4 mai 1916, Library of Congress (Wikimedia Commons)",
+    "licence": "Domaine public (publié aux États-Unis avant 1930)",
+    "alt": "Photographie en noir et blanc d'une femme d'âge mûr, cheveux sombres bouclés, assise, vêtue d'une robe de satin noir à col de dentelle, les mains croisées."
   },
-  {
-   "titre": "En 1866 elle écrit qu'elle décline, en 1871 qu'elle s'est relevée",
-   "paragraphes": [
-    "Deux semaines plus tard, Mary écrit à Dresser, ancien patient de Quimby. Elle dit s'être relevée de son lit au bout de deux jours, mais craindre le retour de son vieux mal de dos.",
-    "Elle lui demande de la soigner par la méthode de Quimby. Elle ajoute qu'elle « décline lentement ».",
-    "En 1871, un habitant de Lynn lui demande ce que sa méthode peut faire pour les entorses et les fractures. Elle répond en reprenant la même chute : le médecin avait jugé sa blessure incurable, et elle s'était levée le troisième jour. Elle ne relie pas encore cette guérison à sa découverte.",
-    "Plus tard, une brochure de son Église ajoute des détails : les médecins lui auraient donné trois jours à vivre. Le troisième jour, elle aurait ouvert sa Bible sur le passage du paralytique, puis se serait levée, guérie.",
-    "Les deux camps ont intérêt à leur version. Ses fidèles tiennent au miracle, et ses adversaires veulent montrer que tout vient de Quimby."
-   ]
-  },
-  {
-   "titre": "Un livre de 1875 raconte une autre découverte",
-   "paragraphes": [
-    "Après 1866, la vie de Mary reste instable. Elle se sépare de son mari, loge chez les uns et les autres, et enseigne sa méthode à quelques élèves contre paiement.",
-    "En 1875 paraît son livre, Science and Health, « Science et santé ». Elle y soutient que seul l'Esprit, Dieu, est réel, et que la maladie est une erreur de la pensée.",
-    "Sa première édition ne parle pas de la chute. Elle raconte une longue dyspepsie, soignée depuis l'enfance par des régimes de famine : une tranche de pain par jour, sans eau. Un jour, elle comprend que la souffrance est « une croyance », et elle guérit. Elle date alors sa découverte de 1864.",
-    "Chaque nouvelle date répond à une accusation : avoir tout pris à Quimby. En 1883, Julius Dresser écrit à un journal de Boston que Quimby est à l'origine de cette science. Elle recule alors sa date à 1853. En 1887, il le répète dans une conférence, et elle répond : 1844.",
-    "En 1891, son autobiographie fait de sa chute une guérison immédiate d'une blessure « que ni la médecine ni la chirurgie ne pouvaient atteindre ». Pour elle, ce fut sa « pomme qui tombe », le moment de la révélation."
-   ]
-  },
-  {
-   "titre": "Une Église fondée à Boston, qui s'étend vite",
-   "paragraphes": [
-    "Mary Baker G. Eddy, c'est le nom qu'elle prend en 1877, en épousant un de ses élèves. En 1879, elle fonde à Boston l'Église du Christ, Scientiste. En 1881, elle est ordonnée pasteure et ouvre une école payante pour former des guérisseurs.",
-    "Le mouvement grandit vite, avec une promesse simple : guérir sans médecin, par la prière et la lecture. Fin 1903, il compte 596 Églises filiales, presque toutes aux États-Unis, mais aussi au Canada et en Grande-Bretagne.",
-    "En 1895, elle supprime les prédicateurs humains. Le « pasteur » sera désormais la Bible et son propre livre, lus à voix haute chaque dimanche. Un manuel qu'elle rédige fixe toutes les règles.",
-    "En juin 1906, l'extension de l'Église mère est inaugurée à Boston. Une dépêche parle de 30 000 fidèles venus y assister."
-   ]
-  },
-  {
-   "titre": "La presse la dit mourante, et son fils veut lui prendre sa fortune",
-   "paragraphes": [
-    "Vers 1900, Mary est l'une des femmes les plus connues d'Amérique. Elle vit retirée près de Concord, au New Hampshire, et dirige son Église par lettres. Un journaliste écrit en 1910 qu'aucun auteur américain ne gagne autant avec ses livres.",
-    "En octobre 1906, un grand journal de New York affirme qu'elle est mourante d'un cancer. Une autre femme, dit-il, se fait passer pour elle pendant ses promenades en voiture. Le maire de Concord dément aussitôt.",
-    "Les attaques se multiplient. En 1907, un écrivain célèbre publie un livre contre elle. La revue McClure's lance une longue enquête, qui rassemble lettres et témoignages.",
-    "Cette enquête contient la déclaration sous serment du docteur Cushing, son médecin. Il affirme l'avoir soignée plusieurs fois jusqu'au 13 février, sans jamais avoir annoncé sa mort. Il ajoute qu'elle ne lui a jamais parlé d'une guérison miraculeuse.",
-    "La même année, son fils et d'autres proches saisissent la justice pour lui retirer la gestion de sa fortune. Ils la disent trop âgée et trop malade. La procédure est abandonnée en 1907."
-   ]
-  },
-  {
-   "titre": "Mary Baker Eddy meurt en 1910, sans successeur",
-   "paragraphes": [
-    "Elle meurt le 3 décembre 1910 dans sa maison de Chestnut Hill, près de Boston, à l'âge de 89 ans. Son testament laisse environ deux millions de dollars de biens personnels.",
-    "Son fils reçoit un legs, et chacun de ses cinq petits-enfants reçoit dix mille dollars. Cent mille dollars vont au conseil de l'Église mère, pour l'instruction gratuite des fidèles pauvres. Le reste revient enfin à l'Église mère, « pour promouvoir et étendre la religion de la Science chrétienne ».",
-    "Elle n'a désigné aucun successeur. Une ancienne élève, exclue en 1909, est présentée par une partie de la presse comme une prétendante. Cette élève soutenait qu'elle ne mourrait jamais, et elle meurt en 1928.",
-    "Les fidèles répondent que l'Église est désormais dirigée par un conseil d'administration, selon le manuel de la fondatrice. L'Église mère de Boston existe toujours. Son quotidien, The Christian Science Monitor, fondé en 1908, a reçu plusieurs prix Pulitzer.",
-    "Le refus des médicaments a valu à l'Église de nombreux procès au XXe siècle, notamment après la mort d'enfants non soignés. Dès 1902, la fondatrice avait demandé à ses fidèles de ne pas traiter les maladies contagieuses, tant que le public ne comprendrait pas mieux leur méthode.",
-    "Sans diplôme ni fortune, à une époque où les femmes ne votent pas aux États-Unis, elle a fondé une Église présente sur plusieurs continents. Et le soir de février 1866 reste raconté de deux façons."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "La source principale côté Eddy est son propre livre, Science and Health, dans son édition définitive (texte de 1906 à 1910), et son autobiographie Retrospection and Introspection (1891). Ce sont des textes de croyante qui racontent sa découverte après coup.",
-    "Le récit critique vient de Georgine Milmine, The Life of Mary Baker G. Eddy (1909), d'abord paru dans McClure's. L'enquête est hostile, mais elle cite des documents datés : la lettre à Dresser de février 1866, la lettre à W. W. Wright de 1871, la première édition de 1875 et l'affidavit du docteur Cushing de 1907. Ces pièces ne sont connues ici que par sa transcription.",
-    "La presse néo-zélandaise (1906-1913) reprend les dépêches américaines : rumeur de 1906, procès de 1907, mort et testament. Ces dépêches se contredisent parfois : l'une date la fondation de l'Église de 1879, une autre de 1871.",
-    "Une partie du contexte (guerre de Sécession, médecine de l'époque, fondation du Monitor, procès du XXe siècle) relève des connaissances de référence, pas des documents lus."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Science and Health with Key to the Scriptures (édition définitive)",
-   "auteur": "Mary Baker Eddy",
-   "date": "1875, texte définitif 1906-1910",
-   "bibliotheque": "Internet Archive",
-   "cote": "sciencehealthwi000eddy",
-   "langue": "anglais",
-   "url": "https://archive.org/details/sciencehealthwi000eddy"
-  },
-  {
-   "titre": "The Life of Mary Baker G. Eddy and the History of Christian Science (chap. V : lettre à J. Dresser de 1866, lettre à W. W. Wright de 1871, extrait de l'édition de 1875, affidavit d'A. M. Cushing de 1907)",
-   "auteur": "Georgine Milmine",
-   "date": "1907-1909",
-   "bibliotheque": "Wikisource (en)",
-   "cote": "The Life of Mary Baker G. Eddy/Chapter 05",
-   "langue": "anglais",
-   "url": "https://en.wikisource.org/wiki/The_Life_of_Mary_Baker_G._Eddy/Chapter_05"
-  },
-  {
-   "titre": "« America's Female Pope » (dépêche de New York, 29 octobre 1906)",
-   "auteur": "Poverty Bay Herald",
-   "date": "30 octobre 1906",
-   "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
-   "cote": "PBH19061030.2.32",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/PBH19061030.2.32"
-  },
-  {
-   "titre": "« An Official Denial »",
-   "auteur": "Wairarapa Daily Times",
-   "date": "30 octobre 1906",
-   "bibliotheque": "Papers Past",
-   "cote": "WDT19061030.2.16.2",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19061030.2.16.2"
-  },
-  {
-   "titre": "« Christen Science » (dédicace de l'Église mère)",
-   "auteur": "Marlborough Express",
-   "date": "13 juin 1906",
-   "bibliotheque": "Papers Past",
-   "cote": "MEX19060613.2.27",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/MEX19060613.2.27"
-  },
-  {
-   "titre": "« Mrs. Eddy » (procès de 1907)",
-   "auteur": "Taranaki Herald",
-   "date": "23 août 1907",
-   "bibliotheque": "Papers Past",
-   "cote": "TH19070823.2.33",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TH19070823.2.33"
-  },
-  {
-   "titre": "« Mrs Mary Baker Eddy » (annonce du décès)",
-   "auteur": "Wairarapa Daily Times",
-   "date": "6 décembre 1910",
-   "bibliotheque": "Papers Past",
-   "cote": "WDT19101206.2.28.1",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19101206.2.28.1"
-  },
-  {
-   "titre": "« Mrs Mary Baker Eddy. Christian Science Leader » (nécrologie reprise du Monitor)",
-   "auteur": "Marlborough Express",
-   "date": "12 janvier 1911",
-   "bibliotheque": "Papers Past",
-   "cote": "MEX19110112.2.3",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/MEX19110112.2.3"
-  },
-  {
-   "titre": "« Mrs. Eddy's Will »",
-   "auteur": "Northern Advocate",
-   "date": "1er mars 1911",
-   "bibliotheque": "Papers Past",
-   "cote": "NA19110301.2.3",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/NA19110301.2.3"
-  },
-  {
-   "titre": "« Mrs. Eddy » (A. G. Stephens)",
-   "auteur": "Evening Post (Wellington)",
-   "date": "6 avril 1910",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19100406.2.38",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19100406.2.38"
-  },
-  {
-   "titre": "« Mrs. Stetson Dead »",
-   "auteur": "Evening Post (Wellington)",
-   "date": "27 novembre 1928",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19281127.2.46",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19281127.2.46"
-  },
-  {
-   "titre": "« The Christian Science Church » (lettre au rédacteur)",
-   "auteur": "Colonist (Nelson)",
-   "date": "19 août 1913",
-   "bibliotheque": "Papers Past",
-   "cote": "TC19130819.2.40.2",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TC19130819.2.40.2"
-  }
- ],
- "inconnus": [
-  "Les lettres de 1866 et 1871 et l'affidavit Cushing n'ont été lus que dans la transcription de Milmine (enquête hostile) ; les originaux n'ont pas été consultés.",
-  "La première édition de 1875 n'a été lue que par l'extrait cité par Milmine ; l'exemplaire Internet Archive lu est l'édition définitive.",
-  "Les dépêches divergent sur la date de fondation de l'Église (1879 ou 1871) ; l'article retient 1879.",
-  "La dépêche de juin 1906 attribue la dédicace à Mme Eddy en personne ; les ouvrages de référence indiquent qu'elle n'y assistait pas, d'où la formulation prudente.",
-  "La fondation du Monitor (1908), le livre de Mark Twain (1907), le mariage avec Asa Gilbert Eddy (1877) et les procès du XXe siècle viennent de connaissances de référence, non des documents lus."
- ],
- "tweet": "🏛️ HISTOIRE | 1er février 1866 : Mary Patterson tombe sur la glace près de Boston. Elle dira plus tard y avoir découvert la Science chrétienne, qui soigne par la prière. Son médecin jurera en 1907 qu'elle ne lui a jamais parlé de miracle.",
- "tweetEn": "🏛️ HISTORY | On Feb. 1, 1866, Mary Patterson fell on the ice near Boston. She later said her recovery revealed Christian Science, a faith that heals by prayer. In 1907 her doctor swore she never spoke to him of a miracle.",
- "tweetLong": "🏛️ HISTOIRE | Née en 1821 dans le New Hampshire, Mary Baker est malade depuis l'enfance. En 1862, elle consulte un guérisseur du Maine.\n\nMary Baker est née en 1821 dans le New Hampshire, la dernière de six enfants d'un fermier. Sa santé est mauvaise depuis l'enfance, et elle se mariera trois fois. Son premier mari meurt peu après les noces, et elle ne peut pas élever seule son fils unique.\n\nEn 1866, Mary, épouse d'un dentiste, souffre du dos depuis des années. Les États-Unis sortent à peine de la guerre de Sécession, qui a fait plus de 600 000 morts. On saigne les malades, on donne du mercure ou de l'opium.\n\nQuimby est un guérisseur de Portland, dans le Maine, ancien horloger passé par le magnétisme. Il affirme que la maladie naît d'une croyance fausse, et qu'on la guérit en changeant la pensée du malade. Mary le consulte à partir de 1862. Quimby meurt en janvier 1866.\n\nLe docteur Alvin Cushing, médecin de Lynn, pratique l'homéopathie, une médecine de remèdes très dilués, alors à la mode. Quelques semaines après la mort de Quimby, le 1er février 1866, Mary Patterson, 44 ans, glisse sur un trottoir gelé de Lynn, près de Boston.\n\nOn la porte chez un industriel du coin, à moitié inconsciente. Selon le docteur Cushing, il lui donne des remèdes toutes les quinze minutes, puis revient à minuit. Le lendemain, elle exige d'être ramenée chez elle, allongée dans un traîneau, sous des couvertures.\n\n━━━━━━━━━━\n\nDeux semaines plus tard, Mary écrit à Dresser, ancien patient de Quimby. Elle dit s'être relevée de son lit au bout de deux jours, mais craindre le retour de son vieux mal de dos.\n\nElle lui demande de la soigner par la méthode de Quimby. Elle ajoute qu'elle « décline lentement ».\n\nEn 1871, un habitant de Lynn lui demande ce que sa méthode peut faire pour les entorses et les fractures. Elle répond en reprenant la même chute : le médecin avait jugé sa blessure incurable, et elle s'était levée le troisième jour. Elle ne relie pas encore cette guérison à sa découverte.\n\nPlus tard, une brochure de son Église ajoute des détails : les médecins lui auraient donné trois jours à vivre. Le troisième jour, elle aurait ouvert sa Bible sur le passage du paralytique, puis se serait levée, guérie.\n\nLes deux camps ont intérêt à leur version. Ses fidèles tiennent au miracle, et ses adversaires veulent montrer que tout vient de Quimby.\n\n━━━━━━━━━━\n\nAprès 1866, la vie de Mary reste instable. Elle se sépare de son mari, loge chez les uns et les autres, et enseigne sa méthode à quelques élèves contre paiement.\n\nEn 1875 paraît son livre, Science and Health, « Science et santé ». Elle y soutient que seul l'Esprit, Dieu, est réel, et que la maladie est une erreur de la pensée.\n\nSa première édition ne parle pas de la chute. Elle raconte une longue dyspepsie, soignée depuis l'enfance par des régimes de famine : une tranche de pain par jour, sans eau. Un jour, elle comprend que la souffrance est « une croyance », et elle guérit. Elle date alors sa découverte de 1864.\n\nChaque nouvelle date répond à une accusation : avoir tout pris à Quimby. En 1883, Julius Dresser écrit à un journal de Boston que Quimby est à l'origine de cette science. Elle recule alors sa date à 1853. En 1887, il le répète dans une conférence, et elle répond : 1844.\n\nEn 1891, son autobiographie fait de sa chute une guérison immédiate d'une blessure « que ni la médecine ni la chirurgie ne pouvaient atteindre ». Pour elle, ce fut sa « pomme qui tombe », le moment de la révélation.\n\n━━━━━━━━━━\n\nMary Baker G. Eddy, c'est le nom qu'elle prend en 1877, en épousant un de ses élèves. En 1879, elle fonde à Boston l'Église du Christ, Scientiste. En 1881, elle est ordonnée pasteure et ouvre une école payante pour former des guérisseurs.\n\nLe mouvement grandit vite, avec une promesse simple : guérir sans médecin, par la prière et la lecture. Fin 1903, il compte 596 Églises filiales, presque toutes aux États-Unis, mais aussi au Canada et en Grande-Bretagne.\n\nEn 1895, elle supprime les prédicateurs humains. Le « pasteur » sera désormais la Bible et son propre livre, lus à voix haute chaque dimanche. Un manuel qu'elle rédige fixe toutes les règles.\n\nEn juin 1906, l'extension de l'Église mère est inaugurée à Boston. Une dépêche parle de 30 000 fidèles venus y assister.\n\n━━━━━━━━━━\n\nVers 1900, Mary est l'une des femmes les plus connues d'Amérique. Elle vit retirée près de Concord, au New Hampshire, et dirige son Église par lettres. Un journaliste écrit en 1910 qu'aucun auteur américain ne gagne autant avec ses livres.\n\nEn octobre 1906, un grand journal de New York affirme qu'elle est mourante d'un cancer. Une autre femme, dit-il, se fait passer pour elle pendant ses promenades en voiture. Le maire de Concord dément aussitôt.\n\nLes attaques se multiplient. En 1907, un écrivain célèbre publie un livre contre elle. La revue McClure's lance une longue enquête, qui rassemble lettres et témoignages.\n\nCette enquête contient la déclaration sous serment du docteur Cushing, son médecin. Il affirme l'avoir soignée plusieurs fois jusqu'au 13 février, sans jamais avoir annoncé sa mort. Il ajoute qu'elle ne lui a jamais parlé d'une guérison miraculeuse.\n\nLa même année, son fils et d'autres proches saisissent la justice pour lui retirer la gestion de sa fortune. Ils la disent trop âgée et trop malade. La procédure est abandonnée en 1907.\n\n━━━━━━━━━━\n\nElle meurt le 3 décembre 1910 dans sa maison de Chestnut Hill, près de Boston, à l'âge de 89 ans. Son testament laisse environ deux millions de dollars de biens personnels.\n\nSon fils reçoit un legs, et chacun de ses cinq petits-enfants reçoit dix mille dollars. Cent mille dollars vont au conseil de l'Église mère, pour l'instruction gratuite des fidèles pauvres. Le reste revient enfin à l'Église mère, « pour promouvoir et étendre la religion de la Science chrétienne ».\n\nElle n'a désigné aucun successeur. Une ancienne élève, exclue en 1909, est présentée par une partie de la presse comme une prétendante. Cette élève soutenait qu'elle ne mourrait jamais, et elle meurt en 1928.\n\nLes fidèles répondent que l'Église est désormais dirigée par un conseil d'administration, selon le manuel de la fondatrice. L'Église mère de Boston existe toujours. Son quotidien, The Christian Science Monitor, fondé en 1908, a reçu plusieurs prix Pulitzer.\n\nLe refus des médicaments a valu à l'Église de nombreux procès au XXe siècle, notamment après la mort d'enfants non soignés. Dès 1902, la fondatrice avait demandé à ses fidèles de ne pas traiter les maladies contagieuses, tant que le public ne comprendrait pas mieux leur méthode.\n\nSans diplôme ni fortune, à une époque où les femmes ne votent pas aux États-Unis, elle a fondé une Église présente sur plusieurs continents. Et le soir de février 1866 reste raconté de deux façons.\n\n━━━━━━━━━━\n\nSources : M. B. Eddy, Science and Health (éd. définitive) ; G. Milmine, The Life of Mary Baker G. Eddy (1909), qui cite la lettre de 1866 et l'affidavit Cushing de 1907 ; presse néo-zélandaise 1906-1913 (Papers Past).\nImage : portrait de Mary Baker Eddy, publié en 1916, Library of Congress, domaine public (Wikimedia Commons).",
- "tweetLongEn": "🏛️ HISTORY | Born in New Hampshire in 1821, Mary Baker has been sickly since childhood. In 1862 she consults a healer in Maine.\n\nMary Baker was born in New Hampshire in 1821, the youngest of six children of a farmer. She was sickly from childhood and married three times. By 1866 she was a dentist's wife with years of back pain. America had only just emerged from the Civil War, with more than 600,000 dead. Doctors still bled patients and prescribed mercury and opium.\n\nQuimby claimed that disease came from false belief and could be cured by changing the patient's thinking. Mary consulted him from 1862. He died in January 1866. A few weeks later, on February 1, Mary Patterson, 44, slipped on an icy sidewalk in Lynn, near Boston. Carried into a manufacturer's house, half unconscious, she was given remedies every fifteen minutes by Dr. Alvin Cushing, who came back at midnight. The next day she insisted on going home, lying in a sleigh under blankets.\n\nTwo weeks after the fall, she wrote to Julius Dresser, a former Quimby patient. She had got out of bed after two days, she said, but feared her old spinal trouble was coming back. She asked him to treat her by Quimby's method. She was, she wrote, \"slowly failing.\"\n\nIn 1871 a man from Lynn asked what her method could do for sprains and broken bones. She answered with the same fall: the doctor had judged her injury incurable, and she rose on the third day. She did not yet link that cure to her discovery.\n\n━━━━━━━━━━\n\nHer 1875 book, Science and Health, claims that only Spirit, God, is real and that sickness is an error of thought. Its account of her discovery does not mention the fall. It describes years of dyspepsia treated with starvation diets: one thin slice of bread a day, and no water. Then she understood that suffering was \"a belief,\" and she dated her discovery to 1864.\n\nLater she gave other dates: 1853, then 1844, then 1866, the date her church keeps. Each new date answered a charge that she owed everything to Quimby. In 1883 Dresser wrote to a Boston paper that Quimby began this science, and she moved her date back to 1853. In 1887 he said it again in a lecture. Her answer: 1844.\n\nIn her 1891 autobiography the fall became an instant cure from an injury \"that neither medicine nor surgery could reach.\" For her, it was the \"falling apple\" of revelation.\n\n━━━━━━━━━━\n\nIn 1877 she married one of her students and became Mary Baker G. Eddy. In 1879 she founded the Church of Christ, Scientist, in Boston. In 1881 she was ordained a pastor and opened a paid school to train healers. By the end of 1903 there were 596 branch churches, mostly in the United States and some in Canada and Britain. In 1895 she abolished human preachers. The Bible and her own book, read aloud each Sunday, became the \"pastor.\" In June 1906 the vast extension of the Mother Church opened in Boston. A wire report said 30,000 people came.\n\n━━━━━━━━━━\n\nAround 1900 she was one of the best-known women in America, living in seclusion near Concord, New Hampshire. In October 1906 a New York paper claimed she was dying of cancer and that a stand-in rode in her carriage. Concord's mayor denied it. In 1907 a famous writer published a book attacking her. McClure's magazine ran an investigation that included a sworn statement from Dr. Cushing. He said he had treated her until February 13, never predicted her death, and never heard her speak of a miracle. That same year her son went to court to take control of her fortune, calling her too old and too ill. The case was dropped.\n\n━━━━━━━━━━\n\nShe died on December 3, 1910, at her home in Chestnut Hill, near Boston, aged 89. Her will left about two million dollars in personal property. Her son received a bequest, and each of her five grandchildren received ten thousand dollars. A hundred thousand went to the Mother Church's board to teach poor members for free. The rest went to the Mother Church \"to promote and extend the religion of Christian Science.\" She named no successor. A former student, expelled in 1909, was presented by some papers as a rival heir. She had claimed she would never die, and she died in 1928. Her followers now say the church is run by a board of directors, under the founder's manual.\n\nThe Mother Church still stands in Boston. So does the daily she founded in 1908, The Christian Science Monitor, which has won several Pulitzer Prizes. Her church's refusal of medicine brought many lawsuits in the twentieth century, especially after untreated children died. As early as 1902, she had told followers to stop treating contagious diseases until the public understood the method better.\n\nWithout a diploma or money, at a time when American women did not vote, she built a church that spread across several continents. And that February night in 1866 is still told two ways.\n\n━━━━━━━━━━\n\nSources: M. B. Eddy, Science and Health (final edition); G. Milmine, The Life of Mary Baker G. Eddy (1909), quoting the 1866 letter and Dr. Cushing's 1907 affidavit; New Zealand press 1906-1913 (Papers Past).\nImage: portrait of Mary Baker Eddy, published 1916, Library of Congress, public domain (Wikimedia Commons)."
+  "methode": "Les faits du récit viennent de documents d'époque lus : le livre de Mary Baker Eddy, Science and Health, l'enquête de Georgine Milmine (1907-1909), qui transcrit des lettres de 1866 et 1871 et la déclaration sous serment du médecin de 1907, et des dépêches de presse de 1906 à 1913 conservées par la Bibliothèque nationale de Nouvelle-Zélande. Le contexte général s'appuie sur des connaissances de référence. Quand les sources se contredisent, l'article le dit.",
+  "sections": [
+    {
+      "titre": "Une femme malade consulte un guérisseur du Maine",
+      "paragraphes": [
+        "Mary Baker est née en 1821 dans le New Hampshire, la dernière de six enfants d'un fermier. Sa santé est mauvaise depuis l'enfance, et elle se mariera trois fois. Son premier mari meurt peu après les noces, et elle ne peut pas élever seule son fils unique.",
+        "En 1866, Mary, épouse d'un dentiste, souffre du dos depuis des années. Les États-Unis sortent à peine de la guerre de Sécession, qui a fait plus de 600 000 morts. On saigne les malades, on donne du mercure ou de l'opium.",
+        "Quimby est un guérisseur de Portland, dans le Maine, ancien horloger passé par le magnétisme. Il affirme que la maladie naît d'une croyance fausse, et qu'on la guérit en changeant la pensée du malade. Mary le consulte à partir de 1862. Quimby meurt en janvier 1866.",
+        "Le docteur Alvin Cushing, médecin de Lynn, pratique l'homéopathie, une médecine de remèdes très dilués, alors à la mode. Quelques semaines après la mort de Quimby, le 1er février 1866, Mary Patterson, 44 ans, glisse sur un trottoir gelé de Lynn, près de Boston.",
+        "On la porte chez un industriel du coin, à moitié inconsciente. Le docteur Cushing lui donne des remèdes toutes les quinze minutes, puis revient à minuit. Le lendemain, elle exige d'être ramenée chez elle, allongée dans un traîneau, sous des couvertures."
+      ]
+    },
+    {
+      "titre": "En 1866 elle écrit qu'elle décline, en 1871 qu'elle s'est relevée",
+      "paragraphes": [
+        "Deux semaines plus tard, Mary écrit à Dresser, ancien patient de Quimby. Elle dit s'être relevée de son lit au bout de deux jours, mais craindre le retour de son vieux mal de dos.",
+        "Elle lui demande de la soigner par la méthode de Quimby. Elle ajoute qu'elle « décline lentement ».",
+        "En 1871, un habitant de Lynn lui demande ce que sa méthode peut faire pour les entorses et les fractures. Elle répond en reprenant la même chute : le médecin avait jugé sa blessure incurable, et elle s'était levée le troisième jour. Elle ne relie pas encore cette guérison à sa découverte.",
+        "Plus tard, son Église ajoute des détails : les médecins lui auraient donné trois jours à vivre. Le troisième jour, elle aurait ouvert sa Bible sur le passage du paralytique, puis se serait levée, guérie.",
+        "Les deux camps ont intérêt à leur version. Ses fidèles tiennent au miracle, et ses adversaires veulent montrer que tout vient de Quimby."
+      ]
+    },
+    {
+      "titre": "Un livre de 1875 raconte une autre découverte",
+      "paragraphes": [
+        "Après 1866, la vie de Mary reste instable. Elle se sépare de son mari, loge chez les uns et les autres, et enseigne sa méthode à quelques élèves contre paiement.",
+        "En 1875 paraît son livre, Science and Health, « Science et santé ». Elle y soutient que seul l'Esprit, Dieu, est réel, et que la maladie est une erreur de la pensée.",
+        "Sa première édition ne parle pas de la chute. Elle raconte une longue dyspepsie, soignée depuis l'enfance par des régimes de famine : une tranche de pain par jour, sans eau. Un jour, elle comprend que la souffrance est « une croyance », et elle guérit. Elle date alors sa découverte de 1864.",
+        "Chaque nouvelle date répond à une accusation : avoir tout pris à Quimby. En 1883, Julius Dresser écrit à un journal de Boston que Quimby est à l'origine de cette science. Elle recule alors sa date à 1853. En 1887, il le répète dans une conférence, et elle répond : 1844.",
+        "En 1891, son autobiographie fait de sa chute une guérison immédiate d'une blessure « que ni la médecine ni la chirurgie ne pouvaient atteindre ». Pour elle, ce fut sa « pomme qui tombe », le moment de la révélation."
+      ]
+    },
+    {
+      "titre": "Une Église fondée à Boston, qui s'étend vite",
+      "paragraphes": [
+        "Mary Baker G. Eddy, c'est le nom qu'elle prend en 1877, en épousant un de ses élèves. En 1879, elle fonde à Boston l'Église du Christ, Scientiste. En 1881, elle est ordonnée pasteure et ouvre une école payante pour former des guérisseurs.",
+        "Le mouvement grandit vite, avec une promesse simple : guérir sans médecin, par la prière et la lecture. Fin 1903, il compte 596 Églises filiales, presque toutes aux États-Unis, mais aussi au Canada et en Grande-Bretagne.",
+        "En 1895, elle supprime les prédicateurs humains. Le « pasteur » sera désormais la Bible et son propre livre, lus à voix haute chaque dimanche. Un manuel qu'elle rédige fixe toutes les règles.",
+        "En juin 1906, l'extension de l'Église mère est inaugurée à Boston, devant 30 000 fidèles. Retirée près de Concord, elle n'y assiste pas."
+      ]
+    },
+    {
+      "titre": "La presse la dit mourante, et son fils veut lui prendre sa fortune",
+      "paragraphes": [
+        "Vers 1900, Mary est l'une des femmes les plus connues d'Amérique. Elle vit retirée près de Concord, au New Hampshire, et dirige son Église par lettres. Aucun auteur américain ne gagne autant avec ses livres.",
+        "En octobre 1906, un grand journal de New York affirme qu'elle est mourante d'un cancer. Une autre femme, dit-il, se fait passer pour elle pendant ses promenades en voiture. Le maire de Concord dément aussitôt.",
+        "Les attaques se multiplient. En 1907, Mark Twain publie un livre contre elle. La revue McClure's lance une longue enquête, qui rassemble lettres et témoignages.",
+        "Le docteur Cushing, son médecin, déclare sous serment l'avoir soignée plusieurs fois jusqu'au 13 février, sans jamais avoir annoncé sa mort. Il ajoute qu'elle ne lui a jamais parlé d'une guérison miraculeuse.",
+        "La même année, son fils et d'autres proches saisissent la justice pour lui retirer la gestion de sa fortune. Ils la disent trop âgée et trop malade. La procédure est abandonnée en 1907."
+      ]
+    },
+    {
+      "titre": "Mary Baker Eddy meurt en 1910, sans successeur",
+      "paragraphes": [
+        "Elle meurt le 3 décembre 1910 dans sa maison de Chestnut Hill, près de Boston, à l'âge de 89 ans. Son testament laisse environ deux millions de dollars de biens personnels.",
+        "Son fils reçoit un legs, et chacun de ses cinq petits-enfants reçoit dix mille dollars. Cent mille dollars vont au conseil de l'Église mère, pour l'instruction gratuite des fidèles pauvres. Le reste revient enfin à l'Église mère, « pour promouvoir et étendre la religion de la Science chrétienne ».",
+        "Elle n'a désigné aucun successeur. Une ancienne élève, exclue en 1909, passe pour une prétendante. Cette élève soutenait qu'elle ne mourrait jamais, et elle meurt en 1928.",
+        "Les fidèles répondent que l'Église est désormais dirigée par un conseil d'administration, selon le manuel de la fondatrice. L'Église mère de Boston existe toujours. Son quotidien, The Christian Science Monitor, fondé en 1908, a reçu plusieurs prix Pulitzer.",
+        "Le refus des médicaments a valu à l'Église de nombreux procès au XXe siècle, notamment après la mort d'enfants non soignés. Dès 1902, la fondatrice avait demandé à ses fidèles de ne pas traiter les maladies contagieuses, tant que le public ne comprendrait pas mieux leur méthode.",
+        "Sans diplôme ni fortune, à une époque où les femmes ne votent pas aux États-Unis, elle a fondé une Église présente sur plusieurs continents. Et le soir de février 1866 reste raconté de deux façons."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "La source principale côté Eddy est son propre livre, Science and Health, dans son édition définitive (texte de 1906 à 1910), et son autobiographie Retrospection and Introspection (1891). Ce sont des textes de croyante qui racontent sa découverte après coup.",
+        "Le récit critique vient de Georgine Milmine, The Life of Mary Baker G. Eddy (1909), d'abord paru dans McClure's. L'enquête est hostile, mais elle cite des documents datés : la lettre à Dresser de février 1866, la lettre à W. W. Wright de 1871, la première édition de 1875 et l'affidavit du docteur Cushing de 1907. Ces pièces ne sont connues ici que par sa transcription.",
+        "La presse néo-zélandaise (1906-1913) reprend les dépêches américaines : rumeur de 1906, procès de 1907, mort et testament. Ces dépêches se contredisent parfois : l'une date la fondation de l'Église de 1879, une autre de 1871.",
+        "Une partie du contexte (guerre de Sécession, médecine de l'époque, fondation du Monitor, procès du XXe siècle) relève des connaissances de référence, pas des documents lus."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+        "– Les lettres et la déclaration de Cushing sont citées dans leurs grandes lignes. Ce qui est supposé : la fidélité des extraits. Raisonnement : une enquête hostile donne des pièces datées qui s'accordent entre elles ; le choix des extraits a pu servir l'accusation, mais l'écart avec les versions ultérieures reste net. Appui : la chute du 1er février 1866, la lettre à Dresser et le récit de 1871.\n– La première édition de 1875 ancrait la découverte en 1864. Ce qui est supposé : le contenu de la première édition. Raisonnement : l'auteur recule sa date de 1864 à 1853, puis à 1844, chaque fois qu'on l'accuse d'avoir emprunté à Quimby ; cette progression suppose que la première version était datée de 1864. Appui : l'extrait de la dyspepsie et les accusations de Dresser en 1883 et 1887.\n– L'Église a été fondée en 1879, non en 1871. Ce qui est supposé : la date de fondation. Raisonnement : en 1871, Mary Baker Eddy n'a ni livre ni Église, seulement quelques élèves ; le livre date de 1875 et la fondation de 1879, dans l'ordre naturel des étapes. Appui : le livre de 1875, l'école ouverte en 1881 et la date de 1871 sans doute confondue avec le début de son enseignement.\n– Mary Baker Eddy n'a pas assisté à l'inauguration de 1906. Ce qui est supposé : son absence. Raisonnement : âgée et retirée près de Concord, elle dirige son Église par lettres ; sa présence devant des milliers de fidèles aurait contredit cette vie de retrait. Appui : son mode de direction par lettres et sa vie retirée."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Science and Health with Key to the Scriptures (édition définitive)",
+      "auteur": "Mary Baker Eddy",
+      "date": "1875, texte définitif 1906-1910",
+      "bibliotheque": "Internet Archive",
+      "cote": "sciencehealthwi000eddy",
+      "langue": "anglais",
+      "url": "https://archive.org/details/sciencehealthwi000eddy"
+    },
+    {
+      "titre": "The Life of Mary Baker G. Eddy and the History of Christian Science (chap. V : lettre à J. Dresser de 1866, lettre à W. W. Wright de 1871, extrait de l'édition de 1875, affidavit d'A. M. Cushing de 1907)",
+      "auteur": "Georgine Milmine",
+      "date": "1907-1909",
+      "bibliotheque": "Wikisource (en)",
+      "cote": "The Life of Mary Baker G. Eddy/Chapter 05",
+      "langue": "anglais",
+      "url": "https://en.wikisource.org/wiki/The_Life_of_Mary_Baker_G._Eddy/Chapter_05"
+    },
+    {
+      "titre": "« America's Female Pope » (dépêche de New York, 29 octobre 1906)",
+      "auteur": "Poverty Bay Herald",
+      "date": "30 octobre 1906",
+      "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
+      "cote": "PBH19061030.2.32",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/PBH19061030.2.32"
+    },
+    {
+      "titre": "« An Official Denial »",
+      "auteur": "Wairarapa Daily Times",
+      "date": "30 octobre 1906",
+      "bibliotheque": "Papers Past",
+      "cote": "WDT19061030.2.16.2",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19061030.2.16.2"
+    },
+    {
+      "titre": "« Christen Science » (dédicace de l'Église mère)",
+      "auteur": "Marlborough Express",
+      "date": "13 juin 1906",
+      "bibliotheque": "Papers Past",
+      "cote": "MEX19060613.2.27",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/MEX19060613.2.27"
+    },
+    {
+      "titre": "« Mrs. Eddy » (procès de 1907)",
+      "auteur": "Taranaki Herald",
+      "date": "23 août 1907",
+      "bibliotheque": "Papers Past",
+      "cote": "TH19070823.2.33",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TH19070823.2.33"
+    },
+    {
+      "titre": "« Mrs Mary Baker Eddy » (annonce du décès)",
+      "auteur": "Wairarapa Daily Times",
+      "date": "6 décembre 1910",
+      "bibliotheque": "Papers Past",
+      "cote": "WDT19101206.2.28.1",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/WDT19101206.2.28.1"
+    },
+    {
+      "titre": "« Mrs Mary Baker Eddy. Christian Science Leader » (nécrologie reprise du Monitor)",
+      "auteur": "Marlborough Express",
+      "date": "12 janvier 1911",
+      "bibliotheque": "Papers Past",
+      "cote": "MEX19110112.2.3",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/MEX19110112.2.3"
+    },
+    {
+      "titre": "« Mrs. Eddy's Will »",
+      "auteur": "Northern Advocate",
+      "date": "1er mars 1911",
+      "bibliotheque": "Papers Past",
+      "cote": "NA19110301.2.3",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/NA19110301.2.3"
+    },
+    {
+      "titre": "« Mrs. Eddy » (A. G. Stephens)",
+      "auteur": "Evening Post (Wellington)",
+      "date": "6 avril 1910",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19100406.2.38",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19100406.2.38"
+    },
+    {
+      "titre": "« Mrs. Stetson Dead »",
+      "auteur": "Evening Post (Wellington)",
+      "date": "27 novembre 1928",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19281127.2.46",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19281127.2.46"
+    },
+    {
+      "titre": "« The Christian Science Church » (lettre au rédacteur)",
+      "auteur": "Colonist (Nelson)",
+      "date": "19 août 1913",
+      "bibliotheque": "Papers Past",
+      "cote": "TC19130819.2.40.2",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TC19130819.2.40.2"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Les lettres de 1866 et de 1871 et la déclaration sous serment du docteur Cushing sont-elles citées fidèlement ?",
+      "reponse": "Très probablement, dans leurs grandes lignes. L'enquête qui les cite est hostile à Mary Baker Eddy, mais elle donne des pièces datées, avec leurs dates, noms et lieux, qui s'accordent entre elles : la chute du 1er février 1866, la lettre où elle dit « décliner lentement » et le récit de 1871. Le choix des extraits a pu servir l'accusation, mais l'écart avec ses versions ultérieures reste net.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que disait exactement la première édition de Science and Health en 1875 sur sa guérison ?",
+      "reponse": "Elle racontait une longue dyspepsie et une guérison soudaine, sans chute dans la glace, avec une découverte datée de 1864. L'extrait cité par l'enquête hostile concorde avec la façon dont l'auteur recule ensuite sa date, de 1864 à 1853 puis à 1844, au fil des accusations d'avoir emprunté à Quimby. Cette progression est logique si la première version était ancrée en 1864.",
+      "nature": "deduction"
+    },
+    {
+      "question": "L'Église du Christ, Scientiste, a-t-elle été fondée en 1879 ou en 1871 ?",
+      "reponse": "En 1879. L'année 1871 est trop tôt : Mary Baker Eddy n'a alors ni livre, ni Église, seulement quelques élèves qu'elle instruit contre paiement. Son livre paraît en 1875 et l'Église est fondée à Boston en 1879, ce qui suit l'ordre naturel des étapes. La date de 1871 vient sans doute d'une confusion avec le début de son enseignement.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Mary Baker Eddy était-elle présente à l'inauguration de l'extension de l'Église mère en juin 1906 ?",
+      "reponse": "Très probablement non. Âgée de plus de quatre-vingts ans, elle vit retirée près de Concord et dirige son Église par lettres, loin de Boston. Une présence en personne devant des milliers de fidèles aurait contredit cette vie de retrait, et l'on aurait su l'y voir.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quel écrivain célèbre a publié un livre contre Mary Baker Eddy en 1907 ?",
+      "reponse": "Mark Twain. Plusieurs journaux néo-zélandais de mai et juin 1907, dont l'Ashburton Guardian du 10 mai (Papers Past), annoncent son livre sur la Christian Science, qu'ils présentent comme une critique mordante de ce mouvement et de ses finances.",
+      "nature": "source"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 1er février 1866 : Mary Patterson tombe sur la glace près de Boston. Elle dira plus tard y avoir découvert la Science chrétienne, qui soigne par la prière. Son médecin jurera en 1907 qu'elle ne lui a jamais parlé de miracle.",
+  "tweetEn": "🏛️ HISTORY | On Feb. 1, 1866, Mary Patterson fell on the ice near Boston. She later said her recovery revealed Christian Science, a faith that heals by prayer. In 1907 her doctor swore she never spoke to him of a miracle.",
+  "tweetLong": "🏛️ HISTOIRE | Née en 1821 dans le New Hampshire, Mary Baker est malade depuis l'enfance. En 1862, elle consulte un guérisseur du Maine.\n\nMary Baker est née en 1821 dans le New Hampshire, la dernière de six enfants d'un fermier. Sa santé est mauvaise depuis l'enfance, et elle se mariera trois fois. Son premier mari meurt peu après les noces, et elle ne peut pas élever seule son fils unique.\n\nEn 1866, Mary, épouse d'un dentiste, souffre du dos depuis des années. Les États-Unis sortent à peine de la guerre de Sécession, qui a fait plus de 600 000 morts. On saigne les malades, on donne du mercure ou de l'opium.\n\nQuimby est un guérisseur de Portland, dans le Maine, ancien horloger passé par le magnétisme. Il affirme que la maladie naît d'une croyance fausse, et qu'on la guérit en changeant la pensée du malade. Mary le consulte à partir de 1862. Quimby meurt en janvier 1866.\n\nLe docteur Alvin Cushing, médecin de Lynn, pratique l'homéopathie, une médecine de remèdes très dilués, alors à la mode. Quelques semaines après la mort de Quimby, le 1er février 1866, Mary Patterson, 44 ans, glisse sur un trottoir gelé de Lynn, près de Boston.\n\nOn la porte chez un industriel du coin, à moitié inconsciente. Selon le docteur Cushing, il lui donne des remèdes toutes les quinze minutes, puis revient à minuit. Le lendemain, elle exige d'être ramenée chez elle, allongée dans un traîneau, sous des couvertures.\n\n━━━━━━━━━━\n\nDeux semaines plus tard, Mary écrit à Dresser, ancien patient de Quimby. Elle dit s'être relevée de son lit au bout de deux jours, mais craindre le retour de son vieux mal de dos.\n\nElle lui demande de la soigner par la méthode de Quimby. Elle ajoute qu'elle « décline lentement ».\n\nEn 1871, un habitant de Lynn lui demande ce que sa méthode peut faire pour les entorses et les fractures. Elle répond en reprenant la même chute : le médecin avait jugé sa blessure incurable, et elle s'était levée le troisième jour. Elle ne relie pas encore cette guérison à sa découverte.\n\nPlus tard, une brochure de son Église ajoute des détails : les médecins lui auraient donné trois jours à vivre. Le troisième jour, elle aurait ouvert sa Bible sur le passage du paralytique, puis se serait levée, guérie.\n\nLes deux camps ont intérêt à leur version. Ses fidèles tiennent au miracle, et ses adversaires veulent montrer que tout vient de Quimby.\n\n━━━━━━━━━━\n\nAprès 1866, la vie de Mary reste instable. Elle se sépare de son mari, loge chez les uns et les autres, et enseigne sa méthode à quelques élèves contre paiement.\n\nEn 1875 paraît son livre, Science and Health, « Science et santé ». Elle y soutient que seul l'Esprit, Dieu, est réel, et que la maladie est une erreur de la pensée.\n\nSa première édition ne parle pas de la chute. Elle raconte une longue dyspepsie, soignée depuis l'enfance par des régimes de famine : une tranche de pain par jour, sans eau. Un jour, elle comprend que la souffrance est « une croyance », et elle guérit. Elle date alors sa découverte de 1864.\n\nChaque nouvelle date répond à une accusation : avoir tout pris à Quimby. En 1883, Julius Dresser écrit à un journal de Boston que Quimby est à l'origine de cette science. Elle recule alors sa date à 1853. En 1887, il le répète dans une conférence, et elle répond : 1844.\n\nEn 1891, son autobiographie fait de sa chute une guérison immédiate d'une blessure « que ni la médecine ni la chirurgie ne pouvaient atteindre ». Pour elle, ce fut sa « pomme qui tombe », le moment de la révélation.\n\n━━━━━━━━━━\n\nMary Baker G. Eddy, c'est le nom qu'elle prend en 1877, en épousant un de ses élèves. En 1879, elle fonde à Boston l'Église du Christ, Scientiste. En 1881, elle est ordonnée pasteure et ouvre une école payante pour former des guérisseurs.\n\nLe mouvement grandit vite, avec une promesse simple : guérir sans médecin, par la prière et la lecture. Fin 1903, il compte 596 Églises filiales, presque toutes aux États-Unis, mais aussi au Canada et en Grande-Bretagne.\n\nEn 1895, elle supprime les prédicateurs humains. Le « pasteur » sera désormais la Bible et son propre livre, lus à voix haute chaque dimanche. Un manuel qu'elle rédige fixe toutes les règles.\n\nEn juin 1906, l'extension de l'Église mère est inaugurée à Boston. Une dépêche parle de 30 000 fidèles venus y assister.\n\n━━━━━━━━━━\n\nVers 1900, Mary est l'une des femmes les plus connues d'Amérique. Elle vit retirée près de Concord, au New Hampshire, et dirige son Église par lettres. Un journaliste écrit en 1910 qu'aucun auteur américain ne gagne autant avec ses livres.\n\nEn octobre 1906, un grand journal de New York affirme qu'elle est mourante d'un cancer. Une autre femme, dit-il, se fait passer pour elle pendant ses promenades en voiture. Le maire de Concord dément aussitôt.\n\nLes attaques se multiplient. En 1907, un écrivain célèbre publie un livre contre elle. La revue McClure's lance une longue enquête, qui rassemble lettres et témoignages.\n\nCette enquête contient la déclaration sous serment du docteur Cushing, son médecin. Il affirme l'avoir soignée plusieurs fois jusqu'au 13 février, sans jamais avoir annoncé sa mort. Il ajoute qu'elle ne lui a jamais parlé d'une guérison miraculeuse.\n\nLa même année, son fils et d'autres proches saisissent la justice pour lui retirer la gestion de sa fortune. Ils la disent trop âgée et trop malade. La procédure est abandonnée en 1907.\n\n━━━━━━━━━━\n\nElle meurt le 3 décembre 1910 dans sa maison de Chestnut Hill, près de Boston, à l'âge de 89 ans. Son testament laisse environ deux millions de dollars de biens personnels.\n\nSon fils reçoit un legs, et chacun de ses cinq petits-enfants reçoit dix mille dollars. Cent mille dollars vont au conseil de l'Église mère, pour l'instruction gratuite des fidèles pauvres. Le reste revient enfin à l'Église mère, « pour promouvoir et étendre la religion de la Science chrétienne ».\n\nElle n'a désigné aucun successeur. Une ancienne élève, exclue en 1909, est présentée par une partie de la presse comme une prétendante. Cette élève soutenait qu'elle ne mourrait jamais, et elle meurt en 1928.\n\nLes fidèles répondent que l'Église est désormais dirigée par un conseil d'administration, selon le manuel de la fondatrice. L'Église mère de Boston existe toujours. Son quotidien, The Christian Science Monitor, fondé en 1908, a reçu plusieurs prix Pulitzer.\n\nLe refus des médicaments a valu à l'Église de nombreux procès au XXe siècle, notamment après la mort d'enfants non soignés. Dès 1902, la fondatrice avait demandé à ses fidèles de ne pas traiter les maladies contagieuses, tant que le public ne comprendrait pas mieux leur méthode.\n\nSans diplôme ni fortune, à une époque où les femmes ne votent pas aux États-Unis, elle a fondé une Église présente sur plusieurs continents. Et le soir de février 1866 reste raconté de deux façons.\n\n━━━━━━━━━━\n\nSources : M. B. Eddy, Science and Health (éd. définitive) ; G. Milmine, The Life of Mary Baker G. Eddy (1909), qui cite la lettre de 1866 et l'affidavit Cushing de 1907 ; presse néo-zélandaise 1906-1913 (Papers Past).\nImage : portrait de Mary Baker Eddy, publié en 1916, Library of Congress, domaine public (Wikimedia Commons).",
+  "tweetLongEn": "🏛️ HISTORY | Born in New Hampshire in 1821, Mary Baker has been sickly since childhood. In 1862 she consults a healer in Maine.\n\nMary Baker was born in New Hampshire in 1821, the youngest of six children of a farmer. She was sickly from childhood and married three times. By 1866 she was a dentist's wife with years of back pain. America had only just emerged from the Civil War, with more than 600,000 dead. Doctors still bled patients and prescribed mercury and opium.\n\nQuimby claimed that disease came from false belief and could be cured by changing the patient's thinking. Mary consulted him from 1862. He died in January 1866. A few weeks later, on February 1, Mary Patterson, 44, slipped on an icy sidewalk in Lynn, near Boston. Carried into a manufacturer's house, half unconscious, she was given remedies every fifteen minutes by Dr. Alvin Cushing, who came back at midnight. The next day she insisted on going home, lying in a sleigh under blankets.\n\nTwo weeks after the fall, she wrote to Julius Dresser, a former Quimby patient. She had got out of bed after two days, she said, but feared her old spinal trouble was coming back. She asked him to treat her by Quimby's method. She was, she wrote, \"slowly failing.\"\n\nIn 1871 a man from Lynn asked what her method could do for sprains and broken bones. She answered with the same fall: the doctor had judged her injury incurable, and she rose on the third day. She did not yet link that cure to her discovery.\n\n━━━━━━━━━━\n\nHer 1875 book, Science and Health, claims that only Spirit, God, is real and that sickness is an error of thought. Its account of her discovery does not mention the fall. It describes years of dyspepsia treated with starvation diets: one thin slice of bread a day, and no water. Then she understood that suffering was \"a belief,\" and she dated her discovery to 1864.\n\nLater she gave other dates: 1853, then 1844, then 1866, the date her church keeps. Each new date answered a charge that she owed everything to Quimby. In 1883 Dresser wrote to a Boston paper that Quimby began this science, and she moved her date back to 1853. In 1887 he said it again in a lecture. Her answer: 1844.\n\nIn her 1891 autobiography the fall became an instant cure from an injury \"that neither medicine nor surgery could reach.\" For her, it was the \"falling apple\" of revelation.\n\n━━━━━━━━━━\n\nIn 1877 she married one of her students and became Mary Baker G. Eddy. In 1879 she founded the Church of Christ, Scientist, in Boston. In 1881 she was ordained a pastor and opened a paid school to train healers. By the end of 1903 there were 596 branch churches, mostly in the United States and some in Canada and Britain. In 1895 she abolished human preachers. The Bible and her own book, read aloud each Sunday, became the \"pastor.\" In June 1906 the vast extension of the Mother Church opened in Boston. A wire report said 30,000 people came.\n\n━━━━━━━━━━\n\nAround 1900 she was one of the best-known women in America, living in seclusion near Concord, New Hampshire. In October 1906 a New York paper claimed she was dying of cancer and that a stand-in rode in her carriage. Concord's mayor denied it. In 1907 a famous writer published a book attacking her. McClure's magazine ran an investigation that included a sworn statement from Dr. Cushing. He said he had treated her until February 13, never predicted her death, and never heard her speak of a miracle. That same year her son went to court to take control of her fortune, calling her too old and too ill. The case was dropped.\n\n━━━━━━━━━━\n\nShe died on December 3, 1910, at her home in Chestnut Hill, near Boston, aged 89. Her will left about two million dollars in personal property. Her son received a bequest, and each of her five grandchildren received ten thousand dollars. A hundred thousand went to the Mother Church's board to teach poor members for free. The rest went to the Mother Church \"to promote and extend the religion of Christian Science.\" She named no successor. A former student, expelled in 1909, was presented by some papers as a rival heir. She had claimed she would never die, and she died in 1928. Her followers now say the church is run by a board of directors, under the founder's manual.\n\nThe Mother Church still stands in Boston. So does the daily she founded in 1908, The Christian Science Monitor, which has won several Pulitzer Prizes. Her church's refusal of medicine brought many lawsuits in the twentieth century, especially after untreated children died. As early as 1902, she had told followers to stop treating contagious diseases until the public understood the method better.\n\nWithout a diploma or money, at a time when American women did not vote, she built a church that spread across several continents. And that February night in 1866 is still told two ways.\n\n━━━━━━━━━━\n\nSources: M. B. Eddy, Science and Health (final edition); G. Milmine, The Life of Mary Baker G. Eddy (1909), quoting the 1866 letter and Dr. Cushing's 1907 affidavit; New Zealand press 1906-1913 (Papers Past).\nImage: portrait of Mary Baker Eddy, published 1916, Library of Congress, public domain (Wikimedia Commons)."
 }

@@ -1,135 +1,166 @@
 {
- "id": "marie-de-medicis",
- "titre": "La reine qui s'évada par la fenêtre",
- "chapeau": "Florentine devenue reine de France, régente après l'assassinat d'Henri IV, Marie de Médicis a gouverné le royaume sept ans avant d'être chassée par son propre fils. Évasion nocturne, guerres familiales, journée des Dupes : voici son histoire, racontée par trois mémorialistes du XVIIe siècle, et le monde qui l'explique.",
- "annee": 1617,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Peter_Paul_Rubens_-_Marie_de_M%C3%A9dici%2C_Queen_of_France_-_WGA20364.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Marie_de_M%C3%A9dici,_Queen_of_France_-_WGA20364.jpg",
-  "credit": "Pierre Paul Rubens (1577-1640), Portrait de Marie de Médicis, vers 1622, Madrid, musée du Prado (Web Gallery of Art, via Wikimedia Commons)",
-  "licence": "Domaine public",
-  "alt": "Portrait peint : une femme d'une cinquantaine d'années, vêtue de noir, porte une immense collerette de dentelle blanche et un collier de perles, les mains croisées devant elle."
- },
- "methode": "Les faits du récit viennent de trois mémoires du XVIIe siècle lus dans leurs éditions numérisées : ceux de Richelieu (Gallica), de Fontenay-Mareuil (Gallica) et le Journal de Bassompierre (Internet Archive). Le contexte général (assassinat d'Henri IV, Ponts-de-Cé, palais du Luxembourg, cycle de Rubens, Fronde, exil et mort à Cologne) s'appuie sur des connaissances de référence bien établies. Quand les textes divergent, l'article le dit.",
- "sections": [
-  {
-   "titre": "Une Florentine épouse un roi endetté, puis le roi est poignardé",
-   "paragraphes": [
-    "Marie naît à Florence en 1575, fille du grand-duc de Toscane. Les Médicis sont des banquiers devenus princes.",
-    "En 1600, elle épouse le roi de France, Henri IV, qui a quarante-sept ans. Elle apporte une grosse dot, le roi a des dettes. Elle a vingt-cinq ans, soit vingt-deux de moins que lui. Il est populaire et collectionne les maîtresses, ce qui pèse sur le couple.",
-    "Leur fils Louis, le futur Louis XIII, naît en 1601. Enfant timide, il grandit en se sentant écarté du pouvoir par sa mère.",
-    "Au printemps 1610, Henri IV prépare une grande guerre aux frontières. Avant de partir, il décide de faire de sa femme une régente, avec un conseil de ministres. Elle gouvernera pendant toute son absence. Un jeune page de la cour le raconte dans ses Mémoires.",
-    "Pour lui donner plus d'autorité, il la fait couronner à Saint-Denis, l'abbaye des rois, le 13 mai 1610. Le lendemain, 14 mai, Henri IV est poignardé dans son carrosse. Le meurtrier, un catholique exalté, frappe rue de la Ferronnerie, à Paris.",
-    "Le jour même de l'assassinat, le parlement de Paris déclare Marie régente de France. C'est la plus haute cour de justice du royaume. Son fils, le futur Louis XIII, n'a encore que huit ans.",
-    "Si le roi meurt avant que son fils ait treize ans, le pouvoir revient à un régent. Ce régent est presque toujours la reine mère. Elle devait gouverner seulement pendant l'absence du roi. Désormais, elle gouverne pour de bon, à la place de son fils encore mineur."
-   ]
+  "id": "marie-de-medicis",
+  "titre": "La reine qui s'évada par la fenêtre",
+  "chapeau": "Florentine devenue reine de France, régente après l'assassinat d'Henri IV, Marie de Médicis a gouverné le royaume sept ans avant d'être chassée par son propre fils. Évasion nocturne, guerres familiales, journée des Dupes : voici son histoire, racontée par trois mémorialistes du XVIIe siècle, et le monde qui l'explique.",
+  "annee": 1617,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Peter_Paul_Rubens_-_Marie_de_M%C3%A9dici%2C_Queen_of_France_-_WGA20364.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Marie_de_M%C3%A9dici,_Queen_of_France_-_WGA20364.jpg",
+    "credit": "Pierre Paul Rubens (1577-1640), Portrait de Marie de Médicis, vers 1622, Madrid, musée du Prado (Web Gallery of Art, via Wikimedia Commons)",
+    "licence": "Domaine public",
+    "alt": "Portrait peint : une femme d'une cinquantaine d'années, vêtue de noir, porte une immense collerette de dentelle blanche et un collier de perles, les mains croisées devant elle."
   },
-  {
-   "titre": "Sept ans de régence avec un favori florentin",
-   "paragraphes": [
-    "La régente change de politique. Henri IV se méfiait beaucoup de l'Espagne. Marie s'en rapproche, et marie son fils à une infante espagnole en 1615.",
-    "Autour de la reine, deux Florentins prennent de l'importance : Concino Concini et sa femme. Sa femme, entrée toute jeune au service de la reine, a pris sur elle une grande influence.",
-    "Un témoin note que la régente donne à Concini « tout d'un coup » de quoi acheter le marquisat d'Ancre. Concini devient alors l'homme le plus puissant de toute la cour.",
-    "Les Grands, princes et ducs, veulent leur part. Déçus, ils prennent les armes contre la régente. Elle achète aussi la paix avec les Grands à coups de pensions.",
-    "En 1614, Louis XIII atteint officiellement sa majorité, mais sa mère et Concini continuent de gouverner. Le jeune roi a pourtant un ami : son maître de la fauconnerie, qui l'emmène chasser. C'est avec lui qu'il prépare sa revanche.",
-    "Vers 1616, un jeune évêque de Luçon, en Vendée, entre au service de la reine mère, qui gouverne. Il deviendra le cardinal de Richelieu."
-   ]
-  },
-  {
-   "titre": "Le matin du 24 avril 1617, le roi fait arrêter Concini",
-   "paragraphes": [
-    "Selon Richelieu, le complot reste secret plus de trois semaines. Le matin du 24 avril 1617, le capitaine des gardes aborde Concini sur le pont du Louvre. Il lui annonce qu'il l'arrête au nom du roi.",
-    "Concini n'a que le temps de répondre « Moi, prisonnier ! ». Trois coups de pistolet partent, et Concini tombe mort sur le pont du Louvre. Le roi paraît à sa fenêtre, et le Louvre crie « Vive le Roi ! ».",
-    "Louis XIII a quinze ans et vient de prendre le pouvoir par un meurtre. On retire aussitôt à la reine mère toutes ses propres gardes personnelles du corps. On mure des portes de son appartement. La femme de Concini est arrêtée, jugée, accusée entre autres de magie, et exécutée en juillet.",
-    "Marie part pour Blois « avec un extrême regret », selon un témoin de la cour. Officiellement, c'est une retraite. En réalité, elle est étroitement surveillée par des soldats."
-   ]
-  },
-  {
-   "titre": "De Blois à Loches, la fuite, puis la guerre contre le fils",
-   "paragraphes": [
-    "Depuis près de deux ans, la reine est enfermée à Blois. Richelieu, qui l'avait d'abord suivie, est éloigné. Selon ses Mémoires, elle craint d'être envoyée hors du royaume ou enfermée dans un couvent. Elle se décide à fuir.",
-    "Dans la nuit du 21 au 22 février 1619, elle a quarante-trois ans. Elle passe par une fenêtre du château de Blois, sur la Loire, et descend une échelle dans le noir.",
-    "En bas l'attendent une servante et un écuyer. Un carrosse, caché au-delà du pont, l'emmène aussitôt à Loches. Un vieux compagnon d'Henri IV l'y attend avec deux cents cavaliers.",
-    "De Loches, elle écrit au roi le 23 février. Elle dit avoir fui pour son « honneur », sa « liberté » et par crainte pour sa vie. Louis XIII l'apprend à la chasse, près de Saint-Germain-en-Laye.",
-    "Deux petites guerres opposent alors la mère et le fils, en 1619 et 1620. La seconde finit par une déroute des partisans de la reine aux Ponts-de-Cé, près d'Angers, en août 1620. Richelieu négocie alors la réconciliation."
-   ]
-  },
-  {
-   "titre": "Le retour au Conseil, puis le piège de novembre 1630",
-   "paragraphes": [
-    "Le compagnon de chasse du roi meurt en 1621. Marie revient au Conseil et pousse son protégé, Richelieu. Il devient cardinal en 1622. En 1624, il entre au Conseil du roi, où il prend vite la première place.",
-    "À Paris, elle se fait construire un palais à l'italienne, le Luxembourg, qui abrite aujourd'hui le Sénat. Elle commande aussi à un peintre flamand une série de vingt-quatre grands tableaux. Ils racontent sa vie, et on peut les voir au musée du Louvre.",
-    "Mais le cardinal lui échappe. Il mène une politique de fermeté contre l'Espagne catholique. Marie, attachée à l'alliance espagnole et aux dévots, catholiques intransigeants, finit par le détester.",
-    "Le maréchal de Bassompierre raconte la scène dans son journal. Selon lui, le dimanche 10 novembre 1630, Louis XIII s'enferme avec sa mère au Luxembourg. Il la prie d'attendre encore six semaines ou deux mois avant de rompre avec le cardinal.",
-    "Richelieu arrive. La porte est fermée. Il connaît les lieux et entre par une petite chapelle restée ouverte. Le roi, saisi, dit à sa mère : « Tout est perdu ; le voici. »",
-    "« Je m'assure que vous parliez de moi », lance le cardinal. La reine nie, puis avoue. Elle déclare, avec « grande aigreur », qu'elle ne veut plus se servir de lui.",
-    "Toute la cour croit Richelieu perdu. Le lendemain, le cardinal dit au courtisan : « Vous ne ferez plus de cas d'un défavorisé comme moi. »",
-    "Pourtant, le roi part pour Versailles, où il rejoint le cardinal et lui renouvelle sa confiance. Les dupes, ce sont ceux qui avaient cru à sa chute, et d'abord la reine mère."
-   ]
-  },
-  {
-   "titre": "L'exil jusqu'à Cologne, et ce qui reste",
-   "paragraphes": [
-    "En février 1631, la cour se rend à Compiègne. Le roi y presse sa mère de se réconcilier avec le cardinal. Elle refuse, « très entière et opiniâtre », note le courtisan.",
-    "Le 23 février, le roi quitte Compiègne et la laisse sur place, sous surveillance. Le soir même, le courtisan apprend à Paris que « la reine mère avait été arrêtée ».",
-    "En juillet 1631, Marie s'enfuit aux Pays-Bas espagnols, l'actuelle Belgique. Elle ne reverra jamais la France. Elle erre de cour en cour : en Angleterre, chez sa fille, reine d'Angleterre, puis à Cologne.",
-    "Elle meurt à Cologne le 3 juillet 1642, à soixante-sept ans, loin de ses enfants. Richelieu la suit dans la tombe cinq mois plus tard, et Louis XIII en mai 1643.",
-    "Le mariage espagnol de son fils a donné à la France la mère du roi qui lui succédera. Et c'est Marie qui a fait entrer Richelieu au pouvoir.",
-    "Une génération plus tard, une autre reine mère gouverne pour un roi enfant. Les Grands se révoltent de nouveau. On appelle cela la Fronde.",
-    "Au Louvre, les toiles du peintre la montrent triomphante. Elles sont peintes au moment même où elle allait tout perdre."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Trois mémorialistes ont été lus. Richelieu, dans ses Mémoires rédigés avec ses secrétaires, raconte la mort de Concini et l'évasion de Blois. Il était proche de la reine. Mais il écrit des années plus tard : une partie du texte n'est pas antérieure à 1625. Selon l'éditeur, des passages qui encadrent l'évasion reprennent un document écrit par un autre auteur, Cherré.",
-    "Le marquis de Fontenay-Mareuil, jeune page à la cour en 1610, décrit la régence. Il se montre très méfiant envers Leonora Galigaï. Le maréchal de Bassompierre est témoin direct de la journée des Dupes. Mais il en apprend le détail après coup, et jure ne s'être douté de rien.",
-    "Les dates varient. Bassompierre place la scène le dimanche 10 novembre 1630, mais beaucoup d'historiens retiennent le 11. La hauteur de l'échelle de Blois est sans doute grossie.",
-    "La fin de la vie de la reine, de 1631 à 1642, ne vient pas de documents d'époque. Elle repose sur les ouvrages de référence."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Mémoires du cardinal de Richelieu, t. II (1616-1619), éd. Société de l'histoire de France, 1908-1931",
-   "auteur": "Armand Jean du Plessis, cardinal de Richelieu (et ses secrétaires)",
-   "date": "rédigés vers 1630-1640",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k65646931",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k65646931/f200.item"
-  },
-  {
-   "titre": "Mémoires de messire du Val, marquis de Fontenay-Mareuil, t. 1 (Collection Petitot, t. 50-51, 1826)",
-   "auteur": "François Du Val, marquis de Fontenay-Mareuil",
-   "date": "XVIIe siècle",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k36404h",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k36404h/f46.item"
-  },
-  {
-   "titre": "Journal de ma vie, mémoires du maréchal de Bassompierre, t. IV, éd. Chantérac, 1870",
-   "auteur": "François de Bassompierre",
-   "date": "XVIIe siècle (journal tenu jusqu'en 1640)",
-   "bibliotheque": "Internet Archive",
-   "cote": "journaldemaviem04bassuoft",
-   "langue": "français",
-   "url": "https://archive.org/details/journaldemaviem04bassuoft"
-  }
- ],
- "inconnus": [
-  "La date exacte de la journée des Dupes : Bassompierre place la scène du Luxembourg le dimanche 10 novembre 1630 ; beaucoup d'historiens retiennent le 11.",
-  "La hauteur de la descente de Blois (« plus de six-vingts pieds » chez Richelieu) est très probablement exagérée.",
-  "Le récit de l'évasion dans les Mémoires de Richelieu est en partie emprunté à un mémoire d'un autre auteur, selon l'éditeur.",
-  "Les origines modestes de Leonora Galigaï (fille d'un artisan) ne reposent ici que sur Fontenay-Mareuil, qui écrit avec hostilité.",
-  "Le procès et l'exécution de Leonora Galigaï, les Ponts-de-Cé, la fuite de 1631 et la mort à Cologne (3 juillet 1642) n'ont pas été lus dans des documents d'époque ; ils relèvent des ouvrages de référence.",
-  "Le texte complet de la lettre de Loches du 23 février 1619 (publiée dans le Mercure françois) n'a pas été lu ; seul son résumé par Richelieu l'a été."
- ],
- "tweet": "🏛️ HISTOIRE | 1610 : Henri IV est assassiné, Marie de Médicis devient régente. 1617 : son fils Louis XIII fait tuer son favori Concini. 1619 : elle s'évade de Blois par une fenêtre. 1642 : elle meurt en exil à Cologne.",
- "tweetEn": "🏛️ HISTORY | In 1610 Henry IV was assassinated and Marie de' Medici became regent. In 1617 her son Louis XIII had her favorite, Concini, killed. In 1619 she escaped Blois through a window. She died in exile in Cologne in 1642.",
- "tweetLong": "Marie naît à Florence en 1575, fille du grand-duc de Toscane. Sa famille, les Médicis, est faite de banquiers devenus princes.\n\n━━━━━━━━━━\n\nUNE FLORENTINE ÉPOUSE UN ROI ENDETTÉ\n\nEn 1600, elle épouse Henri IV. Elle apporte une dot énorme, et le roi a des dettes.\n\nLeur fils Louis naît en 1601. Enfant timide, il grandit à l'écart du pouvoir.\n\n━━━━━━━━━━\n\nLE JOUR OÙ LE ROI EST POIGNARDÉ\n\nAu printemps 1610, Henri IV prépare une guerre. Avant de partir, il fait de sa femme une régente.\n\nLe 13 mai, il la fait couronner à Saint-Denis. Le lendemain, il est poignardé dans son carrosse, à Paris, par un catholique exalté.\n\nLe jour même, le parlement déclare Marie régente. Son fils a huit ans.\n\n━━━━━━━━━━\n\nSEPT ANS DE RÉGENCE AVEC UN FAVORI FLORENTIN\n\nConcino Concini devient l'homme le plus puissant de la cour. Sa femme a pris sur la reine une grande influence.\n\nLa régente lui donne « tout d'un coup » de quoi acheter le marquisat d'Ancre. Les Grands veulent leur part. Déçus, ils prennent les armes. La régente leur achète aussi la paix à coups de pensions.\n\nEn 1614, Louis XIII atteint sa majorité. Mais sa mère et Concini gouvernent toujours. Le jeune roi a pourtant un ami, son maître de la fauconnerie.\n\nVers 1616, un jeune évêque de Luçon entre au service de la reine. Il deviendra le cardinal de Richelieu.\n\n━━━━━━━━━━\n\nLE MATIN DU 24 AVRIL 1617\n\nLe capitaine des gardes aborde Concini sur le pont qui mène au Louvre, et l'arrête au nom du roi. « Moi, prisonnier ! », répond Concini. Trois coups de pistolet partent. Il tombe mort.\n\nLouis XIII a quinze ans, et il vient de prendre le pouvoir par un meurtre. Sa mère perd ses gardes. La femme de Concini est accusée de magie, entre autres, puis exécutée en juillet. Marie part pour Blois, « avec un extrême regret ».\n\n━━━━━━━━━━\n\nDE BLOIS À LOCHES\n\nDepuis près de deux ans, la reine est enfermée à Blois. Richelieu est éloigné. Elle craint d'être envoyée hors du royaume ou enfermée dans un couvent.\n\nDans la nuit du 21 au 22 février 1619, elle a quarante-trois ans. Elle passe par une fenêtre du château de Blois, sur la Loire, et descend une échelle dans le noir.\n\nEn bas l'attendent une servante et un écuyer. Un carrosse caché au-delà du pont l'emmène à Loches.\n\nElle dit avoir fui pour son « honneur », sa « liberté » et par crainte pour sa vie. Deux petites guerres opposent alors la mère et le fils, en 1619 et 1620. Richelieu négocie la réconciliation.\n\n━━━━━━━━━━\n\nLE RETOUR, PUIS LE PIÈGE DE 1630\n\nLe compagnon de chasse du roi meurt en 1621. Marie pousse Richelieu, qui devient cardinal en 1622, puis entre au Conseil en 1624.\n\nÀ Paris, elle fait bâtir le Luxembourg. Un peintre flamand lui consacre vingt-quatre toiles, aujourd'hui au Louvre.\n\nMais le cardinal lui échappe. Marie finit par le détester.\n\nNovembre 1630. Le roi s'enferme avec sa mère et la prie d'attendre encore avant de rompre avec le cardinal.\n\nRichelieu entre par une chapelle restée ouverte. Le roi souffle : « Tout est perdu ; le voici. »\n\n« Je m'assure que vous parliez de moi », dit le cardinal. La reine nie, puis avoue, et le congédie avec « grande aigreur ».\n\nToute la cour croit Richelieu perdu. Le lendemain, le roi le rejoint à Versailles. Les dupes, ce sont ceux qui ont cru à sa chute.\n\n━━━━━━━━━━\n\nL'EXIL\n\nFévrier 1631, à Compiègne. Le roi laisse sa mère sous surveillance. Elle refuse, « très entière et opiniâtre ».\n\nEn juillet, elle s'enfuit aux Pays-Bas espagnols. Elle ne reverra jamais la France.\n\nElle meurt à Cologne le 3 juillet 1642. Richelieu la suit cinq mois plus tard.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nLe mariage espagnol de son fils a donné à la France la mère du roi suivant. Et c'est Marie qui a fait entrer Richelieu au pouvoir.\n\nUne génération plus tard, une autre reine mère gouverne pour un roi enfant. Les Grands se révoltent : c'est la Fronde.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nTrois mémorialistes : Richelieu, Fontenay-Mareuil et Bassompierre. Richelieu écrit des années plus tard. Bassompierre apprend le détail de la journée des Dupes après coup. Les dates varient, et la hauteur de l'échelle est sans doute grossie.\n\nSources : Richelieu, Mémoires (vers 1630-1640) · Fontenay-Mareuil, Mémoires (XVIIe s.) · Bassompierre, Journal de ma vie (XVIIe s.).\nImage : Pierre Paul Rubens, Portrait de Marie de Médicis, vers 1622, musée du Prado (domaine public).",
- "tweetLongEn": "Marie is born in Florence in 1575, daughter of the Grand Duke of Tuscany. Her family, the Medici, are bankers turned princes.\n\n━━━━━━━━━━\n\nA FLORENTINE MARRIES A BROKE KING\n\nIn 1600 she marries Henry IV. She brings a huge dowry, and the king is in debt.\n\nTheir son Louis is born in 1601. A shy boy, he grows up kept away from power.\n\n━━━━━━━━━━\n\nTHE DAY THE KING IS STABBED\n\nIn spring 1610, Henry IV prepares a war. Before leaving, he makes his wife regent.\n\nOn May 13 he has her crowned at Saint-Denis. The next day he is stabbed in his coach in Paris by a fervent Catholic.\n\nThat same day the Paris parlement declares Marie regent. Her son is eight.\n\n━━━━━━━━━━\n\nSEVEN YEARS OF REGENCY WITH A FLORENTINE FAVORITE\n\nConcino Concini becomes the most powerful man at court. His wife has gained a great deal of influence over the queen.\n\nThe regent gives Concini \"all at once\" the money to buy the marquisate of Ancre.\n\nThe nobles want their share. Disappointed, they take up arms. The regent also buys their peace with pensions.\n\nIn 1614 Louis XIII comes of age. But his mother and Concini still rule. The young king has a friend, his falconry master.\n\nAround 1616 a young bishop from Luçon, in Vendée, enters the queen's service. He will become Cardinal Richelieu.\n\n━━━━━━━━━━\n\nTHE MORNING OF 24 APRIL 1617\n\nThe captain of the guard confronts Concini on the bridge leading to the Louvre and arrests him in the king's name.\n\n\"Me, a prisoner!\" Concini replies. Three pistol shots ring out. He falls dead.\n\nLouis XIII is fifteen, and he has just taken power through a murder. His mother loses her guards. Concini's wife is accused of sorcery, among other things, and executed in July.\n\nMarie goes to Blois \"with extreme regret.\"\n\n━━━━━━━━━━\n\nFROM BLOIS TO LOCHES\n\nFor almost two years the queen has been shut up at Blois. Richelieu is sent away. She fears being sent out of the kingdom or shut up in a convent.\n\nOn the night of February 21-22, 1619, she is forty-three. She climbs through a window of the château at Blois, on the Loire, and down a ladder in the dark.\n\nBelow, a servant and a squire await her. A carriage hidden beyond the bridge takes her to Loches.\n\nShe says she fled for her \"honour,\" her \"liberty,\" and out of fear for her life.\n\nTwo small wars then pit mother against son, in 1619 and 1620. Richelieu negotiates the reconciliation.\n\n━━━━━━━━━━\n\nTHE RETURN, THEN THE TRAP OF 1630\n\nThe king's hunting companion dies in 1621. Marie pushes Richelieu, who becomes a cardinal in 1622 and joins the Council in 1624.\n\nIn Paris she has the Luxembourg built. A Flemish painter devotes twenty-four canvases to her, now in the Louvre.\n\nBut the cardinal slips out of her control. Marie ends up hating him.\n\nNovember 1630. The king shuts himself in with his mother and begs her to wait before breaking with the cardinal.\n\nRichelieu enters through a chapel left open. The king whispers: \"All is lost; here he is.\"\n\n\"I'm sure you were talking about me,\" the cardinal says. The queen denies it, then admits it, and dismisses him with \"great bitterness.\"\n\nThe whole court thinks Richelieu is finished. The next day the king joins him at Versailles. The dupes were the ones who believed in his fall.\n\n━━━━━━━━━━\n\nEXILE\n\nFebruary 1631, at Compiègne. The king leaves his mother under guard. She refuses, \"very stubborn.\"\n\nIn July she flees to the Spanish Netherlands. She never sees France again.\n\nShe dies in Cologne on July 3, 1642. Richelieu follows her five months later.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nHer son's Spanish marriage gave France the mother of the next king. And it was Marie who brought Richelieu to power.\n\nA generation later, another queen mother rules for a child king. The nobles revolt: it is the Fronde.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThree memoirists: Richelieu, Fontenay-Mareuil and Bassompierre. Richelieu wrote years later. Bassompierre learned the details of the Day of the Dupes afterwards. Dates vary, and the height of the ladder is probably exaggerated.\n\nSources: Richelieu, Memoirs (c. 1630-1640) · Fontenay-Mareuil, Memoirs (17th c.) · Bassompierre, Journal de ma vie (17th c.).\nImage: Peter Paul Rubens, Portrait of Marie de' Medici, c. 1622, Museo del Prado (public domain)."
+  "methode": "Les faits du récit viennent de trois mémoires du XVIIe siècle lus dans leurs éditions numérisées : ceux de Richelieu (Gallica), de Fontenay-Mareuil (Gallica) et le Journal de Bassompierre (Internet Archive). Le contexte général (assassinat d'Henri IV, Ponts-de-Cé, palais du Luxembourg, cycle de Rubens, Fronde, exil et mort à Cologne) s'appuie sur des connaissances de référence bien établies. Quand les textes divergent, l'article le dit.",
+  "sections": [
+    {
+      "titre": "Une Florentine épouse un roi endetté, puis le roi est poignardé",
+      "paragraphes": [
+        "Marie naît à Florence en 1575, fille du grand-duc de Toscane. Les Médicis sont des banquiers devenus princes.",
+        "En 1600, elle épouse le roi de France, Henri IV, qui a quarante-sept ans. Elle apporte une grosse dot, le roi a des dettes. Elle a vingt-cinq ans, soit vingt-deux de moins que lui. Il est populaire et collectionne les maîtresses, ce qui pèse sur le couple.",
+        "Leur fils Louis, le futur Louis XIII, naît en 1601. Enfant timide, il grandit en se sentant écarté du pouvoir par sa mère.",
+        "Au printemps 1610, Henri IV prépare une grande guerre aux frontières. Avant de partir, il décide de faire de sa femme une régente, avec un conseil de ministres. Elle gouvernera pendant toute son absence.",
+        "Pour lui donner plus d'autorité, il la fait couronner à Saint-Denis, l'abbaye des rois, le 13 mai 1610. Le lendemain, 14 mai, Henri IV est poignardé dans son carrosse. Le meurtrier, un catholique exalté, frappe rue de la Ferronnerie, à Paris.",
+        "Le jour même de l'assassinat, le parlement de Paris déclare Marie régente de France. C'est la plus haute cour de justice du royaume. Son fils, le futur Louis XIII, n'a encore que huit ans.",
+        "Si le roi meurt avant que son fils ait treize ans, le pouvoir revient à un régent. Ce régent est presque toujours la reine mère. Elle devait gouverner seulement pendant l'absence du roi. Désormais, elle gouverne pour de bon, à la place de son fils encore mineur."
+      ]
+    },
+    {
+      "titre": "Sept ans de régence avec un favori florentin",
+      "paragraphes": [
+        "La régente change de politique. Henri IV se méfiait beaucoup de l'Espagne. Marie s'en rapproche, et marie son fils à une infante espagnole en 1615.",
+        "Autour de la reine, deux Florentins prennent de l'importance : Concino Concini et sa femme. Elle vient d'un milieu modeste, est entrée toute jeune au service de la reine, et a pris sur elle une grande influence.",
+        "La régente donne à Concini « tout d'un coup » de quoi acheter le marquisat d'Ancre. Il devient alors l'homme le plus puissant de toute la cour.",
+        "Les Grands, princes et ducs, veulent leur part. Déçus, ils prennent les armes contre la régente. Elle achète aussi la paix avec les Grands à coups de pensions.",
+        "En 1614, Louis XIII atteint officiellement sa majorité, mais sa mère et Concini continuent de gouverner. Le jeune roi a pourtant un ami : son maître de la fauconnerie, qui l'emmène chasser. C'est avec lui qu'il prépare sa revanche.",
+        "Vers 1616, un jeune évêque de Luçon, en Vendée, entre au service de la reine mère, qui gouverne. Il deviendra le cardinal de Richelieu."
+      ]
+    },
+    {
+      "titre": "Le matin du 24 avril 1617, le roi fait arrêter Concini",
+      "paragraphes": [
+        "Le complot reste secret plus de trois semaines. Le matin du 24 avril 1617, le capitaine des gardes aborde Concini sur le pont du Louvre. Il lui annonce qu'il l'arrête au nom du roi.",
+        "Concini n'a que le temps de répondre « Moi, prisonnier ! ». Trois coups de pistolet partent, et Concini tombe mort sur le pont du Louvre. Le roi paraît à sa fenêtre, et le Louvre crie « Vive le Roi ! ».",
+        "Louis XIII a quinze ans et vient de prendre le pouvoir par un meurtre. On retire aussitôt à la reine mère toutes ses propres gardes personnelles du corps. On mure des portes de son appartement. La femme de Concini est arrêtée, jugée par le parlement, accusée entre autres de magie, et exécutée en juillet.",
+        "Marie part pour Blois « avec un extrême regret ». Officiellement, c'est une retraite. En réalité, elle est étroitement surveillée par des soldats."
+      ]
+    },
+    {
+      "titre": "De Blois à Loches, la fuite, puis la guerre contre le fils",
+      "paragraphes": [
+        "Depuis près de deux ans, la reine est enfermée à Blois. Richelieu, qui l'avait d'abord suivie, est éloigné. Elle craint d'être envoyée hors du royaume ou enfermée dans un couvent. Elle se décide à fuir.",
+        "Dans la nuit du 21 au 22 février 1619, à quarante-trois ans, elle passe par une fenêtre du château de Blois, sur la Loire, et descend une échelle dans le noir.",
+        "En bas l'attendent une servante et un écuyer. Un carrosse, caché au-delà du pont, l'emmène aussitôt à Loches. Un vieux compagnon d'Henri IV l'y attend avec deux cents cavaliers.",
+        "De Loches, elle écrit au roi le 23 février pour justifier sa fuite. Elle dit avoir fui pour son « honneur », sa « liberté » et par crainte pour sa vie. Louis XIII l'apprend à la chasse, près de Saint-Germain-en-Laye.",
+        "Deux petites guerres opposent alors la mère et le fils, en 1619 et 1620. La seconde finit par une déroute des partisans de la reine aux Ponts-de-Cé, près d'Angers, en août 1620. Richelieu négocie alors la réconciliation."
+      ]
+    },
+    {
+      "titre": "Le retour au Conseil, puis le piège de novembre 1630",
+      "paragraphes": [
+        "Le compagnon de chasse du roi meurt en 1621. Marie revient au Conseil et pousse son protégé, Richelieu. Il devient cardinal en 1622. En 1624, il entre au Conseil du roi, où il prend vite la première place.",
+        "À Paris, elle se fait construire un palais à l'italienne, le Luxembourg, qui abrite aujourd'hui le Sénat. Elle commande aussi à un peintre flamand une série de vingt-quatre grands tableaux. Ils racontent sa vie, et on peut les voir au musée du Louvre.",
+        "Mais le cardinal lui échappe. Il mène une politique de fermeté contre l'Espagne catholique. Marie, attachée à l'alliance espagnole et aux dévots, catholiques intransigeants, finit par le détester.",
+        "Le dimanche 10 novembre 1630, Louis XIII s'enferme avec sa mère au Luxembourg. Il la prie d'attendre encore six semaines ou deux mois avant de rompre avec le cardinal.",
+        "Richelieu arrive. La porte est fermée. Il connaît les lieux et entre par une petite chapelle restée ouverte. Le roi, saisi, dit à sa mère : « Tout est perdu ; le voici. »",
+        "« Je m'assure que vous parliez de moi », lance le cardinal. La reine nie, puis avoue. Elle déclare, avec « grande aigreur », qu'elle ne veut plus se servir de lui.",
+        "Toute la cour croit Richelieu perdu. Le lendemain, 11 novembre, le cardinal dit au maréchal de Bassompierre : « Vous ne ferez plus de cas d'un défavorisé comme moi. »",
+        "Pourtant, le roi part pour Versailles, où il rejoint le cardinal et lui renouvelle sa confiance. Les dupes, ce sont ceux qui avaient cru à sa chute, et d'abord la reine mère."
+      ]
+    },
+    {
+      "titre": "L'exil jusqu'à Cologne, et ce qui reste",
+      "paragraphes": [
+        "En février 1631, la cour se rend à Compiègne. Le roi y presse sa mère de se réconcilier avec le cardinal. Elle refuse, « très entière et opiniâtre ».",
+        "Le 23 février, le roi quitte Compiègne et la laisse sur place, sous surveillance. Le soir même, le maréchal de Bassompierre apprend à Paris que « la reine mère avait été arrêtée ».",
+        "En juillet 1631, Marie s'enfuit aux Pays-Bas espagnols, l'actuelle Belgique. Elle ne reverra jamais la France. Elle erre de cour en cour : en Angleterre, chez sa fille, reine d'Angleterre, puis à Cologne.",
+        "Elle meurt à Cologne le 3 juillet 1642, à soixante-sept ans, loin de ses enfants. Richelieu la suit dans la tombe cinq mois plus tard, et Louis XIII en mai 1643.",
+        "Le mariage espagnol de son fils a donné à la France la mère du roi qui lui succédera. Et c'est Marie qui a fait entrer Richelieu au pouvoir.",
+        "Une génération plus tard, une autre reine mère gouverne pour un roi enfant. Les Grands se révoltent de nouveau. On appelle cela la Fronde.",
+        "Au Louvre, les toiles du peintre la montrent triomphante. Elles sont peintes au moment même où elle allait tout perdre."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Trois mémorialistes ont été lus. Richelieu, dans ses Mémoires rédigés avec ses secrétaires, raconte la mort de Concini et l'évasion de Blois. Il était proche de la reine. Mais il écrit des années plus tard : une partie du texte n'est pas antérieure à 1625. Selon l'éditeur, des passages qui encadrent l'évasion reprennent un document écrit par un autre auteur, Cherré.",
+        "Le marquis de Fontenay-Mareuil, jeune page à la cour en 1610, décrit la régence. Il se montre très méfiant envers Leonora Galigaï. Le maréchal de Bassompierre est témoin direct de la journée des Dupes. Mais il en apprend le détail après coup, et jure ne s'être douté de rien.",
+        "Les dates varient. Bassompierre place la scène le dimanche 10 novembre 1630, mais beaucoup d'historiens retiennent le 11. La hauteur de l'échelle de Blois est sans doute grossie.",
+        "La fin de la vie de la reine, de 1631 à 1642, ne vient pas de documents d'époque. Elle repose sur les ouvrages de référence."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+        "– La descente de Blois n'avait rien de vertigineux. Ce qui est supposé : la hauteur réelle de la descente. Raisonnement : une femme de quarante-trois ans, aidée d'une servante et d'un écuyer, descend de nuit par une échelle, ce qui exclut un à-pic extrême. Le chiffre immense qu'on donne ensuite sert à rendre la fuite plus spectaculaire. Appui : l'échelle, la nuit, les deux complices en bas et le fait que la reine arrive saine et sauve à Loches.\n– Le récit de l'évasion est solide dans son fond. Ce qui est supposé : la fiabilité d'un récit repris en partie d'un autre auteur. Raisonnement : l'arrivée à Loches, avec cavaliers et lettre au roi, confirme l'essentiel ; le détail des gestes vient d'un témoin proche, mis en forme plus tard. Appui : la présence du vieux compagnon d'Henri IV à Loches et la lettre du 23 février.\n– La femme de Concini venait d'un milieu modeste. Ce qui est supposé : l'humble origine de Léonora Galigaï. Raisonnement : une jeune fille entrée très tôt au service de la reine, et qui lui doit tout, ne vient pas d'une grande famille. Le reproche d'un courtisan hostile le confirme. Appui : son entrée toute jeune au service de la reine.\n– La lettre de Loches justifiait la fuite. Ce qui est supposé : le contenu de la lettre au-delà des trois mots connus. Raisonnement : une reine mère qui s'enfuit doit prouver à son fils qu'elle ne se révolte pas contre lui, d'où l'honneur, la liberté et la crainte pour sa vie. Appui : ces trois motifs, seuls éléments connus du texte."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Mémoires du cardinal de Richelieu, t. II (1616-1619), éd. Société de l'histoire de France, 1908-1931",
+      "auteur": "Armand Jean du Plessis, cardinal de Richelieu (et ses secrétaires)",
+      "date": "rédigés vers 1630-1640",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k65646931",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k65646931/f200.item"
+    },
+    {
+      "titre": "Mémoires de messire du Val, marquis de Fontenay-Mareuil, t. 1 (Collection Petitot, t. 50-51, 1826)",
+      "auteur": "François Du Val, marquis de Fontenay-Mareuil",
+      "date": "XVIIe siècle",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k36404h",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k36404h/f46.item"
+    },
+    {
+      "titre": "Journal de ma vie, mémoires du maréchal de Bassompierre, t. IV, éd. Chantérac, 1870",
+      "auteur": "François de Bassompierre",
+      "date": "XVIIe siècle (journal tenu jusqu'en 1640)",
+      "bibliotheque": "Internet Archive",
+      "cote": "journaldemaviem04bassuoft",
+      "langue": "français",
+      "url": "https://archive.org/details/journaldemaviem04bassuoft"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "À quelle date exacte se place la journée des Dupes : le 10 ou le 11 novembre 1630 ?",
+      "reponse": "Le nom de journée des Dupes s'attache au 11 novembre 1630. Le Grand dictionnaire universel du XIXe siècle, un recueil des années 1860-1870, donne cette date, comme les notes d'une édition de 1846 des lettres de Mme de Sévigné et le livre Louis XIII et Richelieu (1834). L'édition de Michelet de 1893 date de son côté du 10 novembre la scène qui « ne décida rien » : c'est la confrontation du Luxembourg. La date du 10 est donc celle de la scène, et celle du 11 celle du retournement.",
+      "nature": "source"
+    },
+    {
+      "question": "De quelle hauteur la reine mère est-elle descendue à Blois ?",
+      "reponse": "D'une hauteur bien moindre que celle qu'on a racontée. Une femme de quarante-trois ans, descendant de nuit par une échelle avec l'aide d'une servante et d'un écuyer, ne peut pas franchir une muraille vertigineuse. Le chiffre immense qu'on donne ensuite sert à rendre la fuite plus spectaculaire. Nous ne donnons pas de hauteur.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Le récit de l'évasion de Blois est-il fiable, alors qu'il reprend en partie le texte d'un autre auteur ?",
+      "reponse": "Pour l'essentiel, oui. Le fond du récit est confirmé par ce qui suit : la reine mère se retrouve bien à Loches, protégée par des cavaliers, et rédige une lettre au roi. Le détail des gestes et des paroles vient sans doute d'un témoin proche de la scène, repris et mis en forme par Richelieu.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Léonora Galigaï, la femme de Concini, venait-elle d'un milieu modeste ?",
+      "reponse": "Vraisemblablement. Une jeune fille entrée très tôt au service de la reine, et qui doit tout à sa maîtresse, vient plutôt d'un milieu simple que d'une grande famille. Un courtisan hostile en a fait le reproche, mais le fait qu'on le lui ait reproché confirme que ses origines étaient humbles.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Comment le procès de Léonora Galigaï s'est-il terminé ?",
+      "reponse": "Par une condamnation à mort. L'Atlas universel d'histoire et géographie, dans ses tables chronologiques, mentionne le procès de la femme de Concini, « brûlée comme sorcière, par arrêt du parlement », et le Dictionnaire infernal de 1863 note qu'on la crut sorcière. Les ouvrages de référence placent l'exécution en juillet 1617.",
+      "nature": "source"
+    },
+    {
+      "question": "Que disait la lettre écrite à Loches le 23 février 1619 ?",
+      "reponse": "Elle servait à justifier la fuite. Une reine mère qui s'enfuit sans prévenir son fils doit lui expliquer qu'elle ne se révolte pas contre lui. Elle y invoque donc des raisons personnelles et défensives : son honneur, sa liberté, la sécurité de sa vie. Le texte entier n'est pas connu, mais ces trois mots donnent la ligne de sa défense.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 1610 : Henri IV est assassiné, Marie de Médicis devient régente. 1617 : son fils Louis XIII fait tuer son favori Concini. 1619 : elle s'évade de Blois par une fenêtre. 1642 : elle meurt en exil à Cologne.",
+  "tweetEn": "🏛️ HISTORY | In 1610 Henry IV was assassinated and Marie de' Medici became regent. In 1617 her son Louis XIII had her favorite, Concini, killed. In 1619 she escaped Blois through a window. She died in exile in Cologne in 1642.",
+  "tweetLong": "Marie naît à Florence en 1575, fille du grand-duc de Toscane. Sa famille, les Médicis, est faite de banquiers devenus princes.\n\n━━━━━━━━━━\n\nUNE FLORENTINE ÉPOUSE UN ROI ENDETTÉ\n\nEn 1600, elle épouse Henri IV. Elle apporte une dot énorme, et le roi a des dettes.\n\nLeur fils Louis naît en 1601. Enfant timide, il grandit à l'écart du pouvoir.\n\n━━━━━━━━━━\n\nLE JOUR OÙ LE ROI EST POIGNARDÉ\n\nAu printemps 1610, Henri IV prépare une guerre. Avant de partir, il fait de sa femme une régente.\n\nLe 13 mai, il la fait couronner à Saint-Denis. Le lendemain, il est poignardé dans son carrosse, à Paris, par un catholique exalté.\n\nLe jour même, le parlement déclare Marie régente. Son fils a huit ans.\n\n━━━━━━━━━━\n\nSEPT ANS DE RÉGENCE AVEC UN FAVORI FLORENTIN\n\nConcino Concini devient l'homme le plus puissant de la cour. Sa femme a pris sur la reine une grande influence.\n\nLa régente lui donne « tout d'un coup » de quoi acheter le marquisat d'Ancre. Les Grands veulent leur part. Déçus, ils prennent les armes. La régente leur achète aussi la paix à coups de pensions.\n\nEn 1614, Louis XIII atteint sa majorité. Mais sa mère et Concini gouvernent toujours. Le jeune roi a pourtant un ami, son maître de la fauconnerie.\n\nVers 1616, un jeune évêque de Luçon entre au service de la reine. Il deviendra le cardinal de Richelieu.\n\n━━━━━━━━━━\n\nLE MATIN DU 24 AVRIL 1617\n\nLe capitaine des gardes aborde Concini sur le pont qui mène au Louvre, et l'arrête au nom du roi. « Moi, prisonnier ! », répond Concini. Trois coups de pistolet partent. Il tombe mort.\n\nLouis XIII a quinze ans, et il vient de prendre le pouvoir par un meurtre. Sa mère perd ses gardes. La femme de Concini est accusée de magie, entre autres, puis exécutée en juillet. Marie part pour Blois, « avec un extrême regret ».\n\n━━━━━━━━━━\n\nDE BLOIS À LOCHES\n\nDepuis près de deux ans, la reine est enfermée à Blois. Richelieu est éloigné. Elle craint d'être envoyée hors du royaume ou enfermée dans un couvent.\n\nDans la nuit du 21 au 22 février 1619, elle a quarante-trois ans. Elle passe par une fenêtre du château de Blois, sur la Loire, et descend une échelle dans le noir.\n\nEn bas l'attendent une servante et un écuyer. Un carrosse caché au-delà du pont l'emmène à Loches.\n\nElle dit avoir fui pour son « honneur », sa « liberté » et par crainte pour sa vie. Deux petites guerres opposent alors la mère et le fils, en 1619 et 1620. Richelieu négocie la réconciliation.\n\n━━━━━━━━━━\n\nLE RETOUR, PUIS LE PIÈGE DE 1630\n\nLe compagnon de chasse du roi meurt en 1621. Marie pousse Richelieu, qui devient cardinal en 1622, puis entre au Conseil en 1624.\n\nÀ Paris, elle fait bâtir le Luxembourg. Un peintre flamand lui consacre vingt-quatre toiles, aujourd'hui au Louvre.\n\nMais le cardinal lui échappe. Marie finit par le détester.\n\nNovembre 1630. Le roi s'enferme avec sa mère et la prie d'attendre encore avant de rompre avec le cardinal.\n\nRichelieu entre par une chapelle restée ouverte. Le roi souffle : « Tout est perdu ; le voici. »\n\n« Je m'assure que vous parliez de moi », dit le cardinal. La reine nie, puis avoue, et le congédie avec « grande aigreur ».\n\nToute la cour croit Richelieu perdu. Le lendemain, le roi le rejoint à Versailles. Les dupes, ce sont ceux qui ont cru à sa chute.\n\n━━━━━━━━━━\n\nL'EXIL\n\nFévrier 1631, à Compiègne. Le roi laisse sa mère sous surveillance. Elle refuse, « très entière et opiniâtre ».\n\nEn juillet, elle s'enfuit aux Pays-Bas espagnols. Elle ne reverra jamais la France.\n\nElle meurt à Cologne le 3 juillet 1642. Richelieu la suit cinq mois plus tard.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nLe mariage espagnol de son fils a donné à la France la mère du roi suivant. Et c'est Marie qui a fait entrer Richelieu au pouvoir.\n\nUne génération plus tard, une autre reine mère gouverne pour un roi enfant. Les Grands se révoltent : c'est la Fronde.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nTrois mémorialistes : Richelieu, Fontenay-Mareuil et Bassompierre. Richelieu écrit des années plus tard. Bassompierre apprend le détail de la journée des Dupes après coup. Les dates varient, et la hauteur de l'échelle est sans doute grossie.\n\nSources : Richelieu, Mémoires (vers 1630-1640) · Fontenay-Mareuil, Mémoires (XVIIe s.) · Bassompierre, Journal de ma vie (XVIIe s.).\nImage : Pierre Paul Rubens, Portrait de Marie de Médicis, vers 1622, musée du Prado (domaine public).",
+  "tweetLongEn": "Marie is born in Florence in 1575, daughter of the Grand Duke of Tuscany. Her family, the Medici, are bankers turned princes.\n\n━━━━━━━━━━\n\nA FLORENTINE MARRIES A BROKE KING\n\nIn 1600 she marries Henry IV. She brings a huge dowry, and the king is in debt.\n\nTheir son Louis is born in 1601. A shy boy, he grows up kept away from power.\n\n━━━━━━━━━━\n\nTHE DAY THE KING IS STABBED\n\nIn spring 1610, Henry IV prepares a war. Before leaving, he makes his wife regent.\n\nOn May 13 he has her crowned at Saint-Denis. The next day he is stabbed in his coach in Paris by a fervent Catholic.\n\nThat same day the Paris parlement declares Marie regent. Her son is eight.\n\n━━━━━━━━━━\n\nSEVEN YEARS OF REGENCY WITH A FLORENTINE FAVORITE\n\nConcino Concini becomes the most powerful man at court. His wife has gained a great deal of influence over the queen.\n\nThe regent gives Concini \"all at once\" the money to buy the marquisate of Ancre.\n\nThe nobles want their share. Disappointed, they take up arms. The regent also buys their peace with pensions.\n\nIn 1614 Louis XIII comes of age. But his mother and Concini still rule. The young king has a friend, his falconry master.\n\nAround 1616 a young bishop from Luçon, in Vendée, enters the queen's service. He will become Cardinal Richelieu.\n\n━━━━━━━━━━\n\nTHE MORNING OF 24 APRIL 1617\n\nThe captain of the guard confronts Concini on the bridge leading to the Louvre and arrests him in the king's name.\n\n\"Me, a prisoner!\" Concini replies. Three pistol shots ring out. He falls dead.\n\nLouis XIII is fifteen, and he has just taken power through a murder. His mother loses her guards. Concini's wife is accused of sorcery, among other things, and executed in July.\n\nMarie goes to Blois \"with extreme regret.\"\n\n━━━━━━━━━━\n\nFROM BLOIS TO LOCHES\n\nFor almost two years the queen has been shut up at Blois. Richelieu is sent away. She fears being sent out of the kingdom or shut up in a convent.\n\nOn the night of February 21-22, 1619, she is forty-three. She climbs through a window of the château at Blois, on the Loire, and down a ladder in the dark.\n\nBelow, a servant and a squire await her. A carriage hidden beyond the bridge takes her to Loches.\n\nShe says she fled for her \"honour,\" her \"liberty,\" and out of fear for her life.\n\nTwo small wars then pit mother against son, in 1619 and 1620. Richelieu negotiates the reconciliation.\n\n━━━━━━━━━━\n\nTHE RETURN, THEN THE TRAP OF 1630\n\nThe king's hunting companion dies in 1621. Marie pushes Richelieu, who becomes a cardinal in 1622 and joins the Council in 1624.\n\nIn Paris she has the Luxembourg built. A Flemish painter devotes twenty-four canvases to her, now in the Louvre.\n\nBut the cardinal slips out of her control. Marie ends up hating him.\n\nNovember 1630. The king shuts himself in with his mother and begs her to wait before breaking with the cardinal.\n\nRichelieu enters through a chapel left open. The king whispers: \"All is lost; here he is.\"\n\n\"I'm sure you were talking about me,\" the cardinal says. The queen denies it, then admits it, and dismisses him with \"great bitterness.\"\n\nThe whole court thinks Richelieu is finished. The next day the king joins him at Versailles. The dupes were the ones who believed in his fall.\n\n━━━━━━━━━━\n\nEXILE\n\nFebruary 1631, at Compiègne. The king leaves his mother under guard. She refuses, \"very stubborn.\"\n\nIn July she flees to the Spanish Netherlands. She never sees France again.\n\nShe dies in Cologne on July 3, 1642. Richelieu follows her five months later.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nHer son's Spanish marriage gave France the mother of the next king. And it was Marie who brought Richelieu to power.\n\nA generation later, another queen mother rules for a child king. The nobles revolt: it is the Fronde.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThree memoirists: Richelieu, Fontenay-Mareuil and Bassompierre. Richelieu wrote years later. Bassompierre learned the details of the Day of the Dupes afterwards. Dates vary, and the height of the ladder is probably exaggerated.\n\nSources: Richelieu, Memoirs (c. 1630-1640) · Fontenay-Mareuil, Memoirs (17th c.) · Bassompierre, Journal de ma vie (17th c.).\nImage: Peter Paul Rubens, Portrait of Marie de' Medici, c. 1622, Museo del Prado (public domain)."
 }

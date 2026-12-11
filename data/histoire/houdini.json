@@ -1,260 +1,296 @@
 {
- "id": "houdini",
- "titre": "Houdini, aucune serrure ne le retenait",
- "chapeau": "Fils d'un rabbin hongrois émigré dans le Wisconsin, Harry Houdini s'est libéré de menottes lancées en défi en Europe et en Amérique, a piloté l'un des premiers avions d'Australie, puis a consacré ses dernières années à démasquer les faux médiums. Son histoire, racontée par la presse de son temps et par son propre livre.",
- "annee": 1904,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Special_starring_record_engagement_of_the_world%27s_famous_jail_breaker%2C_Houdini_the_only_and_original_handcuff_king._LCCN2014635603.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Special_starring_record_engagement_of_the_world%27s_famous_jail_breaker,_Houdini_the_only_and_original_handcuff_king._LCCN2014635603.jpg",
-  "credit": "Affiche du Palace Theatre de Halifax (Angleterre), 16 novembre 1903, imprimée par Wm. E. Berry, Bradford. Library of Congress, LCCN 2014635603 (Wikimedia Commons)",
-  "licence": "Domaine public (publiée en 1903)",
-  "alt": "Affiche jaune de 1903 : le nom HOUDINI en grandes lettres, un dessin du jeune homme torse nu enchaîné, la mention « Handcuff King » et une petite scène où il se libère de deux gardiens."
- },
- "methode": "Les faits du récit viennent de documents d'époque lus : le livre d'Houdini Un magicien parmi les esprits (1924), Le Matin des 1er et 2 novembre 1926 (Gallica) et une quinzaine d'articles de 1900 à 1936, d'origine londonienne, australienne ou américaine, repris par la presse néo-zélandaise (Papers Past). Le contexte général (naissance à Budapest, mariage, mort de sa mère en 1913, cause médicale du décès, grands numéros) s'appuie sur des connaissances de référence bien établies. La presse de l'époque recopie souvent la publicité d'Houdini ; l'article signale les contradictions.",
- "sections": [
-  {
-   "titre": "De Budapest à Appleton, le jeune Erik Weisz",
-   "paragraphes": [
-    "En 1874, à Budapest, naît Erik Weisz. Son père est rabbin, c'est-à-dire chef religieux d'une communauté juive. Encore enfant, Erik suit sa famille aux États-Unis, à Appleton, une petite ville du Wisconsin.",
-    "Lui-même aimait dire qu'il était né à Appleton. Sa notice nécrologique, reprise en 1926 jusqu'en Nouvelle-Zélande, l'affirme encore. Les registres disent Budapest.",
-    "À l'adolescence, il prend un nom de scène en hommage à Robert-Houdin, un célèbre magicien français du XIXe siècle. Le jeune Weisz devient Houdini, et son prénom américain Harry.",
-    "En 1904, il raconte à un journal londonien, la Pall Mall Gazette, ses débuts. Il a commencé dix-huit ans plus tôt, comme contorsionniste et trapéziste, dans un cirque à cinq cents la place, à Appleton.",
-    "Puis il entre en apprentissage chez un serrurier : on lui confie les serrures dont la clé était perdue. Une autre interview, reprise la même année, le confirme : il fallait les forcer, étudier leur mécanisme, puis refaire une clé. « J'étais un garçon paresseux », dit-il. Alors il cherche un moyen de les ouvrir sans les casser.",
-    "Ce savoir devient son numéro : dans de petits spectacles ambulants, il se libère des cordes. Pendant des années, il promet dix dollars à qui le ligote si bien qu'il ne s'échappe pas plus vite qu'on ne l'a attaché. Selon lui, il n'a jamais perdu son argent.",
-    "En 1894, il épouse Bess, une jeune artiste qui sera sa partenaire sur scène toute sa vie. L'autre personne qui compte pour lui, c'est sa mère."
-   ]
+  "id": "houdini",
+  "titre": "Houdini, aucune serrure ne le retenait",
+  "chapeau": "Fils d'un rabbin hongrois émigré dans le Wisconsin, Harry Houdini s'est libéré de menottes lancées en défi en Europe et en Amérique, a piloté l'un des premiers avions d'Australie, puis a consacré ses dernières années à démasquer les faux médiums. Son histoire, racontée par la presse de son temps et par son propre livre.",
+  "annee": 1904,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Special_starring_record_engagement_of_the_world%27s_famous_jail_breaker%2C_Houdini_the_only_and_original_handcuff_king._LCCN2014635603.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Special_starring_record_engagement_of_the_world%27s_famous_jail_breaker,_Houdini_the_only_and_original_handcuff_king._LCCN2014635603.jpg",
+    "credit": "Affiche du Palace Theatre de Halifax (Angleterre), 16 novembre 1903, imprimée par Wm. E. Berry, Bradford. Library of Congress, LCCN 2014635603 (Wikimedia Commons)",
+    "licence": "Domaine public (publiée en 1903)",
+    "alt": "Affiche jaune de 1903 : le nom HOUDINI en grandes lettres, un dessin du jeune homme torse nu enchaîné, la mention « Handcuff King » et une petite scène où il se libère de deux gardiens."
   },
-  {
-   "titre": "Le roi des menottes, de Londres au défi du Mirror",
-   "paragraphes": [
-    "Vers 1900, Houdini traverse l'Atlantique. En Angleterre et en Allemagne, il devient une vedette sous le titre de « roi des menottes ».",
-    "Le soir, on va au music-hall, appelé vaudeville aux États-Unis. Un programme y enchaîne une dizaine de numéros : des chanteurs, des acrobates, des magiciens. Son principe tient en une phrase : n'importe qui peut monter sur scène avec ses propres menottes, et il s'en libère.",
-    "En 1900, un journal anglais, repris en Nouvelle-Zélande, résume le défi. Une récompense attend celui qui apportera un fer capable de le retenir. Le journaliste cite les explications qui circulent, un complice ou un crochet caché, et avoue n'en rien savoir.",
-    "Car Houdini est, avant tout, un maître de la publicité. Ses affiches, comme celle du Palace Theatre de Halifax en 1903, proclament qu'il s'est évadé de prisons. Ces prisons sont en Amérique, en Allemagne et en Russie.",
-    "Le plus grand défi vient d'un quotidien londonien, le Daily Illustrated Mirror. Le journal fait fabriquer des menottes spéciales. Selon la presse, un serrurier de Birmingham aurait mis cinq ans à les mettre au point.",
-    "En mars 1904, au Hippodrome de Londres, une immense salle est pleine à craquer. Au milieu de la piste, une petite tente abrite Houdini, aux prises avec une paire de menottes fabriquées pour le vaincre. Le récit publié le décrit tendu, les yeux cernés de nuits blanches. Il avoue ne pas être sûr d'y arriver.",
-    "Au bout d'un peu plus d'une heure, il sort, pâle, les mains toujours prises. Il ne peut pas ôter sa veste, alors il tient un canif entre ses dents et la découpe sur lui. Les mains enfin libres, il est acclamé par la salle. Il ne dit jamais comment il s'est libéré, ni les journaux de l'époque."
-   ]
-  },
-  {
-   "titre": "Le matin où il vole à Diggers Rest",
-   "paragraphes": [
-    "En 1910, en tournée en Australie, Houdini pilote un biplan Voisin. L'aviation a alors sept ans à peine.",
-    "À Diggers Rest, près de Melbourne, il décolle à l'aube. Des témoins signent une déclaration sur l'exploit, pour qu'il ne soit pas contesté.",
-    "Selon la dépêche, il parcourt environ un mille anglais, soit 1,6 km. Il couvre cette distance en un peu plus d'une minute, à une douzaine de mètres du sol. La presse le présente comme le premier vol en Australie, un titre que d'autres pilotes lui ont disputé depuis.",
-    "Ensuite viennent des numéros de plus en plus dangereux. Il y a la camisole de force et le bidon de lait rempli d'eau. Il y a aussi la cellule de torture chinoise, où il est suspendu la tête en bas dans une cuve."
-   ]
-  },
-  {
-   "titre": "La mort de sa mère, puis la guerre contre les médiums",
-   "paragraphes": [
-    "En 1913, pendant qu'il est en tournée en Europe, sa mère meurt. Comme tant d'autres, il se demande s'il pourrait encore lui parler.",
-    "Depuis les années 1850, des « médiums » prétendent parler aux morts pendant des séances dans le noir. Dans l'obscurité, les tables bougent et l'on entend des coups. Après la Première Guerre mondiale et ses millions de morts, des familles en deuil accourent.",
-    "Dans son livre de 1924, Un magicien parmi les esprits, il avoue avoir lui-même donné de fausses séances dans sa jeunesse. Il connaît le spiritisme de l'intérieur, pour l'avoir pratiqué. « Pour moi, c'était une farce », écrit-il. Il finit par comprendre que jouer avec le deuil des gens « frôlait le crime ».",
-    "Le 17 juin 1922, jour d'anniversaire de sa mère, il assiste à Atlantic City à une séance. Elle est organisée par un ami célèbre. Arthur Conan Doyle, le créateur de Sherlock Holmes, est un fervent spirite. Lady Doyle, sa femme, écrit en transe une longue lettre censée venir de la mère d'Houdini.",
-    "Houdini raconte qu'il voulait croire, mais la lettre est en anglais. Sa mère avait vécu près de cinquante ans en Amérique, sans savoir ni parler, ni lire, ni écrire cette langue.",
-    "La lettre ne dit pas un mot de son anniversaire. Conan Doyle répond qu'un esprit s'instruit avec le temps passé dans l'au-delà. L'amitié n'y survit pas.",
-    "Désormais, Houdini traque les faux médiums et révèle leurs trucs, sur scène et dans son livre. Il y écrit qu'après vingt-cinq ans de recherches, rien ne l'a convaincu qu'on puisse communiquer avec les morts.",
-    "Il a pourtant passé des pactes avec quatorze personnes : le premier mort essaierait de contacter l'autre. Aucun message ne lui est parvenu.",
-    "En 1926, à Washington, une commission du Congrès américain étudie un projet de loi. Il vise les diseurs de bonne aventure payants. Houdini témoigne, et des spirites le traitent de « prince de la magie noire ».",
-    "Il affirme que sa croisade lui coûte quarante mille dollars. Le même été, il se fait enfermer dans un cercueil soudé, plongé dans une piscine à New York. Il y reste une heure et demie, et son secret, dit-il, est de croire qu'on est en sécurité, de respirer doucement et de ne pas bouger."
-   ]
-  },
-  {
-   "titre": "Un coup de poing à Montréal, puis la mort à Détroit",
-   "paragraphes": [
-    "En octobre 1926, Houdini est en tournée au Canada. Selon le communiqué de son agent, cité par le journal français Le Matin, il donne une conférence. C'est à l'université McGill, à Montréal. Il invite ensuite des étudiants dans sa loge.",
-    "Un jeune homme, impressionné par sa force, lui demande s'il sentirait à peine un coup de poing dans l'estomac. « À peine », répond Houdini, et l'étudiant frappe aussitôt, violemment, avant que Houdini ait pu contracter ses muscles.",
-    "La nuit suivante, des douleurs aiguës commencent. Elles empirent de jour en jour.",
-    "Houdini continue malgré tout ses spectacles jusqu'à Detroit, où il meurt le 31 octobre 1926. La cause est une péritonite, l'infection du ventre provoquée par un appendice qui a éclaté, chez un homme de 52 ans.",
-    "Les médecins doutent encore que les coups aient causé l'appendicite. En 1931, son infirmière raconte qu'à son réveil après l'opération, sa première pensée fut pour le garçon. Le garçon ne savait pas : il ne fallait pas lui en vouloir."
-   ]
-  },
-  {
-   "titre": "Ce qu'il en reste",
-   "paragraphes": [
-    "Houdini avait promis à sa femme de lui envoyer un message codé depuis l'au-delà, s'il le pouvait. Pendant dix ans, Bess organise une séance chaque année.",
-    "En 1936, sur le toit d'un hôtel d'Hollywood, devant plus de deux cents personnes, elle attend une demi-heure. Puis, selon le récit de presse, elle dit : « Il n'est pas venu. J'éteins la lumière. »",
-    "Ses secrets sont en partie dévoilés après sa mort, dès 1931. Un magicien londonien explique qu'il préparait parfois à l'avance le coffre dont il devait s'échapper. Un complice lui a glissé une clé, un jour, en lui serrant la main. Un paravent cachait presque toujours son travail.",
-    "Sa lutte contre les charlatans en a fait un pionnier du scepticisme : une affirmation extraordinaire doit être vérifiée avant d'être crue. Ces révélations n'ont pas tué la légende, loin de là. Son nom est devenu un mot courant en anglais pour désigner quelqu'un qui se sort de tout."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Les faits viennent de journaux de l'époque : des articles londoniens de 1900 à 1904, repris en Nouvelle-Zélande. Des dépêches australiennes de 1910 et Le Matin des 1er et 2 novembre 1926 s'y ajoutent. Des récits de 1931 et 1936 complètent la liste. Ces journaux recopient souvent la publicité d'Houdini, lui qui embellissait volontiers.",
-    "Ils se contredisent souvent sur les dates et sur les lieux. Le défi du Mirror est daté du 15 ou du 17 mars 1904 selon les journaux. Le vol australien est situé en février par un journal, en mars par un autre ; la date retenue est le 18 mars 1910. Le Matin place McGill à Toronto, alors que l'université est à Montréal.",
-    "Pour la séance avec les Doyle et la croisade contre les médiums, la source principale est le livre d'Houdini, publié en 1924. Un témoin direct, mais partie prenante. Le récit de l'infirmière, cinq ans après sa mort, reste un souvenir tardif."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "A Magician Among the Spirits",
-   "auteur": "Harry Houdini",
-   "date": "1924",
-   "bibliotheque": "Internet Archive",
-   "cote": "magicianamongspi00houd",
-   "langue": "en",
-   "url": "https://archive.org/details/magicianamongspi00houd"
-  },
-  {
-   "titre": "Le Matin, « Mort de l'illusionniste Houdini »",
-   "auteur": "Le Matin (dépêche de New York)",
-   "date": "1926-11-01",
-   "bibliotheque": "BnF, Gallica",
-   "cote": "bpt6k575598r",
-   "langue": "fr",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k575598r/f1.item"
-  },
-  {
-   "titre": "Le Matin, « L'illusionniste Houdini est mort pour avoir présumé de sa force »",
-   "auteur": "Le Matin (dépêche de New York)",
-   "date": "1926-11-02",
-   "bibliotheque": "BnF, Gallica",
-   "cote": "bpt6k5755994",
-   "langue": "fr",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5755994/f1.item"
-  },
-  {
-   "titre": "Houdini. The King of Handcuffs (d'après Harmsworth/Penny weekly)",
-   "auteur": "Star (Christchurch)",
-   "date": "1900-10-13",
-   "bibliotheque": "Papers Past",
-   "cote": "TS19001013.2.2.3",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TS19001013.2.2.3"
-  },
-  {
-   "titre": "Houdini, the \"Handcuff King\" (d'après la Pall Mall Gazette)",
-   "auteur": "Star (Christchurch)",
-   "date": "1904-05-30",
-   "bibliotheque": "Papers Past",
-   "cote": "TS19040530.2.56",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TS19040530.2.56"
-  },
-  {
-   "titre": "Houdini, the \"Handcuff King\" (propos d'Houdini)",
-   "auteur": "Otago Witness",
-   "date": "1904-07-06",
-   "bibliotheque": "Papers Past",
-   "cote": "OW19040706.2.296",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/OW19040706.2.296"
-  },
-  {
-   "titre": "Handcuff King conquers a remarkable set of manacles",
-   "auteur": "Wanganui Herald",
-   "date": "1904-05-05",
-   "bibliotheque": "Papers Past",
-   "cote": "WH19040505.2.61",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/WH19040505.2.61"
-  },
-  {
-   "titre": "Struggle with handcuffs",
-   "auteur": "Star (Christchurch)",
-   "date": "1904-05-09",
-   "bibliotheque": "Papers Past",
-   "cote": "TS19040509.2.9",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TS19040509.2.9"
-  },
-  {
-   "titre": "Aerial navigation (dépêche de Melbourne)",
-   "auteur": "Evening Post (Wellington)",
-   "date": "1910-03-22",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19100322.2.54",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19100322.2.54"
-  },
-  {
-   "titre": "Aviation. \"Like a bird\"",
-   "auteur": "Taranaki Daily News",
-   "date": "1910-04-01",
-   "bibliotheque": "Papers Past",
-   "cote": "TDN19100401.2.14",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/TDN19100401.2.14"
-  },
-  {
-   "titre": "Artcraft Theatre (The Grim Game)",
-   "auteur": "Evening Post (Wellington)",
-   "date": "1920-06-25",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19200625.2.22.2",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19200625.2.22.2"
-  },
-  {
-   "titre": "Cult of spiritualism",
-   "auteur": "Evening Post (Wellington)",
-   "date": "1926-06-29",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19260629.2.71",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19260629.2.71"
-  },
-  {
-   "titre": "Death caused by fear",
-   "auteur": "Evening Post (Wellington)",
-   "date": "1926-10-30",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19261030.2.157.15",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19261030.2.157.15"
-  },
-  {
-   "titre": "Obituary. Houdini the magician",
-   "auteur": "Evening Post (Wellington)",
-   "date": "1926-11-02",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19261102.2.88",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19261102.2.88"
-  },
-  {
-   "titre": "Master magician (d'après le San Francisco Chronicle)",
-   "auteur": "Evening Post (Wellington)",
-   "date": "1931-07-23",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19310723.2.147",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19310723.2.147"
-  },
-  {
-   "titre": "How he worked",
-   "auteur": "Evening Post (Wellington)",
-   "date": "1931-11-14",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19311114.2.172",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19311114.2.172"
-  },
-  {
-   "titre": "Mrs. Houdini turns out the light",
-   "auteur": "Evening Post (Wellington)",
-   "date": "1936-12-12",
-   "bibliotheque": "Papers Past",
-   "cote": "EP19361212.2.159.10",
-   "langue": "en",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/EP19361212.2.159.10"
-  }
- ],
- "inconnus": [
-  "Comment Houdini s'est libéré des menottes du Mirror en 1904 : aucun document lu ne l'explique.",
-  "Date exacte du défi du Mirror : 15 ou 17 mars 1904 selon les journaux.",
-  "Date du vol de Diggers Rest : février selon le Taranaki Daily News, mars selon l'Evening Post ; le 18 mars 1910 est la date généralement retenue.",
-  "Le lien entre les coups de poing de Montréal et l'appendicite reste discuté par les médecins.",
-  "L'anecdote du commissariat de Vine Street n'est attestée par aucune archive policière, de l'aveu même du journal.",
-  "Les articles de presse néo-zélandais ont été lus via les résumés textuels de l'API Papers Past, la page complète étant inaccessible au robot."
- ],
- "tweet": "🏛️ HISTOIRE | Fils d'un rabbin hongrois émigré en Amérique, Harry Houdini s'est libéré de menottes lancées en défi, a piloté un des premiers avions d'Australie, puis a traqué les faux médiums. Il est mort en 1926 après un coup de poing reçu dans sa loge.",
- "tweetEn": "🏛️ HISTORY | A rabbi's son from Budapest, Harry Houdini broke out of handcuffs offered as challenges in Europe and America, flew one of Australia's first planes, then spent his last years exposing fake mediums. He died in 1926, days after a punch in his dressing room.",
- "tweetLong": "DE BUDAPEST À APPLETON, LE JEUNE ERIK WEISZ\n\nEn 1874, à Budapest, naît Erik Weisz. Son père est rabbin, c'est-à-dire chef religieux d'une communauté juive. Encore enfant, Erik suit sa famille aux États-Unis, à Appleton, une petite ville du Wisconsin.\n\nLui-même aimait dire qu'il était né à Appleton. Sa notice nécrologique, reprise en 1926 jusqu'en Nouvelle-Zélande, l'affirme encore. Les registres disent Budapest.\n\nÀ l'adolescence, il prend un nom de scène en hommage à Robert-Houdin, un célèbre magicien français du XIXe siècle. Le jeune Weisz devient Houdini, et son prénom américain Harry.\n\nEn 1904, il raconte à un journal londonien, la Pall Mall Gazette, ses débuts. Il a commencé dix-huit ans plus tôt, comme contorsionniste et trapéziste, dans un cirque à cinq cents la place, à Appleton.\n\nPuis il entre en apprentissage chez un serrurier : on lui confie les serrures dont la clé était perdue. Une autre interview, reprise la même année, le confirme : il fallait les forcer, étudier leur mécanisme, puis refaire une clé. « J'étais un garçon paresseux », dit-il. Alors il cherche un moyen de les ouvrir sans les casser.\n\nCe savoir devient son numéro : dans de petits spectacles ambulants, il se libère des cordes. Pendant des années, il promet dix dollars à qui le ligote si bien qu'il ne s'échappe pas plus vite qu'on ne l'a attaché. Selon lui, il n'a jamais perdu son argent.\n\nEn 1894, il épouse Bess, une jeune artiste qui sera sa partenaire sur scène toute sa vie. L'autre personne qui compte pour lui, c'est sa mère.\n\n━━━━━━━━━━\n\nLE ROI DES MENOTTES, DE LONDRES AU DÉFI DU MIRROR\n\nVers 1900, Houdini traverse l'Atlantique. En Angleterre et en Allemagne, il devient une vedette sous le titre de « roi des menottes ».\n\nLe soir, on va au music-hall, appelé vaudeville aux États-Unis. Un programme y enchaîne une dizaine de numéros : des chanteurs, des acrobates, des magiciens. Son principe tient en une phrase : n'importe qui peut monter sur scène avec ses propres menottes, et il s'en libère.\n\nEn 1900, un journal anglais, repris en Nouvelle-Zélande, résume le défi. Une récompense attend celui qui apportera un fer capable de le retenir. Le journaliste cite les explications qui circulent, un complice ou un crochet caché, et avoue n'en rien savoir.\n\nCar Houdini est, avant tout, un maître de la publicité. Ses affiches, comme celle du Palace Theatre de Halifax en 1903, proclament qu'il s'est évadé de prisons. Ces prisons sont en Amérique, en Allemagne et en Russie.\n\nLe plus grand défi vient d'un quotidien londonien, le Daily Illustrated Mirror. Le journal fait fabriquer des menottes spéciales. Selon la presse, un serrurier de Birmingham aurait mis cinq ans à les mettre au point.\n\nEn mars 1904, au Hippodrome de Londres, une immense salle est pleine à craquer. Au milieu de la piste, une petite tente abrite Houdini, aux prises avec une paire de menottes fabriquées pour le vaincre. Le récit publié le décrit tendu, les yeux cernés de nuits blanches. Il avoue ne pas être sûr d'y arriver.\n\nAu bout d'un peu plus d'une heure, il sort, pâle, les mains toujours prises. Il ne peut pas ôter sa veste, alors il tient un canif entre ses dents et la découpe sur lui. Les mains enfin libres, il est acclamé par la salle. Il ne dit jamais comment il s'est libéré, ni les journaux de l'époque.\n\n━━━━━━━━━━\n\nLE MATIN OÙ IL VOLE À DIGGERS REST\n\nEn 1910, en tournée en Australie, Houdini pilote un biplan Voisin. L'aviation a alors sept ans à peine.\n\nÀ Diggers Rest, près de Melbourne, il décolle à l'aube. Des témoins signent une déclaration sur l'exploit, pour qu'il ne soit pas contesté.\n\nSelon la dépêche, il parcourt environ un mille anglais, soit 1,6 km. Il couvre cette distance en un peu plus d'une minute, à une douzaine de mètres du sol. La presse le présente comme le premier vol en Australie, un titre que d'autres pilotes lui ont disputé depuis.\n\nEnsuite viennent des numéros de plus en plus dangereux. Il y a la camisole de force et le bidon de lait rempli d'eau. Il y a aussi la cellule de torture chinoise, où il est suspendu la tête en bas dans une cuve.\n\n━━━━━━━━━━\n\nLA MORT DE SA MÈRE, PUIS LA GUERRE CONTRE LES MÉDIUMS\n\nEn 1913, pendant qu'il est en tournée en Europe, sa mère meurt. Comme tant d'autres, il se demande s'il pourrait encore lui parler.\n\nDepuis les années 1850, des « médiums » prétendent parler aux morts pendant des séances dans le noir. Dans l'obscurité, les tables bougent et l'on entend des coups. Après la Première Guerre mondiale et ses millions de morts, des familles en deuil accourent.\n\nDans son livre de 1924, Un magicien parmi les esprits, il avoue avoir lui-même donné de fausses séances dans sa jeunesse. Il connaît le spiritisme de l'intérieur, pour l'avoir pratiqué. « Pour moi, c'était une farce », écrit-il. Il finit par comprendre que jouer avec le deuil des gens « frôlait le crime ».\n\nLe 17 juin 1922, jour d'anniversaire de sa mère, il assiste à Atlantic City à une séance. Elle est organisée par un ami célèbre. Arthur Conan Doyle, le créateur de Sherlock Holmes, est un fervent spirite. Lady Doyle, sa femme, écrit en transe une longue lettre censée venir de la mère d'Houdini.\n\nHoudini raconte qu'il voulait croire, mais la lettre est en anglais. Sa mère avait vécu près de cinquante ans en Amérique, sans savoir ni parler, ni lire, ni écrire cette langue.\n\nLa lettre ne dit pas un mot de son anniversaire. Conan Doyle répond qu'un esprit s'instruit avec le temps passé dans l'au-delà. L'amitié n'y survit pas.\n\nDésormais, Houdini traque les faux médiums et révèle leurs trucs, sur scène et dans son livre. Il y écrit qu'après vingt-cinq ans de recherches, rien ne l'a convaincu qu'on puisse communiquer avec les morts.\n\nIl a pourtant passé des pactes avec quatorze personnes : le premier mort essaierait de contacter l'autre. Aucun message ne lui est parvenu.\n\nEn 1926, à Washington, une commission du Congrès américain étudie un projet de loi. Il vise les diseurs de bonne aventure payants. Houdini témoigne, et des spirites le traitent de « prince de la magie noire ».\n\nIl affirme que sa croisade lui coûte quarante mille dollars. Le même été, il se fait enfermer dans un cercueil soudé, plongé dans une piscine à New York. Il y reste une heure et demie, et son secret, dit-il, est de croire qu'on est en sécurité, de respirer doucement et de ne pas bouger.\n\n━━━━━━━━━━\n\nUN COUP DE POING À MONTRÉAL, PUIS LA MORT À DÉTROIT\n\nEn octobre 1926, Houdini est en tournée au Canada. Selon le communiqué de son agent, cité par le journal français Le Matin, il donne une conférence. C'est à l'université McGill, à Montréal. Il invite ensuite des étudiants dans sa loge.\n\nUn jeune homme, impressionné par sa force, lui demande s'il sentirait à peine un coup de poing dans l'estomac. « À peine », répond Houdini, et l'étudiant frappe aussitôt, violemment, avant que Houdini ait pu contracter ses muscles.\n\nLa nuit suivante, des douleurs aiguës commencent. Elles empirent de jour en jour.\n\nHoudini continue malgré tout ses spectacles jusqu'à Detroit, où il meurt le 31 octobre 1926. La cause est une péritonite, l'infection du ventre provoquée par un appendice qui a éclaté, chez un homme de 52 ans.\n\nLes médecins doutent encore que les coups aient causé l'appendicite. En 1931, son infirmière raconte qu'à son réveil après l'opération, sa première pensée fut pour le garçon. Le garçon ne savait pas : il ne fallait pas lui en vouloir.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nHoudini avait promis à sa femme de lui envoyer un message codé depuis l'au-delà, s'il le pouvait. Pendant dix ans, Bess organise une séance chaque année.\n\nEn 1936, sur le toit d'un hôtel d'Hollywood, devant plus de deux cents personnes, elle attend une demi-heure. Puis, selon le récit de presse, elle dit : « Il n'est pas venu. J'éteins la lumière. »\n\nSes secrets sont en partie dévoilés après sa mort, dès 1931. Un magicien londonien explique qu'il préparait parfois à l'avance le coffre dont il devait s'échapper. Un complice lui a glissé une clé, un jour, en lui serrant la main. Un paravent cachait presque toujours son travail.\n\nSa lutte contre les charlatans en a fait un pionnier du scepticisme : une affirmation extraordinaire doit être vérifiée avant d'être crue. Ces révélations n'ont pas tué la légende, loin de là. Son nom est devenu un mot courant en anglais pour désigner quelqu'un qui se sort de tout.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLes faits viennent de journaux de l'époque : des articles londoniens de 1900 à 1904, repris en Nouvelle-Zélande. Des dépêches australiennes de 1910 et Le Matin des 1er et 2 novembre 1926 s'y ajoutent. Des récits de 1931 et 1936 complètent la liste. Ces journaux recopient souvent la publicité d'Houdini, lui qui embellissait volontiers.\n\nIls se contredisent souvent sur les dates et sur les lieux. Le défi du Mirror est daté du 15 ou du 17 mars 1904 selon les journaux. Le vol australien est situé en février par un journal, en mars par un autre ; la date retenue est le 18 mars 1910. Le Matin place McGill à Toronto, alors que l'université est à Montréal.\n\nPour la séance avec les Doyle et la croisade contre les médiums, la source principale est le livre d'Houdini, publié en 1924. Un témoin direct, mais partie prenante. Le récit de l'infirmière, cinq ans après sa mort, reste un souvenir tardif.\n\nSources : Houdini, Un magicien parmi les esprits (1924) · Le Matin, 1er et 2 novembre 1926 · presse londonienne 1900-1904, australienne 1910 et américaine 1926-1936, reprise par la presse néo-zélandaise.\nImage : affiche du Palace Theatre de Halifax, novembre 1903, imprimée par Wm. E. Berry, Bradford (Library of Congress, domaine public).",
- "tweetLongEn": "FROM BUDAPEST TO APPLETON, YOUNG ERIK WEISZ\n\nIn 1874, in Budapest, Erik Weisz is born. His father was a rabbi, a religious leader of a Jewish community. As a small child, Erik followed his family to Appleton, a small town in Wisconsin.\n\nHe liked to say he was born in Appleton. His 1926 obituary, reprinted as far as New Zealand, still says so. The records say Budapest.\n\nAs a teenager he took a stage name in tribute to Robert-Houdin, a famous French magician of the 19th century. Young Weisz became Houdini, and his American first name was Harry.\n\nIn 1904 he told the London paper the Pall Mall Gazette about his beginnings. He had started eighteen years earlier as a contortionist and trapeze artist in a circus charging five cents a seat, in Appleton.\n\nThen he was apprenticed to a locksmith. In another interview, reprinted that same year, he explained that he was given locks whose keys had been lost. He had to force them open, study the mechanism and make a new key.\n\n“I was a lazy boy,” he said, so he looked for a way to open them without breaking them.\n\nThat skill became his act. For years he played small traveling shows and escaped from ropes. He promised ten dollars to whoever tied him so well that he could not get free faster than he had been tied. By his account, he never lost his money.\n\nIn 1894 he married Bess, a young performer who would be his stage partner for life. The other person who mattered to him was his mother.\n\n━━━━━━━━━━\n\nTHE HANDCUFF KING, FROM LONDON TO THE MIRROR CHALLENGE\n\nAround 1900 Houdini crosses the Atlantic. In England and Germany he becomes a star billed as the “handcuff king.”\n\nIn the evening people go to the music hall, called vaudeville in the United States. A program strings together about a dozen acts: singers, acrobats, magicians.\n\nHis principle fits in one sentence: anyone may come on stage with their own handcuffs, and he gets out of them.\n\nIn 1900 an English paper, reprinted in New Zealand, sums up the challenge: a reward goes to whoever brings iron able to hold him. The journalist lists the explanations going around, an accomplice or a hidden hook, and admits he knows nothing about them.\n\nHoudini is a master of publicity. A poster for the Palace Theatre in Halifax in 1903, for example, claims he broke out of prisons in America, Germany and Russia.\n\nThe biggest challenge comes from the Daily Illustrated Mirror, a London daily. The paper has special handcuffs made. According to the press, a Birmingham locksmith spent five years perfecting them.\n\nIn March 1904, at the Hippodrome in London, a huge hall is packed to the rafters. In the middle of the arena, a small tent shelters Houdini, fighting a pair of handcuffs made to beat him. The published account describes him as tense, his eyes ringed by sleepless nights. He admits he is not sure he can do it.\n\nAfter a little over an hour he comes out, pale, his hands still locked. He cannot take off his coat, so he grips a penknife in his teeth and cuts it off himself. Then he reappears, hands free, and the hall cheers him. He never said how he got free, and neither did the newspapers of the time.\n\n━━━━━━━━━━\n\nTHE MORNING HE FLIES OVER DIGGERS REST\n\nIn 1910, touring Australia, Houdini pilots a Voisin biplane. Aviation is barely seven years old.\n\nAt Diggers Rest, near Melbourne, he takes off at dawn. Witnesses sign a statement so that the feat cannot be disputed.\n\nAccording to the dispatch, he covers about a mile (1.6 km) in a little over a minute, a dozen metres above the ground.\n\nThe press presents it as the first flight in Australia, a title other pilots have disputed since.\n\nThen come ever more dangerous stunts: the straitjacket, the milk can full of water, the Chinese water torture cell, where he is suspended upside down in a tank.\n\n━━━━━━━━━━\n\nHIS MOTHER’S DEATH, THEN THE WAR ON MEDIUMS\n\nIn 1913 his mother dies while he is touring Europe. Houdini is devastated. Like so many others, he wonders whether he could still speak to her.\n\nSince the 1850s, “mediums” have claimed to speak with the dead during séances in the dark, where tables move and knocks are heard. After the First World War and its millions of dead, grieving families rush to them.\n\nHe knows the séance business from the inside. In his 1924 book, A Magician Among the Spirits, he admits he once gave fake séances himself, as a young man.\n\n“To me it was a lark,” he writes, until he understands that toying with people’s grief “bordered on crime.”\n\nOn June 17, 1922, his mother’s birthday, he attends a séance in Atlantic City held by a famous friend: Arthur Conan Doyle, creator of Sherlock Holmes and a devoted spiritualist. Lady Doyle, his wife, writes in a trance a long letter supposedly from Houdini’s mother.\n\nHoudini says he wanted to believe. But the letter is in English. His mother had lived nearly fifty years in America without being able to speak, read or write that language.\n\nThe letter says nothing about her birthday. Conan Doyle replies that a spirit grows more educated with time spent in the afterlife. The friendship does not survive.\n\nFrom then on, Houdini hunts fake mediums and exposes their tricks, on stage and in his book. He writes that after twenty-five years of research, nothing has convinced him that the dead can be reached.\n\nYet he has made pacts with fourteen people: whoever dies first would try to contact the other. No message ever came.\n\nIn 1926 a US congressional committee in Washington studies a bill against paid fortune-tellers. Houdini testifies. Spiritualists call him “a prince of black magic.”\n\nHe claims his crusade costs him forty thousand dollars. That summer he has himself sealed in a welded coffin and sunk in a pool in New York.\n\nHe stays there an hour and a half. His secret, he says, is to believe you are safe, to breathe gently and not to move.\n\n━━━━━━━━━━\n\nA PUNCH IN MONTREAL, THEN DEATH IN DETROIT\n\nIn October 1926, Houdini tours Canada. According to his agent’s statement, quoted by the French paper Le Matin, he lectures at McGill University in Montreal. He then invites students to his dressing room.\n\nA young man, impressed by his strength, asks whether he would barely feel a punch to the stomach. “Barely,” Houdini replies.\n\nThe student strikes at once, hard, before Houdini can tense his muscles.\n\nThe next night, sharp pains begin. They grow worse day by day.\n\nHoudini keeps performing until Detroit, where he dies on October 31, 1926. The cause is peritonitis, an infection of the abdomen caused by a burst appendix. He was 52.\n\nDoctors still doubt that the blows caused the appendicitis.\n\nIn 1931 his nurse recounts that when he woke after the operation, his first thought was for the boy: he should not be blamed, he did not know.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nHoudini had promised his wife to send her a coded message from beyond, if he could. For ten years Bess held a séance every year.\n\nIn 1936, on the roof of a Hollywood hotel, before more than two hundred people, she waits half an hour. Then, according to the press account, she says: “He has not come. I turn out the light.”\n\nHis secrets were partly revealed after his death. In 1931 a London magician explains that he sometimes prepared the box in advance.\n\nAn accomplice once slipped him a key during a handshake. A screen almost always hid his work.\n\nThe revelations did not kill the legend. His name became a common word in English for someone who gets out of anything.\n\nHis war on charlatans also made him a pioneer of skepticism: an extraordinary claim must be checked before it is believed.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe facts come from newspapers of the time: London articles from 1900 to 1904, reprinted in the New Zealand press; Australian dispatches from 1910; Le Matin of November 1–2, 1926; and accounts from 1931 and 1936. These papers often repeat Houdini’s own publicity, which he happily embellished.\n\nThey sometimes contradict each other. The Mirror challenge is dated March 15 or 17, 1904, depending on the paper. The Australian flight is placed in February by one paper and in March by another; the date retained is March 18, 1910. Le Matin puts McGill in Toronto, although the university is in Montreal.\n\nFor the séance with the Doyles and the war on mediums, the main source is Houdini’s book, published in 1924: a direct witness, but a party to the story. The nurse’s account, five years after his death, is a late memory.\n\nSources: Houdini, A Magician Among the Spirits (1924) · Le Matin, Nov. 1-2, 1926 · London, Australian and American press 1900-1936, as reprinted in New Zealand papers.\nImage: Palace Theatre, Halifax, poster, November 1903, printed by Wm. E. Berry, Bradford (Library of Congress, public domain)."
+  "methode": "Les faits du récit viennent de documents d'époque lus : le livre d'Houdini Un magicien parmi les esprits (1924), Le Matin des 1er et 2 novembre 1926 (Gallica) et une quinzaine d'articles de 1900 à 1936, d'origine londonienne, australienne ou américaine, repris par la presse néo-zélandaise (Papers Past). Le contexte général (naissance à Budapest, mariage, mort de sa mère en 1913, cause médicale du décès, grands numéros) s'appuie sur des connaissances de référence bien établies. La presse de l'époque recopie souvent la publicité d'Houdini ; l'article signale les contradictions.",
+  "sections": [
+    {
+      "titre": "De Budapest à Appleton, le jeune Erik Weisz",
+      "paragraphes": [
+        "En 1874, à Budapest, naît Erik Weisz. Son père est rabbin, c'est-à-dire chef religieux d'une communauté juive. Encore enfant, Erik suit sa famille aux États-Unis, à Appleton, une petite ville du Wisconsin.",
+        "Lui-même aimait dire qu'il était né à Appleton, et on l'a encore écrit à sa mort. Il est pourtant né à Budapest.",
+        "À l'adolescence, il prend un nom de scène en hommage à Robert-Houdin, un célèbre magicien français du XIXe siècle. Le jeune Weisz devient Houdini, et son prénom américain Harry.",
+        "Vers 1886, il débute comme contorsionniste et trapéziste, dans un cirque à cinq cents la place, à Appleton.",
+        "Puis il entre en apprentissage chez un serrurier : on lui confie les serrures dont la clé était perdue. Il faut les forcer, étudier leur mécanisme, puis refaire une clé. « J'étais un garçon paresseux », dit-il. Alors il cherche un moyen de les ouvrir sans les casser.",
+        "Ce savoir devient son numéro : dans de petits spectacles ambulants, il se libère des cordes. Pendant des années, il promet dix dollars à qui le ligote si bien qu'il ne s'échappe pas plus vite qu'on ne l'a attaché. Selon lui, il n'a jamais perdu son argent.",
+        "En 1894, il épouse Bess, une jeune artiste qui sera sa partenaire sur scène toute sa vie. L'autre personne qui compte pour lui, c'est sa mère."
+      ]
+    },
+    {
+      "titre": "Le roi des menottes, de Londres au défi du Mirror",
+      "paragraphes": [
+        "Vers 1900, Houdini traverse l'Atlantique. En Angleterre et en Allemagne, il devient une vedette sous le titre de « roi des menottes ».",
+        "Le soir, on va au music-hall, appelé vaudeville aux États-Unis. Un programme y enchaîne une dizaine de numéros : des chanteurs, des acrobates, des magiciens. Son principe tient en une phrase : n'importe qui peut monter sur scène avec ses propres menottes, et il s'en libère.",
+        "En 1900, le défi est simple. Une récompense attend celui qui apportera un fer capable de le retenir. On parle d'un complice ou d'un crochet caché, mais personne ne sait vraiment comment il s'y prend.",
+        "Car Houdini est, avant tout, un maître de la publicité. Ses affiches, comme celle du Palace Theatre de Halifax en 1903, proclament qu'il s'est évadé de prisons. Ces prisons sont en Amérique, en Allemagne et en Russie.",
+        "Le plus grand défi vient d'un quotidien londonien, le Daily Illustrated Mirror. Le journal fait fabriquer des menottes spéciales. Un serrurier de Birmingham aurait mis cinq ans à les mettre au point.",
+        "À la mi-mars 1904, au Hippodrome de Londres, une immense salle est pleine à craquer. Au milieu de la piste, une petite tente abrite Houdini, aux prises avec une paire de menottes fabriquées pour le vaincre. Il est tendu, les yeux cernés de nuits blanches. Il avoue ne pas être sûr d'y arriver.",
+        "Sous la tente, à l'abri des regards, il fait sans doute ce qu'il a appris chez le serrurier : étudier le mécanisme, puis l'ouvrir. Au bout d'un peu plus d'une heure, il sort, pâle, les mains toujours prises. Il ne peut pas ôter sa veste, alors il tient un canif entre ses dents et la découpe sur lui. Les mains enfin libres, il est acclamé par la salle. Il ne dit jamais comment il s'est libéré."
+      ]
+    },
+    {
+      "titre": "Le matin où il vole à Diggers Rest",
+      "paragraphes": [
+        "En 1910, en tournée en Australie, Houdini pilote un biplan Voisin. L'aviation a alors sept ans à peine.",
+        "À Diggers Rest, près de Melbourne, il décolle à l'aube du 18 mars 1910. Des témoins signent une déclaration sur l'exploit, pour qu'il ne soit pas contesté.",
+        "Il parcourt environ un mille anglais, soit 1,6 km. Il couvre cette distance en un peu plus d'une minute, à une douzaine de mètres du sol. On le présente comme le premier vol en Australie, un titre que d'autres pilotes lui ont disputé depuis.",
+        "Ensuite viennent des numéros de plus en plus dangereux. Il y a la camisole de force et le bidon de lait rempli d'eau. Il y a aussi la cellule de torture chinoise, où il est suspendu la tête en bas dans une cuve."
+      ]
+    },
+    {
+      "titre": "La mort de sa mère, puis la guerre contre les médiums",
+      "paragraphes": [
+        "En 1913, pendant qu'il est en tournée en Europe, sa mère meurt. Comme tant d'autres, il se demande s'il pourrait encore lui parler.",
+        "Depuis les années 1850, des « médiums » prétendent parler aux morts pendant des séances dans le noir. Dans l'obscurité, les tables bougent et l'on entend des coups. Après la Première Guerre mondiale et ses millions de morts, des familles en deuil accourent.",
+        "Dans sa jeunesse, il a lui-même donné de fausses séances. Il connaît le spiritisme de l'intérieur, pour l'avoir pratiqué. « Pour moi, c'était une farce », dit-il. Il finit par comprendre que jouer avec le deuil des gens « frôlait le crime ».",
+        "Le 17 juin 1922, jour d'anniversaire de sa mère, il assiste à Atlantic City à une séance. Elle est organisée par un ami célèbre. Arthur Conan Doyle, le créateur de Sherlock Holmes, est un fervent spirite. Lady Doyle, sa femme, écrit en transe une longue lettre censée venir de la mère d'Houdini.",
+        "Houdini raconte qu'il voulait croire, mais la lettre est en anglais. Sa mère avait vécu près de cinquante ans en Amérique, sans savoir ni parler, ni lire, ni écrire cette langue.",
+        "La lettre ne dit pas un mot de son anniversaire. Conan Doyle répond qu'un esprit s'instruit avec le temps passé dans l'au-delà. L'amitié n'y survit pas.",
+        "Désormais, Houdini traque les faux médiums et révèle leurs trucs, sur scène et par écrit. Il affirme qu'après vingt-cinq ans de recherches, rien ne l'a convaincu qu'on puisse communiquer avec les morts.",
+        "Il a pourtant passé des pactes avec quatorze personnes : le premier mort essaierait de contacter l'autre. Aucun message ne lui est parvenu.",
+        "En 1926, à Washington, une commission du Congrès américain étudie un projet de loi. Il vise les diseurs de bonne aventure payants. Houdini témoigne, et des spirites le traitent de « prince de la magie noire ».",
+        "Il affirme que sa croisade lui coûte quarante mille dollars. Le même été, il se fait enfermer dans un cercueil soudé, plongé dans une piscine à New York. Il y reste une heure et demie, et son secret, dit-il, est de croire qu'on est en sécurité, de respirer doucement et de ne pas bouger."
+      ]
+    },
+    {
+      "titre": "Un coup de poing à Montréal, puis la mort à Détroit",
+      "paragraphes": [
+        "En octobre 1926, Houdini est en tournée au Canada. Il donne une conférence à l'université McGill, à Montréal. Il invite ensuite des étudiants dans sa loge.",
+        "Un jeune homme, impressionné par sa force, lui demande s'il sentirait à peine un coup de poing dans l'estomac. « À peine », répond Houdini, et l'étudiant frappe aussitôt, violemment, avant que Houdini ait pu contracter ses muscles.",
+        "La nuit suivante, des douleurs aiguës commencent. Elles empirent de jour en jour.",
+        "Houdini continue malgré tout ses spectacles jusqu'à Detroit, où il meurt le 31 octobre 1926. La cause est une péritonite, l'infection du ventre provoquée par un appendice qui a éclaté, chez un homme de 52 ans.",
+        "Les médecins doutent que les coups aient causé l'appendicite : sans doute couvait-elle déjà, et le choc, puis des spectacles sans repos, ont précipité les choses. Son infirmière dira qu'à son réveil après l'opération, sa première pensée fut pour le garçon. Le garçon ne savait pas : il ne fallait pas lui en vouloir."
+      ]
+    },
+    {
+      "titre": "Ce qu'il en reste",
+      "paragraphes": [
+        "Houdini avait promis à sa femme de lui envoyer un message codé depuis l'au-delà, s'il le pouvait. Pendant dix ans, Bess organise une séance chaque année.",
+        "En 1936, sur le toit d'un hôtel d'Hollywood, devant plus de deux cents personnes, elle attend une demi-heure. Puis elle dit : « Il n'est pas venu. J'éteins la lumière. »",
+        "Ses secrets sont en partie dévoilés après sa mort, dès 1931. Un magicien londonien explique qu'il préparait parfois à l'avance le coffre dont il devait s'échapper. Un complice lui a glissé une clé, un jour, en lui serrant la main. Un paravent cachait presque toujours son travail.",
+        "Sa lutte contre les charlatans en a fait un pionnier du scepticisme : une affirmation extraordinaire doit être vérifiée avant d'être crue. Ces révélations n'ont pas tué la légende, loin de là. Son nom est devenu un mot courant en anglais pour désigner quelqu'un qui se sort de tout."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Les faits viennent de journaux de l'époque : des articles londoniens de 1900 à 1904, repris en Nouvelle-Zélande. Des dépêches australiennes de 1910 et Le Matin des 1er et 2 novembre 1926 s'y ajoutent. Des récits de 1931 et 1936 complètent la liste. Ces journaux recopient souvent la publicité d'Houdini, lui qui embellissait volontiers.",
+        "Ils se contredisent souvent sur les dates et sur les lieux. Le défi du Mirror est daté du 15 ou du 17 mars 1904 selon les journaux. Le vol australien est situé en février par un journal, en mars par un autre ; la date retenue est le 18 mars 1910. Le Matin place McGill à Toronto, alors que l'université est à Montréal.",
+        "Pour la séance avec les Doyle et la croisade contre les médiums, la source principale est le livre d'Houdini, publié en 1924. Un témoin direct, mais partie prenante. Le récit de l'infirmière, cinq ans après sa mort, reste un souvenir tardif."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit, là où les faits attestés ne suffisent pas :",
+        "– Houdini a ouvert les menottes du Mirror avec son savoir de serrurier, à l'abri de la tente. Une serrure, même spéciale, cède à qui l'a étudiée, et la tente le cachait pendant plus d'une heure. Appui : son apprentissage chez le serrurier et ses défis réussis partout.",
+        "– Le défi du Mirror a eu lieu à la mi-mars 1904. Les journaux divergent d'un jour ou deux, ce qui s'explique par la date de parution. Appui : les deux dates avancées, toutes deux en mars.",
+        "– Le vol de Diggers Rest date du 18 mars 1910. C'est la date généralement retenue, et une erreur de mois dans une dépêche est plus courante qu'une erreur de jour. Appui : la date précise de mars.",
+        "– Les coups de Montréal n'ont pas causé l'appendicite. Elle couvait déjà, et le choc et la fatigue ont précipité la rupture. Appui : les doutes des médecins et les spectacles donnés malgré la douleur jusqu'à Détroit.",
+        "– L'épisode du commissariat de Vine Street n'est pas retenu. Aucune archive de police ne le confirme, et la publicité d'Houdini recyclait volontiers ce genre d'histoires. Appui : l'absence de toute trace d'époque.",
+        "– Les résumés de la presse néo-zélandaise suffisent pour les faits retenus. Le début d'un article porte l'essentiel, et ces faits se recoupent entre journaux. Appui : la concordance entre plusieurs journaux d'origines différentes."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "A Magician Among the Spirits",
+      "auteur": "Harry Houdini",
+      "date": "1924",
+      "bibliotheque": "Internet Archive",
+      "cote": "magicianamongspi00houd",
+      "langue": "en",
+      "url": "https://archive.org/details/magicianamongspi00houd"
+    },
+    {
+      "titre": "Le Matin, « Mort de l'illusionniste Houdini »",
+      "auteur": "Le Matin (dépêche de New York)",
+      "date": "1926-11-01",
+      "bibliotheque": "BnF, Gallica",
+      "cote": "bpt6k575598r",
+      "langue": "fr",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k575598r/f1.item"
+    },
+    {
+      "titre": "Le Matin, « L'illusionniste Houdini est mort pour avoir présumé de sa force »",
+      "auteur": "Le Matin (dépêche de New York)",
+      "date": "1926-11-02",
+      "bibliotheque": "BnF, Gallica",
+      "cote": "bpt6k5755994",
+      "langue": "fr",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5755994/f1.item"
+    },
+    {
+      "titre": "Houdini. The King of Handcuffs (d'après Harmsworth/Penny weekly)",
+      "auteur": "Star (Christchurch)",
+      "date": "1900-10-13",
+      "bibliotheque": "Papers Past",
+      "cote": "TS19001013.2.2.3",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TS19001013.2.2.3"
+    },
+    {
+      "titre": "Houdini, the \"Handcuff King\" (d'après la Pall Mall Gazette)",
+      "auteur": "Star (Christchurch)",
+      "date": "1904-05-30",
+      "bibliotheque": "Papers Past",
+      "cote": "TS19040530.2.56",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TS19040530.2.56"
+    },
+    {
+      "titre": "Houdini, the \"Handcuff King\" (propos d'Houdini)",
+      "auteur": "Otago Witness",
+      "date": "1904-07-06",
+      "bibliotheque": "Papers Past",
+      "cote": "OW19040706.2.296",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/OW19040706.2.296"
+    },
+    {
+      "titre": "Handcuff King conquers a remarkable set of manacles",
+      "auteur": "Wanganui Herald",
+      "date": "1904-05-05",
+      "bibliotheque": "Papers Past",
+      "cote": "WH19040505.2.61",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/WH19040505.2.61"
+    },
+    {
+      "titre": "Struggle with handcuffs",
+      "auteur": "Star (Christchurch)",
+      "date": "1904-05-09",
+      "bibliotheque": "Papers Past",
+      "cote": "TS19040509.2.9",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TS19040509.2.9"
+    },
+    {
+      "titre": "Aerial navigation (dépêche de Melbourne)",
+      "auteur": "Evening Post (Wellington)",
+      "date": "1910-03-22",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19100322.2.54",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19100322.2.54"
+    },
+    {
+      "titre": "Aviation. \"Like a bird\"",
+      "auteur": "Taranaki Daily News",
+      "date": "1910-04-01",
+      "bibliotheque": "Papers Past",
+      "cote": "TDN19100401.2.14",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/TDN19100401.2.14"
+    },
+    {
+      "titre": "Artcraft Theatre (The Grim Game)",
+      "auteur": "Evening Post (Wellington)",
+      "date": "1920-06-25",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19200625.2.22.2",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19200625.2.22.2"
+    },
+    {
+      "titre": "Cult of spiritualism",
+      "auteur": "Evening Post (Wellington)",
+      "date": "1926-06-29",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19260629.2.71",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19260629.2.71"
+    },
+    {
+      "titre": "Death caused by fear",
+      "auteur": "Evening Post (Wellington)",
+      "date": "1926-10-30",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19261030.2.157.15",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19261030.2.157.15"
+    },
+    {
+      "titre": "Obituary. Houdini the magician",
+      "auteur": "Evening Post (Wellington)",
+      "date": "1926-11-02",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19261102.2.88",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19261102.2.88"
+    },
+    {
+      "titre": "Master magician (d'après le San Francisco Chronicle)",
+      "auteur": "Evening Post (Wellington)",
+      "date": "1931-07-23",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19310723.2.147",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19310723.2.147"
+    },
+    {
+      "titre": "How he worked",
+      "auteur": "Evening Post (Wellington)",
+      "date": "1931-11-14",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19311114.2.172",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19311114.2.172"
+    },
+    {
+      "titre": "Mrs. Houdini turns out the light",
+      "auteur": "Evening Post (Wellington)",
+      "date": "1936-12-12",
+      "bibliotheque": "Papers Past",
+      "cote": "EP19361212.2.159.10",
+      "langue": "en",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/EP19361212.2.159.10"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Comment Houdini s'est-il libéré des menottes du Mirror en 1904 ?",
+      "reponse": "Il a sans doute fait ce qu'il faisait depuis son apprentissage chez le serrurier : étudier le mécanisme et l'ouvrir, à l'abri de la tente qui le cachait au public pendant plus d'une heure. Les menottes, aussi spéciales soient-elles, ne sont qu'une serrure, et il passait sa vie à les forcer.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quel jour exact a lieu le défi du Mirror, le 15 ou le 17 mars 1904 ?",
+      "reponse": "À la mi-mars 1904. L'écart d'un jour ou deux entre les journaux s'explique par la soirée du défi, rapportée le lendemain avec parfois une date de parution prise pour celle de l'événement. Le récit s'en tient donc à la mi-mars.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quand a lieu le vol de Diggers Rest, en février ou en mars 1910 ?",
+      "reponse": "Le 18 mars 1910, date généralement retenue. Le mois de mars l'emporte sur février parce que c'est celui de la date précise et qu'une dépêche peut se tromper de mois plus facilement que de jour.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les coups de poing de Montréal ont-ils causé l'appendicite fatale ?",
+      "reponse": "C'est douteux. Une appendicite se déclare rarement sous l'effet d'un seul coup : elle couvait sans doute déjà, et le choc, puis des spectacles sans repos malgré la douleur, ont précipité la rupture. Le doute des médecins tient à cette difficulté.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Houdini a-t-il été enfermé au commissariat de Vine Street, à Londres, comme le raconte l'anecdote ?",
+      "reponse": "On ne peut pas l'affirmer : l'anecdote n'est confirmée par aucune archive de police, et elle ressemble aux histoires que la publicité d'Houdini faisait circuler. Le récit ne la retient pas.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les résumés de presse néo-zélandaise lus par l'API suffisent-ils pour fonder le récit ?",
+      "reponse": "Oui pour les faits qu'ils portent : les résumés donnent le début des articles, où figure l'essentiel, et ces faits se retrouvent dans plusieurs journaux d'origines différentes. Le récit n'en tire aucun détail qui dépendrait d'une fin d'article.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Fils d'un rabbin hongrois émigré en Amérique, Harry Houdini s'est libéré de menottes lancées en défi, a piloté un des premiers avions d'Australie, puis a traqué les faux médiums. Il est mort en 1926 après un coup de poing reçu dans sa loge.",
+  "tweetEn": "🏛️ HISTORY | A rabbi's son from Budapest, Harry Houdini broke out of handcuffs offered as challenges in Europe and America, flew one of Australia's first planes, then spent his last years exposing fake mediums. He died in 1926, days after a punch in his dressing room.",
+  "tweetLong": "DE BUDAPEST À APPLETON, LE JEUNE ERIK WEISZ\n\nEn 1874, à Budapest, naît Erik Weisz. Son père est rabbin, c'est-à-dire chef religieux d'une communauté juive. Encore enfant, Erik suit sa famille aux États-Unis, à Appleton, une petite ville du Wisconsin.\n\nLui-même aimait dire qu'il était né à Appleton. Sa notice nécrologique, reprise en 1926 jusqu'en Nouvelle-Zélande, l'affirme encore. Les registres disent Budapest.\n\nÀ l'adolescence, il prend un nom de scène en hommage à Robert-Houdin, un célèbre magicien français du XIXe siècle. Le jeune Weisz devient Houdini, et son prénom américain Harry.\n\nEn 1904, il raconte à un journal londonien, la Pall Mall Gazette, ses débuts. Il a commencé dix-huit ans plus tôt, comme contorsionniste et trapéziste, dans un cirque à cinq cents la place, à Appleton.\n\nPuis il entre en apprentissage chez un serrurier : on lui confie les serrures dont la clé était perdue. Une autre interview, reprise la même année, le confirme : il fallait les forcer, étudier leur mécanisme, puis refaire une clé. « J'étais un garçon paresseux », dit-il. Alors il cherche un moyen de les ouvrir sans les casser.\n\nCe savoir devient son numéro : dans de petits spectacles ambulants, il se libère des cordes. Pendant des années, il promet dix dollars à qui le ligote si bien qu'il ne s'échappe pas plus vite qu'on ne l'a attaché. Selon lui, il n'a jamais perdu son argent.\n\nEn 1894, il épouse Bess, une jeune artiste qui sera sa partenaire sur scène toute sa vie. L'autre personne qui compte pour lui, c'est sa mère.\n\n━━━━━━━━━━\n\nLE ROI DES MENOTTES, DE LONDRES AU DÉFI DU MIRROR\n\nVers 1900, Houdini traverse l'Atlantique. En Angleterre et en Allemagne, il devient une vedette sous le titre de « roi des menottes ».\n\nLe soir, on va au music-hall, appelé vaudeville aux États-Unis. Un programme y enchaîne une dizaine de numéros : des chanteurs, des acrobates, des magiciens. Son principe tient en une phrase : n'importe qui peut monter sur scène avec ses propres menottes, et il s'en libère.\n\nEn 1900, un journal anglais, repris en Nouvelle-Zélande, résume le défi. Une récompense attend celui qui apportera un fer capable de le retenir. Le journaliste cite les explications qui circulent, un complice ou un crochet caché, et avoue n'en rien savoir.\n\nCar Houdini est, avant tout, un maître de la publicité. Ses affiches, comme celle du Palace Theatre de Halifax en 1903, proclament qu'il s'est évadé de prisons. Ces prisons sont en Amérique, en Allemagne et en Russie.\n\nLe plus grand défi vient d'un quotidien londonien, le Daily Illustrated Mirror. Le journal fait fabriquer des menottes spéciales. Selon la presse, un serrurier de Birmingham aurait mis cinq ans à les mettre au point.\n\nEn mars 1904, au Hippodrome de Londres, une immense salle est pleine à craquer. Au milieu de la piste, une petite tente abrite Houdini, aux prises avec une paire de menottes fabriquées pour le vaincre. Le récit publié le décrit tendu, les yeux cernés de nuits blanches. Il avoue ne pas être sûr d'y arriver.\n\nAu bout d'un peu plus d'une heure, il sort, pâle, les mains toujours prises. Il ne peut pas ôter sa veste, alors il tient un canif entre ses dents et la découpe sur lui. Les mains enfin libres, il est acclamé par la salle. Il ne dit jamais comment il s'est libéré, ni les journaux de l'époque.\n\n━━━━━━━━━━\n\nLE MATIN OÙ IL VOLE À DIGGERS REST\n\nEn 1910, en tournée en Australie, Houdini pilote un biplan Voisin. L'aviation a alors sept ans à peine.\n\nÀ Diggers Rest, près de Melbourne, il décolle à l'aube. Des témoins signent une déclaration sur l'exploit, pour qu'il ne soit pas contesté.\n\nSelon la dépêche, il parcourt environ un mille anglais, soit 1,6 km. Il couvre cette distance en un peu plus d'une minute, à une douzaine de mètres du sol. La presse le présente comme le premier vol en Australie, un titre que d'autres pilotes lui ont disputé depuis.\n\nEnsuite viennent des numéros de plus en plus dangereux. Il y a la camisole de force et le bidon de lait rempli d'eau. Il y a aussi la cellule de torture chinoise, où il est suspendu la tête en bas dans une cuve.\n\n━━━━━━━━━━\n\nLA MORT DE SA MÈRE, PUIS LA GUERRE CONTRE LES MÉDIUMS\n\nEn 1913, pendant qu'il est en tournée en Europe, sa mère meurt. Comme tant d'autres, il se demande s'il pourrait encore lui parler.\n\nDepuis les années 1850, des « médiums » prétendent parler aux morts pendant des séances dans le noir. Dans l'obscurité, les tables bougent et l'on entend des coups. Après la Première Guerre mondiale et ses millions de morts, des familles en deuil accourent.\n\nDans son livre de 1924, Un magicien parmi les esprits, il avoue avoir lui-même donné de fausses séances dans sa jeunesse. Il connaît le spiritisme de l'intérieur, pour l'avoir pratiqué. « Pour moi, c'était une farce », écrit-il. Il finit par comprendre que jouer avec le deuil des gens « frôlait le crime ».\n\nLe 17 juin 1922, jour d'anniversaire de sa mère, il assiste à Atlantic City à une séance. Elle est organisée par un ami célèbre. Arthur Conan Doyle, le créateur de Sherlock Holmes, est un fervent spirite. Lady Doyle, sa femme, écrit en transe une longue lettre censée venir de la mère d'Houdini.\n\nHoudini raconte qu'il voulait croire, mais la lettre est en anglais. Sa mère avait vécu près de cinquante ans en Amérique, sans savoir ni parler, ni lire, ni écrire cette langue.\n\nLa lettre ne dit pas un mot de son anniversaire. Conan Doyle répond qu'un esprit s'instruit avec le temps passé dans l'au-delà. L'amitié n'y survit pas.\n\nDésormais, Houdini traque les faux médiums et révèle leurs trucs, sur scène et dans son livre. Il y écrit qu'après vingt-cinq ans de recherches, rien ne l'a convaincu qu'on puisse communiquer avec les morts.\n\nIl a pourtant passé des pactes avec quatorze personnes : le premier mort essaierait de contacter l'autre. Aucun message ne lui est parvenu.\n\nEn 1926, à Washington, une commission du Congrès américain étudie un projet de loi. Il vise les diseurs de bonne aventure payants. Houdini témoigne, et des spirites le traitent de « prince de la magie noire ».\n\nIl affirme que sa croisade lui coûte quarante mille dollars. Le même été, il se fait enfermer dans un cercueil soudé, plongé dans une piscine à New York. Il y reste une heure et demie, et son secret, dit-il, est de croire qu'on est en sécurité, de respirer doucement et de ne pas bouger.\n\n━━━━━━━━━━\n\nUN COUP DE POING À MONTRÉAL, PUIS LA MORT À DÉTROIT\n\nEn octobre 1926, Houdini est en tournée au Canada. Selon le communiqué de son agent, cité par le journal français Le Matin, il donne une conférence. C'est à l'université McGill, à Montréal. Il invite ensuite des étudiants dans sa loge.\n\nUn jeune homme, impressionné par sa force, lui demande s'il sentirait à peine un coup de poing dans l'estomac. « À peine », répond Houdini, et l'étudiant frappe aussitôt, violemment, avant que Houdini ait pu contracter ses muscles.\n\nLa nuit suivante, des douleurs aiguës commencent. Elles empirent de jour en jour.\n\nHoudini continue malgré tout ses spectacles jusqu'à Detroit, où il meurt le 31 octobre 1926. La cause est une péritonite, l'infection du ventre provoquée par un appendice qui a éclaté, chez un homme de 52 ans.\n\nLes médecins doutent encore que les coups aient causé l'appendicite. En 1931, son infirmière raconte qu'à son réveil après l'opération, sa première pensée fut pour le garçon. Le garçon ne savait pas : il ne fallait pas lui en vouloir.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nHoudini avait promis à sa femme de lui envoyer un message codé depuis l'au-delà, s'il le pouvait. Pendant dix ans, Bess organise une séance chaque année.\n\nEn 1936, sur le toit d'un hôtel d'Hollywood, devant plus de deux cents personnes, elle attend une demi-heure. Puis, selon le récit de presse, elle dit : « Il n'est pas venu. J'éteins la lumière. »\n\nSes secrets sont en partie dévoilés après sa mort, dès 1931. Un magicien londonien explique qu'il préparait parfois à l'avance le coffre dont il devait s'échapper. Un complice lui a glissé une clé, un jour, en lui serrant la main. Un paravent cachait presque toujours son travail.\n\nSa lutte contre les charlatans en a fait un pionnier du scepticisme : une affirmation extraordinaire doit être vérifiée avant d'être crue. Ces révélations n'ont pas tué la légende, loin de là. Son nom est devenu un mot courant en anglais pour désigner quelqu'un qui se sort de tout.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLes faits viennent de journaux de l'époque : des articles londoniens de 1900 à 1904, repris en Nouvelle-Zélande. Des dépêches australiennes de 1910 et Le Matin des 1er et 2 novembre 1926 s'y ajoutent. Des récits de 1931 et 1936 complètent la liste. Ces journaux recopient souvent la publicité d'Houdini, lui qui embellissait volontiers.\n\nIls se contredisent souvent sur les dates et sur les lieux. Le défi du Mirror est daté du 15 ou du 17 mars 1904 selon les journaux. Le vol australien est situé en février par un journal, en mars par un autre ; la date retenue est le 18 mars 1910. Le Matin place McGill à Toronto, alors que l'université est à Montréal.\n\nPour la séance avec les Doyle et la croisade contre les médiums, la source principale est le livre d'Houdini, publié en 1924. Un témoin direct, mais partie prenante. Le récit de l'infirmière, cinq ans après sa mort, reste un souvenir tardif.\n\nSources : Houdini, Un magicien parmi les esprits (1924) · Le Matin, 1er et 2 novembre 1926 · presse londonienne 1900-1904, australienne 1910 et américaine 1926-1936, reprise par la presse néo-zélandaise.\nImage : affiche du Palace Theatre de Halifax, novembre 1903, imprimée par Wm. E. Berry, Bradford (Library of Congress, domaine public).",
+  "tweetLongEn": "FROM BUDAPEST TO APPLETON, YOUNG ERIK WEISZ\n\nIn 1874, in Budapest, Erik Weisz is born. His father was a rabbi, a religious leader of a Jewish community. As a small child, Erik followed his family to Appleton, a small town in Wisconsin.\n\nHe liked to say he was born in Appleton. His 1926 obituary, reprinted as far as New Zealand, still says so. The records say Budapest.\n\nAs a teenager he took a stage name in tribute to Robert-Houdin, a famous French magician of the 19th century. Young Weisz became Houdini, and his American first name was Harry.\n\nIn 1904 he told the London paper the Pall Mall Gazette about his beginnings. He had started eighteen years earlier as a contortionist and trapeze artist in a circus charging five cents a seat, in Appleton.\n\nThen he was apprenticed to a locksmith. In another interview, reprinted that same year, he explained that he was given locks whose keys had been lost. He had to force them open, study the mechanism and make a new key.\n\n“I was a lazy boy,” he said, so he looked for a way to open them without breaking them.\n\nThat skill became his act. For years he played small traveling shows and escaped from ropes. He promised ten dollars to whoever tied him so well that he could not get free faster than he had been tied. By his account, he never lost his money.\n\nIn 1894 he married Bess, a young performer who would be his stage partner for life. The other person who mattered to him was his mother.\n\n━━━━━━━━━━\n\nTHE HANDCUFF KING, FROM LONDON TO THE MIRROR CHALLENGE\n\nAround 1900 Houdini crosses the Atlantic. In England and Germany he becomes a star billed as the “handcuff king.”\n\nIn the evening people go to the music hall, called vaudeville in the United States. A program strings together about a dozen acts: singers, acrobats, magicians.\n\nHis principle fits in one sentence: anyone may come on stage with their own handcuffs, and he gets out of them.\n\nIn 1900 an English paper, reprinted in New Zealand, sums up the challenge: a reward goes to whoever brings iron able to hold him. The journalist lists the explanations going around, an accomplice or a hidden hook, and admits he knows nothing about them.\n\nHoudini is a master of publicity. A poster for the Palace Theatre in Halifax in 1903, for example, claims he broke out of prisons in America, Germany and Russia.\n\nThe biggest challenge comes from the Daily Illustrated Mirror, a London daily. The paper has special handcuffs made. According to the press, a Birmingham locksmith spent five years perfecting them.\n\nIn March 1904, at the Hippodrome in London, a huge hall is packed to the rafters. In the middle of the arena, a small tent shelters Houdini, fighting a pair of handcuffs made to beat him. The published account describes him as tense, his eyes ringed by sleepless nights. He admits he is not sure he can do it.\n\nAfter a little over an hour he comes out, pale, his hands still locked. He cannot take off his coat, so he grips a penknife in his teeth and cuts it off himself. Then he reappears, hands free, and the hall cheers him. He never said how he got free, and neither did the newspapers of the time.\n\n━━━━━━━━━━\n\nTHE MORNING HE FLIES OVER DIGGERS REST\n\nIn 1910, touring Australia, Houdini pilots a Voisin biplane. Aviation is barely seven years old.\n\nAt Diggers Rest, near Melbourne, he takes off at dawn. Witnesses sign a statement so that the feat cannot be disputed.\n\nAccording to the dispatch, he covers about a mile (1.6 km) in a little over a minute, a dozen metres above the ground.\n\nThe press presents it as the first flight in Australia, a title other pilots have disputed since.\n\nThen come ever more dangerous stunts: the straitjacket, the milk can full of water, the Chinese water torture cell, where he is suspended upside down in a tank.\n\n━━━━━━━━━━\n\nHIS MOTHER’S DEATH, THEN THE WAR ON MEDIUMS\n\nIn 1913 his mother dies while he is touring Europe. Houdini is devastated. Like so many others, he wonders whether he could still speak to her.\n\nSince the 1850s, “mediums” have claimed to speak with the dead during séances in the dark, where tables move and knocks are heard. After the First World War and its millions of dead, grieving families rush to them.\n\nHe knows the séance business from the inside. In his 1924 book, A Magician Among the Spirits, he admits he once gave fake séances himself, as a young man.\n\n“To me it was a lark,” he writes, until he understands that toying with people’s grief “bordered on crime.”\n\nOn June 17, 1922, his mother’s birthday, he attends a séance in Atlantic City held by a famous friend: Arthur Conan Doyle, creator of Sherlock Holmes and a devoted spiritualist. Lady Doyle, his wife, writes in a trance a long letter supposedly from Houdini’s mother.\n\nHoudini says he wanted to believe. But the letter is in English. His mother had lived nearly fifty years in America without being able to speak, read or write that language.\n\nThe letter says nothing about her birthday. Conan Doyle replies that a spirit grows more educated with time spent in the afterlife. The friendship does not survive.\n\nFrom then on, Houdini hunts fake mediums and exposes their tricks, on stage and in his book. He writes that after twenty-five years of research, nothing has convinced him that the dead can be reached.\n\nYet he has made pacts with fourteen people: whoever dies first would try to contact the other. No message ever came.\n\nIn 1926 a US congressional committee in Washington studies a bill against paid fortune-tellers. Houdini testifies. Spiritualists call him “a prince of black magic.”\n\nHe claims his crusade costs him forty thousand dollars. That summer he has himself sealed in a welded coffin and sunk in a pool in New York.\n\nHe stays there an hour and a half. His secret, he says, is to believe you are safe, to breathe gently and not to move.\n\n━━━━━━━━━━\n\nA PUNCH IN MONTREAL, THEN DEATH IN DETROIT\n\nIn October 1926, Houdini tours Canada. According to his agent’s statement, quoted by the French paper Le Matin, he lectures at McGill University in Montreal. He then invites students to his dressing room.\n\nA young man, impressed by his strength, asks whether he would barely feel a punch to the stomach. “Barely,” Houdini replies.\n\nThe student strikes at once, hard, before Houdini can tense his muscles.\n\nThe next night, sharp pains begin. They grow worse day by day.\n\nHoudini keeps performing until Detroit, where he dies on October 31, 1926. The cause is peritonitis, an infection of the abdomen caused by a burst appendix. He was 52.\n\nDoctors still doubt that the blows caused the appendicitis.\n\nIn 1931 his nurse recounts that when he woke after the operation, his first thought was for the boy: he should not be blamed, he did not know.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nHoudini had promised his wife to send her a coded message from beyond, if he could. For ten years Bess held a séance every year.\n\nIn 1936, on the roof of a Hollywood hotel, before more than two hundred people, she waits half an hour. Then, according to the press account, she says: “He has not come. I turn out the light.”\n\nHis secrets were partly revealed after his death. In 1931 a London magician explains that he sometimes prepared the box in advance.\n\nAn accomplice once slipped him a key during a handshake. A screen almost always hid his work.\n\nThe revelations did not kill the legend. His name became a common word in English for someone who gets out of anything.\n\nHis war on charlatans also made him a pioneer of skepticism: an extraordinary claim must be checked before it is believed.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe facts come from newspapers of the time: London articles from 1900 to 1904, reprinted in the New Zealand press; Australian dispatches from 1910; Le Matin of November 1–2, 1926; and accounts from 1931 and 1936. These papers often repeat Houdini’s own publicity, which he happily embellished.\n\nThey sometimes contradict each other. The Mirror challenge is dated March 15 or 17, 1904, depending on the paper. The Australian flight is placed in February by one paper and in March by another; the date retained is March 18, 1910. Le Matin puts McGill in Toronto, although the university is in Montreal.\n\nFor the séance with the Doyles and the war on mediums, the main source is Houdini’s book, published in 1924: a direct witness, but a party to the story. The nurse’s account, five years after his death, is a late memory.\n\nSources: Houdini, A Magician Among the Spirits (1924) · Le Matin, Nov. 1-2, 1926 · London, Australian and American press 1900-1936, as reprinted in New Zealand papers.\nImage: Palace Theatre, Halifax, poster, November 1903, printed by Wm. E. Berry, Bradford (Library of Congress, public domain)."
 }

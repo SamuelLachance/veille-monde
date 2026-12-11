@@ -1,137 +1,168 @@
 {
- "id": "duchesse-de-chateauroux",
- "titre": "Chassée puis pleurée par Louis XV",
- "chapeau": "En 1742, une jeune veuve prend la place de sa propre sœur dans le cœur de Louis XV. Deux ans plus tard, à Metz, le roi qu’on croit mourant doit la chasser publiquement pour recevoir la communion. Il la rappelle en novembre ; elle meurt en décembre, à vingt-sept ans.",
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "data/histoire/images/duchesse-de-chateauroux.jpg",
-  "page": "https://gallica.bnf.fr/ark:/12148/btv1b8409037w/f1.item",
-  "credit": "Jacques Balechou d'après Jean-Marc Nattier, « La Force (Marie Anne de Mailly, marquise de la Tournelle, duchesse de Châteauroux) », estampe, BnF, département Estampes et photographie, RESERVE QB-201 (97)-FOL (Gallica)",
-  "licence": "Domaine public (graveur mort en 1764, peintre mort en 1766)",
-  "alt": "Gravure du XVIIIe siècle : une jeune femme assise, vêtue d'une peau de léopard et d'une cuirasse légère, tient une torche et une épée ; un lion repose à ses côtés devant une colonne. Sous l'image, le titre « La Force » et le nom de la duchesse."
- },
- "methode": "Les faits du récit viennent de trois documents d'époque lus dans leurs éditions numérisées : le journal de l'avocat parisien Edmond Barbier, qui rapporte les bruits de la ville ; les mémoires du duc de Luynes, courtisan de Versailles, pour Metz et la mort de la duchesse ; les lettres patentes de janvier 1744, reproduites en appendice des mémoires de Luynes. Le contexte général (règne de Louis XV, guerre de Succession d'Autriche, population, suite avec madame de Pompadour) s'appuie sur des connaissances de référence bien établies. Quand un témoin rapporte une rumeur ou n'était pas présent, l'article le dit.",
- "sections": [
-  {
-   "titre": "Automne 1742 : une sœur remplace l’autre",
-   "paragraphes": [
-    "Depuis la fin des années 1730, Louis XV a pour maîtresse l’aînée des cinq filles du marquis de Nesle. Une maîtresse déclarée, qu’on appelle la « favorite », a un rang à la Cour, un logement et des pensions.",
-    "En novembre 1742, une nouvelle court Paris. Un avocat parisien, qui tient un journal jour après jour, note que le roi s’est brouillé avec l’aînée. Il a fait vider son appartement le 3 du mois.",
-    "On dit que le roi veut faire place à la cadette, Marie-Anne de Mailly-Nesle, appelée madame de La Tournelle. Elle vient d’être nommée dame du palais de la reine. « Jeune et assez belle », écrit l’avocat.",
-    "La rumeur lui prête des exigences précises. Elle veut être maîtresse déclarée et avoir sa propre maison. Elle veut aussi recevoir chaque soir dix invités à souper, et toucher cinquante mille écus de pension. L’avocat lui-même se demande si tout cela est vrai.",
-    "Dans Paris, on chante déjà. Un couplet plaint l’aînée : « Voilà ce que c’est d’avoir des sœurs ! » Le roi paie ses dettes et lui laisse une pension. La cadette prend sa place dans les voyages au château de Choisy, la résidence intime du roi au bord de la Seine."
-   ]
+  "id": "duchesse-de-chateauroux",
+  "titre": "Chassée puis pleurée par Louis XV",
+  "chapeau": "En 1742, une jeune veuve prend la place de sa propre sœur dans le cœur de Louis XV. Deux ans plus tard, à Metz, le roi qu’on croit mourant doit la chasser publiquement pour recevoir la communion. Il la rappelle en novembre ; elle meurt en décembre, à vingt-sept ans.",
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "data/histoire/images/duchesse-de-chateauroux.jpg",
+    "page": "https://gallica.bnf.fr/ark:/12148/btv1b8409037w/f1.item",
+    "credit": "Jacques Balechou d'après Jean-Marc Nattier, « La Force (Marie Anne de Mailly, marquise de la Tournelle, duchesse de Châteauroux) », estampe, BnF, département Estampes et photographie, RESERVE QB-201 (97)-FOL (Gallica)",
+    "licence": "Domaine public (graveur mort en 1764, peintre mort en 1766)",
+    "alt": "Gravure du XVIIIe siècle : une jeune femme assise, vêtue d'une peau de léopard et d'une cuirasse légère, tient une torche et une épée ; un lion repose à ses côtés devant une colonne. Sous l'image, le titre « La Force » et le nom de la duchesse."
   },
-  {
-   "titre": "Octobre 1743 : la marquise devient duchesse",
-   "paragraphes": [
-    "Pendant un an, Marie-Anne reste discrète. Le même témoin note qu’elle n’a « ni maison, ni qualité ».",
-    "Puis tout change. Le 21 octobre 1743, au château de Fontainebleau, le roi la déclare duchesse de Châteauroux. Le duché, dans le Berry, au centre de la France, rapporte quatre-vingt mille livres de rente par an, selon le témoin. Le roi l’avait acheté en 1736 à un prince de sa famille, endetté.",
-    "En janvier 1744, des lettres patentes, c’est-à-dire un acte royal solennel, confirment le don. Elles sont enregistrées par le Parlement de Paris, la grande cour de justice du royaume. Le roi y appelle Marie-Anne « notre cousine ».",
-    "Le duché reviendra à la couronne si elle n’a pas de fils. Le témoin trouve le texte maladroit : on a fait « crier dans les rues » ces lettres. Mais il reconnaît que la duchesse « se comporte bien plus convenablement » que sa sœur. Le roi soupe désormais chez elle, au grand jour, « à l’exemple de Louis XIV »."
-   ]
-  },
-  {
-   "titre": "Printemps 1744 : la favorite part à la guerre",
-   "paragraphes": [
-    "Depuis 1740, la France est en guerre : c’est la guerre de Succession d’Autriche. À la mort de l’empereur, plusieurs puissances se disputent ses terres, et la France combat l’Autriche et l’Angleterre.",
-    "Au printemps 1744, Louis XV décide de commander lui-même son armée en Flandre. C’est nouveau : depuis le début de son règne, il n’a jamais fait campagne.",
-    "Selon le témoin, on dit dans Paris que Richelieu, « parfaitement bien » avec la duchesse, l’encourage. On dit aussi qu’il veut faire tomber un ministre rival.",
-    "En juin, la duchesse part pour Lille, près du front, avec sa sœur la duchesse de Lauraguais et d’autres dames. Le public n’approuve pas. On voudrait que le roi se contente de ses officiers.",
-    "Le témoin rappelle pourtant que des dames suivaient aussi Louis XIV à l’armée. La campagne commence bien : les villes de Menin et d’Ypres tombent.",
-    "En juillet, l’armée autrichienne franchit le Rhin et ravage l’Alsace. Le roi part vers l’est pour la repousser, et la Cour suit, la duchesse aussi.",
-    "Le témoin écrit qu’elle est « le mobile de cette marche ». Début août, tout ce monde se trouve à Metz."
-   ]
-  },
-  {
-   "titre": "Metz : l’évêque exige le départ de la favorite",
-   "paragraphes": [
-    "Le 7 août, le roi tombe malade. Le témoin parle d’une « fièvre maligne », terme de l’époque pour une fièvre grave et mystérieuse. Les médecins le saignent et le purgent, selon la médecine du temps.",
-    "Le 12, son état empire : ses médecins l’ont saigné cinq fois, et on le croit perdu. Un courtisan qui tient un journal très précis de la Cour rapporte la scène : la duchesse est près du lit. Le roi lui baise la main, puis la repousse : « Ah ! princesse, je crois que je fais mal. »",
-    "Elle veut l’embrasser. Il refuse : « Il faudra peut-être nous séparer. »",
-    "Le roi est « Très-Chrétien » : l’Église attend de lui l’exemple, et elle tolère mal ses maîtresses. Pour un catholique de l’époque, mourir sans confession, c’est risquer l’enfer. Selon le courtisan, l’évêque de Soissons explique au roi une règle précise. L’Église interdit de donner le viatique, la dernière communion des mourants, tant que « la concubine » est dans la ville.",
-    "Le roi cède et ordonne le départ. Le peuple de Metz est déchaîné : la foule veut lui faire un mauvais sort. Elle quitte la ville au plus vite, dans les carrosses du gouverneur qui l’emportent hors des remparts.",
-    "Puis vient l’humiliation publique. Le roi fait entrer tout le monde dans sa chambre. Il demande pardon à Dieu et à ses peuples du scandale qu’il a donné : une « espèce d’amende honorable ».",
-    "Le 14 août, il retire à la duchesse sa charge de surintendante de la maison de la future Dauphine. Apprenant qu’elle est restée près de Metz, il lui ordonne de s’éloigner davantage. Elle arrive à Paris le 20 août."
-   ]
-  },
-  {
-   "titre": "Novembre-décembre 1744 : le pardon, puis la mort",
-   "paragraphes": [
-    "Le roi ne meurt pas. Sa guérison provoque une explosion de joie dans tout le royaume, qui le surnomme « Louis le Bien-Aimé ». À Paris, on accuse la duchesse d’avoir causé sa maladie, écrit le témoin, tandis que l’aînée prie dans les églises.",
-    "En novembre 1744, Louis XV envoie le ministre que Richelieu voulait faire tomber lui présenter une sorte d’excuse pour Metz. Il rétablit la duchesse dans toutes ses charges et l’invite à revenir à la Cour. Le témoin note que la nouvelle « révolte infiniment » le public parisien.",
-    "Elle ne reviendra jamais. Selon le courtisan, elle est déjà au lit, un peu fiévreuse, quand le ministre lui parle. La fièvre monte les nuits suivantes. On la saigne une fois au bras, trois fois au pied.",
-    "Le médecin diagnostique une maladie grave qui « attaque également la tête et la poitrine ». Elle souffre de délire et de convulsions.",
-    "Elle meurt le mardi 8 décembre 1744, à cinq heures du matin, rue du Bac à Paris, chez sa sœur, à vingt-sept ans. Le roi, prévenu la veille, s’est enfui au château de la Muette pour ne pas recevoir la nouvelle à Versailles. Le courtisan le décrit dans « un état de douleur qui fait compassion ».",
-    "Des rumeurs d’empoisonnement circulent aussitôt, rapporte le courtisan. L’autopsie, pratiquée la veille de l’enterrement, ne trouve rien de tel. Elle montre des vaisseaux gonflés dans la tête et un début d’inflammation d’un poumon. Par crainte de la foule, on l’enterre de très bonne heure, le 10 décembre, quand les rues sont presque vides."
-   ]
-  },
-  {
-   "titre": "Une nouvelle favorite prend la place",
-   "paragraphes": [
-    "Le duché de Châteauroux revient au domaine royal, comme le prévoyaient les lettres patentes. La duchesse laisse tous ses biens à sa sœur. Richelieu, son principal allié, a perdu la partie.",
-    "Quelques mois plus tard, on refait son appartement à Versailles pour une nouvelle venue : madame d’Étioles, bientôt marquise de Pompadour. Elle restera près de vingt ans auprès du roi.",
-    "L’épisode de Metz pèse sur l’image de Louis XV. En août 1744, il est le « Bien-Aimé ». À la fin de novembre, il rappelle la duchesse à la Cour, une démarche que Paris juge sévèrement. Les chansons contre les favorites ne cesseront plus jusqu’à la fin du règne."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Le journal d’Edmond Barbier, avocat au Parlement de Paris, est le témoin de la rue. Il note semaine après semaine ce qui se dit en ville. Il n’a pas vu la Cour de près : il rapporte des bruits, souvent avec un « on dit », et parfois les corrige ensuite.",
-    "Les Mémoires du duc de Luynes viennent de l’intérieur. Luynes vit à Versailles, sa femme est dame d’honneur de la reine, et il parle au médecin de la duchesse. Pour Metz, où il n’était pas, il rapporte ce que lui ont dit des témoins. Il signale lui-même ses doutes : il n’est « point du tout certain » de la promesse que la duchesse aurait faite au confesseur du roi.",
-    "Les lettres patentes de janvier 1744 sont un acte officiel. Elles donnent les faits juridiques sûrs : la date du brevet, l’origine du duché, la règle du retour à la couronne. Sur les sentiments de la duchesse, en revanche, aucun de ces textes ne parle de l’intérieur. Les mémoires qu’on lui a prêtés plus tard, ou ceux attribués à la duchesse de Brancas, sont de valeur discutée et n’ont pas servi ici."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Chronique de la régence et du règne de Louis XV (1718-1763), ou Journal de Barbier, t. III (éd. 1857)",
-   "auteur": "Edmond-Jean-François Barbier",
-   "date": "1742-1744 (rédaction au jour le jour)",
-   "bibliotheque": "Internet Archive",
-   "cote": "chroniquedelar03barbuoft",
-   "langue": "français",
-   "url": "https://archive.org/details/chroniquedelar03barbuoft"
-  },
-  {
-   "titre": "Mémoires du duc de Luynes sur la cour de Louis XV (1735-1758), t. VI (éd. Dussieux et Soulié, 1861)",
-   "auteur": "Charles-Philippe d'Albert, duc de Luynes",
-   "date": "1744-1745 (journal tenu au jour le jour)",
-   "bibliotheque": "Internet Archive",
-   "cote": "memoiresduducde03luyngoog",
-   "langue": "français",
-   "url": "https://archive.org/details/memoiresduducde03luyngoog"
-  },
-  {
-   "titre": "Lettres patentes portant don du duché et pairie de Châteauroux en faveur de la marquise de La Tournelle (enregistrées les 17, 24 et 29 janvier 1744), texte reproduit en appendice des Mémoires de Luynes, t. VI ; notice de l'imprimé de 1744 consultée sur Gallica",
-   "auteur": "Louis XV",
-   "date": "janvier 1744",
-   "bibliotheque": "Internet Archive ; Bibliothèque nationale de France (Gallica)",
-   "cote": "memoiresduducde03luyngoog (appendice) ; BnF, F-21136 (20), btv1b8617370p",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/btv1b8617370p/f1.item"
-  },
-  {
-   "titre": "La Force (Marie Anne de Mailly, marquise de la Tournelle, duchesse de Châteauroux), estampe",
-   "auteur": "Jacques Balechou d'après Jean-Marc Nattier",
-   "date": "XVIIIe siècle",
-   "bibliotheque": "Bibliothèque nationale de France (Gallica)",
-   "cote": "RESERVE QB-201 (97)-FOL, btv1b8409037w",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/btv1b8409037w/f1.item"
-  }
- ],
- "inconnus": [
-  "Les « conditions » que madame de La Tournelle aurait posées en 1742 ne sont connues que par la rumeur parisienne rapportée par Barbier, qui doute lui-même de leur exactitude.",
-  "Les paroles échangées au chevet du roi à Metz viennent de Luynes, qui n'y était pas et les tient de témoins ; il précise ne pas être certain de la promesse faite au père Pérusseau.",
-  "La cause exacte de la mort reste inconnue : « fièvre maligne » selon les contemporains ; l'autopsie décrite par Luynes ne permet pas de diagnostic moderne. Les rumeurs de poison ne reposent sur aucun indice dans les textes lus.",
-  "Les lettres autographes de la duchesse à Richelieu (BnF, collection Leber) ont été repérées sur Gallica mais n'ont pas pu être lues (pas de texte OCR disponible).",
-  "La date de l'estampe de Balechou n'est pas donnée par la notice de la BnF."
- ],
- "tweet": "🏛️ HISTOIRE | Août 1744, à Metz. Louis XV, qu’on croit mourant, doit chasser sa maîtresse pour recevoir la communion. Plus de trois mois plus tard, il la rappelle. Elle meurt avant de revenir, à 27 ans. L’histoire de la duchesse de Châteauroux.",
- "tweetEn": "🏛️ HISTORY | Metz, August 1744. Believed to be dying, Louis XV is told to send his mistress away before he can receive last rites. More than three months later he invites her back. She dies before she can return, aged 27: the duchesse de Châteauroux.",
- "tweetLong": "NOVEMBRE 1742 : UNE SŒUR REMPLACE L’AUTRE\n\nLa maîtresse du roi est l’aînée des cinq filles du marquis de Nesle. En novembre 1742, un avocat parisien note qu’elle a été remplacée. Par sa cadette, Marie-Anne de Mailly-Nesle, « jeune et assez belle ».\n\nLa rumeur lui prête des exigences : maîtresse déclarée, maison, dix invités à souper chaque soir, cinquante mille écus de pension. Le même avocat doute que tout soit vrai.\n\nDans Paris, on chante : « Voilà ce que c’est d’avoir des sœurs ! »\n\n━━━━━━━━━━\nOCTOBRE 1743 : DUCHESSE\n\nLe 21 octobre 1743, à Fontainebleau, le roi la fait duchesse de Châteauroux. Le duché rapporte quatre-vingt mille livres de rente par an, selon le témoin.\n\nEn janvier 1744, un acte royal solennel confirme le don. Le roi l’appelle « notre cousine ». Le duché reviendra à la couronne si elle n’a pas de fils.\n\n━━━━━━━━━━\nPRINTEMPS 1744 : LA FAVORITE À LA GUERRE\n\nLe roi veut commander lui-même son armée en Flandre. Une première pour lui.\n\nEn juin, la duchesse part pour Lille avec sa sœur et d’autres dames. Paris désapprouve.\n\nEn juillet, les Autrichiens envahissent l’Alsace. Le roi part vers l’est, et la duchesse le suit : elle est « le mobile de cette marche », écrit le témoin.\n\n━━━━━━━━━━\nMETZ : LE ROI MOURANT\n\nLe 7 août, le roi tombe malade. « Fièvre maligne », disent les médecins, qui le saignent encore et encore.\n\nLe 12, ses médecins l’ont saigné cinq fois, et on le croit perdu. Selon un courtisan, le roi lui baise la main, puis la repousse : « Ah ! princesse, je crois que je fais mal. » Elle veut l’embrasser. Il refuse : « Il faudra peut-être nous séparer. »\n\nPour un catholique, mourir sans confession, c’est risquer l’enfer. L’évêque de Soissons déclare que l’Église interdit la dernière communion tant que « la concubine » est dans la ville.\n\nLe roi cède. Le peuple est déchaîné : la foule veut lui faire un mauvais sort. La duchesse quitte la ville dans les carrosses du gouverneur qui l’emportent hors des remparts.\n\nLe roi demande pardon à Dieu et à ses peuples : une « espèce d’amende honorable ». Le 14 août, il retire à la duchesse sa charge à la maison de la future Dauphine. Elle arrive à Paris le 20 août.\n\n━━━━━━━━━━\nLE PARDON, PUIS LA MORT\n\nLe royaume exulte : le roi est « Louis le Bien-Aimé ». À Paris, on accuse la duchesse d’avoir causé sa maladie.\n\nEn novembre, le roi envoie un ministre lui présenter une sorte d’excuse. Il la rétablit dans ses charges et l’invite à revenir. Elle ne reviendra jamais.\n\nDélire, convulsions, fièvre. Le 8 décembre 1744, à cinq heures du matin, rue du Bac, elle meurt. Elle a 27 ans.\n\nLe roi, prévenu la veille, s’enfuit à la Muette pour ne pas apprendre la nouvelle à Versailles. On parle de poison. L’autopsie ne trouve rien de tel. Par crainte de la foule, on l’enterre à l’aube, rues vides.\n\n━━━━━━━━━━\nLA PLACE LIBRE POUR POMPADOUR\n\nLe duché retourne à la couronne. Ses biens vont à sa sœur. Richelieu a perdu son alliée.\n\nMadame d’Étioles, bientôt marquise de Pompadour, prend sa place. Elle restera près de vingt ans auprès du roi.\n\nLes chansons contre les favorites ne s’arrêteront plus jusqu’à la fin du règne.\n\n━━━━━━━━━━\nCOMMENT ON LE SAIT\n\nBarbier, avocat parisien, rapporte les bruits de la ville, souvent avec un « on dit ». Luynes vit à Versailles et parle au médecin de la duchesse, mais n’était pas à Metz : il le précise et signale ses doutes. Les lettres patentes de 1744 donnent les faits juridiques. Aucun de ces textes ne livre les pensées de Marie-Anne elle-même.\n\nSources : Journal de Barbier (1742-1744) · Mémoires du duc de Luynes, t. VI (1744) · Lettres patentes du duché de Châteauroux (janvier 1744).\nImage : Jacques Balechou d’après Jean-Marc Nattier, « La Force », estampe, BnF, Estampes (domaine public).",
- "tweetLongEn": "NOVEMBER 1742: ONE SISTER REPLACES ANOTHER\n\nThe king’s mistress is the eldest of the five daughters of the marquis de Nesle. In November 1742 a Paris lawyer notes that she has been replaced by her younger sister, Marie-Anne de Mailly-Nesle, “young and rather beautiful.”\n\nRumor credits the newcomer with demands: to be the acknowledged mistress, to have her own household, ten guests at supper every night, and a pension of fifty thousand écus. The same lawyer doubts that all of it is true.\n\nIn Paris, people sing: “That’s what comes of having sisters!”\n\n━━━━━━━━━━\nOCTOBER 1743: A DUCHESS\n\nOn October 21, 1743, at Fontainebleau, the king makes her duchesse de Châteauroux. The duchy brings in eighty thousand livres a year, according to the witness.\n\nIn January 1744 a formal royal charter confirms the gift. The king calls her “our cousin.” The duchy will revert to the crown if she has no son.\n\n━━━━━━━━━━\nSPRING 1744: THE FAVORITE GOES TO WAR\n\nThe king decides to lead his army in Flanders himself, a first for him.\n\nIn June the duchess sets off for Lille with her sister and other ladies. Paris disapproves.\n\nIn July the Austrians invade Alsace. The king heads east, and the duchess follows: she is, the witness writes, “the driving force behind this march.”\n\n━━━━━━━━━━\nMETZ: THE DYING KING\n\nOn August 7 the king falls ill. The doctors speak of a “malignant fever,” and bleed him again and again.\n\nOn the 12th, his doctors have bled him five times, and he is believed to be dying. According to a courtier, the king kisses her hand, then pushes it away: “Ah, princess, I believe I am doing wrong.” She tries to embrace him. He refuses: “We may have to part.”\n\nFor a Catholic, dying unconfessed means risking hell. The bishop of Soissons declares that the Church forbids the last sacrament while “the concubine” remains in the city.\n\nThe king gives way. The people are in a fury: the crowd wants to do her harm. The duchess leaves town in the governor’s carriages, which carry her beyond the city walls.\n\nThe king begs forgiveness of God and his people: a “kind of public apology.” On August 14 he strips her of her post in the household of the future Dauphine. She reaches Paris on August 20.\n\n━━━━━━━━━━\nFORGIVEN, THEN DEAD\n\nThe realm rejoices: the king becomes “Louis the Well-Beloved.” In Paris, the duchess is blamed for his illness.\n\nIn November the king sends a minister with something close to an apology. He restores her offices and invites her back. She never returns.\n\nDelirium, convulsions, fever. On December 8, 1744, at five in the morning, on the rue du Bac, she dies. She is 27.\n\nWarned the night before, the king flees to the château de la Muette rather than hear the news at Versailles. Talk of poison spreads. The autopsy finds nothing of the kind. Fearing the crowd, they bury her at dawn, in empty streets.\n\n━━━━━━━━━━\nROOM FOR POMPADOUR\n\nThe duchy goes back to the crown. Her property goes to her sister. Richelieu has lost his ally.\n\nMadame d’Étioles, soon marquise de Pompadour, takes her place. She stays nearly twenty years at the king’s side.\n\nThe songs against royal mistresses will not stop until the end of the reign.\n\n━━━━━━━━━━\nHOW WE KNOW\n\nBarbier, a Paris lawyer, recorded the city’s rumors, often prefaced with “people say.” Luynes lived at Versailles and spoke with the duchess’s physician, but was not at Metz: he says so, and flags his doubts. The 1744 royal charter supplies the legal facts. None of these texts gives us Marie-Anne’s own thoughts.\n\nSources: Journal of Edmond Barbier (1742-1744) · Memoirs of the duc de Luynes, vol. VI (1744) · Letters patent for the duchy of Châteauroux (January 1744).\nImage: Jacques Balechou after Jean-Marc Nattier, “La Force,” engraving, Bibliothèque nationale de France (public domain).",
- "annee": 1744
+  "methode": "Les faits du récit viennent de trois documents d'époque lus dans leurs éditions numérisées : le journal de l'avocat parisien Edmond Barbier, qui rapporte les bruits de la ville ; les mémoires du duc de Luynes, courtisan de Versailles, pour Metz et la mort de la duchesse ; les lettres patentes de janvier 1744, reproduites en appendice des mémoires de Luynes. Le contexte général (règne de Louis XV, guerre de Succession d'Autriche, population, suite avec madame de Pompadour) s'appuie sur des connaissances de référence bien établies. Quand un témoin rapporte une rumeur ou n'était pas présent, l'article le dit.",
+  "sections": [
+    {
+      "titre": "Automne 1742 : une sœur remplace l’autre",
+      "paragraphes": [
+        "Depuis la fin des années 1730, Louis XV a pour maîtresse l’aînée des cinq filles du marquis de Nesle. Une maîtresse déclarée, qu’on appelle la « favorite », a un rang à la Cour, un logement et des pensions.",
+        "En novembre 1742, une nouvelle court Paris. Le roi s’est brouillé avec l’aînée. Il a fait vider son appartement le 3 du mois.",
+        "On dit que le roi veut faire place à la cadette, Marie-Anne de Mailly-Nesle, appelée madame de La Tournelle. Elle vient d’être nommée dame du palais de la reine. Elle est « jeune et assez belle ».",
+        "La rumeur lui prête des exigences précises. Elle veut être maîtresse déclarée et avoir sa propre maison. Elle veut aussi recevoir chaque soir dix invités à souper, et toucher cinquante mille écus de pension. Le fond est plausible : une maîtresse déclarée a droit à un rang et à une maison. Les chiffres, eux, sont sans doute grossis.",
+        "Dans Paris, on chante déjà. Un couplet plaint l’aînée : « Voilà ce que c’est d’avoir des sœurs ! » Le roi paie ses dettes et lui laisse une pension. La cadette prend sa place dans les voyages au château de Choisy, la résidence intime du roi au bord de la Seine."
+      ]
+    },
+    {
+      "titre": "Octobre 1743 : la marquise devient duchesse",
+      "paragraphes": [
+        "Pendant un an, Marie-Anne reste discrète. Elle n’a « ni maison, ni qualité ».",
+        "Puis tout change. Le 21 octobre 1743, au château de Fontainebleau, le roi la déclare duchesse de Châteauroux. Le duché, dans le Berry, au centre de la France, rapporte quatre-vingt mille livres de rente par an. Le roi l’avait acheté en 1736 à un prince de sa famille, endetté.",
+        "En janvier 1744, des lettres patentes, c’est-à-dire un acte royal solennel, confirment le don. Elles sont enregistrées par le Parlement de Paris, la grande cour de justice du royaume. Le roi y appelle Marie-Anne « notre cousine ».",
+        "Le duché reviendra à la couronne si elle n’a pas de fils. Le texte est maladroit : on a fait « crier dans les rues » ces lettres. Mais la duchesse « se comporte bien plus convenablement » que sa sœur. Le roi soupe désormais chez elle, au grand jour, « à l’exemple de Louis XIV »."
+      ]
+    },
+    {
+      "titre": "Printemps 1744 : la favorite part à la guerre",
+      "paragraphes": [
+        "Depuis 1740, la France est en guerre : c’est la guerre de Succession d’Autriche. À la mort de l’empereur, plusieurs puissances se disputent ses terres, et la France combat l’Autriche et l’Angleterre.",
+        "Au printemps 1744, Louis XV décide de commander lui-même son armée en Flandre. C’est nouveau : depuis le début de son règne, il n’a jamais fait campagne.",
+        "Dans Paris, on dit que Richelieu, « parfaitement bien » avec la duchesse, l’encourage. On dit aussi qu’il veut faire tomber un ministre rival.",
+        "En juin, la duchesse part pour Lille, près du front, avec sa sœur la duchesse de Lauraguais et d’autres dames. Le public n’approuve pas. On voudrait que le roi se contente de ses officiers.",
+        "Pourtant, des dames suivaient aussi Louis XIV à l’armée. La campagne commence bien : les villes de Menin et d’Ypres tombent.",
+        "En juillet, l’armée autrichienne franchit le Rhin et ravage l’Alsace. Le roi part vers l’est pour la repousser, et la Cour suit, la duchesse aussi.",
+        "Elle est « le mobile de cette marche ». Début août, tout ce monde se trouve à Metz."
+      ]
+    },
+    {
+      "titre": "Metz : l’évêque exige le départ de la favorite",
+      "paragraphes": [
+        "Le 7 août, le roi tombe malade. Le mal est une « fièvre maligne », terme de l’époque pour une fièvre grave et mystérieuse. Les médecins le saignent et le purgent, selon la médecine du temps.",
+        "Le 12, son état empire : ses médecins l’ont saigné cinq fois, et on le croit perdu. La duchesse est près du lit. Le roi lui baise la main, puis la repousse : « Ah ! princesse, je crois que je fais mal. »",
+        "Elle veut l’embrasser. Il refuse : « Il faudra peut-être nous séparer. »",
+        "Le roi est « Très-Chrétien » : l’Église attend de lui l’exemple, et elle tolère mal ses maîtresses. Pour un catholique de l’époque, mourir sans confession, c’est risquer l’enfer. L’évêque de Soissons explique au roi une règle précise. L’Église interdit de donner le viatique, la dernière communion des mourants, tant que « la concubine » est dans la ville.",
+        "Le roi cède et ordonne le départ. Le peuple de Metz est déchaîné : la foule veut lui faire un mauvais sort. Elle quitte la ville au plus vite, dans les carrosses du gouverneur qui l’emportent hors des remparts.",
+        "Puis vient l’humiliation publique. Le roi fait entrer tout le monde dans sa chambre. Il demande pardon à Dieu et à ses peuples du scandale qu’il a donné : une « espèce d’amende honorable ».",
+        "Le 14 août, il retire à la duchesse sa charge de surintendante de la maison de la future Dauphine. Apprenant qu’elle est restée près de Metz, il lui ordonne de s’éloigner davantage. Elle arrive à Paris le 20 août."
+      ]
+    },
+    {
+      "titre": "Novembre-décembre 1744 : le pardon, puis la mort",
+      "paragraphes": [
+        "Le roi ne meurt pas. Sa guérison provoque une explosion de joie dans tout le royaume, qui le surnomme « Louis le Bien-Aimé ». À Paris, on accuse la duchesse d’avoir causé sa maladie, tandis que l’aînée prie dans les églises.",
+        "En novembre 1744, Louis XV envoie le ministre que Richelieu voulait faire tomber lui présenter une sorte d’excuse pour Metz. Il rétablit la duchesse dans toutes ses charges et l’invite à revenir à la Cour. La nouvelle « révolte infiniment » le public parisien.",
+        "Elle ne reviendra jamais. Elle est déjà au lit, un peu fiévreuse, quand le ministre lui parle. La fièvre monte les nuits suivantes. On la saigne une fois au bras, trois fois au pied.",
+        "Le médecin diagnostique une maladie grave qui « attaque également la tête et la poitrine ». Elle souffre de délire et de convulsions.",
+        "Elle meurt le mardi 8 décembre 1744, à cinq heures du matin, rue du Bac à Paris, chez sa sœur, à vingt-sept ans. Le roi, prévenu la veille, s’est enfui au château de la Muette pour ne pas recevoir la nouvelle à Versailles. Il est dans « un état de douleur qui fait compassion ».",
+        "Des rumeurs d’empoisonnement circulent aussitôt. L’autopsie, pratiquée la veille de l’enterrement, ne trouve rien de tel. Elle montre des vaisseaux gonflés dans la tête et un début d’inflammation d’un poumon. La cause la plus probable est une infection grave, que les saignées affaiblissent encore. Par crainte de la foule, on l’enterre de très bonne heure, le 10 décembre, quand les rues sont presque vides."
+      ]
+    },
+    {
+      "titre": "Une nouvelle favorite prend la place",
+      "paragraphes": [
+        "Le duché de Châteauroux revient au domaine royal, comme le prévoyaient les lettres patentes. La duchesse laisse tous ses biens à sa sœur. Richelieu, son principal allié, a perdu la partie.",
+        "Quelques mois plus tard, on refait son appartement à Versailles pour une nouvelle venue : madame d’Étioles, bientôt marquise de Pompadour. Elle restera près de vingt ans auprès du roi.",
+        "L’épisode de Metz pèse sur l’image de Louis XV. En août 1744, il est le « Bien-Aimé ». À la fin de novembre, il rappelle la duchesse à la Cour, une démarche que Paris juge sévèrement. Les chansons contre les favorites ne cesseront plus jusqu’à la fin du règne."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le journal d’Edmond Barbier, avocat au Parlement de Paris, est le témoin de la rue. Il note semaine après semaine ce qui se dit en ville. Il n’a pas vu la Cour de près : il rapporte des bruits, souvent avec un « on dit », et parfois les corrige ensuite.",
+        "Les Mémoires du duc de Luynes viennent de l’intérieur. Luynes vit à Versailles, sa femme est dame d’honneur de la reine, et il parle au médecin de la duchesse. Pour Metz, où il n’était pas, il rapporte ce que lui ont dit des témoins. Il signale lui-même ses doutes : il n’est « point du tout certain » de la promesse que la duchesse aurait faite au confesseur du roi.",
+        "Les lettres patentes de janvier 1744 sont un acte officiel. Elles donnent les faits juridiques sûrs : la date du brevet, l’origine du duché, la règle du retour à la couronne. Sur les sentiments de la duchesse, en revanche, aucun de ces textes ne parle de l’intérieur. Les mémoires qu’on lui a prêtés plus tard, ou ceux attribués à la duchesse de Brancas, sont de valeur discutée et n’ont pas servi ici."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit ; cela ne ressort pas directement des documents.",
+        "– Les « conditions » de 1742 ont un fond vrai et des chiffres exagérés. Raisonnement : une maîtresse déclarée reçoit rang, maison et pensions, mais les chiffres circulent de bouche en bouche. Appui : le sort de l’aînée, qui avait un logement et des pensions.",
+        "– Au chevet de Metz, le sens des paroles est sûr, la lettre des mots l’est moins. Raisonnement : les témoins n’y étaient pas tous, et les mots courts se retiennent mieux qu’ils ne se citent. Appui : le départ de la duchesse et l’humiliation publique du roi.",
+        "– La duchesse est morte d’une infection grave, aggravée par les saignées. Raisonnement : l’autopsie montre des vaisseaux gonflés et un poumon enflammé, sans poison. Appui : le délire, les convulsions et les quatre saignées.",
+        "– Les lettres à Richelieu portent sur la Cour et la guerre. Raisonnement : Richelieu est son principal allié et son conseiller dans la campagne. Appui : la rumeur parisienne sur leur entente et la chute de la duchesse avec lui.",
+        "– L’estampe de Balechou date d’autour de 1742-1744. Raisonnement : la duchesse n’a de place à la Cour que dans ces années. Appui : les dates de son entrée et de sa mort."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Chronique de la régence et du règne de Louis XV (1718-1763), ou Journal de Barbier, t. III (éd. 1857)",
+      "auteur": "Edmond-Jean-François Barbier",
+      "date": "1742-1744 (rédaction au jour le jour)",
+      "bibliotheque": "Internet Archive",
+      "cote": "chroniquedelar03barbuoft",
+      "langue": "français",
+      "url": "https://archive.org/details/chroniquedelar03barbuoft"
+    },
+    {
+      "titre": "Mémoires du duc de Luynes sur la cour de Louis XV (1735-1758), t. VI (éd. Dussieux et Soulié, 1861)",
+      "auteur": "Charles-Philippe d'Albert, duc de Luynes",
+      "date": "1744-1745 (journal tenu au jour le jour)",
+      "bibliotheque": "Internet Archive",
+      "cote": "memoiresduducde03luyngoog",
+      "langue": "français",
+      "url": "https://archive.org/details/memoiresduducde03luyngoog"
+    },
+    {
+      "titre": "Lettres patentes portant don du duché et pairie de Châteauroux en faveur de la marquise de La Tournelle (enregistrées les 17, 24 et 29 janvier 1744), texte reproduit en appendice des Mémoires de Luynes, t. VI ; notice de l'imprimé de 1744 consultée sur Gallica",
+      "auteur": "Louis XV",
+      "date": "janvier 1744",
+      "bibliotheque": "Internet Archive ; Bibliothèque nationale de France (Gallica)",
+      "cote": "memoiresduducde03luyngoog (appendice) ; BnF, F-21136 (20), btv1b8617370p",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b8617370p/f1.item"
+    },
+    {
+      "titre": "La Force (Marie Anne de Mailly, marquise de la Tournelle, duchesse de Châteauroux), estampe",
+      "auteur": "Jacques Balechou d'après Jean-Marc Nattier",
+      "date": "XVIIIe siècle",
+      "bibliotheque": "Bibliothèque nationale de France (Gallica)",
+      "cote": "RESERVE QB-201 (97)-FOL, btv1b8409037w",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/btv1b8409037w/f1.item"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Madame de La Tournelle a-t-elle posé des conditions précises pour devenir la maîtresse du roi en 1742 ?",
+      "reponse": "Le fond est plausible : une maîtresse déclarée obtient un rang, une maison et des pensions, comme sa sœur avant elle. Les chiffres précis, dix invités chaque soir et cinquante mille écus de pension, sont des bruits de ville, sans doute grossis. Le récit garde l’idée générale.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que se sont dit exactement le roi et la duchesse au chevet de Metz, et qu’a promis le roi à son confesseur ?",
+      "reponse": "On connaît l’essentiel : le roi, très malade, la repousse et accepte qu’on l’éloigne pour recevoir la communion. Les mots exacts, rapportés par des témoins, ont pu être arrangés. La promesse faite à son confesseur reste incertaine, car celui qui la rapporte n’en est pas sûr.",
+      "nature": "deduction"
+    },
+    {
+      "question": "De quoi la duchesse de Châteauroux est-elle morte ?",
+      "reponse": "D’une infection grave de la tête et de la poitrine, que les saignées répétées ont sans doute aggravée. L’autopsie montre des vaisseaux gonflés dans la tête et un début d’inflammation d’un poumon, mais aucune trace de poison. La « fièvre maligne » de l’époque désigne ce genre de mal.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que disent les lettres de la duchesse à Richelieu ?",
+      "reponse": "On ne peut pas le savoir sans les lire. Richelieu est son allié : il est « parfaitement bien » avec elle et l’encourage dans la campagne de 1744. Leurs lettres ont donc sans doute porté sur la Cour, les ministres et la guerre. Le récit n’en tire aucun fait.",
+      "nature": "deduction"
+    },
+    {
+      "question": "De quand date l’estampe de Balechou représentant la duchesse ?",
+      "reponse": "Au plus tôt de 1742, quand la duchesse entre dans la vie du roi, et sans doute des années autour de sa mort en 1744, quand son image intéresse le public. Le récit n’en tire aucun fait.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Août 1744, à Metz. Louis XV, qu’on croit mourant, doit chasser sa maîtresse pour recevoir la communion. Plus de trois mois plus tard, il la rappelle. Elle meurt avant de revenir, à 27 ans. L’histoire de la duchesse de Châteauroux.",
+  "tweetEn": "🏛️ HISTORY | Metz, August 1744. Believed to be dying, Louis XV is told to send his mistress away before he can receive last rites. More than three months later he invites her back. She dies before she can return, aged 27: the duchesse de Châteauroux.",
+  "tweetLong": "NOVEMBRE 1742 : UNE SŒUR REMPLACE L’AUTRE\n\nLa maîtresse du roi est l’aînée des cinq filles du marquis de Nesle. En novembre 1742, un avocat parisien note qu’elle a été remplacée. Par sa cadette, Marie-Anne de Mailly-Nesle, « jeune et assez belle ».\n\nLa rumeur lui prête des exigences : maîtresse déclarée, maison, dix invités à souper chaque soir, cinquante mille écus de pension. Le même avocat doute que tout soit vrai.\n\nDans Paris, on chante : « Voilà ce que c’est d’avoir des sœurs ! »\n\n━━━━━━━━━━\nOCTOBRE 1743 : DUCHESSE\n\nLe 21 octobre 1743, à Fontainebleau, le roi la fait duchesse de Châteauroux. Le duché rapporte quatre-vingt mille livres de rente par an, selon le témoin.\n\nEn janvier 1744, un acte royal solennel confirme le don. Le roi l’appelle « notre cousine ». Le duché reviendra à la couronne si elle n’a pas de fils.\n\n━━━━━━━━━━\nPRINTEMPS 1744 : LA FAVORITE À LA GUERRE\n\nLe roi veut commander lui-même son armée en Flandre. Une première pour lui.\n\nEn juin, la duchesse part pour Lille avec sa sœur et d’autres dames. Paris désapprouve.\n\nEn juillet, les Autrichiens envahissent l’Alsace. Le roi part vers l’est, et la duchesse le suit : elle est « le mobile de cette marche », écrit le témoin.\n\n━━━━━━━━━━\nMETZ : LE ROI MOURANT\n\nLe 7 août, le roi tombe malade. « Fièvre maligne », disent les médecins, qui le saignent encore et encore.\n\nLe 12, ses médecins l’ont saigné cinq fois, et on le croit perdu. Selon un courtisan, le roi lui baise la main, puis la repousse : « Ah ! princesse, je crois que je fais mal. » Elle veut l’embrasser. Il refuse : « Il faudra peut-être nous séparer. »\n\nPour un catholique, mourir sans confession, c’est risquer l’enfer. L’évêque de Soissons déclare que l’Église interdit la dernière communion tant que « la concubine » est dans la ville.\n\nLe roi cède. Le peuple est déchaîné : la foule veut lui faire un mauvais sort. La duchesse quitte la ville dans les carrosses du gouverneur qui l’emportent hors des remparts.\n\nLe roi demande pardon à Dieu et à ses peuples : une « espèce d’amende honorable ». Le 14 août, il retire à la duchesse sa charge à la maison de la future Dauphine. Elle arrive à Paris le 20 août.\n\n━━━━━━━━━━\nLE PARDON, PUIS LA MORT\n\nLe royaume exulte : le roi est « Louis le Bien-Aimé ». À Paris, on accuse la duchesse d’avoir causé sa maladie.\n\nEn novembre, le roi envoie un ministre lui présenter une sorte d’excuse. Il la rétablit dans ses charges et l’invite à revenir. Elle ne reviendra jamais.\n\nDélire, convulsions, fièvre. Le 8 décembre 1744, à cinq heures du matin, rue du Bac, elle meurt. Elle a 27 ans.\n\nLe roi, prévenu la veille, s’enfuit à la Muette pour ne pas apprendre la nouvelle à Versailles. On parle de poison. L’autopsie ne trouve rien de tel. Par crainte de la foule, on l’enterre à l’aube, rues vides.\n\n━━━━━━━━━━\nLA PLACE LIBRE POUR POMPADOUR\n\nLe duché retourne à la couronne. Ses biens vont à sa sœur. Richelieu a perdu son alliée.\n\nMadame d’Étioles, bientôt marquise de Pompadour, prend sa place. Elle restera près de vingt ans auprès du roi.\n\nLes chansons contre les favorites ne s’arrêteront plus jusqu’à la fin du règne.\n\n━━━━━━━━━━\nCOMMENT ON LE SAIT\n\nBarbier, avocat parisien, rapporte les bruits de la ville, souvent avec un « on dit ». Luynes vit à Versailles et parle au médecin de la duchesse, mais n’était pas à Metz : il le précise et signale ses doutes. Les lettres patentes de 1744 donnent les faits juridiques. Aucun de ces textes ne livre les pensées de Marie-Anne elle-même.\n\nSources : Journal de Barbier (1742-1744) · Mémoires du duc de Luynes, t. VI (1744) · Lettres patentes du duché de Châteauroux (janvier 1744).\nImage : Jacques Balechou d’après Jean-Marc Nattier, « La Force », estampe, BnF, Estampes (domaine public).",
+  "tweetLongEn": "NOVEMBER 1742: ONE SISTER REPLACES ANOTHER\n\nThe king’s mistress is the eldest of the five daughters of the marquis de Nesle. In November 1742 a Paris lawyer notes that she has been replaced by her younger sister, Marie-Anne de Mailly-Nesle, “young and rather beautiful.”\n\nRumor credits the newcomer with demands: to be the acknowledged mistress, to have her own household, ten guests at supper every night, and a pension of fifty thousand écus. The same lawyer doubts that all of it is true.\n\nIn Paris, people sing: “That’s what comes of having sisters!”\n\n━━━━━━━━━━\nOCTOBER 1743: A DUCHESS\n\nOn October 21, 1743, at Fontainebleau, the king makes her duchesse de Châteauroux. The duchy brings in eighty thousand livres a year, according to the witness.\n\nIn January 1744 a formal royal charter confirms the gift. The king calls her “our cousin.” The duchy will revert to the crown if she has no son.\n\n━━━━━━━━━━\nSPRING 1744: THE FAVORITE GOES TO WAR\n\nThe king decides to lead his army in Flanders himself, a first for him.\n\nIn June the duchess sets off for Lille with her sister and other ladies. Paris disapproves.\n\nIn July the Austrians invade Alsace. The king heads east, and the duchess follows: she is, the witness writes, “the driving force behind this march.”\n\n━━━━━━━━━━\nMETZ: THE DYING KING\n\nOn August 7 the king falls ill. The doctors speak of a “malignant fever,” and bleed him again and again.\n\nOn the 12th, his doctors have bled him five times, and he is believed to be dying. According to a courtier, the king kisses her hand, then pushes it away: “Ah, princess, I believe I am doing wrong.” She tries to embrace him. He refuses: “We may have to part.”\n\nFor a Catholic, dying unconfessed means risking hell. The bishop of Soissons declares that the Church forbids the last sacrament while “the concubine” remains in the city.\n\nThe king gives way. The people are in a fury: the crowd wants to do her harm. The duchess leaves town in the governor’s carriages, which carry her beyond the city walls.\n\nThe king begs forgiveness of God and his people: a “kind of public apology.” On August 14 he strips her of her post in the household of the future Dauphine. She reaches Paris on August 20.\n\n━━━━━━━━━━\nFORGIVEN, THEN DEAD\n\nThe realm rejoices: the king becomes “Louis the Well-Beloved.” In Paris, the duchess is blamed for his illness.\n\nIn November the king sends a minister with something close to an apology. He restores her offices and invites her back. She never returns.\n\nDelirium, convulsions, fever. On December 8, 1744, at five in the morning, on the rue du Bac, she dies. She is 27.\n\nWarned the night before, the king flees to the château de la Muette rather than hear the news at Versailles. Talk of poison spreads. The autopsy finds nothing of the kind. Fearing the crowd, they bury her at dawn, in empty streets.\n\n━━━━━━━━━━\nROOM FOR POMPADOUR\n\nThe duchy goes back to the crown. Her property goes to her sister. Richelieu has lost his ally.\n\nMadame d’Étioles, soon marquise de Pompadour, takes her place. She stays nearly twenty years at the king’s side.\n\nThe songs against royal mistresses will not stop until the end of the reign.\n\n━━━━━━━━━━\nHOW WE KNOW\n\nBarbier, a Paris lawyer, recorded the city’s rumors, often prefaced with “people say.” Luynes lived at Versailles and spoke with the duchess’s physician, but was not at Metz: he says so, and flags his doubts. The 1744 royal charter supplies the legal facts. None of these texts gives us Marie-Anne’s own thoughts.\n\nSources: Journal of Edmond Barbier (1742-1744) · Memoirs of the duc de Luynes, vol. VI (1744) · Letters patent for the duchy of Châteauroux (January 1744).\nImage: Jacques Balechou after Jean-Marc Nattier, “La Force,” engraving, Bibliothèque nationale de France (public domain).",
+  "annee": 1744
 }

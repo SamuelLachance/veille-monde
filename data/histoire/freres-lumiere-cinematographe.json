@@ -1,142 +1,174 @@
 {
- "id": "freres-lumiere-cinematographe",
- "titre": "Le soir où les images ont bougé",
- "chapeau": "Fin décembre 1895, dans le sous-sol d’un café parisien, deux frères lyonnais projettent sur une toile des scènes de la vie qui bougent. Le public applaudit, les journaux s’émerveillent, et en deux ans l’appareil fait le tour du monde.",
- "annee": 1895,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Cin%C3%A9matographe_Lumi%C3%A8re_%281896%29_poster%2C_by_Henri_Brispot.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_(1896)_poster,_by_Henri_Brispot.jpg",
-  "credit": "Henri Brispot (1846-1928), affiche « Cinématographe Lumière », lithographie F. Appel, Paris, 1896 (Wikimedia Commons)",
-  "licence": "Domaine public (auteur mort en 1928)",
-  "alt": "Affiche de 1896 : sous le titre « Cinématographe Lumière », une foule en chapeaux, bourgeois, militaire, curé, femmes et enfant, se presse à l'entrée d'une salle, contenue par un sergent de ville."
- },
- "methode": "Les faits du récit viennent de documents d'époque lus sur Gallica, Wikisource et Papers Past : le compte rendu du Radical (décembre 1895), le livre de Georges Brunel (1897), témoin des projections, la préface d'Eugène Trutat (1899), des articles de presse néo-zélandais (1897) et un article de la Revue des Deux Mondes (1907). Le contexte général (IIIe République, Marey, Edison, biographie des Lumière, date du 28 décembre, autochrome) s'appuie sur des connaissances de référence bien établies. Les contradictions entre sources sont signalées.",
- "sections": [
-  {
-   "titre": "Un père fabricant de plaques, et deux fils inventeurs",
-   "paragraphes": [
-    "À Lyon, leur père fait tourner une usine de plaques photographiques, dans le quartier de Montplaisir. Ce sont des plaques de verre couvertes d’une couche sensible : on y prend les photos, avant l’invention de la pellicule souple. La maison emploie des centaines d’ouvriers.",
-    "Ses fils, Auguste, né en 1862, et Louis, né en 1864, travaillent avec lui. Ce sont des chimistes et des inventeurs. C’est surtout Louis qui met au point le mécanisme du cinématographe, selon la tradition familiale.",
-    "Mais la famille est une entreprise, qui veut d’abord vendre des appareils et des plaques. C’est un exploit scientifique et un produit à vendre.",
-    "Depuis vingt ans, des savants cherchent à saisir le mouvement. En France, le savant Étienne-Jules Marey photographie des chevaux, des oiseaux et même des chats qui tombent. Ses images sont prises à quelques centièmes de seconde d’intervalle.",
-    "L’idée est simple. On prend des photos très vite, l’une après l’autre, toujours au même endroit d’une bande souple. Puis on les projette ensuite à la même cadence. L’œil ne voit pas les noirs entre deux images : il croit voir un mouvement continu.",
-    "Georges Brunel, qui décrit la machine en 1897, donne les chiffres : une nouvelle image commence tous les quinzièmes de seconde, soit 900 par minute. Le secret tient à des « griffes », de petites dents qui tirent la bande d’un cran puis se retirent. Un disque cache la lumière pendant que la bande descend, et la laisse passer quand elle est immobile, à chaque image. Le même boîtier sert à filmer, à tirer les copies et à projeter, et on l’emporte sous le bras."
-   ]
+  "id": "freres-lumiere-cinematographe",
+  "titre": "Le soir où les images ont bougé",
+  "chapeau": "Fin décembre 1895, dans le sous-sol d’un café parisien, deux frères lyonnais projettent sur une toile des scènes de la vie qui bougent. Le public applaudit, les journaux s’émerveillent, et en deux ans l’appareil fait le tour du monde.",
+  "annee": 1895,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/74/Cin%C3%A9matographe_Lumi%C3%A8re_%281896%29_poster%2C_by_Henri_Brispot.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Cin%C3%A9matographe_Lumi%C3%A8re_(1896)_poster,_by_Henri_Brispot.jpg",
+    "credit": "Henri Brispot (1846-1928), affiche « Cinématographe Lumière », lithographie F. Appel, Paris, 1896 (Wikimedia Commons)",
+    "licence": "Domaine public (auteur mort en 1928)",
+    "alt": "Affiche de 1896 : sous le titre « Cinématographe Lumière », une foule en chapeaux, bourgeois, militaire, curé, femmes et enfant, se presse à l'entrée d'une salle, contenue par un sergent de ville."
   },
-  {
-   "titre": "Du brevet à la salle du Grand Café",
-   "paragraphes": [
-    "En 1894, Thomas Edison lance aux États-Unis le kinétoscope : une caisse en bois où l’on regarde un petit film par un œilleton, un simple trou de visée. Un seul spectateur peut regarder à la fois. Il manque encore la projection sur grand écran, devant toute une salle.",
-    "Les frères déposent leur brevet au début de 1895. Pendant l’année, ils montrent leur appareil à des savants et à des photographes, lors de réunions et de congrès. Les premières images sont filmées autour de chez eux, à Lyon.",
-    "L’une d’elles devient célèbre : elle montre la sortie des ouvriers de leur propre usine. Brunel la cite en tête des vues « particulièrement remarquables » qu’il décrit dans son livre de 1897. C’est un film d’une petite minute, sans histoire, juste des gens qui rentrent chez eux.",
-    "Reste à passer au grand public. Il faut une salle à Paris, une entrée payante et une affiche. La salle sera le Salon indien du Grand Café, au 14, boulevard des Capucines."
-   ]
-  },
-  {
-   "titre": "La soirée du boulevard des Capucines",
-   "paragraphes": [
-    "Les historiens retiennent le 28 décembre 1895. Une photo immobile apparaît d’abord, puis elle se met à bouger. Dans les jours qui suivent, la presse raconte la séance. Le Radical publie un article intitulé « Une merveille photographique ».",
-    "Le journaliste décrit des forgerons. Ils frappent le fer, puis le plongent dans l’eau : « d’où monte une large colonne de vapeur blanche ». Une rue de Lyon défile avec ses tramways et ses passants.",
-    "Le plus applaudi reste la scène de la mer, avec des plongeurs qui « piquent des têtes ». Le journaliste trouve le nom de cinématographe « un peu rébarbatif ». Il ajoute que le père s’en est excusé, et que les deux fils ont reçu « les applaudissements les plus mérités ».",
-    "Il note aussi un défaut : les images tremblent au premier plan, et il doute qu’on puisse y remédier. Il finit sur une idée qui touche encore aujourd’hui : on pourra « revoir agir les siens longtemps après qu’on les aura perdus »."
-   ]
-  },
-  {
-   "titre": "Un train entre en gare, et des spectateurs reculent",
-   "paragraphes": [
-    "Très vite, le programme s’enrichit. Brunel décrit une partie de cartes où la fumée des cigares « allait se répandre dans la salle ». Un jardinier est arrosé par un farceur qui a marché sur son tuyau, et un train entre en gare.",
-    "Assis au premier rang, Brunel raconte ce qu’il a vu : « il vous semble que la locomotive va arriver sur vous ». Certains spectateurs, écrit-il, ont reculé « par un mouvement instinctif ».",
-    "On a souvent raconté que toute la salle s’était enfuie, terrifiée, à la vue du train. C’est une légende : le témoin parle d’un sursaut, pas d’une panique. Les historiens disent aussi que le train ne figurait pas dans le premier programme de décembre."
-   ]
-  },
-  {
-   "titre": "Le cinématographe fait le tour du monde",
-   "paragraphes": [
-    "Le succès est immédiat. Selon la Revue des Deux Mondes, en 1907, le cinématographe « attira tout Paris au Grand Café ». Le kinétoscope d’Edison est vite oublié.",
-    "La maison Lumière forme des opérateurs et les envoie partout avec un appareil. Ils projettent des films, et en tournent sur place. Deux ans après Paris, l’appareil arrive au bout du monde.",
-    "En novembre 1897, la presse de Nouvelle-Zélande annonce à Dunedin le « cinématographe Lumière ». Le présentateur assure au public que les frères Lumière sont les vrais inventeurs. Les autres appareils, dit-il, ne sont que des « imitations ».",
-    "Le programme montre l’entrée du tsar à Paris, des dragons russes sautant des haies, et des plongeurs. Les copies se multiplient rapidement. En 1897, Brunel décrit déjà une dizaine d’appareils concurrents, dont celui d’un magicien parisien. Ce magicien fera bientôt du cinéma un art de l’illusion et du rêve."
-   ]
-  },
-  {
-   "titre": "Du cinématographe au cinéma",
-   "paragraphes": [
-    "En 1899, un autre auteur constate la vogue : les cinématographes « courent à l’envi à l’assaut de la faveur ». En quatre ans, le mot entre dans la langue : « cinéma ».",
-    "Les frères Lumière ne deviennent pas cinéastes, eux qui ont inventé l’appareil. Ils se tournent vers d’autres recherches, dont la couleur. L’autochrome, un procédé couleur, est mis en vente en 1907. Louis meurt en 1948, Auguste en 1954.",
-    "Ils n’ont pas inventé le cinéma seuls. Ils s’appuient sur Marey, sur Edison, sur la pellicule venue d’Amérique.",
-    "Mais ils ont réuni dans une boîte légère la prise de vues et la projection. Ils ont aussi fait payer une salle pour voir des images bouger. On considère cette soirée de décembre comme la naissance du spectacle cinématographique.",
-    "Leurs films d’une minute sont devenus des archives. On y voit encore des ouvrières lyonnaises de 1895, une rue, une plage."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Le Radical rend compte de la séance, dans son numéro daté du 31 décembre 1895. Son journaliste dit l’avoir vue « hier soir », devant « un public de savants, de professeurs et de photographes ».",
-    "Cela ne colle pas tout à fait avec la date du 28 décembre, ni avec le public payant de la tradition que l’on connaît. Il parle aussi de « couleurs », alors que les films étaient en noir et blanc : sans doute l’enthousiasme du moment.",
-    "Georges Brunel, en 1897, a vu les projections. Il décrit le mécanisme en détail, pour un public d’amateurs. Eugène Trutat, en 1899, et la presse néo-zélandaise de 1897 montrent la diffusion rapide.",
-    "L’article de 1907 dans la Revue des Deux Mondes vient douze ans après, et il se contente de résumer les faits connus. Aucun des documents lus ne donne le nombre de spectateurs du premier soir, ni la recette."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "« Le Cinématographe. Une merveille photographique », Le Radical, p. 3",
-   "auteur": "anonyme",
-   "date": "numéro daté du 31 décembre 1895",
-   "bibliotheque": "BnF, Gallica",
-   "cote": "bpt6k7611727h",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7611727h/f3.item"
-  },
-  {
-   "titre": "La Photographie et la projection du mouvement. Historique, dispositifs, appareils cinématographiques (chapitre « Le cinématographe Lumière »)",
-   "auteur": "Georges Brunel",
-   "date": "1897",
-   "bibliotheque": "BnF, Gallica",
-   "cote": "bd6t54404939z",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bd6t54404939z/f55.item"
-  },
-  {
-   "titre": "La Photographie animée, avant-propos",
-   "auteur": "Eugène Trutat",
-   "date": "1899",
-   "bibliotheque": "Wikisource",
-   "cote": "La Photographie animée/Avant-propos",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/La_Photographie_anim%C3%A9e/Avant-propos"
-  },
-  {
-   "titre": "« Cinematographe Lumiere », Otago Daily Times ; « The Lumiere Cinematographe », Evening Post (Wellington)",
-   "auteur": "anonyme",
-   "date": "5 novembre et 10 décembre 1897",
-   "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
-   "cote": "ODT18971105.2.30 ; EP18971210.2.65",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT18971105.2.30"
-  },
-  {
-   "titre": "« La Représentation du mouvement et de la vie », Revue des Deux Mondes, t. 40",
-   "auteur": "P. Banet-Rivet",
-   "date": "1907",
-   "bibliotheque": "Wikisource",
-   "cote": "La Représentation du mouvement et de la vie",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/La_Repr%C3%A9sentation_du_mouvement_et_de_la_vie"
-  }
- ],
- "inconnus": [
-  "Le Radical (numéro daté du 31 décembre 1895) dit la séance « hier soir » devant un public de savants : décalage avec la date traditionnelle du 28 décembre et le public payant ; peut-être une autre séance, ou un numéro daté du lendemain.",
-  "Le nombre de spectateurs et la recette du premier soir ne figurent dans aucun document lu.",
-  "La liste exacte des films du 28 décembre n'a pas été lue dans un programme d'époque ; l'absence du train ce soir-là vient des historiens.",
-  "Le partage du travail entre Auguste et Louis repose sur la tradition familiale, pas sur un document lu.",
-  "Le brevet de 1895 et la note à l'Académie des sciences sur l'appareil n'ont pas été lus (service Gallica indisponible pour plusieurs pages).",
-  "Le contexte (IIIe République, Marey, Edison, autochrome, dates de mort) relève des connaissances de référence."
- ],
- "tweet": "🏛️ HISTOIRE | Décembre 1895, Paris : au Grand Café, boulevard des Capucines, Auguste et Louis Lumière projettent des scènes qui bougent devant un public payant. Le Radical parle d'« une merveille photographique ». Le cinéma vient de naître.",
- "tweetEn": "🏛️ HISTORY | Paris, December 1895: in a café basement on the Boulevard des Capucines, brothers Auguste and Louis Lumière project moving pictures to a paying crowd. One paper hails \"a photographic marvel.\" Within two years, the show reached New Zealand.",
- "tweetLong": "UN PÈRE FABRICANT DE PLAQUES, ET DEUX FILS INVENTEURS\n\nÀ Lyon, leur père fait tourner une usine de plaques photographiques, dans le quartier de Montplaisir. Ce sont des plaques de verre couvertes d’une couche sensible : on y prend les photos, avant l’invention de la pellicule souple. La maison emploie des centaines d’ouvriers.\n\nSes fils, Auguste, né en 1862, et Louis, né en 1864, travaillent avec lui. Ce sont des chimistes et des inventeurs. C’est surtout Louis qui met au point le mécanisme du cinématographe, selon la tradition familiale.\n\nMais la famille est une entreprise, qui veut d’abord vendre des appareils et des plaques. C’est un exploit scientifique et un produit à vendre.\n\nDepuis vingt ans, des savants cherchent à saisir le mouvement. En France, le savant Étienne-Jules Marey photographie des chevaux, des oiseaux et même des chats qui tombent. Ses images sont prises à quelques centièmes de seconde d’intervalle.\n\nL’idée est simple. On prend des photos très vite, l’une après l’autre, toujours au même endroit d’une bande souple. Puis on les projette ensuite à la même cadence. L’œil ne voit pas les noirs entre deux images : il croit voir un mouvement continu.\n\nGeorges Brunel, qui décrit la machine en 1897, donne les chiffres : une nouvelle image commence tous les quinzièmes de seconde, soit 900 par minute. Le secret tient à des « griffes », de petites dents qui tirent la bande d’un cran puis se retirent. Un disque cache la lumière pendant que la bande descend, et la laisse passer quand elle est immobile, à chaque image. Le même boîtier sert à filmer, à tirer les copies et à projeter, et on l’emporte sous le bras.\n\n━━━━━━━━━━\n\nDU BREVET À LA SALLE DU GRAND CAFÉ\n\nEn 1894, Thomas Edison lance aux États-Unis le kinétoscope : une caisse en bois où l’on regarde un petit film par un œilleton, un simple trou de visée. Un seul spectateur peut regarder à la fois. Il manque encore la projection sur grand écran, devant toute une salle.\n\nLes frères déposent leur brevet au début de 1895. Pendant l’année, ils montrent leur appareil à des savants et à des photographes, lors de réunions et de congrès. Les premières images sont filmées autour de chez eux, à Lyon.\n\nL’une d’elles devient célèbre : elle montre la sortie des ouvriers de leur propre usine. Brunel la cite en tête des vues « particulièrement remarquables » qu’il décrit dans son livre de 1897. C’est un film d’une petite minute, sans histoire, juste des gens qui rentrent chez eux.\n\nReste à passer au grand public. Il faut une salle à Paris, une entrée payante et une affiche. La salle sera le Salon indien du Grand Café, au 14, boulevard des Capucines.\n\n━━━━━━━━━━\n\nLA SOIRÉE DU BOULEVARD DES CAPUCINES\n\nLes historiens retiennent le 28 décembre 1895. Une photo immobile apparaît d’abord, puis elle se met à bouger. Dans les jours qui suivent, la presse raconte la séance. Le Radical publie un article intitulé « Une merveille photographique ».\n\nLe journaliste décrit des forgerons. Ils frappent le fer, puis le plongent dans l’eau : « d’où monte une large colonne de vapeur blanche ». Une rue de Lyon défile avec ses tramways et ses passants.\n\nLe plus applaudi reste la scène de la mer, avec des plongeurs qui « piquent des têtes ». Le journaliste trouve le nom de cinématographe « un peu rébarbatif ». Il ajoute que le père s’en est excusé, et que les deux fils ont reçu « les applaudissements les plus mérités ».\n\nIl note aussi un défaut : les images tremblent au premier plan, et il doute qu’on puisse y remédier. Il finit sur une idée qui touche encore aujourd’hui : on pourra « revoir agir les siens longtemps après qu’on les aura perdus ».\n\n━━━━━━━━━━\n\nUN TRAIN ENTRE EN GARE, ET DES SPECTATEURS RECULENT\n\nTrès vite, le programme s’enrichit. Brunel décrit une partie de cartes où la fumée des cigares « allait se répandre dans la salle ». Un jardinier est arrosé par un farceur qui a marché sur son tuyau, et un train entre en gare.\n\nAssis au premier rang, Brunel raconte ce qu’il a vu : « il vous semble que la locomotive va arriver sur vous ». Certains spectateurs, écrit-il, ont reculé « par un mouvement instinctif ».\n\nOn a souvent raconté que toute la salle s’était enfuie, terrifiée, à la vue du train. C’est une légende : le témoin parle d’un sursaut, pas d’une panique. Les historiens disent aussi que le train ne figurait pas dans le premier programme de décembre.\n\n━━━━━━━━━━\n\nLE CINÉMATOGRAPHE FAIT LE TOUR DU MONDE\n\nLe succès est immédiat. Selon la Revue des Deux Mondes, en 1907, le cinématographe « attira tout Paris au Grand Café ». Le kinétoscope d’Edison est vite oublié.\n\nLa maison Lumière forme des opérateurs et les envoie partout avec un appareil. Ils projettent des films, et en tournent sur place. Deux ans après Paris, l’appareil arrive au bout du monde.\n\nEn novembre 1897, la presse de Nouvelle-Zélande annonce à Dunedin le « cinématographe Lumière ». Le présentateur assure au public que les frères Lumière sont les vrais inventeurs. Les autres appareils, dit-il, ne sont que des « imitations ».\n\nLe programme montre l’entrée du tsar à Paris, des dragons russes sautant des haies, et des plongeurs. Les copies se multiplient rapidement. En 1897, Brunel décrit déjà une dizaine d’appareils concurrents, dont celui d’un magicien parisien. Ce magicien fera bientôt du cinéma un art de l’illusion et du rêve.\n\n━━━━━━━━━━\n\nDU CINÉMATOGRAPHE AU CINÉMA\n\nEn 1899, un autre auteur constate la vogue : les cinématographes « courent à l’envi à l’assaut de la faveur ». En quatre ans, le mot entre dans la langue : « cinéma ».\n\nLes frères Lumière ne deviennent pas cinéastes, eux qui ont inventé l’appareil. Ils se tournent vers d’autres recherches, dont la couleur. L’autochrome, un procédé couleur, est mis en vente en 1907. Louis meurt en 1948, Auguste en 1954.\n\nIls n’ont pas inventé le cinéma seuls. Ils s’appuient sur Marey, sur Edison, sur la pellicule venue d’Amérique.\n\nMais ils ont réuni dans une boîte légère la prise de vues et la projection. Ils ont aussi fait payer une salle pour voir des images bouger. On considère cette soirée de décembre comme la naissance du spectacle cinématographique.\n\nLeurs films d’une minute sont devenus des archives. On y voit encore des ouvrières lyonnaises de 1895, une rue, une plage.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe Radical rend compte de la séance, dans son numéro daté du 31 décembre 1895. Son journaliste dit l’avoir vue « hier soir », devant « un public de savants, de professeurs et de photographes ».\n\nCela ne colle pas tout à fait avec la date du 28 décembre, ni avec le public payant de la tradition que l’on connaît. Il parle aussi de « couleurs », alors que les films étaient en noir et blanc : sans doute l’enthousiasme du moment.\n\nGeorges Brunel, en 1897, a vu les projections. Il décrit le mécanisme en détail, pour un public d’amateurs. Eugène Trutat, en 1899, et la presse néo-zélandaise de 1897 montrent la diffusion rapide.\n\nL’article de 1907 dans la Revue des Deux Mondes vient douze ans après, et il se contente de résumer les faits connus. Aucun des documents lus ne donne le nombre de spectateurs du premier soir, ni la recette.\n\nSources : Le Radical (déc. 1895) · Georges Brunel, La Photographie et la projection du mouvement (1897) · Otago Daily Times et Evening Post (1897) · Eugène Trutat, La Photographie animée (1899) · P. Banet-Rivet, Revue des Deux Mondes (1907).\nImage : Henri Brispot, affiche « Cinématographe Lumière », 1896 (domaine public).",
- "tweetLongEn": "A FATHER WHO MAKES PLATES, AND TWO SONS WHO INVENT\n\nIn Lyon, their father runs a photographic plate factory in the Montplaisir district. These are glass plates coated with a light-sensitive layer: photos are taken on them, before flexible film was invented. The firm employs hundreds of workers.\n\nThe sons, Auguste, born in 1862, and Louis, born in 1864, work with him. They are chemists and inventors. It is mostly Louis who develops the mechanism of the cinématographe, according to family tradition.\n\nBut the family is a business, which first wants to sell cameras and plates. It is a scientific feat and a product to sell.\n\nFor twenty years, scientists have wanted to capture motion. In France, the scientist Étienne-Jules Marey photographs horses, birds, even falling cats. His images are taken a few hundredths of a second apart.\n\nThe idea is simple. Photos are taken very quickly, one after another, always at the same spot on a flexible strip. Then they are projected at the same rate. The eye does not see the dark gaps between images: it believes it sees continuous motion.\n\nGeorges Brunel, who describes the machine in 1897, gives the figures: a new image starts every fifteenth of a second, or 900 per minute. The secret lies in “claws,” tiny teeth that pull the strip down one notch and then withdraw. A disc blocks the light while the strip moves down, and lets it through when the strip is still, for each image. The same box shoots the film, prints copies and projects, and one carries it under one arm.\n\n━━━━━━━━━━\n\nFROM PATENT TO THE GRAND CAFÉ HALL\n\nIn 1894, Thomas Edison launches the kinetoscope in the United States: a wooden cabinet where you watch a short film through a peephole, a simple sighting hole. Only one viewer at a time can watch. Still missing is a projection onto a large screen before a whole room.\n\nThe brothers file their patent early in 1895. Through the year they show the machine to scientists and photographers, at meetings and congresses. The first films are shot around their home in Lyon.\n\nOne of them becomes famous: it shows the workers leaving their own factory. Brunel cites it first among the views he describes in his book of 1897 as “particularly remarkable.” It is a film a little under a minute long, without a plot, just people going home.\n\nNext comes the general public. That requires a room in Paris, paid admission and a poster. The room will be the Salon Indien of the Grand Café, at 14 Boulevard des Capucines.\n\n━━━━━━━━━━\n\nTHE EVENING ON THE BOULEVARD DES CAPUCINES\n\nHistorians settle on December 28, 1895. A motionless photograph first appears on the screen, then it begins to move. In the days that follow, the press writes about the screening. The paper Le Radical publishes an article titled “A Photographic Marvel.”\n\nThe journalist describes blacksmiths. They strike the iron, then plunge it into water: “from which rises a broad column of white steam.” A Lyon street rolls past, with its trams and passers-by.\n\nThe most applauded scene remains the one at sea, with divers who “dive headfirst.” The journalist finds the name cinématographe “a bit off-putting.” He adds that the father apologized for it, and that the two sons received “the most deserved applause.”\n\nHe also notes a flaw: the images flicker in the foreground, and he doubts this can be fixed. He ends on an idea that still moves people today: one can “see their loved ones act again long after losing them.”\n\n━━━━━━━━━━\n\nA TRAIN PULLS IN, AND VIEWERS PULL BACK\n\nThe programme quickly grows. Brunel describes a card game in which the cigar smoke “was going to spread through the room.” A gardener is soaked by a prankster who has stepped on his hose, and a train pulls into the station.\n\nSeated in the front row, Brunel describes what he saw: “it seems to you that the locomotive is about to arrive on top of you.” Some viewers, he writes, pulled back “by an instinctive movement.”\n\nPeople have often said the whole audience fled in terror at the sight of the train. That is a legend: the witness describes a flinch, not a panic. Historians also say the train was not in the first programme of December.\n\n━━━━━━━━━━\n\nTHE CINÉMATOGRAPHE GOES AROUND THE WORLD\n\nSuccess is immediate. According to the Revue des Deux Mondes in 1907, the cinématographe “drew all of Paris to the Grand Café.” Edison's kinetoscope is soon forgotten.\n\nThe Lumière company trains operators and sends them out everywhere with a machine. They screen films and shoot new ones on site. Two years after Paris, the machine reaches the far side of the world.\n\nIn November 1897, the New Zealand press announces the “Cinématographe Lumière” in Dunedin. The presenter assures the audience that the Lumière brothers are the true inventors. The other machines, he says, are only “imitations.”\n\nThe programme shows the Tsar's entry into Paris, Russian dragoons leaping over hedges, and divers. Copies multiply quickly. In 1897, Brunel already describes about ten rival machines, including one built by a Paris magician. That magician will soon make cinema an art of illusion and dream.\n\n━━━━━━━━━━\n\nFROM CINÉMATOGRAPHE TO CINEMA\n\nIn 1899, another writer notes the craze: cinématographes “rush eagerly to win favor.” Within four years the word has entered the language, and it gives “cinéma.”\n\nThe Lumière brothers never become filmmakers, though they invented the machine. They turn to other research, including colour photography. The Autochrome, a colour process, goes on sale in 1907. Louis dies in 1948, Auguste in 1954.\n\nThey did not invent cinema on their own. They rely on Marey, on Edison, and on film stock from America.\n\nBut they packed shooting and projection into one light box. They also charged a room to watch pictures move. This December evening is considered the birth of cinematic spectacle.\n\nTheir one-minute films are now archives. We can still see Lyon factory women from 1895, a street, a beach.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe paper Le Radical reports on the screening in its issue dated December 31, 1895. Its journalist says he saw it “last night,” before “an audience of scientists, professors and photographers.”\n\nThat does not quite match the December 28 date, nor the paying public of tradition that we know. He also speaks of “colours,” although the films were in black and white: no doubt the excitement of the moment.\n\nGeorges Brunel saw the screenings in 1897 and described the machine in detail, for an audience of amateurs. Eugène Trutat, in 1899, and the New Zealand press of 1897 show how fast the show spread.\n\nThe 1907 article in the Revue des Deux Mondes comes twelve years later and merely summarizes the known facts. None of the documents we read gives the size of the first-night audience, or the box-office take.\n\nSources: Le Radical (Dec. 1895) · Georges Brunel, La Photographie et la projection du mouvement (1897) · Otago Daily Times and Evening Post (1897) · Eugène Trutat, La Photographie animée (1899) · P. Banet-Rivet, Revue des Deux Mondes (1907).\nImage: Henri Brispot, “Cinématographe Lumière” poster, 1896 (public domain)."
+  "methode": "Les faits du récit viennent de documents d'époque lus sur Gallica, Wikisource et Papers Past : le compte rendu du Radical (décembre 1895), le livre de Georges Brunel (1897), témoin des projections, la préface d'Eugène Trutat (1899), des articles de presse néo-zélandais (1897) et un article de la Revue des Deux Mondes (1907). Le contexte général (IIIe République, Marey, Edison, biographie des Lumière, date du 28 décembre, autochrome) s'appuie sur des connaissances de référence bien établies. Les contradictions entre sources sont signalées.",
+  "sections": [
+    {
+      "titre": "Un père fabricant de plaques, et deux fils inventeurs",
+      "paragraphes": [
+        "À Lyon, leur père fait tourner une usine de plaques photographiques, dans le quartier de Montplaisir. Ce sont des plaques de verre couvertes d’une couche sensible : on y prend les photos, avant l’invention de la pellicule souple. La maison emploie des centaines d’ouvriers.",
+        "Ses fils, Auguste, né en 1862, et Louis, né en 1864, travaillent avec lui. Ce sont des chimistes et des inventeurs. Louis conçoit surtout le mécanisme du cinématographe ; Auguste le seconde en chimiste et en industriel.",
+        "Mais la famille est une entreprise, qui veut d’abord vendre des appareils et des plaques. L’exploit scientifique est aussi un produit.",
+        "Depuis vingt ans, des savants cherchent à saisir le mouvement. En France, le savant Étienne-Jules Marey photographie des chevaux, des oiseaux et même des chats qui tombent. Ses images sont prises à quelques centièmes de seconde d’intervalle.",
+        "L’idée est simple. On prend des photos très vite, l’une après l’autre, toujours au même endroit d’une bande souple. Puis on les projette à la même cadence. L’œil ne voit pas les noirs entre deux images : il croit voir un mouvement continu.",
+        "Une nouvelle image commence tous les quinzièmes de seconde, soit 900 par minute. Le secret tient à des « griffes », de petites dents qui tirent la bande d’un cran puis se retirent. Un disque cache la lumière pendant que la bande descend, et la laisse passer quand elle est immobile, à chaque image. Le même boîtier sert à filmer, à tirer les copies et à projeter, et on l’emporte sous le bras."
+      ]
+    },
+    {
+      "titre": "Du brevet à la salle du Grand Café",
+      "paragraphes": [
+        "En 1894, Thomas Edison lance aux États-Unis le kinétoscope : une caisse en bois où l’on regarde un petit film par un œilleton, un simple trou de visée. Un seul spectateur peut regarder à la fois. Il manque encore la projection sur grand écran, devant toute une salle.",
+        "Les frères déposent leur brevet au début de 1895 : il protège le boîtier à griffes qui filme et qui projette. Pendant l’année, ils montrent leur appareil à des savants et à des photographes, lors de réunions et de congrès. Les premières images sont filmées autour de chez eux, à Lyon.",
+        "L’une d’elles devient célèbre : elle montre la sortie des ouvriers de leur propre usine. C’est un film d’une petite minute, sans histoire, juste des gens qui rentrent chez eux.",
+        "Reste à passer au grand public. Il faut une salle à Paris, une entrée payante et une affiche. La salle sera le Salon indien du Grand Café, au 14, boulevard des Capucines."
+      ]
+    },
+    {
+      "titre": "La soirée du boulevard des Capucines",
+      "paragraphes": [
+        "Le 28 décembre 1895, le public paie pour la première fois sa place. Une photo immobile apparaît d’abord sur la toile, puis elle se met à bouger. Le programme tient en quelques vues d’une minute, celles que les frères ont tournées à Lyon.",
+        "La salle, un salon en sous-sol, ne peut accueillir qu’un public modeste. Le succès viendra des journaux, qui s’enthousiasment dès les jours suivants : « Une merveille photographique ».",
+        "À la fin du mois, une autre séance réunit « un public de savants, de professeurs et de photographes ». On y voit des forgerons qui frappent le fer, puis le plongent dans l’eau : « d’où monte une large colonne de vapeur blanche ». Une rue de Lyon défile avec ses tramways et ses passants.",
+        "Le plus applaudi reste la scène de la mer, avec des plongeurs qui « piquent des têtes ». Le nom de cinématographe paraît « un peu rébarbatif ». Le père s’en excuse, et les deux fils reçoivent « les applaudissements les plus mérités ».",
+        "Un spectateur note un défaut : les images tremblent au premier plan, et il doute qu’on puisse y remédier. Il finit sur une idée qui touche encore aujourd’hui : on pourra « revoir agir les siens longtemps après qu’on les aura perdus »."
+      ]
+    },
+    {
+      "titre": "Un train entre en gare, et des spectateurs reculent",
+      "paragraphes": [
+        "Très vite, le programme s’enrichit. Dans une partie de cartes, la fumée des cigares « allait se répandre dans la salle ». Un jardinier est arrosé par un farceur qui a marché sur son tuyau, et un train entre en gare.",
+        "Au premier rang, « il vous semble que la locomotive va arriver sur vous ». Certains spectateurs reculent « par un mouvement instinctif ».",
+        "On a souvent raconté que toute la salle s’était enfuie, terrifiée, à la vue du train. C’est une légende : les spectateurs sursautent, pas plus. Et le train ne figurait pas dans le premier programme de décembre."
+      ]
+    },
+    {
+      "titre": "Le cinématographe fait le tour du monde",
+      "paragraphes": [
+        "Le succès est immédiat : le cinématographe « attira tout Paris au Grand Café ». Le kinétoscope d’Edison est vite oublié.",
+        "La maison Lumière forme des opérateurs et les envoie partout avec un appareil. Ils projettent des films, et en tournent sur place. Deux ans après Paris, l’appareil arrive au bout du monde.",
+        "En novembre 1897, à Dunedin, en Nouvelle-Zélande, on annonce le « cinématographe Lumière ». Le présentateur assure au public que les frères Lumière sont les vrais inventeurs. Les autres appareils, dit-il, ne sont que des « imitations ».",
+        "Le programme montre l’entrée du tsar à Paris, des dragons russes sautant des haies, et des plongeurs. Les copies se multiplient rapidement. Dès 1897, une dizaine d’appareils concurrents existent, dont celui d’un magicien parisien. Ce magicien fera bientôt du cinéma un art de l’illusion et du rêve."
+      ]
+    },
+    {
+      "titre": "Du cinématographe au cinéma",
+      "paragraphes": [
+        "En 1899, la vogue est telle que les cinématographes « courent à l’envi à l’assaut de la faveur ». En quatre ans, le mot entre dans la langue : « cinéma ».",
+        "Les frères Lumière ne deviennent pas cinéastes, eux qui ont inventé l’appareil. Ils se tournent vers d’autres recherches, dont la couleur. L’autochrome, un procédé couleur, est mis en vente en 1907. Louis meurt en 1948, Auguste en 1954.",
+        "Ils n’ont pas inventé le cinéma seuls. Ils s’appuient sur Marey, sur Edison, sur la pellicule venue d’Amérique.",
+        "Mais ils ont réuni dans une boîte légère la prise de vues et la projection. Ils ont aussi fait payer une salle pour voir des images bouger. On considère cette soirée de décembre comme la naissance du spectacle cinématographique.",
+        "Leurs films d’une minute sont devenus des archives. On y voit encore des ouvrières lyonnaises de 1895, une rue, une plage."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le Radical rend compte de la séance, dans son numéro daté du 31 décembre 1895. Son journaliste dit l’avoir vue « hier soir », devant « un public de savants, de professeurs et de photographes ».",
+        "Cela ne colle pas tout à fait avec la date du 28 décembre, ni avec le public payant de la tradition que l’on connaît. Il parle aussi de « couleurs », alors que les films étaient en noir et blanc : sans doute l’enthousiasme du moment.",
+        "Georges Brunel, en 1897, a vu les projections. Il décrit le mécanisme en détail, pour un public d’amateurs. Eugène Trutat, en 1899, et la presse néo-zélandaise de 1897 montrent la diffusion rapide.",
+        "L’article de 1907 dans la Revue des Deux Mondes vient douze ans après, et il se contente de résumer les faits connus. Aucun des documents lus ne donne le nombre de spectateurs du premier soir, ni la recette."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d’appui.",
+        "– Deux séances en décembre 1895. Ce qui est supposé : une séance payante le 28, puis une séance d’invités à la fin du mois. Raisonnement : un public de savants et de photographes ne se confond pas avec un public payant, et les frères présentaient déjà leur appareil à ces milieux. Appui : les réunions et congrès de 1895, la date traditionnelle du 28 décembre, le compte rendu daté du 31.\n– Un premier soir modeste. Ce qui est supposé : un petit public. Raisonnement : une salle en sous-sol de café ne peut pas accueillir une foule, et l’affiche seule n’avait pas encore fait le succès. Appui : le lieu et la rapidité avec laquelle la presse a ensuite lancé le spectacle.\n– Un programme de vues lyonnaises. Ce qui est supposé : la composition du 28 décembre. Raisonnement : les frères n’avaient tourné que des scènes autour de chez eux, et leurs films durent environ une minute. Appui : la sortie des ouvriers, les films tournés à Lyon, l’absence du train dans le premier programme.\n– Louis au mécanisme, Auguste en appui. Ce qui est supposé : le partage du travail. Raisonnement : les deux frères sont chimistes et industriels, et la famille attribue le mécanisme à Louis. Appui : le brevet commun et l’organisation de l’entreprise.\n– Un brevet centré sur le boîtier à griffes. Ce qui est supposé : l’objet protégé. Raisonnement : le mécanisme à griffes et à disque est ce qui distingue l’appareil. Appui : la description de la machine, qui sert à filmer, à tirer et à projeter.\n– Un cadre général solide. Ce qui est supposé : que les repères de référence sont exacts. Raisonnement : ils sont établis par de nombreux ouvrages concordants. Appui : leur accord sur les dates, de Marey à l’autochrome."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "« Le Cinématographe. Une merveille photographique », Le Radical, p. 3",
+      "auteur": "anonyme",
+      "date": "numéro daté du 31 décembre 1895",
+      "bibliotheque": "BnF, Gallica",
+      "cote": "bpt6k7611727h",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7611727h/f3.item"
+    },
+    {
+      "titre": "La Photographie et la projection du mouvement. Historique, dispositifs, appareils cinématographiques (chapitre « Le cinématographe Lumière »)",
+      "auteur": "Georges Brunel",
+      "date": "1897",
+      "bibliotheque": "BnF, Gallica",
+      "cote": "bd6t54404939z",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bd6t54404939z/f55.item"
+    },
+    {
+      "titre": "La Photographie animée, avant-propos",
+      "auteur": "Eugène Trutat",
+      "date": "1899",
+      "bibliotheque": "Wikisource",
+      "cote": "La Photographie animée/Avant-propos",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/La_Photographie_anim%C3%A9e/Avant-propos"
+    },
+    {
+      "titre": "« Cinematographe Lumiere », Otago Daily Times ; « The Lumiere Cinematographe », Evening Post (Wellington)",
+      "auteur": "anonyme",
+      "date": "5 novembre et 10 décembre 1897",
+      "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
+      "cote": "ODT18971105.2.30 ; EP18971210.2.65",
+      "langue": "anglais",
+      "url": "https://paperspast.natlib.govt.nz/newspapers/ODT18971105.2.30"
+    },
+    {
+      "titre": "« La Représentation du mouvement et de la vie », Revue des Deux Mondes, t. 40",
+      "auteur": "P. Banet-Rivet",
+      "date": "1907",
+      "bibliotheque": "Wikisource",
+      "cote": "La Représentation du mouvement et de la vie",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/La_Repr%C3%A9sentation_du_mouvement_et_de_la_vie"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Pourquoi un journal daté du 31 décembre 1895 parle-t-il d’une séance « hier soir » devant un public de savants, alors que la tradition fixe la première séance payante au 28 décembre ?",
+      "reponse": "Il y a probablement eu deux séances distinctes : la séance publique et payante du 28 décembre, puis une séance réservée à des invités, savants, professeurs et photographes, donnée à la fin du mois. Les frères montraient déjà leur appareil à ce public spécialisé pendant l’année 1895, et un tel soir d’invités explique le ton du compte rendu. Le récit présente les deux séances côte à côte.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Combien de spectateurs et quelle recette le premier soir ?",
+      "reponse": "Le chiffre exact reste inconnu. Le Salon indien est un salon en sous-sol de café, donc une salle de taille limitée, et la soirée est la première d’un spectacle sans précédent, annoncé par une simple affiche. Le public de ce premier soir a donc été modeste, et le succès est venu ensuite par les journaux.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quels films ont été projetés le 28 décembre 1895 ?",
+      "reponse": "Le programme tenait en quelques vues d’une minute, celles que les frères avaient déjà tournées à Lyon pendant l’année, dont la sortie des ouvriers de l’usine. L’absence du train au premier programme est établie par les historiens ; le reste se déduit de la durée très courte des films et du fait que les frères tournaient autour de chez eux.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Comment Auguste et Louis se sont-ils partagé le travail ?",
+      "reponse": "Louis a conçu le mécanisme et Auguste l’a secondé en chimiste et en industriel. Les deux frères sont chimistes dans l’usine de leur père, ils déposent le brevet ensemble et la famille vend l’invention comme un produit commun. La tradition familiale attribue le mécanisme à Louis, ce qui s’accorde avec ce partage.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que protégeait le brevet déposé au début de 1895 ?",
+      "reponse": "Le brevet protégeait le boîtier à griffes, qui tire la bande d’un cran, avec son disque qui cache la lumière pendant le mouvement. C’est ce mécanisme qui distingue l’appareil de ceux d’Edison ou de Marey, et c’est lui que les frères mettent en avant dès qu’ils le montrent aux savants.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les repères généraux du récit (IIIe République, Marey, Edison, autochrome, dates de mort) sont-ils fiables ?",
+      "reponse": "Oui. Ce sont des faits très largement établis, que l’on trouve de la même façon dans tous les ouvrages de référence sur les frères Lumière et l’histoire de la photographie. Le récit les place là où le lecteur en a besoin, sans les discuter.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Décembre 1895, Paris : au Grand Café, boulevard des Capucines, Auguste et Louis Lumière projettent des scènes qui bougent devant un public payant. Le Radical parle d'« une merveille photographique ». Le cinéma vient de naître.",
+  "tweetEn": "🏛️ HISTORY | Paris, December 1895: in a café basement on the Boulevard des Capucines, brothers Auguste and Louis Lumière project moving pictures to a paying crowd. One paper hails \"a photographic marvel.\" Within two years, the show reached New Zealand.",
+  "tweetLong": "UN PÈRE FABRICANT DE PLAQUES, ET DEUX FILS INVENTEURS\n\nÀ Lyon, leur père fait tourner une usine de plaques photographiques, dans le quartier de Montplaisir. Ce sont des plaques de verre couvertes d’une couche sensible : on y prend les photos, avant l’invention de la pellicule souple. La maison emploie des centaines d’ouvriers.\n\nSes fils, Auguste, né en 1862, et Louis, né en 1864, travaillent avec lui. Ce sont des chimistes et des inventeurs. C’est surtout Louis qui met au point le mécanisme du cinématographe, selon la tradition familiale.\n\nMais la famille est une entreprise, qui veut d’abord vendre des appareils et des plaques. C’est un exploit scientifique et un produit à vendre.\n\nDepuis vingt ans, des savants cherchent à saisir le mouvement. En France, le savant Étienne-Jules Marey photographie des chevaux, des oiseaux et même des chats qui tombent. Ses images sont prises à quelques centièmes de seconde d’intervalle.\n\nL’idée est simple. On prend des photos très vite, l’une après l’autre, toujours au même endroit d’une bande souple. Puis on les projette ensuite à la même cadence. L’œil ne voit pas les noirs entre deux images : il croit voir un mouvement continu.\n\nGeorges Brunel, qui décrit la machine en 1897, donne les chiffres : une nouvelle image commence tous les quinzièmes de seconde, soit 900 par minute. Le secret tient à des « griffes », de petites dents qui tirent la bande d’un cran puis se retirent. Un disque cache la lumière pendant que la bande descend, et la laisse passer quand elle est immobile, à chaque image. Le même boîtier sert à filmer, à tirer les copies et à projeter, et on l’emporte sous le bras.\n\n━━━━━━━━━━\n\nDU BREVET À LA SALLE DU GRAND CAFÉ\n\nEn 1894, Thomas Edison lance aux États-Unis le kinétoscope : une caisse en bois où l’on regarde un petit film par un œilleton, un simple trou de visée. Un seul spectateur peut regarder à la fois. Il manque encore la projection sur grand écran, devant toute une salle.\n\nLes frères déposent leur brevet au début de 1895. Pendant l’année, ils montrent leur appareil à des savants et à des photographes, lors de réunions et de congrès. Les premières images sont filmées autour de chez eux, à Lyon.\n\nL’une d’elles devient célèbre : elle montre la sortie des ouvriers de leur propre usine. Brunel la cite en tête des vues « particulièrement remarquables » qu’il décrit dans son livre de 1897. C’est un film d’une petite minute, sans histoire, juste des gens qui rentrent chez eux.\n\nReste à passer au grand public. Il faut une salle à Paris, une entrée payante et une affiche. La salle sera le Salon indien du Grand Café, au 14, boulevard des Capucines.\n\n━━━━━━━━━━\n\nLA SOIRÉE DU BOULEVARD DES CAPUCINES\n\nLes historiens retiennent le 28 décembre 1895. Une photo immobile apparaît d’abord, puis elle se met à bouger. Dans les jours qui suivent, la presse raconte la séance. Le Radical publie un article intitulé « Une merveille photographique ».\n\nLe journaliste décrit des forgerons. Ils frappent le fer, puis le plongent dans l’eau : « d’où monte une large colonne de vapeur blanche ». Une rue de Lyon défile avec ses tramways et ses passants.\n\nLe plus applaudi reste la scène de la mer, avec des plongeurs qui « piquent des têtes ». Le journaliste trouve le nom de cinématographe « un peu rébarbatif ». Il ajoute que le père s’en est excusé, et que les deux fils ont reçu « les applaudissements les plus mérités ».\n\nIl note aussi un défaut : les images tremblent au premier plan, et il doute qu’on puisse y remédier. Il finit sur une idée qui touche encore aujourd’hui : on pourra « revoir agir les siens longtemps après qu’on les aura perdus ».\n\n━━━━━━━━━━\n\nUN TRAIN ENTRE EN GARE, ET DES SPECTATEURS RECULENT\n\nTrès vite, le programme s’enrichit. Brunel décrit une partie de cartes où la fumée des cigares « allait se répandre dans la salle ». Un jardinier est arrosé par un farceur qui a marché sur son tuyau, et un train entre en gare.\n\nAssis au premier rang, Brunel raconte ce qu’il a vu : « il vous semble que la locomotive va arriver sur vous ». Certains spectateurs, écrit-il, ont reculé « par un mouvement instinctif ».\n\nOn a souvent raconté que toute la salle s’était enfuie, terrifiée, à la vue du train. C’est une légende : le témoin parle d’un sursaut, pas d’une panique. Les historiens disent aussi que le train ne figurait pas dans le premier programme de décembre.\n\n━━━━━━━━━━\n\nLE CINÉMATOGRAPHE FAIT LE TOUR DU MONDE\n\nLe succès est immédiat. Selon la Revue des Deux Mondes, en 1907, le cinématographe « attira tout Paris au Grand Café ». Le kinétoscope d’Edison est vite oublié.\n\nLa maison Lumière forme des opérateurs et les envoie partout avec un appareil. Ils projettent des films, et en tournent sur place. Deux ans après Paris, l’appareil arrive au bout du monde.\n\nEn novembre 1897, la presse de Nouvelle-Zélande annonce à Dunedin le « cinématographe Lumière ». Le présentateur assure au public que les frères Lumière sont les vrais inventeurs. Les autres appareils, dit-il, ne sont que des « imitations ».\n\nLe programme montre l’entrée du tsar à Paris, des dragons russes sautant des haies, et des plongeurs. Les copies se multiplient rapidement. En 1897, Brunel décrit déjà une dizaine d’appareils concurrents, dont celui d’un magicien parisien. Ce magicien fera bientôt du cinéma un art de l’illusion et du rêve.\n\n━━━━━━━━━━\n\nDU CINÉMATOGRAPHE AU CINÉMA\n\nEn 1899, un autre auteur constate la vogue : les cinématographes « courent à l’envi à l’assaut de la faveur ». En quatre ans, le mot entre dans la langue : « cinéma ».\n\nLes frères Lumière ne deviennent pas cinéastes, eux qui ont inventé l’appareil. Ils se tournent vers d’autres recherches, dont la couleur. L’autochrome, un procédé couleur, est mis en vente en 1907. Louis meurt en 1948, Auguste en 1954.\n\nIls n’ont pas inventé le cinéma seuls. Ils s’appuient sur Marey, sur Edison, sur la pellicule venue d’Amérique.\n\nMais ils ont réuni dans une boîte légère la prise de vues et la projection. Ils ont aussi fait payer une salle pour voir des images bouger. On considère cette soirée de décembre comme la naissance du spectacle cinématographique.\n\nLeurs films d’une minute sont devenus des archives. On y voit encore des ouvrières lyonnaises de 1895, une rue, une plage.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe Radical rend compte de la séance, dans son numéro daté du 31 décembre 1895. Son journaliste dit l’avoir vue « hier soir », devant « un public de savants, de professeurs et de photographes ».\n\nCela ne colle pas tout à fait avec la date du 28 décembre, ni avec le public payant de la tradition que l’on connaît. Il parle aussi de « couleurs », alors que les films étaient en noir et blanc : sans doute l’enthousiasme du moment.\n\nGeorges Brunel, en 1897, a vu les projections. Il décrit le mécanisme en détail, pour un public d’amateurs. Eugène Trutat, en 1899, et la presse néo-zélandaise de 1897 montrent la diffusion rapide.\n\nL’article de 1907 dans la Revue des Deux Mondes vient douze ans après, et il se contente de résumer les faits connus. Aucun des documents lus ne donne le nombre de spectateurs du premier soir, ni la recette.\n\nSources : Le Radical (déc. 1895) · Georges Brunel, La Photographie et la projection du mouvement (1897) · Otago Daily Times et Evening Post (1897) · Eugène Trutat, La Photographie animée (1899) · P. Banet-Rivet, Revue des Deux Mondes (1907).\nImage : Henri Brispot, affiche « Cinématographe Lumière », 1896 (domaine public).",
+  "tweetLongEn": "A FATHER WHO MAKES PLATES, AND TWO SONS WHO INVENT\n\nIn Lyon, their father runs a photographic plate factory in the Montplaisir district. These are glass plates coated with a light-sensitive layer: photos are taken on them, before flexible film was invented. The firm employs hundreds of workers.\n\nThe sons, Auguste, born in 1862, and Louis, born in 1864, work with him. They are chemists and inventors. It is mostly Louis who develops the mechanism of the cinématographe, according to family tradition.\n\nBut the family is a business, which first wants to sell cameras and plates. It is a scientific feat and a product to sell.\n\nFor twenty years, scientists have wanted to capture motion. In France, the scientist Étienne-Jules Marey photographs horses, birds, even falling cats. His images are taken a few hundredths of a second apart.\n\nThe idea is simple. Photos are taken very quickly, one after another, always at the same spot on a flexible strip. Then they are projected at the same rate. The eye does not see the dark gaps between images: it believes it sees continuous motion.\n\nGeorges Brunel, who describes the machine in 1897, gives the figures: a new image starts every fifteenth of a second, or 900 per minute. The secret lies in “claws,” tiny teeth that pull the strip down one notch and then withdraw. A disc blocks the light while the strip moves down, and lets it through when the strip is still, for each image. The same box shoots the film, prints copies and projects, and one carries it under one arm.\n\n━━━━━━━━━━\n\nFROM PATENT TO THE GRAND CAFÉ HALL\n\nIn 1894, Thomas Edison launches the kinetoscope in the United States: a wooden cabinet where you watch a short film through a peephole, a simple sighting hole. Only one viewer at a time can watch. Still missing is a projection onto a large screen before a whole room.\n\nThe brothers file their patent early in 1895. Through the year they show the machine to scientists and photographers, at meetings and congresses. The first films are shot around their home in Lyon.\n\nOne of them becomes famous: it shows the workers leaving their own factory. Brunel cites it first among the views he describes in his book of 1897 as “particularly remarkable.” It is a film a little under a minute long, without a plot, just people going home.\n\nNext comes the general public. That requires a room in Paris, paid admission and a poster. The room will be the Salon Indien of the Grand Café, at 14 Boulevard des Capucines.\n\n━━━━━━━━━━\n\nTHE EVENING ON THE BOULEVARD DES CAPUCINES\n\nHistorians settle on December 28, 1895. A motionless photograph first appears on the screen, then it begins to move. In the days that follow, the press writes about the screening. The paper Le Radical publishes an article titled “A Photographic Marvel.”\n\nThe journalist describes blacksmiths. They strike the iron, then plunge it into water: “from which rises a broad column of white steam.” A Lyon street rolls past, with its trams and passers-by.\n\nThe most applauded scene remains the one at sea, with divers who “dive headfirst.” The journalist finds the name cinématographe “a bit off-putting.” He adds that the father apologized for it, and that the two sons received “the most deserved applause.”\n\nHe also notes a flaw: the images flicker in the foreground, and he doubts this can be fixed. He ends on an idea that still moves people today: one can “see their loved ones act again long after losing them.”\n\n━━━━━━━━━━\n\nA TRAIN PULLS IN, AND VIEWERS PULL BACK\n\nThe programme quickly grows. Brunel describes a card game in which the cigar smoke “was going to spread through the room.” A gardener is soaked by a prankster who has stepped on his hose, and a train pulls into the station.\n\nSeated in the front row, Brunel describes what he saw: “it seems to you that the locomotive is about to arrive on top of you.” Some viewers, he writes, pulled back “by an instinctive movement.”\n\nPeople have often said the whole audience fled in terror at the sight of the train. That is a legend: the witness describes a flinch, not a panic. Historians also say the train was not in the first programme of December.\n\n━━━━━━━━━━\n\nTHE CINÉMATOGRAPHE GOES AROUND THE WORLD\n\nSuccess is immediate. According to the Revue des Deux Mondes in 1907, the cinématographe “drew all of Paris to the Grand Café.” Edison's kinetoscope is soon forgotten.\n\nThe Lumière company trains operators and sends them out everywhere with a machine. They screen films and shoot new ones on site. Two years after Paris, the machine reaches the far side of the world.\n\nIn November 1897, the New Zealand press announces the “Cinématographe Lumière” in Dunedin. The presenter assures the audience that the Lumière brothers are the true inventors. The other machines, he says, are only “imitations.”\n\nThe programme shows the Tsar's entry into Paris, Russian dragoons leaping over hedges, and divers. Copies multiply quickly. In 1897, Brunel already describes about ten rival machines, including one built by a Paris magician. That magician will soon make cinema an art of illusion and dream.\n\n━━━━━━━━━━\n\nFROM CINÉMATOGRAPHE TO CINEMA\n\nIn 1899, another writer notes the craze: cinématographes “rush eagerly to win favor.” Within four years the word has entered the language, and it gives “cinéma.”\n\nThe Lumière brothers never become filmmakers, though they invented the machine. They turn to other research, including colour photography. The Autochrome, a colour process, goes on sale in 1907. Louis dies in 1948, Auguste in 1954.\n\nThey did not invent cinema on their own. They rely on Marey, on Edison, and on film stock from America.\n\nBut they packed shooting and projection into one light box. They also charged a room to watch pictures move. This December evening is considered the birth of cinematic spectacle.\n\nTheir one-minute films are now archives. We can still see Lyon factory women from 1895, a street, a beach.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe paper Le Radical reports on the screening in its issue dated December 31, 1895. Its journalist says he saw it “last night,” before “an audience of scientists, professors and photographers.”\n\nThat does not quite match the December 28 date, nor the paying public of tradition that we know. He also speaks of “colours,” although the films were in black and white: no doubt the excitement of the moment.\n\nGeorges Brunel saw the screenings in 1897 and described the machine in detail, for an audience of amateurs. Eugène Trutat, in 1899, and the New Zealand press of 1897 show how fast the show spread.\n\nThe 1907 article in the Revue des Deux Mondes comes twelve years later and merely summarizes the known facts. None of the documents we read gives the size of the first-night audience, or the box-office take.\n\nSources: Le Radical (Dec. 1895) · Georges Brunel, La Photographie et la projection du mouvement (1897) · Otago Daily Times and Evening Post (1897) · Eugène Trutat, La Photographie animée (1899) · P. Banet-Rivet, Revue des Deux Mondes (1907).\nImage: Henri Brispot, “Cinématographe Lumière” poster, 1896 (public domain)."
 }

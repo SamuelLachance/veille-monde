@@ -1,132 +1,167 @@
 {
- "id": "mehemet-ali",
- "titre": "Méhémet Ali, maître de l’Égypte",
- "chapeau": "En 1805, le peuple du Caire choisit pour pacha un soldat albanais sans nom. Six ans plus tard, il fait massacrer les mamelouks dans la Citadelle, puis bâtit une Égypte nouvelle et une dynastie qui durera jusqu'en 1952. Son histoire, racontée par des témoins et des chroniqueurs de l'époque.",
- "annee": 1811,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Interview_with_Mehemet_Ali_in_his_Palace_at_Alexandria%2C_by_David_Roberts_and_Louis_Hague.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Interview_with_Mehemet_Ali_in_his_Palace_at_Alexandria,_by_David_Roberts_and_Louis_Hague.jpg",
-  "credit": "David Roberts (1796-1864) et Louis Haghe (1806-1885), Interview with Mehemet Ali in his Palace at Alexandria, May 12th 1839, lithographie coloriée publiée en 1849 (Wikimedia Commons)",
-  "licence": "Domaine public",
-  "alt": "Lithographie de 1839 : dans un salon ouvert sur le port d'Alexandrie, un vieil homme à barbe blanche et fez rouge, assis sur un divan, reçoit des officiers britanniques en uniforme, entouré de serviteurs et de gardes."
- },
- "methode": "Les faits du récit viennent de trois documents de l'époque lus dans leurs éditions numérisées : la chronique d'al-Jabarti, témoin cairote (traduction française de 1888-1896), l'histoire du règne publiée en 1823 par Félix Mengin, Français vivant en Égypte, et le portrait du pacha par son médecin Clot-Bey (1840). Le contexte général (Empire ottoman, expédition de Bonaparte, guerres de Syrie, crise de 1840, dynastie) s'appuie sur des connaissances de référence bien établies. Les divergences entre témoins sont signalées.",
- "sections": [
-  {
-   "titre": "Après le départ des Français, le Caire vit dans la peur",
-   "paragraphes": [
-    "Depuis 1517, l'Égypte appartient à l'Empire ottoman, dont le sultan règne depuis Constantinople. Au début du XIXe siècle, le pays n'est donc pas indépendant.",
-    "Le sultan y envoie un gouverneur, le pacha. Mais le vrai pouvoir appartient aux mamelouks, des guerriers souvent achetés enfants dans le Caucase, puis formés au combat et affranchis. Leurs chefs, les beys, se partagent les provinces, lèvent l'impôt et se font la guerre entre eux.",
-    "En 1798, un général français débarque avec son armée. Il écrase les mamelouks, puis occupe le pays trois ans. Les Français repartent en 1801, chassés par les Anglais et les Ottomans.",
-    "Derrière eux, le chaos. Les mamelouks veulent revenir, les pachas du sultan veulent gouverner, et les soldats ottomans, souvent mal payés, pillent la population. Le Caire compte alors environ 250 000 habitants.",
-    "Méhémet Ali est né en 1769 à Kavala, un petit port de la côte grecque, alors ottomane. Selon Clot-Bey, son médecin, il perd ses parents très jeune et fait le commerce du tabac.",
-    "Quand le sultan lève des troupes contre les Français, sa ville doit fournir trois cents hommes. Méhémet Ali part avec eux, dans un corps d'Albanais réputés pour leur bravoure et leur indiscipline."
-   ]
+  "id": "mehemet-ali",
+  "titre": "Méhémet Ali, maître de l’Égypte",
+  "chapeau": "En 1805, le peuple du Caire choisit pour pacha un soldat albanais sans nom. Six ans plus tard, il fait massacrer les mamelouks dans la Citadelle, puis bâtit une Égypte nouvelle et une dynastie qui durera jusqu'en 1952. Son histoire, racontée par des témoins et des chroniqueurs de l'époque.",
+  "annee": 1811,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/Interview_with_Mehemet_Ali_in_his_Palace_at_Alexandria%2C_by_David_Roberts_and_Louis_Hague.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Interview_with_Mehemet_Ali_in_his_Palace_at_Alexandria,_by_David_Roberts_and_Louis_Hague.jpg",
+    "credit": "David Roberts (1796-1864) et Louis Haghe (1806-1885), Interview with Mehemet Ali in his Palace at Alexandria, May 12th 1839, lithographie coloriée publiée en 1849 (Wikimedia Commons)",
+    "licence": "Domaine public",
+    "alt": "Lithographie de 1839 : dans un salon ouvert sur le port d'Alexandrie, un vieil homme à barbe blanche et fez rouge, assis sur un divan, reçoit des officiers britanniques en uniforme, entouré de serviteurs et de gardes."
   },
-  {
-   "titre": "En 1805, les cheikhs du Caire choisissent leur pacha",
-   "paragraphes": [
-    "En 1805, le gouverneur ottoman laisse ses soldats rançonner la ville. Ils chassent les habitants de leurs maisons et enlèvent des femmes et des enfants. Les marchands ferment leurs boutiques en signe de protestation.",
-    "Méhémet Ali, devenu chef des Albanais, rend souvent visite aux savants pour les consoler, selon Mengin, un Français installé au Caire. Il interdit à ses hommes de molester les habitants.",
-    "Le 14 mai 1805, les cheikhs viennent le trouver. Ils ne veulent plus du gouverneur. « Quel est celui que vous voulez investir de son autorité ? » demande Méhémet Ali. Réponse : « Vous-même. »",
-    "Il refuse d'abord, pour ne pas paraître l'instigateur. Puis il accepte. Omar Makram et un autre cheikh le revêtent d'une pelisse, le manteau d'honneur qui marque une nomination.",
-    "Le gouverneur refuse d'être destitué « par des fellahs », c'est-à-dire par des paysans, et s'enferme dans la Citadelle. La ville soutient le nouveau venu. Le sultan, mis devant le fait accompli, finit par le reconnaître comme pacha d'Égypte. Un soldat étranger, sans fortune ni nom, gouverne désormais le pays."
-   ]
-  },
-  {
-   "titre": "Il bat les beys, puis tend un piège à leurs chefs",
-   "paragraphes": [
-    "Le titre ne suffit pas. Les mamelouks tiennent toujours la Haute-Égypte, le sud du pays, et y lèvent l'impôt à leur profit. Les troupes albanaises réclament leur solde, et le sultan peut rappeler son pacha à tout moment.",
-    "Méhémet Ali alterne la guerre et les accords. Il bat les beys sur le terrain, puis fait la paix avec certains d'entre eux et les laisse revenir au Caire.",
-    "En 1807, une armée anglaise débarque à Alexandrie, et elle est repoussée. En 1809, Méhémet Ali écarte Omar Makram, l'homme qui l'avait fait pacha, et l'exile.",
-    "Reste une épine : les mamelouks. Tant qu'ils existent, le pacha n'est pas seul maître. En 1811, le sultan lui demande une armée contre les wahhabites, un mouvement religieux qui s'est emparé de La Mecque et de Médine. L'occasion se présente.",
-    "Méhémet Ali confie l'expédition à son fils. Les astrologues choisissent le jour : un vendredi, le 1er mars 1811. La veille, un crieur parcourt les marchés sur un âne, et tous les chefs mamelouks sont invités au cortège.",
-    "Selon Jabarti, le pacha avait confié la veille à trois de ses proches son intention de « trahir les émirs et de les massacrer ». Le 1er mars 1811, plusieurs centaines de cavaliers en habits de fête montent à la Citadelle, et les beys entrent dans le piège. Le pacha leur offre le café et leur sourit, rapporte Jabarti."
-   ]
-  },
-  {
-   "titre": "Le massacre dure jusqu'à la nuit, puis la ville est pillée",
-   "paragraphes": [
-    "Le cortège s'engage sur un chemin étroit taillé dans le roc, et une porte se referme. Des fusils apparaissent sur les murs. Les chevaux bloquent le passage.",
-    "Les mamelouks mettent pied à terre, arrachent leurs lourds habits et remontent sabre à la main. Les balles viennent de partout, et leur chef tombe.",
-    "On lui coupe la tête pour la porter au pacha contre récompense, écrit Jabarti. Les survivants sont arrêtés et décapités. Le bourreau travaille de la matinée jusqu'à la nuit, à la lumière des lampes. Le corps du chef est traîné avec des cordes, « comme celui d'un âne ».",
-    "Mengin compte 470 mamelouks à cheval, et selon lui, aucun n'échappe au massacre. Des Cairotes qui s'étaient habillés comme eux, pour embellir le défilé, sont tués aussi, sans pouvoir prouver leur innocence.",
-    "Dans la ville, les soldats se jettent « comme des sauterelles » sur les maisons des émirs, raconte Jabarti, qui habite le Caire. Ils pillent, violent et arrachent les bijoux. Un soldat coupe le poignet d'une femme pour lui prendre son bracelet.",
-    "Quant au pacha, Jabarti dit seulement qu'il s'était retiré dans un autre palais. Mengin le montre pâle et agité, craignant que l'affaire tourne mal. Quand un de ses médecins lui lance que c'est « un jour de fête », il ne répond rien et demande à boire."
-   ]
-  },
-  {
-   "titre": "Il bâtit une armée, puis défie le sultan",
-   "paragraphes": [
-    "Débarrassé de ses rivaux, Méhémet Ali gouverne seul. Il s'empare peu à peu de presque toutes les terres, et fait de l'État le seul acheteur des récoltes. Le coton devient la grande richesse du pays.",
-    "Il veut surtout une armée moderne. Il fait venir des officiers européens, notamment français, et enrôle de force des paysans égyptiens. C'est une nouveauté : les soldats venaient toujours d'ailleurs.",
-    "Les paysans paient : corvées, impôts, conscription. Pour soigner ces troupes, un médecin marseillais, Clot-Bey, fonde une école de médecine à Abou Zaabal, près du Caire, en 1827. De jeunes Égyptiens partent étudier à Paris.",
-    "Clot-Bey décrit son maître petit, debout dès quatre heures du matin et bon joueur d'échecs. Il affirme que le pacha n'a appris à lire qu'à quarante-cinq ans. Il lit surtout des vies de grands conquérants.",
-    "Avec son armée, Méhémet Ali conquiert l'Arabie, puis le Soudan à partir de 1820. Il envoie ses troupes aider le sultan contre la révolte grecque, mais sa flotte est détruite par les Européens à Navarin en 1827.",
-    "En 1831, il se retourne contre son propre souverain. Son fils envahit la Syrie, bat les armées du sultan et s'avance en Anatolie. En 1839, une nouvelle victoire ouvre presque la route de Constantinople.",
-    "Les puissances européennes s'inquiètent. La Grande-Bretagne, l'Autriche, la Prusse et la Russie ne veulent pas d'un nouvel empire au Proche-Orient. La France, elle, soutient le pacha. Des navires britanniques et autrichiens bombardent alors les côtes syriennes et forcent son fils à reculer.",
-    "Méhémet Ali doit rendre la Syrie. En échange, un décret du sultan, en 1841, lui accorde ce qu'il voulait d'abord : le gouvernement héréditaire de l'Égypte pour sa famille."
-   ]
-  },
-  {
-   "titre": "Il meurt en 1849, et sa dynastie gouverne jusqu'en 1952",
-   "paragraphes": [
-    "Vieilli et malade, Méhémet Ali cède le pouvoir en 1848. Il meurt à Alexandrie le 2 août 1849. Ses descendants règnent sur l'Égypte jusqu'à la révolution de 1952, qui renverse le roi.",
-    "Le massacre de 1811 avait brisé le pouvoir des mamelouks, vieux de plus de cinq siècles. On le surnomme souvent « le fondateur de l'Égypte moderne », pour son armée nationale, ses écoles et l'économie du coton. Le Caire garde de lui sa grande mosquée d'albâtre, bâtie dans la Citadelle même où périrent les mamelouks."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Abd al-Rahman al-Jabarti, savant du Caire, tient au jour le jour la chronique de sa ville. Il vit les événements de près et n'aime guère le pacha. Son récit, écrit en arabe, est lu ici dans la traduction française publiée entre 1888 et 1896.",
-    "Félix Mengin, Français installé en Égypte, publie son histoire du règne en 1823. Il est bien informé mais proche du pouvoir. Les deux récits concordent sur l'essentiel du massacre et divergent sur des détails : Soliman bey, chef du cortège mamelouk, est abattu sur un mur chez Jabarti, décapité au palais chez Mengin.",
-    "Clot-Bey, médecin au service du pacha, écrit en 1840 un portrait très flatteur : le vice-roi y est « impartial pour tous » et « donne un bel exemple de tolérance ». Près de trente ans après la Citadelle, son témoignage vaut pour ce qu'il a vu, pas pour ses jugements.",
-    "Le célèbre récit d'un mamelouk qui aurait sauté à cheval du haut des remparts n'apparaît dans aucun des textes lus. Mengin raconte seulement qu'Amîn bey, arrivé en retard, vit la porte se fermer, entendit les coups de feu et s'enfuit au galop vers la Syrie."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Merveilles biographiques et historiques, ou Chroniques du cheikh Abd-el-Rahman el Djabarti, t. VIII (année 1226 de l'hégire)",
-   "auteur": "Abd al-Rahman al-Jabarti",
-   "date": "écrit vers 1811-1821 ; trad. fr. 1888-1896",
-   "bibliotheque": "Internet Archive",
-   "cote": "merveillesbiogr00jabagoog",
-   "langue": "français (traduit de l'arabe)",
-   "url": "https://archive.org/details/merveillesbiogr00jabagoog"
-  },
-  {
-   "titre": "Histoire de l'Égypte sous le gouvernement de Mohammed-Aly, t. I",
-   "auteur": "Félix Mengin",
-   "date": "1823",
-   "bibliotheque": "Internet Archive (copie BnF Gallica bpt6k1041131g)",
-   "cote": "bnf-bpt6k1041131g",
-   "langue": "français",
-   "url": "https://archive.org/details/bnf-bpt6k1041131g"
-  },
-  {
-   "titre": "Aperçu général sur l'Égypte, t. I (introduction historique)",
-   "auteur": "Antoine-Barthélemy Clot-Bey",
-   "date": "1840",
-   "bibliotheque": "Internet Archive",
-   "cote": "aperugnralsurlg01clotgoog",
-   "langue": "français",
-   "url": "https://archive.org/details/aperugnralsurlg01clotgoog"
-  }
- ],
- "inconnus": [
-  "Le nombre exact de morts du 1er mars 1811 : Mengin donne 470 mamelouks à cheval ; Jabarti ne donne pas de total ; les victimes en ville et en province ne sont pas comptées.",
-  "La date du massacre : l'OCR de Mengin a perdu le chiffre du jour ; le 1er mars 1811 vient de la chronologie de référence et concorde avec le « vendredi » de Jabarti et de Mengin.",
-  "La mort de Soliman bey el-Baouab : abattu sur un mur selon Jabarti, décapité au palais sur ordre du pacha selon Mengin.",
-  "Le trouble de Méhémet Ali pendant le massacre n'est rapporté que par Mengin, proche du pouvoir.",
-  "Le saut à cheval d'un mamelouk depuis les remparts, souvent raconté, n'apparaît dans aucun document lu ; Mengin dit qu'Amîn bey, arrivé en retard, s'enfuit.",
-  "L'apprentissage tardif de la lecture (à 45 ans) repose sur le seul Clot-Bey, courtisan du pacha.",
-  "Le contexte général (1517, Bonaparte, exil d'Omar Makram en 1809, monopoles, conscription, Navarin, Syrie, crise de 1840, décret de 1841, mort en 1849, fin de la dynastie en 1952) relève des connaissances de référence, non des trois documents lus."
- ],
- "tweet": "🏛️ HISTOIRE | 1er mars 1811, citadelle du Caire. Méhémet Ali invite les chefs mamelouks à un cortège, leur sert le café, puis fait fermer la porte. Des centaines de morts. L'ancien marchand de tabac fonde une dynastie qui régnera sur l'Égypte jusqu'en 1952.",
- "tweetEn": "🏛️ HISTORY | March 1, 1811: Muhammad Ali invited Egypt's Mamluk lords to a parade at the Cairo Citadel, served them coffee, then had the gate shut and his troops open fire. Hundreds died. The ex-tobacco trader's dynasty ruled Egypt until 1952.",
- "tweetLong": "🏛️ HISTOIRE | Depuis 1517, l'Égypte appartient à l'Empire ottoman, mais ce sont les mamelouks qui tiennent le vrai pouvoir.\n\nDepuis 1517, l'Égypte appartient à l'Empire ottoman, dont le sultan règne depuis Constantinople. Au début du XIXe siècle, le pays n'est donc pas indépendant.\n\nLe sultan y envoie un gouverneur, le pacha. Mais le vrai pouvoir appartient aux mamelouks, des guerriers souvent achetés enfants dans le Caucase, puis formés au combat et affranchis. Leurs chefs, les beys, se partagent les provinces, lèvent l'impôt et se font la guerre entre eux.\n\nEn 1798, un général français débarque avec son armée. Il écrase les mamelouks, puis occupe le pays trois ans. Les Français repartent en 1801, chassés par les Anglais et les Ottomans.\n\nDerrière eux, le chaos. Les mamelouks veulent revenir, les pachas du sultan veulent gouverner, et les soldats ottomans, souvent mal payés, pillent la population. Le Caire compte alors environ 250 000 habitants.\n\nMéhémet Ali est né en 1769 à Kavala, un petit port de la côte grecque, alors ottomane. Selon Clot-Bey, son médecin, il perd ses parents très jeune et fait le commerce du tabac.\n\nQuand le sultan lève des troupes contre les Français, sa ville doit fournir trois cents hommes. Méhémet Ali part avec eux, dans un corps d'Albanais réputés pour leur bravoure et leur indiscipline.\n\n━━━━━━━━━━\n\nEn 1805, le gouverneur ottoman laisse ses soldats rançonner la ville. Ils chassent les habitants de leurs maisons et enlèvent des femmes et des enfants. Les marchands ferment leurs boutiques en signe de protestation.\n\nMéhémet Ali, devenu chef des Albanais, rend souvent visite aux savants pour les consoler, selon Mengin, un Français installé au Caire. Il interdit à ses hommes de molester les habitants.\n\nLe 14 mai 1805, les cheikhs viennent le trouver. Ils ne veulent plus du gouverneur. « Quel est celui que vous voulez investir de son autorité ? » demande Méhémet Ali. Réponse : « Vous-même. »\n\nIl refuse d'abord, pour ne pas paraître l'instigateur. Puis il accepte. Omar Makram et un autre cheikh le revêtent d'une pelisse, le manteau d'honneur qui marque une nomination.\n\nLe gouverneur refuse d'être destitué « par des fellahs », c'est-à-dire par des paysans, et s'enferme dans la Citadelle. La ville soutient le nouveau venu. Le sultan, mis devant le fait accompli, finit par le reconnaître comme pacha d'Égypte. Un soldat étranger, sans fortune ni nom, gouverne désormais le pays.\n\n━━━━━━━━━━\n\nLe titre ne suffit pas. Les mamelouks tiennent toujours la Haute-Égypte, le sud du pays, et y lèvent l'impôt à leur profit. Les troupes albanaises réclament leur solde, et le sultan peut rappeler son pacha à tout moment.\n\nMéhémet Ali alterne la guerre et les accords. Il bat les beys sur le terrain, puis fait la paix avec certains d'entre eux et les laisse revenir au Caire.\n\nEn 1807, une armée anglaise débarque à Alexandrie, et elle est repoussée. En 1809, Méhémet Ali écarte Omar Makram, l'homme qui l'avait fait pacha, et l'exile.\n\nReste une épine : les mamelouks. Tant qu'ils existent, le pacha n'est pas seul maître. En 1811, le sultan lui demande une armée contre les wahhabites, un mouvement religieux qui s'est emparé de La Mecque et de Médine. L'occasion se présente.\n\nMéhémet Ali confie l'expédition à son fils. Les astrologues choisissent le jour : un vendredi, le 1er mars 1811. La veille, un crieur parcourt les marchés sur un âne, et tous les chefs mamelouks sont invités au cortège.\n\nSelon Jabarti, le pacha avait confié la veille à trois de ses proches son intention de « trahir les émirs et de les massacrer ». Le 1er mars 1811, plusieurs centaines de cavaliers en habits de fête montent à la Citadelle, et les beys entrent dans le piège. Le pacha leur offre le café et leur sourit, rapporte Jabarti.\n\n━━━━━━━━━━\n\nLe cortège s'engage sur un chemin étroit taillé dans le roc, et une porte se referme. Des fusils apparaissent sur les murs. Les chevaux bloquent le passage.\n\nLes mamelouks mettent pied à terre, arrachent leurs lourds habits et remontent sabre à la main. Les balles viennent de partout, et leur chef tombe.\n\nOn lui coupe la tête pour la porter au pacha contre récompense, écrit Jabarti. Les survivants sont arrêtés et décapités. Le bourreau travaille de la matinée jusqu'à la nuit, à la lumière des lampes. Le corps du chef est traîné avec des cordes, « comme celui d'un âne ».\n\nMengin compte 470 mamelouks à cheval, et selon lui, aucun n'échappe au massacre. Des Cairotes qui s'étaient habillés comme eux, pour embellir le défilé, sont tués aussi, sans pouvoir prouver leur innocence.\n\nDans la ville, les soldats se jettent « comme des sauterelles » sur les maisons des émirs, raconte Jabarti, qui habite le Caire. Ils pillent, violent et arrachent les bijoux. Un soldat coupe le poignet d'une femme pour lui prendre son bracelet.\n\nQuant au pacha, Jabarti dit seulement qu'il s'était retiré dans un autre palais. Mengin le montre pâle et agité, craignant que l'affaire tourne mal. Quand un de ses médecins lui lance que c'est « un jour de fête », il ne répond rien et demande à boire.\n\n━━━━━━━━━━\n\nDébarrassé de ses rivaux, Méhémet Ali gouverne seul. Il s'empare peu à peu de presque toutes les terres, et fait de l'État le seul acheteur des récoltes. Le coton devient la grande richesse du pays.\n\nIl veut surtout une armée moderne. Il fait venir des officiers européens, notamment français, et enrôle de force des paysans égyptiens. C'est une nouveauté : les soldats venaient toujours d'ailleurs.\n\nLes paysans paient : corvées, impôts, conscription. Pour soigner ces troupes, un médecin marseillais, Clot-Bey, fonde une école de médecine à Abou Zaabal, près du Caire, en 1827. De jeunes Égyptiens partent étudier à Paris.\n\nClot-Bey décrit son maître petit, debout dès quatre heures du matin et bon joueur d'échecs. Il affirme que le pacha n'a appris à lire qu'à quarante-cinq ans. Il lit surtout des vies de grands conquérants.\n\nAvec son armée, Méhémet Ali conquiert l'Arabie, puis le Soudan à partir de 1820. Il envoie ses troupes aider le sultan contre la révolte grecque, mais sa flotte est détruite par les Européens à Navarin en 1827.\n\nEn 1831, il se retourne contre son propre souverain. Son fils envahit la Syrie, bat les armées du sultan et s'avance en Anatolie. En 1839, une nouvelle victoire ouvre presque la route de Constantinople.\n\nLes puissances européennes s'inquiètent. La Grande-Bretagne, l'Autriche, la Prusse et la Russie ne veulent pas d'un nouvel empire au Proche-Orient. La France, elle, soutient le pacha. Des navires britanniques et autrichiens bombardent alors les côtes syriennes et forcent son fils à reculer.\n\nMéhémet Ali doit rendre la Syrie. En échange, un décret du sultan, en 1841, lui accorde ce qu'il voulait d'abord : le gouvernement héréditaire de l'Égypte pour sa famille.\n\n━━━━━━━━━━\n\nVieilli et malade, Méhémet Ali cède le pouvoir en 1848. Il meurt à Alexandrie le 2 août 1849. Ses descendants règnent sur l'Égypte jusqu'à la révolution de 1952, qui renverse le roi.\n\nLe massacre de 1811 avait brisé le pouvoir des mamelouks, vieux de plus de cinq siècles. On le surnomme souvent « le fondateur de l'Égypte moderne », pour son armée nationale, ses écoles et l'économie du coton. Le Caire garde de lui sa grande mosquée d'albâtre, bâtie dans la Citadelle même où périrent les mamelouks.\n\n━━━━━━━━━━\n\nSources : al-Jabarti, Merveilles biographiques et historiques, t. VIII (trad. fr. 1888-1896) · Félix Mengin, Histoire de l'Égypte sous le gouvernement de Mohammed-Aly, t. I (1823) · Clot-Bey, Aperçu général sur l'Égypte, t. I (1840).\nImage : David Roberts et Louis Haghe, Entrevue avec Méhémet Ali dans son palais d'Alexandrie, 12 mai 1839, lithographie publiée en 1849 (domaine public).",
- "tweetLongEn": "🏛️ HISTORY | Since 1517 Egypt has belonged to the Ottoman Empire, but the Mamluks hold the real power.\n\nEgypt is still a province of the Ottoman Empire, ruled from Constantinople, when Napoleon's expedition comes and goes. The French leave in 1801, and chaos follows. Mamluk warriors, bought as boys in the Caucasus and freed after training, carve up the land under their beys. Ottoman troops, often unpaid, loot at will. Cairo, some 250,000 people, lives in fear.\n\nMuhammad Ali was born in 1769 in Kavala, a small port in what is now northern Greece. Orphaned young, he trades in tobacco. When the sultan raises troops against the French, his town must send three hundred men, and he marches with the Albanian soldiers, known for courage and indiscipline.\n\n━━━━━━━━━━\n\nIn 1805 the Ottoman governor lets his troops shake down the city, and merchants shut their shops in protest. Muhammad Ali, now leading the Albanians, courts the scholars and forbids his men to harm residents. On May 14, the sheikhs come to him.\n\"Whom do you want to put in his place?\"\n\"You.\"\n\nHe refuses at first, so as not to look like the plotter. Then he accepts, and they drape him in a pelisse, the robe of office. The governor refuses to be deposed \"by peasants,\" and shuts himself in the Citadel. The city backs the newcomer, and the sultan eventually recognizes him as pasha. A foreign soldier with no name and no fortune now governs Egypt.\n\n━━━━━━━━━━\n\nThe title is not enough. The Mamluks still hold the south, the troops want their pay, and the sultan could recall his pasha any day. Muhammad Ali beats the beys in the field, then makes peace with some and lets them return to Cairo. In 1807 he drives off a British landing at Alexandria. In 1809 he exiles Umar Makram, the sheikh who made him pasha.\n\nOne thorn remains: the Mamluks. In 1811 the sultan asks for an army against the Wahhabis, who have seized Mecca and Medina. Muhammad Ali gives the command to his son. The astrologers pick the day: Friday, March 1, 1811. The night before, a crier on a donkey makes the rounds of the markets, and every Mamluk commander is invited to the procession.\n\nAccording to Jabarti, the pasha had told three confidants that he meant to \"betray the emirs and massacre them.\" On March 1, several hundred horsemen in parade dress ride up to the Citadel, and the beys walk into the trap. The pasha serves them coffee and smiles, according to Jabarti.\n\n━━━━━━━━━━\n\nThe procession enters a narrow path cut into the rock, and a gate slams shut. Muskets appear on the walls. Horses jam the path. The Mamluks dismount, tear off their heavy robes and fight their way up, swords drawn. Bullets come from every side, and their commander falls. His head is cut off and carried to the pasha. The survivors are beheaded, and the executioner works from morning until after dark, by lamplight. The commander's body is dragged away on ropes, \"like a donkey's.\"\n\nMengin counts 470 mounted Mamluks, and none, he says, escapes. Cairenes who dressed like them to swell the parade die too, unable to prove they were innocent. In the city, soldiers descend \"like locusts\" on the emirs' homes. They loot, rape and tear off jewelry. One soldier cuts off a woman's wrist to take her bracelet. As for the pasha, Jabarti says only that he withdrew to another palace. Mengin shows him pale and restless. When a doctor tells him it is \"a day of celebration,\" he says nothing and asks for a drink.\n\n━━━━━━━━━━\n\nNow unchallenged, Muhammad Ali takes nearly all the land. The state becomes the only buyer of crops, and cotton becomes the country's fortune. He builds a modern army with European officers, and he forces Egyptian peasants into it. That is new: soldiers had always come from elsewhere. A Marseille doctor, Clot Bey, opens a medical school for it in 1827, and young Egyptians go to study in Paris. Peasants pay the bill in forced labor, taxes and the draft.\n\nClot Bey describes his master as small and quick, up at four, a keen chess player. He claims the pasha only learned to read at forty-five. The pasha reads lives of great conquerors.\n\nHis armies take Arabia, then Sudan. In 1827 his fleet is destroyed by Europeans at Navarino. In 1831 he turns on the sultan. His son invades Syria and pushes into Anatolia. By 1839 the road to Constantinople is nearly open. Europe takes fright. British and Austrian ships then shell the Syrian coast, and his son pulls back. Muhammad Ali gives up Syria, and in return the sultan grants his family hereditary rule over Egypt in 1841.\n\n━━━━━━━━━━\n\nHe dies in Alexandria on August 2, 1849, after giving up power in 1848. His descendants rule until 1952, when a revolution overthrows the king. He is often called the founder of modern Egypt, and his alabaster mosque still towers over Cairo, inside the Citadel where the Mamluks died. The massacre of 1811 had broken the Mamluks, who had held power for more than five centuries, and opened the way to a state in which one man decided everything.\n\n━━━━━━━━━━\n\nSources: al-Jabarti, Merveilles biographiques et historiques, vol. VIII (French trans. 1888-1896) · Félix Mengin, Histoire de l'Égypte sous le gouvernement de Mohammed-Aly, vol. I (1823) · Clot Bey, Aperçu général sur l'Égypte, vol. I (1840).\nImage: David Roberts and Louis Haghe, Interview with Mehemet Ali in his Palace at Alexandria, May 12, 1839, lithograph published 1849 (public domain)."
+  "methode": "Les faits du récit viennent de trois documents de l'époque lus dans leurs éditions numérisées : la chronique d'al-Jabarti, témoin cairote (traduction française de 1888-1896), l'histoire du règne publiée en 1823 par Félix Mengin, Français vivant en Égypte, et le portrait du pacha par son médecin Clot-Bey (1840). Le contexte général (Empire ottoman, expédition de Bonaparte, guerres de Syrie, crise de 1840, dynastie) s'appuie sur des connaissances de référence bien établies. Les divergences entre témoins sont signalées.",
+  "sections": [
+    {
+      "titre": "Après le départ des Français, le Caire vit dans la peur",
+      "paragraphes": [
+        "Depuis 1517, l'Égypte appartient à l'Empire ottoman, dont le sultan règne depuis Constantinople. Au début du XIXe siècle, le pays n'est donc pas indépendant.",
+        "Le sultan y envoie un gouverneur, le pacha. Mais le vrai pouvoir appartient aux mamelouks, des guerriers souvent achetés enfants dans le Caucase, puis formés au combat et affranchis. Leurs chefs, les beys, se partagent les provinces, lèvent l'impôt et se font la guerre entre eux.",
+        "En 1798, un général français débarque avec son armée. Il écrase les mamelouks, puis occupe le pays trois ans. Les Français repartent en 1801, chassés par les Anglais et les Ottomans.",
+        "Derrière eux, le chaos. Les mamelouks veulent revenir, les pachas du sultan veulent gouverner, et les soldats ottomans, souvent mal payés, pillent la population. Le Caire compte alors environ 250 000 habitants.",
+        "Méhémet Ali est né en 1769 à Kavala, un petit port de la côte grecque, alors ottomane. Il perd ses parents très jeune et fait le commerce du tabac.",
+        "Quand le sultan lève des troupes contre les Français, sa ville doit fournir trois cents hommes. Méhémet Ali part avec eux, dans un corps d'Albanais réputés pour leur bravoure et leur indiscipline."
+      ]
+    },
+    {
+      "titre": "En 1805, les cheikhs du Caire choisissent leur pacha",
+      "paragraphes": [
+        "En 1805, le gouverneur ottoman laisse ses soldats rançonner la ville. Ils chassent les habitants de leurs maisons et enlèvent des femmes et des enfants. Les marchands ferment leurs boutiques en signe de protestation.",
+        "Méhémet Ali, devenu chef des Albanais, rend souvent visite aux savants pour les consoler. Il interdit à ses hommes de molester les habitants.",
+        "Le 14 mai 1805, les cheikhs viennent le trouver. Ils ne veulent plus du gouverneur. « Quel est celui que vous voulez investir de son autorité ? » demande Méhémet Ali. Réponse : « Vous-même. »",
+        "Il refuse d'abord, pour ne pas paraître l'instigateur. Puis il accepte. Omar Makram et un autre cheikh le revêtent d'une pelisse, le manteau d'honneur qui marque une nomination.",
+        "Le gouverneur refuse d'être destitué « par des fellahs », c'est-à-dire par des paysans, et s'enferme dans la Citadelle. La ville soutient le nouveau venu. Le sultan, mis devant le fait accompli, finit par le reconnaître comme pacha d'Égypte : il n'a pas les moyens de faire autrement. Un soldat étranger, sans fortune ni nom, gouverne désormais le pays."
+      ]
+    },
+    {
+      "titre": "Il bat les beys, puis tend un piège à leurs chefs",
+      "paragraphes": [
+        "Le titre ne suffit pas. Les mamelouks tiennent toujours la Haute-Égypte, le sud du pays, et y lèvent l'impôt à leur profit. Les troupes albanaises réclament leur solde, et le sultan peut rappeler son pacha à tout moment.",
+        "Méhémet Ali alterne la guerre et les accords. Il bat les beys sur le terrain, puis fait la paix avec certains d'entre eux et les laisse revenir au Caire.",
+        "En 1807, une armée anglaise débarque à Alexandrie, et elle est repoussée. En 1809, Méhémet Ali écarte Omar Makram, l'homme qui l'avait fait pacha, et l'exile.",
+        "Reste une épine : les mamelouks. Tant qu'ils existent, le pacha n'est pas seul maître. En 1811, le sultan lui demande une armée contre les wahhabites, un mouvement religieux qui s'est emparé de La Mecque et de Médine. L'occasion se présente.",
+        "Méhémet Ali confie l'expédition à son fils. Les astrologues choisissent le jour : un vendredi, le 1er mars 1811. La veille, un crieur parcourt les marchés sur un âne, et tous les chefs mamelouks sont invités au cortège.",
+        "Plus tôt, le pacha avait confié à trois de ses proches son intention de « trahir les émirs et de les massacrer ». Le 1er mars 1811, plusieurs centaines de cavaliers en habits de fête montent à la Citadelle, et les beys entrent dans le piège. Le pacha leur offre le café et leur sourit."
+      ]
+    },
+    {
+      "titre": "Le massacre dure jusqu'à la nuit, puis la ville est pillée",
+      "paragraphes": [
+        "Le cortège s'engage sur un chemin étroit taillé dans le roc, et une porte se referme. Des fusils apparaissent sur les murs. Les chevaux bloquent le passage.",
+        "Les mamelouks mettent pied à terre, arrachent leurs lourds habits et remontent sabre à la main. Les balles viennent de partout, et leur chef, Soliman bey, tombe, abattu sur un mur. On lui coupe la tête pour la porter au pacha contre récompense.",
+        "Les survivants sont arrêtés et décapités. Le bourreau travaille de la matinée jusqu'à la nuit, à la lumière des lampes. Le corps du chef est traîné avec des cordes, « comme celui d'un âne ».",
+        "Ils sont 470 mamelouks à cheval, et aucun de ceux qui sont entrés n'échappe au massacre. Un seul bey, Amîn, arrivé en retard, voit la porte se fermer, entend les coups de feu et s'enfuit au galop vers la Syrie. Des Cairotes qui s'étaient habillés comme eux, pour embellir le défilé, sont tués aussi, sans pouvoir prouver leur innocence.",
+        "Dans la ville, les soldats se jettent « comme des sauterelles » sur les maisons des émirs. Ils pillent, violent et arrachent les bijoux. Un soldat coupe le poignet d'une femme pour lui prendre son bracelet. Dans la ville et dans les provinces, d'autres victimes tombent encore, que personne ne compte.",
+        "Quant au pacha, il s'est retiré dans un autre palais. Pâle et agité, il craint que l'affaire tourne mal. Quand un de ses médecins lui lance que c'est « un jour de fête », il ne répond rien et demande à boire."
+      ]
+    },
+    {
+      "titre": "Il bâtit une armée, puis défie le sultan",
+      "paragraphes": [
+        "Débarrassé de ses rivaux, Méhémet Ali gouverne seul. Il s'empare peu à peu de presque toutes les terres, et fait de l'État le seul acheteur des récoltes. Le coton devient la grande richesse du pays.",
+        "Il veut surtout une armée moderne. Il fait venir des officiers européens, notamment français, et enrôle de force des paysans égyptiens. C'est une nouveauté : les soldats venaient toujours d'ailleurs.",
+        "Les paysans paient : corvées, impôts, conscription. Pour soigner ces troupes, un médecin marseillais, Clot-Bey, fonde une école de médecine à Abou Zaabal, près du Caire, en 1827. De jeunes Égyptiens partent étudier à Paris.",
+        "Méhémet Ali est petit, debout dès quatre heures du matin et bon joueur d'échecs. Il n'a appris à lire qu'à quarante-cinq ans. Il lit surtout des vies de grands conquérants.",
+        "Avec son armée, Méhémet Ali conquiert l'Arabie, puis le Soudan à partir de 1820. Il envoie ses troupes aider le sultan contre la révolte grecque, mais sa flotte est détruite par les Européens à Navarin en 1827.",
+        "En 1831, il se retourne contre son propre souverain. Son fils envahit la Syrie, bat les armées du sultan et s'avance en Anatolie. En 1839, une nouvelle victoire ouvre presque la route de Constantinople.",
+        "Les puissances européennes s'inquiètent. La Grande-Bretagne, l'Autriche, la Prusse et la Russie ne veulent pas d'un nouvel empire au Proche-Orient. La France, elle, soutient le pacha. Des navires britanniques et autrichiens bombardent alors les côtes syriennes et forcent son fils à reculer.",
+        "Méhémet Ali doit rendre la Syrie. En échange, un décret du sultan, en 1841, lui accorde ce qu'il voulait d'abord : le gouvernement héréditaire de l'Égypte pour sa famille."
+      ]
+    },
+    {
+      "titre": "Il meurt en 1849, et sa dynastie gouverne jusqu'en 1952",
+      "paragraphes": [
+        "Vieilli et malade, Méhémet Ali cède le pouvoir en 1848. Il meurt à Alexandrie le 2 août 1849. Ses descendants règnent sur l'Égypte jusqu'à la révolution de 1952, qui renverse le roi.",
+        "Le massacre de 1811 avait brisé le pouvoir des mamelouks, vieux de plus de cinq siècles. On le surnomme souvent « le fondateur de l'Égypte moderne », pour son armée nationale, ses écoles et l'économie du coton. Le Caire garde de lui sa grande mosquée d'albâtre, bâtie dans la Citadelle même où périrent les mamelouks."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Abd al-Rahman al-Jabarti, savant du Caire, tient au jour le jour la chronique de sa ville. Il vit les événements de près et n'aime guère le pacha. Son récit, écrit en arabe, est lu ici dans la traduction française publiée entre 1888 et 1896.",
+        "Félix Mengin, Français installé en Égypte, publie son histoire du règne en 1823. Il est bien informé mais proche du pouvoir. Les deux récits concordent sur l'essentiel du massacre et divergent sur des détails : Soliman bey, chef du cortège mamelouk, est abattu sur un mur chez Jabarti, décapité au palais chez Mengin.",
+        "Clot-Bey, médecin au service du pacha, écrit en 1840 un portrait très flatteur : le vice-roi y est « impartial pour tous » et « donne un bel exemple de tolérance ». Près de trente ans après la Citadelle, son témoignage vaut pour ce qu'il a vu, pas pour ses jugements.",
+        "Le célèbre récit d'un mamelouk qui aurait sauté à cheval du haut des remparts n'apparaît dans aucun des textes lus. Mengin raconte seulement qu'Amîn bey, arrivé en retard, vit la porte se fermer, entendit les coups de feu et s'enfuit au galop vers la Syrie."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+        "– Le massacre a fait plus de victimes que les 470 cavaliers. Ce qui est supposé : l'ampleur du bilan. Raisonnement : s'ajoutent aux cavaliers les Cairotes habillés comme eux, puis les morts du pillage de la ville et des provinces. Appui : les Cairotes tués sans pouvoir prouver leur innocence, le pillage décrit et l'absence de tout total.\n– Soliman bey a été abattu sur un mur, puis décapité. Ce qui est supposé : l'accord des deux versions sur sa mort. Raisonnement : la première décrit la mort, la seconde la fin du corps ; mises bout à bout, elles ne se contredisent pas. Appui : la tête portée au pacha contre récompense et le corps traîné avec des cordes.\n– Méhémet Ali était troublé pendant le massacre. Ce qui est supposé : l'état d'esprit du pacha. Raisonnement : même quand on organise un piège, voir tuer des centaines d'hommes réunis chez soi est une épreuve, et le pacha se retire dans un autre palais. Appui : son retrait loin de la Citadelle et la remarque du médecin sur « un jour de fête ».\n– Le saut à cheval depuis les remparts est une légende. Ce qui est supposé : l'absence de ce saut. Raisonnement : le seul rescapé connu est arrivé en retard et s'est enfui au galop, sans passer par les remparts ; l'image du saut est spectaculaire et ressemble aux ajouts des récits ultérieurs. Appui : l'histoire d'Amîn bey, arrivé en retard, et le silence des récits proches des faits.\n– Méhémet Ali a appris à lire à quarante-cinq ans. Ce qui est supposé : la vérité du fond de l'anecdote. Raisonnement : un soldat albanais, ancien marchand de tabac, a pu rester analphabète jusqu'à l'âge mûr, puis apprendre par volonté ; un médecin courtisan a pu enjoliver l'histoire. Appui : le parcours d'un homme venu de rien et son goût pour les vies de grands conquérants.\n– Le sultan a reconnu Méhémet Ali faute de moyens. Ce qui est supposé : la raison de la reconnaissance. Raisonnement : le gouverneur était enfermé dans la Citadelle, la ville soutenait le nouveau venu, et le sultan, loin de là, se trouvait devant le fait accompli. Appui : le refus du gouverneur d'être destitué par des paysans et le soutien de la ville."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Merveilles biographiques et historiques, ou Chroniques du cheikh Abd-el-Rahman el Djabarti, t. VIII (année 1226 de l'hégire)",
+      "auteur": "Abd al-Rahman al-Jabarti",
+      "date": "écrit vers 1811-1821 ; trad. fr. 1888-1896",
+      "bibliotheque": "Internet Archive",
+      "cote": "merveillesbiogr00jabagoog",
+      "langue": "français (traduit de l'arabe)",
+      "url": "https://archive.org/details/merveillesbiogr00jabagoog"
+    },
+    {
+      "titre": "Histoire de l'Égypte sous le gouvernement de Mohammed-Aly, t. I",
+      "auteur": "Félix Mengin",
+      "date": "1823",
+      "bibliotheque": "Internet Archive (copie BnF Gallica bpt6k1041131g)",
+      "cote": "bnf-bpt6k1041131g",
+      "langue": "français",
+      "url": "https://archive.org/details/bnf-bpt6k1041131g"
+    },
+    {
+      "titre": "Aperçu général sur l'Égypte, t. I (introduction historique)",
+      "auteur": "Antoine-Barthélemy Clot-Bey",
+      "date": "1840",
+      "bibliotheque": "Internet Archive",
+      "cote": "aperugnralsurlg01clotgoog",
+      "langue": "français",
+      "url": "https://archive.org/details/aperugnralsurlg01clotgoog"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Combien de personnes sont mortes le 1er mars 1811 au Caire ?",
+      "reponse": "Bien plus que les 470 cavaliers pris au piège dans la Citadelle. S'y ajoutent des Cairotes habillés en mamelouks pour embellir le défilé, puis des victimes de la ville livrée au pillage et des provinces, où l'on poursuit les mamelouks en fuite. Aucun total n'est connu, et nous n'en donnons pas.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Le massacre des mamelouks a-t-il bien eu lieu le 1er mars 1811 ?",
+      "reponse": "Oui. Le livre L'Égypte et l'Occupation anglaise (Wikisource) le situe « le 1er mars 1811, dans la grande cour de la citadelle du Caire ». Ce 1er mars est aussi un vendredi, le jour que donnent les récits du massacre, ce qui confirme la date.",
+      "nature": "source"
+    },
+    {
+      "question": "Comment Soliman bey est-il mort : abattu sur un mur ou décapité au palais ?",
+      "reponse": "Les deux versions s'accordent, si on les met bout à bout. Il tombe sous les balles sur un mur de la Citadelle, puis on lui coupe la tête pour la porter au pacha contre récompense. L'une décrit la mort, l'autre la fin du corps.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Méhémet Ali était-il vraiment troublé pendant le massacre ?",
+      "reponse": "C'est vraisemblable. Même quand on organise un piège, voir mourir des centaines d'hommes réunis chez soi est une épreuve, et le fait que le pacha se soit retiré dans un autre palais va dans ce sens. Un témoin proche du pouvoir le décrit pâle et agité ; on peut le croire sur ce point, car l'image n'est pas flatteuse pour lui.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Un mamelouk a-t-il sauté à cheval du haut des remparts ?",
+      "reponse": "Très probablement pas : c'est une légende. Le seul rescapé connu, Amîn bey, arrive en retard, voit la porte se fermer, entend les coups de feu et s'enfuit au galop vers la Syrie. Le saut du haut du rempart est un ajout spectaculaire des récits ultérieurs, que rien n'appuie.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Méhémet Ali a-t-il appris à lire à quarante-cinq ans ?",
+      "reponse": "C'est plausible. Un soldat albanais, ancien marchand de tabac, a pu rester analphabète jusqu'à l'âge mûr, puis apprendre par volonté. Un médecin courtisan a pu enjoliver l'histoire pour vanter son maître, mais le fond, un homme venu de rien qui apprend tard, est cohérent avec son parcours.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi le sultan a-t-il fini par reconnaître Méhémet Ali comme pacha d'Égypte ?",
+      "reponse": "Parce qu'il n'avait pas les moyens de faire autrement. Le gouverneur était enfermé dans la Citadelle, la ville soutenait le nouveau venu, et le sultan, loin de là, se trouvait devant le fait accompli. Reconnaître le nouveau pacha était la façon d'éviter une guerre et de sauver l'autorité nominale du sultan.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 1er mars 1811, citadelle du Caire. Méhémet Ali invite les chefs mamelouks à un cortège, leur sert le café, puis fait fermer la porte. Des centaines de morts. L'ancien marchand de tabac fonde une dynastie qui régnera sur l'Égypte jusqu'en 1952.",
+  "tweetEn": "🏛️ HISTORY | March 1, 1811: Muhammad Ali invited Egypt's Mamluk lords to a parade at the Cairo Citadel, served them coffee, then had the gate shut and his troops open fire. Hundreds died. The ex-tobacco trader's dynasty ruled Egypt until 1952.",
+  "tweetLong": "🏛️ HISTOIRE | Depuis 1517, l'Égypte appartient à l'Empire ottoman, mais ce sont les mamelouks qui tiennent le vrai pouvoir.\n\nDepuis 1517, l'Égypte appartient à l'Empire ottoman, dont le sultan règne depuis Constantinople. Au début du XIXe siècle, le pays n'est donc pas indépendant.\n\nLe sultan y envoie un gouverneur, le pacha. Mais le vrai pouvoir appartient aux mamelouks, des guerriers souvent achetés enfants dans le Caucase, puis formés au combat et affranchis. Leurs chefs, les beys, se partagent les provinces, lèvent l'impôt et se font la guerre entre eux.\n\nEn 1798, un général français débarque avec son armée. Il écrase les mamelouks, puis occupe le pays trois ans. Les Français repartent en 1801, chassés par les Anglais et les Ottomans.\n\nDerrière eux, le chaos. Les mamelouks veulent revenir, les pachas du sultan veulent gouverner, et les soldats ottomans, souvent mal payés, pillent la population. Le Caire compte alors environ 250 000 habitants.\n\nMéhémet Ali est né en 1769 à Kavala, un petit port de la côte grecque, alors ottomane. Selon Clot-Bey, son médecin, il perd ses parents très jeune et fait le commerce du tabac.\n\nQuand le sultan lève des troupes contre les Français, sa ville doit fournir trois cents hommes. Méhémet Ali part avec eux, dans un corps d'Albanais réputés pour leur bravoure et leur indiscipline.\n\n━━━━━━━━━━\n\nEn 1805, le gouverneur ottoman laisse ses soldats rançonner la ville. Ils chassent les habitants de leurs maisons et enlèvent des femmes et des enfants. Les marchands ferment leurs boutiques en signe de protestation.\n\nMéhémet Ali, devenu chef des Albanais, rend souvent visite aux savants pour les consoler, selon Mengin, un Français installé au Caire. Il interdit à ses hommes de molester les habitants.\n\nLe 14 mai 1805, les cheikhs viennent le trouver. Ils ne veulent plus du gouverneur. « Quel est celui que vous voulez investir de son autorité ? » demande Méhémet Ali. Réponse : « Vous-même. »\n\nIl refuse d'abord, pour ne pas paraître l'instigateur. Puis il accepte. Omar Makram et un autre cheikh le revêtent d'une pelisse, le manteau d'honneur qui marque une nomination.\n\nLe gouverneur refuse d'être destitué « par des fellahs », c'est-à-dire par des paysans, et s'enferme dans la Citadelle. La ville soutient le nouveau venu. Le sultan, mis devant le fait accompli, finit par le reconnaître comme pacha d'Égypte. Un soldat étranger, sans fortune ni nom, gouverne désormais le pays.\n\n━━━━━━━━━━\n\nLe titre ne suffit pas. Les mamelouks tiennent toujours la Haute-Égypte, le sud du pays, et y lèvent l'impôt à leur profit. Les troupes albanaises réclament leur solde, et le sultan peut rappeler son pacha à tout moment.\n\nMéhémet Ali alterne la guerre et les accords. Il bat les beys sur le terrain, puis fait la paix avec certains d'entre eux et les laisse revenir au Caire.\n\nEn 1807, une armée anglaise débarque à Alexandrie, et elle est repoussée. En 1809, Méhémet Ali écarte Omar Makram, l'homme qui l'avait fait pacha, et l'exile.\n\nReste une épine : les mamelouks. Tant qu'ils existent, le pacha n'est pas seul maître. En 1811, le sultan lui demande une armée contre les wahhabites, un mouvement religieux qui s'est emparé de La Mecque et de Médine. L'occasion se présente.\n\nMéhémet Ali confie l'expédition à son fils. Les astrologues choisissent le jour : un vendredi, le 1er mars 1811. La veille, un crieur parcourt les marchés sur un âne, et tous les chefs mamelouks sont invités au cortège.\n\nSelon Jabarti, le pacha avait confié la veille à trois de ses proches son intention de « trahir les émirs et de les massacrer ». Le 1er mars 1811, plusieurs centaines de cavaliers en habits de fête montent à la Citadelle, et les beys entrent dans le piège. Le pacha leur offre le café et leur sourit, rapporte Jabarti.\n\n━━━━━━━━━━\n\nLe cortège s'engage sur un chemin étroit taillé dans le roc, et une porte se referme. Des fusils apparaissent sur les murs. Les chevaux bloquent le passage.\n\nLes mamelouks mettent pied à terre, arrachent leurs lourds habits et remontent sabre à la main. Les balles viennent de partout, et leur chef tombe.\n\nOn lui coupe la tête pour la porter au pacha contre récompense, écrit Jabarti. Les survivants sont arrêtés et décapités. Le bourreau travaille de la matinée jusqu'à la nuit, à la lumière des lampes. Le corps du chef est traîné avec des cordes, « comme celui d'un âne ».\n\nMengin compte 470 mamelouks à cheval, et selon lui, aucun n'échappe au massacre. Des Cairotes qui s'étaient habillés comme eux, pour embellir le défilé, sont tués aussi, sans pouvoir prouver leur innocence.\n\nDans la ville, les soldats se jettent « comme des sauterelles » sur les maisons des émirs, raconte Jabarti, qui habite le Caire. Ils pillent, violent et arrachent les bijoux. Un soldat coupe le poignet d'une femme pour lui prendre son bracelet.\n\nQuant au pacha, Jabarti dit seulement qu'il s'était retiré dans un autre palais. Mengin le montre pâle et agité, craignant que l'affaire tourne mal. Quand un de ses médecins lui lance que c'est « un jour de fête », il ne répond rien et demande à boire.\n\n━━━━━━━━━━\n\nDébarrassé de ses rivaux, Méhémet Ali gouverne seul. Il s'empare peu à peu de presque toutes les terres, et fait de l'État le seul acheteur des récoltes. Le coton devient la grande richesse du pays.\n\nIl veut surtout une armée moderne. Il fait venir des officiers européens, notamment français, et enrôle de force des paysans égyptiens. C'est une nouveauté : les soldats venaient toujours d'ailleurs.\n\nLes paysans paient : corvées, impôts, conscription. Pour soigner ces troupes, un médecin marseillais, Clot-Bey, fonde une école de médecine à Abou Zaabal, près du Caire, en 1827. De jeunes Égyptiens partent étudier à Paris.\n\nClot-Bey décrit son maître petit, debout dès quatre heures du matin et bon joueur d'échecs. Il affirme que le pacha n'a appris à lire qu'à quarante-cinq ans. Il lit surtout des vies de grands conquérants.\n\nAvec son armée, Méhémet Ali conquiert l'Arabie, puis le Soudan à partir de 1820. Il envoie ses troupes aider le sultan contre la révolte grecque, mais sa flotte est détruite par les Européens à Navarin en 1827.\n\nEn 1831, il se retourne contre son propre souverain. Son fils envahit la Syrie, bat les armées du sultan et s'avance en Anatolie. En 1839, une nouvelle victoire ouvre presque la route de Constantinople.\n\nLes puissances européennes s'inquiètent. La Grande-Bretagne, l'Autriche, la Prusse et la Russie ne veulent pas d'un nouvel empire au Proche-Orient. La France, elle, soutient le pacha. Des navires britanniques et autrichiens bombardent alors les côtes syriennes et forcent son fils à reculer.\n\nMéhémet Ali doit rendre la Syrie. En échange, un décret du sultan, en 1841, lui accorde ce qu'il voulait d'abord : le gouvernement héréditaire de l'Égypte pour sa famille.\n\n━━━━━━━━━━\n\nVieilli et malade, Méhémet Ali cède le pouvoir en 1848. Il meurt à Alexandrie le 2 août 1849. Ses descendants règnent sur l'Égypte jusqu'à la révolution de 1952, qui renverse le roi.\n\nLe massacre de 1811 avait brisé le pouvoir des mamelouks, vieux de plus de cinq siècles. On le surnomme souvent « le fondateur de l'Égypte moderne », pour son armée nationale, ses écoles et l'économie du coton. Le Caire garde de lui sa grande mosquée d'albâtre, bâtie dans la Citadelle même où périrent les mamelouks.\n\n━━━━━━━━━━\n\nSources : al-Jabarti, Merveilles biographiques et historiques, t. VIII (trad. fr. 1888-1896) · Félix Mengin, Histoire de l'Égypte sous le gouvernement de Mohammed-Aly, t. I (1823) · Clot-Bey, Aperçu général sur l'Égypte, t. I (1840).\nImage : David Roberts et Louis Haghe, Entrevue avec Méhémet Ali dans son palais d'Alexandrie, 12 mai 1839, lithographie publiée en 1849 (domaine public).",
+  "tweetLongEn": "🏛️ HISTORY | Since 1517 Egypt has belonged to the Ottoman Empire, but the Mamluks hold the real power.\n\nEgypt is still a province of the Ottoman Empire, ruled from Constantinople, when Napoleon's expedition comes and goes. The French leave in 1801, and chaos follows. Mamluk warriors, bought as boys in the Caucasus and freed after training, carve up the land under their beys. Ottoman troops, often unpaid, loot at will. Cairo, some 250,000 people, lives in fear.\n\nMuhammad Ali was born in 1769 in Kavala, a small port in what is now northern Greece. Orphaned young, he trades in tobacco. When the sultan raises troops against the French, his town must send three hundred men, and he marches with the Albanian soldiers, known for courage and indiscipline.\n\n━━━━━━━━━━\n\nIn 1805 the Ottoman governor lets his troops shake down the city, and merchants shut their shops in protest. Muhammad Ali, now leading the Albanians, courts the scholars and forbids his men to harm residents. On May 14, the sheikhs come to him.\n\"Whom do you want to put in his place?\"\n\"You.\"\n\nHe refuses at first, so as not to look like the plotter. Then he accepts, and they drape him in a pelisse, the robe of office. The governor refuses to be deposed \"by peasants,\" and shuts himself in the Citadel. The city backs the newcomer, and the sultan eventually recognizes him as pasha. A foreign soldier with no name and no fortune now governs Egypt.\n\n━━━━━━━━━━\n\nThe title is not enough. The Mamluks still hold the south, the troops want their pay, and the sultan could recall his pasha any day. Muhammad Ali beats the beys in the field, then makes peace with some and lets them return to Cairo. In 1807 he drives off a British landing at Alexandria. In 1809 he exiles Umar Makram, the sheikh who made him pasha.\n\nOne thorn remains: the Mamluks. In 1811 the sultan asks for an army against the Wahhabis, who have seized Mecca and Medina. Muhammad Ali gives the command to his son. The astrologers pick the day: Friday, March 1, 1811. The night before, a crier on a donkey makes the rounds of the markets, and every Mamluk commander is invited to the procession.\n\nAccording to Jabarti, the pasha had told three confidants that he meant to \"betray the emirs and massacre them.\" On March 1, several hundred horsemen in parade dress ride up to the Citadel, and the beys walk into the trap. The pasha serves them coffee and smiles, according to Jabarti.\n\n━━━━━━━━━━\n\nThe procession enters a narrow path cut into the rock, and a gate slams shut. Muskets appear on the walls. Horses jam the path. The Mamluks dismount, tear off their heavy robes and fight their way up, swords drawn. Bullets come from every side, and their commander falls. His head is cut off and carried to the pasha. The survivors are beheaded, and the executioner works from morning until after dark, by lamplight. The commander's body is dragged away on ropes, \"like a donkey's.\"\n\nMengin counts 470 mounted Mamluks, and none, he says, escapes. Cairenes who dressed like them to swell the parade die too, unable to prove they were innocent. In the city, soldiers descend \"like locusts\" on the emirs' homes. They loot, rape and tear off jewelry. One soldier cuts off a woman's wrist to take her bracelet. As for the pasha, Jabarti says only that he withdrew to another palace. Mengin shows him pale and restless. When a doctor tells him it is \"a day of celebration,\" he says nothing and asks for a drink.\n\n━━━━━━━━━━\n\nNow unchallenged, Muhammad Ali takes nearly all the land. The state becomes the only buyer of crops, and cotton becomes the country's fortune. He builds a modern army with European officers, and he forces Egyptian peasants into it. That is new: soldiers had always come from elsewhere. A Marseille doctor, Clot Bey, opens a medical school for it in 1827, and young Egyptians go to study in Paris. Peasants pay the bill in forced labor, taxes and the draft.\n\nClot Bey describes his master as small and quick, up at four, a keen chess player. He claims the pasha only learned to read at forty-five. The pasha reads lives of great conquerors.\n\nHis armies take Arabia, then Sudan. In 1827 his fleet is destroyed by Europeans at Navarino. In 1831 he turns on the sultan. His son invades Syria and pushes into Anatolia. By 1839 the road to Constantinople is nearly open. Europe takes fright. British and Austrian ships then shell the Syrian coast, and his son pulls back. Muhammad Ali gives up Syria, and in return the sultan grants his family hereditary rule over Egypt in 1841.\n\n━━━━━━━━━━\n\nHe dies in Alexandria on August 2, 1849, after giving up power in 1848. His descendants rule until 1952, when a revolution overthrows the king. He is often called the founder of modern Egypt, and his alabaster mosque still towers over Cairo, inside the Citadel where the Mamluks died. The massacre of 1811 had broken the Mamluks, who had held power for more than five centuries, and opened the way to a state in which one man decided everything.\n\n━━━━━━━━━━\n\nSources: al-Jabarti, Merveilles biographiques et historiques, vol. VIII (French trans. 1888-1896) · Félix Mengin, Histoire de l'Égypte sous le gouvernement de Mohammed-Aly, vol. I (1823) · Clot Bey, Aperçu général sur l'Égypte, vol. I (1840).\nImage: David Roberts and Louis Haghe, Interview with Mehemet Ali in his Palace at Alexandria, May 12, 1839, lithograph published 1849 (public domain)."
 }

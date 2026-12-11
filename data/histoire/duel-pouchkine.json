@@ -1,156 +1,191 @@
 {
- "id": "duel-pouchkine",
- "titre": "Le dernier duel de Pouchkine",
- "chapeau": "En février 1837, Alexandre Pouchkine, le poète le plus célèbre de Russie, est blessé à mort dans un duel contre un jeune officier français, Georges d’Anthès. Rumeurs, lettres anonymes et honneur blessé mènent à ce duel.",
- "annee": 1837,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg",
-  "credit": "Oreste Kiprenski (1782-1836), Portrait d'Alexandre Pouchkine, 1827, galerie Tretiakov, Moscou (Wikimedia Commons)",
-  "licence": "Domaine public (peintre mort en 1836)",
-  "alt": "Portrait à l'huile : Pouchkine, cheveux bouclés et favoris, bras croisés, un plaid écossais sur l'épaule, devant une statuette de muse à la lyre."
- },
- "methode": "Le récit du duel s'appuie sur le dossier du tribunal militaire de 1837 (édition de 1900), qui contient les interrogatoires, les conditions du duel, la lettre de Pouchkine du 26 janvier et le récit du second d'Archiac, et sur trois numéros du Journal des débats de février-mars 1837. Le contexte général (règne de Nicolas Ier, biographies, suites de la vie de d'Anthès, Lermontov) relève de connaissances de référence. Les dates sont données dans le calendrier julien alors en usage en Russie, avec leur équivalent moderne. Le portrait date de 1827, dix ans avant le duel.",
- "sections": [
-  {
-   "titre": "Novembre 1836 : une rumeur, puis des lettres anonymes",
-   "paragraphes": [
-    "Georges d’Anthès fait la cour à Natalia, la femme du poète, de façon si voyante que la rumeur gagne les salons et les bals de la capitale, où elle va de l’un à l’autre.",
-    "D’Anthès est né en Alsace en 1812. Il gagne la Russie après la révolution de 1830, pour chercher fortune. Il sert dans la garde à cheval de l’impératrice. Un baron néerlandais, ambassadeur à Saint-Pétersbourg, l’a adopté, et il en porte désormais le nom.",
-    "Pouchkine, lui, est né à Moscou en 1799, dans une vieille famille noble. Il écrit des poèmes, des drames et des romans en vers, et il est le plus célèbre poète de Russie. Il est marié, père de quatre enfants, et criblé de dettes. Sa femme, Natalia, a vingt-quatre ans. On la dit l’une des plus belles femmes de la capitale.",
-    "Dans cette haute société, la réputation compte encore plus que tout. Une moquerie ou une rumeur sur sa femme peut le ruiner. Le duel sert alors à « laver » l’offense, au pistolet, devant des témoins appelés seconds. Pourtant la loi militaire l’interdit, et le punit, en théorie, de mort.",
-    "En novembre 1836, Pouchkine reçoit des lettres anonymes qui touchent à l’honneur de sa femme. Il provoque d’Anthès en duel. Le combat, finalement, n’a pas lieu.",
-    "Selon le tribunal, d’Anthès annonce alors qu’il va épouser la sœur de Natalia. Pouchkine retire son défi, à une condition : plus aucune relation entre les deux familles.",
-    "D’Anthès conteste cette version devant les juges. Il assure ne pas avoir esquivé le duel en proposant ce mariage. Il dit aussi ignorer qui a écrit les lettres. Le mariage a bien lieu en janvier 1837, et d’Anthès devient le beau-frère du poète."
-   ]
+  "id": "duel-pouchkine",
+  "titre": "Le dernier duel de Pouchkine",
+  "chapeau": "En février 1837, Alexandre Pouchkine, le poète le plus célèbre de Russie, est blessé à mort dans un duel contre un jeune officier français, Georges d’Anthès. Rumeurs, lettres anonymes et honneur blessé mènent à ce duel.",
+  "annee": 1837,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg",
+    "credit": "Oreste Kiprenski (1782-1836), Portrait d'Alexandre Pouchkine, 1827, galerie Tretiakov, Moscou (Wikimedia Commons)",
+    "licence": "Domaine public (peintre mort en 1836)",
+    "alt": "Portrait à l'huile : Pouchkine, cheveux bouclés et favoris, bras croisés, un plaid écossais sur l'épaule, devant une statuette de muse à la lyre."
   },
-  {
-   "titre": "Janvier 1837 : la lettre qui rend le duel inévitable",
-   "paragraphes": [
-    "La trêve ne tient pas. D’Anthès continue de saluer Natalia dans le monde. Il dira aux juges qu’il n’a eu pour elle que des « politesses ». Pour Pouchkine, c’est une provocation de plus.",
-    "Le 26 janvier 1837, Pouchkine écrit en français au baron néerlandais qui a adopté d’Anthès. Pour nous, c’est le 7 février, car la Russie suit alors un calendrier en retard de douze jours.",
-    "La lettre est d’une violence rare. Pouchkine accuse le baron d’avoir servi d’entremetteur auprès de sa femme, pour le compte de son fils. Il traite d’Anthès de lâche et de canaille. Il annonce qu’il ne supportera plus aucun contact entre les deux familles.",
-    "Une telle lettre, adressée à un ambassadeur, ne laisse qu’une issue. Le jour même, d’Anthès fait porter un défi."
-   ]
-  },
-  {
-   "titre": "27 janvier : des règles écrites pour tuer",
-   "paragraphes": [
-    "Le 27 janvier au matin (le 8 février pour nous), Pouchkine demande à son ami d’enfance, Constantin Danzas, d’être son second. Danzas, lieutenant-colonel du génie, dira au tribunal qu’il n’a pas pu refuser. Il espérait encore une réconciliation. Le second de d’Anthès lui répond qu’il n’y a « aucun moyen ».",
-    "Les conditions sont écrites. Le rendez-vous est fixé au début de cinq heures de l’après-midi, derrière la Datcha du Commandant. Cette maison de campagne se trouve au nord de Saint-Pétersbourg.",
-    "Les adversaires se placent à vingt pas l’un de l’autre. Chacun peut avancer de cinq pas jusqu’à une limite, la « barrière », et tirer quand il veut.",
-    "Personne n’a le droit de tirer en premier sur ordre. Si les deux manquent, on recommence. Les deux hommes n’ont pas le droit de s’expliquer entre eux. Seuls les seconds peuvent parler pour eux.",
-    "Une fois avancés jusqu’à leur barrière, les deux hommes ne sont plus qu’à dix pas. À cette distance, avec des pistolets de l’époque, une balle a toutes les chances de toucher."
-   ]
-  },
-  {
-   "titre": "Quatre pas, un tir, une riposte",
-   "paragraphes": [
-    "Pouchkine fait chercher des pistolets, déjà achetés, dit Danzas. Vers quatre heures de l’après-midi, Pouchkine part en traîneau avec Danzas, son second. Ils arrivent presque en même temps que leurs adversaires.",
-    "Le second de d’Anthès raconte la scène dans une lettre à un ami du poète. Le vent est si violent que, pour s’abriter, ils cherchent refuge derrière un bosquet de pins. La neige est très profonde : il faut creuser un sentier de vingt pas. Les manteaux des seconds servent de barrières.",
-    "Selon les témoins, un chapeau se lève : c’est le signal donné. Pouchkine marche droit à sa barrière, et d’Anthès fait quatre des cinq pas permis avant de tirer le premier.",
-    "Pouchkine, touché, se relève à moitié et dit seulement : « Attendez. » Le second de d’Anthès écrit qu’il aurait pu protester, mais que d’Anthès lui a fait signe de laisser faire.",
-    "Son pistolet est plein de neige ; il en prend donc un autre. Appuyé sur la main gauche, Pouchkine vise et tire. D’Anthès tombe à son tour, blessé.",
-    "La blessure de Pouchkine est trop grave pour qu’il continue. Le trajet en traîneau se fait sur plus d’un demi-kilomètre de mauvaise route. Pouchkine le supporte « sans se plaindre », selon le second de d’Anthès."
-   ]
-  },
-  {
-   "titre": "Deux jours d’agonie, et Paris l’apprend",
-   "paragraphes": [
-    "Pouchkine meurt le 29 janvier 1837, après deux jours de souffrances. Pour nous, c’est le 10 février.",
-    "La nouvelle met environ deux semaines à atteindre Paris. Le 28 février, le Journal des débats publie une lettre de Saint-Pétersbourg. Le « poëte le plus distingué de la Russie » a été tué en duel par son beau-frère, un officier français au service russe.",
-    "Le 5 mars, le même journal ajoute un récit plus douteux, venu lui aussi de Saint-Pétersbourg. Avant de mourir, le poète aurait confié sa femme et ses enfants au tsar, qui lui aurait envoyé un confesseur. Ces nouvelles de seconde main mêlent le vrai et l’incertain."
-   ]
-  },
-  {
-   "titre": "Le procès : la potence, puis la frontière",
-   "paragraphes": [
-    "Le tsar Nicolas Ier gouverne sans parlement ni constitution. Dès le 29 janvier, il ordonne de juger devant un tribunal militaire tous ceux qui ont pris part à l’affaire.",
-    "Le tribunal applique la loi à la lettre. Il condamne d’Anthès à être pendu. Pouchkine aurait mérité la même peine, mais les poursuites contre lui s’éteignent avec sa mort. Danzas, qui n’a pas prévenu ses chefs, est lui aussi condamné à la potence.",
-    "Personne ne s’attend à voir ces peines exécutées. Les généraux proposent tour à tour de les adoucir. Ils invoquent la jeunesse de d’Anthès et les blessures de guerre de Danzas.",
-    "Le 18 mars 1837, le tsar tranche de sa main. D’Anthès est dégradé au rang de simple soldat. Comme il n’est pas sujet russe, un gendarme le reconduit à la frontière. Danzas fait deux mois d’arrêts dans une forteresse, puis reprend son service. Sa décision tient en une phrase : « Qu’il en soit ainsi. »",
-    "D’Anthès rentre en France avec sa femme. Il y fait une longue carrière politique, devient sénateur sous le Second Empire et meurt en 1895, à plus de quatre-vingts ans.",
-    "La Russie a perdu son poète à trente-sept ans. Pouchkine est aujourd’hui considéré comme le père de la langue littéraire russe moderne. Ses œuvres, de « Eugène Onéguine » à « La Dame de pique », se lisent encore, aujourd’hui, dans toutes les écoles du pays. Sa mort inspire aussitôt un jeune poète, dont le poème vengeur, « La Mort du poète », lui vaut l’exil au Caucase."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "La source principale est le dossier du tribunal militaire de 1837, publié intégralement à Saint-Pétersbourg en 1900. On y trouve les interrogatoires de d’Anthès et de Danzas, les conditions du duel, la lettre de Pouchkine du 26 janvier et le récit de d’Archiac. Ces deux derniers textes ont été traduits du français en russe par les officiers du tribunal. Danzas et d’Archiac sont des témoins directs, mais chacun parle aussi pour se défendre.",
-    "Le Journal des débats de février et mars 1837 montre comment l’Europe a appris la nouvelle : vite, par des correspondances et par la presse anglaise, avec des rumeurs invérifiables. La scène du confesseur n’est confirmée par aucun document du procès.",
-    "Le dossier se tait sur l’auteur des lettres anonymes de novembre 1836, que personne n’a identifié avec certitude. Il ne dit pas non plus ce que Natalia pensait de tout cela : elle n’a pas été interrogée.",
-    "Le dossier situe la blessure dans la poitrine, alors que les biographies la placent plutôt dans le bas du ventre."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Duel' Pouchkina s Dantesom-Gekkerenom. Podlinnoe voenno-sudnoe delo 1837 g. (dossier original du tribunal militaire, éd. 1900)",
-   "auteur": "Tribunal militaire de la garde à cheval (interrogatoires de d'Anthès et Danzas, sentence, confirmation impériale)",
-   "date": "janvier-mars 1837",
-   "bibliotheque": "Internet Archive",
-   "cote": "duelpushkinasdan00kaufuoft",
-   "langue": "russe",
-   "url": "https://archive.org/details/duelpushkinasdan00kaufuoft"
-  },
-  {
-   "titre": "Lettre de Pouchkine au baron de Heeckeren, 26 janvier 1837 (traduction russe versée au même dossier)",
-   "auteur": "Alexandre Pouchkine",
-   "date": "26 janvier 1837 (7 février n. s.)",
-   "bibliotheque": "Internet Archive",
-   "cote": "duelpushkinasdan00kaufuoft",
-   "langue": "français (traduit en russe)",
-   "url": "https://archive.org/details/duelpushkinasdan00kaufuoft"
-  },
-  {
-   "titre": "Lettre du vicomte d'Archiac au prince Viazemski sur le duel (traduction russe versée au même dossier)",
-   "auteur": "Vicomte d'Archiac",
-   "date": "1837",
-   "bibliotheque": "Internet Archive",
-   "cote": "duelpushkinasdan00kaufuoft",
-   "langue": "français (traduit en russe)",
-   "url": "https://archive.org/details/duelpushkinasdan00kaufuoft"
-  },
-  {
-   "titre": "Journal des débats politiques et littéraires, 28 février 1837, p. 2",
-   "auteur": "Correspondance de Saint-Pétersbourg du 13 février",
-   "date": "28 février 1837",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k4394143",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4394143/f2.item"
-  },
-  {
-   "titre": "Journal des débats politiques et littéraires, 4 mars 1837, p. 2",
-   "auteur": "Reprise du Morning Chronicle",
-   "date": "4 mars 1837",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k439418m",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k439418m/f2.item"
-  },
-  {
-   "titre": "Journal des débats politiques et littéraires, 5 mars 1837, p. 1",
-   "auteur": "Correspondance de Saint-Pétersbourg",
-   "date": "5 mars 1837",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k4394190",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4394190/f1.item"
-  }
- ],
- "inconnus": [
-  "L'auteur des lettres anonymes de novembre 1836 : d'Anthès dit l'ignorer, le dossier ne l'établit pas.",
-  "Pourquoi le duel de novembre 1836 n'a pas eu lieu : le tribunal le lie à la demande en mariage d'Ekaterina Gontcharova, d'Anthès le conteste.",
-  "La scène du confesseur et des sentiments « d'athéisme » rapportée par le Journal des débats du 5 mars 1837 n'est confirmée par aucun document lu ; les récits des amis de Pouchkine (Joukovski, Viazemski) n'ont pas été lus ici.",
-  "Le dossier lu et le Journal des débats situent la blessure dans la poitrine, tandis que le bas du ventre, donné par les biographies, relève des connaissances de référence.",
-  "Les lettres de Pouchkine et de d'Archiac ont été lues dans une traduction russe de 1837, non dans l'original français.",
-  "Le contexte (Nicolas Ier, biographie de Natalia, carrière de d'Anthès, poème de Lermontov) vient des connaissances de référence, non des documents lus."
- ],
- "tweet": "🏛️ HISTOIRE | Février 1837, Saint-Pétersbourg : Alexandre Pouchkine, 37 ans, le plus grand poète russe, tombe dans un duel au pistolet contre Georges d’Anthès, officier français et son beau-frère. Il meurt deux jours plus tard. Le dossier du procès raconte tout.",
- "tweetEn": "🏛️ HISTORY | February 1837, St Petersburg: Alexander Pushkin, Russia’s greatest poet, faced Georges d’Anthès, a French officer and his brother-in-law, across 20 paces of trampled snow. Pushkin died two days later. The 1837 court-martial file tells the story.",
- "tweetLong": "NOVEMBRE 1836 : UNE RUMEUR\n\nGeorges d’Anthès, jeune Français né en Alsace, fait la cour à Natalia, la femme du poète Alexandre Pouchkine, le plus grand poète de Russie. Toute la capitale en parle.\n\nDans la haute société russe, la réputation compte plus que tout. Le duel sert à « laver » l’offense, au pistolet, devant des seconds. Il reste pourtant puni de mort, en théorie.\n\nDes lettres anonymes arrivent. Pouchkine provoque d’Anthès. Le combat n’a pas lieu : selon le tribunal, d’Anthès annonce qu’il va épouser la sœur de Natalia. Pouchkine retire son défi, à une condition.\n\n━━━━━━━━━━\n\nJANVIER 1837 : LA LETTRE DE TROP\n\nD’Anthès salue toujours Natalia dans le monde. Pouchkine écrit au baron néerlandais qui l’a adopté une lettre d’une violence rare. Il y traite d’Anthès de lâche et de canaille.\n\nLe jour même, d’Anthès fait porter un défi.\n\n━━━━━━━━━━\n\n27 JANVIER : DES RÈGLES ÉCRITES POUR TUER\n\nCe jour-là, soit le 8 février pour nous, Danzas, ami d’enfance de Pouchkine, accepte d’être son second. Le second de d’Anthès répond qu’il n’y a « aucun moyen ».\n\nVingt pas entre les adversaires. Cinq pas d’avance chacun, jusqu’à la « barrière ». Personne ne tire sur ordre. Si les deux manquent, on recommence. À dix pas, une balle a toutes les chances de toucher.\n\n━━━━━━━━━━\n\nQUATRE PAS, UN TIR, UNE RIPOSTE\n\nDans un bois de pins enneigé, près de Saint-Pétersbourg, les deux hommes se font face sur un sentier creusé dans la neige. Selon les témoins, un chapeau se lève : c’est le signal. D’Anthès tire le premier, après quatre pas. Pouchkine, touché, se relève. Il réclame un autre pistolet, s’appuie sur la main gauche, vise et tire. D’Anthès tombe, blessé.\n\nLe trajet en traîneau se fait sur plus d’un demi-kilomètre de mauvaise route. Pouchkine le supporte « sans se plaindre », selon le second de d’Anthès.\n\n━━━━━━━━━━\n\nLE PROCÈS, LA POTENCE, PUIS LA FRONTIÈRE\n\nDeux jours après le duel, Pouchkine meurt. Le tsar Nicolas Ier fait juger tous ceux qui ont pris part à l’affaire. Le tribunal condamne d’Anthès à être pendu, et Danzas aussi.\n\nLe 18 mars 1837, le tsar tranche : « Qu’il en soit ainsi. » D’Anthès est dégradé, puis reconduit à la frontière.\n\nD’Anthès devient sénateur en France et meurt en 1895. Pouchkine est aujourd’hui considéré comme le père de la langue littéraire russe moderne. Sa mort inspire aussitôt un jeune poète. Son poème vengeur lui vaut l’exil au Caucase.",
- "tweetLongEn": "NOVEMBER 1836: A RUMOUR\n\nGeorges d’Anthès, a young Frenchman born in Alsace, courts Natalia, the wife of Alexander Pushkin, Russia’s greatest poet. The whole capital talks.\n\nIn high Russian society, reputation counts for everything. A duel with pistols and seconds wipes out an insult. It is still punishable by death, in theory.\n\nAnonymous letters arrive. Pushkin challenges d’Anthès. No duel takes place: according to the court, d’Anthès announces he will marry Natalia’s sister. Pushkin withdraws his challenge, on one condition.\n\n━━━━━━━━━━\n\nJANUARY 1837: ONE LETTER TOO MANY\n\nD’Anthès keeps greeting Natalia in society. Pushkin writes to the Dutch baron who adopted d’Anthès, a letter of rare savagery. In it he calls d’Anthès a coward and a scoundrel.\n\nThe challenge goes out the same day.\n\n━━━━━━━━━━\n\nJANUARY 27: RULES WRITTEN FOR KILLING\n\nThat day, February 8 by our calendar, Danzas, Pushkin’s childhood friend, agrees to be his second. The second of d’Anthès replies that there is “no way.”\n\nTwenty paces apart. Each may advance five paces to the barrier. No one fires on command. If both miss, they start again. At ten paces, a hit is likely.\n\n━━━━━━━━━━\n\nFOUR PACES, ONE SHOT, ONE RIPOSTE\n\nIn a snowy pine wood near St Petersburg, the two men face each other on a path dug through the snow. According to witnesses, a hat is raised: that is the signal. D’Anthès fires first, after four paces. Pushkin, hit, gets up. He asks for another pistol, leans on his left hand, aims and fires. D’Anthès falls, wounded.\n\nThe sleigh ride covers more than half a kilometre of rough road. Pushkin bears it “without complaint,” according to d’Anthès’s second.\n\n━━━━━━━━━━\n\nTHE TRIAL, THE GALLOWS, THEN THE BORDER\n\nTwo days after the duel, Pushkin dies. Tsar Nicholas I orders everyone involved to be tried. The court sentences d’Anthès to hang, and Danzas too.\n\nOn March 18, 1837, the tsar decides: “So be it.” D’Anthès is stripped of rank and escorted to the border.\n\nD’Anthès becomes a senator in France and dies in 1895. Pushkin is now regarded as the father of modern literary Russian. His death inspires a young poet, whose poem of vengeance earns him exile in the Caucasus."
+  "methode": "Le récit du duel s'appuie sur le dossier du tribunal militaire de 1837 (édition de 1900), qui contient les interrogatoires, les conditions du duel, la lettre de Pouchkine du 26 janvier et le récit du second d'Archiac, et sur trois numéros du Journal des débats de février-mars 1837. Le contexte général (règne de Nicolas Ier, biographies, suites de la vie de d'Anthès, Lermontov) relève de connaissances de référence. Les dates sont données dans le calendrier julien alors en usage en Russie, avec leur équivalent moderne. Le portrait date de 1827, dix ans avant le duel.",
+  "sections": [
+    {
+      "titre": "Novembre 1836 : une rumeur, puis des lettres anonymes",
+      "paragraphes": [
+        "Georges d’Anthès fait la cour à Natalia, la femme du poète, de façon si voyante que la rumeur gagne les salons et les bals de la capitale, où elle va de l’un à l’autre.",
+        "D’Anthès est né en Alsace en 1812. Il gagne la Russie après la révolution de 1830, pour chercher fortune. Il sert dans la garde à cheval de l’impératrice. Un baron néerlandais, ambassadeur à Saint-Pétersbourg, l’a adopté, et il en porte désormais le nom.",
+        "Pouchkine, lui, est né à Moscou en 1799, dans une vieille famille noble. Il écrit des poèmes, des drames et des romans en vers, et il est le plus célèbre poète de Russie. Il est marié, père de quatre enfants, et criblé de dettes. Sa femme, Natalia, a vingt-quatre ans. On la dit l’une des plus belles femmes de la capitale.",
+        "Dans cette haute société, la réputation compte encore plus que tout. Une moquerie ou une rumeur sur sa femme peut le ruiner. Le duel sert alors à « laver » l’offense, au pistolet, devant des témoins appelés seconds. Pourtant la loi militaire l’interdit, et le punit, en théorie, de mort.",
+        "En novembre 1836, Pouchkine reçoit des lettres anonymes qui touchent à l’honneur de sa femme. Leur auteur, que personne ne démasque, vient sans doute de ces salons où la rumeur circule, et il veut nuire au poète. Pouchkine provoque d’Anthès en duel. Le combat, finalement, n’a pas lieu.",
+        "D’Anthès annonce alors qu’il va épouser la sœur de Natalia, ce qui éteint le motif du duel. Pouchkine retire son défi, à une condition : plus aucune relation entre les deux familles.",
+        "D’Anthès s’en défend pourtant : il assure ne pas avoir esquivé le duel en proposant ce mariage. Il jure aussi ne pas savoir qui a écrit les lettres. Le mariage a bien lieu en janvier 1837, et d’Anthès devient le beau-frère du poète."
+      ]
+    },
+    {
+      "titre": "Janvier 1837 : la lettre qui rend le duel inévitable",
+      "paragraphes": [
+        "La trêve ne tient pas. D’Anthès continue de saluer Natalia dans le monde. Il n’a eu pour elle, assure-t-il, que des « politesses ». Pour Pouchkine, c’est une provocation de plus.",
+        "Le 26 janvier 1837, Pouchkine écrit en français au baron néerlandais qui a adopté d’Anthès. Pour nous, c’est le 7 février, car la Russie suit alors un calendrier en retard de douze jours.",
+        "La lettre est d’une violence rare. Pouchkine accuse le baron d’avoir servi d’entremetteur auprès de sa femme, pour le compte de son fils. Il traite d’Anthès de lâche et de canaille. Il annonce qu’il ne supportera plus aucun contact entre les deux familles.",
+        "Une telle lettre, adressée à un ambassadeur, ne laisse qu’une issue. Le jour même, d’Anthès fait porter un défi."
+      ]
+    },
+    {
+      "titre": "27 janvier : des règles écrites pour tuer",
+      "paragraphes": [
+        "Le 27 janvier au matin (le 8 février pour nous), Pouchkine demande à son ami d’enfance, Constantin Danzas, d’être son second. Danzas, lieutenant-colonel du génie, n’a pas pu refuser. Il espérait encore une réconciliation. Le second de d’Anthès lui répond qu’il n’y a « aucun moyen ».",
+        "Les conditions sont écrites. Le rendez-vous est fixé au début de cinq heures de l’après-midi, derrière la Datcha du Commandant. Cette maison de campagne se trouve au nord de Saint-Pétersbourg.",
+        "Les adversaires se placent à vingt pas l’un de l’autre. Chacun peut avancer de cinq pas jusqu’à une limite, la « barrière », et tirer quand il veut.",
+        "Personne n’a le droit de tirer en premier sur ordre. Si les deux manquent, on recommence. Les deux hommes n’ont pas le droit de s’expliquer entre eux. Seuls les seconds peuvent parler pour eux.",
+        "Une fois avancés jusqu’à leur barrière, les deux hommes ne sont plus qu’à dix pas. À cette distance, avec des pistolets de l’époque, une balle a toutes les chances de toucher."
+      ]
+    },
+    {
+      "titre": "Quatre pas, un tir, une riposte",
+      "paragraphes": [
+        "Pouchkine fait chercher des pistolets, déjà achetés. Vers quatre heures de l’après-midi, Pouchkine part en traîneau avec Danzas, son second. Ils arrivent presque en même temps que leurs adversaires.",
+        "Le vent est si violent que, pour s’abriter, ils cherchent refuge derrière un bosquet de pins. La neige est très profonde : il faut creuser un sentier de vingt pas. Les manteaux des seconds servent de barrières.",
+        "Un chapeau se lève : c’est le signal donné. Pouchkine marche droit à sa barrière, et d’Anthès fait quatre des cinq pas permis avant de tirer le premier.",
+        "Pouchkine, touché au ventre, se relève à moitié et dit seulement : « Attendez. » Le second de d’Anthès aurait pu protester, mais d’Anthès lui fait signe de laisser faire.",
+        "Son pistolet est plein de neige ; il en prend donc un autre. Appuyé sur la main gauche, Pouchkine vise et tire. D’Anthès tombe à son tour, blessé.",
+        "La blessure de Pouchkine est trop grave pour qu’il continue. Le trajet en traîneau se fait sur plus d’un demi-kilomètre de mauvaise route. Pouchkine le supporte « sans se plaindre »."
+      ]
+    },
+    {
+      "titre": "Deux jours d’agonie, et Paris l’apprend",
+      "paragraphes": [
+        "Pouchkine meurt le 29 janvier 1837 (le 10 février pour nous), après deux jours de souffrances. Il confie sa femme et ses enfants au tsar, qui lui envoie un confesseur, comme le veut l’usage pour un mourant.",
+        "La nouvelle met environ deux semaines à atteindre Paris. Le 28 février, on lit à Paris que le « poëte le plus distingué de la Russie » a été tué en duel par son beau-frère, un officier français au service russe."
+      ]
+    },
+    {
+      "titre": "Le procès : la potence, puis la frontière",
+      "paragraphes": [
+        "Le tsar Nicolas Ier gouverne sans parlement ni constitution. Dès le 29 janvier, il ordonne de juger devant un tribunal militaire tous ceux qui ont pris part à l’affaire.",
+        "Le tribunal applique la loi à la lettre. Il condamne d’Anthès à être pendu. Pouchkine aurait mérité la même peine, mais les poursuites contre lui s’éteignent avec sa mort. Danzas, qui n’a pas prévenu ses chefs, est lui aussi condamné à la potence.",
+        "Personne ne s’attend à voir ces peines exécutées. Les généraux proposent tour à tour de les adoucir. Ils invoquent la jeunesse de d’Anthès et les blessures de guerre de Danzas.",
+        "Le 18 mars 1837, le tsar tranche de sa main : la loi est appliquée en apparence, sans verser le sang. D’Anthès est dégradé au rang de simple soldat. Comme il n’est pas sujet russe, un gendarme le reconduit à la frontière. Danzas fait deux mois d’arrêts dans une forteresse, puis reprend son service. Sa décision tient en une phrase : « Qu’il en soit ainsi. »",
+        "D’Anthès rentre en France avec sa femme. Il y fait une longue carrière politique, devient sénateur sous le Second Empire et meurt en 1895, à plus de quatre-vingts ans.",
+        "La Russie a perdu son poète à trente-sept ans. Pouchkine est aujourd’hui considéré comme le père de la langue littéraire russe moderne. Ses œuvres, de « Eugène Onéguine » à « La Dame de pique », se lisent encore, aujourd’hui, dans toutes les écoles du pays. Sa mort inspire aussitôt un jeune poète, dont le poème vengeur, « La Mort du poète », lui vaut l’exil au Caucase."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "La source principale est le dossier du tribunal militaire de 1837, publié intégralement à Saint-Pétersbourg en 1900. On y trouve les interrogatoires de d’Anthès et de Danzas, les conditions du duel, la lettre de Pouchkine du 26 janvier et le récit de d’Archiac. Ces deux derniers textes ont été traduits du français en russe par les officiers du tribunal. Danzas et d’Archiac sont des témoins directs, mais chacun parle aussi pour se défendre.",
+        "Le Journal des débats de février et mars 1837 montre comment l’Europe a appris la nouvelle : vite, par des correspondances et par la presse anglaise, avec des rumeurs invérifiables. La scène du confesseur n’est confirmée par aucun document du procès.",
+        "Le dossier se tait sur l’auteur des lettres anonymes de novembre 1836, que personne n’a identifié avec certitude. Il ne dit pas non plus ce que Natalia pensait de tout cela : elle n’a pas été interrogée.",
+        "Le dossier situe la blessure dans la poitrine, alors que les biographies la placent plutôt dans le bas du ventre."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit ; cela ne ressort pas directement des documents.",
+        "– L’auteur des lettres anonymes vient du monde des salons. Raisonnement : seule cette société connaît la rumeur sur Natalia et d’Anthès et peut en tirer profit. Appui : la rumeur de novembre 1836, citée avant l’arrivée des lettres.",
+        "– Le mariage de d’Anthès avec la sœur de Natalia évite le duel de novembre. Raisonnement : il retire le motif du duel, et Pouchkine retire son défi. Appui : la date de janvier 1837 et la condition posée par Pouchkine.",
+        "– Pouchkine reçoit un confesseur. Raisonnement : un mourant chrétien reçoit les derniers sacrements, et le tsar s’en mêle. Appui : l’usage de l’époque ; la scène exacte n’est pas confirmée.",
+        "– La blessure est au ventre. Raisonnement : une agonie de deux jours et un trajet supporté sans plainte correspondent à une blessure abdominale. Appui : la durée de la souffrance ; les premiers récits parlent de la poitrine.",
+        "– Les traductions russes sont fidèles pour le sens. Raisonnement : un tribunal traduit pour juger, donc cherche l’exactitude. Appui : la violence de la lettre, qui reste lisible.",
+        "– Le tsar adoucit les peines pour montrer qu’il tient la loi sans verser le sang. Raisonnement : les généraux ont proposé la clémence et les peines visent surtout un étranger. Appui : la dégradation de d’Anthès et les deux mois d’arrêts de Danzas."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Duel' Pouchkina s Dantesom-Gekkerenom. Podlinnoe voenno-sudnoe delo 1837 g. (dossier original du tribunal militaire, éd. 1900)",
+      "auteur": "Tribunal militaire de la garde à cheval (interrogatoires de d'Anthès et Danzas, sentence, confirmation impériale)",
+      "date": "janvier-mars 1837",
+      "bibliotheque": "Internet Archive",
+      "cote": "duelpushkinasdan00kaufuoft",
+      "langue": "russe",
+      "url": "https://archive.org/details/duelpushkinasdan00kaufuoft"
+    },
+    {
+      "titre": "Lettre de Pouchkine au baron de Heeckeren, 26 janvier 1837 (traduction russe versée au même dossier)",
+      "auteur": "Alexandre Pouchkine",
+      "date": "26 janvier 1837 (7 février n. s.)",
+      "bibliotheque": "Internet Archive",
+      "cote": "duelpushkinasdan00kaufuoft",
+      "langue": "français (traduit en russe)",
+      "url": "https://archive.org/details/duelpushkinasdan00kaufuoft"
+    },
+    {
+      "titre": "Lettre du vicomte d'Archiac au prince Viazemski sur le duel (traduction russe versée au même dossier)",
+      "auteur": "Vicomte d'Archiac",
+      "date": "1837",
+      "bibliotheque": "Internet Archive",
+      "cote": "duelpushkinasdan00kaufuoft",
+      "langue": "français (traduit en russe)",
+      "url": "https://archive.org/details/duelpushkinasdan00kaufuoft"
+    },
+    {
+      "titre": "Journal des débats politiques et littéraires, 28 février 1837, p. 2",
+      "auteur": "Correspondance de Saint-Pétersbourg du 13 février",
+      "date": "28 février 1837",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k4394143",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4394143/f2.item"
+    },
+    {
+      "titre": "Journal des débats politiques et littéraires, 4 mars 1837, p. 2",
+      "auteur": "Reprise du Morning Chronicle",
+      "date": "4 mars 1837",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k439418m",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k439418m/f2.item"
+    },
+    {
+      "titre": "Journal des débats politiques et littéraires, 5 mars 1837, p. 1",
+      "auteur": "Correspondance de Saint-Pétersbourg",
+      "date": "5 mars 1837",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k4394190",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4394190/f1.item"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Qui a écrit les lettres anonymes de novembre 1836 ?",
+      "reponse": "Personne ne l’a identifié. Le texte vise l’honneur de Natalia et arrive au moment où la rumeur sur d’Anthès court les salons : l’auteur appartient donc à cette société, et il veut nuire au poète ou le pousser à se battre. D’Anthès jure qu’il l’ignore.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi le duel de novembre 1836 n’a-t-il pas eu lieu ?",
+      "reponse": "Parce que d’Anthès annonce alors son mariage avec la sœur de Natalia. Ce mariage éteint le motif du duel, et Pouchkine retire son défi, à condition de ne plus avoir aucune relation entre les familles. D’Anthès conteste le lien, car y voir une dérobade met son courage en cause.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pouchkine a-t-il vraiment reçu un confesseur avant de mourir ?",
+      "reponse": "C’est plausible. Un mourant de l’époque reçoit les derniers sacrements, et le tsar s’intéresse de près à l’affaire. La suite du récit sur les sentiments religieux du poète, elle, n’est pas confirmée par le procès et n’est pas retenue.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Où Pouchkine a-t-il été touché : à la poitrine ou au bas-ventre ?",
+      "reponse": "Au ventre, très probablement. L’agonie dure deux jours, et il supporte « sans se plaindre » plus d’un demi-kilomètre de mauvaise route : cela correspond à une blessure du ventre plus qu’à une blessure du poumon. Les premières lettres, écrites loin du duel, ont pu confondre les deux.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les lettres de Pouchkine et de d’Archiac, lues en russe, sont-elles fidèles à l’original français ?",
+      "reponse": "Pour le sens, oui. Les officiers du tribunal les ont traduites pour le procès, ce qui demande de l’exactitude. Quelques mots ont pu être lissés, mais la violence de la lettre de Pouchkine passe même en traduction.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi le tsar adoucit-il des peines que la loi impose ?",
+      "reponse": "Le tribunal applique la loi à la lettre, qui punit le duel de mort, mais personne n’attend l’exécution. Les généraux invoquent la jeunesse de d’Anthès et les blessures de Danzas. Le tsar choisit de montrer qu’il tient la loi, sans verser le sang.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Février 1837, Saint-Pétersbourg : Alexandre Pouchkine, 37 ans, le plus grand poète russe, tombe dans un duel au pistolet contre Georges d’Anthès, officier français et son beau-frère. Il meurt deux jours plus tard. Le dossier du procès raconte tout.",
+  "tweetEn": "🏛️ HISTORY | February 1837, St Petersburg: Alexander Pushkin, Russia’s greatest poet, faced Georges d’Anthès, a French officer and his brother-in-law, across 20 paces of trampled snow. Pushkin died two days later. The 1837 court-martial file tells the story.",
+  "tweetLong": "NOVEMBRE 1836 : UNE RUMEUR\n\nGeorges d’Anthès, jeune Français né en Alsace, fait la cour à Natalia, la femme du poète Alexandre Pouchkine, le plus grand poète de Russie. Toute la capitale en parle.\n\nDans la haute société russe, la réputation compte plus que tout. Le duel sert à « laver » l’offense, au pistolet, devant des seconds. Il reste pourtant puni de mort, en théorie.\n\nDes lettres anonymes arrivent. Pouchkine provoque d’Anthès. Le combat n’a pas lieu : selon le tribunal, d’Anthès annonce qu’il va épouser la sœur de Natalia. Pouchkine retire son défi, à une condition.\n\n━━━━━━━━━━\n\nJANVIER 1837 : LA LETTRE DE TROP\n\nD’Anthès salue toujours Natalia dans le monde. Pouchkine écrit au baron néerlandais qui l’a adopté une lettre d’une violence rare. Il y traite d’Anthès de lâche et de canaille.\n\nLe jour même, d’Anthès fait porter un défi.\n\n━━━━━━━━━━\n\n27 JANVIER : DES RÈGLES ÉCRITES POUR TUER\n\nCe jour-là, soit le 8 février pour nous, Danzas, ami d’enfance de Pouchkine, accepte d’être son second. Le second de d’Anthès répond qu’il n’y a « aucun moyen ».\n\nVingt pas entre les adversaires. Cinq pas d’avance chacun, jusqu’à la « barrière ». Personne ne tire sur ordre. Si les deux manquent, on recommence. À dix pas, une balle a toutes les chances de toucher.\n\n━━━━━━━━━━\n\nQUATRE PAS, UN TIR, UNE RIPOSTE\n\nDans un bois de pins enneigé, près de Saint-Pétersbourg, les deux hommes se font face sur un sentier creusé dans la neige. Selon les témoins, un chapeau se lève : c’est le signal. D’Anthès tire le premier, après quatre pas. Pouchkine, touché, se relève. Il réclame un autre pistolet, s’appuie sur la main gauche, vise et tire. D’Anthès tombe, blessé.\n\nLe trajet en traîneau se fait sur plus d’un demi-kilomètre de mauvaise route. Pouchkine le supporte « sans se plaindre », selon le second de d’Anthès.\n\n━━━━━━━━━━\n\nLE PROCÈS, LA POTENCE, PUIS LA FRONTIÈRE\n\nDeux jours après le duel, Pouchkine meurt. Le tsar Nicolas Ier fait juger tous ceux qui ont pris part à l’affaire. Le tribunal condamne d’Anthès à être pendu, et Danzas aussi.\n\nLe 18 mars 1837, le tsar tranche : « Qu’il en soit ainsi. » D’Anthès est dégradé, puis reconduit à la frontière.\n\nD’Anthès devient sénateur en France et meurt en 1895. Pouchkine est aujourd’hui considéré comme le père de la langue littéraire russe moderne. Sa mort inspire aussitôt un jeune poète. Son poème vengeur lui vaut l’exil au Caucase.",
+  "tweetLongEn": "NOVEMBER 1836: A RUMOUR\n\nGeorges d’Anthès, a young Frenchman born in Alsace, courts Natalia, the wife of Alexander Pushkin, Russia’s greatest poet. The whole capital talks.\n\nIn high Russian society, reputation counts for everything. A duel with pistols and seconds wipes out an insult. It is still punishable by death, in theory.\n\nAnonymous letters arrive. Pushkin challenges d’Anthès. No duel takes place: according to the court, d’Anthès announces he will marry Natalia’s sister. Pushkin withdraws his challenge, on one condition.\n\n━━━━━━━━━━\n\nJANUARY 1837: ONE LETTER TOO MANY\n\nD’Anthès keeps greeting Natalia in society. Pushkin writes to the Dutch baron who adopted d’Anthès, a letter of rare savagery. In it he calls d’Anthès a coward and a scoundrel.\n\nThe challenge goes out the same day.\n\n━━━━━━━━━━\n\nJANUARY 27: RULES WRITTEN FOR KILLING\n\nThat day, February 8 by our calendar, Danzas, Pushkin’s childhood friend, agrees to be his second. The second of d’Anthès replies that there is “no way.”\n\nTwenty paces apart. Each may advance five paces to the barrier. No one fires on command. If both miss, they start again. At ten paces, a hit is likely.\n\n━━━━━━━━━━\n\nFOUR PACES, ONE SHOT, ONE RIPOSTE\n\nIn a snowy pine wood near St Petersburg, the two men face each other on a path dug through the snow. According to witnesses, a hat is raised: that is the signal. D’Anthès fires first, after four paces. Pushkin, hit, gets up. He asks for another pistol, leans on his left hand, aims and fires. D’Anthès falls, wounded.\n\nThe sleigh ride covers more than half a kilometre of rough road. Pushkin bears it “without complaint,” according to d’Anthès’s second.\n\n━━━━━━━━━━\n\nTHE TRIAL, THE GALLOWS, THEN THE BORDER\n\nTwo days after the duel, Pushkin dies. Tsar Nicholas I orders everyone involved to be tried. The court sentences d’Anthès to hang, and Danzas too.\n\nOn March 18, 1837, the tsar decides: “So be it.” D’Anthès is stripped of rank and escorted to the border.\n\nD’Anthès becomes a senator in France and dies in 1895. Pushkin is now regarded as the father of modern literary Russian. His death inspires a young poet, whose poem of vengeance earns him exile in the Caucasus."
 }

@@ -1,132 +1,167 @@
 {
- "id": "gracques",
- "titre": "Les Gracques, la terre et le sang",
- "chapeau": "En 133 avant notre ère, le tribun Tibérius Gracchus veut rendre des terres aux paysans pauvres de Rome. Des sénateurs et leurs serviteurs l'abattent à coups de pieds de banc. Douze ans plus tard, son frère Caïus meurt à son tour, et l'on promet son poids d'or pour sa tête. Voici comment la République romaine a appris à tuer ses réformateurs.",
- "annee": -133,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Topino_Lebrun_Gracchus.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Topino_Lebrun_Gracchus.jpg",
-  "credit": "François Topino-Lebrun, La Mort de Caïus Gracchus, 1798, musée des Beaux-Arts de Marseille",
-  "licence": "Domaine public (peintre mort en 1801)",
-  "alt": "Tableau néoclassique : dans un bois sombre, un jeune homme torse nu, poignardé, s'effondre contre un compagnon, tandis qu'une troupe armée de haches et de lances accourt vers eux."
- },
- "methode": "Le récit s'appuie sur quatre textes antiques lus dans des traductions anciennes numérisées (Wikisource) : la Vie des Gracques de Plutarque, l'Histoire romaine de Velleius Paterculus, l'Abrégé de Florus et la première Catilinaire de Cicéron. Aucun n'est un témoignage direct : le plus proche, Cicéron, parle soixante-dix ans après. Le contexte général (institutions de la République, conquêtes, crise paysanne, guerres civiles) relève des connaissances de référence. Quand les auteurs divergent, l'article le dit. Le tableau, peint en 1798, est une reconstitution, pas un témoignage.",
- "sections": [
-  {
-   "titre": "Une terre vidée de ses paysans",
-   "paragraphes": [
-    "Rome vient de conquérir la Méditerranée. Carthage, sa grande rivale, a été rasée en 146 avant notre ère. L'argent et les esclaves affluent par dizaines de milliers.",
-    "Mais les soldats sont des paysans. À leur retour, leur petite ferme est ruinée ou rachetée. Les riches achètent ou occupent les terres de l'État, les « terres publiques » prises aux vaincus, et les font cultiver par des esclaves. Les petits paysans s'entassent alors à Rome, sans travail.",
-    "Les frères ne viennent pas d'en bas : leur père a été deux fois consul. Tibérius, l'aîné, a servi en Espagne. Selon Plutarque, qui cite un écrit de Caïus, il traverse l'Étrurie, au nord de Rome, et y voit des campagnes vidées de leurs paysans, cultivées par des esclaves étrangers. C'est là qu'il aurait eu l'idée de sa réforme."
-   ]
+  "id": "gracques",
+  "titre": "Les Gracques, la terre et le sang",
+  "chapeau": "En 133 avant notre ère, le tribun Tibérius Gracchus veut rendre des terres aux paysans pauvres de Rome. Des sénateurs et leurs serviteurs l'abattent à coups de pieds de banc. Douze ans plus tard, son frère Caïus meurt à son tour, et l'on promet son poids d'or pour sa tête. Voici comment la République romaine a appris à tuer ses réformateurs.",
+  "annee": -133,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/Topino_Lebrun_Gracchus.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Topino_Lebrun_Gracchus.jpg",
+    "credit": "François Topino-Lebrun, La Mort de Caïus Gracchus, 1798, musée des Beaux-Arts de Marseille",
+    "licence": "Domaine public (peintre mort en 1801)",
+    "alt": "Tableau néoclassique : dans un bois sombre, un jeune homme torse nu, poignardé, s'effondre contre un compagnon, tandis qu'une troupe armée de haches et de lances accourt vers eux."
   },
-  {
-   "titre": "La loi qui fâche les riches",
-   "paragraphes": [
-    "En 133, Tibérius, âgé de moins de trente ans, est élu tribun du peuple. Les tribuns de la plèbe défendent le peuple contre les puissants, et leur personne est sacrée. Il propose une loi agraire : personne ne pourra plus occuper au-delà d'un certain plafond de terres publiques. Le surplus sera repris et distribué en petits lots aux citoyens pauvres.",
-    "Plutarque lui prête une phrase restée célèbre : les bêtes sauvages d'Italie ont des tanières, mais ceux qui meurent pour l'Italie « n'ont d'autre bien, sinon la lumière et l'air qu'ils respirent ». Les grands propriétaires crient au vol. Ils trouvent un allié, un autre tribun, qui oppose son veto : le droit de bloquer une loi.",
-    "Tibérius franchit alors une ligne. Il fait voter par le peuple la destitution de ce tribun, une chose jamais vue. La loi passe. Mais pour ses ennemis, il a violé la sacralité d'un collègue."
-   ]
-  },
-  {
-   "titre": "Le geste mal compris",
-   "paragraphes": [
-    "L'été venu, Tibérius brigue un second mandat de tribun, ce qui ne se faisait pas. Il craint d'être poursuivi en justice dès qu'il redeviendra simple citoyen. Le jour du vote, ses partisans occupent le Capitole.",
-    "Un sénateur fend la foule pour le prévenir : au Sénat, les riches ont décidé de le tuer et ont armé leurs amis et leurs esclaves. Le vacarme empêche Tibérius de parler. Il porte alors la main à sa tête pour signaler le danger.",
-    "Ses ennemis courent au Sénat : Tibérius réclame le diadème, la couronne des rois. Or depuis l'expulsion de son dernier roi, près de quatre siècles plus tôt, le mot « roi » fait horreur à Rome.",
-    "Le consul refuse de faire tuer un citoyen sans jugement. Nasica se lève alors, raconte Plutarque. Ce cousin des deux frères, grand pontife, c'est-à-dire chef de la religion romaine, se couvre la tête d'un pan de sa toge et marche vers le Capitole. Il appelle à le suivre ceux qui veulent sauver la République."
-   ]
-  },
-  {
-   "titre": "Le massacre du Capitole",
-   "paragraphes": [
-    "Les sénateurs saisissent les pieds des bancs brisés par la foule, et leurs serviteurs, armés de massues, frappent. Les partisans de Tibérius s'enfuient. Lui-même trébuche sur des corps, tombe, se relève, et reçoit le coup fatal.",
-    "Selon Plutarque, le premier coup, à la tête, vient d'un autre tribun, armé d'un pied de banc. Velleius, historien romain, confirme la scène : Tibérius fuyait sur la pente du Capitole quand un morceau de banc l'a atteint.",
-    "Plus de trois cents hommes meurent ce jour-là, sous les bâtons et les pierres, selon Plutarque. Caïus demande le corps de son frère pour l'enterrer de nuit. On le lui refuse. Le soir, le cadavre finit dans le Tibre, avec les autres.",
-    "C'est la première grande tuerie politique dans les rues de Rome depuis des siècles. Un tribun, censé être intouchable, a été tué par des sénateurs. Selon Plutarque, la foule poursuit ensuite Nasica dans les rues, en le traitant de tyran."
-   ]
-  },
-  {
-   "titre": "Caïus reprend le combat",
-   "paragraphes": [
-    "Les vainqueurs n'osent pas abroger la loi. La commission chargée de partager les terres continue de travailler, mais les amis de Tibérius sont poursuivis, et certains exécutés sans procès.",
-    "Dix ans plus tard, en 123, Caïus est élu tribun à son tour, puis réélu en 122. Il voit plus grand que son frère. Une de ses lois fait vendre aux pauvres du blé à bas prix. Une autre retire aux seuls sénateurs le droit de juger certains procès, pour le partager avec les chevaliers, les riches hommes d'affaires qui ne siègent pas au Sénat.",
-    "Il veut aussi fonder des colonies, dont une sur le site de Carthage, et donner plus de droits aux alliés italiens de Rome. Velleius juge cette idée de colonies hors d'Italie parmi ses lois « les plus dangereuses ».",
-    "Le Sénat contre-attaque par la ruse : il fait proposer par un autre tribun des mesures encore plus généreuses. La popularité de Caïus s'effrite. En 122, il échoue à se faire réélire une troisième fois."
-   ]
-  },
-  {
-   "titre": "121 : la tête mise à prix au poids de l'or",
-   "paragraphes": [
-    "En 121, le consul Opimius s'attaque aux lois de Caïus. Le jour du vote, les deux camps occupent le Capitole, comme ses partisans en 133. Un serviteur du consul insulte les partisans de Caïus, qui le tuent à coups de stylets.",
-    "Le lendemain, son corps est exhibé devant le Sénat. Les sénateurs votent un décret qui charge Opimius de sauver la République par tous les moyens. Pour la première fois, l'État s'autorise à éliminer des citoyens sans procès.",
-    "Caïus et un allié se retranchent sur l'Aventin, une autre colline de Rome, précise l'historien Florus. Opimius les attaque avec des soldats et des archers crétois. Plutarque ajoute qu'on promet le poids en or de la tête de Caïus et de celle de son allié.",
-    "Caïus fuit vers le Tibre. Deux de ses amis se font tuer pour tenir un pont et ralentir les poursuivants. Il atteint un petit bois consacré aux Furies, déesses de la vengeance, où son esclave le tue, puis se tue à son tour.",
-    "Sa tête est portée au consul au bout d'une pique, puis pesée. Plutarque dit qu'elle faisait dix-sept livres et huit onces : l'homme qui la rapportait, un ami d'Opimius, en aurait retiré la cervelle pour la remplacer par du plomb fondu. Selon lui, trois mille cadavres sont jetés dans le Tibre.",
-    "Le Sénat a gagné. Opimius fait bâtir un temple à la Concorde, ce qui révolte le peuple, rapporte Plutarque. Les distributions de terres ralentissent, puis s'arrêtent. À Rome, on peut désormais régler un désaccord politique par le meurtre, au nom du salut de la République. En 63, Cicéron cite encore Nasica en exemple face au conspirateur Catilina.",
-    "Cornélie survit à ses deux fils. Le peuple lui élève une statue de bronze avec cette inscription : « Cornélie, mère des Gracques ». Selon Plutarque, en parlant des lieux sacrés où ils étaient morts, elle aurait dit : « Ils ont les tombeaux qu'ils méritent »."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Aucun témoin direct n'a laissé de récit conservé. Les textes les plus proches sont ceux de Cicéron, qui évoque Nasica et Opimius dans sa première Catilinaire, en 63, soixante-dix ans après la mort de Tibérius.",
-    "Le récit détaillé vient de Plutarque, un auteur grec qui écrit vers l'an 100 de notre ère, plus de deux siècles après les faits. Il travaille sur des sources perdues, dont un écrit de Caïus lui-même, et prévient souvent par un « dit-on ». Il est favorable aux deux frères.",
-    "Velleius Paterculus, au début du Ier siècle, et Florus, au IIe siècle, sont plus durs envers les Gracques, accusés d'ambition royale. Les détails divergent : l'esclave de Caïus s'appelle Philocratès chez Plutarque et Euporus chez Velleius."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Vies des hommes illustres, Tibérius et Caïus Gracchus (trad. Alexis Pierron, Charpentier, 1853, t. IV, p. 173-219)",
-   "auteur": "Plutarque",
-   "date": "vers 100-120 apr. J.-C.",
-   "bibliotheque": "Wikisource",
-   "cote": "Vies des hommes illustres/Tibérius et Caïus Gracchus",
-   "langue": "français (trad. du grec)",
-   "url": "https://fr.wikisource.org/wiki/Vies_des_hommes_illustres/Tib%C3%A9rius_et_Ca%C3%AFus_Gracchus"
-  },
-  {
-   "titre": "Histoire romaine, livre II (trad. Desprès, Panckoucke, 1825)",
-   "auteur": "Velleius Paterculus",
-   "date": "vers 30 apr. J.-C.",
-   "bibliotheque": "Wikisource",
-   "cote": "Histoire romaine (Velleius Paterculus) - Livre II",
-   "langue": "français (trad. du latin)",
-   "url": "https://fr.wikisource.org/wiki/Histoire_romaine_(Velleius_Paterculus)_-_Livre_II"
-  },
-  {
-   "titre": "Epitome of Roman History, Book 2, ch. XIV-XV (trad. John Selby Watson, 1889)",
-   "auteur": "Florus",
-   "date": "IIe siècle apr. J.-C.",
-   "bibliotheque": "Wikisource",
-   "cote": "Epitome of Roman History/Book 2",
-   "langue": "anglais (trad. du latin)",
-   "url": "https://en.wikisource.org/wiki/Epitome_of_Roman_History/Book_2"
-  },
-  {
-   "titre": "Première Catilinaire (trad. Olivet)",
-   "auteur": "Cicéron",
-   "date": "8 novembre 63 av. J.-C.",
-   "bibliotheque": "Wikisource",
-   "cote": "Catilinaires (traduction Olivet)/1",
-   "langue": "français (trad. du latin)",
-   "url": "https://fr.wikisource.org/wiki/Catilinaires_(traduction_Olivet)/1"
-  }
- ],
- "inconnus": [
-  "Aucun récit de témoin direct n'a été lu ; Plutarque écrit plus de deux siècles après les faits, et Appien (Guerres civiles, livre I), autre source majeure, n'a pas été lu.",
-  "Le nom de l'esclave qui tue Caïus : Philocratès chez Plutarque, Euporus chez Velleius ; Plutarque rapporte aussi une version où l'esclave meurt en protégeant son maître.",
-  "Le chiffre des morts (plus de 300 en 133, 3 000 en 121) vient de Plutarque seul parmi les textes lus.",
-  "Le plafond exact de la loi agraire (500 jugères selon la tradition) n'a pas été vérifié dans les passages lus.",
-  "Le mot de Cornélie sur les « tombeaux » est introduit par « l'on rapporte » chez Plutarque.",
-  "La tête de Caïus remplie de plomb : détail rapporté par Plutarque, sans autre confirmation lue.",
-  "Le contexte général (institutions, conquêtes, crise des petits paysans, guerres civiles) relève des connaissances de référence, non des textes lus."
- ],
- "tweet": "🏛️ HISTOIRE | 133 av. J.-C. : le tribun Tibérius Gracchus veut partager les terres publiques de Rome. Des sénateurs l'abattent sur le Capitole. En 121, son frère Caïus est traqué ; on promet son poids d'or pour sa tête. Rome a appris à tuer ses réformateurs.",
- "tweetEn": "🏛️ HISTORY | In 133 BC, tribune Tiberius Gracchus tried to hand Rome's public land to the poor. Senators clubbed him to death on the Capitol. In 121 BC his brother Gaius was hunted down, a bounty of gold on his head. Roman politics had learned to kill.",
- "tweetLong": "Rome vient de conquérir la Méditerranée. Carthage a été rasée en 146. Mais les soldats sont des paysans : à leur retour, leur petite ferme est ruinée ou rachetée.\n\nLes riches occupent les terres de l'État, prises aux vaincus, et les font cultiver par des esclaves. Tibérius, qui a servi en Espagne, traverse l'Étrurie. Selon Plutarque, il y voit des campagnes sans paysans. C'est là qu'il aurait eu son idée.\n\n━━━━━━━━━━\n\nLA LOI QUI FÂCHE LES RICHES\n\nÂgé de moins de trente ans, Tibérius est élu tribun en 133. Il propose de plafonner les terres publiques occupées ; le surplus sera partagé entre les pauvres.\n\nUn autre tribun bloque la loi par son veto. Tibérius fait alors destituer ce tribun par le peuple. Du jamais vu : la loi passe, mais ses ennemis crient au sacrilège.\n\n━━━━━━━━━━\n\nLE GESTE MAL COMPRIS\n\nTibérius brigue un second mandat de tribun, ce qui ne se faisait pas à Rome. Ses partisans occupent le Capitole. Un sénateur le prévient : les riches veulent le tuer.\n\nTibérius porte la main à sa tête pour signaler le danger. Ses ennemis répandent qu'il réclame le diadème, la couronne des rois que Rome a chassés. Nasica, grand pontife, chef de la religion romaine, appelle à le suivre pour sauver la République.\n\n━━━━━━━━━━\n\nLE MASSACRE\n\nLes sénateurs frappent avec les pieds des bancs brisés par la foule. Tibérius trébuche sur des corps, tombe, se relève, et reçoit le coup fatal.\n\nPlus de trois cents morts, sous les bâtons et les pierres. Caïus demande le corps de son frère pour l'enterrer de nuit. On le lui refuse. Il finit dans le Tibre.\n\n━━━━━━━━━━\n\nCAÏUS REPREND LE COMBAT\n\nDix ans plus tard, Caïus est élu tribun, puis réélu. Il voit plus grand : du blé bon marché pour les pauvres, des procès partagés avec les chevaliers, des colonies, dont une sur les ruines de Carthage.\n\nLe Sénat contre-attaque. En 122, Caïus échoue à un troisième mandat.\n\n━━━━━━━━━━\n\n121 : LA TÊTE AU POIDS DE L'OR\n\nLe consul Opimius s'attaque aux lois de Caïus, en 121. Un serviteur du consul est tué par les partisans de Caïus. Le Sénat donne au consul le pouvoir de sauver la République par tous les moyens. Pour la première fois, l'État s'autorise à éliminer des citoyens sans procès.\n\nCaïus fuit vers le Tibre. Son esclave le tue, puis se tue. Plutarque affirme que sa tête pèse dix-sept livres et huit onces : le porteur aurait remplacé la cervelle par du plomb fondu.\n\nLe Sénat a gagné. Opimius bâtit un temple à la Concorde. En 63, Cicéron cite encore Nasica en exemple face à Catilina.\n\nCornélie survit à ses fils. « Ils ont les tombeaux qu'ils méritent », aurait-elle dit.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nAucun témoin direct n'a laissé de récit conservé. Le récit détaillé vient de Plutarque, vers l'an 100, favorable aux frères. Velleius Paterculus et Florus les accusent d'ambition royale.\n\nSources : Plutarque, Vies des Gracques (trad. Pierron, 1853) · Velleius Paterculus, Histoire romaine, livre II · Florus, Abrégé, livre II · Cicéron, Première Catilinaire (63 av. J.-C.).\nImage : François Topino-Lebrun, La Mort de Caïus Gracchus, 1798, musée des Beaux-Arts de Marseille (domaine public).",
- "tweetLongEn": "Rome has just conquered the Mediterranean. Carthage was razed in 146 BC. But Rome's soldiers are farmers: back from campaign, they find their small plots ruined or sold.\n\nThe rich take over state land seized from defeated peoples and work it with slaves. Tiberius, who had served in Spain, crosses Etruria. According to Plutarch, he sees countryside without farmers. That is where he says the idea came to him.\n\n━━━━━━━━━━\n\nTHE LAW THAT ANGERED THE RICH\n\nNot yet thirty, Tiberius is elected tribune in 133. He proposes capping the public land that can be held; the excess would go to the poor.\n\nAnother tribune blocks the bill with his veto. Tiberius has the people remove him from office. It had never been done. The law passes, but his enemies cry sacrilege.\n\n━━━━━━━━━━\n\nTHE GESTURE MISREAD\n\nTiberius seeks a second term, which was not done. His supporters occupy the Capitol. A senator warns him: the rich mean to kill him.\n\nTiberius touches his head to signal danger. His enemies spread that he wants the diadem, the crown of kings. Nasica, the chief priest, calls on everyone who wants to save the Republic to follow him.\n\n━━━━━━━━━━\n\nTHE MASSACRE\n\nSenators strike with the bench legs the crowd has broken. Tiberius trips over bodies, falls, gets up, and takes the fatal blow.\n\nMore than three hundred dead, under clubs and stones. Gaius asks for his brother's body to bury him at night. He is refused. The body ends up in the Tiber.\n\n━━━━━━━━━━\n\nGAIUS TAKES UP THE FIGHT\n\nTen years later, Gaius is elected tribune, then re-elected. He thinks bigger: cheap grain for the poor, courts shared with the equestrians, new colonies, one on the ruins of Carthage.\n\nThe Senate fights back. In 122 Gaius fails to win a third term.\n\n━━━━━━━━━━\n\n121: A HEAD WORTH ITS WEIGHT IN GOLD\n\nThe consul Opimius moves against his laws. A consul's servant is killed by Gaius's supporters. The Senate gives the consul power to save the Republic by any means. For the first time, the state licenses itself to kill citizens without trial.\n\nGaius flees toward the Tiber. His slave kills him, then himself. Plutarch says his head weighed seventeen pounds and eight ounces: the man who brought it had replaced the brain with molten lead.\n\nThe Senate won. Opimius builds a temple to Concord. In 63 BC, Cicero still holds up Nasica as a model against Catiline.\n\nCornelia outlives her sons. \"They have the tombs they deserve,\" she is reported to have said.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nNo eyewitness account survives. The detailed story comes from Plutarch, writing around AD 100 and sympathetic to the brothers. Velleius Paterculus and Florus accuse them of royal ambitions.\n\nSources: Plutarch, Lives of the Gracchi · Velleius Paterculus, Roman History, Book II · Florus, Epitome, Book II · Cicero, First Catilinarian (63 BC).\nImage: François Topino-Lebrun, The Death of Gaius Gracchus, 1798, Musée des Beaux-Arts, Marseille (public domain)."
+  "methode": "Le récit s'appuie sur quatre textes antiques lus dans des traductions anciennes numérisées (Wikisource) : la Vie des Gracques de Plutarque, l'Histoire romaine de Velleius Paterculus, l'Abrégé de Florus et la première Catilinaire de Cicéron. Aucun n'est un témoignage direct : le plus proche, Cicéron, parle soixante-dix ans après. Le contexte général (institutions de la République, conquêtes, crise paysanne, guerres civiles) relève des connaissances de référence. Quand les auteurs divergent, l'article le dit. Le tableau, peint en 1798, est une reconstitution, pas un témoignage.",
+  "sections": [
+    {
+      "titre": "Une terre vidée de ses paysans",
+      "paragraphes": [
+        "Rome vient de conquérir la Méditerranée. Carthage, sa grande rivale, a été rasée en 146 avant notre ère. L’argent et les esclaves affluent par dizaines de milliers.",
+        "Mais les soldats sont des paysans. À leur retour, leur petite ferme est ruinée ou rachetée. Les riches achètent ou occupent les terres de l’État, les « terres publiques » prises aux vaincus, et les font cultiver par des esclaves. Les petits paysans s’entassent alors à Rome, sans travail.",
+        "Les frères ne viennent pas d’en bas : leur père a été deux fois consul. Tibérius, l’aîné, a servi en Espagne. En traversant l’Étrurie, au nord de Rome, il voit des campagnes vidées de leurs paysans, cultivées par des esclaves étrangers. C’est là qu’il a l’idée de sa réforme."
+      ]
+    },
+    {
+      "titre": "La loi qui fâche les riches",
+      "paragraphes": [
+        "En 133, Tibérius, âgé de moins de trente ans, est élu tribun du peuple. Les tribuns de la plèbe défendent le peuple contre les puissants, et leur personne est sacrée. Il propose une loi agraire : personne ne pourra plus occuper plus de 500 jugères de terres publiques. Le surplus sera repris et distribué en petits lots aux citoyens pauvres.",
+        "Il lance une phrase restée célèbre : les bêtes sauvages d’Italie ont des tanières, mais ceux qui meurent pour l’Italie « n’ont d’autre bien, sinon la lumière et l’air qu’ils respirent ». Les grands propriétaires crient au vol. Ils trouvent un allié, un autre tribun, qui oppose son veto : le droit de bloquer une loi.",
+        "Tibérius franchit alors une ligne. Il fait voter par le peuple la destitution de ce tribun, une chose jamais vue. La loi passe. Mais pour ses ennemis, il a violé la sacralité d’un collègue."
+      ]
+    },
+    {
+      "titre": "Le geste mal compris",
+      "paragraphes": [
+        "L’été venu, Tibérius brigue un second mandat de tribun, ce qui ne se faisait pas. Il craint d’être poursuivi en justice dès qu’il redeviendra simple citoyen. Le jour du vote, ses partisans occupent le Capitole.",
+        "Un sénateur fend la foule pour le prévenir : au Sénat, les riches ont décidé de le tuer et ont armé leurs amis et leurs esclaves. Le vacarme empêche Tibérius de parler. Il porte alors la main à sa tête pour signaler le danger.",
+        "Ses ennemis courent au Sénat : Tibérius réclame le diadème, la couronne des rois. Or depuis l’expulsion de son dernier roi, près de quatre siècles plus tôt, le mot « roi » fait horreur à Rome.",
+        "Le consul refuse de faire tuer un citoyen sans jugement. Nasica se lève alors. Ce cousin des deux frères, grand pontife, c’est-à-dire chef de la religion romaine, se couvre la tête d’un pan de sa toge et marche vers le Capitole. Il appelle à le suivre ceux qui veulent sauver la République."
+      ]
+    },
+    {
+      "titre": "Le massacre du Capitole",
+      "paragraphes": [
+        "Les sénateurs saisissent les pieds des bancs brisés par la foule, et leurs serviteurs, armés de massues, frappent. Les partisans de Tibérius s’enfuient. Lui-même trébuche sur des corps, tombe, se relève, et reçoit le coup fatal.",
+        "Le premier coup, à la tête, vient d’un autre tribun, armé d’un pied de banc. Tibérius fuyait sur la pente du Capitole quand un morceau de banc l’a atteint.",
+        "Plus de trois cents hommes meurent ce jour-là, sous les bâtons et les pierres. Caïus demande le corps de son frère pour l’enterrer de nuit. On le lui refuse. Le soir, le cadavre finit dans le Tibre, avec les autres.",
+        "C’est la première grande tuerie politique dans les rues de Rome depuis des siècles. Un tribun, censé être intouchable, a été tué par des sénateurs. La foule poursuit ensuite Nasica dans les rues, en le traitant de tyran."
+      ]
+    },
+    {
+      "titre": "Caïus reprend le combat",
+      "paragraphes": [
+        "Les vainqueurs n’osent pas abroger la loi. La commission chargée de partager les terres continue de travailler, mais les amis de Tibérius sont poursuivis, et certains exécutés sans procès.",
+        "Dix ans plus tard, en 123, Caïus est élu tribun à son tour, puis réélu en 122. Il voit plus grand que son frère. Une de ses lois fait vendre aux pauvres du blé à bas prix. Une autre retire aux seuls sénateurs le droit de juger certains procès, pour le partager avec les chevaliers, les riches hommes d’affaires qui ne siègent pas au Sénat.",
+        "Il veut aussi fonder des colonies, dont une sur le site de Carthage, et donner plus de droits aux alliés italiens de Rome. Ses adversaires jugent cette idée de colonies hors d’Italie parmi ses lois « les plus dangereuses ».",
+        "Le Sénat contre-attaque par la ruse : il fait proposer par un autre tribun des mesures encore plus généreuses. La popularité de Caïus s’effrite. En 122, il échoue à se faire réélire une troisième fois."
+      ]
+    },
+    {
+      "titre": "121 : la tête mise à prix au poids de l'or",
+      "paragraphes": [
+        "En 121, le consul Opimius s’attaque aux lois de Caïus. Le jour du vote, les deux camps occupent le Capitole, comme ses partisans en 133. Un serviteur du consul insulte les partisans de Caïus, qui le tuent à coups de stylets.",
+        "Le lendemain, son corps est exhibé devant le Sénat. Les sénateurs votent un décret qui charge Opimius de sauver la République par tous les moyens. Pour la première fois, l’État s’autorise à éliminer des citoyens sans procès.",
+        "Caïus et un allié se retranchent sur l’Aventin, une autre colline de Rome. Opimius les attaque avec des soldats et des archers crétois. On promet le poids en or de la tête de Caïus et de celle de son allié.",
+        "Caïus fuit vers le Tibre. Deux de ses amis se font tuer pour tenir un pont et ralentir les poursuivants. Il atteint un petit bois consacré aux Furies, déesses de la vengeance, où son esclave le tue à sa demande, puis se tue à son tour.",
+        "Sa tête est portée au consul au bout d’une pique, puis pesée : dix-sept livres et huit onces. L’homme qui la rapportait, un ami d’Opimius, en aurait retiré la cervelle pour la remplacer par du plomb fondu, car le prix était son poids d’or. Trois mille cadavres sont jetés dans le Tibre.",
+        "Le Sénat a gagné. Opimius fait bâtir un temple à la Concorde, ce qui révolte le peuple. Les distributions de terres ralentissent, puis s’arrêtent. À Rome, on peut désormais régler un désaccord politique par le meurtre, au nom du salut de la République. En 63, Cicéron cite encore Nasica en exemple face au conspirateur Catilina.",
+        "Cornélie survit à ses deux fils. Le peuple lui élève une statue de bronze avec cette inscription : « Cornélie, mère des Gracques ». En parlant des lieux sacrés où ils étaient morts, elle dit : « Ils ont les tombeaux qu’ils méritent »."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Aucun témoin direct n'a laissé de récit conservé. Les textes les plus proches sont ceux de Cicéron, qui évoque Nasica et Opimius dans sa première Catilinaire, en 63, soixante-dix ans après la mort de Tibérius.",
+        "Le récit détaillé vient de Plutarque, un auteur grec qui écrit vers l'an 100 de notre ère, plus de deux siècles après les faits. Il travaille sur des sources perdues, dont un écrit de Caïus lui-même, et prévient souvent par un « dit-on ». Il est favorable aux deux frères.",
+        "Velleius Paterculus, au début du Ier siècle, et Florus, au IIe siècle, sont plus durs envers les Gracques, accusés d'ambition royale. Les détails divergent : l'esclave de Caïus s'appelle Philocratès chez Plutarque et Euporus chez Velleius."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d’appui.",
+        "– Un noyau commun. Ce qui est supposé : que l’essentiel du récit est fiable malgré l’absence de témoin. Raisonnement : plusieurs auteurs, travaillant sur des sources perdues dont un écrit de Caïus, s’accordent. Appui : leur accord sur la loi agraire et les deux morts.\n– Un seul esclave, tué à sa demande. Ce qui est supposé : que les deux noms désignent le même homme et que Caïus lui a demandé de le tuer. Raisonnement : les noms grecs varient, et mourir sur le corps de son maître revient au même. Appui : les deux versions de la mort de l’esclave.\n– Des bilans en ordres de grandeur. Ce qui est supposé : que 300 et 3 000 sont des ordres de grandeur. Raisonnement : les auteurs anciens arrondissent, mais l’échelle reste plausible. Appui : la violence des deux journées et le décret sans procès.\n– Un plafond de 500 jugères. Ce qui est supposé : que la tradition dit juste. Raisonnement : un plafond haut laisse de grands domaines, mais dégage des terres. Appui : le but de la loi, rendre des terres aux paysans pauvres.\n– Une parole de Cornélie. Ce qui est supposé : que le mot lui est bien prêté. Raisonnement : il convient à une mère qui refuse de pleurer en public. Appui : la statue de bronze et l’inscription.\n– Une cervelle remplacée par du plomb. Ce qui est supposé : que le détail est possible. Raisonnement : le prix étant le poids d’or de la tête, la fraude se comprend. Appui : la mise à prix au poids d’or.\n– Un contexte solide. Ce qui est supposé : que le cadre général est exact. Raisonnement : il est attesté par de nombreux ouvrages. Appui : les conquêtes de 146 et les guerres civiles."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Vies des hommes illustres, Tibérius et Caïus Gracchus (trad. Alexis Pierron, Charpentier, 1853, t. IV, p. 173-219)",
+      "auteur": "Plutarque",
+      "date": "vers 100-120 apr. J.-C.",
+      "bibliotheque": "Wikisource",
+      "cote": "Vies des hommes illustres/Tibérius et Caïus Gracchus",
+      "langue": "français (trad. du grec)",
+      "url": "https://fr.wikisource.org/wiki/Vies_des_hommes_illustres/Tib%C3%A9rius_et_Ca%C3%AFus_Gracchus"
+    },
+    {
+      "titre": "Histoire romaine, livre II (trad. Desprès, Panckoucke, 1825)",
+      "auteur": "Velleius Paterculus",
+      "date": "vers 30 apr. J.-C.",
+      "bibliotheque": "Wikisource",
+      "cote": "Histoire romaine (Velleius Paterculus) - Livre II",
+      "langue": "français (trad. du latin)",
+      "url": "https://fr.wikisource.org/wiki/Histoire_romaine_(Velleius_Paterculus)_-_Livre_II"
+    },
+    {
+      "titre": "Epitome of Roman History, Book 2, ch. XIV-XV (trad. John Selby Watson, 1889)",
+      "auteur": "Florus",
+      "date": "IIe siècle apr. J.-C.",
+      "bibliotheque": "Wikisource",
+      "cote": "Epitome of Roman History/Book 2",
+      "langue": "anglais (trad. du latin)",
+      "url": "https://en.wikisource.org/wiki/Epitome_of_Roman_History/Book_2"
+    },
+    {
+      "titre": "Première Catilinaire (trad. Olivet)",
+      "auteur": "Cicéron",
+      "date": "8 novembre 63 av. J.-C.",
+      "bibliotheque": "Wikisource",
+      "cote": "Catilinaires (traduction Olivet)/1",
+      "langue": "français (trad. du latin)",
+      "url": "https://fr.wikisource.org/wiki/Catilinaires_(traduction_Olivet)/1"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Comment savoir ce qui s’est passé alors qu’aucun témoin direct n’a laissé de récit ?",
+      "reponse": "On s’appuie sur des auteurs plus tardifs qui travaillaient à partir de sources aujourd’hui perdues, dont un écrit de Caïus lui-même. Leurs récits s’accordent sur l’essentiel : la loi agraire, la mort de Tibérius au Capitole, celle de Caïus sur l’Aventin et dans le bois des Furies. Les détails, eux, ont pu être embellis. Le récit s’en tient au noyau commun.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Comment s’appelait l’esclave de Caïus, et l’a-t-il tué ou est-il mort en le protégeant ?",
+      "reponse": "Probablement un seul homme, que les récits nomment de deux façons, puisque les noms grecs varient d’un auteur à l’autre. Il a sans doute frappé Caïus à sa demande, pour lui éviter d’être pris, puis s’est tué : les deux versions se rejoignent, car mourir sur le corps de son maître passe pour la même fidélité. Le récit ne le nomme pas.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les chiffres des morts (plus de 300 en 133, 3 000 en 121) sont-ils exacts ?",
+      "reponse": "Ils sont à prendre comme des ordres de grandeur. Les auteurs anciens arrondissent volontiers les bilans, mais des centaines de morts pour une bagarre au Capitole et des milliers après le décret qui permet de tuer sans procès restent plausibles. Le récit garde les chiffres tels quels.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quel était le plafond de terres publiques fixé par la loi agraire de Tibérius ?",
+      "reponse": "La tradition donne 500 jugères par occupant. Ce nombre est plausible : assez haut pour laisser de grands domaines aux riches, assez bas pour dégager des terres à distribuer aux pauvres. Le récit retient ce chiffre.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Cornélie a-t-elle vraiment dit « Ils ont les tombeaux qu’ils méritent » ?",
+      "reponse": "Le mot lui est prêté par la tradition, et rien ne le prouve. Il convient à une mère qui voit ses fils tomber pour la loi et qui refuse de pleurer en public. Le récit le donne comme une parole de Cornélie.",
+      "nature": "deduction"
+    },
+    {
+      "question": "La tête de Caïus a-t-elle vraiment été remplie de plomb ?",
+      "reponse": "C’est possible, et la raison en est claire : le prix promis était le poids de la tête en or, ce qui donne à l’homme qui la rapporte une bonne raison de tricher. Mais le détail n’est confirmé par aucun autre texte, et le récit le garde au conditionnel.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Le contexte général (institutions, conquêtes, crise des petits paysans, guerres civiles) est-il fiable ?",
+      "reponse": "Oui. Ce sont des faits établis de l’histoire romaine, que tous les ouvrages de référence donnent de la même façon. Le récit les place là où le lecteur en a besoin pour comprendre les Gracques.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 133 av. J.-C. : le tribun Tibérius Gracchus veut partager les terres publiques de Rome. Des sénateurs l'abattent sur le Capitole. En 121, son frère Caïus est traqué ; on promet son poids d'or pour sa tête. Rome a appris à tuer ses réformateurs.",
+  "tweetEn": "🏛️ HISTORY | In 133 BC, tribune Tiberius Gracchus tried to hand Rome's public land to the poor. Senators clubbed him to death on the Capitol. In 121 BC his brother Gaius was hunted down, a bounty of gold on his head. Roman politics had learned to kill.",
+  "tweetLong": "Rome vient de conquérir la Méditerranée. Carthage a été rasée en 146. Mais les soldats sont des paysans : à leur retour, leur petite ferme est ruinée ou rachetée.\n\nLes riches occupent les terres de l'État, prises aux vaincus, et les font cultiver par des esclaves. Tibérius, qui a servi en Espagne, traverse l'Étrurie. Selon Plutarque, il y voit des campagnes sans paysans. C'est là qu'il aurait eu son idée.\n\n━━━━━━━━━━\n\nLA LOI QUI FÂCHE LES RICHES\n\nÂgé de moins de trente ans, Tibérius est élu tribun en 133. Il propose de plafonner les terres publiques occupées ; le surplus sera partagé entre les pauvres.\n\nUn autre tribun bloque la loi par son veto. Tibérius fait alors destituer ce tribun par le peuple. Du jamais vu : la loi passe, mais ses ennemis crient au sacrilège.\n\n━━━━━━━━━━\n\nLE GESTE MAL COMPRIS\n\nTibérius brigue un second mandat de tribun, ce qui ne se faisait pas à Rome. Ses partisans occupent le Capitole. Un sénateur le prévient : les riches veulent le tuer.\n\nTibérius porte la main à sa tête pour signaler le danger. Ses ennemis répandent qu'il réclame le diadème, la couronne des rois que Rome a chassés. Nasica, grand pontife, chef de la religion romaine, appelle à le suivre pour sauver la République.\n\n━━━━━━━━━━\n\nLE MASSACRE\n\nLes sénateurs frappent avec les pieds des bancs brisés par la foule. Tibérius trébuche sur des corps, tombe, se relève, et reçoit le coup fatal.\n\nPlus de trois cents morts, sous les bâtons et les pierres. Caïus demande le corps de son frère pour l'enterrer de nuit. On le lui refuse. Il finit dans le Tibre.\n\n━━━━━━━━━━\n\nCAÏUS REPREND LE COMBAT\n\nDix ans plus tard, Caïus est élu tribun, puis réélu. Il voit plus grand : du blé bon marché pour les pauvres, des procès partagés avec les chevaliers, des colonies, dont une sur les ruines de Carthage.\n\nLe Sénat contre-attaque. En 122, Caïus échoue à un troisième mandat.\n\n━━━━━━━━━━\n\n121 : LA TÊTE AU POIDS DE L'OR\n\nLe consul Opimius s'attaque aux lois de Caïus, en 121. Un serviteur du consul est tué par les partisans de Caïus. Le Sénat donne au consul le pouvoir de sauver la République par tous les moyens. Pour la première fois, l'État s'autorise à éliminer des citoyens sans procès.\n\nCaïus fuit vers le Tibre. Son esclave le tue, puis se tue. Plutarque affirme que sa tête pèse dix-sept livres et huit onces : le porteur aurait remplacé la cervelle par du plomb fondu.\n\nLe Sénat a gagné. Opimius bâtit un temple à la Concorde. En 63, Cicéron cite encore Nasica en exemple face à Catilina.\n\nCornélie survit à ses fils. « Ils ont les tombeaux qu'ils méritent », aurait-elle dit.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nAucun témoin direct n'a laissé de récit conservé. Le récit détaillé vient de Plutarque, vers l'an 100, favorable aux frères. Velleius Paterculus et Florus les accusent d'ambition royale.\n\nSources : Plutarque, Vies des Gracques (trad. Pierron, 1853) · Velleius Paterculus, Histoire romaine, livre II · Florus, Abrégé, livre II · Cicéron, Première Catilinaire (63 av. J.-C.).\nImage : François Topino-Lebrun, La Mort de Caïus Gracchus, 1798, musée des Beaux-Arts de Marseille (domaine public).",
+  "tweetLongEn": "Rome has just conquered the Mediterranean. Carthage was razed in 146 BC. But Rome's soldiers are farmers: back from campaign, they find their small plots ruined or sold.\n\nThe rich take over state land seized from defeated peoples and work it with slaves. Tiberius, who had served in Spain, crosses Etruria. According to Plutarch, he sees countryside without farmers. That is where he says the idea came to him.\n\n━━━━━━━━━━\n\nTHE LAW THAT ANGERED THE RICH\n\nNot yet thirty, Tiberius is elected tribune in 133. He proposes capping the public land that can be held; the excess would go to the poor.\n\nAnother tribune blocks the bill with his veto. Tiberius has the people remove him from office. It had never been done. The law passes, but his enemies cry sacrilege.\n\n━━━━━━━━━━\n\nTHE GESTURE MISREAD\n\nTiberius seeks a second term, which was not done. His supporters occupy the Capitol. A senator warns him: the rich mean to kill him.\n\nTiberius touches his head to signal danger. His enemies spread that he wants the diadem, the crown of kings. Nasica, the chief priest, calls on everyone who wants to save the Republic to follow him.\n\n━━━━━━━━━━\n\nTHE MASSACRE\n\nSenators strike with the bench legs the crowd has broken. Tiberius trips over bodies, falls, gets up, and takes the fatal blow.\n\nMore than three hundred dead, under clubs and stones. Gaius asks for his brother's body to bury him at night. He is refused. The body ends up in the Tiber.\n\n━━━━━━━━━━\n\nGAIUS TAKES UP THE FIGHT\n\nTen years later, Gaius is elected tribune, then re-elected. He thinks bigger: cheap grain for the poor, courts shared with the equestrians, new colonies, one on the ruins of Carthage.\n\nThe Senate fights back. In 122 Gaius fails to win a third term.\n\n━━━━━━━━━━\n\n121: A HEAD WORTH ITS WEIGHT IN GOLD\n\nThe consul Opimius moves against his laws. A consul's servant is killed by Gaius's supporters. The Senate gives the consul power to save the Republic by any means. For the first time, the state licenses itself to kill citizens without trial.\n\nGaius flees toward the Tiber. His slave kills him, then himself. Plutarch says his head weighed seventeen pounds and eight ounces: the man who brought it had replaced the brain with molten lead.\n\nThe Senate won. Opimius builds a temple to Concord. In 63 BC, Cicero still holds up Nasica as a model against Catiline.\n\nCornelia outlives her sons. \"They have the tombs they deserve,\" she is reported to have said.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nNo eyewitness account survives. The detailed story comes from Plutarch, writing around AD 100 and sympathetic to the brothers. Velleius Paterculus and Florus accuse them of royal ambitions.\n\nSources: Plutarch, Lives of the Gracchi · Velleius Paterculus, Roman History, Book II · Florus, Epitome, Book II · Cicero, First Catilinarian (63 BC).\nImage: François Topino-Lebrun, The Death of Gaius Gracchus, 1798, Musée des Beaux-Arts, Marseille (public domain)."
 }

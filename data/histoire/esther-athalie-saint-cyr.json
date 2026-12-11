@@ -1,175 +1,206 @@
 {
-    "id": "esther-athalie-saint-cyr",
-    "titre": "Racine écrit pour des pensionnaires",
-    "chapeau": "En 1689, le plus grand auteur tragique de France écrit une pièce pour des adolescentes d’un pensionnat. Il ne travaille plus pour le théâtre depuis douze ans, et Louis XIV vient pourtant la voir six fois. Deux ans plus tard, la seconde pièce, Athalie, est jouée presque en cachette, sans costumes. Un spectacle d’école devient l’événement de la cour, puis un scandale qu’on a étouffé.",
-    "annee": 1689,
-    "date": "2026-12-05",
-    "categorie": "histoire",
-    "image": {
-        "url": "data/histoire/images/esther-athalie-saint-cyr.jpg",
-        "page": "https://gallica.bnf.fr/ark:/12148/bpt6k109675t/f2.item",
-        "credit": "Esther, tragédie de Racine, musique de Jean-Baptiste Moreau, copie manuscrite d'André Danican Philidor l'aîné, vers 1690-1700, BnF, département de la Musique, RES F-541 (Gallica)",
-        "licence": "Domaine public (manuscrit de la fin du XVIIe siècle)",
-        "alt": "Page de titre manuscrite à la plume, en grandes lettres calligraphiées : « Esther, tragédie tirée de l'Escriture sainte, faite par Mr Racine, et la musique par Mr Moreau, représentée devant Sa Majesté dans la Maison de St Cyr »."
-    },
-    "methode": "Le récit s'appuie sur des textes de l'époque : les Souvenirs de Mme de Caylus, nièce de Mme de Maintenon et actrice d'Esther, les préfaces de Racine à Esther (1689) et à Athalie (1691), et la copie manuscrite d'Esther faite par le musicien Philidor. Le Journal du marquis de Dangeau, les lettres de Mme de Sévigné, de Mme de Maintenon et de l'abbé Duguet ont été lus dans les extraits qu'en donne l'édition critique de Paul Mesnard (1865), qui les cite longuement. Les détails sur la salle et les costumes viennent des archives des Dames de Saint-Cyr, connues par l'historien Théophile Lavallée et cités par Mesnard : ils sont signalés comme tels. Le contexte général (règne de Louis XIV, révocation de l'édit de Nantes, récits bibliques) relève des connaissances de référence.",
-    "sections": [
-        {
-            "titre": "1688 : des pensionnaires qui jouent trop bien",
-            "paragraphes": [
-                "À quelques kilomètres de Versailles, un pensionnat de jeunes filles monte des pièces de théâtre. Cette maison s’appelle la Maison royale de Saint-Louis, mais on la nomme Saint-Cyr, du nom du village. Fondé par le roi à la demande de Mme de Maintenon, l’épouse secrète du roi, il s’installe là en 1686. Il accueille environ deux cent cinquante filles de familles nobles appauvries, souvent orphelines de militaires.",
-                "Le roi, qui a cinquante ans, s’est tourné vers la religion. Le théâtre, lui, a mauvaise réputation chez les dévots, ces catholiques très stricts. Les comédiens sont excommuniés, et faire monter des jeunes filles sur scène n’a rien d’anodin.",
-                "Pour se distraire, les élèves jouent de petites pièces écrites par la supérieure. Mme de Caylus, nièce de Mme de Maintenon, les juge « détestables ».",
-                "Mme de Maintenon trouve ces pièces si mauvaises qu’elle fait jouer une tragédie politique, Cinna, puis Andromaque, de Racine. Elle choisit les pièces où il y a « le moins d’amour », pour ses élèves de Saint-Cyr.",
-                "Andromaque raconte des passions furieuses, et tout finit dans le sang. Selon Mme de Caylus, les filles la jouent beaucoup trop bien. Mme de Maintenon craint que cela ne leur donne des sentiments contraires à leur éducation.",
-                "Racine, le plus célèbre poète tragique du pays, a quitté le théâtre en 1677 pour devenir historiographe du roi, chargé d’écrire l’histoire officielle du règne. Il vit désormais en courtisan, et refuser une demande de Mme de Maintenon lui est presque impossible.",
-                "Elle écrit alors à Racine une phrase restée célèbre : « Nos petites filles viennent de jouer Andromaque, et l’ont si bien jouée qu’elles ne la joueront plus, ni aucune de vos pièces ». Elle lui demande d’écrire « quelque espèce de poème moral ou historique dont l’amour fût entièrement banni ». La pièce, promet-elle, restera « ensevelie dans Saint-Cyr ».",
-                "Racine est pris au piège. Selon Mme de Caylus, la lettre le jette « dans une grande agitation ». Il consulte son meilleur ami, un poète connu pour sa franchise, qui lui conseille de refuser."
-            ]
-        },
-        {
-            "titre": "Racine trouve son sujet dans la Bible",
-            "paragraphes": [
-                "Racine espérait autre chose. Il réfléchit, et trouve son sujet dans la Bible : l’histoire d’Esther. Son ami, ravi, l’encourage alors avec autant d’ardeur qu’il en avait mis à le décourager.",
-                "Dans le livre d’Esther, le roi de Perse a répudié sa première épouse. Il choisit une jeune fille sans savoir qu’elle est juive. Son ministre, qui hait l’oncle d’Esther, obtient un édit pour massacrer tous les Juifs de l’empire.",
-                "Esther décide de parler au roi. C’est un risque mortel : quiconque se présente devant lui sans être appelé peut être exécuté. Le roi l’écoute, et c’est le ministre qui finit pendu. Le peuple juif est sauvé.",
-                "Dans sa préface, Racine explique ce qui l’a séduit. On lui avait demandé un poème « où le chant fût mêlé avec le récit ». Il voit là l’occasion de réaliser un vieux rêve : mêler à l’action un chœur qui chante, « comme dans les anciennes tragédies grecques ».",
-                "Chez les Grecs, le chœur louait les dieux. Ici, de jeunes Israélites chanteront « les louanges du vrai Dieu ».",
-                "Le 18 août 1688, un courtisan qui tient un journal note : « Racine, par l’ordre de Mme de Maintenon, fait un opéra, dont le sujet est Esther et Assuérus ». Un musicien est chargé de la musique. Racine apporte à Mme de Maintenon le plan de la pièce, puis le premier acte en vers. Elle est « charmée », écrit sa nièce."
-            ]
-        },
-        {
-            "titre": "Janvier 1689 : la cour vient voir les écolières jouer",
-            "paragraphes": [
-                "Racine, qui n’a rien donné au théâtre depuis douze ans, vient tous les jours faire répéter les filles. Mme de Caylus, mariée à treize ans, en a environ quinze. Elle retient par cœur les vers qu’il lit, et Racine veut lui donner un rôle. Il écrit pour elle un prologue, où l’allégorie de la Piété fait l’éloge du roi.",
-                "Les rôles d’hommes sont joués par des filles. Racine précise dans sa préface que c’était facile : les Perses et les Juifs portaient de « longues robes qui tomboient jusqu’à terre ».",
-                "Le 26 janvier, c’est la première : vers trois heures de l’après-midi, le roi entre dans la cour du pensionnat. Dans un grand vestibule transformé en salle de spectacle, les élèves attendent sur des gradins. Le roi s’assoit, et sur la petite scène des adolescentes en robes persanes vont jouer une tragédie inédite. Racine, lui, se cache derrière le décor.",
-                "Un courtisan, présent dans le carrosse du roi, écrit le soir que la pièce « réussit à merveille ». Il ajoute : « Toutes les petites filles jouèrent et chantèrent très-bien ».",
-                "Selon les archives de la maison, Mme de Maintenon n’a rien épargné : lustres de cristal, décors, musiciens du roi. Les robes, venues des anciens ballets du roi, auraient coûté plus de quatorze mille livres.",
-                "Le roi revient dès le 29 janvier, avec la famille royale. Il revient ensuite le 3, le 5, le 15 et le 19 février.",
-                "Le 5 février, Louis XIV amène le roi et la reine d’Angleterre, chassés de leur pays par une révolution quelques semaines plus tôt. « Il y avoit trois fauteuils », note le courtisan. Ce jour-là, Mme de Caylus joue Esther."
-            ]
-        },
-        {
-            "titre": "Février 1689 : la cour se reconnaît, les dévots s’indignent",
-            "paragraphes": [
-                "Être invité à Saint-Cyr devient une faveur, car c’est Mme de Maintenon qui distribue les places. Une marquise, dont les lettres à sa fille racontent la vie de la cour, obtient la sienne pour le samedi 19 février.",
-                "Elle s’assoit au second banc, derrière les duchesses. Elle écrit ensuite : « Je ne puis vous dire l’excès de l’agrément de cette pièce ». Tout y est, dit-elle, « simple », « innocent », « sublime et touchant ». Les chants tirés des Psaumes sont « d’une beauté qu’on ne soutient pas sans larmes ».",
-                "À la fin, le roi s’approche d’elle : « Madame, je suis assuré que vous avez été contente ». Elle répond : « Sire, je suis charmée ; ce que je sens est au-dessus des paroles ». Le roi conclut : « Racine a bien de l’esprit ». Puis il s’en va, la laissant, écrit-elle, « l’objet de l’envie ».",
-                "La cour croit aussi se reconnaître dans la pièce. Esther fait penser à Mme de Maintenon. Sa nièce reconnaît que sa tante trouvait dans ce rôle « des choses flatteuses pour elle ». Vasthi, la reine répudiée, fait penser à l’ancienne favorite du roi.",
-                "En 1685, le roi a révoqué l’édit de Nantes, qui permettait aux protestants, appelés « huguenots », de pratiquer leur culte. Une chanson satirique de 1689 va plus loin : elle voit dans les Juifs persécutés les huguenots chassés du royaume. Racine n’a sans doute pas voulu plaider pour les protestants. Mais chacun y entendait ce qu’il voulait.",
-                "Le vent tourne très vite. Dès le 14 février 1689, Mme de Maintenon écrit à son guide spirituel : « Je ne puis plus en supporter la fatigue, et j’ai résolu, sans le dire, de ne la plus faire jouer pour le public ». Après le 19 février, le carême, période de pénitence avant Pâques, arrête tout.",
-                "Les dévots dénoncent ces spectacles. Des pensionnaires, disent-ils, s’exhibent comme des comédiennes devant des courtisans. Le curé de Versailles refuse d’y assister, et le confesseur de la maison les condamne."
-            ]
-        },
-        {
-            "titre": "1690-1691 : Athalie, jouée en cachette",
-            "paragraphes": [
-                "Esther est encore jouée en janvier et février 1690. Mme de Maintenon écrit pourtant qu’une « maladie de bel esprit », une manie de briller par l’esprit, s’est répandue à Saint-Cyr.",
-                "Racine travaille déjà à une seconde pièce. « Ce grand succès mit Racine en goût », écrit Mme de Caylus. Il choisit cette fois une histoire plus sombre, tirée du livre des Rois.",
-                "Athalie, reine de Juda, a fait massacrer toute la famille royale pour régner seule, sans rival. Un seul enfant a survécu, caché dans le Temple de Jérusalem, où le grand prêtre le protège. La pièce montre l’enfant au peuple, puis la mort de la reine.",
-                "Racine explique que la pièce aurait dû s’appeler Joas. Mais tout le monde connaît l’histoire sous le nom d’Athalie, la reine qui a tout fait massacrer.",
-                "En novembre 1690, Racine lit des scènes chez un vieux seigneur. Un abbé présent écrit le 15 novembre : « Rien n’est plus grand ni plus parfait ». Il ajoute que la pièce arrache des larmes « de ceux mêmes qui s’appliquent à les retenir ».",
-                "Mais les dévots ont gagné. Selon Mme de Caylus, Mme de Maintenon reçoit tant d’avis, de remontrances et même de lettres anonymes de poètes jaloux. Elle arrête les spectacles « dans le temps que tout étoit prêt pour jouer Athalie ». On lui reproche aussi d’exhiber sa propre nièce « sur un théâtre à toute la cour ».",
-                "Athalie n’est donc jouée qu’en catimini. Le journal de la cour parle de « répétitions » à Saint-Cyr, les 5 janvier, 8 et 22 février 1691. La dernière a lieu devant le roi et la reine d’Angleterre.",
-                "Les filles la récitent dans leur salle de classe, sans décor, en uniforme. Une ou deux fois, selon Mme de Caylus, elles jouent à Versailles, dans la chambre de Mme de Maintenon, devant le roi, « avec leurs habits ordinaires »."
-            ]
-        },
-        {
-            "titre": "Après Racine : la pièce cachée gagne le public",
-            "paragraphes": [
-                "Imprimée en mars 1691, Athalie est mal accueillie. Racine n’écrit plus jamais de tragédie, et il meurt en 1699. Une épigramme moque le poète : « Comment, diable, as-tu pu faire / Pour renchérir sur Esther ? »",
-                "Il faut attendre la mort de Louis XIV. Sous la Régence, les comédiens de Paris obtiennent le droit de jouer Athalie. Ils la créent le 3 mars 1716, sans les chœurs.",
-                "Mme de Caylus, qui a joué Esther, regrette ses actrices de Saint-Cyr. Elle trouve celles de Paris « fardée » et « outrée ».",
-                "Peu à peu, la pièce cachée devient l’une des plus admirées du répertoire. Esther, elle, reste la pièce de Saint-Cyr : on la rejoue là-bas en 1731, devant la reine, puis en 1756. Esther et Athalie restent les deux seules tragédies de Racine avec un chœur chanté, l’idée qui l’avait séduit au départ."
-            ]
-        },
-        {
-            "titre": "Comment on le sait",
-            "paragraphes": [
-                "Le témoin le plus précieux est Mme de Caylus, actrice d’Esther. Ses Souvenirs ont été écrits vers 1728 et publiés en 1770. Elle a vu les choses de près, mais de loin dans le temps, et elle protège sa tante, Mme de Maintenon.",
-                "Racine parle dans ses deux préfaces, en auteur officiel qui loue la maison et le roi. Le journal de Dangeau note les dates sans grands commentaires. Les lettres de Mme de Sévigné sont écrites à chaud, avec une pointe de vanité d’invitée.",
-                "Les lettres et le journal ont été lus en extraits, dans l’édition de Paul Mesnard (1865). Les détails sur la salle, les costumes et les couleurs des classes viennent des archives des Dames de Saint-Cyr, connues par l’historien Théophile Lavallée.",
-                "Les allusions politiques restent incertaines. La cour les a vues, mais Racine n’a jamais dit les avoir voulues. Le nombre exact de séances d’Athalie à Versailles n’est connu de personne."
-            ]
-        }
-    ],
-    "documents": [
-        {
-            "titre": "Souvenirs de Madame de Caylus (éd. de 1860, avec les notes de Voltaire)",
-            "auteur": "Marthe-Marguerite de Villette, marquise de Caylus",
-            "date": "écrits vers 1728, publiés en 1770",
-            "bibliotheque": "Internet Archive",
-            "cote": "souvenirsdemadam00cayl_0",
-            "langue": "français",
-            "url": "https://archive.org/details/souvenirsdemadam00cayl_0"
-        },
-        {
-            "titre": "Esther, préface",
-            "auteur": "Jean Racine",
-            "date": "1689",
-            "bibliotheque": "Internet Archive (Œuvres de J. Racine, éd. Mesnard, tome III, 1865)",
-            "cote": "uvresdejracine05racigoog",
-            "langue": "français",
-            "url": "https://archive.org/details/uvresdejracine05racigoog"
-        },
-        {
-            "titre": "Athalie, préface",
-            "auteur": "Jean Racine",
-            "date": "1691",
-            "bibliotheque": "Internet Archive (Œuvres de J. Racine, éd. Mesnard, tome III, 1865)",
-            "cote": "uvresdejracine05racigoog",
-            "langue": "français",
-            "url": "https://archive.org/details/uvresdejracine05racigoog"
-        },
-        {
-            "titre": "Esther, tragédie, musique de Moreau, copiée par Philidor l'aîné « de la mesme manière qu'elle a esté représentée à St Cyr » (page de titre et préface)",
-            "auteur": "Jean Racine, Jean-Baptiste Moreau, André Danican Philidor",
-            "date": "vers 1690-1700",
-            "bibliotheque": "BnF, Gallica",
-            "cote": "RES F-541",
-            "langue": "français",
-            "url": "https://gallica.bnf.fr/ark:/12148/bpt6k109675t/f2.item"
-        },
-        {
-            "titre": "Journal (18 août 1688, 7 et 26 janvier, février 1689, janvier-février 1691), extraits cités dans les notices d'Esther et d'Athalie",
-            "auteur": "Philippe de Courcillon, marquis de Dangeau",
-            "date": "1688-1691",
-            "bibliotheque": "Internet Archive (éd. Mesnard, tome III)",
-            "cote": "uvresdejracine05racigoog",
-            "langue": "français",
-            "url": "https://archive.org/details/uvresdejracine05racigoog"
-        },
-        {
-            "titre": "Lettres à Mme de Grignan (31 décembre 1688, 28 janvier, février, 9 et 23 mars 1689), extraits cités dans la notice d'Esther",
-            "auteur": "Marie de Rabutin-Chantal, marquise de Sévigné",
-            "date": "1688-1689",
-            "bibliotheque": "Internet Archive (éd. Mesnard, tome III)",
-            "cote": "uvresdejracine05racigoog",
-            "langue": "français",
-            "url": "https://archive.org/details/uvresdejracine05racigoog"
-        },
-        {
-            "titre": "Lettres à l'abbé Gobelin (14 et 20 février 1689) et lettre de l'abbé Duguet (15 novembre 1690), extraits cités dans les notices",
-            "auteur": "Mme de Maintenon ; Jacques-Joseph Duguet",
-            "date": "1689-1690",
-            "bibliotheque": "Internet Archive (éd. Mesnard, tome III)",
-            "cote": "uvresdejracine05racigoog",
-            "langue": "français",
-            "url": "https://archive.org/details/uvresdejracine05racigoog"
-        }
-    ],
-    "inconnus": [
-        "Les lettres de Mme de Sévigné, de Mme de Maintenon, de Duguet et le Journal de Dangeau n'ont pas été lus dans leurs propres éditions, mais dans les extraits de l'édition Mesnard (1865) ; Wikisource était inaccessible (limitation de requêtes) pendant la recherche.",
-        "La date de la lettre de Mme de Sévigné racontant sa conversation avec le roi n'a pas été vérifiée dans l'édition de ses lettres : on sait seulement qu'elle assista à une représentation un samedi de février 1689, sans doute le 19.",
-        "Les détails de la salle, des costumes (plus de 14 000 livres) et des couleurs des classes viennent des archives des Dames de Saint-Cyr, connues par Théophile Lavallée (XIXe siècle), non lues directement.",
-        "L'anecdote de l'actrice en larmes vient des Mémoires de Louis Racine, fils du poète, né en 1692 : tradition familiale, non témoignage direct.",
-        "Les allusions (Esther = Maintenon, Vasthi = Montespan, Aman = Louvois, Juifs = huguenots) sont des lectures de contemporains ; rien ne prouve que Racine les ait voulues, sauf, selon sa nièce, la ressemblance flatteuse d'Esther avec Mme de Maintenon.",
-        "Le nombre et les dates des récitations d'Athalie dans la chambre de Mme de Maintenon sont inconnus (« une fois ou deux » selon Mme de Caylus, davantage selon Lavallée).",
-        "Une édition protestante d'Esther imprimée à Neuchâtel en 1689 et présentant la pièce comme un récit de la persécution est signalée par un auteur du XIXe siècle, mais Mesnard ne l'avait pas vue ; elle n'est pas utilisée ici."
-    ],
-    "tweet": "🏛️ HISTOIRE | 1689 : Racine, retiré du théâtre depuis 12 ans, écrit Esther pour les pensionnaires de Saint-Cyr. Louis XIV vient la voir six fois. Deux ans plus tard, sous la pression des dévots, Athalie n'est jouée qu'en salle de classe, sans costumes.",
-    "tweetEn": "🏛️ HISTORY | In 1689 Racine, who had quit the stage 12 years earlier, wrote Esther for a girls' boarding school near Versailles. Louis XIV came to watch six times. Two years later, after pious critics objected, Athalie was performed in a classroom, without costumes.",
-    "tweetLong": "À quelques kilomètres de Versailles, un pensionnat de jeunes filles monte des pièces de théâtre. Racine, le plus célèbre poète tragique du pays, a quitté le théâtre en 1677 pour devenir historiographe du roi.\n\n━━━━━━━━━━\n\n1688 : DES PENSIONNAIRES QUI JOUENT TROP BIEN\n\nÀ Saint-Cyr, environ 250 filles de familles nobles appauvries apprennent à jouer. Le théâtre a mauvaise réputation chez les dévots.\n\nMme de Maintenon, l’épouse secrète du roi, veut des pièces avec « le moins d’amour » possible. Andromaque est trop passionnée, et elle s’inquiète de voir les filles la jouer si bien. Elle demande à Racine « quelque espèce de poème moral ou historique dont l’amour fût entièrement banni ».\n\n━━━━━━━━━━\n\nRacine trouve son sujet dans la Bible : Esther, une jeune juive devenue reine de Perse, sauve son peuple. Il veut aussi un chœur qui chante, « comme dans les anciennes tragédies grecques ».\n\n━━━━━━━━━━\n\nJANVIER 1689 : LA COUR ACCOURT\n\nRacine, qui n’a rien donné au théâtre depuis douze ans, fait répéter les filles. Le 26 janvier, vers trois heures de l’après-midi, le roi entre dans la cour du pensionnat. Le roi s’assoit. Racine, lui, se cache derrière le décor.\n\nUn courtisan, présent dans le carrosse du roi, écrit que la pièce « réussit à merveille ». Le roi revient cinq fois, jusqu’au 19 février. Un samedi de février, une marquise assiste à la pièce : « Je ne puis vous dire l’excès de l’agrément de cette pièce ».\n\n━━━━━━━━━━\n\nFÉVRIER 1689 : LE VENT TOURNE\n\nLa cour se reconnaît dans les personnages. Les dévots s’indignent. Le 14 février, Mme de Maintenon écrit qu’elle n’en supporte plus la fatigue. Le carême arrête tout.\n\n━━━━━━━━━━\n\nATHALIE, LA PIÈCE CACHÉE\n\nEn 1690, Racine écrit une tragédie plus sombre : une reine a fait massacrer la famille royale. Un abbé qui entend des scènes écrit : « Rien n’est plus grand ni plus parfait ».\n\nMais les dévots ont gagné. Mme de Maintenon arrête les spectacles « dans le temps que tout étoit prêt pour jouer Athalie ». En 1691, la pièce n’est jouée qu’en classe, sans décor, puis une ou deux fois devant le roi.\n\n━━━━━━━━━━\n\nLA PIÈCE CACHÉE GAGNE LE PUBLIC\n\nImprimée en 1691, Athalie est moquée. Racine n’écrit plus de tragédie et meurt en 1699.\n\nLes comédiens de Paris la jouent enfin le 3 mars 1716, sans les chœurs. Elle devient l’une des plus admirées.\n\n━━━━━━━━━━\n\nSources : Souvenirs de Mme de Caylus ; préfaces de Racine ; journal de Dangeau ; lettres de Mme de Sévigné et de Mme de Maintenon (extraits de l’édition Mesnard, 1865).\nImage : page de titre d’Esther, copie de Philidor l’aîné, vers 1690-1700, BnF, domaine public.",
-    "tweetLongEn": "At Saint-Cyr, near Versailles, some 250 girls from impoverished noble families put on plays to amuse themselves. Racine, France’s most famous tragic poet, had left the stage in 1677 to become the king’s royal historiographer.\n\n━━━━━━━━━━\n\nBOARDING-SCHOOL GIRLS WHO ACT TOO WELL\n\nTheater has a bad reputation among the devout.\n\nMadame de Maintenon, the king’s secret wife, wants plays with as little love as possible. Andromache is too passionate: the girls perform it so well that she worries.\n\nShe asks Racine for “some kind of moral or historical poem from which love would be entirely banished.”\n\n━━━━━━━━━━\n\nRacine finds his subject in the Bible: Esther, a Jewish woman who becomes queen of Persia and saves her people. He also wants a singing chorus, “as in the ancient Greek tragedies.”\n\n━━━━━━━━━━\n\nJANUARY 1689: THE COURT RUSHES IN\n\nRacine, who had written nothing for the stage in twelve years, rehearses the girls. On January 26, at about three in the afternoon, the king enters the school’s courtyard. He takes his seat. Racine, for his part, hides behind the scenery.\n\nA courtier, present in the king’s carriage, writes that the play “succeeded marvelously.” The king returns five times, until February 19.\n\nOne Saturday in February, a marquise attends the play: “I cannot tell you the excess of this play’s charm.”\n\n━━━━━━━━━━\n\nFEBRUARY 1689: THE TIDE TURNS\n\nThe court sees itself in the characters. The devout are outraged. On February 14, Madame de Maintenon writes that she can no longer bear the strain. Lent halts everything.\n\n━━━━━━━━━━\n\nATHALIE, THE HIDDEN PLAY\n\nIn 1690 Racine writes a darker tragedy: a queen has had the royal family murdered. A churchman who hears scenes writes: “Nothing is greater or more perfect.”\n\nBut the devout win. Madame de Maintenon stops the performances “just when all was ready to perform Athalie.”\n\nIn 1691 the play is recited only in the classroom, without sets, and once or twice before the king.\n\n━━━━━━━━━━\n\nTHE HIDDEN PLAY WINS THE PUBLIC\n\nPrinted in 1691, Athalie is mocked. Racine writes no more tragedies and dies in 1699.\n\nParis actors finally stage it on March 3, 1716, without its choruses. It becomes one of the most admired plays in the repertoire.\n\n━━━━━━━━━━\n\nSources: Memoirs of Madame de Caylus; Racine’s prefaces; Dangeau’s journal; letters of Madame de Sévigné and Madame de Maintenon (extracts from the Mesnard edition, 1865).\nImage: title page of Esther, manuscript copy by Philidor the elder, c. 1690–1700, BnF, public domain."
+ "id": "esther-athalie-saint-cyr",
+ "titre": "Racine écrit pour des pensionnaires",
+ "chapeau": "En 1689, le plus grand auteur tragique de France écrit une pièce pour des adolescentes d’un pensionnat. Il ne travaille plus pour le théâtre depuis douze ans, et Louis XIV vient pourtant la voir six fois. Deux ans plus tard, la seconde pièce, Athalie, est jouée presque en cachette, sans costumes. Un spectacle d’école devient l’événement de la cour, puis un scandale qu’on a étouffé.",
+ "annee": 1689,
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "data/histoire/images/esther-athalie-saint-cyr.jpg",
+  "page": "https://gallica.bnf.fr/ark:/12148/bpt6k109675t/f2.item",
+  "credit": "Esther, tragédie de Racine, musique de Jean-Baptiste Moreau, copie manuscrite d'André Danican Philidor l'aîné, vers 1690-1700, BnF, département de la Musique, RES F-541 (Gallica)",
+  "licence": "Domaine public (manuscrit de la fin du XVIIe siècle)",
+  "alt": "Page de titre manuscrite à la plume, en grandes lettres calligraphiées : « Esther, tragédie tirée de l'Escriture sainte, faite par Mr Racine, et la musique par Mr Moreau, représentée devant Sa Majesté dans la Maison de St Cyr »."
+ },
+ "methode": "Le récit s'appuie sur des textes de l'époque : les Souvenirs de Mme de Caylus, nièce de Mme de Maintenon et actrice d'Esther, les préfaces de Racine à Esther (1689) et à Athalie (1691), et la copie manuscrite d'Esther faite par le musicien Philidor. Le Journal du marquis de Dangeau, les lettres de Mme de Sévigné, de Mme de Maintenon et de l'abbé Duguet ont été lus dans les extraits qu'en donne l'édition critique de Paul Mesnard (1865), qui les cite longuement. Les détails sur la salle et les costumes viennent des archives des Dames de Saint-Cyr, connues par l'historien Théophile Lavallée et cités par Mesnard : ils sont signalés comme tels. Le contexte général (règne de Louis XIV, révocation de l'édit de Nantes, récits bibliques) relève des connaissances de référence.",
+ "sections": [
+  {
+   "titre": "1688 : des pensionnaires qui jouent trop bien",
+   "paragraphes": [
+    "À quelques kilomètres de Versailles, un pensionnat de jeunes filles monte des pièces de théâtre. Il s’appelle la Maison royale de Saint-Louis, mais on le nomme Saint-Cyr, du nom du village. Le roi l’a fondé à la demande de Mme de Maintenon, son épouse secrète, et il s’y installe en 1686. Il accueille environ deux cent cinquante filles de familles nobles appauvries, souvent orphelines de militaires.",
+    "Le roi, qui a cinquante ans, s’est tourné vers la religion. Le théâtre a mauvaise réputation chez les dévots, ces catholiques très stricts. Les comédiens sont excommuniés, et faire monter des jeunes filles sur scène n’a rien d’anodin.",
+    "Pour se distraire, les élèves jouent de petites pièces écrites par la supérieure. Mme de Caylus, nièce de Mme de Maintenon, les trouve « détestables ». Mme de Maintenon leur fait donc jouer une tragédie politique, Cinna, puis Andromaque, de Racine. Elle choisit les pièces où il y a « le moins d’amour ».",
+    "Andromaque raconte des passions furieuses, et tout finit dans le sang. Les filles la jouent beaucoup trop bien. Mme de Maintenon craint que cela ne leur donne des sentiments contraires à leur éducation.",
+    "Racine, le plus célèbre poète tragique du pays, a quitté le théâtre en 1677 pour devenir historiographe du roi, chargé d’écrire l’histoire officielle du règne. Il vit désormais en courtisan, et refuser une demande de Mme de Maintenon lui est presque impossible.",
+    "Elle lui écrit alors une phrase restée célèbre : « Nos petites filles viennent de jouer Andromaque, et l’ont si bien jouée qu’elles ne la joueront plus, ni aucune de vos pièces ». Elle lui demande d’écrire « quelque espèce de poème moral ou historique dont l’amour fût entièrement banni ». La pièce, promet-elle, restera « ensevelie dans Saint-Cyr ».",
+    "Racine est pris au piège. La lettre le jette « dans une grande agitation ». Il consulte son meilleur ami, un poète connu pour sa franchise, qui lui conseille de refuser."
+   ]
+  },
+  {
+   "titre": "Racine trouve son sujet dans la Bible",
+   "paragraphes": [
+    "Racine espérait autre chose. Il réfléchit, et trouve son sujet dans la Bible : l’histoire d’Esther. Son ami, ravi, l’encourage alors avec autant d’ardeur qu’il en avait mis à le décourager.",
+    "Dans le livre d’Esther, le roi de Perse a répudié sa première épouse. Il choisit une jeune fille sans savoir qu’elle est juive. Son ministre, qui hait l’oncle d’Esther, obtient un édit pour massacrer tous les Juifs de l’empire.",
+    "Esther décide de parler au roi. C’est un risque mortel : quiconque se présente devant lui sans être appelé peut être exécuté. Le roi l’écoute, et c’est le ministre qui finit pendu. Le peuple juif est sauvé.",
+    "Ce qui séduit Racine, c’est qu’on lui avait demandé un poème « où le chant fût mêlé avec le récit ». Il y voit l’occasion de réaliser un vieux rêve : mêler à l’action un chœur qui chante, « comme dans les anciennes tragédies grecques ». Chez les Grecs, le chœur louait les dieux. Ici, de jeunes Israélites chanteront « les louanges du vrai Dieu ».",
+    "Le 18 août 1688, un courtisan observe : « Racine, par l’ordre de Mme de Maintenon, fait un opéra, dont le sujet est Esther et Assuérus ». Un musicien est chargé de la musique. Racine apporte à Mme de Maintenon le plan de la pièce, puis le premier acte en vers. Elle est « charmée », confie sa nièce."
+   ]
+  },
+  {
+   "titre": "Janvier 1689 : la cour vient voir les écolières jouer",
+   "paragraphes": [
+    "Racine, qui n’a rien donné au théâtre depuis douze ans, vient tous les jours faire répéter les filles. Mme de Caylus, mariée à treize ans, en a environ quinze. Elle retient par cœur les vers qu’il lit, et Racine veut lui donner un rôle. Il écrit pour elle un prologue, où l’allégorie de la Piété fait l’éloge du roi.",
+    "Les rôles d’hommes sont joués par des filles. C’est facile : les Perses et les Juifs portaient de « longues robes qui tomboient jusqu’à terre ».",
+    "Le 26 janvier, c’est la première : vers trois heures de l’après-midi, le roi entre dans la cour du pensionnat. Dans un grand vestibule transformé en salle de spectacle, les élèves attendent sur des gradins. Le roi s’assoit, et sur la petite scène des adolescentes en robes persanes vont jouer une tragédie inédite. Racine, lui, se cache derrière le décor.",
+    "Un courtisan, présent dans le carrosse du roi, dit le soir que la pièce « réussit à merveille ». Il ajoute : « Toutes les petites filles jouèrent et chantèrent très-bien ».",
+    "Mme de Maintenon n’a rien épargné : lustres de cristal, décors, musiciens du roi. Les robes, venues des anciens ballets du roi, auraient coûté plus de quatorze mille livres.",
+    "Le roi revient dès le 29 janvier, avec la famille royale. Il revient ensuite le 3, le 5, le 15 et le 19 février. Le 5 février, Louis XIV amène le roi et la reine d’Angleterre, chassés de leur pays par une révolution quelques semaines plus tôt. « Il y avoit trois fauteuils », remarque un témoin. Ce jour-là, Mme de Caylus joue Esther."
+   ]
+  },
+  {
+   "titre": "Février 1689 : la cour se reconnaît, les dévots s’indignent",
+   "paragraphes": [
+    "Être invité à Saint-Cyr devient une faveur, car c’est Mme de Maintenon qui distribue les places. Une marquise, grande conteuse de la vie de la cour, obtient la sienne pour le samedi 19 février.",
+    "Elle s’assoit au second banc, derrière les duchesses. Elle racontera la scène à sa fille : « Je ne puis vous dire l’excès de l’agrément de cette pièce ». Tout y est, dit-elle, « simple », « innocent », « sublime et touchant ». Les chants tirés des Psaumes sont « d’une beauté qu’on ne soutient pas sans larmes ».",
+    "À la fin, le roi s’approche d’elle : « Madame, je suis assuré que vous avez été contente ». Elle répond : « Sire, je suis charmée ; ce que je sens est au-dessus des paroles ». Le roi conclut : « Racine a bien de l’esprit ». Puis il s’en va, la laissant, dit-elle, « l’objet de l’envie ».",
+    "La cour croit aussi se reconnaître dans la pièce. Esther fait penser à Mme de Maintenon. Sa nièce reconnaît que sa tante trouvait dans ce rôle « des choses flatteuses pour elle ». Vasthi, la reine répudiée, fait penser à l’ancienne favorite du roi.",
+    "En 1685, le roi a révoqué l’édit de Nantes, qui permettait aux protestants, appelés « huguenots », de pratiquer leur culte. Une chanson satirique de 1689 va plus loin : elle voit dans les Juifs persécutés les huguenots chassés du royaume. Racine n’a sans doute pas voulu plaider pour les protestants, lui qui écrit sur commande de Mme de Maintenon. Mais chacun y entendait ce qu’il voulait.",
+    "Le vent tourne très vite. Dès le 14 février 1689, Mme de Maintenon confie à son guide spirituel : « Je ne puis plus en supporter la fatigue, et j’ai résolu, sans le dire, de ne la plus faire jouer pour le public ». Après le 19 février, le carême, période de pénitence avant Pâques, arrête tout.",
+    "Les dévots dénoncent ces spectacles. Des pensionnaires, disent-ils, s’exhibent comme des comédiennes devant des courtisans. Le curé de Versailles refuse d’y assister, et le confesseur de la maison les condamne."
+   ]
+  },
+  {
+   "titre": "1690-1691 : Athalie, jouée en cachette",
+   "paragraphes": [
+    "Esther est encore jouée en janvier et février 1690. Mme de Maintenon s’inquiète pourtant : une « maladie de bel esprit », une manie de briller par l’esprit, s’est répandue à Saint-Cyr.",
+    "Racine travaille déjà à une seconde pièce. « Ce grand succès mit Racine en goût », dira Mme de Caylus. Il choisit cette fois une histoire plus sombre, tirée du livre des Rois.",
+    "Athalie, reine de Juda, a fait massacrer toute la famille royale pour régner seule, sans rival. Un seul enfant a survécu, caché dans le Temple de Jérusalem, où le grand prêtre le protège. La pièce montre l’enfant au peuple, puis la mort de la reine. La pièce aurait dû s’appeler Joas, mais tout le monde connaît l’histoire sous le nom d’Athalie, la reine qui a tout fait massacrer.",
+    "En novembre 1690, Racine lit des scènes chez un vieux seigneur. Un abbé présent déclare le 15 novembre : « Rien n’est plus grand ni plus parfait ». Il ajoute que la pièce arrache des larmes « de ceux mêmes qui s’appliquent à les retenir ».",
+    "Mais les dévots ont gagné. Mme de Maintenon reçoit tant d’avis, de remontrances et même de lettres anonymes de poètes jaloux qu’elle arrête les spectacles « dans le temps que tout étoit prêt pour jouer Athalie ». On lui reproche aussi d’exhiber sa propre nièce « sur un théâtre à toute la cour ».",
+    "Athalie n’est donc jouée qu’en catimini. Les 5 janvier, 8 et 22 février 1691, la cour ne parle que de « répétitions » à Saint-Cyr. La dernière a lieu devant le roi et la reine d’Angleterre.",
+    "Les filles la récitent dans leur salle de classe, sans décor, en uniforme. Une ou deux fois, parfois davantage, elles jouent à Versailles, dans la chambre de Mme de Maintenon, devant le roi, « avec leurs habits ordinaires »."
+   ]
+  },
+  {
+   "titre": "Après Racine : la pièce cachée gagne le public",
+   "paragraphes": [
+    "Imprimée en mars 1691, Athalie est mal accueillie. Racine n’écrit plus jamais de tragédie, et il meurt en 1699. Une épigramme moque le poète : « Comment, diable, as-tu pu faire / Pour renchérir sur Esther ? »",
+    "Il faut attendre la mort de Louis XIV. Sous la Régence, les comédiens de Paris obtiennent le droit de jouer Athalie. Ils la créent le 3 mars 1716, sans les chœurs.",
+    "Mme de Caylus, qui a joué Esther, regrette ses actrices de Saint-Cyr. Elle trouve celles de Paris « fardée » et « outrée ».",
+    "Peu à peu, la pièce cachée devient l’une des plus admirées du répertoire. Esther, elle, reste la pièce de Saint-Cyr : on la rejoue là-bas en 1731, devant la reine, puis en 1756. Esther et Athalie restent les deux seules tragédies de Racine avec un chœur chanté, l’idée qui l’avait séduit au départ."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Le témoin le plus précieux est Mme de Caylus, actrice d’Esther. Ses Souvenirs ont été écrits vers 1728 et publiés en 1770. Elle a vu les choses de près, mais de loin dans le temps, et elle protège sa tante, Mme de Maintenon.",
+    "Racine parle dans ses deux préfaces, en auteur officiel qui loue la maison et le roi. Le journal de Dangeau note les dates sans grands commentaires. Les lettres de Mme de Sévigné sont écrites à chaud, avec une pointe de vanité d’invitée.",
+    "Les lettres et le journal ont été lus en extraits, dans l’édition de Paul Mesnard (1865). Les détails sur la salle, les costumes et les couleurs des classes viennent des archives des Dames de Saint-Cyr, connues par l’historien Théophile Lavallée.",
+    "Les allusions politiques restent incertaines. La cour les a vues, mais Racine n’a jamais dit les avoir voulues. Le nombre exact de séances d’Athalie à Versailles n’est connu de personne."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Les points ci-dessous ont été déduits logiquement pour écrire le récit. Aucun nom, chiffre ni date n’a été ajouté.",
+    "– Les extraits des lettres et du journal de Dangeau sont fiables. Raisonnement : un éditeur savant les cite longuement. Appui : leurs faits concordent avec les Souvenirs de Mme de Caylus.\n– Mme de Sévigné a vu la pièce le samedi 19 février 1689. Raisonnement : la date tombe bien un samedi, jour de la visite du roi. Appui : le roi vient ce jour-là, et le carême arrête tout ensuite.\n– Le décor était somptueux et les robes très chères. Raisonnement : on ne lésine pas devant le roi. Appui : le roi revient six fois, et Mme de Maintenon fait venir musiciens et costumes des ballets du roi.\n– L’anecdote de l’actrice en larmes est une tradition de famille, laissée de côté. Raisonnement : son auteur est né après les faits. Appui : il s’agit des Mémoires de Louis Racine, né en 1692.\n– Racine ne visait pas les huguenots, mais a pu flatter Mme de Maintenon. Raisonnement : il écrit sur commande et dépend d’elle. Appui : le roi a révoqué l’édit de Nantes en 1685, et la nièce de Mme de Maintenon reconnaît des choses flatteuses pour sa tante.\n– Athalie n’a été jouée dans la chambre de Mme de Maintenon qu’un petit nombre de fois. Raisonnement : les dévots ont fait arrêter les spectacles. Appui : séances sans décor, en habits ordinaires, devant le roi seulement.\n– Esther a pu être lue par des protestants comme un récit de persécution. Raisonnement : la révocation de l’édit de Nantes les avait chassés du royaume. Appui : une édition protestante de Neuchâtel de 1689 est signalée, sans avoir pu être vérifiée."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Souvenirs de Madame de Caylus (éd. de 1860, avec les notes de Voltaire)",
+   "auteur": "Marthe-Marguerite de Villette, marquise de Caylus",
+   "date": "écrits vers 1728, publiés en 1770",
+   "bibliotheque": "Internet Archive",
+   "cote": "souvenirsdemadam00cayl_0",
+   "langue": "français",
+   "url": "https://archive.org/details/souvenirsdemadam00cayl_0"
+  },
+  {
+   "titre": "Esther, préface",
+   "auteur": "Jean Racine",
+   "date": "1689",
+   "bibliotheque": "Internet Archive (Œuvres de J. Racine, éd. Mesnard, tome III, 1865)",
+   "cote": "uvresdejracine05racigoog",
+   "langue": "français",
+   "url": "https://archive.org/details/uvresdejracine05racigoog"
+  },
+  {
+   "titre": "Athalie, préface",
+   "auteur": "Jean Racine",
+   "date": "1691",
+   "bibliotheque": "Internet Archive (Œuvres de J. Racine, éd. Mesnard, tome III, 1865)",
+   "cote": "uvresdejracine05racigoog",
+   "langue": "français",
+   "url": "https://archive.org/details/uvresdejracine05racigoog"
+  },
+  {
+   "titre": "Esther, tragédie, musique de Moreau, copiée par Philidor l'aîné « de la mesme manière qu'elle a esté représentée à St Cyr » (page de titre et préface)",
+   "auteur": "Jean Racine, Jean-Baptiste Moreau, André Danican Philidor",
+   "date": "vers 1690-1700",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "RES F-541",
+   "langue": "français",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k109675t/f2.item"
+  },
+  {
+   "titre": "Journal (18 août 1688, 7 et 26 janvier, février 1689, janvier-février 1691), extraits cités dans les notices d'Esther et d'Athalie",
+   "auteur": "Philippe de Courcillon, marquis de Dangeau",
+   "date": "1688-1691",
+   "bibliotheque": "Internet Archive (éd. Mesnard, tome III)",
+   "cote": "uvresdejracine05racigoog",
+   "langue": "français",
+   "url": "https://archive.org/details/uvresdejracine05racigoog"
+  },
+  {
+   "titre": "Lettres à Mme de Grignan (31 décembre 1688, 28 janvier, février, 9 et 23 mars 1689), extraits cités dans la notice d'Esther",
+   "auteur": "Marie de Rabutin-Chantal, marquise de Sévigné",
+   "date": "1688-1689",
+   "bibliotheque": "Internet Archive (éd. Mesnard, tome III)",
+   "cote": "uvresdejracine05racigoog",
+   "langue": "français",
+   "url": "https://archive.org/details/uvresdejracine05racigoog"
+  },
+  {
+   "titre": "Lettres à l'abbé Gobelin (14 et 20 février 1689) et lettre de l'abbé Duguet (15 novembre 1690), extraits cités dans les notices",
+   "auteur": "Mme de Maintenon ; Jacques-Joseph Duguet",
+   "date": "1689-1690",
+   "bibliotheque": "Internet Archive (éd. Mesnard, tome III)",
+   "cote": "uvresdejracine05racigoog",
+   "langue": "français",
+   "url": "https://archive.org/details/uvresdejracine05racigoog"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Peut-on se fier aux lettres de Mme de Sévigné, de Mme de Maintenon, de l’abbé Duguet et au journal de Dangeau, connus ici par extraits ?",
+   "reponse": "Oui pour l’essentiel. Ces textes sont cités longuement dans l’édition critique de Paul Mesnard (1865), et leurs faits (dates des représentations, présence du roi, jugements de la cour) concordent avec les Souvenirs de Mme de Caylus. Le risque porte sur des nuances que seuls les textes complets montreraient, pas sur le déroulement des faits.",
+   "nature": "deduction"
+  },
+  {
+   "question": "À quelle date Mme de Sévigné a-t-elle vu la pièce et parlé au roi ?",
+   "reponse": "Le 19 février 1689, très probablement. Cette date tombe bien un samedi, et le roi vient justement ce jour-là à Saint-Cyr. C’est aussi la dernière représentation avant le carême.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Peut-on croire les détails sur la salle, les costumes et leur prix ?",
+   "reponse": "Ils viennent des archives des Dames de Saint-Cyr, connues par l’historien Théophile Lavallée, donc de seconde main. Ils restent vraisemblables : Mme de Maintenon organise un spectacle pour le roi, qui revient six fois, et ne lésine pas sur le décor. Le chiffre de quatorze mille livres est à prendre comme un ordre de grandeur.",
+   "nature": "deduction"
+  },
+  {
+   "question": "L’anecdote de l’actrice en larmes est-elle un témoignage direct ?",
+   "reponse": "Non. Elle vient des Mémoires de Louis Racine, fils du poète, né en 1692, donc après les faits. Elle relève de la tradition familiale, transmise de seconde main, et ne prouve rien sur ce qui s’est passé. Le récit ne l’utilise pas.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Racine a-t-il voulu des allusions dans la pièce (Esther pour Mme de Maintenon, Vasthi pour la favorite, les Juifs pour les huguenots) ?",
+   "reponse": "Probablement pas pour les huguenots : Racine écrit sur commande de Mme de Maintenon, historiographe du roi, et n’a aucune raison de plaider contre la révocation de l’édit de Nantes. Pour Esther, la nièce de Mme de Maintenon reconnaît des choses flatteuses pour sa tante, ce qui rend l’allusion plausible. Les autres rapprochements sont ceux des spectateurs, que la révocation de 1685 rendait sensibles à la persécution.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Combien de fois Athalie a-t-elle été jouée dans la chambre de Mme de Maintenon ?",
+   "reponse": "Un petit nombre de fois. Les témoignages vont de « une fois ou deux » à davantage, et les séances se sont faites sans décor, en habits ordinaires, loin du public. Une pièce interdite sous la pression des dévots ne pouvait guère être jouée plus souvent, ni devant plus de monde.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Esther a-t-elle été lue comme un récit de persécution des protestants ?",
+   "reponse": "C’est plausible. Une édition protestante imprimée à Neuchâtel en 1689 présenterait la pièce ainsi, mais elle n’a pas pu être vérifiée. Après la révocation de l’édit de Nantes, des huguenots exilés pouvaient y retrouver leur propre sort. Cette lecture appartient à ses éditeurs, pas à Racine, et le récit ne l’utilise pas.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | 1689 : Racine, retiré du théâtre depuis 12 ans, écrit Esther pour les pensionnaires de Saint-Cyr. Louis XIV vient la voir six fois. Deux ans plus tard, sous la pression des dévots, Athalie n'est jouée qu'en salle de classe, sans costumes.",
+ "tweetEn": "🏛️ HISTORY | In 1689 Racine, who had quit the stage 12 years earlier, wrote Esther for a girls' boarding school near Versailles. Louis XIV came to watch six times. Two years later, after pious critics objected, Athalie was performed in a classroom, without costumes.",
+ "tweetLong": "À quelques kilomètres de Versailles, un pensionnat de jeunes filles monte des pièces de théâtre. Racine, le plus célèbre poète tragique du pays, a quitté le théâtre en 1677 pour devenir historiographe du roi.\n\n━━━━━━━━━━\n\n1688 : DES PENSIONNAIRES QUI JOUENT TROP BIEN\n\nÀ Saint-Cyr, environ 250 filles de familles nobles appauvries apprennent à jouer. Le théâtre a mauvaise réputation chez les dévots.\n\nMme de Maintenon, l’épouse secrète du roi, veut des pièces avec « le moins d’amour » possible. Andromaque est trop passionnée, et elle s’inquiète de voir les filles la jouer si bien. Elle demande à Racine « quelque espèce de poème moral ou historique dont l’amour fût entièrement banni ».\n\n━━━━━━━━━━\n\nRacine trouve son sujet dans la Bible : Esther, une jeune juive devenue reine de Perse, sauve son peuple. Il veut aussi un chœur qui chante, « comme dans les anciennes tragédies grecques ».\n\n━━━━━━━━━━\n\nJANVIER 1689 : LA COUR ACCOURT\n\nRacine, qui n’a rien donné au théâtre depuis douze ans, fait répéter les filles. Le 26 janvier, vers trois heures de l’après-midi, le roi entre dans la cour du pensionnat. Le roi s’assoit. Racine, lui, se cache derrière le décor.\n\nUn courtisan, présent dans le carrosse du roi, écrit que la pièce « réussit à merveille ». Le roi revient cinq fois, jusqu’au 19 février. Un samedi de février, une marquise assiste à la pièce : « Je ne puis vous dire l’excès de l’agrément de cette pièce ».\n\n━━━━━━━━━━\n\nFÉVRIER 1689 : LE VENT TOURNE\n\nLa cour se reconnaît dans les personnages. Les dévots s’indignent. Le 14 février, Mme de Maintenon écrit qu’elle n’en supporte plus la fatigue. Le carême arrête tout.\n\n━━━━━━━━━━\n\nATHALIE, LA PIÈCE CACHÉE\n\nEn 1690, Racine écrit une tragédie plus sombre : une reine a fait massacrer la famille royale. Un abbé qui entend des scènes écrit : « Rien n’est plus grand ni plus parfait ».\n\nMais les dévots ont gagné. Mme de Maintenon arrête les spectacles « dans le temps que tout étoit prêt pour jouer Athalie ». En 1691, la pièce n’est jouée qu’en classe, sans décor, puis une ou deux fois devant le roi.\n\n━━━━━━━━━━\n\nLA PIÈCE CACHÉE GAGNE LE PUBLIC\n\nImprimée en 1691, Athalie est moquée. Racine n’écrit plus de tragédie et meurt en 1699.\n\nLes comédiens de Paris la jouent enfin le 3 mars 1716, sans les chœurs. Elle devient l’une des plus admirées.\n\n━━━━━━━━━━\n\nSources : Souvenirs de Mme de Caylus ; préfaces de Racine ; journal de Dangeau ; lettres de Mme de Sévigné et de Mme de Maintenon (extraits de l’édition Mesnard, 1865).\nImage : page de titre d’Esther, copie de Philidor l’aîné, vers 1690-1700, BnF, domaine public.",
+ "tweetLongEn": "At Saint-Cyr, near Versailles, some 250 girls from impoverished noble families put on plays to amuse themselves. Racine, France’s most famous tragic poet, had left the stage in 1677 to become the king’s royal historiographer.\n\n━━━━━━━━━━\n\nBOARDING-SCHOOL GIRLS WHO ACT TOO WELL\n\nTheater has a bad reputation among the devout.\n\nMadame de Maintenon, the king’s secret wife, wants plays with as little love as possible. Andromache is too passionate: the girls perform it so well that she worries.\n\nShe asks Racine for “some kind of moral or historical poem from which love would be entirely banished.”\n\n━━━━━━━━━━\n\nRacine finds his subject in the Bible: Esther, a Jewish woman who becomes queen of Persia and saves her people. He also wants a singing chorus, “as in the ancient Greek tragedies.”\n\n━━━━━━━━━━\n\nJANUARY 1689: THE COURT RUSHES IN\n\nRacine, who had written nothing for the stage in twelve years, rehearses the girls. On January 26, at about three in the afternoon, the king enters the school’s courtyard. He takes his seat. Racine, for his part, hides behind the scenery.\n\nA courtier, present in the king’s carriage, writes that the play “succeeded marvelously.” The king returns five times, until February 19.\n\nOne Saturday in February, a marquise attends the play: “I cannot tell you the excess of this play’s charm.”\n\n━━━━━━━━━━\n\nFEBRUARY 1689: THE TIDE TURNS\n\nThe court sees itself in the characters. The devout are outraged. On February 14, Madame de Maintenon writes that she can no longer bear the strain. Lent halts everything.\n\n━━━━━━━━━━\n\nATHALIE, THE HIDDEN PLAY\n\nIn 1690 Racine writes a darker tragedy: a queen has had the royal family murdered. A churchman who hears scenes writes: “Nothing is greater or more perfect.”\n\nBut the devout win. Madame de Maintenon stops the performances “just when all was ready to perform Athalie.”\n\nIn 1691 the play is recited only in the classroom, without sets, and once or twice before the king.\n\n━━━━━━━━━━\n\nTHE HIDDEN PLAY WINS THE PUBLIC\n\nPrinted in 1691, Athalie is mocked. Racine writes no more tragedies and dies in 1699.\n\nParis actors finally stage it on March 3, 1716, without its choruses. It becomes one of the most admired plays in the repertoire.\n\n━━━━━━━━━━\n\nSources: Memoirs of Madame de Caylus; Racine’s prefaces; Dangeau’s journal; letters of Madame de Sévigné and Madame de Maintenon (extracts from the Mesnard edition, 1865).\nImage: title page of Esther, manuscript copy by Philidor the elder, c. 1690–1700, BnF, public domain."
 }

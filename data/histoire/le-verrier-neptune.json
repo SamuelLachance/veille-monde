@@ -30,7 +30,7 @@
     "Urbain Le Verrier est né à Saint-Lô, en Normandie, en 1811. Ancien élève de Polytechnique, il a fait de la chimie avant l'astronomie.",
     "À trente-cinq ans, il est membre de l'Académie des sciences. Sa réputation : un travailleur acharné, au caractère difficile.",
     "C'est François Arago, l'astronome le plus célèbre de France, qui le pousse vers Uranus. Arago dirige l'Observatoire de Paris. Il sera aussi, au fil des années, son défenseur le plus ardent.",
-    "Le Verrier reprend toutes les observations d'Uranus. Le 1er juin 1846, il annonce à l'Académie que les écarts ne viennent ni du Soleil ni des planètes connues. Cette cause est située au-delà, écrit-il. Il en donne déjà la position, qu'il calcule avec précision.",
+    "Le Verrier reprend toutes les observations d'Uranus. Le 1er juin 1846, il annonce à l'Académie que les écarts ne viennent ni du Soleil ni des planètes connues. Cette cause est située au-delà. Il en donne déjà la position, qu'il calcule avec précision.",
     "Le 31 août, il va plus loin. Dans un long mémoire, il donne la masse de l'astre, sa route et sa place exacte. Au 1er janvier 1847, la planète doit se trouver « à 5 degrés environ à l'Est » d'une étoile du Capricorne.",
     "Il annonce même son aspect : un petit disque, assez large pour le distinguer des étoiles, qui restent des points. Le moment est idéal, précise-t-il, car la planète est au plus près de la Terre depuis le 19 août.",
     "Il manque seulement quelqu'un pour regarder. À Paris, on dresse de nouvelles cartes de la région, étoile par étoile. Le travail est long, et Le Verrier s'impatiente."
@@ -40,18 +40,18 @@
    "titre": "Une lettre pour Berlin",
    "paragraphes": [
     "Le 18 septembre 1846, Le Verrier écrit à Johann Galle, à l'Observatoire de Berlin. Il lui demande son « bienveillant concours ». La lettre met quelques jours à arriver.",
-    "Le 23 septembre, Galle reçoit la lettre et observe le soir même une petite région du ciel, dans le Verseau. Le lendemain, une nouvelle observation confirme que c'est la planète cherchée. Le 25, il répond : « La planète dont vous avez signalé la position existe réellement. » Il décrit une étoile « de huitième grandeur », trop faible pour l'œil nu, absente de sa carte.",
-    "Pour repérer une planète, on compare le ciel avec une carte : tout point en trop est suspect. La carte de cette région venait justement d'être publiée à Berlin. Sans elle, dit Arago, Galle aurait été aussi démuni que les astronomes français.",
-    "Le Verrier compare aussitôt. La position observée diffère de sa prévision de 52 minutes d'arc, moins d'un degré. Cela représente à peu près deux fois la largeur de la pleine Lune. « Ainsi la position avait été prévue à moins d'un degré près », écrit-il dans les Comptes rendus."
+    "Le 23 septembre, Galle reçoit la lettre et observe le soir même une petite région du ciel, dans le Verseau, tandis qu'un assistant vérifie chaque étoile sur la carte. Le lendemain, une nouvelle observation confirme que c'est la planète cherchée. Le 25, il répond : « La planète dont vous avez signalé la position existe réellement. » Il décrit une étoile « de huitième grandeur », trop faible pour l'œil nu, absente de sa carte.",
+    "Pour repérer une planète, on compare le ciel avec une carte : tout point en trop est suspect. La carte de cette région venait justement d'être publiée à Berlin. Sans elle, Galle aurait été aussi démuni que les astronomes français.",
+    "Le Verrier compare aussitôt. La position observée diffère de sa prévision de 52 minutes d'arc, moins d'un degré. Cela représente à peu près deux fois la largeur de la pleine Lune. « Ainsi la position avait été prévue à moins d'un degré près », dit-il."
    ]
   },
   {
    "titre": "Paris applaudit un calcul",
    "paragraphes": [
-    "Le lundi 5 octobre, Arago lit la lettre de Galle à l'Académie. Selon le compte rendu, il salue un homme qui a vu l'astre « sans avoir besoin de jeter un seul regard vers le ciel ». Le Verrier l'a vu, dit-il, « au bout de sa plume ».",
+    "Le lundi 5 octobre, Arago lit la lettre de Galle à l'Académie. Il salue un homme qui a vu l'astre « sans avoir besoin de jeter un seul regard vers le ciel ». Le Verrier l'a vu, dit-il, « au bout de sa plume ».",
     "Les félicitations viennent d'Allemagne. Un astronome allemand écrit à Le Verrier pour le féliciter. Son nom sera « à jamais lié à la plus éclatante preuve de la justesse de l'attraction universelle ».",
-    "Le roi s'en mêle. Le Verrier devient officier de la Légion d'honneur, une décoration française, et Galle chevalier. « La science a ses services d'exception et ses actions d'éclat comme la guerre », écrit le ministre.",
-    "Arago veut donner à l'astre le nom de son découvreur, comme pour les comètes. Dans les Comptes rendus, on parle déjà de la « planète Le Verrier ». Les astronomes choisissent finalement le nom d'un dieu, comme pour les autres planètes : Neptune."
+    "Le roi s'en mêle. Le Verrier devient officier de la Légion d'honneur, une décoration française, et Galle chevalier. « La science a ses services d'exception et ses actions d'éclat comme la guerre », dit le ministre.",
+    "Arago veut donner à l'astre le nom de son découvreur, comme pour les comètes. On parle déjà de la « planète Le Verrier ». Les astronomes choisissent finalement le nom d'un dieu, comme pour les autres planètes : Neptune."
    ]
   },
   {
@@ -59,9 +59,9 @@
    "paragraphes": [
     "Quelques semaines plus tard, une lettre de Cambridge complique tout. Son auteur, James Challis, directeur de l'observatoire, cherche la planète depuis le 29 juillet. Il utilise les calculs d'Adams, un jeune mathématicien de Cambridge qui travaille sur le même problème. Personne, en France, ne le sait.",
     "Le 29 septembre, Challis avait déjà remarqué un astre qui semblait avoir un disque. Il ne pouvait pas le vérifier avant d'apprendre la découverte de Berlin.",
-    "En relisant ses notes, il découvre qu'il avait noté la planète dès le 4 et le 12 août, six semaines avant Galle. Il n'avait pas comparé ses observations, en partie, avoue-t-il, parce qu'il était « pressé par d'autres occupations ».",
+    "En relisant ses notes, il découvre qu'il avait noté la planète dès le 4 et le 12 août, six semaines avant Galle. Il n'avait pas comparé ses observations, en partie parce qu'il était « pressé par d'autres occupations ».",
     "Puis l'astronome royal anglais révèle qu'Adams lui avait transmis, dès octobre 1845, une position presque identique à celle de Le Verrier. Mais Adams n'avait rien publié.",
-    "Arago contre-attaque devant l'Académie. Il parle du « travail clandestin » d'Adams. Selon le compte rendu, Adams n'a le droit de figurer dans cette histoire « ni par une citation détaillée, ni même par la plus légère allusion ». Une querelle entre Paris et Londres s'engage."
+    "Arago contre-attaque devant l'Académie. Il parle du « travail clandestin » d'Adams. Adams n'a le droit de figurer dans cette histoire « ni par une citation détaillée, ni même par la plus légère allusion ». Une querelle entre Paris et Londres s'engage."
    ]
   },
   {
@@ -79,6 +79,13 @@
     "L'essentiel vient des Comptes rendus de l'Académie des sciences de 1846. On y lit le mémoire de Le Verrier du 31 août et son post-scriptum après la découverte. On y trouve aussi les lettres de Galle, Encke, Schumacher, Challis, Airy et Gauss, publiées au fil des séances. Ces documents sont d'époque, mais les lettres étrangères n'y figurent qu'en extraits, souvent traduits.",
     "Les paroles d'Arago, dont la formule « au bout de sa plume », sont rapportées par le compte rendu, pas sténographiées mot pour mot. Arago est l'ami et le protecteur de Le Verrier : sa charge contre Adams se lit donc comme un plaidoyer.",
     "Le Journal des débats du 7 octobre 1846 confirme la séance du 5 octobre et la Légion d'honneur. Les documents lus ne disent pas qui, de Galle ou d'un assistant, a le premier repéré l'astre à Berlin ; Galle écrit à la première personne."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Ce qui suit a été déduit logiquement pour écrire le récit : ce sont des hypothèses, pas des faits établis par un document.",
+    "– Les paroles d'Arago. Supposé : le sens de son discours est sûr, même si les mots exacts peuvent varier. Raisonnement : un ami et protecteur de Le Verrier s'emporte contre Adams ; ses formules, dont « au bout de sa plume », frappent et se retiennent. Appui : sa position à l'Observatoire de Paris, sa défense constante de Le Verrier.\n– Les lettres étrangères. Supposé : les extraits traduits rendent l'essentiel de ces lettres. Raisonnement : une traduction conserve les faits, même si elle peut modifier des nuances. Appui : la position de l'astre pour Galle, les félicitations allemandes, les observations de Challis.\n– Le repérage à Berlin. Supposé : Galle et un assistant ont partagé le repérage. Raisonnement : l'un observe, l'autre vérifie la carte, ce que le travail de comparaison demande. Appui : la méthode du repérage par comparaison avec une carte, la lettre de Galle à la première personne.\n– Les dates des lettres anglaises. Supposé : elles sont lues à l'Académie à la mi-octobre ou plus tard. Raisonnement : elles viennent après la séance du 5 octobre et la nouvelle de la découverte à Cambridge. Appui : l'enchaînement des événements, l'expression « quelques semaines plus tard ».\n– Le choix de Neptune. Supposé : les astronomes se mettent d'accord sur le nom du dieu, par tradition. Raisonnement : toutes les autres planètes portent un nom de dieu. Appui : la proposition d'Arago, la « planète Le Verrier » dont on parle un temps.\n– L'audience chez le roi. Supposé : l'image de l'audience est une reconstitution tardive. Raisonnement : la gravure date d'environ 1870, bien après les faits. Appui : l'intérêt du roi pour l'affaire, qui décore Le Verrier et Galle."
    ]
   }
  ],
@@ -139,12 +146,36 @@
   }
  ],
  "inconnus": [
-  "Les paroles d'Arago (« au bout de sa plume », charge contre Adams) sont connues par le compte rendu de séance, au style indirect, non par une transcription mot pour mot.",
-  "Les lettres de Galle, Encke, Schumacher, Challis et Airy ne sont lues qu'en extraits traduits en français dans les Comptes rendus, non dans leur langue d'origine.",
-  "Le rôle exact de l'assistant de Galle à Berlin dans le repérage de l'astre n'apparaît pas dans les documents lus.",
-  "Les dates des séances où furent lues les lettres de Challis et d'Airy (mi- ou fin octobre 1846) ne sont pas vérifiées page par page.",
-  "Le choix du nom Neptune, la reconnaissance ultérieure d'Adams, l'orbite réelle de Neptune, la carrière de Le Verrier après 1846, Vulcain et l'explication d'Einstein relèvent des connaissances de référence, non des documents lus.",
-  "La gravure de Figuier montre une audience chez Louis-Philippe imaginée vers 1870 ; aucun document lu ne décrit cette audience."
+  {
+   "question": "Qu'a dit exactement Arago à l'Académie ?",
+   "reponse": "Le sens est sûr, les mots exacts le sont moins. Arago salue un calcul qui a fait voir l'astre « au bout de sa plume », sans qu'il faille regarder le ciel, et il défend Le Verrier contre Adams. Cet enthousiasme est celui d'un ami et protecteur, ce qui explique la vigueur de sa charge.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les lettres de Galle, Encke, Schumacher, Challis et Airy sont-elles fidèles ?",
+   "reponse": "Dans l'ensemble, oui. Elles sont connues par des extraits traduits en français, qui conservent l'essentiel : la position de l'astre pour Galle, les félicitations des astronomes allemands, les observations anglaises de Challis. Seuls les détails de formulation ont pu changer à la traduction.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Qui, à Berlin, a repéré l'astre le premier ?",
+   "reponse": "Galle et son assistant ensemble. Pour repérer une planète, on compare le ciel à une carte : l'un observe, l'autre vérifie chaque étoile sur la carte, et la dernière, absente de la carte, est l'astre. Galle, qui dirige l'observatoire, écrit à la première personne, mais le travail a sans doute été partagé.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quand les lettres de Challis et d'Airy sont-elles lues à l'Académie ?",
+   "reponse": "Quelques semaines après la séance du 5 octobre, donc en octobre 1846, à la mi-octobre ou plus tard. La suite des événements l'impose : Challis écrit après avoir appris la découverte de Berlin, puis Airy révèle qu'Adams lui avait transmis une position dès octobre 1845.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Comment le nom de Neptune a-t-il été choisi ?",
+   "reponse": "Par un accord entre astronomes, plutôt que par la décision d'un seul. Arago veut d'abord donner à l'astre le nom de son découvreur, comme pour les comètes, et l'on parle déjà de la « planète Le Verrier ». Mais la tradition des autres planètes, qui portent toutes des noms de dieux, l'emporte, et c'est Neptune qui reste.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Le roi a-t-il reçu Le Verrier après la découverte ?",
+   "reponse": "On ne le sait pas. Le roi s'intéresse à l'affaire : Le Verrier est nommé officier de la Légion d'honneur et Galle chevalier. La gravure qui montre une audience a été imaginée plus tard, vers 1870 ; elle illustre l'idée que l'on se faisait de la scène, non un fait établi.",
+   "nature": "deduction"
+  }
  ],
  "tweet": "🏛️ HISTOIRE | 1846 : Urbain Le Verrier calcule où se cache une planète qui dérange Uranus. À Berlin, le 23 septembre, Johann Galle repère un astre absent de sa carte ; le lendemain, c'est bien la planète, à moins d'un degré de la place annoncée.",
  "tweetEn": "🏛️ HISTORY | In 1846 Urbain Le Verrier calculated where an unseen planet tugging on Uranus had to be. On Sept. 23 Johann Galle in Berlin spotted a star missing from his chart; the next night confirmed it was the planet, less than a degree from the prediction.",

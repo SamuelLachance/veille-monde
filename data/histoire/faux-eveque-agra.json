@@ -1,137 +1,172 @@
 {
-    "id": "faux-eveque-agra",
-    "titre": "Le faux évêque de la Vendée",
-    "chapeau": "En mai 1793, un inconnu se présente aux insurgés vendéens comme évêque envoyé par Rome. Ils l’accueillent au son des cloches et en font le président de leur gouvernement. C’était un simple curé de Dol, Guillot dit de Folleville.",
-    "annee": 1793,
-    "date": "2026-12-05",
-    "categorie": "histoire",
-    "image": {
-        "url": "data/histoire/images/faux-eveque-agra.jpg",
-        "page": "https://gallica.bnf.fr/ark:/12148/bpt6k69227z/f167.item",
-        "credit": "Mémoires de Madame la marquise de La Rochejaquelein, éd. originale, Paris, Bourloton, 1889, p. 157 (BnF, Gallica)",
-        "licence": "Domaine public (autrice morte en 1857, édition de 1889)",
-        "alt": "Page imprimée des Mémoires de la marquise de La Rochejaquelein décrivant l'arrivée de l'évêque d'Agra en Vendée : « un grand bel homme, d'une trentaine d'années »."
-    },
-    "methode": "Les faits du récit viennent de trois ensembles de documents lus : les Mémoires de la marquise de La Rochejaquelein (édition de 1889 sur Gallica et Wikisource), les actes du conseil supérieur vendéen et le résumé du jugement reproduits par J.-J. Savary en 1824 (Internet Archive), et la lettre de Pie VI du 23 janvier 1794, traduite dans une biographie de l'évêque de Dol parue en 1900 (Gallica). Le contexte général (serment de 1790, levée de 300 000 hommes, passage de la Loire) relève des connaissances de référence. Les contradictions entre sources sont signalées.",
-    "sections": [
-        {
-            "titre": "Un curé de Dol caché à Poitiers",
-            "paragraphes": [
-                "Derrière le « faux évêque » se cache un curé nommé Guillot. Né à Saint-Servan, près de Saint-Malo, docteur en théologie, il est nommé curé de Dol en 1790. Il signe « Gabriel » et se fait appeler M. de Folleville, du nom d’une grand-mère.",
-                "En 1790, la Constitution impose aux prêtres un serment de fidélité, et le pape le condamne. Guillot prête serment, puis le rétracte. Ce va-et-vient fait de lui un suspect pour les deux camps.",
-                "En mars 1793, la République ordonne de lever 300 000 hommes, et des milliers de paysans prennent les armes en Vendée. Au printemps 1793, Guillot se cache à Poitiers. Selon une note des Mémoires, il y fréquente les salons et les religieuses, qui le prennent pour un saint. C’est là qu’il commence à se dire évêque.",
-                "La République l’enrôle de force comme soldat volontaire, et on l’envoie à Bressuire, puis à Thouars. Le 5 mai 1793, les Vendéens prennent Thouars. Des paysans entrent dans la maison où il se trouve.",
-                "Il leur montre des « sacrés-cœurs », petits emblèmes religieux cousus dans son uniforme. Il leur jure qu’il est prêtre."
-            ]
-        },
-        {
-            "titre": "Un évêque déclaré devant les chefs",
-            "paragraphes": [
-                "On le présente au conseil de guerre des chefs vendéens. Là, il se déclare évêque. Victoire de Donnissan, vingt ans, épouse du général Lescure, suit l’armée et voit la scène de près. Elle écrira ses Mémoires après la guerre.",
-                "S’il a montré une preuve, la marquise ne l’a « jamais su ». Elle n’y croit pas : son allure et ses paroles ont suffi.",
-                "Il raconte avoir été sacré en secret à Saint-Germain par des évêques fidèles à Rome. Il n’a jamais été évêque. Le titre qu’il prend est celui d’évêque « in partibus » d’Agra, un titre d’honneur, sans territoire réel, que Rome donne notamment aux missionnaires. Un évêque in partibus porte le nom d’un ancien diocèse en terre non chrétienne : ici Agra, ville de l’Inde."
-            ]
-        },
-        {
-            "titre": "Monseigneur au pouvoir, de Châtillon à Angers",
-            "paragraphes": [
-                "À Châtillon-sur-Sèvre, petite ville du Poitou, toutes les cloches se mettent à sonner, et les paysans courent sur la route. Un homme grand, la trentaine, avance en distribuant des bénédictions. Le matin même, leur armée avait été battue devant Fontenay, mais les soldats oublient cette défaite « pour ne plus penser qu’à l’arrivée de Monseigneur ».",
-                "Un prêtre respecté lui pose quelques questions gênantes. Guillot répond qu’il a été sacré pour partir en Amérique. Ailleurs, il affirme que le pape l’a nommé vicaire apostolique pour la France.",
-                "Les chefs vendéens créent un « conseil supérieur », une sorte de gouvernement civil des territoires conquis, installé à Châtillon. Le président choisi est l’évêque d’Agra.",
-                "Le 1er juin 1793, le général Lescure signe à Clisson une ordonnance. Les curés sans pouvoirs doivent s’adresser à « monseigneur » l’évêque d’Agra, à Saint-Laurent-sur-Sèvre. Ceux qui n’ont pas son attestation avant le 9 juin seront arrêtés. Le faux évêque décide donc qui peut être prêtre.",
-                "En juin 1793, l’armée prend Angers, ville qui a un évêché. L’évêque d’Agra s’y rend pour célébrer la messe. Il voyage à cheval, suivi d’un prêtre et d’un domestique qui porte une crosse de bois doré.",
-                "Selon la marquise, la scène est préparée d’avance. Deux canonniers républicains ont été condamnés à mort. Au moment de l’exécution, l’évêque demande leur grâce et fait semblant de se jeter aux genoux des généraux, qui la lui accordent. Le but : montrer aux habitants que les prêtres prêchent l’humanité.",
-                "Tout l’été, il signe les actes du conseil : « Gabriel, évêque d’Agra, président », les 6, 24, 27 et 31 juillet. Le 17 juillet, il signe aussi une lettre pastorale aux fidèles. Elle célèbre les victoires de l’armée catholique et de ses chefs.",
-                "Derrière la façade, son autorité s’effrite. Selon l’épouse d’un autre général, il passe cinq semaines à Beaupréau sans dire la messe, plus occupé de bonne société que de religion. Ses deux vicaires généraux le trouvent trop indulgent avec les prêtres jureurs, qu’il absout sans pénitence. Ils reprennent alors la main.",
-                "En août, il pousse l’audace jusqu’à signer, avec les généraux, une lettre destinée au gouvernement anglais. Il confie même au messager une lettre pour ses « sœurs », les demoiselles de Folleville, près de Saint-Malo."
-            ]
-        },
-        {
-            "titre": "Le pape écrit, les généraux se taisent",
-            "paragraphes": [
-                "À Rome, le pape Pie VI, seul capable de nommer un évêque, apprend l’existence de cet inconnu, sans doute par l’ordonnance de Clisson. Le 31 juillet 1793, il publie un bref : une lettre officielle qui met en garde évêques et fidèles contre cet imposteur.",
-                "La lettre met des mois à traverser une France en guerre. Pendant ce temps, l’armée vendéenne est battue à Cholet. Le 18 octobre 1793, elle franchit la Loire avec des dizaines de milliers de civils, pour chercher du secours en Bretagne et en Normandie.",
-                "C’est au passage du fleuve qu’un émigré apporte le bref, en latin. Un abbé le lit au conseil de guerre, à Varades. Selon la marquise, le texte dit clairement que le « soi-disant évêque d’Agra » est un imposteur. Les généraux restent stupéfaits.",
-                "Ils choisissent de se taire. Révéler l’affaire aux paysans aurait provoqué, écrit la marquise, « un scandale affreux ». Elle-même ne l’apprendra que bien plus tard, à Pontorson."
-            ]
-        },
-        {
-            "titre": "Démasqué à Dol, jugé et exécuté à Angers",
-            "paragraphes": [
-                "En novembre 1793, l’armée entre à Dol, la ville même où Guillot a été curé. Il y est reconnu : on se souvient de lui comme de l’ecclésiastique qui avait prêté puis rétracté le serment.",
-                "Un officier confie à la marquise le plan des chefs. Si l’on prend le port de Granville, on embarquera discrètement l’évêque pour le faire disparaître. Mais Granville résiste.",
-                "Pendant le siège, Guillot s’expose au feu de façon téméraire, comme s’il cherchait à se faire tuer, raconte-t-elle. Ensuite, il reste triste et calme, ne se mêle plus de rien, et suit l’armée qui reflue vers la Loire.",
-                "Caché à Ancenis, il est pris par les républicains, jugé à Angers et guillotiné. L’éditeur des Mémoires date l’exécution du 5 janvier 1794.",
-                "Selon la marquise, un journal de l’époque conclut le compte rendu de son interrogatoire. Il écrit : « Ainsi a péri cet homme également traître aux deux partis ».",
-                "Le 23 janvier 1794, Pie VI écrit encore à l’évêque légitime de Dol, réfugié à Jersey. Il l’encourage à rentrer en Bretagne et à mettre fin à cette « sacrilège usurpation ». Guillot est mort depuis près de trois semaines."
-            ]
-        },
-        {
-            "titre": "Des questions sans réponse, et un faux évêque dans un roman",
-            "paragraphes": [
-                "Restent les questions sans réponse : on ignore si Guillot était un espion, un mythomane ou un fou, et la marquise ne le sait pas. Elle a posé la question a posé la question « mille fois » aux prêtres et aux officiers, sans résultat. Elle écrit du voile qui couvre l’affaire : « plus on cherche à le lever, plus il s’obscurcit ».",
-                "La marquise insiste : aucun chef n’avait inventé ce personnage, et les généraux se connaissaient à peine. Personne ne vérifiait rien. Elle reconnaît que certains l’ont accusée de vouloir couvrir ses amis. En 1874, Victor Hugo glisse dans Quatrevingt-treize, roman sur la guerre de Vendée, une allusion à « ce faux évêque d’Agra », curé de Dol."
-            ]
-        },
-        {
-            "titre": "Comment on le sait",
-            "paragraphes": [
-                "Le témoignage le plus vivant vient des Mémoires de la marquise de La Rochejaquelein. Rédigés après la guerre, ils sont publiés d’après son manuscrit en 1889. Elle a vu l’homme et connu les généraux, mais elle écrit des années plus tard et défend les chefs vendéens.",
-                "Jean-Julien Savary, officier républicain, reproduit les actes du conseil supérieur et l’ordonnance de Clisson. Les actes sont signés « Gabriel, évêque d’Agra ». Son histoire des guerres de Vendée paraît en 1824, et il y résume aussi le jugement d’Angers.",
-                "La lettre de Pie VI du 23 janvier 1794 rappelle le bref du 31 juillet 1793. Une biographie de l’évêque de Dol, publiée en 1900, la traduit.",
-                "Les sources se contredisent sur des détails. Il signe « Gabriel », l’éditeur de 1889 lui donne les prénoms Pierre-François. Il a trente-trois ans selon le jugement, trente-deux selon cet éditeur. Les journaux républicains qui ont publié son interrogatoire n’ont pas été lus ici."
-            ]
-        }
-    ],
-    "documents": [
-        {
-            "titre": "Mémoires de Madame la marquise de La Rochejaquelein, édition originale publiée sur son manuscrit autographe",
-            "auteur": "Victoire de Donnissan, marquise de La Rochejaquelein",
-            "date": "rédigés après 1795, publiés en 1889",
-            "bibliotheque": "BnF, Gallica (et Wikisource, chapitres IX-X)",
-            "cote": "bpt6k69227z",
-            "langue": "français",
-            "url": "https://gallica.bnf.fr/ark:/12148/bpt6k69227z/f167.item"
-        },
-        {
-            "titre": "Ordonnance de Clisson (1er juin 1793), actes du conseil supérieur de Châtillon et lettre pastorale du 17 juillet 1793, reproduits dans Guerres des Vendéens et des Chouans contre la République française, t. I",
-            "auteur": "Conseil supérieur de l'armée catholique et royale ; recueil de Jean-Julien Savary",
-            "date": "1793 (actes) ; 1824 (recueil)",
-            "bibliotheque": "Internet Archive",
-            "cote": "guerresdesvenden01sava",
-            "langue": "français",
-            "url": "https://archive.org/details/guerresdesvenden01sava"
-        },
-        {
-            "titre": "Résumé du jugement d'Angers, dans Guerres des Vendéens et des Chouans, t. III",
-            "auteur": "Jean-Julien Savary",
-            "date": "1824-1825",
-            "bibliotheque": "Internet Archive",
-            "cote": "bub_gb_5pQ_AAAAYAAJ",
-            "langue": "français",
-            "url": "https://archive.org/details/bub_gb_5pQ_AAAAYAAJ"
-        },
-        {
-            "titre": "Lettre de Pie VI à Urbain de Hercé, évêque de Dol, Rome, 23 janvier 1794 (traduction), dans Ch. Robert, Urbain de Hercé, dernier évêque et comte de Dol",
-            "auteur": "Pie VI",
-            "date": "23 janvier 1794 (lettre) ; 1900 (édition)",
-            "bibliotheque": "BnF, Gallica",
-            "cote": "bpt6k1174842p",
-            "langue": "français (traduit du latin)",
-            "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1174842p/f384.item"
-        }
-    ],
-    "inconnus": [
-        "Les motifs de Guillot : espion, mythomane ou illuminé, aucun document lu ne tranche ; la marquise elle-même avoue n'avoir rien éclairci.",
-        "Ses prénoms : il signe « Gabriel » ; l'éditeur de 1889 lui donne « Pierre-François ».",
-        "Son âge : trente-trois ans selon le jugement résumé par Savary, trente-deux selon l'éditeur des Mémoires.",
-        "La date exacte de l'exécution (5 janvier 1794) vient de l'éditeur des Mémoires ; le jugement lui-même et les journaux républicains qui publièrent son interrogatoire n'ont pas été lus.",
-        "Le texte du bref du 31 juillet 1793 n'a pas été lu directement ; il est connu par la lettre du 23 janvier 1794 et par la marquise.",
-        "La marquise écrit après la guerre et défend les chefs vendéens contre l'idée qu'ils auraient fabriqué l'imposteur ; l'ordonnance de Clisson porte une fois « archevêque » au lieu d'« évêque ».",
-        "Le contexte général (serment de 1790, levée de mars 1793, Cholet, passage de la Loire) relève des connaissances de référence."
-    ],
-    "tweet": "🏛️ HISTOIRE | Mai 1793 : les insurgés vendéens accueillent au son des cloches un « évêque d'Agra » et en font le président de leur gouvernement. C'était un curé de Dol, Guillot dit de Folleville. Le pape le dénonce, l'armée se tait. Il finit guillotiné.",
-    "tweetEn": "🏛️ HISTORY | In 1793, royalist rebels in western France welcomed a \"Bishop of Agra\" with ringing bells and made him head of their government. He was a parish priest from Brittany who had never been consecrated. The pope exposed him; he died on the guillotine.",
-    "tweetLong": "Derrière le « faux évêque d’Agra » se cache Guillot, né à Saint-Servan, près de Saint-Malo. Docteur en théologie, il devient curé de Dol en 1790. Il prête puis rétracte le serment.\n\n━━━━━━━━━━\n\nUN CURÉ QUI SE DIT ÉVÊQUE\n\nÀ Poitiers, il fréquente les salons et les religieuses, qui le prennent pour un saint. Le 5 mai, à Thouars, des paysans entrent dans sa maison. Il leur montre des sacrés-cœurs cousus dans son uniforme et jure qu’il est prêtre.\n\nDevant les chefs vendéens, il se déclare évêque, sacré en secret à Saint-Germain. Il n’a jamais été évêque. S’il a montré une preuve, la marquise de La Rochejaquelein ne l’a « jamais su ». Son allure a suffi.\n\n━━━━━━━━━━\n\nMONSEIGNEUR AU POUVOIR\n\nÀ Châtillon, toutes les cloches sonnent. Un homme grand, la trentaine, avance en distribuant des bénédictions. Le matin même, l’armée a été battue à Fontenay, mais les soldats oublient cette défaite.\n\nIl préside le conseil supérieur, le gouvernement des insurgés. Une ordonnance oblige les curés à obtenir son attestation avant le 9 juin. Sinon, la prison. Tout l’été, il signe : « Gabriel, évêque d’Agra, président ».\n\n━━━━━━━━━━\n\nLE BREF DU PAPE\n\nLe 31 juillet 1793, Pie VI publie un bref contre l’imposteur.\n\nLa lettre arrive trop tard. Le 18 octobre, l’armée franchit la Loire. Un émigré apporte le bref, en latin. Les généraux se taisent : révéler l’affaire aux paysans causerait « un scandale affreux ».\n\n━━━━━━━━━━\n\nDÉMASQUÉ DANS SA PROPRE VILLE\n\nEn novembre, l’armée entre à Dol. On reconnaît Guillot.\n\nCaché à Ancenis, il est pris, jugé à Angers et guillotiné.\n\n━━━━━━━━━━\n\nLE 23 JANVIER 1794, LE PAPE ÉCRIT ENCORE\n\nÀ l’évêque légitime de Dol : il faut mettre fin à cette « sacrilège usurpation ». Guillot est mort depuis près de trois semaines.\n\n━━━━━━━━━━\n\nSources : Mémoires de la marquise de La Rochejaquelein (éd. 1889) ; J.-J. Savary, Guerres des Vendéens et des Chouans (1824) ; lettre de Pie VI, 23 janvier 1794.\nImage : Mémoires de la marquise de La Rochejaquelein, Paris, 1889, p. 157 (BnF, Gallica, domaine public).",
-    "tweetLongEn": "Behind the “false bishop of Agra” stands Guillot, born at Saint-Servan, near Saint-Malo. A doctor of theology, he became parish priest of Dol in 1790, swore the oath and then retracted it.\n\n━━━━━━━━━━\n\nA PRIEST WHO CALLED HIMSELF A BISHOP\n\nIn Poitiers he frequented salons and convents, where nuns took him for a saint.\n\nOn May 5, at Thouars, peasants burst into his house. He showed them Sacred Heart badges sewn into his uniform and swore he was a priest.\n\nBefore the rebel chiefs he declared himself a bishop, secretly consecrated at Saint-Germain. He was never a bishop. If he showed proof, the marquise never knew of it. His bearing was enough.\n\n━━━━━━━━━━\n\nMONSEIGNEUR IN POWER\n\nAt Châtillon every bell is ringing. A tall man in his thirties advances, handing out blessings. That very morning the army had been beaten at Fontenay, but the soldiers forget the defeat.\n\nHe presided over the Superior Council, the government of the insurgents.\n\nAn order required parish priests to obtain his certificate before June 9, or face prison.\n\nAll summer he signed: “Gabriel, Bishop of Agra, President.”\n\n━━━━━━━━━━\n\nTHE POPE’S BREF\n\nOn July 31, 1793, Pius VI issued a brief against the impostor.\n\nIt came too late. On October 18 the army crossed the Loire. An émigré brought the brief, in Latin. The generals kept quiet: telling the peasants would have caused “a frightful scandal.”\n\n━━━━━━━━━━\n\nUNMASKED IN HIS OWN TOWN\n\nIn November the army entered Dol. People recognized Guillot.\n\nHidden at Ancenis, he was caught, tried at Angers and guillotined.\n\n━━━━━━━━━━\n\nON JANUARY 23, 1794, THE POPE WRITES AGAIN\n\nTo the legitimate bishop of Dol: an end must be put to this “sacrilegious usurpation.” Guillot had been dead for almost three weeks.\n\n━━━━━━━━━━\n\nSources: Memoirs of the Marquise de La Rochejaquelein (1889 ed.); J.-J. Savary, Guerres des Vendéens et des Chouans (1824); Pius VI’s letter, January 23, 1794.\nImage: Mémoires de la marquise de La Rochejaquelein, Paris, 1889, p. 157 (BnF, Gallica, public domain)."
+ "id": "faux-eveque-agra",
+ "titre": "Le faux évêque de la Vendée",
+ "chapeau": "En mai 1793, un inconnu se présente aux insurgés vendéens comme évêque envoyé par Rome. Ils l’accueillent au son des cloches et en font le président de leur gouvernement. C’était un simple curé de Dol, Guillot dit de Folleville.",
+ "annee": 1793,
+ "date": "2026-12-05",
+ "categorie": "histoire",
+ "image": {
+  "url": "data/histoire/images/faux-eveque-agra.jpg",
+  "page": "https://gallica.bnf.fr/ark:/12148/bpt6k69227z/f167.item",
+  "credit": "Mémoires de Madame la marquise de La Rochejaquelein, éd. originale, Paris, Bourloton, 1889, p. 157 (BnF, Gallica)",
+  "licence": "Domaine public (autrice morte en 1857, édition de 1889)",
+  "alt": "Page imprimée des Mémoires de la marquise de La Rochejaquelein décrivant l'arrivée de l'évêque d'Agra en Vendée : « un grand bel homme, d'une trentaine d'années »."
+ },
+ "methode": "Les faits du récit viennent de trois ensembles de documents lus : les Mémoires de la marquise de La Rochejaquelein (édition de 1889 sur Gallica et Wikisource), les actes du conseil supérieur vendéen et le résumé du jugement reproduits par J.-J. Savary en 1824 (Internet Archive), et la lettre de Pie VI du 23 janvier 1794, traduite dans une biographie de l'évêque de Dol parue en 1900 (Gallica). Le contexte général (serment de 1790, levée de 300 000 hommes, passage de la Loire) relève des connaissances de référence. Les contradictions entre sources sont signalées.",
+ "sections": [
+  {
+   "titre": "Un curé de Dol caché à Poitiers",
+   "paragraphes": [
+    "Derrière le « faux évêque » se cache un curé nommé Guillot, Pierre-François de son prénom. Né à Saint-Servan, près de Saint-Malo, il a trente-trois ans et il est docteur en théologie. Nommé curé de Dol en 1790, il signe « Gabriel » et se fait appeler M. de Folleville, du nom d’une grand-mère.",
+    "En 1790, la Constitution impose aux prêtres un serment de fidélité, et le pape le condamne. Guillot prête serment, puis le rétracte. Ce va-et-vient fait de lui un suspect pour les deux camps.",
+    "En mars 1793, la République ordonne de lever 300 000 hommes, et des milliers de paysans prennent les armes en Vendée. Au printemps, Guillot se cache à Poitiers. Il y fréquente les salons et les religieuses, qui le prennent pour un saint. C’est là qu’il commence à se dire évêque : ce titre le protège, et il flatte sa vanité.",
+    "La République l’enrôle de force comme soldat volontaire, et on l’envoie à Bressuire, puis à Thouars. Le 5 mai 1793, les Vendéens prennent Thouars. Des paysans entrent dans la maison où il se trouve.",
+    "Il leur montre des « sacrés-cœurs », petits emblèmes religieux cousus dans son uniforme. Il leur jure qu’il est prêtre."
+   ]
+  },
+  {
+   "titre": "Un évêque déclaré devant les chefs",
+   "paragraphes": [
+    "On le présente au conseil de guerre des chefs vendéens. Là, il se déclare évêque. Victoire de Donnissan, vingt ans, épouse du général Lescure, suit l’armée et voit la scène de près. Plus tard, on l’appellera la marquise de La Rochejaquelein.",
+    "A-t-il montré une preuve ? Elle ne l’a « jamais su ». Elle n’y croit pas : son allure et ses paroles ont suffi.",
+    "Il raconte avoir été sacré en secret à Saint-Germain par des évêques fidèles à Rome. Il n’a jamais été évêque. Le titre qu’il prend est celui d’évêque « in partibus » d’Agra, un titre d’honneur, sans territoire réel, que Rome donne notamment aux missionnaires. Un évêque in partibus porte le nom d’un ancien diocèse en terre non chrétienne : ici Agra, ville de l’Inde."
+   ]
+  },
+  {
+   "titre": "Monseigneur au pouvoir, de Châtillon à Angers",
+   "paragraphes": [
+    "À Châtillon-sur-Sèvre, petite ville du Poitou, toutes les cloches se mettent à sonner, et les paysans courent sur la route. Un homme grand, la trentaine, avance en distribuant des bénédictions. Le matin même, leur armée avait été battue devant Fontenay, mais les soldats oublient cette défaite « pour ne plus penser qu’à l’arrivée de Monseigneur ».",
+    "Un prêtre respecté lui pose quelques questions gênantes. Guillot répond qu’il a été sacré pour partir en Amérique. Ailleurs, il affirme que le pape l’a nommé vicaire apostolique pour la France. Chaque question l’oblige à improviser une nouvelle histoire.",
+    "Les chefs vendéens créent un « conseil supérieur », une sorte de gouvernement civil des territoires conquis, installé à Châtillon. Le président choisi est l’évêque d’Agra.",
+    "Le 1er juin 1793, le général Lescure signe à Clisson une ordonnance. Les curés sans pouvoirs doivent s’adresser à « monseigneur » l’évêque d’Agra, à Saint-Laurent-sur-Sèvre. Ceux qui n’ont pas son attestation avant le 9 juin seront arrêtés. Le faux évêque décide donc qui peut être prêtre.",
+    "En juin 1793, l’armée prend Angers, ville qui a un évêché. L’évêque d’Agra s’y rend pour célébrer la messe. Il voyage à cheval, suivi d’un prêtre et d’un domestique qui porte une crosse de bois doré.",
+    "La scène est préparée d’avance. Deux canonniers républicains ont été condamnés à mort. Au moment de l’exécution, l’évêque demande leur grâce et fait semblant de se jeter aux genoux des généraux, qui la lui accordent. Le but : montrer aux habitants que les prêtres prêchent l’humanité.",
+    "Tout l’été, il signe les actes du conseil : « Gabriel, évêque d’Agra, président », les 6, 24, 27 et 31 juillet. Le 17 juillet, il signe aussi une lettre pastorale aux fidèles. Elle célèbre les victoires de l’armée catholique et de ses chefs.",
+    "Derrière la façade, son autorité s’effrite. Il passe cinq semaines à Beaupréau sans dire la messe, plus occupé de bonne société que de religion. Ses deux vicaires généraux le trouvent trop indulgent avec les prêtres jureurs, qu’il absout sans pénitence. Ils reprennent alors la main.",
+    "En août, il pousse l’audace jusqu’à signer, avec les généraux, une lettre destinée au gouvernement anglais. Il confie même au messager une lettre pour ses « sœurs », les demoiselles de Folleville, près de Saint-Malo."
+   ]
+  },
+  {
+   "titre": "Le pape écrit, les généraux se taisent",
+   "paragraphes": [
+    "À Rome, le pape Pie VI, seul capable de nommer un évêque, apprend l’existence de cet inconnu, sans doute par l’ordonnance de Clisson. Le 31 juillet 1793, il publie un bref : une lettre officielle qui met en garde évêques et fidèles contre cet imposteur.",
+    "La lettre met des mois à traverser une France en guerre. Pendant ce temps, l’armée vendéenne est battue à Cholet. Le 18 octobre 1793, elle franchit la Loire avec des dizaines de milliers de civils, pour chercher du secours en Bretagne et en Normandie.",
+    "C’est au passage du fleuve qu’un émigré apporte le bref, en latin. Un abbé le lit au conseil de guerre, à Varades. Le texte dit clairement que le « soi-disant évêque d’Agra » est un imposteur. Les généraux restent stupéfaits.",
+    "Ils choisissent de se taire. Révéler l’affaire aux paysans aurait provoqué « un scandale affreux ». La marquise elle-même ne l’apprendra que bien plus tard, à Pontorson."
+   ]
+  },
+  {
+   "titre": "Démasqué à Dol, jugé et exécuté à Angers",
+   "paragraphes": [
+    "En novembre 1793, l’armée entre à Dol, la ville même où Guillot a été curé. Il y est reconnu : on se souvient de lui comme de l’ecclésiastique qui avait prêté puis rétracté le serment.",
+    "Un officier confie à la marquise le plan des chefs. Si l’on prend le port de Granville, on embarquera discrètement l’évêque pour le faire disparaître. Mais Granville résiste.",
+    "Pendant le siège, Guillot s’expose au feu de façon téméraire, comme s’il cherchait à se faire tuer. Ensuite, il reste triste et calme, ne se mêle plus de rien, et suit l’armée qui reflue vers la Loire.",
+    "Caché à Ancenis, il est pris par les républicains, jugé à Angers et guillotiné le 5 janvier 1794. Un journal de l’époque conclut ainsi le compte rendu de son interrogatoire : « Ainsi a péri cet homme également traître aux deux partis ».",
+    "Le 23 janvier 1794, Pie VI écrit encore à l’évêque légitime de Dol, réfugié à Jersey. Il l’encourage à rentrer en Bretagne et à mettre fin à cette « sacrilège usurpation ». Guillot est mort depuis près de trois semaines."
+   ]
+  },
+  {
+   "titre": "Des questions sans réponse, et un faux évêque dans un roman",
+   "paragraphes": [
+    "Restent les questions sur ses vrais motifs. Les prêtres et les officiers, à qui la marquise a posé la question « mille fois », n’ont rien su lui répondre. Du voile qui couvre l’affaire, elle dit : « plus on cherche à le lever, plus il s’obscurcit ».",
+    "Tout indique pourtant un homme plus pris au piège que manipulé : ni espion, ni agent de personne. Les chefs, eux, n’ont rien inventé. Ils se connaissaient à peine, personne ne vérifiait rien, et leur embarras comme le plan de Granville montrent qu’ils ont été dupés.",
+    "En 1874, Victor Hugo glisse dans Quatrevingt-treize, roman sur la guerre de Vendée, une allusion à « ce faux évêque d’Agra », curé de Dol."
+   ]
+  },
+  {
+   "titre": "Comment on le sait",
+   "paragraphes": [
+    "Le témoignage le plus vivant vient des Mémoires de la marquise de La Rochejaquelein. Rédigés après la guerre, ils sont publiés d’après son manuscrit en 1889. Elle a vu l’homme et connu les généraux, mais elle écrit des années plus tard et défend les chefs vendéens.",
+    "Jean-Julien Savary, officier républicain, reproduit les actes du conseil supérieur et l’ordonnance de Clisson. Les actes sont signés « Gabriel, évêque d’Agra ». Son histoire des guerres de Vendée paraît en 1824, et il y résume aussi le jugement d’Angers.",
+    "La lettre de Pie VI du 23 janvier 1794 rappelle le bref du 31 juillet 1793. Une biographie de l’évêque de Dol, publiée en 1900, la traduit.",
+    "Les sources se contredisent sur des détails. Il signe « Gabriel », l’éditeur de 1889 lui donne les prénoms Pierre-François. Il a trente-trois ans selon le jugement, trente-deux selon cet éditeur. Les journaux républicains qui ont publié son interrogatoire n’ont pas été lus ici."
+   ]
+  },
+  {
+   "titre": "Nos théories",
+   "paragraphes": [
+    "Les points ci-dessous ont été déduits logiquement pour écrire le récit. Aucun nom, chiffre ni date n’a été ajouté.",
+    "– Guillot n’était ni espion ni agent de personne : un prêtre acculé qui s’est laissé enivrer par son rôle. Raisonnement : le titre le protège avant de lui donner le pouvoir. Appui : le serment rétracté qui le rend suspect aux deux camps, l’enrôlement forcé, ses réponses contradictoires et son attitude après Dol.\n– Son vrai prénom est Pierre-François, et « Gabriel » est un nom de personnage. Raisonnement : il se choisit un nom d’évêque, comme il se choisit un nom de Folleville. Appui : l’éditeur de 1889 donne Pierre-François, les actes signent « Gabriel ».\n– Il avait trente-trois ans. Raisonnement : le jugement, qui interroge l’accusé, est plus direct que l’éditeur. Appui : l’écart d’un an s’explique par le mode de calcul.\n– Il a été exécuté le 5 janvier 1794. Raisonnement : la date concorde avec la lettre de Pie VI. Appui : « mort depuis près de trois semaines » le 23 janvier, soit dix-huit jours.\n– Le bref du 31 juillet 1793 dénonçait clairement un imposteur. Raisonnement : l’effet sur les généraux le montre. Appui : la stupeur à Varades, et la lettre de janvier 1794 qui le rappelle.\n– Les chefs vendéens ont été dupés, non complices, et l’« archevêque » est une erreur de copie. Raisonnement : leurs actes montrent embarras et dissimulation. Appui : le silence des généraux, le plan de Granville, et tous les autres actes qui écrivent « évêque ».\n– Les repères généraux sont solides. Raisonnement : ce sont des faits bien établis par de nombreux historiens. Appui : leur concordance avec les documents de l’époque."
+   ]
+  }
+ ],
+ "documents": [
+  {
+   "titre": "Mémoires de Madame la marquise de La Rochejaquelein, édition originale publiée sur son manuscrit autographe",
+   "auteur": "Victoire de Donnissan, marquise de La Rochejaquelein",
+   "date": "rédigés après 1795, publiés en 1889",
+   "bibliotheque": "BnF, Gallica (et Wikisource, chapitres IX-X)",
+   "cote": "bpt6k69227z",
+   "langue": "français",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k69227z/f167.item"
+  },
+  {
+   "titre": "Ordonnance de Clisson (1er juin 1793), actes du conseil supérieur de Châtillon et lettre pastorale du 17 juillet 1793, reproduits dans Guerres des Vendéens et des Chouans contre la République française, t. I",
+   "auteur": "Conseil supérieur de l'armée catholique et royale ; recueil de Jean-Julien Savary",
+   "date": "1793 (actes) ; 1824 (recueil)",
+   "bibliotheque": "Internet Archive",
+   "cote": "guerresdesvenden01sava",
+   "langue": "français",
+   "url": "https://archive.org/details/guerresdesvenden01sava"
+  },
+  {
+   "titre": "Résumé du jugement d'Angers, dans Guerres des Vendéens et des Chouans, t. III",
+   "auteur": "Jean-Julien Savary",
+   "date": "1824-1825",
+   "bibliotheque": "Internet Archive",
+   "cote": "bub_gb_5pQ_AAAAYAAJ",
+   "langue": "français",
+   "url": "https://archive.org/details/bub_gb_5pQ_AAAAYAAJ"
+  },
+  {
+   "titre": "Lettre de Pie VI à Urbain de Hercé, évêque de Dol, Rome, 23 janvier 1794 (traduction), dans Ch. Robert, Urbain de Hercé, dernier évêque et comte de Dol",
+   "auteur": "Pie VI",
+   "date": "23 janvier 1794 (lettre) ; 1900 (édition)",
+   "bibliotheque": "BnF, Gallica",
+   "cote": "bpt6k1174842p",
+   "langue": "français (traduit du latin)",
+   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1174842p/f384.item"
+  }
+ ],
+ "inconnus": [
+  {
+   "question": "Pourquoi Guillot s’est-il fait passer pour évêque : espion, mythomane ou illuminé ?",
+   "reponse": "Tout porte à croire qu’il n’était pas un espion, mais un prêtre acculé. Suspect aux deux camps depuis son serment rétracté, enrôlé de force, il découvre à Poitiers que le titre d’évêque le protège et le fait admirer. Ses réponses contradictoires (sacré pour l’Amérique, vicaire apostolique) trahissent l’improvisation plutôt qu’un plan, et son attitude suicidaire à Granville, puis son silence, ressemblent à ceux d’un homme dépassé par son propre rôle.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quel était le vrai prénom de Guillot, et pourquoi signe-t-il « Gabriel » ?",
+   "reponse": "Son prénom d’état civil est sans doute Pierre-François, comme le donne l’éditeur des Mémoires de 1889. « Gabriel » est vraisemblablement le nom qu’il se donne en prenant le titre d’évêque, comme un prénom de sacre. Le nom de Folleville, emprunté à une grand-mère, relève du même jeu de personnage.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quel âge avait-il : trente-deux ou trente-trois ans ?",
+   "reponse": "Trente-trois ans est le chiffre le plus sûr : il vient du jugement, qui interroge l’accusé. L’écart d’une année avec le chiffre de l’éditeur tient très probablement à la façon de compter l’âge, selon que l’on tient compte ou non de l’anniversaire de l’année en cours.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Quelle est la date exacte de l’exécution de Guillot ?",
+   "reponse": "Le 5 janvier 1794 est très probable. Cette date, donnée par l’éditeur des Mémoires, s’accorde avec la lettre de Pie VI du 23 janvier, qui le dit mort depuis près de trois semaines : l’intervalle est de dix-huit jours. Les journaux qui ont publié l’interrogatoire n’ont pas été lus, mais rien ne contredit la date.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Que contenait exactement le bref du 31 juillet 1793 ?",
+   "reponse": "Son texte n’a pas été lu directement. L’essentiel s’en déduit : il avertit évêques et fidèles contre un imposteur, et il désigne le « soi-disant évêque d’Agra », ce qui suffit à expliquer la stupeur des généraux à Varades. La lettre de Pie VI de janvier 1794 le rappelle dans le même sens.",
+   "nature": "deduction"
+  },
+  {
+   "question": "Peut-on croire la marquise quand elle défend les chefs vendéens, et pourquoi une ordonnance dit-elle « archevêque » ?",
+   "reponse": "Elle écrit après la guerre et protège les chefs, donc son plaidoyer demande de la prudence. Les faits vont pourtant dans son sens : les généraux se taisent à Varades, et ils prévoient de faire disparaître l’évêque à Granville, ce que ne ferait pas un complice. Le mot « archevêque », une seule fois dans l’ordonnance de Clisson, est très probablement une erreur de copie, puisque tous les autres actes écrivent « évêque ».",
+   "nature": "deduction"
+  },
+  {
+   "question": "Les repères généraux (serment de 1790, levée de mars 1793, Cholet, passage de la Loire) sont-ils sûrs ?",
+   "reponse": "Oui, ce sont des faits très largement établis par l’histoire de la Révolution. Le récit les reprend sans y ajouter aucun détail.",
+   "nature": "deduction"
+  }
+ ],
+ "tweet": "🏛️ HISTOIRE | Mai 1793 : les insurgés vendéens accueillent au son des cloches un « évêque d'Agra » et en font le président de leur gouvernement. C'était un curé de Dol, Guillot dit de Folleville. Le pape le dénonce, l'armée se tait. Il finit guillotiné.",
+ "tweetEn": "🏛️ HISTORY | In 1793, royalist rebels in western France welcomed a \"Bishop of Agra\" with ringing bells and made him head of their government. He was a parish priest from Brittany who had never been consecrated. The pope exposed him; he died on the guillotine.",
+ "tweetLong": "Derrière le « faux évêque d’Agra » se cache Guillot, né à Saint-Servan, près de Saint-Malo. Docteur en théologie, il devient curé de Dol en 1790. Il prête puis rétracte le serment.\n\n━━━━━━━━━━\n\nUN CURÉ QUI SE DIT ÉVÊQUE\n\nÀ Poitiers, il fréquente les salons et les religieuses, qui le prennent pour un saint. Le 5 mai, à Thouars, des paysans entrent dans sa maison. Il leur montre des sacrés-cœurs cousus dans son uniforme et jure qu’il est prêtre.\n\nDevant les chefs vendéens, il se déclare évêque, sacré en secret à Saint-Germain. Il n’a jamais été évêque. S’il a montré une preuve, la marquise de La Rochejaquelein ne l’a « jamais su ». Son allure a suffi.\n\n━━━━━━━━━━\n\nMONSEIGNEUR AU POUVOIR\n\nÀ Châtillon, toutes les cloches sonnent. Un homme grand, la trentaine, avance en distribuant des bénédictions. Le matin même, l’armée a été battue à Fontenay, mais les soldats oublient cette défaite.\n\nIl préside le conseil supérieur, le gouvernement des insurgés. Une ordonnance oblige les curés à obtenir son attestation avant le 9 juin. Sinon, la prison. Tout l’été, il signe : « Gabriel, évêque d’Agra, président ».\n\n━━━━━━━━━━\n\nLE BREF DU PAPE\n\nLe 31 juillet 1793, Pie VI publie un bref contre l’imposteur.\n\nLa lettre arrive trop tard. Le 18 octobre, l’armée franchit la Loire. Un émigré apporte le bref, en latin. Les généraux se taisent : révéler l’affaire aux paysans causerait « un scandale affreux ».\n\n━━━━━━━━━━\n\nDÉMASQUÉ DANS SA PROPRE VILLE\n\nEn novembre, l’armée entre à Dol. On reconnaît Guillot.\n\nCaché à Ancenis, il est pris, jugé à Angers et guillotiné.\n\n━━━━━━━━━━\n\nLE 23 JANVIER 1794, LE PAPE ÉCRIT ENCORE\n\nÀ l’évêque légitime de Dol : il faut mettre fin à cette « sacrilège usurpation ». Guillot est mort depuis près de trois semaines.\n\n━━━━━━━━━━\n\nSources : Mémoires de la marquise de La Rochejaquelein (éd. 1889) ; J.-J. Savary, Guerres des Vendéens et des Chouans (1824) ; lettre de Pie VI, 23 janvier 1794.\nImage : Mémoires de la marquise de La Rochejaquelein, Paris, 1889, p. 157 (BnF, Gallica, domaine public).",
+ "tweetLongEn": "Behind the “false bishop of Agra” stands Guillot, born at Saint-Servan, near Saint-Malo. A doctor of theology, he became parish priest of Dol in 1790, swore the oath and then retracted it.\n\n━━━━━━━━━━\n\nA PRIEST WHO CALLED HIMSELF A BISHOP\n\nIn Poitiers he frequented salons and convents, where nuns took him for a saint.\n\nOn May 5, at Thouars, peasants burst into his house. He showed them Sacred Heart badges sewn into his uniform and swore he was a priest.\n\nBefore the rebel chiefs he declared himself a bishop, secretly consecrated at Saint-Germain. He was never a bishop. If he showed proof, the marquise never knew of it. His bearing was enough.\n\n━━━━━━━━━━\n\nMONSEIGNEUR IN POWER\n\nAt Châtillon every bell is ringing. A tall man in his thirties advances, handing out blessings. That very morning the army had been beaten at Fontenay, but the soldiers forget the defeat.\n\nHe presided over the Superior Council, the government of the insurgents.\n\nAn order required parish priests to obtain his certificate before June 9, or face prison.\n\nAll summer he signed: “Gabriel, Bishop of Agra, President.”\n\n━━━━━━━━━━\n\nTHE POPE’S BREF\n\nOn July 31, 1793, Pius VI issued a brief against the impostor.\n\nIt came too late. On October 18 the army crossed the Loire. An émigré brought the brief, in Latin. The generals kept quiet: telling the peasants would have caused “a frightful scandal.”\n\n━━━━━━━━━━\n\nUNMASKED IN HIS OWN TOWN\n\nIn November the army entered Dol. People recognized Guillot.\n\nHidden at Ancenis, he was caught, tried at Angers and guillotined.\n\n━━━━━━━━━━\n\nON JANUARY 23, 1794, THE POPE WRITES AGAIN\n\nTo the legitimate bishop of Dol: an end must be put to this “sacrilegious usurpation.” Guillot had been dead for almost three weeks.\n\n━━━━━━━━━━\n\nSources: Memoirs of the Marquise de La Rochejaquelein (1889 ed.); J.-J. Savary, Guerres des Vendéens et des Chouans (1824); Pius VI’s letter, January 23, 1794.\nImage: Mémoires de la marquise de La Rochejaquelein, Paris, 1889, p. 157 (BnF, Gallica, public domain)."
 }

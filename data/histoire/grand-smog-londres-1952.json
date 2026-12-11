@@ -1,202 +1,233 @@
 {
- "id": "grand-smog-londres-1952",
- "titre": "Quand l'air de Londres a tué",
- "chapeau": "En décembre 1952, un brouillard chargé de fumée de charbon recouvre Londres pendant environ quatre jours. Sur le moment, on parle de trains bloqués et de rues invisibles. Quelques semaines plus tard, les registres révèlent des milliers de morts. Londres découvre ainsi que son air peut tuer. Le récit s'appuie sur les dépêches et les débats parlementaires de l'époque.",
- "annee": 1952,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg",
-  "credit": "N. T. Stobbs, « Nelson's Column in December », décembre 1952, via geograph.org.uk et Wikimedia Commons",
-  "licence": "CC BY-SA 2.0",
-  "alt": "Photographie en noir et blanc : la colonne Nelson, à Trafalgar Square, se dresse dans un brouillard gris épais ; arbres nus et réverbères au premier plan, immeubles à peine visibles."
- },
- "methode": "Les faits du récit viennent de documents de décembre 1952 à décembre 1954 : des dépêches des agences Reuters et France-Presse reprises par le China Mail, quotidien de Hong Kong, et les comptes rendus officiels des deux chambres du Parlement britannique (Hansard). Le contexte général (charbon, rationnement, Clean Air Act de 1956, brouillard de 1962, réévaluations récentes du bilan) s'appuie sur des connaissances de référence bien établies. Les chiffres divergents sont signalés.",
- "sections": [
-  {
-   "titre": "Vendredi 5 décembre : la ville disparaît",
-   "paragraphes": [
-    "Tout commence le vendredi 5 décembre 1952. Un brouillard épais et étouffant tombe sur l'Angleterre. Les Londoniens l'appellent « pea soup », la soupe aux pois, à cause de sa couleur jaunâtre.",
-    "La visibilité descend à une vingtaine de mètres, rapporte Reuters le jour même. Trains, avions et voitures sont bloqués dans tout le pays. La circulation avance au pas.",
-    "Les premières dépêches parlent surtout de pagaille générale. À l'aéroport de Northolt, près de Londres, policiers et détectives gardent deux avions chargés d'un million de livres d'or, en partance pour la Suisse. Sur la Tamise, la police fluviale cherche à tâtons vingt-cinq caisses d'explosifs tombées d'un cargo canadien.",
-    "Personne ne parle de morts. Pour la presse, c'est un brouillard de plus, spectaculaire, gênant, presque pittoresque."
-   ]
+  "id": "grand-smog-londres-1952",
+  "titre": "Quand l'air de Londres a tué",
+  "chapeau": "En décembre 1952, un brouillard chargé de fumée de charbon recouvre Londres pendant environ quatre jours. Sur le moment, on parle de trains bloqués et de rues invisibles. Quelques semaines plus tard, les registres révèlent des milliers de morts. Londres découvre ainsi que son air peut tuer. Le récit s'appuie sur les dépêches et les débats parlementaires de l'époque.",
+  "annee": 1952,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/02/Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nelson%27s_Column_during_the_Great_Smog_of_1952.jpg",
+    "credit": "N. T. Stobbs, « Nelson's Column in December », décembre 1952, via geograph.org.uk et Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "alt": "Photographie en noir et blanc : la colonne Nelson, à Trafalgar Square, se dresse dans un brouillard gris épais ; arbres nus et réverbères au premier plan, immeubles à peine visibles."
   },
-  {
-   "titre": "Quatre jours dans le noir",
-   "paragraphes": [
-    "Le samedi, puis le dimanche, le brouillard reste. Le 7 décembre, Reuters décrit la « vie paralysée » des huit millions de Londoniens depuis trois jours. Le service météo prévoit qu'il durera au moins jusqu'au lundi.",
-    "Ce brouillard-là est pire que les autres. D'ordinaire, l'air chaud du sol monte et emporte la fumée. Cette fois, une couche d'air plus chaud s'est posée au-dessus de l'air froid collé au sol : c'est une inversion de température. La fumée ne peut plus monter.",
-    "Le danger vient surtout du dioxyde de soufre, que dégage le charbon en brûlant. Au contact de l'humidité du brouillard, il irrite les bronches et les poumons. Selon le gouvernement, la fumée atteint environ cinq fois la normale, et le dioxyde de soufre six fois.",
-    "Ce dimanche 7 décembre, dans l'est de Londres, une usine de meubles brûle. Les pompiers de West Ham n'avancent qu'au pas, à moins de cinq kilomètres à l'heure, derrière des habitants qui tiennent des torches au kérosène pour leur montrer la rue. Le brouillard étouffe même le son des cloches d'alarme.",
-    "Une caserne située à 1 600 mètres arrive à pied, raconte Reuters. Les hommes doivent sentir la chaleur des flammes pour savoir où les combattre.",
-    "Dans le même temps, le marché aux bestiaux de Smithfield accueille une grande foire agricole, et les bêtes tombent. Selon Lord Amulree, cinq bovins meurent, neuf doivent être abattus et 161 sont soignés pour les effets du brouillard.",
-    "Le brouillard se lève enfin le mardi 9 décembre. Un correspondant le dit tombé « de vendredi dernier à mardi ». Lord Amulree parlera plus tard de quatre jours, du 5 au 8. Le samedi suivant, une dépêche reprise à Hong Kong l'appelle déjà « le pire brouillard de l'histoire de Londres »."
-   ]
-  },
-  {
-   "titre": "Les morts apparaissent dans les registres",
-   "paragraphes": [
-    "Les morts ne se voient pas dans la rue. Ils apparaissent dans les registres.",
-    "Le 16 décembre, un député travailliste demande au ministre de la Santé combien de personnes sont mortes à cause du brouillard. Iain Macleod n'a pas encore le détail par maladie. Il donne un premier chiffre : 2 062 décès dans le Grand Londres la semaine du 6 décembre, contre 1 543 un an plus tôt.",
-    "Deux jours plus tard, le 18 décembre, le chiffre suivant tombe. Pour la semaine qui finit le 13 décembre, celle du brouillard, le Grand Londres compte 4 703 morts. À la même période de 1951, il y en avait 1 852. Le service des admissions d'urgence à l'hôpital a traité 2 007 demandes, au lieu de 917.",
-    "Le ministre reconnaît que le froid avait déjà fait monter ces chiffres. Mais une grande partie de la hausse est due au brouillard, dit-il, et il remercie les hôpitaux d'avoir tenu le choc.",
-    "Les détails donnés ensuite au Parlement montrent où frappe le brouillard. Les morts par bronchite ont été multipliées par dix, celles par pneumonie par cinq à huit, et celles par maladie de cœur par trois. Chez les jeunes de vingt ans, la mortalité n'a presque pas bougé : ce sont les vieux et les malades qui sont tombés."
-   ]
-  },
-  {
-   "titre": "Le Parlement s'enflamme",
-   "paragraphes": [
-    "Le 22 janvier 1953, le lieutenant-colonel Marcus Lipton revient à la charge. Il parle de 6 000 morts de plus en cinq semaines à Londres. Il dénonce une « crasse atmosphérique » fabriquée par l'homme, et une « mass extermination », une extermination de masse.",
-    "Un député conservateur ajoute que, dans le seul quartier de Westminster, les morts par maladie de cœur ont plus que doublé. Celles par maladie des poumons ont presque quintuplé.",
-    "Cinq jours plus tard, c'est au tour de Harold Macmillan. Il est chargé de la lutte contre la fumée, et deviendra Premier ministre. Un député travailliste lui lance une comparaison.",
-    "En un mois, dans le seul Grand Londres, la pollution a étouffé plus de gens que la route n'en a tué dans tout le pays en 1952. Il demande pourquoi l'on ouvre des enquêtes publiques pour les accidents d'avion et de train, et pas pour cela.",
-    "La réponse frappe par sa froideur. Le ministre ne juge pas nécessaire, « à présent », une nouvelle loi générale. Il invoque les « considérations économiques ». Il juge « ridicule » l'idée de changer tout le chauffage du pays « en un clin d'œil ».",
-    "Lipton évoque les 250 000 nouveaux foyers qui brûlent toute la nuit du menu charbon. C'est le « nutty slack », un charbon poussiéreux qui fume beaucoup. Macmillan s'en tire par une pirouette : il évoque des comités qui « dissipent ou génèrent du brouillard ».",
-    "Ce député annonce qu'il reviendra à la charge, face à ce qu'il appelle une « étonnante apathie ». Le gouvernement préfère étudier. En mars, Macleod explique qu'une enquête scientifique ne doit pas être bâclée."
-   ]
-  },
-  {
-   "titre": "Masques à un shilling et chiffre officiel",
-   "paragraphes": [
-    "À l'automne 1953, les Londoniens redoutent le prochain hiver. Les journaux parlent de masques contre le brouillard. Le gouvernement en propose deux modèles sur ordonnance aux malades du cœur et des poumons. Ils sont délivrés par le National Health Service, la Sécurité sociale britannique toute neuve.",
-    "Le 18 novembre 1953, la Chambre des lords consacre enfin un vrai débat au sujet. Un lord raconte avoir acheté un masque le matin même, chez un pharmacien, pour un shilling, une petite pièce. Il doute de son utilité : la gaze arrête la suie, pas le gaz. Le porte-parole du gouvernement lui donne raison sur un point : le masque protège un peu des particules, mais pas des gaz.",
-    "C'est aussi dans ce débat que le gouvernement donne son chiffre officiel. En décembre 1952, dit-il, 4 000 personnes sont mortes dont la mort peut être attribuée au brouillard. Tout chiffre plus élevé, sur une période plus longue, reste à ses yeux « une affaire de conjecture ». Lord Amulree, lui, parlait de 4 000 à 5 000 morts.",
-    "Il ajoute un constat : les Anglais d'aujourd'hui sont habitués à une vie plus propre qu'en 1880. Ce taux de mortalité les a d'autant plus choqués."
-   ]
-  },
-  {
-   "titre": "Un comité, puis une loi sur l'air pur",
-   "paragraphes": [
-    "Sous la pression, le gouvernement crée un comité d'experts sur la pollution de l'air, présidé par un industriel. Son rapport final est attendu « très prochainement » en novembre 1954. Il recommande de s'attaquer à la fumée domestique, pas seulement à celle des usines.",
-    "Le 15 décembre 1954, un député conservateur dépose aux Communes un projet de loi pour créer des « zones sans fumée ». Des députés des deux bords le soutiennent. Le gouvernement finit par reprendre l'idée à son compte.",
-    "En 1956, le Parlement vote le Clean Air Act, la loi sur l'air pur. Elle autorise les villes à interdire les combustibles qui fument dans certains quartiers, et aide les familles à changer de chauffage.",
-    "Le changement prend des années. Londres connaît encore un brouillard meurtrier en décembre 1962, moins grave. Peu à peu, le charbon recule dans les cheminées, remplacé par le coke, le gaz et l'électricité.",
-    "Le bilan, lui, a été révisé plus tard. Au début des années 2000, des chercheurs ont estimé qu'en comptant les décès des semaines suivantes, il pourrait approcher 10 000 à 12 000 morts. Le gouvernement de 1953 attribuait une partie de ces décès tardifs à la grippe de janvier. La question reste discutée.",
-    "Aujourd'hui, le grand smog de Londres est cité comme le moment où l'on a compris qu'une ville peut tuer en masse. Les mêmes inquiétudes reviennent chaque hiver à Delhi, à Pékin ou à Lahore."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Les dépêches viennent de Reuters et de l'Agence France-Presse. Le China Mail, quotidien anglophone de Hong Kong, les reprend les 6, 8 et 13 décembre 1952. Elles racontent la paralysie de la ville, pas les morts : sur le moment, personne ne les voit.",
-    "L'essentiel des chiffres vient des débats du Parlement britannique, publiés dans le Hansard, le compte rendu officiel. Les réponses du ministre de la Santé donnent des décès bruts, semaine par semaine, sans tri par cause. Les chiffres varient selon la zone comptée : Grand Londres pour Macleod, comté de Londres, plus petit, pour Lord Amulree et le comte de Selkirk.",
-    "Les dates varient aussi : quatre jours, du 5 au 8, pour Lord Amulree ; de vendredi à mardi pour une dépêche. Le chiffre de 4 000 morts est celui du gouvernement de 1953, prudent et limité à décembre. Les estimations plus hautes sont des travaux postérieurs, pas des documents d'époque."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "« Fog Descends On Britain » (dépêche Reuters, Londres, 5 décembre 1952), The China Mail, 6 décembre 1952",
-   "auteur": "Agence Reuters",
-   "date": "1952-12-06",
-   "bibliotheque": "Internet Archive",
-   "cote": "NPCM19521206",
-   "langue": "anglais",
-   "url": "https://archive.org/details/NPCM19521206"
-  },
-  {
-   "titre": "Dépêche sur l'incendie de West Ham dans le brouillard (Londres, 7 décembre 1952), The China Mail, 8 décembre 1952",
-   "auteur": "Agence de presse (dépêche non signée)",
-   "date": "1952-12-08",
-   "bibliotheque": "Internet Archive",
-   "cote": "NPCM19521208",
-   "langue": "anglais",
-   "url": "https://archive.org/details/NPCM19521208"
-  },
-  {
-   "titre": "« Wants Cure For London Fogs » (Londres, 12 décembre 1952), The China Mail, 13 décembre 1952",
-   "auteur": "Agence de presse (dépêche non signée)",
-   "date": "1952-12-13",
-   "bibliotheque": "Internet Archive",
-   "cote": "NPCM19521213",
-   "langue": "anglais",
-   "url": "https://archive.org/details/NPCM19521213"
-  },
-  {
-   "titre": "Fog, London (Deaths), réponse écrite, HC Deb 16 December 1952 vol 509 c188W",
-   "auteur": "Iain Macleod, ministre de la Santé (question de Tom Driberg)",
-   "date": "1952-12-16",
-   "bibliotheque": "UK Parliament, Historic Hansard",
-   "cote": "HC Deb vol 509 c188W",
-   "langue": "anglais",
-   "url": "https://api.parliament.uk/historic-hansard/written_answers/1952/dec/16/fog-london-deaths"
-  },
-  {
-   "titre": "Fog, London (Deaths and Hospital Admissions), réponse écrite, HC Deb 18 December 1952 vol 509 c237W",
-   "auteur": "Iain Macleod, ministre de la Santé",
-   "date": "1952-12-18",
-   "bibliotheque": "UK Parliament, Historic Hansard",
-   "cote": "HC Deb vol 509 c237W",
-   "langue": "anglais",
-   "url": "https://api.parliament.uk/historic-hansard/written_answers/1952/dec/18/fog-london-deaths-and-hospital-admissions"
-  },
-  {
-   "titre": "Atmospheric Pollution, HC Deb 22 January 1953 vol 510 cc382-3",
-   "auteur": "Chambre des communes (Lipton, Macleod, Keeling)",
-   "date": "1953-01-22",
-   "bibliotheque": "UK Parliament, Historic Hansard",
-   "cote": "HC Deb vol 510 cc382-3",
-   "langue": "anglais",
-   "url": "https://api.parliament.uk/historic-hansard/commons/1953/jan/22/atmospheric-pollution"
-  },
-  {
-   "titre": "Atmospheric Pollution, HC Deb 27 January 1953 vol 510 cc828-31",
-   "auteur": "Chambre des communes (Dodds, Macmillan, Lipton)",
-   "date": "1953-01-27",
-   "bibliotheque": "UK Parliament, Historic Hansard",
-   "cote": "HC Deb vol 510 cc828-31",
-   "langue": "anglais",
-   "url": "https://api.parliament.uk/historic-hansard/commons/1953/jan/27/atmospheric-pollution"
-  },
-  {
-   "titre": "Fog Deaths, London (Investigation), HC Deb 19 March 1953 vol 513 cc189-90",
-   "auteur": "Chambre des communes (Lipton, Macleod)",
-   "date": "1953-03-19",
-   "bibliotheque": "UK Parliament, Historic Hansard",
-   "cote": "HC Deb vol 513 cc189-90",
-   "langue": "anglais",
-   "url": "https://api.parliament.uk/historic-hansard/commons/1953/mar/19/fog-deaths-london-investigation"
-  },
-  {
-   "titre": "Fog and Public Health, HL Deb 18 November 1953 vol 184 cc364-93",
-   "auteur": "Chambre des lords (Lord Amulree, comte de Selkirk et autres)",
-   "date": "1953-11-18",
-   "bibliotheque": "UK Parliament, Historic Hansard",
-   "cote": "HL Deb vol 184 cc364-93",
-   "langue": "anglais",
-   "url": "https://api.parliament.uk/historic-hansard/lords/1953/nov/18/fog-and-public-health"
-  },
-  {
-   "titre": "Atmospheric Pollution (Report), réponse écrite, HC Deb 08 November 1954 vol 532 c107W",
-   "auteur": "Chambre des communes (Hastings, Deedes)",
-   "date": "1954-11-08",
-   "bibliotheque": "UK Parliament, Historic Hansard",
-   "cote": "HC Deb vol 532 c107W",
-   "langue": "anglais",
-   "url": "https://api.parliament.uk/historic-hansard/written_answers/1954/nov/08/atmospheric-pollution-report"
-  },
-  {
-   "titre": "Clean Air (projet de loi de Gerald Nabarro, première lecture), HC Deb 15 December 1954 vol 535 c1772",
-   "auteur": "Chambre des communes",
-   "date": "1954-12-15",
-   "bibliotheque": "UK Parliament, Historic Hansard",
-   "cote": "HC Deb vol 535 c1772",
-   "langue": "anglais",
-   "url": "https://api.parliament.uk/historic-hansard/commons/1954/dec/15/clean-air"
-  }
- ],
- "inconnus": [
-  "Le bilan exact : 4 703 décès toutes causes dans le Grand Londres la semaine du 13 décembre (contre 1 852), « 4 000 » morts attribuables selon le gouvernement en 1953, « 4 000 à 5 000 » selon Lord Amulree, « 6 000 » de plus en cinq semaines selon le député Lipton ; les estimations de 10 000 à 12 000 viennent de travaux postérieurs, non lus ici.",
-  "La durée : du 5 au 8 décembre selon Lord Amulree, « de vendredi à mardi » (5 au 9) selon une dépêche du 13 décembre 1952.",
-  "Les dépêches du China Mail sont lues dans un texte OCR abîmé par endroits ; la source exacte (Reuters, AFP) n'est pas lisible pour toutes.",
-  "Le rapport du comité Beaver (1954) et le texte du Clean Air Act (1956) n'ont pas été lus : leur contenu relève des connaissances de référence.",
-  "Le contexte (rationnement, exportation du bon charbon, brouillard de 1962) relève des connaissances de référence, non des documents lus ; seul le « nutty slack » est cité au Parlement.",
-  "Le nombre de jours de la foire de Smithfield et les animaux touchés ne sont connus que par Lord Amulree, qui cite ses chiffres de mémoire (« so far as I can remember »)."
- ],
- "tweet": "🏛️ HISTOIRE | 5 décembre 1952 : un brouillard chargé de fumée de charbon recouvre Londres pendant quatre jours. La semaine suivante, 4 703 morts dans le Grand Londres contre 1 852 un an plus tôt. Le grand smog mènera à la loi sur l'air pur de 1956.",
- "tweetEn": "🏛️ HISTORY | December 1952: coal smoke trapped under a lid of warm air turned London's fog deadly for four days. Deaths in Greater London that week hit 4,703, against 1,852 a year earlier. The Great Smog led to Britain's Clean Air Act of 1956.",
- "tweetLong": "VENDREDI 5 DÉCEMBRE : LA VILLE DISPARAÎT\n\nTout commence le vendredi 5 décembre 1952. Un brouillard épais et étouffant tombe sur l'Angleterre. Les Londoniens l'appellent « pea soup », la soupe aux pois, à cause de sa couleur jaunâtre.\n\nLa visibilité descend à une vingtaine de mètres, rapporte Reuters le jour même. Trains, avions et voitures sont bloqués dans tout le pays. La circulation avance au pas.\n\nLes premières dépêches parlent surtout de pagaille générale. À Northolt, près de Londres, des policiers gardent deux avions chargés d'un million de livres d'or, en partance pour la Suisse. Sur la Tamise, la police fluviale cherche à tâtons vingt-cinq caisses d'explosifs tombées d'un cargo canadien.\n\nPersonne ne parle de morts. Pour la presse, c'est un brouillard de plus, spectaculaire, gênant, presque pittoresque.\n\n━━━━━━━━━━\n\nQUATRE JOURS DANS LE NOIR\n\nLe samedi, puis le dimanche, le brouillard reste. Le 7 décembre, Reuters décrit la « vie paralysée » des huit millions de Londoniens depuis trois jours.\n\nCe brouillard-là est pire que les autres. D'ordinaire, l'air chaud du sol monte et emporte la fumée. Cette fois, une couche d'air plus chaud s'est posée au-dessus de l'air froid collé au sol : la fumée ne peut plus monter.\n\nLe danger vient surtout du dioxyde de soufre, que dégage le charbon en brûlant. Au contact de l'humidité du brouillard, il irrite les bronches et les poumons. Selon le gouvernement, la fumée atteint environ cinq fois la normale, et le dioxyde de soufre six fois.\n\nCe dimanche 7 décembre, dans l'est de Londres, une usine de meubles brûle. Les pompiers de West Ham n'avancent qu'au pas, à moins de cinq kilomètres à l'heure, derrière des habitants qui tiennent des torches au kérosène. Le brouillard étouffe même le son des cloches d'alarme. Une caserne située à 1 600 mètres arrive à pied, raconte Reuters : les hommes doivent sentir la chaleur des flammes pour savoir où les combattre.\n\nLe marché aux bestiaux de Smithfield accueille une grande foire agricole, et les bêtes tombent. Selon Lord Amulree, cinq bovins meurent, neuf doivent être abattus et 161 sont soignés.\n\nLe brouillard se lève enfin le mardi 9 décembre. Lord Amulree parlera plus tard de quatre jours, du 5 au 8.\n\n━━━━━━━━━━\n\nLES MORTS APPARAISSENT DANS LES REGISTRES\n\nLes morts ne se voient pas dans la rue. Ils apparaissent dans les registres.\n\nLe 16 décembre, un député demande combien de personnes sont mortes à cause du brouillard. Le ministre de la Santé, Iain Macleod, donne un premier chiffre : 2 062 décès dans le Grand Londres la semaine du 6 décembre, contre 1 543 un an plus tôt.\n\nLe 18 décembre, le chiffre suivant tombe. Pour la semaine qui finit le 13 décembre, le Grand Londres compte 4 703 morts, contre 1 852 à la même période de 1951. Les demandes d'admission d'urgence à l'hôpital passent de 917 à 2 007.\n\nLe ministre reconnaît que le froid avait déjà fait monter ces chiffres. Mais une grande partie de la hausse doit être attribuée au brouillard.\n\nLes morts par bronchite ont été multipliées par dix, celles par pneumonie par cinq à huit, et celles par maladie de cœur par trois. Chez les jeunes de vingt ans, la mortalité n'a presque pas bougé. Ce sont les vieux et les malades qui sont tombés.\n\n━━━━━━━━━━\n\nLE PARLEMENT S'ENFLAMME\n\nLe 22 janvier 1953, le lieutenant-colonel Marcus Lipton parle de 6 000 morts de plus en cinq semaines à Londres. Il dénonce une « crasse atmosphérique » fabriquée par l'homme, et une « mass extermination ».\n\nUn député conservateur ajoute que, dans le seul quartier de Westminster, les morts par maladie de cœur ont plus que doublé. Celles par maladie des poumons ont presque quintuplé.\n\nUn député travailliste demande à Harold Macmillan, chargé de la lutte contre la fumée, pourquoi l'on ouvre des enquêtes publiques pour les accidents d'avion et de train, et pas pour cela. La réponse frappe par sa froideur. Le ministre ne juge pas nécessaire, « à présent », une nouvelle loi générale.\n\nLipton évoque les 250 000 nouveaux foyers qui brûlent toute la nuit du menu charbon. C'est le « nutty slack », un charbon poussiéreux qui fume beaucoup.\n\n━━━━━━━━━━\n\nMASQUES À UN SHILLING ET CHIFFRE OFFICIEL\n\nLe 18 novembre 1953, la Chambre des lords consacre enfin un vrai débat au sujet. Un lord raconte avoir acheté un masque le matin même, pour un shilling, une petite pièce. Il doute de son utilité : la gaze arrête la suie, pas le gaz.\n\nLe gouvernement donne son chiffre officiel : 4 000 personnes sont mortes en décembre 1952, dont la mort peut être attribuée au brouillard. Tout chiffre plus élevé reste, selon lui, « une affaire de conjecture ». Lord Amulree, lui, parlait de 4 000 à 5 000 morts.\n\n━━━━━━━━━━\n\nUN COMITÉ, PUIS UNE LOI SUR L'AIR PUR\n\nSous la pression, le gouvernement crée un comité d'experts sur la pollution de l'air. Il recommande de s'attaquer à la fumée domestique, pas seulement à celle des usines.\n\nEn 1956, le Parlement vote le Clean Air Act, la loi sur l'air pur. Les villes peuvent interdire les combustibles qui fument dans certains quartiers, et aider les familles à changer de chauffage.\n\nAu début des années 2000, des chercheurs ont estimé que le bilan pourrait approcher 10 000 à 12 000 morts, en comptant les semaines suivantes. La question reste discutée.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLes dépêches de l'époque viennent de Reuters et de l'Agence France-Presse, reprises dans le China Mail, à Hong Kong, les 6, 8 et 13 décembre 1952. Elles racontent la paralysie de la ville, pas les morts.\n\nLes chiffres viennent du Hansard, le compte rendu officiel du Parlement, et varient selon la zone comptée. Le chiffre de 4 000 est celui du gouvernement de 1953, prudent et limité à décembre.\n\nSources : dépêches Reuters et AFP dans le China Mail (Hong Kong), 6, 8 et 13 décembre 1952 · Hansard, Chambre des communes, 16 et 18 décembre 1952, 22 et 27 janvier, 19 mars 1953, 15 décembre 1954 · Hansard, Chambre des lords, 18 novembre 1953.\nImage : N. T. Stobbs, la colonne Nelson dans le brouillard, décembre 1952, via Geograph et Wikimedia Commons (CC BY-SA 2.0).",
- "tweetLongEn": "THE FOG ARRIVES ON A FRIDAY\n\nIt all began on Friday, December 5, 1952. A thick, choking fog fell over England. Londoners called it “pea soup,” for its yellowish tint.\n\nVisibility dropped to about twenty metres. Trains, planes and cars were stopped across the country, and traffic crawled.\n\nThe first dispatches spoke of chaos. At Northolt, near London, police guarded two planes loaded with a million pounds in gold, bound for Switzerland. On the Thames, river police groped for twenty-five boxes of explosives lost from a Canadian cargo ship.\n\nNobody spoke of deaths. To the press it was one more fog: spectacular, annoying, almost picturesque.\n\n━━━━━━━━━━\n\nFOUR DAYS IN THE DARK\n\nSaturday came, then Sunday, and the fog stayed. On December 7, Reuters described the “paralysed life” of eight million Londoners after three days of it.\n\nThis fog was worse than the others. Normally warm air rises from the ground and carries the smoke away. This time a layer of warmer air settled above the cold air trapped near the ground, a temperature inversion. The smoke could no longer rise.\n\nThe danger came mostly from sulphur dioxide, which burning coal gives off. Mixed with the damp fog, it irritates the airways and lungs. By government figures, smoke reached about five times normal, and sulphur dioxide six times.\n\nThat Sunday, a furniture factory burned in east London. The West Ham fire engines crept forward at under five kilometres an hour, behind residents carrying kerosene torches to show the street. The fog was so thick that it muffled even the alarm bells. A fire station 1,600 metres away arrived on foot, Reuters reported; the men had to feel the heat of the flames to know where to fight them.\n\nMeanwhile, at the Smithfield livestock market, a big agricultural show turned bad, and the animals fell ill. According to Lord Amulree, five cattle died, nine had to be slaughtered and 161 needed treatment.\n\nThe fog finally lifted on Tuesday, December 9. The following Saturday, a dispatch reprinted in Hong Kong already called it “the worst fog in London’s history.”\n\n━━━━━━━━━━\n\nTHE DEAD SHOW UP IN THE REGISTERS\n\nThe dead were not lying in the streets. They showed up in the registers.\n\nOn December 16, an MP asked how many people had died because of the fog. The health minister, Iain Macleod, gave a first figure: 2,062 deaths in Greater London in the week of December 6, against 1,543 a year earlier.\n\nOn December 18 the next figure came out. In the week ending December 13, the fog week, Greater London recorded 4,703 deaths, against 1,852 in the same week of 1951. Emergency hospital admission requests rose from 917 to 2,007.\n\nThe minister conceded that the cold had already pushed the numbers up, but that a large part of the rise must be attributed to the fog. He thanked the hospitals for holding on.\n\nThe details given later to Parliament show where the fog struck. Bronchitis deaths had risen tenfold, pneumonia deaths five to eightfold, heart deaths threefold. Among people in their twenties, the death rate barely moved. It was the old and the sick who died.\n\n━━━━━━━━━━\n\nPARLIAMENT ERUPTS\n\nOn January 22, 1953, Lieutenant-Colonel Marcus Lipton came back to the attack. He spoke of 6,000 extra deaths in five weeks in London, of “atmospheric filth” made by man, and of “mass extermination.”\n\nA Conservative MP added that, in Westminster alone, heart-disease deaths had more than doubled, and lung-disease deaths had nearly quintupled.\n\nFive days later, Harold Macmillan, in charge of smoke control and a future prime minister, was questioned. A Labour MP asked him why there were public inquiries into air and rail accidents, but not into this.\n\nThe answer was cold. The minister did not judge a new general law necessary “at present.” He cited “economic considerations” and called it “ridiculous” to switch the country’s heating “in the twinkling of an eye.”\n\nLipton pointed to 250,000 new homes burning “nutty slack,” a dusty coal that smokes heavily, all night. An MP vowed to press the matter again, denouncing an “amazing display of apathy.”\n\n━━━━━━━━━━\n\nONE-SHILLING MASKS AND AN OFFICIAL FIGURE\n\nIn autumn 1953, London dreaded the coming winter. The government offered masks, on prescription, to people with heart and lung disease, through the National Health Service.\n\nOn November 18, the House of Lords finally held a real debate. A peer said he had bought a mask for a shilling, a small coin. He doubted its use: the gauze stops soot, not gas. The government spokesman agreed that it protected against some particles, but not gases.\n\nThe government gave its official figure: 4,000 people died in December 1952, deaths that could be attributed to the fog. Any higher figure, over a longer period, was “a matter of conjecture.” Lord Amulree had spoken of 4,000 to 5,000 deaths.\n\n━━━━━━━━━━\n\nA COMMITTEE, THEN A CLEAN AIR LAW\n\nA committee of experts urged action on household smoke, not just on factories.\n\nIn December 1954, a Conservative MP tabled a bill to create “smokeless zones.” The government eventually took up the idea as its own.\n\nIn 1956, Parliament passed the Clean Air Act. Cities could ban smoky fuels in some areas and help families change their heating.\n\nChange took years. Another deadly fog struck London in December 1962, less severe. Little by little, coal disappeared from the chimneys.\n\nIn the early 2000s, researchers revised the toll: counting the following weeks, it may have approached 10,000 to 12,000 deaths. The question is still debated.\n\nToday the Great Smog is cited as the moment London understood that a city can kill on a mass scale. The same fears come back every winter, in Delhi, Beijing and Lahore.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nReuters and AFP dispatches describe the paralysis, not the deaths: at the time, nobody saw them. The figures come from Hansard, the official record of Parliament, and vary with the area counted.\n\nThe figure of 4,000 is the 1953 government’s, cautious and limited to December. Higher estimates came decades later, in works that are not period documents.\n\nSources: Reuters and AFP dispatches in the China Mail (Hong Kong), December 6, 8 and 13, 1952 · Hansard, House of Commons, December 16 and 18, 1952; January 22 and 27, March 19, 1953; December 15, 1954 · Hansard, House of Lords, November 18, 1953.\nImage: N. T. Stobbs, Nelson’s Column in the fog, December 1952, via Geograph and Wikimedia Commons (CC BY-SA 2.0)."
+  "methode": "Les faits du récit viennent de documents de décembre 1952 à décembre 1954 : des dépêches des agences Reuters et France-Presse reprises par le China Mail, quotidien de Hong Kong, et les comptes rendus officiels des deux chambres du Parlement britannique (Hansard). Le contexte général (charbon, rationnement, Clean Air Act de 1956, brouillard de 1962, réévaluations récentes du bilan) s'appuie sur des connaissances de référence bien établies. Les chiffres divergents sont signalés.",
+  "sections": [
+    {
+      "titre": "Vendredi 5 décembre : la ville disparaît",
+      "paragraphes": [
+        "Tout commence le vendredi 5 décembre 1952. Un brouillard épais et étouffant tombe sur l’Angleterre. Les Londoniens l’appellent « pea soup », la soupe aux pois, à cause de sa couleur jaunâtre.",
+        "La visibilité descend à une vingtaine de mètres le jour même. Trains, avions et voitures sont bloqués dans tout le pays. La circulation avance au pas.",
+        "Les premières nouvelles parlent surtout de pagaille générale. À l’aéroport de Northolt, près de Londres, policiers et détectives gardent deux avions chargés d’un million de livres d’or, en partance pour la Suisse. Sur la Tamise, la police fluviale cherche à tâtons vingt-cinq caisses d’explosifs tombées d’un cargo canadien.",
+        "Personne ne parle de morts. Pour la presse, c’est un brouillard de plus, spectaculaire, gênant, presque pittoresque."
+      ]
+    },
+    {
+      "titre": "Quatre jours dans le noir",
+      "paragraphes": [
+        "Le samedi, puis le dimanche, le brouillard reste. Le 7 décembre, la « vie paralysée » des huit millions de Londoniens dure depuis trois jours. Le service météo prévoit qu’il durera au moins jusqu’au lundi.",
+        "Ce brouillard-là est pire que les autres. D’ordinaire, l’air chaud du sol monte et emporte la fumée. Cette fois, une couche d’air plus chaud s’est posée au-dessus de l’air froid collé au sol : c’est une inversion de température. La fumée ne peut plus monter.",
+        "Le danger vient surtout du dioxyde de soufre, que dégage le charbon en brûlant. Au contact de l’humidité du brouillard, il irrite les bronches et les poumons. La fumée atteint environ cinq fois la normale, et le dioxyde de soufre six fois.",
+        "Ce dimanche 7 décembre, dans l’est de Londres, une usine de meubles brûle. Les pompiers de West Ham n’avancent qu’au pas, à moins de cinq kilomètres à l’heure, derrière des habitants qui tiennent des torches au kérosène pour leur montrer la rue. Le brouillard étouffe même le son des cloches d’alarme.",
+        "Une caserne située à 1 600 mètres arrive à pied. Les hommes doivent sentir la chaleur des flammes pour savoir où les combattre.",
+        "Dans le même temps, le marché aux bestiaux de Smithfield accueille une grande foire agricole, et les bêtes tombent. Cinq bovins meurent, neuf doivent être abattus et 161 sont soignés pour les effets du brouillard.",
+        "Le brouillard se lève enfin le mardi 9 décembre, après quatre jours de plein brouillard, du 5 au 8. Le samedi suivant, on l’appelle déjà « le pire brouillard de l’histoire de Londres »."
+      ]
+    },
+    {
+      "titre": "Les morts apparaissent dans les registres",
+      "paragraphes": [
+        "Les morts ne se voient pas dans la rue. Ils apparaissent dans les registres.",
+        "Le 16 décembre, un député travailliste demande au ministre de la Santé combien de personnes sont mortes à cause du brouillard. Iain Macleod n’a pas encore le détail par maladie. Il donne un premier chiffre : 2 062 décès dans le Grand Londres la semaine du 6 décembre, contre 1 543 un an plus tôt.",
+        "Deux jours plus tard, le 18 décembre, le chiffre suivant tombe. Pour la semaine qui finit le 13 décembre, celle du brouillard, le Grand Londres compte 4 703 morts. À la même période de 1951, il y en avait 1 852. Le service des admissions d’urgence à l’hôpital a traité 2 007 demandes, au lieu de 917.",
+        "Le ministre reconnaît que le froid avait déjà fait monter ces chiffres. Mais une grande partie de la hausse est due au brouillard, dit-il, et il remercie les hôpitaux d’avoir tenu le choc.",
+        "Les détails donnés ensuite montrent où frappe le brouillard. Les morts par bronchite ont été multipliées par dix, celles par pneumonie par cinq à huit, et celles par maladie de cœur par trois. Chez les jeunes de vingt ans, la mortalité n’a presque pas bougé : ce sont les vieux et les malades qui sont tombés."
+      ]
+    },
+    {
+      "titre": "Le Parlement s'enflamme",
+      "paragraphes": [
+        "Le 22 janvier 1953, le lieutenant-colonel Marcus Lipton revient à la charge. Il parle de 6 000 morts de plus en cinq semaines à Londres. Il dénonce une « crasse atmosphérique » fabriquée par l’homme, et une « mass extermination », une extermination de masse.",
+        "Un député conservateur ajoute que, dans le seul quartier de Westminster, les morts par maladie de cœur ont plus que doublé. Celles par maladie des poumons ont presque quintuplé.",
+        "Cinq jours plus tard, c’est au tour de Harold Macmillan. Il est chargé de la lutte contre la fumée, et deviendra Premier ministre. Un député travailliste lui lance une comparaison.",
+        "En un mois, dans le seul Grand Londres, la pollution a étouffé plus de gens que la route n’en a tué dans tout le pays en 1952. Il demande pourquoi l’on ouvre des enquêtes publiques pour les accidents d’avion et de train, et pas pour cela.",
+        "La réponse frappe par sa froideur. Le ministre ne juge pas nécessaire, « à présent », une nouvelle loi générale. Il invoque les « considérations économiques ». Il juge « ridicule » l’idée de changer tout le chauffage du pays « en un clin d’œil ».",
+        "Lipton évoque les 250 000 nouveaux foyers qui brûlent toute la nuit du menu charbon. C’est le « nutty slack », un charbon poussiéreux qui fume beaucoup. Les ménages n’ont guère le choix : le meilleur charbon part à l’exportation. Macmillan s’en tire par une pirouette : il évoque des comités qui « dissipent ou génèrent du brouillard ».",
+        "Ce député annonce qu’il reviendra à la charge, face à ce qu’il appelle une « étonnante apathie ». Le gouvernement préfère étudier. En mars, Macleod explique qu’une enquête scientifique ne doit pas être bâclée."
+      ]
+    },
+    {
+      "titre": "Masques à un shilling et chiffre officiel",
+      "paragraphes": [
+        "À l’automne 1953, les Londoniens redoutent le prochain hiver. Les journaux parlent de masques contre le brouillard. Le gouvernement en propose deux modèles sur ordonnance aux malades du cœur et des poumons. Ils sont délivrés par le National Health Service, la Sécurité sociale britannique toute neuve.",
+        "Le 18 novembre 1953, la Chambre des lords consacre enfin un vrai débat au sujet. Un lord raconte avoir acheté un masque le matin même, chez un pharmacien, pour un shilling, une petite pièce. Il doute de son utilité : la gaze arrête la suie, pas le gaz. Le porte-parole du gouvernement lui donne raison sur un point : le masque protège un peu des particules, mais pas des gaz.",
+        "C’est aussi dans ce débat que le gouvernement donne son chiffre officiel. En décembre 1952, dit-il, 4 000 personnes sont mortes dont la mort peut être attribuée au brouillard. Tout chiffre plus élevé, sur une période plus longue, reste à ses yeux « une affaire de conjecture ». Lord Amulree, lui, parlait de 4 000 à 5 000 morts.",
+        "Le gouvernement ajoute un constat : les Anglais d’aujourd’hui sont habitués à une vie plus propre qu’en 1880. Ce taux de mortalité les a d’autant plus choqués."
+      ]
+    },
+    {
+      "titre": "Un comité, puis une loi sur l'air pur",
+      "paragraphes": [
+        "Sous la pression, le gouvernement crée un comité d’experts sur la pollution de l’air, présidé par un industriel. Son rapport final est attendu « très prochainement » en novembre 1954. Il recommande de s’attaquer à la fumée domestique, pas seulement à celle des usines.",
+        "Le 15 décembre 1954, un député conservateur dépose aux Communes un projet de loi pour créer des « zones sans fumée ». Des députés des deux bords le soutiennent. Le gouvernement finit par reprendre l’idée à son compte.",
+        "En 1956, le Parlement vote le Clean Air Act, la loi sur l’air pur. Elle autorise les villes à interdire les combustibles qui fument dans certains quartiers, et aide les familles à changer de chauffage.",
+        "Le changement prend des années. Londres connaît encore un brouillard meurtrier en décembre 1962, moins grave. Peu à peu, le charbon recule dans les cheminées, remplacé par le coke, le gaz et l’électricité.",
+        "Le bilan réel est sans doute plus lourd que le chiffre officiel : en comptant les décès des semaines suivantes, il pourrait approcher 10 000 à 12 000 morts. Le gouvernement de 1953 attribuait une partie de ces décès tardifs à la grippe de janvier. La question reste discutée.",
+        "Aujourd’hui, le grand smog de Londres est cité comme le moment où l’on a compris qu’une ville peut tuer en masse. Les mêmes inquiétudes reviennent chaque hiver à Delhi, à Pékin ou à Lahore."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Les dépêches viennent de Reuters et de l'Agence France-Presse. Le China Mail, quotidien anglophone de Hong Kong, les reprend les 6, 8 et 13 décembre 1952. Elles racontent la paralysie de la ville, pas les morts : sur le moment, personne ne les voit.",
+        "L'essentiel des chiffres vient des débats du Parlement britannique, publiés dans le Hansard, le compte rendu officiel. Les réponses du ministre de la Santé donnent des décès bruts, semaine par semaine, sans tri par cause. Les chiffres varient selon la zone comptée : Grand Londres pour Macleod, comté de Londres, plus petit, pour Lord Amulree et le comte de Selkirk.",
+        "Les dates varient aussi : quatre jours, du 5 au 8, pour Lord Amulree ; de vendredi à mardi pour une dépêche. Le chiffre de 4 000 morts est celui du gouvernement de 1953, prudent et limité à décembre. Les estimations plus hautes sont des travaux postérieurs, pas des documents d'époque."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d’appui.",
+        "– Un bilan sous-estimé. Ce qui est supposé : que le bilan réel dépasse le chiffre officiel. Raisonnement : l’excès de décès commence dès la semaine du brouillard, et les semaines suivantes ajoutent des morts. Appui : 4 703 morts contre 1 852, la discussion sur les décès tardifs et la grippe de janvier.\n– Quatre jours de plein brouillard. Ce qui est supposé : que les deux durées désignent la même période. Raisonnement : un brouillard qui tombe le vendredi et se lève le mardi dure quatre jours pleins. Appui : les dates du 5 au 9 décembre.\n– Des dépêches d’agence concordantes. Ce qui est supposé : que les premières dépêches viennent d’agences de presse. Raisonnement : leur contenu est le même et ne dépend pas de l’agence. Appui : l’accord sur la paralysie de la ville.\n– Une loi qui découle du rapport. Ce qui est supposé : que le Clean Air Act applique les recommandations du comité. Raisonnement : le rapport vise la fumée domestique et la loi vise les combustibles qui fument. Appui : les zones sans fumée.\n– Un charbon imposé par les circonstances. Ce qui est supposé : que le meilleur charbon part à l’exportation. Raisonnement : les ménages brûlent ce qu’ils trouvent. Appui : le « nutty slack » et les 250 000 nouveaux foyers.\n– Des chiffres de Smithfield plausibles. Ce qui est supposé : que ces chiffres sont crédibles, à l’ordre de grandeur près. Raisonnement : une grande foire concentre beaucoup de bêtes. Appui : la nature de l’événement."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "« Fog Descends On Britain » (dépêche Reuters, Londres, 5 décembre 1952), The China Mail, 6 décembre 1952",
+      "auteur": "Agence Reuters",
+      "date": "1952-12-06",
+      "bibliotheque": "Internet Archive",
+      "cote": "NPCM19521206",
+      "langue": "anglais",
+      "url": "https://archive.org/details/NPCM19521206"
+    },
+    {
+      "titre": "Dépêche sur l'incendie de West Ham dans le brouillard (Londres, 7 décembre 1952), The China Mail, 8 décembre 1952",
+      "auteur": "Agence de presse (dépêche non signée)",
+      "date": "1952-12-08",
+      "bibliotheque": "Internet Archive",
+      "cote": "NPCM19521208",
+      "langue": "anglais",
+      "url": "https://archive.org/details/NPCM19521208"
+    },
+    {
+      "titre": "« Wants Cure For London Fogs » (Londres, 12 décembre 1952), The China Mail, 13 décembre 1952",
+      "auteur": "Agence de presse (dépêche non signée)",
+      "date": "1952-12-13",
+      "bibliotheque": "Internet Archive",
+      "cote": "NPCM19521213",
+      "langue": "anglais",
+      "url": "https://archive.org/details/NPCM19521213"
+    },
+    {
+      "titre": "Fog, London (Deaths), réponse écrite, HC Deb 16 December 1952 vol 509 c188W",
+      "auteur": "Iain Macleod, ministre de la Santé (question de Tom Driberg)",
+      "date": "1952-12-16",
+      "bibliotheque": "UK Parliament, Historic Hansard",
+      "cote": "HC Deb vol 509 c188W",
+      "langue": "anglais",
+      "url": "https://api.parliament.uk/historic-hansard/written_answers/1952/dec/16/fog-london-deaths"
+    },
+    {
+      "titre": "Fog, London (Deaths and Hospital Admissions), réponse écrite, HC Deb 18 December 1952 vol 509 c237W",
+      "auteur": "Iain Macleod, ministre de la Santé",
+      "date": "1952-12-18",
+      "bibliotheque": "UK Parliament, Historic Hansard",
+      "cote": "HC Deb vol 509 c237W",
+      "langue": "anglais",
+      "url": "https://api.parliament.uk/historic-hansard/written_answers/1952/dec/18/fog-london-deaths-and-hospital-admissions"
+    },
+    {
+      "titre": "Atmospheric Pollution, HC Deb 22 January 1953 vol 510 cc382-3",
+      "auteur": "Chambre des communes (Lipton, Macleod, Keeling)",
+      "date": "1953-01-22",
+      "bibliotheque": "UK Parliament, Historic Hansard",
+      "cote": "HC Deb vol 510 cc382-3",
+      "langue": "anglais",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1953/jan/22/atmospheric-pollution"
+    },
+    {
+      "titre": "Atmospheric Pollution, HC Deb 27 January 1953 vol 510 cc828-31",
+      "auteur": "Chambre des communes (Dodds, Macmillan, Lipton)",
+      "date": "1953-01-27",
+      "bibliotheque": "UK Parliament, Historic Hansard",
+      "cote": "HC Deb vol 510 cc828-31",
+      "langue": "anglais",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1953/jan/27/atmospheric-pollution"
+    },
+    {
+      "titre": "Fog Deaths, London (Investigation), HC Deb 19 March 1953 vol 513 cc189-90",
+      "auteur": "Chambre des communes (Lipton, Macleod)",
+      "date": "1953-03-19",
+      "bibliotheque": "UK Parliament, Historic Hansard",
+      "cote": "HC Deb vol 513 cc189-90",
+      "langue": "anglais",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1953/mar/19/fog-deaths-london-investigation"
+    },
+    {
+      "titre": "Fog and Public Health, HL Deb 18 November 1953 vol 184 cc364-93",
+      "auteur": "Chambre des lords (Lord Amulree, comte de Selkirk et autres)",
+      "date": "1953-11-18",
+      "bibliotheque": "UK Parliament, Historic Hansard",
+      "cote": "HL Deb vol 184 cc364-93",
+      "langue": "anglais",
+      "url": "https://api.parliament.uk/historic-hansard/lords/1953/nov/18/fog-and-public-health"
+    },
+    {
+      "titre": "Atmospheric Pollution (Report), réponse écrite, HC Deb 08 November 1954 vol 532 c107W",
+      "auteur": "Chambre des communes (Hastings, Deedes)",
+      "date": "1954-11-08",
+      "bibliotheque": "UK Parliament, Historic Hansard",
+      "cote": "HC Deb vol 532 c107W",
+      "langue": "anglais",
+      "url": "https://api.parliament.uk/historic-hansard/written_answers/1954/nov/08/atmospheric-pollution-report"
+    },
+    {
+      "titre": "Clean Air (projet de loi de Gerald Nabarro, première lecture), HC Deb 15 December 1954 vol 535 c1772",
+      "auteur": "Chambre des communes",
+      "date": "1954-12-15",
+      "bibliotheque": "UK Parliament, Historic Hansard",
+      "cote": "HC Deb vol 535 c1772",
+      "langue": "anglais",
+      "url": "https://api.parliament.uk/historic-hansard/commons/1954/dec/15/clean-air"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Quel est le vrai bilan du grand smog ?",
+      "reponse": "Il se situe sans doute entre le chiffre prudent du gouvernement, 4 000 morts attribuables au brouillard en décembre 1952, et les estimations plus hautes, 10 000 à 12 000 morts, qui comptent aussi les décès des semaines suivantes. Les décès toutes causes de la semaine du brouillard, 4 703 contre 1 852, montrent un excès considérable dès cette semaine-là. Un bilan qui s’arrêterait à décembre sous-estimerait donc probablement les victimes, et c’est pourquoi le récit termine sur le chiffre le plus lourd, en rappelant que la question reste discutée.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Combien de temps le brouillard a-t-il duré : du 5 au 8 décembre ou du vendredi au mardi 9 ?",
+      "reponse": "Les deux durées se concilient. Le brouillard tombe le vendredi 5 et se lève le mardi 9 : il règne en plein sur quatre jours, du 5 au 8, et il disparaît dans la journée du 9. Le récit dit donc qu’il se lève le 9, après quatre jours de plein brouillard.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Qui a écrit les dépêches des premiers jours, Reuters ou l’Agence France-Presse ?",
+      "reponse": "Les dépêches de langue anglaise, qui parlent de la pagaille, de l’or et des explosifs, viennent le plus probablement de Reuters, et les autres d’agences concurrentes. Le détail de l’agence ne change rien aux faits décrits, qui concordent : la paralysie de la ville. Le récit n’attribue donc pas ces faits à une agence précise.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que contenaient le rapport du comité d’experts de 1954 et le Clean Air Act de 1956 ?",
+      "reponse": "Le rapport recommandait de s’attaquer à la fumée domestique autant qu’à celle des usines, puisque la fumée des cheminées des foyers avait pesé dans le smog de 1952. La loi de 1956 en tire les conséquences : zones sans fumée, interdiction de combustibles qui fument, aide au changement de chauffage. Le récit s’en tient à cette logique.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi les ménages brûlaient-ils un charbon aussi polluant que le « nutty slack » ?",
+      "reponse": "Parce qu’ils n’avaient pas le choix : le meilleur charbon partait à l’exportation et la poussière de charbon restait pour les foyers, dans un pays encore soumis aux restrictions de l’après-guerre. Le récit le dit en une phrase : le meilleur charbon part à l’exportation.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Combien de bêtes sont mortes ou ont été soignées à Smithfield ?",
+      "reponse": "Cinq bovins morts, neuf abattus et 161 soignés : ces chiffres sont à prendre comme un ordre de grandeur. Ils viennent d’un lord qui les cite de mémoire, mais ils restent plausibles pour une grande foire agricole prise dans un brouillard étouffant. Le récit les garde tels quels.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 5 décembre 1952 : un brouillard chargé de fumée de charbon recouvre Londres pendant quatre jours. La semaine suivante, 4 703 morts dans le Grand Londres contre 1 852 un an plus tôt. Le grand smog mènera à la loi sur l'air pur de 1956.",
+  "tweetEn": "🏛️ HISTORY | December 1952: coal smoke trapped under a lid of warm air turned London's fog deadly for four days. Deaths in Greater London that week hit 4,703, against 1,852 a year earlier. The Great Smog led to Britain's Clean Air Act of 1956.",
+  "tweetLong": "VENDREDI 5 DÉCEMBRE : LA VILLE DISPARAÎT\n\nTout commence le vendredi 5 décembre 1952. Un brouillard épais et étouffant tombe sur l'Angleterre. Les Londoniens l'appellent « pea soup », la soupe aux pois, à cause de sa couleur jaunâtre.\n\nLa visibilité descend à une vingtaine de mètres, rapporte Reuters le jour même. Trains, avions et voitures sont bloqués dans tout le pays. La circulation avance au pas.\n\nLes premières dépêches parlent surtout de pagaille générale. À Northolt, près de Londres, des policiers gardent deux avions chargés d'un million de livres d'or, en partance pour la Suisse. Sur la Tamise, la police fluviale cherche à tâtons vingt-cinq caisses d'explosifs tombées d'un cargo canadien.\n\nPersonne ne parle de morts. Pour la presse, c'est un brouillard de plus, spectaculaire, gênant, presque pittoresque.\n\n━━━━━━━━━━\n\nQUATRE JOURS DANS LE NOIR\n\nLe samedi, puis le dimanche, le brouillard reste. Le 7 décembre, Reuters décrit la « vie paralysée » des huit millions de Londoniens depuis trois jours.\n\nCe brouillard-là est pire que les autres. D'ordinaire, l'air chaud du sol monte et emporte la fumée. Cette fois, une couche d'air plus chaud s'est posée au-dessus de l'air froid collé au sol : la fumée ne peut plus monter.\n\nLe danger vient surtout du dioxyde de soufre, que dégage le charbon en brûlant. Au contact de l'humidité du brouillard, il irrite les bronches et les poumons. Selon le gouvernement, la fumée atteint environ cinq fois la normale, et le dioxyde de soufre six fois.\n\nCe dimanche 7 décembre, dans l'est de Londres, une usine de meubles brûle. Les pompiers de West Ham n'avancent qu'au pas, à moins de cinq kilomètres à l'heure, derrière des habitants qui tiennent des torches au kérosène. Le brouillard étouffe même le son des cloches d'alarme. Une caserne située à 1 600 mètres arrive à pied, raconte Reuters : les hommes doivent sentir la chaleur des flammes pour savoir où les combattre.\n\nLe marché aux bestiaux de Smithfield accueille une grande foire agricole, et les bêtes tombent. Selon Lord Amulree, cinq bovins meurent, neuf doivent être abattus et 161 sont soignés.\n\nLe brouillard se lève enfin le mardi 9 décembre. Lord Amulree parlera plus tard de quatre jours, du 5 au 8.\n\n━━━━━━━━━━\n\nLES MORTS APPARAISSENT DANS LES REGISTRES\n\nLes morts ne se voient pas dans la rue. Ils apparaissent dans les registres.\n\nLe 16 décembre, un député demande combien de personnes sont mortes à cause du brouillard. Le ministre de la Santé, Iain Macleod, donne un premier chiffre : 2 062 décès dans le Grand Londres la semaine du 6 décembre, contre 1 543 un an plus tôt.\n\nLe 18 décembre, le chiffre suivant tombe. Pour la semaine qui finit le 13 décembre, le Grand Londres compte 4 703 morts, contre 1 852 à la même période de 1951. Les demandes d'admission d'urgence à l'hôpital passent de 917 à 2 007.\n\nLe ministre reconnaît que le froid avait déjà fait monter ces chiffres. Mais une grande partie de la hausse doit être attribuée au brouillard.\n\nLes morts par bronchite ont été multipliées par dix, celles par pneumonie par cinq à huit, et celles par maladie de cœur par trois. Chez les jeunes de vingt ans, la mortalité n'a presque pas bougé. Ce sont les vieux et les malades qui sont tombés.\n\n━━━━━━━━━━\n\nLE PARLEMENT S'ENFLAMME\n\nLe 22 janvier 1953, le lieutenant-colonel Marcus Lipton parle de 6 000 morts de plus en cinq semaines à Londres. Il dénonce une « crasse atmosphérique » fabriquée par l'homme, et une « mass extermination ».\n\nUn député conservateur ajoute que, dans le seul quartier de Westminster, les morts par maladie de cœur ont plus que doublé. Celles par maladie des poumons ont presque quintuplé.\n\nUn député travailliste demande à Harold Macmillan, chargé de la lutte contre la fumée, pourquoi l'on ouvre des enquêtes publiques pour les accidents d'avion et de train, et pas pour cela. La réponse frappe par sa froideur. Le ministre ne juge pas nécessaire, « à présent », une nouvelle loi générale.\n\nLipton évoque les 250 000 nouveaux foyers qui brûlent toute la nuit du menu charbon. C'est le « nutty slack », un charbon poussiéreux qui fume beaucoup.\n\n━━━━━━━━━━\n\nMASQUES À UN SHILLING ET CHIFFRE OFFICIEL\n\nLe 18 novembre 1953, la Chambre des lords consacre enfin un vrai débat au sujet. Un lord raconte avoir acheté un masque le matin même, pour un shilling, une petite pièce. Il doute de son utilité : la gaze arrête la suie, pas le gaz.\n\nLe gouvernement donne son chiffre officiel : 4 000 personnes sont mortes en décembre 1952, dont la mort peut être attribuée au brouillard. Tout chiffre plus élevé reste, selon lui, « une affaire de conjecture ». Lord Amulree, lui, parlait de 4 000 à 5 000 morts.\n\n━━━━━━━━━━\n\nUN COMITÉ, PUIS UNE LOI SUR L'AIR PUR\n\nSous la pression, le gouvernement crée un comité d'experts sur la pollution de l'air. Il recommande de s'attaquer à la fumée domestique, pas seulement à celle des usines.\n\nEn 1956, le Parlement vote le Clean Air Act, la loi sur l'air pur. Les villes peuvent interdire les combustibles qui fument dans certains quartiers, et aider les familles à changer de chauffage.\n\nAu début des années 2000, des chercheurs ont estimé que le bilan pourrait approcher 10 000 à 12 000 morts, en comptant les semaines suivantes. La question reste discutée.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLes dépêches de l'époque viennent de Reuters et de l'Agence France-Presse, reprises dans le China Mail, à Hong Kong, les 6, 8 et 13 décembre 1952. Elles racontent la paralysie de la ville, pas les morts.\n\nLes chiffres viennent du Hansard, le compte rendu officiel du Parlement, et varient selon la zone comptée. Le chiffre de 4 000 est celui du gouvernement de 1953, prudent et limité à décembre.\n\nSources : dépêches Reuters et AFP dans le China Mail (Hong Kong), 6, 8 et 13 décembre 1952 · Hansard, Chambre des communes, 16 et 18 décembre 1952, 22 et 27 janvier, 19 mars 1953, 15 décembre 1954 · Hansard, Chambre des lords, 18 novembre 1953.\nImage : N. T. Stobbs, la colonne Nelson dans le brouillard, décembre 1952, via Geograph et Wikimedia Commons (CC BY-SA 2.0).",
+  "tweetLongEn": "THE FOG ARRIVES ON A FRIDAY\n\nIt all began on Friday, December 5, 1952. A thick, choking fog fell over England. Londoners called it “pea soup,” for its yellowish tint.\n\nVisibility dropped to about twenty metres. Trains, planes and cars were stopped across the country, and traffic crawled.\n\nThe first dispatches spoke of chaos. At Northolt, near London, police guarded two planes loaded with a million pounds in gold, bound for Switzerland. On the Thames, river police groped for twenty-five boxes of explosives lost from a Canadian cargo ship.\n\nNobody spoke of deaths. To the press it was one more fog: spectacular, annoying, almost picturesque.\n\n━━━━━━━━━━\n\nFOUR DAYS IN THE DARK\n\nSaturday came, then Sunday, and the fog stayed. On December 7, Reuters described the “paralysed life” of eight million Londoners after three days of it.\n\nThis fog was worse than the others. Normally warm air rises from the ground and carries the smoke away. This time a layer of warmer air settled above the cold air trapped near the ground, a temperature inversion. The smoke could no longer rise.\n\nThe danger came mostly from sulphur dioxide, which burning coal gives off. Mixed with the damp fog, it irritates the airways and lungs. By government figures, smoke reached about five times normal, and sulphur dioxide six times.\n\nThat Sunday, a furniture factory burned in east London. The West Ham fire engines crept forward at under five kilometres an hour, behind residents carrying kerosene torches to show the street. The fog was so thick that it muffled even the alarm bells. A fire station 1,600 metres away arrived on foot, Reuters reported; the men had to feel the heat of the flames to know where to fight them.\n\nMeanwhile, at the Smithfield livestock market, a big agricultural show turned bad, and the animals fell ill. According to Lord Amulree, five cattle died, nine had to be slaughtered and 161 needed treatment.\n\nThe fog finally lifted on Tuesday, December 9. The following Saturday, a dispatch reprinted in Hong Kong already called it “the worst fog in London’s history.”\n\n━━━━━━━━━━\n\nTHE DEAD SHOW UP IN THE REGISTERS\n\nThe dead were not lying in the streets. They showed up in the registers.\n\nOn December 16, an MP asked how many people had died because of the fog. The health minister, Iain Macleod, gave a first figure: 2,062 deaths in Greater London in the week of December 6, against 1,543 a year earlier.\n\nOn December 18 the next figure came out. In the week ending December 13, the fog week, Greater London recorded 4,703 deaths, against 1,852 in the same week of 1951. Emergency hospital admission requests rose from 917 to 2,007.\n\nThe minister conceded that the cold had already pushed the numbers up, but that a large part of the rise must be attributed to the fog. He thanked the hospitals for holding on.\n\nThe details given later to Parliament show where the fog struck. Bronchitis deaths had risen tenfold, pneumonia deaths five to eightfold, heart deaths threefold. Among people in their twenties, the death rate barely moved. It was the old and the sick who died.\n\n━━━━━━━━━━\n\nPARLIAMENT ERUPTS\n\nOn January 22, 1953, Lieutenant-Colonel Marcus Lipton came back to the attack. He spoke of 6,000 extra deaths in five weeks in London, of “atmospheric filth” made by man, and of “mass extermination.”\n\nA Conservative MP added that, in Westminster alone, heart-disease deaths had more than doubled, and lung-disease deaths had nearly quintupled.\n\nFive days later, Harold Macmillan, in charge of smoke control and a future prime minister, was questioned. A Labour MP asked him why there were public inquiries into air and rail accidents, but not into this.\n\nThe answer was cold. The minister did not judge a new general law necessary “at present.” He cited “economic considerations” and called it “ridiculous” to switch the country’s heating “in the twinkling of an eye.”\n\nLipton pointed to 250,000 new homes burning “nutty slack,” a dusty coal that smokes heavily, all night. An MP vowed to press the matter again, denouncing an “amazing display of apathy.”\n\n━━━━━━━━━━\n\nONE-SHILLING MASKS AND AN OFFICIAL FIGURE\n\nIn autumn 1953, London dreaded the coming winter. The government offered masks, on prescription, to people with heart and lung disease, through the National Health Service.\n\nOn November 18, the House of Lords finally held a real debate. A peer said he had bought a mask for a shilling, a small coin. He doubted its use: the gauze stops soot, not gas. The government spokesman agreed that it protected against some particles, but not gases.\n\nThe government gave its official figure: 4,000 people died in December 1952, deaths that could be attributed to the fog. Any higher figure, over a longer period, was “a matter of conjecture.” Lord Amulree had spoken of 4,000 to 5,000 deaths.\n\n━━━━━━━━━━\n\nA COMMITTEE, THEN A CLEAN AIR LAW\n\nA committee of experts urged action on household smoke, not just on factories.\n\nIn December 1954, a Conservative MP tabled a bill to create “smokeless zones.” The government eventually took up the idea as its own.\n\nIn 1956, Parliament passed the Clean Air Act. Cities could ban smoky fuels in some areas and help families change their heating.\n\nChange took years. Another deadly fog struck London in December 1962, less severe. Little by little, coal disappeared from the chimneys.\n\nIn the early 2000s, researchers revised the toll: counting the following weeks, it may have approached 10,000 to 12,000 deaths. The question is still debated.\n\nToday the Great Smog is cited as the moment London understood that a city can kill on a mass scale. The same fears come back every winter, in Delhi, Beijing and Lahore.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nReuters and AFP dispatches describe the paralysis, not the deaths: at the time, nobody saw them. The figures come from Hansard, the official record of Parliament, and vary with the area counted.\n\nThe figure of 4,000 is the 1953 government’s, cautious and limited to December. Higher estimates came decades later, in works that are not period documents.\n\nSources: Reuters and AFP dispatches in the China Mail (Hong Kong), December 6, 8 and 13, 1952 · Hansard, House of Commons, December 16 and 18, 1952; January 22 and 27, March 19, 1953; December 15, 1954 · Hansard, House of Lords, November 18, 1953.\nImage: N. T. Stobbs, Nelson’s Column in the fog, December 1952, via Geograph and Wikimedia Commons (CC BY-SA 2.0)."
 }

@@ -1,145 +1,172 @@
 {
- "id": "genie-de-raphael",
- "titre": "Raphaël, la gloire à trente-sept ans",
- "chapeau": "Fils d'un peintre d'Urbino, Raphaël arrive à Rome à vingt-cinq ans, décore les appartements du pape, dirige le chantier de Saint-Pierre, plaide pour les ruines antiques et meurt à trente-sept ans, au sommet de sa gloire. Son histoire, racontée par ses lettres (certaines seulement attribuées) et par le biographe Vasari.",
- "annee": 1510,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
-  "credit": "Raphaël, L'École d'Athènes, fresque, vers 1509-1511, Chambre de la Signature, palais du Vatican (Wikimedia Commons)",
-  "licence": "Domaine public (auteur mort en 1520)",
-  "alt": "Fresque en demi-cercle : sous de grandes voûtes à l'antique, des dizaines de philosophes en toges colorées discutent sur des marches ; au centre, deux vieillards, Platon et Aristote, avancent côte à côte."
- },
- "methode": "Le récit s'appuie sur les écrits de Raphaël lui-même (lettres à son oncle de 1508 et 1514, lettre à Castiglione, lettre au pape Léon X sur les ruines de Rome), lus dans des éditions numérisées, et sur la Vie de Raphaël de Giorgio Vasari, biographe de la génération suivante. Le contexte général (papes, guerres d'Italie, Renaissance) relève des connaissances de référence. Les anecdotes que Vasari est seul à rapporter sont signalées comme telles.",
- "sections": [
-  {
-   "titre": "Un élève qui dépasse son maître",
-   "paragraphes": [
-    "Urbino, 1483 : Raphaël naît dans une petite ville perchée d'Italie centrale. Elle est le siège d'une cour ducale raffinée. Son père, peintre et poète de cour, meurt quand il a onze ans.",
-    "Selon la tradition, il entre très jeune dans l'atelier du peintre le plus célèbre d'Italie centrale, vers 1500. Il peint alors des tableaux d'autel pour les églises des villes voisines. Selon Vasari, l'un d'eux, sans sa signature, passerait pour une œuvre de son maître. L'élève a absorbé sa manière au point de s'y confondre.",
-    "Il ne s'en tient pas là. Vers 1504, il part pour Florence, où travaillent deux aînés écrasants : un génie de trente ans son aîné, et Michel-Ange. Il y reste environ quatre ans. Il regarde, copie, change sa façon de peindre, et ses madones gagnent en mouvement et en douceur.",
-    "Une lettre de sa main, écrite de Florence à son oncle d'Urbino le 11 avril 1508, le montre au travail. Il vient d'apprendre la mort du duc d'Urbino et dit n'avoir pu lire la nouvelle « sans larmes ». Puis il passe aux affaires : pour un tableau, il espère environ trois cents ducats d'or. Il veut aussi une lettre de recommandation, pour décrocher la décoration d'« une certaine salle ».",
-    "Il signe « Raphaello, peintre à Florence ». Il a vingt-cinq ans et cherche encore la grande commande. Elle arrive quelques mois plus tard, de Rome."
-   ]
+  "id": "genie-de-raphael",
+  "titre": "Raphaël, la gloire à trente-sept ans",
+  "chapeau": "Fils d'un peintre d'Urbino, Raphaël arrive à Rome à vingt-cinq ans, décore les appartements du pape, dirige le chantier de Saint-Pierre, plaide pour les ruines antiques et meurt à trente-sept ans, au sommet de sa gloire. Son histoire, racontée par ses lettres (certaines seulement attribuées) et par le biographe Vasari.",
+  "annee": 1510,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%22The_School_of_Athens%22_by_Raffaello_Sanzio_da_Urbino.jpg",
+    "credit": "Raphaël, L'École d'Athènes, fresque, vers 1509-1511, Chambre de la Signature, palais du Vatican (Wikimedia Commons)",
+    "licence": "Domaine public (auteur mort en 1520)",
+    "alt": "Fresque en demi-cercle : sous de grandes voûtes à l'antique, des dizaines de philosophes en toges colorées discutent sur des marches ; au centre, deux vieillards, Platon et Aristote, avancent côte à côte."
   },
-  {
-   "titre": "Peindre les salles du pape",
-   "paragraphes": [
-    "La commande vient de Bramante, un architecte né près d'Urbino comme lui, homme de confiance du pape pour les grands chantiers. Selon Vasari, Bramante a convaincu Jules II de confier à son jeune compatriote des salles neuves dans les appartements du Vatican. Jules II, homme de guerre impatient, veut rendre à Rome sa grandeur.",
-    "Raphaël laisse ses travaux florentins inachevés et part. Sur place, il trouve d'autres peintres déjà à l'œuvre dans ces pièces. Selon Vasari, le pape est si frappé par les premières fresques de Raphaël qu'il fait effacer celles des autres.",
-    "Une fresque se peint sur un enduit frais, qui sèche avec la couleur et dure des siècles. Il faut peindre vite, par morceaux, sans repentir possible. Dans la première salle, Raphaël peint L'École d'Athènes : les penseurs de la Grèce antique discutent sous de grandes voûtes, et les deux plus célèbres philosophes avancent au centre. Ces pièces, appelées aujourd'hui les « Chambres de Raphaël », vont l'occuper jusqu'à sa mort.",
-    "À quelques dizaines de mètres, Michel-Ange peint seul le plafond de la chapelle Sixtine, sur un échafaudage. Les deux chantiers avancent en parallèle, pour le même pape.",
-    "Vasari raconte aussi une scène. Michel-Ange, après une dispute avec le pape, a quitté Rome pour Florence. Bramante, qui a la clé de la chapelle, y fait entrer Raphaël en cachette pour qu'il voie le travail en cours.",
-    "Le choc est immédiat, selon le biographe. Raphaël reprend un prophète Isaïe, qu'il venait pourtant de terminer dans une église de Rome, et le peint avec une ampleur nouvelle. Michel-Ange, en voyant le résultat, aurait compris qu'on l'avait espionné. Selon Vasari, la manière de Raphaël s'élargit, et gagne en majesté."
-   ]
-  },
-  {
-   "titre": "Une beauté qui n'existe nulle part",
-   "paragraphes": [
-    "Raphaël ne travaille pas que pour le pape. Vers 1512-1514, un banquier de Sienne, l'un des hommes les plus riches d'Europe, lui commande une fresque pour sa villa au bord du Tibre : la nymphe Galatée, filant sur la mer dans un char tiré par des dauphins.",
-    "Dans une lettre attribuée à Raphaël, il répond aux compliments de son ami, diplomate et écrivain, sur cette Galatée. Le peintre s'y montre modeste, puis livre son secret.",
-    "Pour peindre une belle femme, écrit-il en substance, il lui faudrait en voir beaucoup et choisir les plus belles, avec son ami pour juge. Mais les bons juges et les belles femmes étant rares, il s'appuie sur « une certaine idée » qui lui vient à l'esprit.",
-    "Autrement dit, il ne copie pas un modèle. Il compose une beauté qui n'existe nulle part. C'est peut-être la meilleure clé de son art. Là où Michel-Ange cherche la force et le drame, Raphaël cherche l'harmonie, l'équilibre et la grâce. Selon Vasari, c'est un don de la nature."
-   ]
-  },
-  {
-   "titre": "La place de Bramante",
-   "paragraphes": [
-    "En 1513, Jules II meurt. Son successeur, un Médicis, garde Raphaël à son service.",
-    "En 1514, Bramante meurt à son tour. Le pape confie alors à Raphaël la direction du plus grand chantier de la chrétienté : la nouvelle basilique Saint-Pierre, que Bramante avait dessinée.",
-    "Dans une lettre à son oncle, datée du 1er juillet 1514, il écrit qu'il occupe « la place de Bramante ». Il fait le compte de sa fortune : trois mille ducats d'or à Rome, une pension de trois cents ducats par an, et une nouvelle salle pour le pape qui lui rapportera douze cents ducats.",
-    "Saint-Pierre, écrit-il, coûtera plus d'un million d'or. Le pape y consacre plus de soixante mille ducats par an. On lui a donné pour aide un moine architecte de plus de quatre-vingts ans, à qui il compte bien « attraper » ses secrets avant qu'il ne meure."
-   ]
-  },
-  {
-   "titre": "Sauver les ruines de Rome",
-   "paragraphes": [
-    "Le pape lui confie une autre tâche : dessiner la Rome antique, telle qu'on peut la reconstituer à partir de ses ruines. Une longue lettre au pape, écrite vers 1519, accompagne ce projet. On l'attribue à Raphaël.",
-    "Le ton est celui de la plainte. L'auteur dit avoir mesuré les ruines avec soin. Il voit « le cadavre » de Rome, autrefois reine du monde, « si misérablement déchiré ».",
-    "Il accuse. Pourquoi se plaindre des Goths et des Vandales, demande-t-il, si les papes eux-mêmes ont longtemps travaillé à détruire ces restes ? On a brûlé des statues pour faire de la chaux. Au point, ose-t-il dire, que toute la Rome nouvelle est bâtie avec la chaux des marbres antiques.",
-    "Il note qu'en moins de onze ans de séjour à Rome, il a vu abattre arcs, colonnes et temples. C'est l'un des premiers plaidoyers pour la protection du patrimoine, adressé au chef de l'Église lui-même."
-   ]
-  },
-  {
-   "titre": "La fièvre, puis la mort un Vendredi saint",
-   "paragraphes": [
-    "Raphaël est alors au sommet. Vasari affirme que le pape songeait à le faire cardinal. Ses élèves exécutent une partie des fresques d'après ses dessins.",
-    "Au printemps 1520, il tombe malade d'une forte fièvre. Selon Vasari, les médecins, croyant à un refroidissement, le saignent, ce qui l'épuise. Vasari ajoute un récit d'excès amoureux, que lui seul rapporte.",
-    "Raphaël fait son testament. Il laisse ses biens à ses élèves et demande à être enterré au Panthéon, l'ancien temple romain devenu église.",
-    "Il meurt le 6 avril 1520, un Vendredi saint, à trente-sept ans. Son corps est exposé dans la pièce où il travaillait encore quelques jours plus tôt. Son dernier tableau, La Transfiguration, à peine sec, est posé près de sa tête : le Christ s'y élève dans la lumière au-dessus de ses disciples.",
-    "Les visiteurs défilent, regardent l'image puis le mort. Selon un biographe, ils ont « le cœur qui éclate de douleur ». Son grand mécène, le banquier de Sienne, meurt quelques jours plus tard.",
-    "Sa tombe est toujours au Panthéon. Son épitaphe se termine sur une idée célèbre : de son vivant, la Nature craignait d'être vaincue par lui, et à sa mort, elle a craint de mourir avec lui.",
-    "Ses élèves poursuivent ses chantiers, puis se dispersent après le sac de Rome de 1527. Ils diffusent sa manière dans toute l'Europe, et les gravures tirées de ses dessins font connaître ses compositions jusqu'en France et en Flandres.",
-    "Pendant trois siècles et demi, les académies de peinture, de Paris à Londres, en font le modèle absolu à imiter. Aujourd'hui encore, des milliers de visiteurs passent chaque jour dans les Chambres du Vatican. L'École d'Athènes est l'une des images les plus reproduites de l'histoire de l'art."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Le récit suivi vient surtout de Giorgio Vasari, Vies des meilleurs peintres, sculpteurs et architectes (1550, édition revue en 1568), lu ici en traduction anglaise sur Wikisource. Vasari, né en 1511, n'a pas connu Raphaël. Ami et admirateur de Michel-Ange, il écrit une quarantaine d'années après les faits, et aime les anecdotes. La visite secrète de la Sixtine, la cause amoureuse de la fièvre et le projet de chapeau de cardinal viennent de lui seul.",
-    "La voix de Raphaël passe par ses lettres. Celle du 11 avril 1508 est donnée en entier dans l'appendice de Quatremère de Quincy (1833). Celle du 1er juillet 1514 n'est connue que par un résumé du XVIIIᵉ siècle, avec quelques phrases citées. La lettre à Castiglione sur l'« idée » n'est connue que par une publication imprimée après sa mort, et son authenticité est discutée.",
-    "La lettre à Léon X sur les ruines de Rome a été lue dans l'édition italienne de 1840 sur Wikisource. Son attribution exacte (Raphaël seul, ou avec Castiglione) reste débattue. L'épitaphe et l'élégie de Castiglione sont citées par Vasari. Les dates de naissance divergent : le Vendredi saint de 1483 chez Vasari, le 6 avril si l'on suit l'épitaphe."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Lives of the Most Excellent Painters, Sculptors, and Architects : Raphael Sanzio (trad. Mrs. Jonathan Foster, 1850-1852)",
-   "auteur": "Giorgio Vasari",
-   "date": "1550, édition revue 1568",
-   "bibliotheque": "Wikisource (anglais)",
-   "cote": "Lives of the Most Excellent Painters, Sculptors, and Architects/Raphael Sanzio",
-   "langue": "anglais (traduction de l'italien)",
-   "url": "https://en.wikisource.org/wiki/Lives_of_the_Most_Excellent_Painters,_Sculptors,_and_Architects/Raphael_Sanzio"
-  },
-  {
-   "titre": "Lettera di Raffaello d'Urbino a papa Leone X (éd. Visconti, 1840)",
-   "auteur": "Raphaël (attribuée, peut-être avec Baldassare Castiglione)",
-   "date": "vers 1519",
-   "bibliotheque": "Wikisource (italien)",
-   "cote": "Lettera di Raffaello d'Urbino a papa Leone X (ed. Visconti)",
-   "langue": "italien",
-   "url": "https://it.wikisource.org/wiki/Lettera_di_Raffaello_d%27Urbino_a_papa_Leone_X_(ed._Visconti)/Lettera_di_Raffaello_d%27Urbino_a_papa_Leone_X"
-  },
-  {
-   "titre": "Lettre de Raphaël à son oncle Simone Ciarla, Florence, 11 avril 1508 (appendice de Quatremère de Quincy, Histoire de la vie et des ouvrages de Raphaël, 1833)",
-   "auteur": "Raphaël",
-   "date": "11 avril 1508",
-   "bibliotheque": "Internet Archive",
-   "cote": "histoiredelaviee00quat",
-   "langue": "italien",
-   "url": "https://archive.org/details/histoiredelaviee00quat"
-  },
-  {
-   "titre": "Lettre de Raphaël à son oncle, Rome, 1er juillet 1514 (résumé et extraits, même appendice)",
-   "auteur": "Raphaël",
-   "date": "1er juillet 1514",
-   "bibliotheque": "Internet Archive",
-   "cote": "histoiredelaviee00quat",
-   "langue": "italien et français",
-   "url": "https://archive.org/details/histoiredelaviee00quat"
-  },
-  {
-   "titre": "Lettre de Raphaël à Baldassare Castiglione sur la Galatée ; épitaphe du Panthéon ; élégie latine de Castiglione (cités dans la Vie de Vasari)",
-   "auteur": "Raphaël ; Pietro Bembo (attribuée) ; Baldassare Castiglione",
-   "date": "vers 1514 ; 1520",
-   "bibliotheque": "Wikisource (anglais)",
-   "cote": "Lives of the Most Excellent Painters, Sculptors, and Architects/Raphael Sanzio",
-   "langue": "anglais, latin",
-   "url": "https://en.wikisource.org/wiki/Lives_of_the_Most_Excellent_Painters,_Sculptors,_and_Architects/Raphael_Sanzio"
-  }
- ],
- "inconnus": [
-  "La visite secrète de la chapelle Sixtine, la cause amoureuse de la fièvre et le projet de faire Raphaël cardinal viennent du seul Vasari, qui écrit plusieurs décennies après les faits.",
-  "La lettre de 1514 n'a été lue que sous forme de résumé du XVIIIᵉ siècle avec quelques phrases citées ; l'original n'a pas été consulté.",
-  "L'authenticité de la lettre à Castiglione et la part exacte de Castiglione dans la lettre à Léon X sont discutées ; elles sont présentées comme « attribuées ».",
-  "Le jour de naissance (Vendredi saint 1483 chez Vasari, 6 avril selon l'épitaphe) n'est pas tranché par les documents lus ; l'apprentissage chez le Pérugin est contesté par une partie des historiens.",
-  "Le salaire d'un ouvrier qualifié cité pour comparaison est un ordre de grandeur de référence, pas tiré d'un document lu."
- ],
- "tweet": "🏛️ HISTOIRE | Raphaël arrive à Rome à 25 ans. En douze ans, il peint les salles du pape, dirige le chantier de Saint-Pierre et plaide pour sauver les ruines antiques. Il meurt un Vendredi saint de 1520, à 37 ans. Son histoire, par ses lettres et par Vasari.",
- "tweetEn": "🏛️ HISTORY | Raphael reached Rome at 25. Within twelve years he had painted the pope's rooms, taken over St Peter's and begged the pontiff to stop burning ancient statues for lime. He died on Good Friday 1520, aged 37. His story, in his own letters.",
- "tweetLong": "Urbino, 1483 : Raphaël naît dans une petite ville d'Italie centrale. Son père, peintre de cour, meurt quand il a onze ans.\n\nSelon la tradition, il entre très jeune dans l'atelier du peintre le plus célèbre du centre de l'Italie. Vers 1504, il part pour Florence, où travaillent deux aînés écrasants : un génie de trente ans son aîné, et Michel-Ange.\n\nLe 11 avril 1508, il écrit à son oncle. Il vient d'apprendre la mort du duc d'Urbino et n'a pu lire la nouvelle « sans larmes ». Il signe « Raphaello, peintre à Florence ». Il a vingt-cinq ans.\n\n━━━━━━━━━━\n\nPEINDRE LES SALLES DU PAPE\n\nLa commande vient de Bramante, un architecte né près d'Urbino comme lui. Selon Vasari, il a convaincu Jules II de confier à son jeune compatriote des salles neuves au Vatican.\n\nUne fresque se peint sur un enduit frais. Il faut aller vite, par morceaux, sans repentir. Dans la première salle, Raphaël peint L'École d'Athènes.\n\nÀ quelques dizaines de mètres, Michel-Ange peint seul le plafond de la Sixtine. Selon Vasari, Bramante fait entrer Raphaël en cachette dans la chapelle. Le choc est immédiat : Raphaël repeint son prophète Isaïe avec une ampleur nouvelle.\n\n━━━━━━━━━━\n\nUNE BEAUTÉ QUI N'EXISTE NULLE PART\n\nUn banquier de Sienne, l'un des hommes les plus riches d'Europe, lui commande la Galatée. Dans une lettre attribuée à Raphaël, le peintre explique qu'il ne copie pas un modèle. Il compose une beauté qui n'existe nulle part.\n\n━━━━━━━━━━\n\nLA PLACE DE BRAMANTE\n\nEn 1514, Bramante meurt. Le pape confie à Raphaël le plus grand chantier de la chrétienté : la nouvelle basilique Saint-Pierre. Le peintre écrit à son oncle qu'il occupe « la place de Bramante ».\n\nIl fait le compte de sa fortune, et annonce que Saint-Pierre coûtera plus d'un million d'or.\n\n━━━━━━━━━━\n\nSAUVER LES RUINES DE ROME\n\nLe pape lui demande de dessiner la Rome antique. Dans une lettre attribuée à Raphaël, vers 1519, il s'emporte : les papes eux-mêmes ont travaillé à détruire ces restes. On a brûlé des statues pour faire de la chaux.\n\n━━━━━━━━━━\n\nLA FIÈVRE, PUIS LA MORT UN VENDREDI SAINT\n\nAu sommet de sa gloire, Raphaël tombe malade au printemps 1520. Il fait son testament et demande à être enterré au Panthéon.\n\nIl meurt le 6 avril 1520, un Vendredi saint, à 37 ans. Son corps est exposé dans la pièce où il travaillait. Son dernier tableau, La Transfiguration, est posé près de sa tête.\n\nLes visiteurs défilent, regardent l'image puis le mort. Selon un biographe, ils ont « le cœur qui éclate de douleur ».\n\nSon épitaphe dit que la Nature craignait d'être vaincue par lui, et qu'à sa mort elle a craint de mourir avec lui. Pendant trois siècles et demi, les académies en font le modèle à imiter.\n\nSources : lettres de Raphaël à son oncle (1508, 1514), lettre à Castiglione, lettre à Léon X (vers 1519), Vies de Giorgio Vasari (1550-1568), épitaphe du Panthéon.\nImage : Raphaël, L'École d'Athènes, fresque, vers 1509-1511, Vatican (Wikimedia Commons, domaine public).",
- "tweetLongEn": "Urbino, 1483: Raphael was born in a small hilltop town in central Italy. His father, a court painter, died when he was eleven.\n\nAccording to tradition, he joined the workshop of central Italy's most celebrated painter very young. Around 1504 he moved to Florence, where two towering elders were at work: a genius thirty years his senior, and Michelangelo.\n\nOn 11 April 1508 he wrote to his uncle. He had just learned of the Duke of Urbino's death and could not read the news \"without tears\". He signed himself \"painter in Florence\". He was 25.\n\n━━━━━━━━━━\n\nPAINTING THE POPE'S ROOMS\n\nThe commission came from Bramante, an architect born near Urbino like him. According to Vasari, Bramante persuaded Julius II to give his young countryman new rooms in the Vatican.\n\nFresco is painted on fresh plaster. You must work fast, section by section, with no second chances. In the first room, Raphael painted The School of Athens.\n\nA few dozen metres away, Michelangelo painted the Sistine ceiling alone. According to Vasari, Bramante slipped Raphael into the chapel. The effect was immediate: Raphael repainted his prophet Isaiah on a grander scale.\n\n━━━━━━━━━━\n\nA BEAUTY THAT EXISTED NOWHERE\n\nA banker from Siena, one of the richest men in Europe, commissioned him to paint Galatea. In a letter attributed to Raphael, he explained that he did not copy a model. He built \"a certain idea\", a beauty that existed nowhere.\n\n━━━━━━━━━━\n\nBRAMANTE'S PLACE\n\nIn 1514 Bramante died. The pope gave Raphael the greatest building site in Christendom: the new St Peter's. Raphael wrote to his uncle that he now held \"Bramante's place\".\n\nHe totted up his fortune, and forecast that St Peter's would cost more than a million in gold.\n\n━━━━━━━━━━\n\nSAVING THE RUINS OF ROME\n\nThe pope asked him to draw ancient Rome. In a letter attributed to Raphael, around 1519, he raged: the popes themselves had worked to destroy what was left. Statues had been burned for lime.\n\n━━━━━━━━━━\n\nFEVER, THEN DEATH ON GOOD FRIDAY\n\nAt the height of his fame, Raphael fell ill in spring 1520. He made his will and asked to be buried in the Pantheon.\n\nHe died on 6 April 1520, Good Friday, aged 37. His body lay in the room where he had worked. His last painting, The Transfiguration, barely dry, was placed by his head.\n\nVisitors filed past the picture and then the dead man. According to one biographer, their hearts were bursting with grief.\n\nHis epitaph says that while he lived Nature feared being outdone by him, and at his death she feared dying with him. For three and a half centuries, academies held him up as the model to follow.\n\nSources: Raphael's letters to his uncle (1508, 1514), letter to Castiglione, letter to Leo X (c. 1519), Giorgio Vasari's Lives (1550-1568), the Pantheon epitaph.\nImage: Raphael, The School of Athens, fresco, c. 1509-1511, Vatican (Wikimedia Commons, public domain)."
+  "methode": "Le récit s'appuie sur les écrits de Raphaël lui-même (lettres à son oncle de 1508 et 1514, lettre à Castiglione, lettre au pape Léon X sur les ruines de Rome), lus dans des éditions numérisées, et sur la Vie de Raphaël de Giorgio Vasari, biographe de la génération suivante. Le contexte général (papes, guerres d'Italie, Renaissance) relève des connaissances de référence. Les anecdotes que Vasari est seul à rapporter sont signalées comme telles.",
+  "sections": [
+    {
+      "titre": "Un élève qui dépasse son maître",
+      "paragraphes": [
+        "Urbino, 1483 : Raphaël naît dans une petite ville perchée d’Italie centrale. Elle est le siège d’une cour ducale raffinée. Son père, peintre et poète de cour, meurt quand il a onze ans.",
+        "Il entre très jeune dans l’atelier du peintre le plus célèbre d’Italie centrale, vers 1500. Il peint alors des tableaux d’autel pour les églises des villes voisines. L’un d’eux, sans sa signature, passerait pour une œuvre de son maître. L’élève a absorbé sa manière au point de s’y confondre.",
+        "Il ne s’en tient pas là. Vers 1504, il part pour Florence, où travaillent deux aînés écrasants : un génie de trente ans son aîné, et Michel-Ange. Il y reste environ quatre ans. Il regarde, copie, change sa façon de peindre, et ses madones gagnent en mouvement et en douceur.",
+        "Le 11 avril 1508, il apprend à Florence la mort du duc d’Urbino. Il dit à son oncle n’avoir pu lire la nouvelle « sans larmes ». Puis il passe aux affaires : pour un tableau, il espère environ trois cents ducats d’or. Il veut aussi une lettre de recommandation, pour décrocher la décoration d’« une certaine salle ». Cette somme est énorme pour l’époque : un ouvrier qualifié devrait travailler de longues années pour la gagner.",
+        "Il se présente comme « Raphaello, peintre à Florence ». Il a vingt-cinq ans et cherche encore la grande commande. Elle arrive quelques mois plus tard, de Rome."
+      ]
+    },
+    {
+      "titre": "Peindre les salles du pape",
+      "paragraphes": [
+        "La commande vient de Bramante, un architecte né près d’Urbino comme lui, homme de confiance du pape pour les grands chantiers. Bramante convainc Jules II de confier à son jeune compatriote des salles neuves dans les appartements du Vatican. Jules II, homme de guerre impatient, veut rendre à Rome sa grandeur.",
+        "Raphaël laisse ses travaux florentins inachevés et part. Sur place, il trouve d’autres peintres déjà à l’œuvre dans ces pièces. Le pape est si frappé par les premières fresques de Raphaël qu’il fait effacer celles des autres.",
+        "Une fresque se peint sur un enduit frais, qui sèche avec la couleur et dure des siècles. Il faut peindre vite, par morceaux, sans repentir possible. Dans la première salle, Raphaël peint L’École d’Athènes : les penseurs de la Grèce antique discutent sous de grandes voûtes, et les deux plus célèbres philosophes avancent au centre. Ces pièces, appelées aujourd’hui les « Chambres de Raphaël », vont l’occuper jusqu’à sa mort.",
+        "À quelques dizaines de mètres, Michel-Ange peint seul le plafond de la chapelle Sixtine, sur un échafaudage. Les deux chantiers avancent en parallèle, pour le même pape.",
+        "Un jour, Michel-Ange, après une dispute avec le pape, quitte Rome pour Florence. Bramante, qui a la clé de la chapelle, y fait entrer Raphaël en cachette pour qu’il voie le travail en cours.",
+        "Le choc est immédiat. Raphaël reprend un prophète Isaïe, qu’il venait pourtant de terminer dans une église de Rome, et le peint avec une ampleur nouvelle. Michel-Ange, en voyant le résultat, comprend qu’on l’a espionné. La manière de Raphaël s’élargit, et gagne en majesté."
+      ]
+    },
+    {
+      "titre": "Une beauté qui n'existe nulle part",
+      "paragraphes": [
+        "Raphaël ne travaille pas que pour le pape. Vers 1512-1514, un banquier de Sienne, l’un des hommes les plus riches d’Europe, lui commande une fresque pour sa villa au bord du Tibre : la nymphe Galatée, filant sur la mer dans un char tiré par des dauphins.",
+        "Son ami, diplomate et écrivain, le complimente sur cette Galatée. Le peintre se montre modeste, puis livre son secret.",
+        "Pour peindre une belle femme, dit-il en substance, il lui faudrait en voir beaucoup et choisir les plus belles, avec son ami pour juge. Mais les bons juges et les belles femmes étant rares, il s’appuie sur « une certaine idée » qui lui vient à l’esprit.",
+        "Autrement dit, il ne copie pas un modèle. Il compose une beauté qui n’existe nulle part. C’est peut-être la meilleure clé de son art. Là où Michel-Ange cherche la force et le drame, Raphaël cherche l’harmonie, l’équilibre et la grâce. On y voit un don de la nature."
+      ]
+    },
+    {
+      "titre": "La place de Bramante",
+      "paragraphes": [
+        "En 1513, Jules II meurt. Son successeur, un Médicis, garde Raphaël à son service.",
+        "En 1514, Bramante meurt à son tour. Le pape confie alors à Raphaël la direction du plus grand chantier de la chrétienté : la nouvelle basilique Saint-Pierre, que Bramante avait dessinée.",
+        "Le 1er juillet 1514, il dit à son oncle qu’il occupe « la place de Bramante ». Il fait le compte de sa fortune : trois mille ducats d’or à Rome, une pension de trois cents ducats par an, et une nouvelle salle pour le pape qui lui rapportera douze cents ducats.",
+        "Saint-Pierre, dit-il, coûtera plus d’un million d’or. Le pape y consacre plus de soixante mille ducats par an. On lui a donné pour aide un moine architecte de plus de quatre-vingts ans, à qui il compte bien « attraper » ses secrets avant qu’il ne meure."
+      ]
+    },
+    {
+      "titre": "Sauver les ruines de Rome",
+      "paragraphes": [
+        "Le pape lui confie une autre tâche : dessiner la Rome antique, telle qu’on peut la reconstituer à partir de ses ruines. Vers 1519, Raphaël lui adresse un long plaidoyer pour ces ruines, écrit sans doute avec l’aide de son ami l’écrivain.",
+        "Le ton est celui de la plainte. Il dit avoir mesuré les ruines avec soin. Il voit « le cadavre » de Rome, autrefois reine du monde, « si misérablement déchiré ».",
+        "Il accuse. Pourquoi se plaindre des Goths et des Vandales, demande-t-il, si les papes eux-mêmes ont longtemps travaillé à détruire ces restes ? On a brûlé des statues pour faire de la chaux. Au point, ose-t-il dire, que toute la Rome nouvelle est bâtie avec la chaux des marbres antiques.",
+        "En moins de onze ans de séjour à Rome, il a vu abattre arcs, colonnes et temples. C’est l’un des premiers plaidoyers pour la protection du patrimoine, adressé au chef de l’Église lui-même."
+      ]
+    },
+    {
+      "titre": "La fièvre, puis la mort un Vendredi saint",
+      "paragraphes": [
+        "Raphaël est alors au sommet. Le pape, dit-on, songe à le faire cardinal. Ses élèves exécutent une partie des fresques d’après ses dessins.",
+        "Au printemps 1520, il tombe malade d’une forte fièvre. Les médecins, croyant à un refroidissement, le saignent, ce qui l’épuise. À Rome, on murmure que des excès amoureux l’ont mis à terre.",
+        "Raphaël fait son testament. Il laisse ses biens à ses élèves et demande à être enterré au Panthéon, l’ancien temple romain devenu église.",
+        "Il meurt le 6 avril 1520, un Vendredi saint, à trente-sept ans. Son corps est exposé dans la pièce où il travaillait encore quelques jours plus tôt. Son dernier tableau, La Transfiguration, à peine sec, est posé près de sa tête : le Christ s’y élève dans la lumière au-dessus de ses disciples.",
+        "Les visiteurs défilent, regardent l’image puis le mort. Ils ont « le cœur qui éclate de douleur ». Son grand mécène, le banquier de Sienne, meurt quelques jours plus tard.",
+        "Sa tombe est toujours au Panthéon. Son épitaphe se termine sur une idée célèbre : de son vivant, la Nature craignait d’être vaincue par lui, et à sa mort, elle a craint de mourir avec lui.",
+        "Ses élèves poursuivent ses chantiers, puis se dispersent après le sac de Rome de 1527. Ils diffusent sa manière dans toute l’Europe, et les gravures tirées de ses dessins font connaître ses compositions jusqu’en France et en Flandres.",
+        "Pendant trois siècles et demi, les académies de peinture, de Paris à Londres, en font le modèle absolu à imiter. Aujourd’hui encore, des milliers de visiteurs passent chaque jour dans les Chambres du Vatican. L’École d’Athènes est l’une des images les plus reproduites de l’histoire de l’art."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le récit suivi vient surtout de Giorgio Vasari, Vies des meilleurs peintres, sculpteurs et architectes (1550, édition revue en 1568), lu ici en traduction anglaise sur Wikisource. Vasari, né en 1511, n'a pas connu Raphaël. Ami et admirateur de Michel-Ange, il écrit une quarantaine d'années après les faits, et aime les anecdotes. La visite secrète de la Sixtine, la cause amoureuse de la fièvre et le projet de chapeau de cardinal viennent de lui seul.",
+        "La voix de Raphaël passe par ses lettres. Celle du 11 avril 1508 est donnée en entier dans l'appendice de Quatremère de Quincy (1833). Celle du 1er juillet 1514 n'est connue que par un résumé du XVIIIᵉ siècle, avec quelques phrases citées. La lettre à Castiglione sur l'« idée » n'est connue que par une publication imprimée après sa mort, et son authenticité est discutée.",
+        "La lettre à Léon X sur les ruines de Rome a été lue dans l'édition italienne de 1840 sur Wikisource. Son attribution exacte (Raphaël seul, ou avec Castiglione) reste débattue. L'épitaphe et l'élégie de Castiglione sont citées par Vasari. Les dates de naissance divergent : le Vendredi saint de 1483 chez Vasari, le 6 avril si l'on suit l'épitaphe."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d’appui.",
+        "– Visite secrète et cardinal plausibles, fièvre amoureuse fragile. Ce qui est supposé : que les deux premiers récits sont vraisemblables et le troisième un ragot. Raisonnement : la clé de Bramante, la proximité des chantiers et la faveur du pape appuient les deux premiers ; la cause amoureuse suit la rumeur qui entoure une mort célèbre. Appui : la fortune de Raphaël, la place des deux chantiers.\n– Des chiffres de 1514 crédibles. Ce qui est supposé : que les sommes citées sont à peu près exactes. Raisonnement : elles correspondent au rang de Raphaël et à l’ampleur de Saint-Pierre. Appui : la pension de trois cents ducats, la salle payée douze cents.\n– Des lettres bien de lui. Ce qui est supposé : que la lettre sur l’idée de beauté et celle sur les ruines expriment ses idées. Raisonnement : elles cadrent avec sa peinture et son travail sur Rome antique. Appui : la Galatée, les relevés de ruines, l’aide possible d’un ami écrivain.\n– Un apprenti du grand maître d’Ombrie. Ce qui est supposé : que Raphaël a appris chez lui, et que sa naissance un Vendredi saint est une symétrie. Raisonnement : un jeune peintre aussi proche de la manière du maître a dû travailler dans son atelier. Appui : les premiers tableaux d’autel, la date de sa mort.\n– Un tableau payé très cher. Ce qui est supposé : que trois cents ducats valent très largement plus qu’un salaire d’ouvrier. Raisonnement : un peintre de vingt-cinq ans dont la commande fait vivre une famille a déjà une rémunération de premier plan. Appui : les sommes qu’il cite pour sa fortune à Rome."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Lives of the Most Excellent Painters, Sculptors, and Architects : Raphael Sanzio (trad. Mrs. Jonathan Foster, 1850-1852)",
+      "auteur": "Giorgio Vasari",
+      "date": "1550, édition revue 1568",
+      "bibliotheque": "Wikisource (anglais)",
+      "cote": "Lives of the Most Excellent Painters, Sculptors, and Architects/Raphael Sanzio",
+      "langue": "anglais (traduction de l'italien)",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Most_Excellent_Painters,_Sculptors,_and_Architects/Raphael_Sanzio"
+    },
+    {
+      "titre": "Lettera di Raffaello d'Urbino a papa Leone X (éd. Visconti, 1840)",
+      "auteur": "Raphaël (attribuée, peut-être avec Baldassare Castiglione)",
+      "date": "vers 1519",
+      "bibliotheque": "Wikisource (italien)",
+      "cote": "Lettera di Raffaello d'Urbino a papa Leone X (ed. Visconti)",
+      "langue": "italien",
+      "url": "https://it.wikisource.org/wiki/Lettera_di_Raffaello_d%27Urbino_a_papa_Leone_X_(ed._Visconti)/Lettera_di_Raffaello_d%27Urbino_a_papa_Leone_X"
+    },
+    {
+      "titre": "Lettre de Raphaël à son oncle Simone Ciarla, Florence, 11 avril 1508 (appendice de Quatremère de Quincy, Histoire de la vie et des ouvrages de Raphaël, 1833)",
+      "auteur": "Raphaël",
+      "date": "11 avril 1508",
+      "bibliotheque": "Internet Archive",
+      "cote": "histoiredelaviee00quat",
+      "langue": "italien",
+      "url": "https://archive.org/details/histoiredelaviee00quat"
+    },
+    {
+      "titre": "Lettre de Raphaël à son oncle, Rome, 1er juillet 1514 (résumé et extraits, même appendice)",
+      "auteur": "Raphaël",
+      "date": "1er juillet 1514",
+      "bibliotheque": "Internet Archive",
+      "cote": "histoiredelaviee00quat",
+      "langue": "italien et français",
+      "url": "https://archive.org/details/histoiredelaviee00quat"
+    },
+    {
+      "titre": "Lettre de Raphaël à Baldassare Castiglione sur la Galatée ; épitaphe du Panthéon ; élégie latine de Castiglione (cités dans la Vie de Vasari)",
+      "auteur": "Raphaël ; Pietro Bembo (attribuée) ; Baldassare Castiglione",
+      "date": "vers 1514 ; 1520",
+      "bibliotheque": "Wikisource (anglais)",
+      "cote": "Lives of the Most Excellent Painters, Sculptors, and Architects/Raphael Sanzio",
+      "langue": "anglais, latin",
+      "url": "https://en.wikisource.org/wiki/Lives_of_the_Most_Excellent_Painters,_Sculptors,_and_Architects/Raphael_Sanzio"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Peut-on croire à la visite secrète de la chapelle Sixtine, à la cause amoureuse de la fièvre et au projet de faire Raphaël cardinal ?",
+      "reponse": "Avec des degrés différents. La visite est plausible : Bramante a la clé, les deux chantiers sont voisins et menés pour le même pape, et un peintre curieux aurait saisi l’occasion. Le projet de chapeau de cardinal l’est aussi, vu la faveur du pape et la fortune de Raphaël. La cause amoureuse de la fièvre est plus fragile : c’est le genre de ragot qui accompagne la mort d’un homme célèbre. Le récit garde les deux premiers comme des faits et le troisième comme une rumeur.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les chiffres de la lettre de juillet 1514 sont-ils fiables ?",
+      "reponse": "Oui, pour l’essentiel. Les sommes données (ducats d’or, pension annuelle, coût du chantier de Saint-Pierre) s’accordent avec le rang que Raphaël occupe alors et avec l’importance du chantier. Même si la lettre n’est connue que par un résumé, les phrases citées en gardent le ton. Le récit les donne comme ses propres comptes.",
+      "nature": "deduction"
+    },
+    {
+      "question": "La lettre sur la « certaine idée » de la beauté est-elle bien de Raphaël, et la lettre sur les ruines de Rome ?",
+      "reponse": "Probablement, pour l’essentiel. L’idée d’une beauté composée, choisie plutôt que copiée, s’accorde avec ses Madones et sa Galatée. Pour la lettre sur les ruines, son ami l’écrivain a sans doute aidé à tourner le texte, ce qui n’ôte rien au projet, qui est bien celui de Raphaël. Le récit les attribue à Raphaël.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Raphaël est-il bien né le Vendredi saint 1483, et a-t-il vraiment été l’élève du grand peintre d’Ombrie ?",
+      "reponse": "Le jour exact reste incertain. Le Vendredi saint est probablement une symétrie littéraire avec sa mort, qui tombe aussi un Vendredi saint, et le récit ne garde que l’année 1483. Pour l’apprentissage, les premiers tableaux d’autel, si proches de la manière du maître qu’on les confond avec les siens, rendent un séjour dans son atelier très probable, même si une partie des historiens le conteste.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que valent trois cents ducats pour un tableau, en comparaison d’un salaire d’ouvrier ?",
+      "reponse": "Beaucoup, mais on ne peut pas donner un chiffre exact. Trois cents ducats d’or pour un seul tableau représentent bien plus que le salaire annuel d’un ouvrier qualifié, de sorte que Raphaël, à vingt-cinq ans, vise déjà une rémunération de grand artiste. Le récit se contente de le dire sans calcul.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Raphaël arrive à Rome à 25 ans. En douze ans, il peint les salles du pape, dirige le chantier de Saint-Pierre et plaide pour sauver les ruines antiques. Il meurt un Vendredi saint de 1520, à 37 ans. Son histoire, par ses lettres et par Vasari.",
+  "tweetEn": "🏛️ HISTORY | Raphael reached Rome at 25. Within twelve years he had painted the pope's rooms, taken over St Peter's and begged the pontiff to stop burning ancient statues for lime. He died on Good Friday 1520, aged 37. His story, in his own letters.",
+  "tweetLong": "Urbino, 1483 : Raphaël naît dans une petite ville d'Italie centrale. Son père, peintre de cour, meurt quand il a onze ans.\n\nSelon la tradition, il entre très jeune dans l'atelier du peintre le plus célèbre du centre de l'Italie. Vers 1504, il part pour Florence, où travaillent deux aînés écrasants : un génie de trente ans son aîné, et Michel-Ange.\n\nLe 11 avril 1508, il écrit à son oncle. Il vient d'apprendre la mort du duc d'Urbino et n'a pu lire la nouvelle « sans larmes ». Il signe « Raphaello, peintre à Florence ». Il a vingt-cinq ans.\n\n━━━━━━━━━━\n\nPEINDRE LES SALLES DU PAPE\n\nLa commande vient de Bramante, un architecte né près d'Urbino comme lui. Selon Vasari, il a convaincu Jules II de confier à son jeune compatriote des salles neuves au Vatican.\n\nUne fresque se peint sur un enduit frais. Il faut aller vite, par morceaux, sans repentir. Dans la première salle, Raphaël peint L'École d'Athènes.\n\nÀ quelques dizaines de mètres, Michel-Ange peint seul le plafond de la Sixtine. Selon Vasari, Bramante fait entrer Raphaël en cachette dans la chapelle. Le choc est immédiat : Raphaël repeint son prophète Isaïe avec une ampleur nouvelle.\n\n━━━━━━━━━━\n\nUNE BEAUTÉ QUI N'EXISTE NULLE PART\n\nUn banquier de Sienne, l'un des hommes les plus riches d'Europe, lui commande la Galatée. Dans une lettre attribuée à Raphaël, le peintre explique qu'il ne copie pas un modèle. Il compose une beauté qui n'existe nulle part.\n\n━━━━━━━━━━\n\nLA PLACE DE BRAMANTE\n\nEn 1514, Bramante meurt. Le pape confie à Raphaël le plus grand chantier de la chrétienté : la nouvelle basilique Saint-Pierre. Le peintre écrit à son oncle qu'il occupe « la place de Bramante ».\n\nIl fait le compte de sa fortune, et annonce que Saint-Pierre coûtera plus d'un million d'or.\n\n━━━━━━━━━━\n\nSAUVER LES RUINES DE ROME\n\nLe pape lui demande de dessiner la Rome antique. Dans une lettre attribuée à Raphaël, vers 1519, il s'emporte : les papes eux-mêmes ont travaillé à détruire ces restes. On a brûlé des statues pour faire de la chaux.\n\n━━━━━━━━━━\n\nLA FIÈVRE, PUIS LA MORT UN VENDREDI SAINT\n\nAu sommet de sa gloire, Raphaël tombe malade au printemps 1520. Il fait son testament et demande à être enterré au Panthéon.\n\nIl meurt le 6 avril 1520, un Vendredi saint, à 37 ans. Son corps est exposé dans la pièce où il travaillait. Son dernier tableau, La Transfiguration, est posé près de sa tête.\n\nLes visiteurs défilent, regardent l'image puis le mort. Selon un biographe, ils ont « le cœur qui éclate de douleur ».\n\nSon épitaphe dit que la Nature craignait d'être vaincue par lui, et qu'à sa mort elle a craint de mourir avec lui. Pendant trois siècles et demi, les académies en font le modèle à imiter.\n\nSources : lettres de Raphaël à son oncle (1508, 1514), lettre à Castiglione, lettre à Léon X (vers 1519), Vies de Giorgio Vasari (1550-1568), épitaphe du Panthéon.\nImage : Raphaël, L'École d'Athènes, fresque, vers 1509-1511, Vatican (Wikimedia Commons, domaine public).",
+  "tweetLongEn": "Urbino, 1483: Raphael was born in a small hilltop town in central Italy. His father, a court painter, died when he was eleven.\n\nAccording to tradition, he joined the workshop of central Italy's most celebrated painter very young. Around 1504 he moved to Florence, where two towering elders were at work: a genius thirty years his senior, and Michelangelo.\n\nOn 11 April 1508 he wrote to his uncle. He had just learned of the Duke of Urbino's death and could not read the news \"without tears\". He signed himself \"painter in Florence\". He was 25.\n\n━━━━━━━━━━\n\nPAINTING THE POPE'S ROOMS\n\nThe commission came from Bramante, an architect born near Urbino like him. According to Vasari, Bramante persuaded Julius II to give his young countryman new rooms in the Vatican.\n\nFresco is painted on fresh plaster. You must work fast, section by section, with no second chances. In the first room, Raphael painted The School of Athens.\n\nA few dozen metres away, Michelangelo painted the Sistine ceiling alone. According to Vasari, Bramante slipped Raphael into the chapel. The effect was immediate: Raphael repainted his prophet Isaiah on a grander scale.\n\n━━━━━━━━━━\n\nA BEAUTY THAT EXISTED NOWHERE\n\nA banker from Siena, one of the richest men in Europe, commissioned him to paint Galatea. In a letter attributed to Raphael, he explained that he did not copy a model. He built \"a certain idea\", a beauty that existed nowhere.\n\n━━━━━━━━━━\n\nBRAMANTE'S PLACE\n\nIn 1514 Bramante died. The pope gave Raphael the greatest building site in Christendom: the new St Peter's. Raphael wrote to his uncle that he now held \"Bramante's place\".\n\nHe totted up his fortune, and forecast that St Peter's would cost more than a million in gold.\n\n━━━━━━━━━━\n\nSAVING THE RUINS OF ROME\n\nThe pope asked him to draw ancient Rome. In a letter attributed to Raphael, around 1519, he raged: the popes themselves had worked to destroy what was left. Statues had been burned for lime.\n\n━━━━━━━━━━\n\nFEVER, THEN DEATH ON GOOD FRIDAY\n\nAt the height of his fame, Raphael fell ill in spring 1520. He made his will and asked to be buried in the Pantheon.\n\nHe died on 6 April 1520, Good Friday, aged 37. His body lay in the room where he had worked. His last painting, The Transfiguration, barely dry, was placed by his head.\n\nVisitors filed past the picture and then the dead man. According to one biographer, their hearts were bursting with grief.\n\nHis epitaph says that while he lived Nature feared being outdone by him, and at his death she feared dying with him. For three and a half centuries, academies held him up as the model to follow.\n\nSources: Raphael's letters to his uncle (1508, 1514), letter to Castiglione, letter to Leo X (c. 1519), Giorgio Vasari's Lives (1550-1568), the Pantheon epitaph.\nImage: Raphael, The School of Athens, fresco, c. 1509-1511, Vatican (Wikimedia Commons, public domain)."
 }
