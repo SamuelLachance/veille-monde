@@ -270,6 +270,15 @@
     const etiquette = x.nature === 'source' ? 'Ce qu’on sait aujourd’hui : ' : 'L’explication la plus probable : ';
     return h('li', null, h('span', { class: 'question' }, x.question), x.reponse ? h('p', { class: 'reponse' }, h('strong', null, etiquette), x.reponse) : null);
   }
+  // Hauteur de la barre du haut, qui reste fixe : un titre ne doit jamais passer dessous.
+  const hauteurTete = () => (document.querySelector('header.tete') || { offsetHeight: 0 }).offsetHeight;
+  // Fait défiler jusqu'au titre de la section, juste sous la barre du haut.
+  function allerA(idSection) {
+    const s = document.getElementById(idSection);
+    if (!s) return;
+    const cible = s.querySelector('h2') || s;
+    scrollTo({ top: Math.max(0, cible.getBoundingClientRect().top + scrollY - hauteurTete() - 16), behavior: 'smooth' });
+  }
   function article(id, actualite = false) {
     const index = actualite ? D.rub[actualite].index || [] : D.index;
     const articles = actualite ? D.rub[actualite].articles : D.articles;
@@ -329,7 +338,7 @@
                 (a.inconnus || []).length ? h('details', null, h('summary', null, a.inconnus.some((x) => x && typeof x === 'object') ? 'Ce que les documents ne disent pas, et ce qu’on peut en conclure' : 'Ce que les documents ne disent pas'), h('ul', { class: 'inconnus' }, a.inconnus.map(inconnu))) : null)
             : null),
         h('nav', { class: 'sommaire', 'aria-label': 'Sommaire' }, h('strong', null, actualite ? 'Dans cet article' : 'Dans cette histoire'),
-          recit.map((s, i) => h('a', { href: '#' + ancre(i), 'data-ancre': ancre(i), onclick: (ev) => { ev.preventDefault(); document.getElementById(ancre(i)).scrollIntoView({ behavior: 'smooth' }); } }, s.titre)),
+          recit.map((s, i) => h('a', { href: '#' + ancre(i), 'data-ancre': ancre(i), onclick: (ev) => { ev.preventDefault(); allerA(ancre(i)); } }, s.titre)),
           h('a', { href: '#sources', onclick: (ev) => { ev.preventDefault(); const s = document.getElementById('sources'); if (s) s.scrollIntoView({ behavior: 'smooth' }); } }, 'Comment on le sait'),
           h('p', { class: 'temps', id: 'temps-restant' }, `${minutes} min de lecture`))),
       h('div', { class: 'fin' },
@@ -360,7 +369,8 @@
       if (id && p > 3) M.progres(id, p);
       if (temps) temps.textContent = p >= 98 ? fin : `Encore ${Math.max(1, Math.round(total * (1 - p / 100)))} min`;
       let actif = null;
-      for (const l of liens) { const s = document.getElementById(l.dataset.ancre); if (s && s.getBoundingClientRect().top < 140) actif = l; }
+      const seuil = hauteurTete() + 40;
+      for (const l of liens) { const s = document.getElementById(l.dataset.ancre); const t = s && (s.querySelector('h2') || s); if (t && t.getBoundingClientRect().top <= seuil) actif = l; }
       if (actif !== dernierActif) {
         liens.forEach((l) => l.classList.toggle('actif', l === actif));
         dernierActif = actif;
