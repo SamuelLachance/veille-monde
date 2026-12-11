@@ -69,6 +69,10 @@ function apercu(prefixe, e) {
   const chemin = prefixe + 'a/' + e.id + '/';
   const retour = '../'.repeat(chemin.split('/').length - 1) + '#/' + chemin.slice(0, -1);
   const url = SITE + '/' + chemin;
+  // Les images hébergées ailleurs (Wikimedia) refusent souvent les robots d'aperçu : on sert alors
+  // une vignette locale (outils/og-images.js), quand elle existe.
+  const locale = ['jpg', 'png'].map((x) => 'data/histoire/images/apercu/' + e.id + '.' + x).find((f) => fs.existsSync(path.join(racine, f)));
+  if (locale && /^https?:\/\//.test(e.image || '')) e = Object.assign({}, e, { image: locale });
   const image = typeof e.image === 'string' && e.image ? (/^https?:\/\//.test(e.image) ? e.image : SITE + '/' + e.image.replace(/^\/+/, '')) : '';
   const titre = esc(e.titre), desc = esc(court(e.chapeau, 220));
   const html = `<!doctype html>
