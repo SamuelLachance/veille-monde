@@ -309,7 +309,7 @@ function statique(req, res, url) {
     chemin = '\0';
   }
   if (chemin === '/') chemin = '/veille.html'; // le serveur local ouvre le registre de veille
-  const rubriqueIndex = /^\/data\/(actualites|politique)\/index\.json$/.exec(chemin)?.[1];
+  const rubriqueIndex = /^\/data\/(actualites|politique|mythes)\/index\.json$/.exec(chemin)?.[1];
   if (rubriqueIndex) {
     try {
       return json(res, 200, indexActualites(depot.chemin(rubriqueIndex)));
@@ -318,7 +318,7 @@ function statique(req, res, url) {
       return json(res, 500, { erreur: 'Actualités indisponibles' });
     }
   }
-  const [, rubrique, identifiant] = /^\/data\/(actualites|politique)\/([a-z0-9-]+)\.json$/.exec(chemin) || [];
+  const [, rubrique, identifiant] = /^\/data\/(actualites|politique|mythes)\/([a-z0-9-]+)\.json$/.exec(chemin) || [];
   if (identifiant) {
     try {
       const article = depot.lire(`${rubrique}/${identifiant}.json`, null);
@@ -337,7 +337,7 @@ function statique(req, res, url) {
   const autorise = !chemin.includes('\0') && (
     relatif === 'index.html' || relatif === 'veille.html' ||
     /^data\/histoire\/[a-z0-9-]+\.json$/.test(relatif) ||
-    /^data\/(?:histoire|actualites|politique)\/images\/[a-z0-9-]+\.(?:jpe?g|png|webp)$/.test(relatif) ||
+    /^data\/(?:histoire|actualites|politique|mythes)\/images\/[a-z0-9-]+\.(?:jpe?g|png|webp)$/.test(relatif) ||
     /^assets\/[^/]+$/.test(relatif)
   );
   if (!autorise) {

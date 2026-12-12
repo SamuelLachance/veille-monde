@@ -10,10 +10,11 @@
     { id: 'xxe', nom: 'Le XXe siècle', bornes: 'depuis 1914', accroche: 'Guerres mondiales, exils, icônes' }
   ];
   const nomEpoque = (id) => (EPOQUES.find((e) => e.id === id) || {}).nom || '';
-  const D = { index: null, indexErreur: false, articles: Object.create(null), rub: { actualites: { index: null, erreur: false, articles: Object.create(null) }, politique: { index: null, erreur: false, articles: Object.create(null) } } };
+  const D = { index: null, indexErreur: false, articles: Object.create(null), rub: { actualites: { index: null, erreur: false, articles: Object.create(null) }, politique: { index: null, erreur: false, articles: Object.create(null) }, mythes: { index: null, erreur: false, articles: Object.create(null) } } };
   const RUB = {
     actualites: { nom: 'Actualités', tous: 'Toutes les actualités', vide: 'Les premiers articles arrivent bientôt.', image: 'assets/actualites-une.webp', liste: 'Les dernières actualités', cherche: 'Chercher une actualité', ph: 'Un pays, un sujet…', aucun: 'Aucune actualité ne correspond.', docs: 'Les documents consultés', date: true },
-    politique: { nom: 'Politique', tous: 'Toutes les idées politiques', vide: 'Les premiers dossiers arrivent bientôt.', image: null, liste: 'Les autres dossiers', cherche: 'Chercher une idée politique', ph: 'Une idée, un penseur, un pays…', aucun: 'Aucun dossier ne correspond.', docs: 'Les textes et études consultés', date: false }
+    politique: { nom: 'Politique', tous: 'Toutes les idées politiques', vide: 'Les premiers dossiers arrivent bientôt.', image: null, liste: 'Les autres dossiers', cherche: 'Chercher une idée politique', ph: 'Une idée, un penseur, un pays…', aucun: 'Aucun dossier ne correspond.', docs: 'Les textes et études consultés', date: false },
+    mythes: { nom: 'Mythes et légendes', tous: 'Tous les mythes et légendes', vide: 'Les premiers récits arrivent bientôt.', image: null, liste: 'D’autres mythes et légendes', cherche: 'Chercher un mythe ou une légende', ph: 'Un dieu, un héros, un lieu…', aucun: 'Aucun récit ne correspond.', docs: 'Les textes anciens et les études consultés', date: false }
   };
   const main = document.getElementById('contenu');
   const formatDate = new Intl.DateTimeFormat('fr-CA', { dateStyle: 'long', timeZone: 'UTC' });
@@ -35,7 +36,7 @@
     return el;
   }
   const urlSure = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
-  const imageSure = (u) => urlSure(u) || /^data\/(?:histoire|actualites|politique)\/images\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(u || '');
+  const imageSure = (u) => urlSure(u) || /^data\/(?:histoire|actualites|politique|mythes)\/images\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(u || '');
   const fond = (u) => (u === 'assets/actualites-une.webp' || imageSure(u) ? { backgroundImage: `url("${u.replace(/"/g, '%22')}")` } : null);
   const annee = (a) => (typeof a !== 'number' ? '' : a < 0 ? `${-a} av. J.-C.` : String(a));
   const melange = (l) => l.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
@@ -86,7 +87,7 @@
       const m = M.lire();
       return Object.entries(m).filter(([, e]) => !e.lu && e.p >= 8).sort((a, b) => b[1].t - a[1].t).map(([id, e]) => ({ id, p: e.p }));
     },
-    nbLus: () => Object.entries(M.lire()).filter(([id, e]) => e.lu && !/^(actualites|politique):/.test(id)).length
+    nbLus: () => Object.entries(M.lire()).filter(([id, e]) => e.lu && !/^(actualites|politique|mythes):/.test(id)).length
   };
 
   /* ---------- thème ---------- */

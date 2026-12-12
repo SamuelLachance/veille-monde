@@ -56,6 +56,13 @@ fs.mkdirSync(dossierPolitique, { recursive: true });
 const politique = indexActualites(redactionPolitique);
 if (fs.existsSync(redactionPolitique)) fs.cpSync(redactionPolitique, dossierPolitique, { recursive: true });
 fs.writeFileSync(path.join(dossierPolitique, 'index.json'), JSON.stringify(politique));
+// Mythes et légendes : même format que les actualités.
+const redactionMythes = path.join(racine, 'data', 'mythes');
+const dossierMythes = path.join(sortie, 'data', 'mythes');
+fs.mkdirSync(dossierMythes, { recursive: true });
+const mythes = indexActualites(redactionMythes);
+if (fs.existsSync(redactionMythes)) fs.cpSync(redactionMythes, dossierMythes, { recursive: true });
+fs.writeFileSync(path.join(dossierMythes, 'index.json'), JSON.stringify(mythes));
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
 // Pages d'aperçu : une vraie adresse par article, avec les balises Open Graph lues par
@@ -107,6 +114,7 @@ let apercus = 0;
 if (fs.existsSync(indexHistoire)) for (const e of JSON.parse(fs.readFileSync(indexHistoire, 'utf8'))) apercus += apercu('', e);
 for (const e of actualites) apercus += apercu('actualites/', e);
 for (const e of politique) apercus += apercu('politique/', e);
+for (const e of mythes) apercus += apercu('mythes/', e);
 
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.
 const version = Date.now().toString(36);
