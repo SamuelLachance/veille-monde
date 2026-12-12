@@ -1,5 +1,175 @@
 [
  {
+  "id": "etienne-dolet-second-enfer",
+  "titre": "Étienne Dolet imprime sa défense",
+  "chapeau": "Accusé d’avoir fait envoyer des livres interdits, Étienne Dolet demanda à François Ier de juger lui-même son affaire. Son plaidoyer parut en vers dans Le Second Enfer. Après sa nouvelle arrestation, une traduction de Dolet fut à son tour examinée par les théologiens.",
+  "image": "data/histoire/images/etienne-dolet-second-enfer.jpg",
+  "date": "2026-12-12",
+  "annee": 1544,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "national-ordonnances-juillet-1830",
+  "titre": "Le National défie la censure",
+  "chapeau": "En juillet 1830, Adolphe Thiers fit paraître Le National sans l’autorisation exigée par Charles X. Les commissaires arrivèrent trop tard pour saisir le tirage. Ils s’en prirent aux presses.",
+  "image": "data/histoire/images/national-ordonnances-juillet-1830.jpg",
+  "date": "2026-12-12",
+  "annee": 1830,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "blanche-nef-barfleur",
+  "titre": "La Blanche-Nef quitte Barfleur",
+  "chapeau": "Henri Ier avait choisi un autre bateau pour regagner l’Angleterre. Le soir du 25 novembre 1120, il confia ses deux fils au patron de la Blanche-Nef. Son neveu Étienne quitta le navire avant le départ. Quinze ans plus tard, il traversa la Manche pour prendre la couronne promise d’abord à Guillaume, puis à Mathilde.",
+  "image": "data/histoire/images/blanche-nef-barfleur.jpg",
+  "date": "2026-12-12",
+  "annee": 1120,
+  "epoque": "moyen-age",
+  "minutes": 7
+ },
+ {
+  "id": "daniel-liszt-choisit-le-droit",
+  "titre": "Daniel Liszt choisit le droit",
+  "chapeau": "Après ses prix au lycée, Daniel Liszt pouvait viser Polytechnique. Il préféra le droit et écrivit à sa sœur Blandine pour lui dire pourquoi. Les notes de musique qu’il traça dans sa lettre faisaient aussi partie de la réponse.",
+  "image": "data/histoire/images/daniel-liszt-choisit-le-droit.jpg",
+  "date": "2026-12-12",
+  "annee": 1857,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "philippe-egalite-vote",
+  "titre": "Le vote de Philippe Égalité",
+  "chapeau": "Le duc d’Orléans avait reçu un nouveau nom quand il se prononça sur le sort de Louis XVI. Près de quarante ans plus tard, sous le règne de son fils, sa déclaration reparut dans une satire poursuivie en justice.",
+  "image": "data/histoire/images/philippe-egalite-vote.jpg",
+  "date": "2026-12-12",
+  "annee": 1793,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "louise-la-fayette-visitation",
+  "titre": "Louise de La Fayette quitte Louis XIII",
+  "chapeau": "En 1637, Louise de La Fayette demanda à quitter le service d’Anne d’Autriche pour entrer à la Visitation. Elle dut convaincre le confesseur de Louis XIII, puis obtenir son congé. Quelques semaines plus tard, le roi vint lui parler au parloir.",
+  "image": "data/histoire/images/louise-la-fayette-visitation.jpg",
+  "date": "2026-12-12",
+  "annee": 1637,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "olympe-de-gouges-rue-christine",
+  "titre": "Olympe de Gouges arrête la presse",
+  "chapeau": "En 1791, chez son imprimeur de la rue Christine, Olympe de Gouges prépare sa déclaration des droits des femmes. Elle demande à Marie-Antoinette de la soutenir et aux députés de l’adopter. La nouvelle de l’acceptation de la Constitution arrive alors que la brochure est sous presse.",
+  "image": "data/histoire/images/olympe-de-gouges-rue-christine.jpg",
+  "date": "2026-12-12",
+  "annee": 1791,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "mungo-park-niger-silla",
+  "titre": "Mungo Park rebrousse chemin à Silla",
+  "chapeau": "Parti du fleuve Gambie, Mungo Park voulait savoir dans quel sens coulait le Niger. Des voyageurs lui montrèrent la direction avant qu’il la vérifie à Ségou. À Silla, la pluie et le manque d’argent l’obligèrent à demander aux marchands ce qu’il ne pourrait voir lui-même.",
+  "image": "data/histoire/images/mungo-park-niger-silla.jpg",
+  "date": "2026-12-12",
+  "annee": 1796,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "marie-anne-heritage-vermandois",
+  "titre": "Marie-Anne hérite de son frère",
+  "chapeau": "Louis XIV légitima les deux enfants qu’il avait eus avec Louise de La Vallière et voulut qu’ils puissent hériter l’un de l’autre. À la mort du comte de Vermandois, les officiers du Domaine contestèrent pourtant le droit de sa sœur Marie-Anne à recueillir ses biens.",
+  "image": "data/histoire/images/marie-anne-heritage-vermandois.jpg",
+  "date": "2026-12-12",
+  "annee": 1684,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "louis-xiv-naufrage-dauphine",
+  "titre": "La Dauphine coule à Saint-Malo",
+  "chapeau": "Louis XIV avait fixé les gestes à faire après un naufrage. En 1704, Michel Dubocage arriva à Saint-Malo sans sa frégate et sans les papiers du bord. Sa déclaration du lendemain finit par rendre un nom à l’épave.",
+  "image": "data/histoire/images/louis-xiv-naufrage-dauphine.jpg",
+  "date": "2026-12-12",
+  "annee": 1704,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "madame-bovary-parquet-1857",
+  "titre": "Madame Bovary après l’acquittement",
+  "chapeau": "Flaubert avait été acquitté quand son roman parut en librairie. Le ministère de l’Intérieur fit aussitôt porter un exemplaire au parquet. Des scènes écartées du feuilleton avaient reparu et le procureur général devait décider s’il y avait lieu de reprendre les poursuites.",
+  "image": "data/histoire/images/madame-bovary-parquet-1857.jpg",
+  "date": "2026-12-12",
+  "annee": 1857,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "ibsen-peer-gynt-premiere",
+  "titre": "Ibsen fait jouer Peer Gynt",
+  "chapeau": "Pour porter Peer Gynt à la scène, Henrik Ibsen proposa à Edvard Grieg de remplacer presque tout un acte par de la musique. À la première, le théâtre conserva une partie du voyage et fit surgir le chant de Solveig au milieu du désert.",
+  "image": "data/histoire/images/ibsen-peer-gynt-premiere.jpg",
+  "date": "2026-12-12",
+  "annee": 1876,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "louis-xv-retour-versailles-1722",
+  "titre": "Louis XV rentre à Versailles",
+  "chapeau": "En juin 1722, Louis XV quitta les Tuileries pour Versailles malgré des travaux encore en cours. À Paris, on se demandait s’il reviendrait. Au château, une galerie où il voulait jouer obligea la cour à décider qui pouvait le suivre.",
+  "image": "data/histoire/images/louis-xv-retour-versailles-1722.jpg",
+  "date": "2026-12-12",
+  "annee": 1722,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "proust-cahiers-apres-sa-mort",
+  "titre": "Les cahiers laissés par Proust",
+  "chapeau": "Marcel Proust avait confié à Gaston Gallimard le soin de publier ses cahiers s’il venait à mourir. Après sa mort en 1922, son frère Robert et l’équipe de la revue durent faire paraître les derniers volumes d’un roman dont il retouchait encore les pages.",
+  "image": "data/histoire/images/proust-cahiers-apres-sa-mort.jpg",
+  "date": "2026-12-12",
+  "annee": 1922,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "beaumarchais-figaro-scene",
+  "titre": "Beaumarchais fait jouer Figaro",
+  "chapeau": "La troupe connaissait déjà ses rôles quand Louis XVI fit arrêter la représentation. Beaumarchais reprit son manuscrit, obtint un essai devant quelques invités et poursuivit ses démarches jusqu’à ce que le public puisse entrer.",
+  "image": "data/histoire/images/beaumarchais-figaro-scene.jpg",
+  "date": "2026-12-12",
+  "annee": 1784,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "chopin-premier-concert-paris",
+  "titre": "Chopin joue son premier concert à Paris",
+  "chapeau": "Frédéric Chopin avait besoin de se faire entendre à Paris. Le pianiste Friedrich Kalkbrenner lui proposa trois ans de leçons et l’aida à monter son premier concert. Chopin voulut y jouer sa propre musique.",
+  "image": "data/histoire/images/chopin-premier-concert-paris.jpg",
+  "date": "2026-12-12",
+  "annee": 1832,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "rockefeller-fondation-broadway",
+  "titre": "Rockefeller au 26 Broadway",
+  "chapeau": "John D. Rockefeller demanda au Congrès de donner un statut à sa fondation. Le texte resta en attente au Sénat. À New York, son fils prit la présidence et reçut, en plusieurs fois, les titres qui allaient financer les premiers dons.",
+  "image": "data/histoire/images/rockefeller-fondation-broadway.jpg",
+  "date": "2026-12-12",
+  "annee": 1913,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
   "id": "franck-symphonie-conservatoire",
   "titre": "La symphonie de César Franck",
   "chapeau": "César Franck avait écrit une symphonie dont les airs changeaient en revenant. Encore fallait-il qu’un orchestre la joue. Deux salles l’entendirent au printemps de 1889 et ses auditeurs se divisèrent sur ce qu’elle avait de plus singulier.",
