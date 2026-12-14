@@ -10,11 +10,17 @@
     { id: 'xxe', nom: 'Le XXe siècle', bornes: 'depuis 1914', accroche: 'Guerres mondiales, exils, icônes' }
   ];
   const nomEpoque = (id) => (EPOQUES.find((e) => e.id === id) || {}).nom || '';
-  const D = { index: null, indexErreur: false, articles: Object.create(null), rub: { actualites: { index: null, erreur: false, articles: Object.create(null) }, politique: { index: null, erreur: false, articles: Object.create(null) }, mythes: { index: null, erreur: false, articles: Object.create(null) } } };
   const RUB = {
     actualites: { nom: 'Actualités', tous: 'Toutes les actualités', vide: 'Les premiers articles arrivent bientôt.', image: 'assets/actualites-une.webp', liste: 'Les dernières actualités', cherche: 'Chercher une actualité', ph: 'Un pays, un sujet…', aucun: 'Aucune actualité ne correspond.', docs: 'Les documents consultés', date: true },
     politique: { nom: 'Politique', tous: 'Toutes les idées politiques', vide: 'Les premiers dossiers arrivent bientôt.', image: null, liste: 'Les autres dossiers', cherche: 'Chercher une idée politique', ph: 'Une idée, un penseur, un pays…', aucun: 'Aucun dossier ne correspond.', docs: 'Les textes et études consultés', date: false },
-    mythes: { nom: 'Mythes et légendes', tous: 'Tous les mythes et légendes', vide: 'Les premiers récits arrivent bientôt.', image: null, liste: 'D’autres mythes et légendes', cherche: 'Chercher un mythe ou une légende', ph: 'Un dieu, un héros, un lieu…', aucun: 'Aucun récit ne correspond.', docs: 'Les textes anciens et les études consultés', date: false }
+    mythes: { nom: 'Mythes et légendes', tous: 'Tous les mythes et légendes', vide: 'Les premiers récits arrivent bientôt.', image: null, liste: 'D’autres mythes et légendes', cherche: 'Chercher un mythe ou une légende', ph: 'Un dieu, un héros, un lieu…', aucun: 'Aucun récit ne correspond.', docs: 'Les textes anciens et les études consultés', date: false },
+    personnages: { nom: 'Les Personnages marquants', tous: 'Tous les personnages', vide: 'Les premières biographies arrivent bientôt.', cherche: 'Chercher un personnage', ph: 'Un nom, une époque…', aucun: 'Aucun personnage ne correspond.', docs: 'Les documents et études consultés', date: false }
+  };
+  const D = {
+    index: null,
+    indexErreur: false,
+    articles: Object.create(null),
+    rub: Object.fromEntries(Object.keys(RUB).map((k) => [k, { index: null, erreur: false, articles: Object.create(null) }]))
   };
   const main = document.getElementById('contenu');
   const formatDate = new Intl.DateTimeFormat('fr-CA', { dateStyle: 'long', timeZone: 'UTC' });
@@ -36,7 +42,7 @@
     return el;
   }
   const urlSure = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
-  const imageSure = (u) => urlSure(u) || /^data\/(?:histoire|actualites|politique|mythes)\/images\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(u || '');
+  const imageSure = (u) => urlSure(u) || /^data\/(?:histoire|actualites|politique|mythes|personnages)\/images\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(u || '');
   const fond = (u) => (u === 'assets/actualites-une.webp' || imageSure(u) ? { backgroundImage: `url("${u.replace(/"/g, '%22')}")` } : null);
   const annee = (a) => (typeof a !== 'number' ? '' : a < 0 ? `${-a} av. J.-C.` : String(a));
   const melange = (l) => l.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
@@ -87,7 +93,7 @@
       const m = M.lire();
       return Object.entries(m).filter(([, e]) => !e.lu && e.p >= 8).sort((a, b) => b[1].t - a[1].t).map(([id, e]) => ({ id, p: e.p }));
     },
-    nbLus: () => Object.entries(M.lire()).filter(([id, e]) => e.lu && !/^(actualites|politique|mythes):/.test(id)).length
+    nbLus: () => Object.entries(M.lire()).filter(([id, e]) => e.lu && !id.includes(':')).length
   };
 
   /* ---------- thème ---------- */
@@ -101,21 +107,21 @@
   };
 
   /* ---------- composants ---------- */
-  function carteEditoriale({ href, visuel, surtitre, titre, resume, meta, lu, grande }) {
+  function carteEditoriale({ href, visuel, surtitre, titre, resume, meta, lu, grande, titreBalise = 'h3' }) {
     return h('a', { class: 'carte' + (grande ? ' grande' : ''), href },
       lu ? h('span', { class: 'lu' }, '✓ Lu') : null,
       visuel,
       h('div', { class: 'carte-corps' },
         h('span', { class: 'surtitre' }, surtitre),
-        h('h3', { dir: 'auto' }, titre),
+        h(titreBalise, { dir: 'auto' }, titre),
         resume ? h('p', { dir: 'auto' }, resume) : null,
         h('span', { class: 'meta' }, meta)));
   }
 
-  function carte(e, grande, actualite = false) {
+  function carte(e, grande, actualite = false, titreBalise) {
     return carteEditoriale({
-      href: lienRecit(e.id, actualite), grande, lu: M.estLu(cleLecture(e.id, actualite)),
-      visuel: e.image ? h('div', { class: 'carte-img', style: fond(e.image), 'aria-hidden': 'true' }) : h('div', { class: 'carte-img sans', 'aria-hidden': 'true' }, '❦'),
+      href: lienRecit(e.id, actualite), grande, titreBalise, lu: M.estLu(cleLecture(e.id, actualite)),
+      visuel: e.image ? h('div', { class: 'carte-img' + (actualite === 'personnages' ? ' portrait' : ''), style: fond(e.image), 'aria-hidden': 'true' }) : h('div', { class: 'carte-img sans', 'aria-hidden': 'true' }, '❦'),
       surtitre: actualite ? [e.rubrique, RUB[actualite].date ? dateTexte(e.date) : null].filter(Boolean).join(' · ') : [nomEpoque(e.epoque), annee(e.annee)].filter(Boolean).join(' · '),
       titre: e.titre, resume: e.chapeau, meta: `${e.minutes} min de lecture`
     });
@@ -285,7 +291,7 @@
     const articles = actualite ? D.rub[actualite].articles : D.articles;
     const e = index.find((x) => x.id === id);
     const a = articles[id];
-    const label = actualite ? 'l’actualité' : 'l’histoire';
+    const label = actualite === 'personnages' ? 'la biographie' : actualite ? 'l’actualité' : 'l’histoire';
     if (a === false || !/^[a-z0-9-]+$/.test(id)) {
       return h('div', { class: 'page' }, h('p', null, actualite ? 'Article introuvable.' : 'Histoire introuvable.'),
         h('a', { href: actualite ? '#/' + actualite : '#/epoques' }, actualite ? RUB[actualite].tous : 'Toutes les histoires'));
@@ -306,7 +312,7 @@
     const recit = finale >= 0 ? secs.slice(0, finale) : secs;
     const sources = finale >= 0 ? secs.slice(finale) : [];
     const ancre = (i) => 'p' + (i + 1);
-    const chronologie = actualite ? index.slice().reverse() : index.filter((x) => typeof x.annee === 'number').sort((x, y) => x.annee - y.annee);
+    const chronologie = actualite === 'personnages' ? index : actualite ? index.slice().reverse() : index.filter((x) => typeof x.annee === 'number').sort((x, y) => x.annee - y.annee);
     const pos = chronologie.findIndex((x) => x.id === id);
     const avant = pos > 0 ? chronologie[pos - 1] : null;
     const apres = pos >= 0 ? chronologie[pos + 1] : null;
@@ -316,7 +322,7 @@
 
     return [
       enteteLecture({
-        visuel: img ? h('div', { class: 'une-img', style: fond(img.url), role: 'img', 'aria-label': img.alt || '' }) : null,
+        visuel: img ? h('div', { class: 'une-img' + (actualite === 'personnages' ? ' portrait' : ''), style: fond(img.url), role: 'img', 'aria-label': img.alt || '' }) : null,
         surtitre: h('a', { class: 'surtitre', href: actualite ? '#/' + actualite : ep ? '#/epoques/' + ep : '#/epoques', style: { textDecoration: 'none' } },
           (actualite ? [a.rubrique, RUB[actualite].date && a.date ? dateTexte(a.date) : null] : [nomEpoque(ep), annee(a.annee)]).filter(Boolean).join(' · ')),
         titre: a.titre, lien: lienPartage(id, actualite), meta: `${minutes} min de lecture · ${documents} ${actualite ? (documents === 1 ? 'document' : 'documents') : 'documents d’époque'}`
@@ -435,6 +441,11 @@
     const c = RUB[k], l = D.rub[k].index;
     if (!l) return h('p', { class: 'chargement', role: 'status' }, 'Chargement…');
     if (!l.length) return h('div', { class: 'page' }, h('h1', null, c.nom), h('p', null, D.rub[k].erreur ? 'Impossible de charger cette rubrique.' : c.vide));
+    if (k === 'personnages') return [
+      h('div', { class: 'page-tete' }, h('h1', null, c.nom)),
+      h('section', { class: 'bloc section', 'aria-label': 'Biographies' },
+        h('div', { class: 'grille' }, l.map((e) => carte(e, false, k, 'h2'))))
+    ];
     if (c.date && r[1]) return [h('div', { class: 'page-tete' }, h('h1', null, c.nom)), calendrier(k, l, r)];
     const [une, ...recents] = l;
     const img = une.image || c.image;
@@ -517,8 +528,15 @@
         : [h('p', { class: 'meta' }, RUB[nouvelles].aucun)]));
       return;
     }
-    const l = (D.index || []).filter((e) => !q || simple(e.titre + ' ' + e.chapeau + ' ' + annee(e.annee) + ' ' + nomEpoque(e.epoque)).includes(q)).slice(0, 12);
-    res.replaceChildren(...(l.length ? l.map((e) => h('a', { href: '#/a/' + e.id, onclick: fermer }, h('div', null, e.titre), h('small', null, [nomEpoque(e.epoque), annee(e.annee), e.minutes + ' min'].filter(Boolean).join(' · ')))) : [h('p', { class: 'meta' }, 'Aucune histoire ne correspond… pour l’instant.')]));
+    const biographies = q ? (D.rub.personnages.index || []).filter((e) => simple(e.titre + ' ' + e.rubrique).includes(q)) : [];
+    const histoires = (D.index || []).filter((e) => !q || simple(e.titre + ' ' + e.chapeau + ' ' + annee(e.annee) + ' ' + nomEpoque(e.epoque)).includes(q));
+    const lignes = [
+      ...biographies.map((e) => ({ e, rubrique: 'personnages', meta: e.rubrique })),
+      ...histoires.slice(0, 12).map((e) => ({ e, meta: [nomEpoque(e.epoque), annee(e.annee), e.minutes + ' min'].filter(Boolean).join(' · ') }))
+    ].slice(0, 12);
+    res.replaceChildren(...(lignes.length ? lignes.map(({ e, rubrique, meta }) =>
+      h('a', { href: lienRecit(e.id, rubrique), onclick: fermer }, h('div', null, e.titre), h('small', null, meta)))
+      : [h('p', { class: 'meta' }, 'Aucune histoire ne correspond… pour l’instant.')]));
   }
   document.getElementById('chercher-ouvrir').onclick = ouvrir;
   document.getElementById('chercher-fermer').onclick = fermer;
@@ -534,7 +552,8 @@
   lireJson('data/histoire/index.json').then((l) => { D.index = l; }, () => { D.index = []; D.indexErreur = true; }).then(() => {
     if (!RUB[location.hash.split('/')[1]]) rendre();
   });
-  Object.keys(RUB).forEach((k) => lireJson('data/' + k + '/index.json').then((l) => { D.rub[k].index = l; }, () => { D.rub[k].index = []; D.rub[k].erreur = true; }).then(() => {
+  Object.keys(RUB).forEach((k) => lireJson('data/' + k + '/index.json').then((l) => { D.rub[k].index = k === 'personnages' ? l.slice().sort((a, b) => (a.annee ?? Infinity) - (b.annee ?? Infinity) || a.titre.localeCompare(b.titre, 'fr')) : l; }, () => { D.rub[k].index = []; D.rub[k].erreur = true; }).then(() => {
     if (location.hash.split('/')[1] === k) rendre();
+    if (!boite.hidden && k === 'personnages') chercher();
   }));
 })();

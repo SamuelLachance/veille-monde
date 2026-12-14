@@ -43,26 +43,16 @@ fs.writeFileSync(
 const signaux = path.resolve(process.env.VM_FLUX || path.join(racine, 'data', 'flux', 'etat'), 'signaux.json');
 const avecSignaux = fs.existsSync(signaux);
 if (avecSignaux) fs.copyFileSync(signaux, path.join(sortie, 'data', 'flux.json'));
-const redaction = path.join(racine, 'data', 'actualites');
-const dossierActualites = path.join(sortie, 'data', 'actualites');
-fs.mkdirSync(dossierActualites, { recursive: true });
-const actualites = indexActualites(redaction);
-if (fs.existsSync(redaction)) fs.cpSync(redaction, dossierActualites, { recursive: true });
-fs.writeFileSync(path.join(dossierActualites, 'index.json'), JSON.stringify(actualites));
-// Dossiers politiques : même format que les actualités.
-const redactionPolitique = path.join(racine, 'data', 'politique');
-const dossierPolitique = path.join(sortie, 'data', 'politique');
-fs.mkdirSync(dossierPolitique, { recursive: true });
-const politique = indexActualites(redactionPolitique);
-if (fs.existsSync(redactionPolitique)) fs.cpSync(redactionPolitique, dossierPolitique, { recursive: true });
-fs.writeFileSync(path.join(dossierPolitique, 'index.json'), JSON.stringify(politique));
-// Mythes et légendes : même format que les actualités.
-const redactionMythes = path.join(racine, 'data', 'mythes');
-const dossierMythes = path.join(sortie, 'data', 'mythes');
-fs.mkdirSync(dossierMythes, { recursive: true });
-const mythes = indexActualites(redactionMythes);
-if (fs.existsSync(redactionMythes)) fs.cpSync(redactionMythes, dossierMythes, { recursive: true });
-fs.writeFileSync(path.join(dossierMythes, 'index.json'), JSON.stringify(mythes));
+const rubriques = new Map();
+for (const nom of ['actualites', 'politique', 'mythes', 'personnages']) {
+  const redaction = path.join(racine, 'data', nom);
+  const dossier = path.join(sortie, 'data', nom);
+  const articles = indexActualites(redaction);
+  fs.mkdirSync(dossier, { recursive: true });
+  if (fs.existsSync(redaction)) fs.cpSync(redaction, dossier, { recursive: true });
+  fs.writeFileSync(path.join(dossier, 'index.json'), JSON.stringify(articles));
+  rubriques.set(nom, articles);
+}
 fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 
 // Pages d'aperçu : une vraie adresse par article, avec les balises Open Graph lues par
@@ -112,9 +102,9 @@ ${image ? `<meta property="og:image" content="${esc(image)}" />
 const indexHistoire = path.join(racine, 'data', 'histoire', 'index.json');
 let apercus = 0;
 if (fs.existsSync(indexHistoire)) for (const e of JSON.parse(fs.readFileSync(indexHistoire, 'utf8'))) apercus += apercu('', e);
-for (const e of actualites) apercus += apercu('actualites/', e);
-for (const e of politique) apercus += apercu('politique/', e);
-for (const e of mythes) apercus += apercu('mythes/', e);
+for (const [nom, articles] of rubriques) {
+  for (const article of articles) apercus += apercu(nom + '/', article);
+}
 
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.
 const version = Date.now().toString(36);
