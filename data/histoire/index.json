@@ -1,5 +1,305 @@
 [
  {
+  "id": "atlantide-premiers-lecteurs",
+  "titre": "Les premiers lecteurs de l’Atlantide",
+  "chapeau": "Platon fait remonter l’histoire de l’Atlantide à des prêtres égyptiens. Strabon s’en sert pour examiner ce que la mer peut engloutir. Chez Proclus, elle devient aussi un récit sur l’ordre du monde.",
+  "image": "data/histoire/images/atlantide-premiers-lecteurs.jpg",
+  "date": "2026-12-14",
+  "annee": -350,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "moliere-tartuffe-interdit",
+  "titre": "Molière plaide pour Tartuffe",
+  "chapeau": "En août 1667, Molière donna un nouveau nom et un habit d’homme du monde à Tartuffe. Un huissier fit arrêter la pièce dès le lendemain. Deux comédiens partirent chercher l’appui de Louis XIV, qui assiégeait Lille.",
+  "image": "data/histoire/images/moliere-tartuffe-interdit.jpg",
+  "date": "2026-12-14",
+  "annee": 1667,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "napoleon-revient-aux-invalides",
+  "titre": "Napoléon revient aux Invalides",
+  "chapeau": "En 1840, la dépouille de Napoléon quitta Sainte-Hélène à bord de la Belle-Poule. Pour gagner Paris, on la fit passer sur des bateaux à vapeur puis sur un char que Victor Hugo vit arriver aux Invalides.",
+  "image": "data/histoire/images/napoleon-revient-aux-invalides.jpg",
+  "date": "2026-12-14",
+  "annee": 1840,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "paris-cherche-du-pain-1709",
+  "titre": "Paris cherche du pain en 1709",
+  "chapeau": "Au printemps 1709, après un hiver qui avait détruit une partie des semis, Louis XIV ordonna de recenser les stocks de grains. À Paris, la police surveilla les marchés. En août, une distribution de pain tourna à l’émeute.",
+  "image": "data/histoire/images/paris-cherche-du-pain-1709.jpg",
+  "date": "2026-12-14",
+  "annee": 1709,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "serments-federation-1790",
+  "titre": "Les serments de la Fédération",
+  "chapeau": "Le 14 juillet 1790, les gardes venus des départements, les députés et Louis XVI prêtèrent serment au Champ-de-Mars. La préparation de la fête avait fixé les places de chacun et les paroles qu’ils auraient à dire.",
+  "image": "data/histoire/images/serments-federation-1790.jpg",
+  "date": "2026-12-14",
+  "annee": 1790,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "alienor-aquitaine-premiers-actes",
+  "titre": "Les premiers actes d’Aliénor",
+  "chapeau": "En 1137, les évêques d’Aquitaine obtiennent des garanties avant le mariage d’Aliénor avec Louis. Deux ans plus tard, la jeune duchesse fait sceller sa propre charte. Elle donne des moulins aux templiers et précise les droits qu’elle conserve à La Rochelle.",
+  "image": "data/histoire/images/alienor-aquitaine-premiers-actes.jpg",
+  "date": "2026-12-14",
+  "annee": 1137,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "canuts-le-tarif-de-1831",
+  "titre": "Le tarif des canuts",
+  "chapeau": "Le 25 octobre 1831, des fabricants de soie et des chefs d’atelier s’entendirent à Lyon sur un prix minimum pour le tissage. L’application de cet accord déclencha une dispute sur le travail déjà en cours. En novembre, ce désaccord contribua à faire descendre les canuts dans la rue.",
+  "image": "data/histoire/images/canuts-le-tarif-de-1831.jpg",
+  "date": "2026-12-14",
+  "annee": 1831,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "desbordes-valmore-lyon-1834",
+  "titre": "Marceline écrit pour les morts",
+  "chapeau": "À Lyon, en avril 1834, une sentinelle força Prosper Valmore à remonter chez lui. Marceline essaya de rassurer ses filles et de donner de ses nouvelles. Elle écrivit ensuite deux poèmes où l’on entend la ville assiégée et les femmes qui réclament leurs morts.",
+  "image": "data/histoire/images/desbordes-valmore-lyon-1834.jpg",
+  "date": "2026-12-14",
+  "annee": 1834,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "rosa-bonheur-marche-chevaux",
+  "titre": "Les chevaux de Rosa Bonheur",
+  "chapeau": "Rosa Bonheur dessina les chevaux du marché de Paris et les peignit sur cinq mètres de toile. Le Salon lui fit un succès. Elle dut attendre de rencontrer un marchand qui voulait faire voyager le tableau.",
+  "image": "data/histoire/images/rosa-bonheur-marche-chevaux.jpg",
+  "date": "2026-12-14",
+  "annee": 1853,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "seine-crue-metro-1910",
+  "titre": "La Seine coupe le métro",
+  "chapeau": "En janvier 1910, la crue de la Seine coupa le courant à Bercy, puis gagna les voies du métro parisien. Entre Saint-Lazare, l’Opéra et la Cité, les agents essayèrent de contenir l’eau et de rendre les lignes aux voyageurs.",
+  "image": "data/histoire/images/seine-crue-metro-1910.jpg",
+  "date": "2026-12-14",
+  "annee": 1910,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "angelique-arnauld-ferme-la-porte",
+  "titre": "Angélique ferme la porte",
+  "chapeau": "Le 25 septembre 1609, le père d’Angélique Arnauld se présenta à l’abbaye de Port-Royal. L’abbesse lui demanda de passer au parloir. Elle avait déjà fait mettre le linge des religieuses en commun et voulait que sa famille respecte, elle aussi, la clôture.",
+  "image": "data/histoire/images/angelique-arnauld-ferme-la-porte.jpg",
+  "date": "2026-12-14",
+  "annee": 1609,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "bathilde-reine-a-chelles",
+  "titre": "Bathilde quitte le palais",
+  "chapeau": "Vendue en Gaule, Bathilde épousa Clovis II et gouverna auprès de leur fils. Elle fit venir des religieuses de Jouarre pour établir une communauté à Chelles. Quand elle quitta la cour, elle se plaça sous l’autorité de l’abbesse qu’elle avait choisie.",
+  "image": "data/histoire/images/bathilde-reine-a-chelles.jpg",
+  "date": "2026-12-14",
+  "annee": 664,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "casanova-sort-des-plombs",
+  "titre": "Casanova sort des Plombs",
+  "chapeau": "Enfermé sous le toit du palais des Doges, Giacomo Casanova voit échouer une première tentative de fuite. Un échange de livres le met en contact avec un autre détenu. Tous deux atteignent le palais et se retrouvent derrière une dernière porte fermée.",
+  "image": "data/histoire/images/casanova-sort-des-plombs.jpg",
+  "date": "2026-12-14",
+  "annee": 1756,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "chenier-a-saint-lazare",
+  "titre": "André Chénier à Saint-Lazare",
+  "chapeau": "Arrêté à Passy alors qu’on cherchait un autre homme, André Chénier passa plus de quatre mois à Saint-Lazare. Son père demanda sa liberté. À la prison, les enquêteurs dressèrent la liste des suspects d’un complot.",
+  "image": "data/histoire/images/chenier-a-saint-lazare.jpg",
+  "date": "2026-12-14",
+  "annee": 1794,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "veuve-clicquot-faux-champagne",
+  "titre": "Clicquot et les faux bouchons",
+  "chapeau": "En 1843, du mousseux de Touraine se vendit à Hambourg sous le nom de la veuve Clicquot. Sa maison fit acheter deux bouteilles, puis elle porta plainte. À Tours, à Blois et en cassation, les juges durent décider de ce que valait un nom qu’on ne pouvait lire qu’après avoir débouché la bouteille.",
+  "image": "data/histoire/images/veuve-clicquot-faux-champagne.jpg",
+  "date": "2026-12-14",
+  "annee": 1845,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "bottineau-attend-les-voiles",
+  "titre": "Bottineau fait attendre les guetteurs",
+  "chapeau": "À Port-Louis, Étienne Bottineau disait pouvoir annoncer les navires avant que les guetteurs aperçoivent leurs voiles. La Marine fit noter ses prédictions. Quand il voulut défendre sa méthode à Paris, ses attestations arrivèrent aux bureaux de la Marine et il attendit en vain une audience.",
+  "image": "data/histoire/images/bottineau-attend-les-voiles.jpg",
+  "date": "2026-12-14",
+  "annee": 1782,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "fouquier-devant-le-tribunal",
+  "titre": "Fouquier devant ses juges",
+  "chapeau": "Après Thermidor, l’ancien accusateur public doit répondre des actes qu’il a signés. Les dossiers du Tribunal révolutionnaire et les dépositions des familles mettent à l’épreuve sa défense par les ordres reçus.",
+  "image": "data/histoire/images/fouquier-devant-le-tribunal.jpg",
+  "date": "2026-12-14",
+  "annee": 1795,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "madame-royale-echange-bale",
+  "titre": "L’échange de Madame Royale",
+  "chapeau": "En 1795, la République offrit de remettre la fille de Louis XVI à la cour de Vienne en échange de Français détenus par l’Autriche. Marie-Thérèse passa encore près de six mois au Temple. Le jour de l’échange, les deux convois furent reçus à des endroits différents du canton de Bâle.",
+  "image": "data/histoire/images/madame-royale-echange-bale.jpg",
+  "date": "2026-12-14",
+  "annee": 1795,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "sauniere-devant-ses-juges",
+  "titre": "Le trésor et les comptes de Saunière",
+  "chapeau": "À Rennes-le-Château, l’abbé Bérenger Saunière resta au village après avoir perdu sa paroisse. L’évêché lui demanda des comptes sur ses travaux et ses honoraires de messes. Des décennies plus tard, un journal régional expliqua ses dépenses par un trésor royal.",
+  "image": "data/histoire/images/sauniere-devant-ses-juges.jpg",
+  "date": "2026-12-14",
+  "annee": 1911,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "templiers-regle-troyes",
+  "titre": "Les templiers trouvent leur règle",
+  "chapeau": "Hugues de Payns avait un logis à Jérusalem pour les chevaliers chargés de garder les chemins des pèlerins. En 1129, il vint à Troyes expliquer comment ils vivaient. Le concile donna aux frères du Temple une règle qui pouvait les suivre hors de Jérusalem.",
+  "image": "data/histoire/images/templiers-regle-troyes.jpg",
+  "date": "2026-12-14",
+  "annee": 1129,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "archimede-syracuse",
+  "titre": "Archimède derrière les murs",
+  "chapeau": "Les machines d’Archimède repoussèrent les navires romains devant Syracuse. Quand les hommes de Marcellus prirent la ville, un soldat tua le géomètre. Bien plus tard, Cicéron chercha sa tombe en suivant la trace de deux figures.",
+  "image": "data/histoire/images/archimede-syracuse.jpg",
+  "date": "2026-12-14",
+  "annee": -212,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "euridice-noces-marie-medicis",
+  "titre": "Florence chante les noces de Marie",
+  "chapeau": "Le lendemain du mariage par procuration de Marie de Médicis avec Henri IV, des musiciens jouèrent Euridice devant la nouvelle reine. Jacopo Peri chanta Orphée, Giulio Caccini écrivit des airs pour Eurydice et le poète changea la fin du mythe pour les noces.",
+  "image": "data/histoire/images/euridice-noces-marie-medicis.jpg",
+  "date": "2026-12-14",
+  "annee": 1600,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "george-sand-signe-indiana",
+  "titre": "George Sand signe Indiana",
+  "chapeau": "En 1831, Aurore Dudevant s’installa à Paris pour écrire. Elle vendit des articles au Figaro et partagea le nom de J. Sand avec Jules Sandeau. Quand elle apporta Indiana, un roman écrit seule à Nohant, il fallut trouver une signature qui lui appartienne.",
+  "image": "data/histoire/images/george-sand-signe-indiana.jpg",
+  "date": "2026-12-14",
+  "annee": 1832,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "leonard-cahiers-amboise",
+  "titre": "Les cahiers de Léonard",
+  "chapeau": "François Ier logea Léonard de Vinci à Amboise, où il arriva avec des tableaux et des années de travail sur papier. À sa mort, son élève Francesco Melzi rapporta les cahiers en Italie. Il en tira un livre que Léonard n’avait jamais publié.",
+  "image": "data/histoire/images/leonard-cahiers-amboise.jpg",
+  "date": "2026-12-14",
+  "annee": 1519,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "louis-xiv-jours-appartement",
+  "titre": "Louis XIV ouvre ses salons",
+  "chapeau": "À Versailles, en 1682, Louis XIV réserva trois soirs par semaine aux jeux, à la musique et à la danse. On pouvait y croiser le roi au détour d’une table. Encore fallait-il être admis.",
+  "image": "data/histoire/images/louis-xiv-jours-appartement.jpg",
+  "date": "2026-12-14",
+  "annee": 1682,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "athenes-derriere-ses-murs",
+  "titre": "Athènes derrière ses murs",
+  "chapeau": "Pour échapper aux Spartiates, les habitants des campagnes se réfugièrent derrière les murs d’Athènes. Quand le mal gagna la ville depuis le Pirée en 430 avant notre ère, les abris étaient déjà pleins. Périclès dut défendre sa conduite devant des citoyens qui enterraient leurs proches.",
+  "image": "data/histoire/images/athenes-derriere-ses-murs.jpg",
+  "date": "2026-12-14",
+  "annee": -430,
+  "epoque": "antiquite",
+  "minutes": 7
+ },
+ {
+  "id": "buckingham-a-madrid",
+  "titre": "Buckingham en route pour Madrid",
+  "chapeau": "En 1623, George Villiers passa en Espagne sous un faux nom avec le futur Charles Ier. Le prince comptait épouser la sœur du roi d’Espagne. Il revint sans elle, mais Buckingham avait gagné sa confiance.",
+  "image": "data/histoire/images/buckingham-a-madrid.jpg",
+  "date": "2026-12-14",
+  "annee": 1623,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "catilina-ciceron",
+  "titre": "Catilina quitte Rome",
+  "chapeau": "En 63 av. J.-C., après sa défaite aux élections, Catilina quitta Rome pour prendre la tête d’hommes armés. Quand le Sénat décida de faire mettre à mort cinq prisonniers dans la ville, Cicéron appliqua une décision qui allait le poursuivre.",
+  "image": "data/histoire/images/catilina-ciceron.jpg",
+  "date": "2026-12-14",
+  "annee": -63,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "eugenie-preside-le-conseil",
+  "titre": "Eugénie préside le conseil",
+  "chapeau": "Quand Napoléon III partit faire la guerre en Italie en 1859, il chargea Eugénie de gouverner en son nom. Aux Tuileries, elle présida les conseils, accorda une grâce et dut renvoyer à son mari des décisions que les ministres voulaient prendre à Paris.",
+  "image": "data/histoire/images/eugenie-preside-le-conseil.jpg",
+  "date": "2026-12-14",
+  "annee": 1859,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "sapin-de-noel",
+  "titre": "Quand le sapin entra à la maison",
+  "chapeau": "En 1521, Sélestat paya un homme pour garder les arbres de fête dans ses bois. Plus tard, les enfants des magistrats vinrent secouer les branches garnies de pommes. De l’Alsace au Windsor de Victoria, des familles reprirent ce geste à leur façon et le sapin passa dans les journaux.",
+  "image": "data/histoire/images/sapin-de-noel.jpg",
+  "date": "2026-12-14",
+  "annee": 1521,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
   "id": "etienne-dolet-second-enfer",
   "titre": "Étienne Dolet imprime sa défense",
   "chapeau": "Accusé d’avoir fait envoyer des livres interdits, Étienne Dolet demanda à François Ier de juger lui-même son affaire. Son plaidoyer parut en vers dans Le Second Enfer. Après sa nouvelle arrestation, une traduction de Dolet fut à son tour examinée par les théologiens.",
