@@ -1,5 +1,6 @@
 /* Reconstruit data/histoire/index.json à partir des articles et marque les sujets faits.
- *   node outils/histoire-index.js ["Début du sujet=id" ...]
+ *   node outils/histoire-index.js ["video:identifiant=id" ...]
+ * Les entrées « Début du sujet=id » restent acceptées.
  * Chaque entrée : id, titre, chapeau, image, date, annee, epoque, minutes. Les plus récents d'abord. */
 const fs = require('fs'), D = __dirname + '/../data/histoire/';
 const ancien = fs.existsSync(D + 'index.json') ? JSON.parse(fs.readFileSync(D + 'index.json')) : [];
@@ -22,9 +23,12 @@ fs.writeFileSync(D + 'index.json', JSON.stringify(idx, null, 1));
 const S = JSON.parse(fs.readFileSync(D + 'sujets.json'));
 const n = (t) => t.normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[’']/g, "'").toLowerCase();
 for (const a of process.argv.slice(2)) {
-  const [debut, id] = a.split('='); if (!fs.existsSync(D + id + '.json')) { console.log('ABSENT', id); continue; }
-  const s = S.sujets.filter((x) => n(x.sujet).startsWith(n(debut)));
-  if (!s.length) console.log('SUJET INTROUVABLE', debut);
+  const [selecteur, id] = a.split('='); if (!fs.existsSync(D + id + '.json')) { console.log('ABSENT', id); continue; }
+  const parVideo = selecteur.startsWith('video:');
+  const s = parVideo
+    ? S.sujets.filter((x) => x.video === selecteur.slice('video:'.length))
+    : S.sujets.filter((x) => n(x.sujet).startsWith(n(selecteur)));
+  if (!s.length) console.log('SUJET INTROUVABLE', selecteur);
   for (const x of s) { x.etat = 'fait'; x.article = id; }
 }
 fs.writeFileSync(D + 'sujets.json', JSON.stringify(S, null, 1));

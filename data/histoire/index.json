@@ -1,5 +1,525 @@
 [
  {
+  "id": "ludovico-manin-dernier-doge",
+  "titre": "Le dernier doge de Venise",
+  "chapeau": "En avril 1797, Ludovico Manin envoie des députés à Bonaparte pour garder la paix. Un mois plus tard, le doge préside le vote par lequel les nobles de Venise cèdent le gouvernement de la République.",
+  "image": "data/histoire/images/ludovico-manin-dernier-doge.jpg",
+  "date": "2026-12-14",
+  "annee": 1797,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "callas-rome-paris",
+  "titre": "Callas après le premier acte",
+  "chapeau": "À Rome, Maria Callas interrompt une représentation de Norma après le premier acte. La dispute gagne la rue et la Chambre des députés. Onze mois plus tard, elle reprend l’air de Norma à Paris devant les caméras de télévision.",
+  "image": "data/histoire/images/callas-rome-paris.jpg",
+  "date": "2026-12-14",
+  "annee": 1958,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "cendrars-deplie-le-transsiberien",
+  "titre": "Cendrars déplie le Transsibérien",
+  "chapeau": "À Paris, en 1913, Blaise Cendrars envoya les premières pages d’un poème à la peintre Sonia Delaunay. Ils en firent un livre de près de deux mètres de haut. Avant même sa parution, la façon de lire cette longue bande de papier faisait déjà parler d’elle.",
+  "image": "data/histoire/images/cendrars-deplie-le-transsiberien.jpg",
+  "date": "2026-12-14",
+  "annee": 1913,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "dior-avenue-montaigne",
+  "titre": "Dior, de l’escalier à New York",
+  "chapeau": "En 1946, Christian Dior obtint de Marcel Boussac de quoi ouvrir une maison à son nom. Les premières robes l’obligèrent à travailler jusque dans l’escalier. Deux ans plus tard, il dut monter un second atelier à New York.",
+  "image": "data/histoire/images/dior-avenue-montaigne.jpg",
+  "date": "2026-12-05",
+  "annee": 1947,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "manuscrits-mer-morte",
+  "titre": "Les rouleaux sortent de Qumrân",
+  "chapeau": "Des bergers bédouins découvrent des rouleaux près de la mer Morte. Trois passent chez un archéologue à Jérusalem, quatre chez un chef religieux qui les emporte aux États-Unis. Une petite annonce réunit les deux histoires, alors que les fouilles mettent au jour des centaines d’autres manuscrits.",
+  "image": "data/histoire/images/manuscrits-mer-morte.jpg",
+  "date": "2026-12-14",
+  "annee": 1947,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "gertrude-stein-rue-fleurus",
+  "titre": "Gertrude Stein ouvre sa porte",
+  "chapeau": "Gertrude Stein acheta avec son frère un tableau dont Paris se moquait. Les visiteurs vinrent le voir rue de Fleurus et prirent l’habitude de revenir. Un jour, il fallut décrocher les toiles et les partager.",
+  "image": "data/histoire/images/gertrude-stein-rue-fleurus.jpg",
+  "date": "2026-12-14",
+  "annee": 1905,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "vladimir-horowitz",
+  "titre": "Horowitz retrouve son public",
+  "chapeau": "Pendant douze ans, Vladimir Horowitz joua pour les micros. En mai 1965, des admirateurs campèrent devant le Carnegie Hall pour entendre le pianiste se produire à nouveau en public.",
+  "image": "data/histoire/images/vladimir-horowitz.jpg",
+  "date": "2026-12-14",
+  "annee": 1965,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "zheng-he-flotte-ming",
+  "titre": "Zheng He et la flotte des Ming",
+  "chapeau": "L’empereur Yongle confie à Zheng He une flotte pour porter ses lettres et ses présents jusqu’aux ports de l’océan Indien. Au fil des voyages, des souverains envoient leurs ambassadeurs en Chine. Pour rentrer chez eux, ils comptent sur les mêmes navires, jusqu’au jour où la cour décide de les faire voyager autrement.",
+  "image": "data/histoire/images/zheng-he-flotte-ming.jpg",
+  "date": "2026-12-14",
+  "annee": 1433,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "charles-vi-bal-des-ardents",
+  "titre": "Charles VI au bal des Ardents",
+  "chapeau": "Charles VI met un déguisement pour surprendre les invités d’un mariage. Quand les costumes de ses compagnons prennent feu, sa tante l’abrite sous sa robe. Le lendemain, c’est en habit de roi qu’il doit se montrer aux Parisiens.",
+  "image": "data/histoire/images/charles-vi-bal-des-ardents.jpg",
+  "date": "2026-12-14",
+  "annee": 1393,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "elie-decazes-louis-xviii",
+  "titre": "Élie Decazes, le fils du roi",
+  "chapeau": "Louis XVIII lui confia le gouvernement et l’appelait son fils. Après l’assassinat du duc de Berry, Élie Decazes découvrit jusqu’où le roi pouvait le défendre.",
+  "image": "data/histoire/images/elie-decazes-louis-xviii.jpg",
+  "date": "2026-12-14",
+  "annee": 1820,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "jean-lafitte",
+  "titre": "Le pardon de Jean Lafitte",
+  "chapeau": "En 1814, les Britanniques proposèrent à Jean Lafitte de les rejoindre. Le chef des corsaires de Barataria transmit leur offre au gouverneur de Louisiane. Il voulait faire lever les poursuites contre ses hommes.",
+  "image": "data/histoire/images/jean-lafitte.jpg",
+  "date": "2026-12-14",
+  "annee": 1815,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "kathleen-ferrier",
+  "titre": "Kathleen Ferrier quitte le standard",
+  "chapeau": "Au standard de Blackburn, Kathleen Ferrier reliait les appels. Après avoir remporté les prix de piano et de chant à Carlisle, elle fit de sa voix un métier qui la mena au Carnegie Hall.",
+  "image": "data/histoire/images/kathleen-ferrier.jpg",
+  "date": "2026-12-14",
+  "annee": 1937,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "bragance-bresil",
+  "titre": "Les Bragance à Rio",
+  "chapeau": "Chassée de Lisbonne par la guerre, la famille royale du Portugal s’installa à Rio. En deux générations, les Bragance firent du Brésil un empire indépendant. En 1889, son dernier empereur traversa l’Atlantique en sens inverse.",
+  "image": "data/histoire/images/bragance-bresil.jpg",
+  "date": "2026-12-14",
+  "annee": 1822,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "manon-roland-lettres-a-buzot",
+  "titre": "Les lettres cachées de Manon Roland",
+  "chapeau": "Quand les Girondins furent chassés de la Convention, François Buzot s’enfuit et Manon Roland fut emprisonnée. Leurs lettres continuèrent de circuler. Elles parlaient d’amour, d’évasion et de l’avenir de la République.",
+  "image": "data/histoire/images/manon-roland-lettres-a-buzot.jpg",
+  "date": "2026-12-05",
+  "annee": 1793,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "velazquez-ile-faisans",
+  "titre": "Velázquez sur l’île des Faisans",
+  "chapeau": "Philippe IV chargea son peintre de préparer la rencontre avec Louis XIV. Sur une île de la Bidassoa, deux portes et deux tapis réglèrent les premiers pas des rois vers la paix.",
+  "image": "data/histoire/images/velazquez-ile-faisans.jpg",
+  "date": "2026-12-05",
+  "annee": 1660,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "pompei-quitter-la-ville",
+  "titre": "Il faut quitter Pompéi",
+  "chapeau": "Un nuage monte derrière les villes de la baie de Naples. À Misène, le chef de la flotte romaine prend la mer pour porter secours aux habitants du rivage. À Pompéi, ceux qui ont cherché refuge sous un toit vont devoir choisir entre les pierres qui tombent et des rues de moins en moins praticables.",
+  "image": "data/histoire/images/pompei-quitter-la-ville.jpg",
+  "date": "2026-12-14",
+  "annee": 79,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "adele-hugo",
+  "titre": "Adèle Hugo traverse l’Atlantique",
+  "chapeau": "En 1863, la fille cadette de Victor Hugo quitte Guernesey en secret pour rejoindre un officier britannique à Halifax. Elle écrit bientôt à sa mère qu’elle est mariée et lui demande d’adresser la prochaine lettre à Madame Penson.",
+  "image": "data/histoire/images/adele-hugo.jpg",
+  "date": "2026-12-14",
+  "annee": 1863,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "boudica-souleve-icenes",
+  "titre": "Boudica soulève les Icènes",
+  "chapeau": "À sa mort, le roi des Icènes laissa ses deux filles et l’empereur Néron pour héritiers. Les Romains prirent les terres, puis frappèrent sa veuve. Boudica rallia d’autres peuples de Bretagne et força le gouverneur romain à abandonner Londinium.",
+  "image": "data/histoire/images/boudica-souleve-icenes.jpg",
+  "date": "2026-12-14",
+  "annee": 61,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "carlos-gardel",
+  "titre": "La voix de Carlos Gardel",
+  "chapeau": "Carlos Gardel grava ses premiers disques à Buenos Aires. Avec Mi noche triste, il donna au tango un homme et une chambre vide. À New York, il fit chanter sur grand écran un homme qui rentrait au pays.",
+  "image": "data/histoire/images/carlos-gardel.png",
+  "date": "2026-12-14",
+  "annee": 1935,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "palatine-mariage-de-chartres",
+  "titre": "La Palatine devant le roi",
+  "chapeau": "Louis XIV a choisi qui épousera son neveu. Quand le frère du roi vient en parler à la princesse Palatine, le père et le fils ont déjà donné leur accord. Il lui reste quelques heures pour répondre.",
+  "image": "data/histoire/images/palatine-mariage-de-chartres.jpg",
+  "date": "2026-12-14",
+  "annee": 1692,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "norton-empereur-san-francisco",
+  "titre": "Joshua Norton se fait empereur",
+  "chapeau": "Après la faillite de ses affaires, Joshua Norton entra dans un journal de San Francisco et remit une proclamation signée « Norton Iᵉʳ ». La rédaction l’imprima, des habitants lui achetèrent des bons et, à sa mort, d’anciennes relations d’affaires payèrent ses funérailles.",
+  "image": "data/histoire/images/norton-empereur-san-francisco.jpg",
+  "date": "2026-12-14",
+  "annee": 1859,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "metropolis",
+  "titre": "Metropolis à coups de ciseaux",
+  "chapeau": "Fritz Lang et son équipe passèrent des semaines à faire circuler des voitures dans une ville miniature. Pour sortir en Amérique, leur film perdit des scènes entières, dont celle qui expliquait pourquoi un inventeur avait donné vie à une femme de métal.",
+  "image": "data/histoire/images/metropolis.jpg",
+  "date": "2026-12-14",
+  "annee": 1927,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "pirandello-six-personnages",
+  "titre": "Les six intrus de Pirandello",
+  "chapeau": "Luigi Pirandello imagina six personnages pour un roman. Ils finirent par interrompre une répétition au théâtre, et les spectateurs de la première se déchirèrent avant la fin.",
+  "image": "data/histoire/images/pirandello-six-personnages.jpg",
+  "date": "2026-12-14",
+  "annee": 1921,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "vincent-auriol",
+  "titre": "Vincent Auriol cherche une majorité",
+  "chapeau": "Le premier président de la IVᵉ République entra à l’Élysée en janvier 1947. Le jour où les partis cessèrent de gouverner ensemble, il dut trouver un chef de gouvernement capable de rallier les députés.",
+  "image": "data/histoire/images/vincent-auriol.jpg",
+  "date": "2026-12-05",
+  "annee": 1947,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "baudelaire-dernier-retour",
+  "titre": "Le dernier retour de Baudelaire",
+  "chapeau": "Parti gagner sa vie à Bruxelles, Baudelaire y prépare un livre qui retarde son retour. Lorsqu’il rejoint enfin Paris, il n’a presque plus l’usage de la parole. Un almanach lui sert à négocier avec son éditeur.",
+  "image": "data/histoire/images/baudelaire-dernier-retour.jpg",
+  "date": "2026-12-14",
+  "annee": 1866,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "cellini-fond-persee",
+  "titre": "Cellini fait tenir Persée debout",
+  "chapeau": "Cosme de Médicis confia à son orfèvre une statue destinée à la place où les Florentins voyaient déjà le David de Michel-Ange. Pour y dresser son Persée, Benvenuto Cellini dut mener une coulée qui faillit échouer et défendre son travail jusque devant celui qui le lui avait commandé.",
+  "image": "data/histoire/images/cellini-fond-persee.jpg",
+  "date": "2026-12-14",
+  "annee": 1554,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "kortchnoi-en-exil",
+  "titre": "Kortchnoï joue en exil",
+  "chapeau": "Aux Pays-Bas, le grand maître soviétique Viktor Kortchnoï laisse partir son avion et demande l’asile. Deux ans plus tard, il dispute le titre mondial à Anatoli Karpov aux Philippines. À Leningrad, sa femme et son fils cherchent eux aussi à partir.",
+  "image": "data/histoire/images/kortchnoi-en-exil.jpg",
+  "date": "2026-12-14",
+  "annee": 1978,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "sevigne-marie-blanche",
+  "titre": "Sévigné et la petite Marie-Blanche",
+  "chapeau": "La fille de Madame de Sévigné partit pour la Provence en laissant un bébé à Paris. Cinq ans plus tard, Marie-Blanche entra au couvent. Sa grand-mère se souvint alors d’y avoir elle-même placé sa fille.",
+  "image": "data/histoire/images/sevigne-marie-blanche.jpg",
+  "date": "2026-12-14",
+  "annee": 1676,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "mary-celeste-conan-doyle",
+  "titre": "Conan Doyle rebaptise la Mary Celeste",
+  "chapeau": "En 1872, des marins trouvèrent la Mary Celeste en plein Atlantique, sans personne à bord. Douze ans plus tard, Arthur Conan Doyle inventa un survivant, et un journal de Boston donna son récit pour l’explication de cette disparition.",
+  "image": "data/histoire/images/mary-celeste-conan-doyle.jpg",
+  "date": "2026-12-14",
+  "annee": 1872,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "chopin-lecons-paris",
+  "titre": "Chopin donne ses leçons à Paris",
+  "chapeau": "En 1839, Friederike Müller attendit le retour de Frédéric Chopin à Paris pour devenir son élève. Dans les leçons du compositeur, une note de basse pouvait retenir toute son attention. Deux ans plus tard, le nom de la pianiste parut sur l’Allegro de concert.",
+  "image": "data/histoire/images/chopin-lecons-paris.jpg",
+  "date": "2026-12-14",
+  "annee": 1839,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "eugene-boudin-plages-trouville",
+  "titre": "Boudin peint les plages de Trouville",
+  "chapeau": "Eugène Boudin note le vent et l’heure sur ses études de ciel. À Trouville, les visiteurs des bains de mer viennent s’asseoir dans son paysage. En 1874, il expose à Paris les deux faces de son travail.",
+  "image": "data/histoire/images/eugene-boudin-plages-trouville.jpg",
+  "date": "2026-12-14",
+  "annee": 1874,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "galilee-presente-son-certificat",
+  "titre": "Galilée présente son certificat",
+  "chapeau": "En 1633, Galilée répond aux juges du Saint-Office en produisant un certificat signé dix-sept ans plus tôt par le cardinal Bellarmin. Le tribunal lui oppose un ordre plus strict. Après la condamnation, les lettres de l’ambassadeur de Toscane permettent de suivre le déplacement de sa prison, de Rome à Sienne puis à Arcetri.",
+  "image": "data/histoire/images/galilee-presente-son-certificat.jpg",
+  "date": "2026-12-14",
+  "annee": 1633,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "miss-howard-regle-ses-comptes",
+  "titre": "Miss Howard règle ses comptes",
+  "chapeau": "Miss Howard suit Louis-Napoléon de Londres à Paris et paie plusieurs de ses dettes. Devenu empereur, il épouse Eugénie de Montijo. Miss Howard prend alors la plume pour obtenir le règlement de ses propres affaires.",
+  "image": "data/histoire/images/miss-howard-regle-ses-comptes.jpg",
+  "date": "2026-12-14",
+  "annee": 1855,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "roosevelt-prete-serment-a-buffalo",
+  "titre": "Roosevelt prête serment à Buffalo",
+  "chapeau": "Après l’attentat contre William McKinley, une dépêche annonce sa mort trop tôt. Le vice-président Theodore Roosevelt rejoint Buffalo le 14 septembre 1901. Le serment se prépare dans la bibliothèque d’un ami, tandis que la nouvelle du changement de président se propage.",
+  "image": "data/histoire/images/roosevelt-prete-serment-a-buffalo.jpg",
+  "date": "2026-12-14",
+  "annee": 1901,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "sempe-premiere-une-new-yorker",
+  "titre": "Sempé signe sa première une du New Yorker",
+  "chapeau": "Sempé admirait les dessinateurs du New Yorker depuis ses débuts à Bordeaux. Il fallut qu’une journaliste emporte un de ses albums pour qu’il ose proposer ses propres dessins. Le 14 août 1978, le magazine en publia un en couverture.",
+  "image": "data/histoire/images/sempe-premiere-une-new-yorker.jpg",
+  "date": "2026-12-14",
+  "annee": 1978,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "yersin-hong-kong-1894",
+  "titre": "Yersin entre dans Hong Kong en peste",
+  "chapeau": "Quand Alexandre Yersin arriva à Hong Kong en juin 1894, les hôpitaux débordaient. Il installa son laboratoire dans une cabane. À quelques rues de là, le gouvernement britannique faisait vider les maisons d’un quartier chinois qui allait changer de visage.",
+  "image": "data/histoire/images/yersin-hong-kong-1894.jpg",
+  "date": "2026-12-14",
+  "annee": 1894,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "bolero-toscanini-ravel",
+  "titre": "Toscanini presse le pas du Boléro",
+  "chapeau": "Arturo Toscanini fait entendre le Boléro à New York avant que Maurice Ravel le dirige en concert à Paris. Quand le chef italien revient à l’Opéra avec son orchestre en mai 1930, Ravel s’assoit dans la salle. Il est venu lui dire que sa musique va trop vite.",
+  "image": "data/histoire/images/bolero-toscanini-ravel.jpg",
+  "date": "2026-12-14",
+  "annee": 1930,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "lindbergh-reprend-la-plume",
+  "titre": "Lindbergh reprend la plume",
+  "chapeau": "À Paris, en mai 1927, le New York Times publie le récit de la traversée de l’Atlantique sous le nom de Charles Lindbergh. Quelques semaines plus tard, le pilote écarte le manuscrit qu’un journaliste a préparé pour son éditeur. Dans son propre livre, même la rencontre avec un pêcheur change de ton.",
+  "image": "data/histoire/images/lindbergh-reprend-la-plume.jpg",
+  "date": "2026-12-14",
+  "annee": 1927,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "pierre-loti-retour-istanbul",
+  "titre": "Loti revient chercher Aziyadé",
+  "chapeau": "À l’automne 1887, Pierre Loti revint à Istanbul après dix ans d’absence. Il avait fait mourir Aziyadé dans son premier roman. Pour savoir ce qu’était devenue la femme qui lui avait inspiré le personnage, il dut retrouver les gens qui l’avaient connue.",
+  "image": "data/histoire/images/pierre-loti-retour-istanbul.jpg",
+  "date": "2026-12-14",
+  "annee": 1887,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "vivaldi-opera-ferrare",
+  "titre": "Vivaldi perd son opéra à Ferrare",
+  "chapeau": "En novembre 1737, le cardinal de Ferrare interdit à Antonio Vivaldi de venir monter ses opéras. Le prêtre avait déjà engagé ses chanteurs. À son protecteur, il expliqua pourquoi il tenait à Anna Girò et ce que l’interdiction risquait de lui coûter.",
+  "image": "data/histoire/images/vivaldi-opera-ferrare.jpg",
+  "date": "2026-12-14",
+  "annee": 1737,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "dumas-dictionnaire-roscoff",
+  "titre": "Dumas met Roscoff dans son dictionnaire",
+  "chapeau": "En 1869, Alexandre Dumas s’installe à Roscoff pour écrire un livre de cuisine. Son premier dîner dépend d’un barbier qui lui rapporte un poisson et des artichauts. Quatre ans plus tard, Dumas est mort quand son éditeur fait paraître le dictionnaire où il a raconté ce repas.",
+  "image": "data/histoire/images/dumas-dictionnaire-roscoff.jpg",
+  "date": "2026-12-14",
+  "annee": 1869,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "millerand-rend-son-mandat",
+  "titre": "Millerand rend son mandat",
+  "chapeau": "En juin 1924, Alexandre Millerand veut rester à l’Élysée jusqu’au terme de son mandat. Les députés refusent de traiter avec le gouvernement qu’il leur envoie. Le lendemain, Millerand signe une brève lettre de démission et donne au pays sa version de la crise.",
+  "image": "data/histoire/images/millerand-rend-son-mandat.jpg",
+  "date": "2026-12-14",
+  "annee": 1924,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "tavernier-diamants-couronne",
+  "titre": "Tavernier vend ses diamants au roi",
+  "chapeau": "Daniel Chardin finança une partie du dernier voyage de Jean-Baptiste Tavernier. À son retour en 1668, le marchand avait de quoi fournir les joailliers de Louis XIV. La facture et les comptes du roi suivent le grand diamant bleu depuis sa vente jusqu’à sa nouvelle taille.",
+  "image": "data/histoire/images/tavernier-diamants-couronne.jpg",
+  "date": "2026-12-14",
+  "annee": 1669,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "voltaire-olympe-la-haye",
+  "titre": "Olympe écrit au jeune Voltaire",
+  "chapeau": "En 1713, le futur Voltaire reçut l’ordre de quitter La Haye. Olympe Dunoyer lui proposa de le voir dans la cuisine d’un cordonnier. Quand il rentra à Paris, leurs lettres durent franchir la distance et la surveillance des deux familles.",
+  "image": "data/histoire/images/voltaire-olympe-la-haye.jpg",
+  "date": "2026-12-14",
+  "annee": 1713,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "great-eastern-retrouve-sa-barre",
+  "titre": "Le Great Eastern retrouve sa barre",
+  "chapeau": "En septembre 1861, le Great Eastern perdit ses roues à aubes et ne répondit plus à la barre au large de l’Irlande. L’hélice pouvait encore le faire avancer. Pour reprendre la route du port, le capitaine confia une équipe à un passager qui proposait de reprendre le contrôle du gouvernail.",
+  "image": "data/histoire/images/great-eastern-retrouve-sa-barre.jpg",
+  "date": "2026-12-14",
+  "annee": 1861,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "sperati-douanes-chambery",
+  "titre": "Les dix-huit timbres de Sperati",
+  "chapeau": "En 1942, les douanes saisirent dix-huit timbres envoyés à Lisbonne. Jean de Sperati soutint qu’il les avait faits lui-même. Il lui fallut convaincre des experts, puis des juges pour qui des copies aussi pouvaient avoir une valeur.",
+  "image": "data/histoire/images/sperati-douanes-chambery.jpg",
+  "date": "2026-12-14",
+  "annee": 1948,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "thucydide-amphipolis-exil",
+  "titre": "Thucydide enquête en exil",
+  "chapeau": "En 424 avant notre ère, Thucydide est appelé au secours d’Amphipolis. La ville accepte les conditions du Spartiate Brasidas avant son arrivée. Dans son histoire de la guerre, il raconte comment l’exil qui a suivi lui a permis de mieux connaître les affaires des deux camps.",
+  "image": "data/histoire/images/thucydide-amphipolis-exil.jpg",
+  "date": "2026-12-14",
+  "annee": -424,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "vrain-lucas-les-lettres-de-pascal",
+  "titre": "Les faux Pascal de Vrain-Lucas",
+  "chapeau": "En 1867, le mathématicien Michel Chasles présente à l’Académie des sciences des lettres qui donnent à Pascal une avance sur Newton. Elles viennent d’une collection que Denis Vrain-Lucas lui vend par lots. Les objections affluent, et chaque nouveau paquet semble fournir à Chasles de quoi répondre.",
+  "image": "data/histoire/images/vrain-lucas-les-lettres-de-pascal.jpg",
+  "date": "2026-12-14",
+  "annee": 1867,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "louise-bertin-esmeralda",
+  "titre": "Louise Bertin fait sonner Notre-Dame",
+  "chapeau": "En 1836, Louise Bertin porta Notre-Dame de Paris à l’Opéra avec Victor Hugo. Le public redemanda l’air des cloches de Quasimodo. Des spectateurs crièrent qu’il était de Berlioz, qui avait dirigé les répétitions.",
+  "image": "data/histoire/images/louise-bertin-esmeralda.jpg",
+  "date": "2026-12-14",
+  "annee": 1836,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "nau-premier-goncourt",
+  "titre": "Six voix pour le premier Goncourt",
+  "chapeau": "Le 21 décembre 1903, le premier prix Goncourt se joue à une voix près. Au second tour, Léon Hennique abandonne son premier choix. Son bulletin donne la majorité à Force ennemie, un roman dans lequel un pensionnaire d’asile reçoit un visiteur venu d’une autre planète.",
+  "image": "data/histoire/images/nau-premier-goncourt.jpg",
+  "date": "2026-12-14",
+  "annee": 1903,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "tulle-les-experts-se-contredisent",
+  "titre": "À Tulle, les experts se contredisent",
+  "chapeau": "Le 5 décembre 1922, un tableau noir fut apporté devant le tribunal de Tulle. Edmond Locard et François Gébelin allaient expliquer ce qu’ils voyaient dans les mêmes écritures. L’un attribuait les lettres anonymes à Angèle Laval. L’autre contestait ce rapprochement.",
+  "image": "data/histoire/images/tulle-les-experts-se-contredisent.jpg",
+  "date": "2026-12-14",
+  "annee": 1922,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "vikings-anse-aux-meadows",
+  "titre": "Les Vikings à L’Anse aux Meadows",
+  "chapeau": "À la pointe nord de Terre-Neuve, des équipages scandinaves construisirent des maisons de gazon, travaillèrent le fer et réparèrent des bateaux. Trois fragments de bois retrouvés près des bâtiments attestent leur présence en 1021.",
+  "image": "data/histoire/images/vikings-anse-aux-meadows.jpg",
+  "date": "2026-12-14",
+  "annee": 1021,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
   "id": "atlantide-premiers-lecteurs",
   "titre": "Les premiers lecteurs de l’Atlantide",
   "chapeau": "Platon fait remonter l’histoire de l’Atlantide à des prêtres égyptiens. Strabon s’en sert pour examiner ce que la mer peut engloutir. Chez Proclus, elle devient aussi un récit sur l’ordre du monde.",
@@ -4341,13 +4861,13 @@
  },
  {
   "id": "louise-de-marillac",
-  "titre": "Louise de Marillac, la mère des pauvres",
-  "chapeau": "En 1633, une veuve de la bonne société parisienne réunit chez elle quelques filles de la campagne pour soigner les pauvres à domicile. Avec Vincent de Paul, Louise de Marillac fonde les Filles de la Charité, des femmes consacrées qui ne vivent pas cloîtrées.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/Anonymous_-_Portrait_de_Louise_Legras%2C_n%C3%A9e_de_Marillac_%281591-1622%29._-_P849_-_Mus%C3%A9e_Carnavalet.jpg/800px-Anonymous_-_Portrait_de_Louise_Legras%2C_n%C3%A9e_de_Marillac_%281591-1622%29._-_P849_-_Mus%C3%A9e_Carnavalet.jpg",
+  "titre": "Louise de Marillac ouvre sa porte",
+  "chapeau": "Des visites chez les malades à l’accord avec l’hôpital d’Angers, Louise de Marillac et Vincent de Paul bâtirent une communauté de femmes qui pouvaient aller soigner les pauvres là où ils vivaient.",
+  "image": "data/histoire/images/louise-de-marillac.jpg",
   "date": "2026-12-05",
   "annee": 1633,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 6
  },
  {
   "id": "regent-philippe-orleans",
@@ -6082,12 +6602,12 @@
  {
   "id": "naufrage-semillante",
   "titre": "La Sémillante, aucun survivant",
-  "chapeau": "Le 15 février 1855, une frégate qui emmène des soldats vers la guerre de Crimée s'écrase sur les îlots Lavezzi, au sud de la Corse, en pleine tempête. Aucun survivant. Les rapports des sauveteurs disent ce qu'on a retrouvé, et Alphonse Daudet en a fait une légende.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Monument_comm%C3%A9moratif_%C3%A0_la_S%C3%A9millante-gravure.jpg",
+  "chapeau": "En février 1855, la frégate La Sémillante quitta Toulon avec des soldats pour la Crimée. Aux îles Lavezzi, des pêcheurs trouvèrent les premiers débris. Le lieutenant Bourbeau vint chercher des survivants et dut bientôt faire ouvrir un deuxième cimetière.",
+  "image": "data/histoire/images/naufrage-semillante.jpg",
   "date": "2026-12-05",
   "annee": 1855,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 6
  },
  {
   "id": "princesse-palatine",
