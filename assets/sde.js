@@ -302,7 +302,9 @@
         photo && imageSure(photo.url) ? h('img', { loading: 'lazy', decoding: 'async', src: photo.url, alt: '' }) : null,
         h('span', null, h('strong', null, String(a.annee)), h('span', null, titre),
           a.representation ? h('small', null, a.representation) : null));
-      groupes.get(decade).push({ lien, recherche: simple([a.annee, a.nom, a.representation, a.succession?.nom, a.texte].filter(Boolean).join(' ')) });
+      const sujets = (a.recitConcours || []).flatMap(s => [s.titre, ...s.paragraphes]);
+      const candidates = (a.candidates || []).flatMap(c => [c.nom, c.representation]);
+      groupes.get(decade).push({ lien, recherche: simple([a.annee, a.nom, a.representation, a.succession?.nom, a.texte, ...sujets, ...candidates].filter(Boolean).join(' ')) });
     }
     const sections = [...groupes].map(([decade, cartes]) => ({
       cartes, bloc: h('section', { class: 'decennie-archive' }, h('h3', null, 'Années ' + decade),
@@ -319,7 +321,7 @@
     return h('section', { id: 'chronologie', class: 'archive-editoriale' },
       h('h2', null, 'Les éditions année par année'),
       h('p', null, archive.intro),
-      h('label', { for: 'filtre-archive' }, 'Filtrer par année, nom ou État'), filtre,
+      h('label', { for: 'filtre-archive' }, 'Filtrer par année, candidate, État ou événement'), filtre,
       aucun, sections.map(({ bloc }) => bloc));
   }
 
@@ -342,8 +344,9 @@
     ].filter(([, valeur]) => valeur);
     const liens = (e.sources || []).filter(x => urlSure(x.url));
     const portrait = (img, nom) => img && imageSure(img.url) ? h('figure', null,
-      h('img', { src: img.url, alt: img.alt || nom || titre }),
+      h('img', { src: img.url, alt: img.alt || nom || titre, loading: 'lazy', decoding: 'async' }),
       h('figcaption', { class: 'meta' }, [
+        img.legende ? [h('strong', { class: 'legende-archive' }, img.legende), ' '] : null,
         urlSure(img.page) ? h('a', { href: img.page, rel: 'noopener noreferrer' }, img.credit || 'Source de la photo') : img.credit,
         img.licence ? ' · ' : null,
         urlSure(img.licenceUrl) ? h('a', { href: img.licenceUrl, rel: 'noopener noreferrer' }, img.licence) : img.licence
@@ -358,11 +361,26 @@
         h('div', { class: 'texte' },
           champs.length ? h('dl', { class: 'reperes-archive' }, champs.map(([label, valeur]) => [h('dt', null, label), h('dd', null, valeur)])) : null,
           e.texte ? h('p', null, e.texte) : null,
+          (e.recitConcours || []).map(s => h('section', null, h('h2', null, s.titre),
+            s.paragraphes.map(texte => h('p', null, texte)))),
           e.succession ? h('section', null, h('h2', null, e.succession.nom), h('p', null, e.succession.texte),
             portrait(e.succession.image, e.succession.nom)) : null,
-          e.portrait && urlSure(e.portrait) ? h('p', null, h('a', { href: e.portrait, rel: 'noopener noreferrer' }, 'Consulter les portraits dans les archives officielles')) : null,
-          liens.length ? h('section', null, h('h2', null, 'Sources'), h('ul', { class: 'liste' },
-            liens.map(x => h('li', null, h('a', { href: x.url, rel: 'noopener noreferrer' }, x.titre))))) : null)),
+          e.finalistes?.length ? h('section', null, h('h2', null, 'La sélection en finale'), h('dl', { class: 'reperes-archive' },
+            e.finalistes.map(({ rang, noms }) => [h('dt', null, rang), h('dd', null, noms.join(' · '))]))) : null,
+          e.distinctions?.length ? h('section', null, h('h2', null, 'Les prix de l’édition'), h('dl', { class: 'reperes-archive' },
+            e.distinctions.map(({ prix, noms }) => [h('dt', null, prix), h('dd', null, noms.join(' · '))]))) : null)),
+      e.galerie?.length ? h('section', { class: 'galerie-archive' }, h('h2', null, 'Photographies et documents'),
+        h('div', { class: 'grille-archive' }, e.galerie.map(img => portrait(img)))) : null,
+      e.candidates?.length ? h('details', { class: 'candidates-archive' },
+        h('summary', null, 'Les candidates recensées (' + e.candidates.length + ')'),
+        h('div', { class: 'table-archive', tabindex: '0', role: 'region', 'aria-label': 'Tableau des candidates' },
+          h('table', { 'aria-label': 'Candidates à ' + titre },
+            h('thead', null, h('tr', null, ['Représentation', 'Candidate', 'Ville', 'Âge', 'Talent', 'Classement'].map(label => h('th', { scope: 'col' }, label)))),
+            h('tbody', null, e.candidates.map(c => h('tr', null, [c.representation, c.nom, c.ville, c.age, c.talent, c.rang].map(champ => h('td', null, champ || '—')))))))) : null,
+      e.archivesLiees?.length ? h('section', { class: 'liens-archive' }, h('h2', null, 'À voir dans les archives'),
+        h('ul', null, e.archivesLiees.filter(x => urlSure(x.url)).map(x => h('li', null, h('a', { href: x.url, rel: 'noopener noreferrer' }, x.titre))))) : null,
+      liens.length ? h('section', { class: 'liens-archive' }, h('h2', null, 'Sources'), h('ul', null,
+        liens.map(x => h('li', null, h('a', { href: x.url, rel: 'noopener noreferrer' }, x.titre))))) : null,
       h('nav', { class: 'suite-temps', 'aria-label': 'Années voisines' },
         ligne[pos - 1] ? h('a', { href: retour + '/' + ligne[pos - 1].annee }, '← ' + ligne[pos - 1].annee) : h('span'),
         ligne[pos + 1] ? h('a', { href: retour + '/' + ligne[pos + 1].annee }, ligne[pos + 1].annee + ' →') : h('span')));

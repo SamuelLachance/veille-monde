@@ -295,3 +295,13 @@ ul.inconnus .reponse { margin: 4px 0 10px; color: var(--encre-2, inherit); }
 .reperes-archive { margin: 0 0 24px; display: grid; grid-template-columns: minmax(95px, 1fr) 2fr; gap: 7px 16px; font: 16px/1.45 var(--sans); }
 .reperes-archive dt { color: var(--encre-2); }
 .reperes-archive dd { margin: 0; }
+.galerie-archive, .candidates-archive, .liens-archive { margin: 30px 0; }
+.galerie-archive .grille-archive { align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); }
+.galerie-archive figure { margin: 0; max-width: 440px; }
+.galerie-archive img { display: block; width: 100%; max-height: 360px; object-fit: contain; object-position: left center; }
+.legende-archive { display: block; color: var(--encre); }
+.candidates-archive summary { cursor: pointer; font-weight: 600; }
+.table-archive { overflow-x: auto; margin-top: 12px; }
+.table-archive table { border-collapse: collapse; min-width: 680px; width: 100%; font: 14px/1.45 var(--sans); }
+.table-archive th, .table-archive td { padding: 8px 10px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--ligne); }
+.liens-archive li { margin-bottom: 6px; }
