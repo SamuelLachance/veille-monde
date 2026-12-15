@@ -1,5 +1,965 @@
 [
  {
+  "id": "anne-boleyn-et-sa-couronne",
+  "titre": "La couronne d’Anne Boleyn",
+  "chapeau": "Henri VIII écrit à Anne Boleyn pour savoir ce qu’elle attend de lui. Quelques années plus tard, il l’épouse et fait reconnaître les droits de leur fille Élisabeth. Anne perd sa couronne en 1536, mais l’enfant qu’elle a annoncée aux seigneurs du royaume finira par régner.",
+  "image": "data/histoire/images/anne-boleyn-et-sa-couronne.jpg",
+  "date": "2026-12-15",
+  "annee": 1533,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "elisabeth-ii-quitte-balmoral",
+  "titre": "Élisabeth II quitte Balmoral",
+  "chapeau": "Le 6 septembre 2022, Élisabeth II reçoit sa dernière première ministre dans un château d’Écosse. Deux jours plus tard, sa mort fait de Charles le nouveau souverain. Alors que Londres et Ottawa le proclament roi, le cercueil de sa mère prend la route d’Édimbourg, puis de Westminster et de Windsor.",
+  "image": "data/histoire/images/elisabeth-ii-quitte-balmoral.jpg",
+  "date": "2026-12-15",
+  "annee": 2022,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "lana-turner-affaire-stompanato",
+  "titre": "Lana Turner devant le jury",
+  "chapeau": "Au printemps 1958, Lana Turner est en lice pour un Oscar. Deux semaines plus tard, elle témoigne sur la mort de Johnny Stompanato, tué par sa fille Cheryl, quatorze ans. Même après le verdict, mère et fille doivent attendre que la justice décide où Cheryl vivra.",
+  "image": "data/histoire/images/lana-turner-affaire-stompanato.jpg",
+  "date": "2026-12-15",
+  "annee": 1958,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "samuel-bernard-a-marly",
+  "titre": "Samuel Bernard à Marly",
+  "chapeau": "Au printemps 1708, Samuel Bernard refuse de prêter davantage à Louis XIV. Le roi lui fait visiter les jardins de Marly. À la fin de la promenade, son ministre peut rouvrir la discussion, mais le banquier devra bientôt demander un délai à ses propres créanciers.",
+  "image": "data/histoire/images/samuel-bernard-a-marly.jpg",
+  "date": "2026-12-15",
+  "annee": 1708,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "churchill-annonce-le-debarquement",
+  "titre": "Churchill annonce le Débarquement",
+  "chapeau": "Le 6 juin 1944, Churchill annonce le Débarquement aux Communes. Il avait voulu suivre les opérations en mer, mais George VI l’avait convaincu de rester en Grande-Bretagne. Six jours plus tard, il retrouve Montgomery sur une plage de Normandie.",
+  "image": "data/histoire/images/churchill-annonce-le-debarquement.jpg",
+  "date": "2026-12-15",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "saladin-entre-dans-jerusalem",
+  "titre": "Saladin aux portes de Jérusalem",
+  "chapeau": "À l’automne 1187, les soldats de Saladin ouvrent une brèche dans les murs de Jérusalem. Balian d’Ibelin, venu chercher sa famille, se retrouve à négocier le sort de la ville. Une fois les portes remises au sultan, il reste à savoir qui pourra les franchir.",
+  "image": "data/histoire/images/saladin-entre-dans-jerusalem.jpg",
+  "date": "2026-12-15",
+  "annee": 1187,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "benoit-xiii-quitte-avignon",
+  "titre": "Benoît XIII, le dernier pape d’Avignon",
+  "chapeau": "Élu à Avignon pendant le Grand Schisme, Benoît XIII perdit le soutien de la France et fut retenu dans son palais. En mars 1403, il s’échappa par le Rhône. Ses partisans tinrent encore le palais pendant plusieurs années.",
+  "image": "data/histoire/images/benoit-xiii-quitte-avignon.jpg",
+  "date": "2026-12-15",
+  "annee": 1403,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "du-guesclin-de-broons-a-rennes",
+  "titre": "La jeunesse de Du Guesclin, de Broons à Rennes",
+  "chapeau": "Cuvelier raconte les débuts de Du Guesclin au tournoi de Rennes. Des années plus tard, un acte du dauphin confirme les services du chevalier lors du siège de la même ville. Entre ces deux récits, la guerre de Succession de Bretagne avait ouvert sa carrière.",
+  "image": "data/histoire/images/du-guesclin-de-broons-a-rennes.jpg",
+  "date": "2026-12-15",
+  "annee": 1357,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "louis-xvi-devant-la-convention",
+  "titre": "Louis XVI devant la Convention",
+  "chapeau": "En décembre 1792, Louis XVI quitta deux fois le Temple pour répondre devant la Convention. En janvier, les députés votèrent à voix haute sur sa culpabilité, la peine et son exécution.",
+  "image": "data/histoire/images/louis-xvi-devant-la-convention.jpg",
+  "date": "2026-12-15",
+  "annee": 1793,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "le-proces-seznec",
+  "titre": "Le procès Seznec, de la route de Paris aux assises",
+  "chapeau": "Pierre Quémeneur disparut en 1923 après être parti en Cadillac avec Guillaume Seznec. Une valise reparut au Havre. Au procès de Quimper, les jurés durent se prononcer sur des papiers falsifiés et sur un meurtre alors que le corps de Quémeneur restait introuvable.",
+  "image": "data/histoire/images/le-proces-seznec.jpg",
+  "date": "2026-12-15",
+  "annee": 1924,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "louis-xi-prepare-sa-succession",
+  "titre": "Louis XI prépare sa succession",
+  "chapeau": "À Amboise, Louis XI fit promettre à son fils de conserver ses officiers. Après la mort du roi, les députés de Tours ouvrirent les comptes et discutèrent de ce qu’il en coûterait pour gouverner.",
+  "image": "data/histoire/images/louis-xi-prepare-sa-succession.jpg",
+  "date": "2026-12-15",
+  "annee": 1483,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "louis-xii-pere-du-peuple",
+  "titre": "Louis XII, le père du peuple",
+  "chapeau": "En mai 1506, les députés des villes appelèrent Louis XII Père du peuple avant de lui demander de changer le fiancé de sa fille. Derrière le mariage de Claude se jouait le sort de la Bretagne et la succession au trône.",
+  "image": "data/histoire/images/louis-xii-pere-du-peuple.jpg",
+  "date": "2026-12-15",
+  "annee": 1506,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "philippe-auguste-de-rouen-a-bouvines",
+  "titre": "Philippe Auguste, de Rouen à Bouvines",
+  "chapeau": "Jean sans Terre avait perdu Rouen en 1204. Dix ans plus tard, il revint par la Loire pendant que ses alliés avançaient au nord. À Bouvines, Philippe Auguste rappela les hommes qui venaient de franchir le pont.",
+  "image": "data/histoire/images/philippe-auguste-de-rouen-a-bouvines.jpg",
+  "date": "2026-12-15",
+  "annee": 1214,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "matines-de-bruges",
+  "titre": "Les Matines de Bruges",
+  "chapeau": "En mai 1302, Jacques de Châtillon entra dans Bruges pour rétablir l’autorité de Philippe le Bel. Le lendemain, des Brugeois qui avaient quitté la ville revinrent et attaquèrent ses hommes. La rupture conduisit les deux camps à Courtrai.",
+  "image": "data/histoire/images/matines-de-bruges.jpg",
+  "date": "2026-12-15",
+  "annee": 1302,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "philippe-le-bel-face-au-pape",
+  "titre": "Philippe le Bel face au pape",
+  "chapeau": "Pour financer sa guerre, Philippe le Bel demanda une contribution au clergé. Boniface VIII entendait soumettre cette levée à son accord. La querelle s’étendit à la justice du roi, puis aux droits du pape, jusqu’à la capture de Boniface à Anagni.",
+  "image": "data/histoire/images/philippe-le-bel-face-au-pape.jpg",
+  "date": "2026-12-15",
+  "annee": 1303,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "louis-vii-la-route-de-jerusalem",
+  "titre": "Louis VII, la route de Jérusalem",
+  "chapeau": "Louis VII partit secourir les États issus de la première croisade. Après le passage par Constantinople, les vivres manquèrent et les chevaux s’épuisèrent. Le roi dut prendre la mer avec une partie de ses hommes, puis choisir, à Antioche, avec qui poursuivre l’expédition.",
+  "image": "data/histoire/images/louis-vii-la-route-de-jerusalem.jpg",
+  "date": "2026-12-15",
+  "annee": 1147,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "couronne-epines-de-venise-a-paris",
+  "titre": "La couronne d’épines, de Venise à Paris",
+  "chapeau": "En août 1239, Louis IX rejoint près de Sens le coffret parti de Constantinople. Deux dominicains ont accompagné la relique et fait lever le gage qui la retenait à Venise. Le roi la porte ensuite en procession jusqu’au cœur de Paris.",
+  "image": "data/histoire/images/couronne-epines-de-venise-a-paris.jpg",
+  "date": "2026-12-15",
+  "annee": 1239,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "paul-doumer-dernier-salon",
+  "titre": "Paul Doumer, le dernier salon",
+  "chapeau": "Le 6 mai 1932, Paul Doumer est atteint par des tirs au Salon des écrivains combattants. Deux jours plus tard, le second tour des législatives a lieu. En juillet, le procès de Pavel Gorguloff oblige la justice à examiner ses mobiles et sa responsabilité.",
+  "image": "data/histoire/images/paul-doumer-dernier-salon.jpg",
+  "date": "2026-12-15",
+  "annee": 1932,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "lamartine-le-vote-quil-defend",
+  "titre": "Lamartine, le vote qu’il défend",
+  "chapeau": "En février 1848, Lamartine prend la parole devant la foule de l’Hôtel de Ville. À l’automne, il défend l’élection du président par les citoyens et se présente au scrutin. En décembre, le décompte présenté à l’Assemblée lui donne 17 910 voix.",
+  "image": "data/histoire/images/lamartine-le-vote-quil-defend.jpg",
+  "date": "2026-12-15",
+  "annee": 1848,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "lisa-gherardini-le-nom-de-la-joconde",
+  "titre": "Lisa Gherardini, le nom de la Joconde",
+  "chapeau": "Un registre de couvent garde la trace des paiements de Lisa Gherardini. Une note griffonnée à Florence en 1503 la relie à Léonard de Vinci. Entre les deux, le portrait est passé de l’atelier du peintre à la cour de France.",
+  "image": "data/histoire/images/lisa-gherardini-le-nom-de-la-joconde.jpg",
+  "date": "2026-12-15",
+  "annee": 1503,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "lucien-bonaparte-le-courrier-de-thorngrove",
+  "titre": "Lucien Bonaparte, le courrier de Thorngrove",
+  "chapeau": "En route vers les États-Unis, Lucien Bonaparte est arrêté par les Britanniques en 1810. Retenu en Angleterre, il s’installe avec Alexandrine et leurs enfants près de Worcester, où il trouve des lecteurs et des traducteurs pour son poème sur Charlemagne.",
+  "image": "data/histoire/images/lucien-bonaparte-le-courrier-de-thorngrove.jpg",
+  "date": "2026-12-15",
+  "annee": 1810,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "schuetz-les-voix-loin-de-lorgue",
+  "titre": "Heinrich Schütz, les voix loin de l’orgue",
+  "chapeau": "Pour les funérailles du seigneur de Gera en 1636, Heinrich Schütz met en musique les textes gravés sur son cercueil. Dans la dernière pièce, il demande à trois chanteurs de s’éloigner. Ont-ils chanté ce jour-là ?",
+  "image": "data/histoire/images/schuetz-les-voix-loin-de-lorgue.jpg",
+  "date": "2026-12-15",
+  "annee": 1636,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "1816-des-vivres-pour-le-bas-canada",
+  "titre": "1816, des vivres pour le Bas-Canada",
+  "chapeau": "Il neige en juin à Québec. En septembre, le gel détruit du blé encore vert. À Rimouski, le curé Prosper Gagnon et les habitants attendent une goélette de secours avant que les glaces ferment le fleuve.",
+  "image": "data/histoire/images/1816-des-vivres-pour-le-bas-canada.jpg",
+  "date": "2026-12-15",
+  "annee": 1816,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "montevideo-1930-le-mondial-du-centenario",
+  "titre": "Montevideo 1930, le Mondial du Centenario",
+  "chapeau": "Le stade Centenario ouvre cinq jours après le début de la première Coupe du monde. Héctor Castro y marque dès le premier match de l’Uruguay. Douze jours plus tard, il retrouve sa place pour la finale face à l’Argentine.",
+  "image": "data/histoire/images/montevideo-1930-le-mondial-du-centenario.jpg",
+  "date": "2026-12-15",
+  "annee": 1930,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "kerguelen-la-bouteille-de-la-baie",
+  "titre": "Kerguelen, la bouteille de la baie",
+  "chapeau": "Deux expéditions françaises atteignent les îles Kerguelen dans les années 1770. Les hommes qui débarquent voient une côte bien différente de celle qu’espérait la cour. Quand un marin de Cook découvre une bouteille dans la baie de l’Oiseau, le message qu’elle contient porte encore la trace de ces deux voyages.",
+  "image": "data/histoire/images/kerguelen-la-bouteille-de-la-baie.jpg",
+  "date": "2026-12-15",
+  "annee": 1772,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "hatchepsout-les-navires-de-pount",
+  "titre": "Hatchepsout, les navires de Pount",
+  "chapeau": "D’abord régente pour Thoutmôsis III, Hatchepsout prend les titres du pharaon et envoie des navires au pays de Pount. Sur les murs de son temple, on voit encore les équipages charger des arbres avec leurs racines avant de rapporter leur cargaison à Amon.",
+  "image": "data/histoire/images/hatchepsout-les-navires-de-pount.jpg",
+  "date": "2026-12-15",
+  "annee": -1470,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "morny-les-depeches-du-2-decembre",
+  "titre": "Morny, les dépêches du 2 décembre",
+  "chapeau": "Le 2 décembre 1851, Auguste de Morny contresigne la dissolution de l’Assemblée. De son bureau, il demande aux préfets d’afficher les décrets, de suspendre les journaux qu’il juge dangereux et de lui rendre compte du pays avant le plébiscite.",
+  "image": "data/histoire/images/morny-les-depeches-du-2-decembre.jpg",
+  "date": "2026-12-15",
+  "annee": 1851,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "constantinople-1204-les-reliques-du-sac",
+  "titre": "Constantinople 1204, les reliques du sac",
+  "chapeau": "En avril 1204, les croisés et leurs alliés vénitiens prennent Constantinople. Tandis que Nicétas Choniatès quitte la ville avec sa famille, des vainqueurs se partagent l’argent des églises et emportent des reliques qui réapparaîtront dans des couvents d’Occident.",
+  "image": "data/histoire/images/constantinople-1204-les-reliques-du-sac.jpg",
+  "date": "2026-12-15",
+  "annee": 1204,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "caton-la-figue-et-le-sort-de-carthage",
+  "titre": "Caton, la figue et le sort de Carthage",
+  "chapeau": "Caton voulait convaincre le Sénat que Carthage, relevée de sa défaite face à Rome, était encore assez proche et assez forte pour l’inquiéter. Derrière l’histoire de sa figue, les textes antiques racontent une ambassade sans accord, puis la remise des otages et des armes avant l’ordre de quitter la ville.",
+  "image": "data/histoire/images/caton-la-figue-et-le-sort-de-carthage.jpg",
+  "date": "2026-12-15",
+  "annee": -149,
+  "epoque": "antiquite",
+  "minutes": 7
+ },
+ {
+  "id": "hindenburg-le-refus-et-la-nomination",
+  "titre": "Hindenburg, du refus à la nomination",
+  "chapeau": "Réélu en 1932 avec l’appui d’électeurs qui voulaient barrer la route à Hitler, Paul von Hindenburg lui refuse la chancellerie en août. Cinq mois plus tard, le maréchal le nomme à la tête d’un gouvernement de coalition. Les procès-verbaux racontent ce qui a changé entre les deux décisions.",
+  "image": "data/histoire/images/hindenburg-le-refus-et-la-nomination.jpg",
+  "date": "2026-12-15",
+  "annee": 1933,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "paul-ier-la-nuit-de-saint-michel",
+  "titre": "Paul Ier, la nuit de Saint-Michel",
+  "chapeau": "Dans la nuit du 23 au 24 mars 1801, des officiers tuent Paul Ier dans sa résidence de Saint-Pétersbourg. À l’aube, son fils Alexandre prend le pouvoir et fait annoncer une attaque d’apoplexie. Au même moment, des voyageurs entendent une autre version.",
+  "image": "data/histoire/images/paul-ier-la-nuit-de-saint-michel.jpg",
+  "date": "2026-12-15",
+  "annee": 1801,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "cesar-venetes-la-cote-des-marees",
+  "titre": "César et les Vénètes sur la côte des marées",
+  "chapeau": "En 56 avant notre ère, deux officiers romains partis chercher du blé sont retenus par les Vénètes. César conduit son armée vers l’Armorique, où ses soldats découvrent que la prise d’une ville ne suffit guère tant que ses habitants peuvent gagner la mer.",
+  "image": "data/histoire/images/cesar-venetes-la-cote-des-marees.jpg",
+  "date": "2026-12-15",
+  "annee": -56,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "charles-quint-le-vote-de-francfort",
+  "titre": "Charles Quint, le vote de Francfort",
+  "chapeau": "En 1519, Charles de Habsbourg et François Ier sollicitèrent les mêmes électeurs. De Malines à Barcelone, les lettres de campagne montrent comment Charles obtint les voix, les avances des banquiers et une couronne dont les princes avaient fixé les conditions.",
+  "image": "data/histoire/images/charles-quint-le-vote-de-francfort.jpg",
+  "date": "2026-12-15",
+  "annee": 1519,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "germaine-berton-devant-le-jury",
+  "titre": "Le procès de Germaine Berton",
+  "chapeau": "En décembre 1923, Germaine Berton reconnut devant les assises de la Seine avoir tué le royaliste Marius Plateau. Pour demander son acquittement, son avocat Henry Torrès rappela au jury le verdict rendu quatre ans plus tôt dans le procès de l’assassin de Jaurès.",
+  "image": "data/histoire/images/germaine-berton-devant-le-jury.png",
+  "date": "2026-12-15",
+  "annee": 1923,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "combat-des-trente-mi-voie",
+  "titre": "Le combat des Trente",
+  "chapeau": "En mars 1351, deux garnisons qui se disputaient la Bretagne envoyèrent chacune trente hommes sur une lande entre Josselin et Ploërmel. Les vainqueurs ramenèrent des prisonniers à Josselin. Le récit du combat circula jusque dans les cours des rois.",
+  "image": "data/histoire/images/combat-des-trente-mi-voie.jpg",
+  "date": "2026-12-15",
+  "annee": 1351,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "felix-faure-la-derniere-semaine",
+  "titre": "La mort de Félix Faure",
+  "chapeau": "Félix Faure mourut à l’Élysée le 16 février 1899. Deux jours plus tard, le Parlement élut Émile Loubet. Le jour des obsèques, Paul Déroulède tenta d’entraîner l’escorte militaire contre le nouveau président.",
+  "image": "data/histoire/images/felix-faure-la-derniere-semaine.jpg",
+  "date": "2026-12-15",
+  "annee": 1899,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "kwai-les-deux-ponts",
+  "titre": "Les deux ponts de la Kwaï",
+  "chapeau": "À Tamarkan, l’armée japonaise fit travailler des prisonniers à deux ponts pour sa ligne de chemin de fer entre la Thaïlande et la Birmanie. Les hommes logeaient à quelques minutes du chantier, assez près pour que les bombardements atteignent aussi leurs baraques.",
+  "image": "data/histoire/images/kwai-les-deux-ponts.jpg",
+  "date": "2026-12-15",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "chambon-les-maisons-du-refuge",
+  "titre": "Les maisons du Chambon",
+  "chapeau": "Pendant l’Occupation, des habitants du Chambon-sur-Lignon et des organisations d’entraide accueillirent des enfants juifs séparés de leurs parents. Le journal de Peter Feigl raconte ce qu’une place aux Grillons pouvait changer dans la vie d’un garçon de treize ans.",
+  "image": "data/histoire/images/chambon-les-maisons-du-refuge.jpg",
+  "date": "2026-12-15",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "radio-londres-paris-reprend-la-parole",
+  "titre": "Radio Londres, Paris reprend la parole",
+  "chapeau": "De l’appel du 18 juin aux premiers reportages du Paris libéré, la BBC diffuse en français des nouvelles, des chansons et des réponses à la propagande. Malgré la censure, des auditeurs écrivent aux voix qu’ils entendent chaque soir.",
+  "image": "data/histoire/images/radio-londres-paris-reprend-la-parole.jpg",
+  "date": "2026-12-15",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "georges-delerue-le-moment-ou-la-musique-entre",
+  "titre": "Delerue à la table de montage",
+  "chapeau": "De la cour du palais des Papes aux studios de Burbank, Georges Delerue apprit à faire entrer la musique au moment où une scène en avait besoin. Avec Truffaut, Godard et George Roy Hill, ce moment se jouait aussi au montage.",
+  "image": "data/histoire/images/georges-delerue-le-moment-ou-la-musique-entre.jpg",
+  "date": "2026-12-15",
+  "annee": 1980,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "schweitzer-les-soignants-de-lambarene",
+  "titre": "Les soignants de Lambaréné",
+  "chapeau": "En 1913, Albert Schweitzer ouvre une salle de soins dans un ancien poulailler au bord de l’Ogooué. Hélène Bresslau, l’interprète Joseph Azoawanié et les familles des malades aident à faire de ce premier abri un hôpital.",
+  "image": "data/histoire/images/schweitzer-les-soignants-de-lambarene.jpg",
+  "date": "2026-12-15",
+  "annee": 1913,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "modigliani-les-tetes-de-pierre",
+  "titre": "Modigliani taille ses têtes",
+  "chapeau": "Dans les ateliers de Montparnasse, Amedeo Modigliani taille des têtes qu’il veut faire regarder ensemble. Sept d’entre elles entrent au Salon d’automne de 1912. Il dessine déjà les figures qui pourraient prendre place autour d’elles.",
+  "image": "data/histoire/images/modigliani-les-tetes-de-pierre.jpg",
+  "date": "2026-12-15",
+  "annee": 1912,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "johann-strauss-une-valse-pour-trois-salles",
+  "titre": "Johann Strauss, du bal de Vienne au jubilé de Boston",
+  "chapeau": "En 1844, Johann Strauss fils dirige son premier concert à dix-huit ans. Les saisons de Pavlovsk lui apprennent à jouer loin de Vienne. Avec Le Beau Danube bleu, des choristes, des éditeurs et des orchestres font à leur tour voyager sa musique, jusqu’à Boston.",
+  "image": "data/histoire/images/johann-strauss-une-valse-pour-trois-salles.jpg",
+  "date": "2026-12-15",
+  "annee": 1867,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "mel-bonis-une-partition-pour-madeleine",
+  "titre": "Mel Bonis, une partition pour Madeleine",
+  "chapeau": "Sur un exemplaire de Mélisande, Mel Bonis a écrit une dédicace à Madeleine, sa fille née de sa relation avec Amédée Hettich. Du Conservatoire aux concerts parisiens, les partitions et les lettres permettent de suivre la carrière qu’elle s’est construite tout en gardant cette naissance secrète.",
+  "image": "data/histoire/images/mel-bonis-une-partition-pour-madeleine.jpg",
+  "date": "2026-12-15",
+  "annee": 1925,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "cafe-londres-rosee-et-la-gazette",
+  "titre": "Du Yémen à Londres, le café et ses premières adresses",
+  "chapeau": "Dans les années 1650, Pasqua Rosée imprime un prospectus pour vendre du café à Londres. La boisson arrive par les circuits marchands qui relient le Yémen à la Méditerranée. Les Londoniens prennent l’habitude d’y échanger des nouvelles. En 1675, Charles II ordonne la fermeture de ces salles.",
+  "image": "data/histoire/images/cafe-londres-rosee-et-la-gazette.jpg",
+  "date": "2026-12-15",
+  "annee": 1675,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "koenigsmarck-les-lettres-apres-la-disparition",
+  "titre": "La disparition de Königsmarck, au fil des lettres",
+  "chapeau": "En 1694, le comte de Königsmarck disparaît après avoir pris le chemin du palais de Hanovre. Les lettres de Sophie-Dorothée de Celle et les démarches d’Aurora, la sœur du comte, permettent de suivre ce que les proches savaient et ce qu’ils ont tenté d’apprendre.",
+  "image": "data/histoire/images/koenigsmarck-les-lettres-apres-la-disparition.jpg",
+  "date": "2026-12-15",
+  "annee": 1694,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "templiers-acre-de-beaujeu-a-gaudin",
+  "titre": "Les Templiers d’Acre, de Beaujeu à Gaudin",
+  "chapeau": "À Saint-Jean-d’Acre, Guillaume de Beaujeu reçoit une lettre du sultan qui annonce sa venue. Quand le maître du Temple meurt en mai 1291, Pierre de Sevry reste avec les assiégés et Thibaud Gaudin gagne Sidon. Le traducteur de la lettre a raconté leurs départs.",
+  "image": "data/histoire/images/templiers-acre-de-beaujeu-a-gaudin.jpg",
+  "date": "2026-12-15",
+  "annee": 1291,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "acre-les-derniers-bateaux",
+  "titre": "Acre, les derniers bateaux",
+  "chapeau": "Le 18 mai 1291, quand les soldats du sultan entrent dans Saint-Jean-d’Acre, des habitants courent vers les bateaux. Depuis Chypre, un blessé raconte comment ses compagnons l’ont emporté. Les actes notariés permettent de suivre d’autres rescapés qui se sont installés à Famagouste.",
+  "image": "data/histoire/images/acre-les-derniers-bateaux.jpg",
+  "date": "2026-12-15",
+  "annee": 1291,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "isabeau-le-sceau-de-la-reine",
+  "titre": "Isabeau de Bavière, le sceau de la reine",
+  "chapeau": "À l’automne 1417, Isabeau de Bavière quitte la résidence où la cour la retient. Elle envoie aux villes des lettres scellées en son nom et leur demande de suivre ses ordres. Trois ans plus tard, à Troyes, le traité qui écarte son fils de la succession donne un autre sens à la lutte pour gouverner au nom du roi.",
+  "image": "data/histoire/images/isabeau-le-sceau-de-la-reine.jpg",
+  "date": "2026-12-15",
+  "annee": 1417,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "malraux-la-guerre-racontee",
+  "titre": "Malraux, de l’Espagne à l’écran",
+  "chapeau": "Au printemps 1937, André Malraux vient à Montréal recueillir de l’argent pour les secours en Espagne. Il a quitté son escadrille depuis quelques semaines. Il va tirer de son expérience un roman, puis retourner en Espagne pour tourner un film en pleine guerre.",
+  "image": "data/histoire/images/malraux-la-guerre-racontee.jpg",
+  "date": "2026-12-15",
+  "annee": 1937,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "turenne-le-dernier-courrier",
+  "titre": "Turenne, le dernier courrier",
+  "chapeau": "À Versailles, deux dépêches arrivent à une heure d’intervalle. Dans la première, Turenne annonce la mort d’un officier. La seconde apprend à Louis XIV que le maréchal est mort à son tour. Sur le Rhin, deux lieutenants doivent décider qui ramènera l’armée.",
+  "image": "data/histoire/images/turenne-le-dernier-courrier.jpg",
+  "date": "2026-12-15",
+  "annee": 1675,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "la-voisin-les-noms-dans-le-registre",
+  "titre": "La Voisin, les noms dans le registre",
+  "chapeau": "Arrêtée en mars 1679, Catherine Deshayes est interrogée sur les gens qu’elle reçoit et les services qu’elle leur vend. Les enquêteurs remontent de sa maison à des familles de la cour. Après son exécution, sa fille fait entrer le nom de la favorite de Louis XIV dans les dépositions.",
+  "image": "data/histoire/images/la-voisin-les-noms-dans-le-registre.jpg",
+  "date": "2026-12-15",
+  "annee": 1680,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "philippe-orleans-lerida",
+  "titre": "Philippe d’Orléans devant Lérida",
+  "chapeau": "Au printemps 1707, Philippe d’Orléans rejoint l’armée de Philippe V après la victoire d’Almansa. Il prend la direction de la campagne vers la Catalogne. À Lérida, la chute de la ville et la reddition du château, à un mois d’intervalle, n’ont pas les mêmes conséquences pour la garnison et les habitants.",
+  "image": "data/histoire/images/philippe-orleans-lerida.jpg",
+  "date": "2026-12-15",
+  "annee": 1707,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "alexandre-ii-le-conseil-qui-devait-suivre",
+  "titre": "Alexandre II, le conseil qui devait suivre",
+  "chapeau": "Le matin du 13 mars 1881, Alexandre II remet à Piotr Valouïev un projet de communiqué sur une réforme qu’il veut soumettre à ses ministres. Le soir, après l’attentat de Saint-Pétersbourg, son fils prend le pouvoir. Les hommes qui préparaient la réunion doivent convaincre un nouvel empereur.",
+  "image": "data/histoire/images/alexandre-ii-le-conseil-qui-devait-suivre.jpg",
+  "date": "2026-12-15",
+  "annee": 1881,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "lauzun-trois-jours-de-fiancailles",
+  "titre": "Lauzun, trois jours de fiançailles",
+  "chapeau": "Le 15 décembre 1670, Louis XIV autorise sa cousine, la Grande Mademoiselle, à épouser Antoine de Lauzun. Les portes s’ouvrent aux visiteurs et l’on prépare le contrat. Trois jours plus tard, la princesse doit retourner aux Tuileries pour entendre une autre décision.",
+  "image": "data/histoire/images/lauzun-trois-jours-de-fiancailles.jpg",
+  "date": "2026-12-15",
+  "annee": 1670,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "odinette-convoquee-a-dijon",
+  "titre": "Odinette convoquée à Dijon",
+  "chapeau": "Deux ans après la mort de Charles VI, Odinette de Champdivers fait appeler un religieux dans une auberge de Dijon. La femme qui a vécu auprès du roi lui confie un avertissement pour la cour de Bourges. Le chancelier de Bourgogne veut ensuite l’entendre, avec sa fille Marguerite.",
+  "image": "data/histoire/images/odinette-convoquee-a-dijon.jpg",
+  "date": "2026-12-15",
+  "annee": 1424,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "marie-louise-gouverne-de-plaisance",
+  "titre": "Marie-Louise gouverne depuis Plaisance",
+  "chapeau": "En février 1831, Marie-Louise quitte Parme au milieu d’une insurrection. À Plaisance, la duchesse gouverne par décret pendant que Macedonio Melloni, le professeur de physique qu’elle a destitué, rejoint le pouvoir provisoire dans la ville qu’elle a dû quitter.",
+  "image": "data/histoire/images/marie-louise-gouverne-de-plaisance.jpg",
+  "date": "2026-12-15",
+  "annee": 1831,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "marie-louise-un-mariage-a-parme",
+  "titre": "Le mariage que Marie-Louise garda privé",
+  "chapeau": "En juillet 1821, la cour de Parme prit le deuil de Napoléon. Pendant ces trois mois, Marie-Louise épousa le comte de Neipperg en privé. Huit ans plus tard, un testament obligea la famille de la duchesse à reparler du mariage et des enfants.",
+  "image": "data/histoire/images/marie-louise-un-mariage-a-parme.jpg",
+  "date": "2026-12-15",
+  "annee": 1821,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "jean-bart-ramene-le-ble",
+  "titre": "Jean Bart ramène le blé du Texel",
+  "chapeau": "Le 3 juillet 1694, Jean Bart compta trente navires de grain en rade de Dunkerque et soixante-six autres en route vers des ports français. Quatre jours plus tôt, ces cargaisons étaient aux mains des Hollandais. À terre, le prix du pain préoccupait les autorités depuis des mois.",
+  "image": "data/histoire/images/jean-bart-ramene-le-ble.jpg",
+  "date": "2026-12-15",
+  "annee": 1694,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "hoche-les-prisonniers-de-quiberon",
+  "titre": "Lazare Hoche et les prisonniers de Quiberon",
+  "chapeau": "Au printemps 1795, Lazare Hoche cherchait à ramener la paix en Bretagne. En juillet, son armée arrêta une expédition royaliste débarquée à Quiberon. Après la reddition, il fallut décider qui rentrerait chez lui et qui serait jugé.",
+  "image": "data/histoire/images/hoche-les-prisonniers-de-quiberon.jpg",
+  "date": "2026-12-15",
+  "annee": 1795,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "malet-annonce-la-mort-de-napoleon",
+  "titre": "Le matin où Malet annonça la mort de Napoléon",
+  "chapeau": "Le 23 octobre 1812, le préfet de la Seine fit préparer une salle pour un gouvernement provisoire. Le général Malet annonçait la mort de Napoléon en Russie. L’empereur était vivant, mais des officiers et des fonctionnaires avaient déjà agi comme si le régime avait pris fin.",
+  "image": "data/histoire/images/malet-annonce-la-mort-de-napoleon.jpg",
+  "date": "2026-12-15",
+  "annee": 1812,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "ces-messieurs-de-sevigne",
+  "titre": "Quand Charles de Sévigné prend la plume",
+  "chapeau": "En janvier 1676, aux Rochers, les mains enflées de la marquise de Sévigné l’obligèrent à dicter ses lettres à son fils. Charles y ajouta ses propres nouvelles. Huit ans plus tard, il reprit la plume pour défendre un mariage qui mettait à l’épreuve les liens de la famille.",
+  "image": "data/histoire/images/ces-messieurs-de-sevigne.jpg",
+  "date": "2026-12-15",
+  "annee": 1676,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "isabelle-de-france-le-retour",
+  "titre": "Isabelle de France, le retour",
+  "chapeau": "En 1325, Isabelle de France traverse la Manche pour négocier au nom d’Édouard II. Elle revient l’année suivante avec une coalition et leur fils aîné. En quatre mois, le prince passe du rôle d’émissaire à celui de roi d’Angleterre.",
+  "image": "data/histoire/images/isabelle-de-france-le-retour.jpg",
+  "date": "2026-12-15",
+  "annee": 1326,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "pierre-cauchon-les-actes-de-rouen",
+  "titre": "Pierre Cauchon, les actes de Rouen",
+  "chapeau": "Juriste, conseiller des ducs de Bourgogne et serviteur d’Henri VI, Pierre Cauchon obtient de juger Jeanne d’Arc à Rouen. Vingt-quatre ans après sa condamnation, ses propres héritiers refusent de défendre le procès.",
+  "image": "data/histoire/images/pierre-cauchon-les-actes-de-rouen.jpg",
+  "date": "2026-12-15",
+  "annee": 1431,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "comte-de-horn-rue-quincampoix",
+  "titre": "Le comte de Horn, rue Quincampoix",
+  "chapeau": "En mars 1720, un courtier est tué dans un cabaret près du marché parisien des actions. Le comte de Horn et Laurent de Mille sont condamnés à mort. La famille du comte presse le régent de lui épargner la roue.",
+  "image": "data/histoire/images/comte-de-horn-rue-quincampoix.jpg",
+  "date": "2026-12-15",
+  "annee": 1720,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "avignon-la-nuit-de-la-glaciere",
+  "titre": "Avignon, la nuit de la Glacière",
+  "chapeau": "Un mois après le vote du rattachement d’Avignon à la France, le secrétaire de la commune est tué aux Cordeliers. Des hommes de son camp massacrent ensuite une soixantaine de détenus au palais des Papes. Les dépositions et les lettres portent l’affaire jusqu’à l’Assemblée.",
+  "image": "data/histoire/images/avignon-la-nuit-de-la-glaciere.jpg",
+  "date": "2026-12-15",
+  "annee": 1791,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "loudun-apres-le-bucher",
+  "titre": "Loudun après le bûcher",
+  "chapeau": "À Loudun, des exorcismes conduisent le curé Urbain Grandier devant les commissaires de Louis XIII. Il est exécuté en 1634. Pendant des années encore, des prêtres, des visiteurs et un greffier recueillent les paroles des religieuses.",
+  "image": "data/histoire/images/loudun-apres-le-bucher.jpg",
+  "date": "2026-12-15",
+  "annee": 1634,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "bonaparte-devant-toulon",
+  "titre": "Bonaparte devant Toulon",
+  "chapeau": "En septembre 1793, Bonaparte prend en charge l’artillerie devant Toulon, passé aux mains des coalisés. Ses lettres racontent les mois de préparation qui précèdent l’évacuation du port. Quand les républicains rentrent dans la ville, les familles qui y sont restées affrontent la répression et le jeune officier devient général.",
+  "image": "data/histoire/images/bonaparte-devant-toulon.jpg",
+  "date": "2026-12-15",
+  "annee": 1793,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "tourouvre-quand-les-cloches-sonnent",
+  "titre": "Tourouvre, quand les cloches sonnent",
+  "chapeau": "En août 1944, des SS incendient Tourouvre, tuent des habitants et emmènent des dizaines d’otages vers la forêt. Le massacre fait 18 morts. Quand les cloches accueillent les Américains le 14 août, des familles viennent de rentrer de la Foucaudière et découvrent ce qui reste de leur maison.",
+  "image": "data/histoire/images/tourouvre-quand-les-cloches-sonnent.jpg",
+  "date": "2026-12-15",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "herge-rencontre-tchang",
+  "titre": "Hergé rencontre Tchang",
+  "chapeau": "En 1934, Hergé prépare un voyage de Tintin en Chine. À Bruxelles, il rencontre Tchang Tchong-jen, un jeune sculpteur qui l’aide à écrire et à dessiner Le Lotus bleu. Leurs planches gardent la trace de ce travail avant que les deux hommes se retrouvent, près de quarante-sept ans plus tard.",
+  "image": "data/histoire/images/herge-rencontre-tchang.png",
+  "date": "2026-12-15",
+  "annee": 1934,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "potemkine-cherche-un-port",
+  "titre": "Le Potemkine cherche un port",
+  "chapeau": "En juin 1905, les marins du Potemkine se soulèvent et portent le corps d’un camarade sur un quai d’Odessa. Ils espèrent entraîner la flotte avec eux. Onze jours après la mutinerie, à court de charbon et sans allié durable, ils obtiennent l’asile en Roumanie en remettant leur cuirassé.",
+  "image": "data/histoire/images/potemkine-cherche-un-port.jpg",
+  "date": "2026-12-15",
+  "annee": 1905,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "desaix-revient-a-marengo",
+  "titre": "Desaix revient à Marengo",
+  "chapeau": "Le 14 juin 1800, l’armée de Bonaparte recule dans la plaine de Marengo. Le général Desaix, envoyé la veille vers une autre route, revient avec la division Boudet. Il meurt dans la contre-attaque qui oblige les Autrichiens à repasser la Bormida.",
+  "image": "data/histoire/images/desaix-revient-a-marengo.jpg",
+  "date": "2026-12-15",
+  "annee": 1800,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "edouard-attend-a-crecy",
+  "titre": "Édouard III attend à Crécy",
+  "chapeau": "Le 26 août 1346, Édouard III arrête son armée en Ponthieu. Philippe VI arrive d’Abbeville et le fils aîné d’Édouard se trouve dans la première ligne anglaise. Après Crécy, le vainqueur doit encore nourrir ses hommes et trouver un port.",
+  "image": "data/histoire/images/edouard-attend-a-crecy.jpg",
+  "date": "2026-12-15",
+  "annee": 1346,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "louis-rend-damiette",
+  "titre": "Louis IX rend Damiette",
+  "chapeau": "En juin 1249, Louis IX descend de son bateau devant Damiette. Dix mois plus tard, son armée tente de regagner le port et le roi tombe aux mains des Égyptiens. La ville conquise devient le principal enjeu des négociations pour sa liberté.",
+  "image": "data/histoire/images/louis-rend-damiette.jpg",
+  "date": "2026-12-15",
+  "annee": 1250,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "villars-change-de-route",
+  "titre": "Villars change de route",
+  "chapeau": "En juillet 1712, Louis XIV demande au maréchal de Villars de secourir Landrecies. Villars change de direction et marche sur Denain, où passe le ravitaillement de l’armée qui assiège la ville. Deux ans plus tard, le prince Eugène et lui signeront la paix.",
+  "image": "data/histoire/images/villars-change-de-route.jpg",
+  "date": "2026-12-15",
+  "annee": 1712,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "emmett-reste-en-vie",
+  "titre": "Emmett Dalton reste en vie",
+  "chapeau": "Le 5 octobre 1892, trois frères Dalton entrent à Coffeyville avec deux compagnons. Ils visent les deux banques de cette ville du Kansas. Emmett est le seul des cinq à sortir vivant de la fusillade. Il doit désormais répondre de ce qui s’est passé pendant ces quelques minutes.",
+  "image": "data/histoire/images/emmett-reste-en-vie.jpg",
+  "date": "2026-12-15",
+  "annee": 1892,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "lannes-quitte-essling",
+  "titre": "Lannes quitte Essling",
+  "chapeau": "En mai 1809, Jean Lannes écrit à sa femme pour la rassurer. Deux semaines plus tard, un boulet le frappe près d’Essling. Pendant que Louise prend la route, le maréchal doit d’abord repasser un fleuve dont les ponts viennent de céder.",
+  "image": "data/histoire/images/lannes-quitte-essling.jpg",
+  "date": "2026-12-15",
+  "annee": 1809,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "gustave-iii-au-bal",
+  "titre": "Gustave III descend au bal",
+  "chapeau": "Un billet supplie Gustave III de renoncer au bal masqué du 16 mars 1792. Le roi de Suède descend tout de même dans la salle de l’Opéra de Stockholm. Blessé au milieu des danseurs, il a encore treize jours pour confier le gouvernement de son royaume.",
+  "image": "data/histoire/images/gustave-iii-au-bal.jpg",
+  "date": "2026-12-15",
+  "annee": 1792,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "duc-de-berry-ne-rentre-pas",
+  "titre": "Berry ne regagne pas sa loge",
+  "chapeau": "Le 13 février 1820, Louis-Pierre Louvel frappe le duc de Berry à la sortie de l’Opéra. Les juges cherchent des complices et le gouvernement vacille. Sept mois plus tard, Marie-Caroline fait entrer des témoins dans sa chambre aux Tuileries pour constater la naissance d’un fils.",
+  "image": "data/histoire/images/duc-de-berry-ne-rentre-pas.jpg",
+  "date": "2026-12-15",
+  "annee": 1820,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "ney-sort-du-luxembourg",
+  "titre": "Ney sort du Luxembourg",
+  "chapeau": "Chargé d’arrêter Napoléon en mars 1815, le maréchal Ney rallie l’empereur à Lons-le-Saunier. Après Waterloo, il comparaît devant les pairs. Quand ses avocats ne peuvent plus invoquer la convention qui pourrait le protéger, Ney sort de son chapeau un papier plié.",
+  "image": "data/histoire/images/ney-sort-du-luxembourg.jpg",
+  "date": "2026-12-15",
+  "annee": 1815,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "trocadero-avant-laube",
+  "titre": "Le Trocadéro avant l’aube",
+  "chapeau": "En 1823, les Cortès espagnoles se replient sur Cadix avec Ferdinand VII. Quand l’armée du duc d’Angoulême prend le Trocadéro, la ville résiste encore un mois. Le roi quitte finalement Cadix après avoir promis un pardon que ses premières décisions remettent en cause.",
+  "image": "data/histoire/images/trocadero-avant-laube.jpg",
+  "date": "2026-12-15",
+  "annee": 1823,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "atahualpa-reste-prisonnier",
+  "titre": "Atahualpa reste prisonnier",
+  "chapeau": "À Cajamarca, Atahualpa vient de vaincre son frère quand Francisco Pizarro le fait prisonnier. L’Inca mobilise ses messagers pour réunir une rançon. Les Espagnols se partagent le métal et le gardent sous les verrous.",
+  "image": "data/histoire/images/atahualpa-reste-prisonnier.jpg",
+  "date": "2026-12-15",
+  "annee": 1533,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "macarthur-rentre-sans-commandement",
+  "titre": "MacArthur rentre sans commandement",
+  "chapeau": "Douglas MacArthur avait signé la capitulation du Japon pour les Alliés. Six ans plus tard, sa conduite de la guerre de Corée l’opposa à Harry Truman. Il apprit sa destitution pendant un déjeuner à Tokyo, avant de défendre ses choix devant le Congrès.",
+  "image": "data/histoire/images/macarthur-rentre-sans-commandement.jpg",
+  "date": "2026-12-15",
+  "annee": 1951,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "paul-morand-vevey",
+  "titre": "Paul Morand écrit de Vevey",
+  "chapeau": "Révoqué à la Libération pour son service sous Vichy, Paul Morand resta en Suisse. À Vevey, il écrivit un roman sur un Espagnol rallié à Napoléon et renoua par lettres avec les écrivains français. Son retour à Paris prit une autre mesure quand il brigua un fauteuil à l’Académie.",
+  "image": "data/histoire/images/paul-morand-vevey.jpg",
+  "date": "2026-12-15",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "gorbatchev-reykjavik",
+  "titre": "Gorbatchev reprend ses papiers",
+  "chapeau": "En octobre 1986, Mikhaïl Gorbatchev proposa à Ronald Reagan des réductions d’armes que les deux pays peinaient à négocier. À Reykjavik, les dirigeants allèrent jusqu’à envisager la fin de leurs arsenaux nucléaires. Ils quittèrent la maison Höfði sans avoir signé.",
+  "image": "data/histoire/images/gorbatchev-reykjavik.jpg",
+  "date": "2026-12-15",
+  "annee": 1986,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "senghor-dakar-1966",
+  "titre": "Senghor ouvre les portes de Dakar",
+  "chapeau": "En 1966, Léopold Sédar Senghor et Alioune Diop réunirent à Dakar des artistes et des œuvres venus d’Afrique et de ses diasporas. La négritude, que le président sénégalais avait défendue dans ses livres, allait se discuter à l’Assemblée et se donner à voir au musée, au théâtre et dans les rues.",
+  "image": "data/histoire/images/senghor-dakar-1966.jpg",
+  "date": "2026-12-15",
+  "annee": 1966,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "galard-soigner-dien-bien-phu",
+  "titre": "Geneviève de Galard reste auprès des blessés",
+  "chapeau": "Bloquée à Diên Biên Phu par l’immobilisation de son avion sanitaire, Geneviève de Galard rejoignit l’hôpital de campagne. Elle continua de soigner les blessés après la chute du camp le 7 mai 1954. Quand elle repartit enfin, des journalistes l’attendaient à Hanoï.",
+  "image": "data/histoire/images/galard-soigner-dien-bien-phu.jpg",
+  "date": "2026-12-15",
+  "annee": 1954,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "marie-van-zandt-lakme",
+  "titre": "Marie Van Zandt, la voix de Lakmé",
+  "chapeau": "Marie Van Zandt avait fait ses débuts parisiens dans Mignon quand l’Opéra-Comique chercha une œuvre pour la garder dans sa troupe. Léo Delibes lui écrivit Lakmé. En 1892, à New York, le public lui demanda de reprendre l’air des clochettes.",
+  "image": "data/histoire/images/marie-van-zandt-lakme.jpg",
+  "date": "2026-12-15",
+  "annee": 1883,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "bernstein-devant-les-cameras",
+  "titre": "Bernstein fait chanter la salle",
+  "chapeau": "En janvier 1958, Leonard Bernstein demanda aux enfants venus à Carnegie Hall de lui répondre en chantant du Rossini. Les caméras de CBS tournaient. De cette première émission à une improvisation sur Pluton quatorze ans plus tard, le chef fit du concert télévisé un endroit où l’on pouvait apprendre à écouter.",
+  "image": "data/histoire/images/bernstein-devant-les-cameras.jpg",
+  "date": "2026-12-15",
+  "annee": 1958,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "astrid-rentre-en-belgique",
+  "titre": "Le train d’Astrid",
+  "chapeau": "En août 1935, la reine Astrid mourut dans un accident de voiture près de Küssnacht. À Lucerne, des personnes se rassemblèrent au départ du train qui devait ramener en Belgique la jeune reine dont l’appel aux dons avait circulé dans le pays quelques mois plus tôt.",
+  "image": "data/histoire/images/astrid-rentre-en-belgique.jpg",
+  "date": "2026-12-15",
+  "annee": 1935,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "bonaparte-quitte-ham",
+  "titre": "Bonaparte quitte le fort",
+  "chapeau": "En mai 1846, Louis-Napoléon Bonaparte s’évada du fort de Ham, où il purgeait une peine de prison à vie. Son médecin Henri Conneau resta pour répondre de son absence. Leurs chemins se séparèrent entre un tribunal de la Somme et une adresse à Londres.",
+  "image": "data/histoire/images/bonaparte-quitte-ham.png",
+  "date": "2026-12-15",
+  "annee": 1846,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "yalta-promesse-pologne",
+  "titre": "Yalta, la promesse faite aux Polonais",
+  "chapeau": "À Yalta, en février 1945, Roosevelt, Churchill et Staline s’accordèrent sur la formation d’un nouveau gouvernement polonais et la promesse d’élections libres. Le récit suit cet engagement de la salle du palais de Livadia aux bureaux de vote de janvier 1947.",
+  "image": "data/histoire/images/yalta-promesse-pologne.jpg",
+  "date": "2026-12-15",
+  "annee": 1945,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "lady-chatterley-jury",
+  "titre": "Lady Chatterley devant le jury",
+  "chapeau": "En 1960, Penguin voulut vendre le texte intégral de L’Amant de Lady Chatterley en livre de poche. À Londres, douze jurés lurent le roman de D. H. Lawrence avant de décider si l’éditeur pouvait le mettre en vente.",
+  "image": "data/histoire/images/lady-chatterley-jury.png",
+  "date": "2026-12-15",
+  "annee": 1960,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "dernier-clou-promontory",
+  "titre": "Le dernier clou de Promontory",
+  "chapeau": "En mai 1869, deux compagnies joignirent leurs rails dans l’Utah. Le reporter Albert Richardson prit la route de New York à San Francisco et découvrit ce que la nouvelle voie changeait, du bac du Missouri aux wagons-lits de la Sierra.",
+  "image": "data/histoire/images/dernier-clou-promontory.jpg",
+  "date": "2026-12-15",
+  "annee": 1869,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "lepeletier-pantheon",
+  "titre": "Lepeletier porté au Panthéon",
+  "chapeau": "Assassiné au Palais-Royal après avoir voté la mort de Louis XVI, le député de l’Yonne fut porté au Panthéon par un cortège national. Son frère Félix y annonça que le dernier projet de Lepeletier, consacré à l’éducation, serait rendu public.",
+  "image": "data/histoire/images/lepeletier-pantheon.jpg",
+  "date": "2026-12-15",
+  "annee": 1793,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "fachoda-deux-drapeaux",
+  "titre": "Deux drapeaux à Fachoda",
+  "chapeau": "Sur le Nil Blanc, en septembre 1898, Jean-Baptiste Marchand et Herbert Kitchener se serrèrent la main, puis tinrent chacun leur poste. Deux mois plus tard, Paris dut décider si la présence française à Fachoda valait une guerre avec Londres.",
+  "image": "data/histoire/images/fachoda-deux-drapeaux.jpg",
+  "date": "2026-12-15",
+  "annee": 1898,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
   "id": "colette-banc-presse",
   "titre": "Colette au banc de presse",
   "chapeau": "Pendant la Grande Guerre, Colette partagea les repas d’une famille à Verdun et raconta le retour d’un blessé. En 1921, au procès Landru, la reporter du Matin scruta les gestes d’un homme que tout le monde croyait reconnaître.",
@@ -17,7 +977,7 @@
   "date": "2026-12-15",
   "annee": 1965,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 8
  },
  {
   "id": "rossini-barbier-siffle",
@@ -1232,12 +2192,12 @@
  {
   "id": "jules-grevy-message-demission",
   "titre": "Le dernier message de Jules Grévy",
-  "chapeau": "Mis en difficulté par l’affaire des décorations, Jules Grévy promit un message aux deux chambres. Le 1er décembre 1887, les ministres arrivèrent les mains vides. Députés et sénateurs fixèrent l’heure à laquelle ils l’attendraient de nouveau.",
+  "chapeau": "Deux lettres remplacées dans une enquête sur la Légion d’honneur mettent en cause Daniel Wilson, le gendre de Jules Grévy. En décembre 1887, les chambres attendent la démission du président. L’instruction visant Wilson se poursuit après son départ.",
   "image": "data/histoire/images/jules-grevy-message-demission.jpg",
   "date": "2026-12-11",
   "annee": 1887,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "marie-suize-garde-pantalon",
@@ -1592,12 +2552,12 @@
  {
   "id": "amalia-rodrigues-new-york",
   "titre": "Amália Rodrigues chante à Manhattan",
-  "chapeau": "En 1952, Amália Rodrigues chanta ses fados dans un cabaret new-yorkais et essaya un succès de Rosemary Clooney. Deux ans plus tard, son premier album américain proposait Coimbra en portugais et en anglais.",
+  "chapeau": "Amália Rodrigues commença dans les maisons de fado de Lisbonne et grava ses premiers disques au Brésil. À Manhattan, il lui fallut chanter devant des gens qui ignoraient le portugais. Le succès de Coimbra lui ouvrit un nouveau public, auquel elle fit bientôt entendre les poètes de sa langue.",
   "image": "data/histoire/images/amalia-rodrigues-new-york.jpg",
   "date": "2026-12-11",
   "annee": 1952,
   "epoque": "xxe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "jenny-marx-a-soho",
@@ -2502,12 +3462,12 @@
  {
   "id": "suchet-secours-montagne-pelee",
   "titre": "Le Suchet porte secours après l’éruption de la montagne Pelée",
-  "chapeau": "Le 8 mai 1902, le mécanicien Georges Goldstein démontait des pièces du Suchet quand il apprit que Saint-Pierre brûlait. Le croiseur repartit vers la ville, recueillit des blessés dans la rade et participa à l’évacuation des villages de la côte.",
+  "chapeau": "Le 3 mai 1902, Délice Delmond-Bebet écrit à son frère que la cendre tombe sur Saint-Pierre. Cinq jours plus tard, la montagne Pelée détruit la ville. Le croiseur Suchet revient chercher des survivants dans la rade et le long des côtes de la Martinique.",
   "image": "data/histoire/images/suchet-secours-montagne-pelee.jpg",
   "date": "2026-12-11",
   "annee": 1902,
   "epoque": "xixe",
-  "minutes": 6
+  "minutes": 8
  },
  {
   "id": "sylphide-vol-taglioni",
@@ -5002,17 +5962,17 @@
  {
   "id": "antonio-gramsci",
   "titre": "Gramsci, penser derrière les barreaux",
-  "chapeau": "En 1926, le régime de Mussolini arrête un député communiste sarde, petit, bossu et malade. Condamné à plus de vingt ans, il remplit en prison des cahiers qui deviendront célèbres dans le monde entier.",
+  "chapeau": "À Turin, Antonio Gramsci avait écrit pour des ouvriers qui élisaient leurs délégués dans les usines. En prison, il reprit la question qui l’occupait depuis leurs grèves. Comment une classe obtient-elle que d’autres la suivent ? Sa belle-sœur Tatiana sauva les cahiers où il chercha une réponse.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/L%27Ordine_Nuovo_1920.jpg",
   "date": "2026-12-05",
   "annee": 1926,
   "epoque": "xxe",
-  "minutes": 8
+  "minutes": 6
  },
  {
   "id": "entree-etats-unis-guerre-1917",
   "titre": "Quand l'Amérique renonça à la neutralité",
-  "chapeau": "En avril 1917, le président Wilson, réélu pour avoir tenu son pays hors de la guerre, demande au Congrès de la déclarer à l’Allemagne. Entre-temps, il y a eu des sous-marins, un télégramme intercepté qui proposait au Mexique de reconquérir le Texas et une révolution en Russie.",
+  "chapeau": "En 1917, l’Allemagne relance ses attaques sous-marines et propose une alliance au Mexique si Washington entre en guerre. Réélu quelques mois plus tôt, Woodrow Wilson demande au Congrès de déclarer la guerre. La Chambre débat jusque dans la nuit du 5 au 6 avril.",
   "image": "data/histoire/images/entree-etats-unis-guerre-1917.jpg",
   "date": "2026-12-05",
   "annee": 1917,
@@ -5102,7 +6062,7 @@
  {
   "id": "madeleine-malraux",
   "titre": "Madeleine Malraux, pianiste entre deux frères",
-  "chapeau": "Premier prix de piano à Paris, veuve à trente et un ans d'un résistant mort en déportation, elle épouse en 1948 le demi-frère de son mari, André Malraux. Son histoire dit aussi quelque chose du siècle tourmenté qui l'a façonnée.",
+  "chapeau": "Madeleine Lioux obtient son premier prix de piano en 1934. La guerre lui prend Roland Malraux, le père de son fils. Elle épouse ensuite André, le demi-frère de Roland, et accompagne le ministre à la Maison-Blanche. Dix ans après cette soirée, elle donne un récital en soliste à New York.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Malraux_Dinner_-_President_and_First_Lady%2C_Mme._Malraux%2C_and_Isaac_Stern%2C_11_May_1962.jpg",
   "date": "2026-12-05",
   "annee": 1948,
@@ -5492,12 +6452,12 @@
  {
   "id": "avicenne",
   "titre": "Avicenne, le prince des médecins",
-  "chapeau": "Né près de Boukhara en 980, Ibn Sina soigne un émir alors qu’il est encore un jeune prodige. Il devient ministre, échappe à des soldats qui veulent sa mort et écrit un livre de médecine que l’Europe étudiera pendant cinq siècles.",
+  "chapeau": "À Hamadan, Ibn Sina passe ses journées auprès de l’émir. Le soir, ses élèves se relaient pour lire ses livres à voix haute. L’un d’eux suit le médecin d’une cour à l’autre et raconte comment s’écrit le *Canon*, bientôt recopié bien au-delà de l’Iran.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/23/Avicenna_canon_1597.jpg",
   "date": "2026-12-05",
   "annee": 1020,
   "epoque": "moyen-age",
-  "minutes": 8
+  "minutes": 6
  },
  {
   "id": "bal-beistegui-venise-1951",
@@ -5841,13 +6801,13 @@
  },
  {
   "id": "mary-baker-eddy",
-  "titre": "Mary Baker Eddy, guérir par la pensée",
-  "chapeau": "En 1866, une femme malade glisse sur la glace près de Boston. Neuf ans plus tard, elle publie un livre qui affirme que la maladie est une erreur de la pensée. Elle fonde ensuite la Science chrétienne, une Église américaine qui soigne par la prière. Mais le récit de sa guérison miraculeuse a été contesté par son propre médecin.",
+  "titre": "Mary Baker Eddy fonde son Église",
+  "chapeau": "Après une chute sur la glace en 1866, Mary Baker demande de l’aide à un ancien patient de son guérisseur. Elle fera plus tard de cet accident le point de départ de la Science chrétienne. Entre les deux récits, elle écrit un livre et bâtit une Église.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/6/68/Mary_Baker_Eddy.jpg",
   "date": "2026-12-05",
   "annee": 1866,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 6
  },
  {
   "id": "nuage-tchernobyl-1986",
@@ -6321,13 +7281,13 @@
  },
  {
   "id": "petain-senile-proces-1945",
-  "titre": "Pétain jouait-il au vieillard ?",
-  "chapeau": "À l'été 1945, un maréchal de 89 ans est jugé pour avoir gouverné la France sous l'occupation allemande. Il se tait, paraît sourd, semble parfois absent. Vieillard dépassé, ou accusé qui joue son rôle ? Les journaux de l'époque racontent un procès où l'âge de Pétain revient sans cesse.",
+  "titre": "Le silence de Pétain",
+  "chapeau": "En juillet 1945, à 89 ans, Philippe Pétain lit une déclaration devant la Haute Cour, puis refuse de répondre. Son silence et ses réactions divisent ceux qui l’observent. Pour juger ce qu’il a fait à Vichy, la cour entend les témoins et revient aux actes signés pendant l’Occupation.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Marshal_Petain_LCCN2014708508.jpg",
   "date": "2026-12-05",
   "annee": 1945,
   "epoque": "xxe",
-  "minutes": 8
+  "minutes": 6
  },
  {
   "id": "preparatifs-debarquement-1944",
@@ -6382,12 +7342,12 @@
  {
   "id": "brazzaville-1940",
   "titre": "Brazzaville, capitale de la France libre",
-  "chapeau": "À l’automne 1940, la France est vaincue et occupée. Le général de Gaulle, qui refuse la défaite, n’a qu’un bureau à Londres. Il lui faut un morceau de France à lui. Il le trouve au cœur de l’Afrique, sur les bords du fleuve Congo. Brazzaville devient, pendant quelques années, la capitale de la France qui continue la guerre.",
+  "chapeau": "À la fin d’août 1940, des tirailleurs et des officiers font basculer Brazzaville dans le camp de la France libre. Deux mois plus tard, le journal officiel de la ville publie les décisions de Charles de Gaulle pour gouverner les territoires ralliés.",
   "image": "data/histoire/images/brazzaville-1940.jpg",
   "date": "2026-12-05",
   "annee": 1940,
   "epoque": "xxe",
-  "minutes": 9
+  "minutes": 6
  },
  {
   "id": "gaekwar-baroda-durbar-1911",
@@ -6612,12 +7572,12 @@
  {
   "id": "chevalier-bayard",
   "titre": "Bayard, sans peur et sans reproche",
-  "chapeau": "Au printemps 1524, sur une route du Piémont, un capitaine français est touché à mort par une balle d’arquebuse. Ses adversaires eux-mêmes font son éloge. Il s’appelle Pierre Terrail, seigneur de Bayard ; de son vivant déjà, on le surnomme « le chevalier sans peur et sans reproche ».",
+  "chapeau": "Le nom de Bayard circulait déjà dans les chansons après la défense de Mézières. Après sa mort, deux livres en firent le chevalier que l’on connaît. De Brescia à Marignan, les récits de ses compagnons et les lettres de son temps permettent de suivre la naissance de cette réputation.",
   "image": "data/histoire/images/chevalier-bayard.jpg",
   "date": "2026-12-05",
   "annee": 1515,
   "epoque": "temps-modernes",
-  "minutes": 8
+  "minutes": 6
  },
  {
   "id": "jeunesse-proust",
@@ -6751,13 +7711,13 @@
  },
  {
   "id": "shakespeare-retraite",
-  "titre": "Shakespeare et son deuxième meilleur lit",
-  "chapeau": "Vers 1613, selon les historiens, l'auteur le plus joué de Londres s'éloigne de la scène à près de cinquante ans et rentre dans sa petite ville natale. Maison à Londres, querelle de clôtures, testament au « deuxième meilleur lit » : ses dernières années, racontées d'après les rares documents de l'époque et replacées dans leur contexte.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Shakespeare_signature_6.JPG",
+  "titre": "Shakespeare, de Blackfriars à Stratford",
+  "chapeau": "On date souvent la retraite de Shakespeare de La Tempête, jouée quand il avait quarante-sept ans. Deux ans plus tard, il achète encore une maison à Londres. Les actes de vente, les dernières pièces et son testament permettent de suivre ses allers-retours.",
+  "image": "data/histoire/images/shakespeare-retraite.jpg",
   "date": "2026-12-05",
   "annee": 1613,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 6
  },
  {
   "id": "claude-des-armoises",
@@ -6951,13 +7911,13 @@
  },
  {
   "id": "harding-kerrigan-1994",
-  "titre": "Tonya Harding et le coup de matraque",
-  "chapeau": "Le 6 janvier 1994, à Detroit, la favorite du patinage américain est frappée à la jambe à la veille de sa qualification olympique. L’enquête mène à l’entourage de sa rivale, Tonya Harding.",
+  "titre": "Harding et Kerrigan, le duel de Lillehammer",
+  "chapeau": "Frappée à la jambe à Detroit, Nancy Kerrigan manque les championnats américains. Six semaines plus tard, elle retrouve Tonya Harding sur la glace olympique. À leur retour, le tribunal et la fédération se prononcent sur des faits différents.",
   "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Tonya_harding_mac_club_1994_crop.jpg",
   "date": "2026-12-05",
   "annee": 1994,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 6
  },
  {
   "id": "hypatie-alexandrie",
@@ -7121,13 +8081,13 @@
  },
  {
   "id": "louis-viii",
-  "titre": "Louis VIII, un roi de France à Londres",
-  "chapeau": "En 1216, un prince français entre dans Londres, appelé par les barons anglais contre leur roi. Dix ans plus tard, devenu Louis VIII, il a chassé les Anglais de l'Ouest et atteint la Méditerranée, avant de mourir à trente-neuf ans. Ce roi oublié, pris entre Philippe Auguste et Saint Louis, est raconté ici par les chroniqueurs de son temps.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/f/ff/Louis_VIII_a_londres_02.jpg",
+  "titre": "Louis VIII, l’expédition d’Angleterre",
+  "chapeau": "Appelé par les barons révoltés contre Jean sans Terre, Louis débarqua en Angleterre et entra dans Londres en 1216. La mort de Jean, le sacre d’Henri III et la perte des renforts venus de France l’obligèrent à négocier son départ.",
+  "image": "data/histoire/images/apercu/louis-viii.jpg",
   "date": "2026-12-05",
-  "annee": 1223,
+  "annee": 1216,
   "epoque": "moyen-age",
-  "minutes": 10
+  "minutes": 6
  },
  {
   "id": "perkin-warbeck",
@@ -7172,12 +8132,12 @@
  {
   "id": "assassinat-sadi-carnot",
   "titre": "Qui a tué le président Carnot ?",
-  "chapeau": "Le 24 juin 1894, au milieu d’une ville en fête, un garçon boulanger italien de vingt ans poignarde le président de la République. On y découvre qui étaient Sadi Carnot et Caserio, et pourquoi la peur des anarchistes hantait alors la France.",
+  "chapeau": "Le 24 juin 1894, Sadi Carnot est assassiné à Lyon à la sortie d’un banquet. Sa mort ouvre une succession à Versailles et déclenche à Lyon des violences contre les habitants italiens. En août, la cour d’assises juge Sante Caserio.",
   "image": "data/histoire/images/assassinat-sadi-carnot.jpg",
   "date": "2026-12-05",
   "annee": 1894,
   "epoque": "xixe",
-  "minutes": 8
+  "minutes": 6
  },
  {
   "id": "cartouche-1721",
@@ -7241,13 +8201,13 @@
  },
  {
   "id": "arrestation-jean-moulin-caluire",
-  "titre": "Qui a trahi Jean Moulin ?",
-  "chapeau": "Le 21 juin 1943, la police allemande arrête dans une maison de Caluire, près de Lyon, Jean Moulin. C’est l’homme que de Gaulle a chargé d’unir la Résistance. Un seul participant s’enfuit, René Hardy. Jugé deux fois pour trahison, deux fois acquitté, il reste aux yeux des rescapés de Caluire le principal suspect d’une énigme jamais résolue.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Moulin_Harcourt_1937.jpg",
+  "titre": "Caluire, l’arrestation de Jean Moulin",
+  "chapeau": "Le 21 juin 1943, la police allemande arrête Jean Moulin et plusieurs résistants chez le docteur Dugoujon, près de Lyon. René Hardy s’échappe. Une enquête clandestine, puis deux procès, tentent de comprendre comment les policiers ont appris où se tenait la réunion.",
+  "image": "data/histoire/images/arrestation-jean-moulin-caluire.jpg",
   "date": "2026-12-05",
   "annee": 1943,
   "epoque": "xxe",
-  "minutes": 8
+  "minutes": 6
  },
  {
   "id": "carrier-noyades-nantes",

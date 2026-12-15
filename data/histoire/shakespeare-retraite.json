@@ -1,163 +1,243 @@
 {
- "id": "shakespeare-retraite",
- "titre": "Shakespeare et son deuxième meilleur lit",
- "chapeau": "Vers 1613, selon les historiens, l'auteur le plus joué de Londres s'éloigne de la scène à près de cinquante ans et rentre dans sa petite ville natale. Maison à Londres, querelle de clôtures, testament au « deuxième meilleur lit » : ses dernières années, racontées d'après les rares documents de l'époque et replacées dans leur contexte.",
- "annee": 1613,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/Shakespeare_signature_6.JPG",
-  "page": "https://commons.wikimedia.org/wiki/File:Shakespeare_signature_6.JPG",
-  "credit": "Signature de William Shakespeare, troisième page de son testament, 1616 (reproduction de 1899 retouchée par Tom Reedy), Wikimedia Commons",
-  "licence": "Domaine public",
-  "alt": "Signature manuscrite à l'encre brune, « William Shakspeare », tracée d'une main irrégulière sur un papier jauni."
- },
- "methode": "Les faits du récit viennent de documents d'époque lus dans leurs éditions numérisées : le testament de 1616 (transcription intégrale de 1851), le journal du greffier Thomas Greene (1614-1615), le passage de La Tempête dans le Premier Folio de 1623, ainsi que deux témoignages tardifs présentés comme tels, le carnet du pasteur John Ward (vers 1662) et la biographie de Nicholas Rowe (1709). Le contexte général s'appuie sur des connaissances de référence. L'achat de Blackfriars et l'incendie du Globe sont résumés d'après l'érudit Halliwell-Phillipps (1887).",
- "sections": [
-  {
-   "titre": "Shakespeare, auteur célèbre de Londres, garde sa famille à Stratford",
-   "paragraphes": [
-    "Shakespeare naquit à Stratford-upon-Avon, petite ville du centre de l'Angleterre, en avril 1564, fils d'un gantier devenu notable. Vers vingt ans, il partit pour Londres, où il devint acteur, puis auteur, puis actionnaire de sa troupe, et en vingt ans il écrivit près de quarante pièces, de Roméo et Juliette à Hamlet.",
-    "Sa femme, épousée en 1582, restait à Stratford avec les enfants. Leur fils unique mourut en 1596, à onze ans, et il ne resta que deux filles : Susanna, mariée à un médecin réputé, et Judith, la cadette. Avec l'argent de Londres, Shakespeare acheta en 1597 New Place, l'une des plus grandes maisons de la ville, puis des terres et des rentes autour de Stratford. Il y finirait ses jours.",
-    "Vers 1611, à quarante-sept ans, il fit jouer La Tempête. Dans la pièce, un magicien exilé sur une île renonce à tous ses pouvoirs et promet de briser son bâton et de noyer son livre. Après cette pièce, Shakespeare n'écrivit plus seul : il coécrivit encore deux ou trois œuvres avec un auteur plus jeune, qui prit sa relève. Entre 1611 et 1614, il passa ainsi peu à peu de Londres à Stratford, sans geste d'adieu."
-   ]
+  "id": "shakespeare-retraite",
+  "titre": "Shakespeare, de Blackfriars à Stratford",
+  "annee": 1613,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "chapeau": "On date souvent la retraite de Shakespeare de La Tempête, jouée quand il avait quarante-sept ans. Deux ans plus tard, il achète encore une maison à Londres. Les actes de vente, les dernières pièces et son testament permettent de suivre ses allers-retours.",
+  "image": {
+    "url": "data/histoire/images/shakespeare-retraite.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Title_Page_-_Shakespeare_First_Folio_(1623),_title_page_-_BL.jpg",
+    "credit": "Page de titre du Premier Folio, Londres, 1623. Portrait gravé par Martin Droeshout. British Library, image 054772, via Wikimedia Commons.",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Portrait gravé de Shakespeare, en pourpoint et col blanc, sous le titre du Premier Folio de 1623."
   },
-  {
-   "titre": "Le Globe brûle, et Shakespeare garde un pied à Londres",
-   "paragraphes": [
-    "Pourtant, il gardait un pied à Londres. En mars 1613, il acheta une maison près du théâtre couvert de Blackfriars, que sa troupe utilisait l'hiver, pour cent quarante livres, dont soixante restaient en hypothèque. Elle lui servait de pied-à-terre quand ses affaires l'appelaient à Londres, et c'était aussi un bon placement.",
-    "Le 29 juin 1613, pendant une représentation, un coup de canon tiré pour le spectacle enflamma le toit de chaume du Globe. Le grand théâtre de la troupe brûla entièrement, sans faire de victime. On le reconstruirait, et Shakespeare n'était pas là ce jour-là : il était sans doute déjà à Stratford."
-   ]
-  },
-  {
-   "titre": "À Stratford, Shakespeare s'inquiète de la clôture de Welcombe",
-   "paragraphes": [
-    "À Stratford, Shakespeare vivait en propriétaire, et il touchait une part des dîmes, un impôt sur les récoltes, autour du hameau de Welcombe. En 1614, de riches propriétaires voulurent enclore ces champs, c'est-à-dire entourer de haies des terres cultivées en commun pour y mettre des moutons, plus rentables. Pour les petits paysans, c'était la ruine, et pour la ville, des revenus en moins.",
-    "Le 17 novembre 1614, Thomas Greene, le greffier de la ville, c'est-à-dire son principal administrateur, apprit que son cousin Shakespeare était arrivé la veille en ville, et il alla le voir pour savoir comment il allait. Le retraité, qui venait de Londres, voyageait donc encore. Shakespeare lui rapporta ce que les promoteurs lui avaient promis : ils n'iraient pas plus loin qu'un certain buisson, et ne feraient rien avant d'avoir arpenté le terrain en avril. Avec son gendre, il pensait qu'il ne se ferait rien du tout.",
-    "En septembre 1615, la querelle durait encore. Shakespeare, qui vivait en partie des dîmes, craignait de perdre ses revenus et se rangeait sans doute du côté des opposants."
-   ]
-  },
-  {
-   "titre": "Shakespeare corrige son testament et lègue à sa femme son deuxième meilleur lit",
-   "paragraphes": [
-    "En janvier 1616, à cinquante et un ans, Shakespeare fit rédiger son testament. En février, sa fille Judith s'était mariée, et la question de sa dot avait sans doute pesé. Le 25 mars, il le fit relire et corriger : janvier fut barré et remplacé par mars. Il s'y disait « en parfaite santé et mémoire, Dieu soit loué », et il signa trois fois, au bas de chaque page ; sur la dernière feuille, l'écriture était hésitante.",
-    "Judith reçut de l'argent, en deux parts, et une grande coupe en argent doré. Les pauvres de Stratford eurent leur part, et trois anciens camarades de troupe, chacun de quoi acheter une bague souvenir. L'essentiel alla à Susanna : New Place, les maisons, les terres et la maison londonienne de Blackfriars, qu'elle devait transmettre à son premier fils, puis aux suivants, jusqu'au septième. Shakespeare voulait fonder une lignée.",
-    "Pour sa femme, il n'écrivit qu'une ligne, ajoutée entre deux autres : « Je donne à ma femme mon deuxième meilleur lit, avec ses garnitures. » Le meilleur lit était souvent réservé aux invités ; le deuxième meilleur était donc sans doute celui du couple, où ils dormaient chaque nuit, et ce legs était plus tendre que méprisant. La loi, de toute façon, garantissait une part à la veuve.",
-    "Shakespeare mourut le 23 avril 1616. Une fièvre l'emporta, quatre semaines à peine après le testament, dont les mains hésitantes disaient déjà un homme fragile. On l'enterra dans le chœur de l'église de la Sainte-Trinité de Stratford, et sur la dalle quatre vers maudissent quiconque déplacera ses os."
-   ]
-  },
-  {
-   "titre": "Deux amis publient les pièces de Shakespeare, mais sa lignée s'éteint",
-   "paragraphes": [
-    "Sept ans après sa mort, en 1623, deux des trois camarades de la bague publièrent ses pièces. Ils les réunirent dans un gros volume, le Premier Folio, et sans eux La Tempête, Macbeth ou Jules César auraient sans doute été perdues.",
-    "Le rêve de lignée échoua : sa petite-fille mourut sans enfant en 1670, et New Place fut démolie au XVIIIe siècle.",
-    "Sa retraite a pourtant fixé une image durable, celle de l'artiste qui fait fortune, puis rentre au pays. Le vrai retraité était moins tranquille : il voyageait, il achetait, il défendait ses revenus. Le plus grand auteur de langue anglaise avait fini propriétaire de province, soucieux de ses champs, de sa fille cadette et de ses lits."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Le document central est le testament de 1616, conservé aux Archives nationales britanniques, lu ici dans la transcription intégrale publiée en 1851 par l'érudit James Orchard Halliwell, qui reproduit les ratures et ajouts. Il est de la main d'un clerc ; seules les trois signatures sont de Shakespeare.",
-    "Le journal de Thomas Greene (1614-1615) est un témoignage direct, mais très bref et parfois ambigu ; il est lu dans les extraits publiés par Halliwell-Phillipps en 1887. L'achat de Blackfriars et l'incendie du Globe sont résumés d'après le même ouvrage.",
-    "Le carnet de John Ward (vers 1662) et la biographie de Nicholas Rowe (1709) sont tardifs et rapportent des traditions orales : ils sont présentés comme tels. Le passage de La Tempête est lu dans le fac-similé du Premier Folio de 1623.",
-    "Aucun document ne donne la date exacte du retour à Stratford. L'âge de quarante-sept ans correspond à La Tempête, vers 1611, pas à un acte officiel de départ.",
-    "Ce que le récit ne détaille pas : des lecteurs ont vu, deux siècles plus tard, dans le magicien de La Tempête les adieux de Shakespeare à la scène, mais rien ne dit qu'il pensait à lui-même ; le magicien promet de « noyer mon livre » ; le greffier note que « mon cousin Shakespeare » est arrivé « hier », et que Shakespeare et son gendre pensent « qu'il ne se fera rien du tout » ; Judith reçoit 150 livres, puis 150 autres si elle ou un enfant est encore en vie trois ans plus tard ; les pauvres de Stratford reçoivent dix livres ; le prêteur d'argent John Combe aurait demandé au poète son épitaphe de son vivant, et Shakespeare aurait improvisé quatre vers : « Dix pour cent gît ici enterré », jouant sur le taux d'intérêt de Combe, qui ne le lui aurait jamais pardonné, pourtant le testament lègue l'épée de Shakespeare à un neveu de Combe ; la fièvre fut sans doute attrapée après une joyeuse réunion où il aurait trop bu avec deux autres auteurs ; un siècle plus tard, on résume sa retraite ainsi : « l'aisance, la retraite et la conversation de ses amis » ; on dit même qu'il fournissait encore deux pièces par an aux théâtres."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Ce qui suit a été déduit logiquement pour écrire le récit.",
-    "– Shakespeare quitte Londres peu à peu entre 1611 et 1614. Raisonnement : il cesse d'écrire seul, garde un pied-à-terre en 1613, puis réside à Stratford. Appui : La Tempête vers 1611, la maison de Blackfriars en mars 1613, la visite de Greene en novembre 1614.\n– La maison de Blackfriars est à la fois un pied-à-terre et un placement. Raisonnement : un homme qui se retire n'achète pas un logement dans la capitale sans raison, et sa troupe y joue l'hiver. Appui : la proximité du théâtre de Blackfriars et l'argent investi (140 livres).\n– Shakespeare craint la clôture de Welcombe pour ses revenus et se range du côté des opposants. Raisonnement : il touche des dîmes, que la clôture ferait baisser, et il s'informe de l'affaire. Appui : sa discussion avec Greene et son gendre, et l'attitude du reste de la ville.\n– Shakespeare est mort d'une fièvre après une courte maladie. Raisonnement : une fièvre est plausible après une écriture hésitante au testament et une mort rapide. Appui : la correction du 25 mars, la mort du 23 avril et la tradition tardive.\n– Le « deuxième meilleur lit » est celui du couple, et le legs n'est pas un mépris. Raisonnement : le meilleur lit sert aux invités, et la loi garantit déjà une part à la veuve. Appui : la place de l'ajout dans le testament et la pratique de l'époque.\n– Les repères de contexte ne servent qu'à situer l'histoire. Raisonnement : ils viennent d'ouvrages de référence. Appui : ils ne touchent à aucun point disputé.\n– L'anecdote de John Combe n'est qu'une tradition. Raisonnement : elle est recueillie près d'un siècle après les faits. Appui : le legs de l'épée à un neveu de Combe, plus cordial que l'histoire."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Shakespeare's will, copied from the original in the Prerogative Court (transcription intégrale avec ratures)",
-   "auteur": "William Shakespeare (testament) ; transcription J. O. Halliwell",
-   "date": "25 mars 1616 (éd. 1851)",
-   "bibliotheque": "Internet Archive (Cornell University Library)",
-   "cote": "cu31924013150788",
-   "langue": "anglais",
-   "url": "https://archive.org/details/cu31924013150788"
-  },
-  {
-   "titre": "Journal de Thomas Greene, greffier de Stratford (extraits, dans Outlines of the Life of Shakespeare)",
-   "auteur": "Thomas Greene ; éd. J. O. Halliwell-Phillipps",
-   "date": "1614-1615 (éd. 1887)",
-   "bibliotheque": "Internet Archive",
-   "cote": "outlineslifesha05hallgoog",
-   "langue": "anglais",
-   "url": "https://archive.org/details/outlineslifesha05hallgoog"
-  },
-  {
-   "titre": "Diary of the Rev. John Ward, vicar of Stratford-upon-Avon, 1648-1679",
-   "auteur": "John Ward ; éd. Charles Severn",
-   "date": "vers 1662 (éd. 1839)",
-   "bibliotheque": "Internet Archive (Wellcome Library)",
-   "cote": "b29302808_0001",
-   "langue": "anglais",
-   "url": "https://archive.org/details/b29302808_0001"
-  },
-  {
-   "titre": "Some Account of the Life, &c. of Mr. William Shakespear, dans The Works of Mr. William Shakespear, t. I",
-   "auteur": "Nicholas Rowe",
-   "date": "1709",
-   "bibliotheque": "Internet Archive",
-   "cote": "worksofmrwilliam01shak",
-   "langue": "anglais",
-   "url": "https://archive.org/details/worksofmrwilliam01shak"
-  },
-  {
-   "titre": "Mr. William Shakespeares Comedies, Histories, & Tragedies (Premier Folio, fac-similé), The Tempest, acte V",
-   "auteur": "William Shakespeare ; éd. John Heminges et Henry Condell",
-   "date": "1623 (fac-similé 1910)",
-   "bibliotheque": "Internet Archive",
-   "cote": "mrwilliamshakesp00shak_3",
-   "langue": "anglais",
-   "url": "https://archive.org/details/mrwilliamshakesp00shak_3"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Quand Shakespeare quitte-t-il définitivement Londres pour Stratford ?",
-   "reponse": "Aucun acte ne donne la date, et les « 47 ans » renvoient à La Tempête vers 1611, non à une retraite. Les faits parlent pourtant : il cesse d'écrire seul après 1611, achète encore une maison à Londres en mars 1613, puis est installé à Stratford en novembre 1614. Le départ est donc progressif, entre 1611 et 1614.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Pourquoi un homme qui se retire achète-t-il une maison à Londres en 1613, et que valent le prix et le récit de l'incendie du Globe ?",
-   "reponse": "La maison de Blackfriars, achetée 140 livres dont 60 en hypothèque, est connue par un résumé d'érudit du XIXe siècle : l'acte et les lettres sur l'incendie n'ont pas été lus directement. Le but est probablement double : un pied-à-terre près du théâtre que sa troupe utilise l'hiver, et un placement. Les détails de l'incendie sont précis, cohérents avec ce que l'on sait du Globe, et peuvent être retenus.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Shakespeare était-il pour ou contre la clôture de Welcombe ?",
-   "reponse": "La note de septembre 1615 est ambiguë : le « je » peut désigner Greene et non lui. Mais Shakespeare touche une part des dîmes, qui baisseraient en cas de clôture, et il s'informe de l'affaire avec son gendre. Il craint donc plutôt de perdre ses revenus, et on peut le ranger parmi les opposants.",
-   "nature": "deduction"
-  },
-  {
-   "question": "De quoi Shakespeare est-il mort ?",
-   "reponse": "Aucune pièce de 1616 ne donne la cause. Une tradition tardive, vers 1662, parle d'une fièvre après une beuverie. Le testament corrigé en mars, avec une écriture hésitante, et la mort à peine quatre semaines plus tard suggèrent une maladie brève, et la fièvre est plausible.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Que signifie le « deuxième meilleur lit » légué à Anne ?",
-   "reponse": "Le meilleur lit était réservé aux invités, le deuxième meilleur est donc probablement celui du couple. Léguer le lit de tous les jours est un geste intime plutôt qu'une marque de mépris. De plus, la loi garantissait déjà une part à la veuve, qui n'avait pas besoin d'être citée.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les repères de contexte (population de Londres, New Place, Premier Folio, descendance) ont-ils le poids des documents ?",
-   "reponse": "Ces repères viennent d'ouvrages de référence très connus, et non des textes lus. Ils servent à situer l'histoire et ne portent sur aucun point disputé. Leur poids est d'une autre nature que celui des documents.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Que valent la biographie de 1709 et l'anecdote de l'épitaphe de John Combe ?",
-   "reponse": "Ce sont des traditions orales recueillies près d'un siècle après les faits. L'épitaphe moqueuse est typique de ces histoires amusantes qui circulent sur les gens célèbres. Le legs de l'épée au neveu de Combe laisse penser à une relation plus cordiale que l'anecdote ne le dit.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | Vers 1613, à près de 50 ans, Shakespeare quitte peu à peu la scène londonienne pour Stratford. Il achète, voyage, défend ses champs. En 1616, il lègue à sa femme son « deuxième meilleur lit » et meurt un mois plus tard.",
- "tweetEn": "🏛️ HISTORY | Around 1613, at nearly 50, Shakespeare stepped back from the London stage and went home to Stratford. He kept buying property and fighting over fields. In 1616 he left his wife his \"second best bed\" and died within a month.",
- "tweetLong": "En avril 1564, à Stratford, naît William Shakespeare, fils d'un gantier devenu notable.\nVers vingt ans, il part pour Londres, où il devient acteur, puis auteur.\n\n━━━━━━━━━━\n\nUNE CARRIÈRE À LONDRES, UNE FAMILLE À STRATFORD\n\nShakespeare naît à Stratford-upon-Avon, petite ville du centre de l'Angleterre, en avril 1564. Il est le fils d'un gantier devenu notable.\n\nVers vingt ans, il part pour Londres, où il devient acteur, puis auteur, puis actionnaire de sa troupe. En vingt ans, il écrit près de quarante pièces, de Roméo et Juliette à Hamlet.\n\nSa femme, épousée en 1582, reste à Stratford avec les enfants. Leur fils unique meurt en 1596, à onze ans. Restent deux filles : Susanna, mariée à un médecin réputé, et Judith, la cadette.\n\nAvec l'argent de Londres, il achète en 1597 New Place, l'une des plus grandes maisons de la ville. Il achète ensuite des terres et des rentes autour de Stratford. C'est là qu'il finira ses jours.\n\nVers 1611, à quarante-sept ans, il fait jouer La Tempête. Dans la pièce, un magicien exilé sur une île renonce à tous ses pouvoirs. Il promet de briser son bâton et de « noyer mon livre ».\n\nDeux siècles plus tard, des lecteurs y ont vu les adieux de Shakespeare à la scène. Aucun document de l'époque ne dit qu'il pensait à lui-même.\n\nAprès cette pièce, il n'écrit plus seul. Il coécrit encore deux ou trois œuvres avec un auteur plus jeune, qui prend sa relève.\n\n━━━━━━━━━━\n\n1613 : UNE MAISON À LONDRES, UN THÉÂTRE EN FLAMMES\n\nPourtant, il garde un pied à Londres. En mars 1613, il achète une maison près du théâtre couvert de Blackfriars, que sa troupe utilise l'hiver.\n\nSelon un érudit du XIXe siècle, il la paie 140 livres et laisse 60 livres en hypothèque. Les documents ne disent pas pourquoi un homme qui se retire achète un logement dans la capitale.\n\nLe 29 juin 1613, pendant une représentation, un coup de canon tiré pour le spectacle enflamme le toit de chaume du Globe. Le grand théâtre de la troupe brûle entièrement, sans faire de victime.\n\nLe Globe sera reconstruit. Mais aucun texte ne mentionne Shakespeare dans le récit de l'incendie. Il est sans doute déjà à Stratford.\n\n━━━━━━━━━━\n\n1614 : UNE QUERELLE DE CLÔTURES À STRATFORD\n\nÀ Stratford, il vit en propriétaire. Il touche une part des dîmes, un impôt sur les récoltes, autour du hameau de Welcombe. En 1614, de riches propriétaires veulent « enclore » ces champs. Ils entourent de haies des terres cultivées en commun, pour y mettre des moutons, plus rentables.\n\nPour les petits paysans, c'est la ruine. Pour la ville, ce sont des revenus en moins.\n\nLe greffier de la ville, c'est-à-dire son principal administrateur, Thomas Greene, tient un journal de l'affaire. Le 17 novembre 1614, il note que « mon cousin Shakespeare » est arrivé « hier » en ville. Il est allé le voir pour savoir comment il allait. Le retraité, qui vient de Londres, voyage donc encore.\n\nShakespeare lui rapporte ce que les promoteurs lui ont promis. Ils n'iront pas plus loin qu'un certain buisson, et ne feront rien avant d'avoir arpenté le terrain en avril. Avec son gendre, il pense « qu'il ne se fera rien du tout ».\n\nEn septembre 1615, Greene note que Shakespeare « ne pouvait supporter » la clôture, à moins que le « je » désigne Greene lui-même. On ne sait pas s'il est pour ou contre : les historiens en discutent encore.\n\nPrès d'un siècle plus tard, en 1709, le premier biographe de Shakespeare rapporte une histoire qui circule encore dans la région. Le prêteur d'argent John Combe aurait demandé au poète son épitaphe, de son vivant. Shakespeare aurait improvisé quatre vers : « Dix pour cent gît ici enterré », jouant sur le taux d'intérêt de Combe.\n\nLe biographe ajoute que Combe ne le lui pardonna jamais. Pourtant, dans son testament, Shakespeare lègue son épée à un neveu de Combe.\n\n━━━━━━━━━━\n\n1616 : UN TESTAMENT CORRIGÉ, PUIS LA MORT\n\nEn janvier 1616, à cinquante et un ans, Shakespeare fait rédiger son testament. En février, sa fille Judith s'est mariée, et la question de sa dot a sans doute pesé.\n\nLe 25 mars, il le fait relire et corriger : « janvier » est barré et remplacé par « mars ». Dans ce testament, il se dit « en parfaite santé et mémoire, Dieu soit loué ». Il signe trois fois, au bas de chaque page. Sur la dernière feuille, l'écriture est hésitante.\n\nJudith reçoit 150 livres, puis 150 autres si elle ou un enfant est encore en vie trois ans plus tard. Elle reçoit aussi une grande coupe en argent doré.\n\nLes pauvres de Stratford reçoivent dix livres. Trois anciens camarades de troupe reçoivent chacun de quoi acheter une bague souvenir.\n\nL'essentiel va à Susanna : New Place, les maisons, les terres et la maison londonienne de Blackfriars. Elle doit transmettre le tout à son premier fils, puis aux suivants, jusqu'au septième. Shakespeare veut fonder une lignée.\n\nPour sa femme, une seule ligne, ajoutée entre deux autres : « Je donne à ma femme mon deuxième meilleur lit, avec ses garnitures ». Le meilleur lit était souvent réservé aux invités. Le texte ne dit pas s'il s'agit d'un geste tendre ou d'un mépris. La loi, de toute façon, garantissait une part à la veuve.\n\nShakespeare meurt le 23 avril 1616, selon sa pierre tombale. Il est enterré dans le chœur de l'église de la Sainte-Trinité de Stratford. Sur la dalle, quatre vers maudissent quiconque déplacera ses os.\n\nAucun document de 1616 ne donne la cause de sa mort. Près d'un demi-siècle plus tard, un pasteur de Stratford note dans son carnet. Shakespeare et deux autres auteurs « eurent une joyeuse réunion et burent trop, semble-t-il ». Il ajoute que Shakespeare « mourut d'une fièvre qu'il y contracta ».\n\nLe pasteur a pu interroger des habitants qui avaient connu l'époque. Il prend pourtant soin d'ajouter : « à ce que j'ai entendu dire ».\n\n━━━━━━━━━━\n\nAPRÈS SA MORT : UN FOLIO, UNE LIGNÉE ÉTEINTE\n\nSept ans après sa mort, en 1623, deux des trois camarades de la bague publient ses pièces. Ils les réunissent dans un gros volume, le « Premier Folio ». Sans eux, La Tempête, Macbeth ou Jules César auraient sans doute été perdues.\n\nLe rêve de lignée échoue. Sa petite-fille meurt sans enfant en 1670. New Place sera démolie au XVIIIe siècle.\n\nSa retraite a fixé une image durable : celle de l'artiste qui fait fortune, puis rentre au pays. En 1709, le biographe résume ses dernières années : « l'aisance, la retraite et la conversation de ses amis ».\n\nLes documents montrent pourtant un retraité moins tranquille. Il voyage, il achète, il défend ses revenus. Un carnet affirme même qu'il fournissait encore deux pièces par an aux théâtres. Le plus grand auteur de langue anglaise a fini propriétaire de province, soucieux de ses champs, de sa fille cadette et de ses lits.\n\nSources : testament de Shakespeare (1616, transcription Halliwell 1851) ; journal de Thomas Greene (1614-1615, éd. Halliwell-Phillipps 1887) ; carnet de John Ward (vers 1662, éd. 1839) ; Nicholas Rowe, biographie (1709) ; Premier Folio (1623). Image : signature de Shakespeare sur la troisième page de son testament, 1616 (Wikimedia Commons, domaine public).",
- "tweetLongEn": "In April 1564, William Shakespeare is born in Stratford, the son of a glover who had become a town notable.\nAround the age of twenty, he leaves for London, where he becomes an actor, then a playwright.\n\n━━━━━━━━━━\n\nA CAREER IN LONDON, A FAMILY IN STRATFORD\n\nShakespeare was born in Stratford-upon-Avon, a small town in central England, in April 1564, the son of a glover who had become a town notable.\n\nAround the age of twenty, he leaves for London, where he becomes an actor, then a playwright, then a shareholder in his company. In about twenty years he writes nearly forty plays, from Romeo and Juliet to Hamlet.\n\nHis wife, married in 1582, stays in Stratford with the children. Their only son dies in 1596, aged eleven. Two daughters survive: Susanna, married to a respected physician, and Judith, the younger.\n\nWith his London earnings he buys New Place in 1597, one of the largest houses in town, then land and rents around Stratford. There he will end his days.\n\nAround 1611, aged forty-seven, he stages The Tempest. In the play, a magician exiled on an island gives up all his powers. He promises to break his staff and “drown my book”.\n\nTwo centuries later, readers saw in it Shakespeare's farewell to the stage. No document from the time says he had himself in mind.\n\nAfter this play he no longer writes alone. He co-writes two or three more works with a younger author, who takes over.\n\n━━━━━━━━━━\n\n1613: A HOUSE IN LONDON, A THEATRE ON FIRE\n\nYet he keeps one foot in London. In March 1613 he buys a house near the indoor Blackfriars theatre, which his company uses in winter.\n\nAccording to a nineteenth-century scholar who studied the deed, he paid £140 and left £60 on mortgage. The documents do not say why a man who retires buys a home in the capital.\n\nOn 29 June 1613, a cannon fired during a performance sets the thatched roof of the Globe, the company's great theatre, on fire. The building burns to the ground, with no one killed.\n\nThe Globe will be rebuilt. But no text mentions Shakespeare in the account of the fire. He is probably already in Stratford.\n\n━━━━━━━━━━\n\n1614: A QUARREL OVER ENCLOSURES IN STRATFORD\n\nIn Stratford he lives as a property owner. He receives a share of the tithes, a tax on harvests, around the hamlet of Welcombe. In 1614, wealthy landowners want to “enclose” these fields. They would surround shared farmland with hedges, to put sheep there, which pay better.\n\nFor small farmers it means ruin. For the town, it means lost income.\n\nThe town clerk, Thomas Greene, keeps a diary of the affair. On 17 November 1614 he notes that “my cousin Shakespeare” has come to town “yesterday”. He goes to see him to ask how he is. The retiree, who has come from London, still travels.\n\nShakespeare passes on what the promoters promised him: they will go no further than a certain bush, and will do nothing before surveying the land in April. With his son-in-law, he thinks “there will be nothing done at all”.\n\nIn September 1615, Greene writes that Shakespeare “could not bear” the enclosure, unless the “I” refers to Greene himself. It is not known whether he was for it or against it: historians still argue about it.\n\nNearly a century later, in 1709, the first biographer of Shakespeare tells a story still told in the region. The moneylender John Combe, the story goes, asked the poet for his epitaph while he was still alive. Shakespeare supposedly replied: “Ten per cent lies buried here”, a jab at Combe's interest rates.\n\nThe biographer adds that Combe never forgave him. Yet Shakespeare's will leaves his sword to a nephew of Combe.\n\n━━━━━━━━━━\n\n1616: A WILL CORRECTED, THEN DEATH\n\nIn January 1616, at fifty-one, Shakespeare has his will drawn up. In February his daughter Judith married, and the question of her dowry no doubt weighed.\n\nOn 25 March he has it read again and corrected: “January” is struck out and replaced by “March”. In it he describes himself as “in perfect health and memory, God be praised”. He signs three times, at the foot of each page. On the last sheet the handwriting is hesitant.\n\nJudith receives £150, then another £150 if she or a child is still alive three years later. She also receives a large silver-gilt cup.\n\nThe poor of Stratford receive ten pounds. Three old colleagues from the company each receive enough to buy a memorial ring.\n\nMost goes to Susanna: New Place, the houses, the land and the London house in Blackfriars. She must pass it all to her first son, then to the next ones, down to the seventh. Shakespeare wants to found a line.\n\nHis wife gets one line, squeezed in between two others: “I give unto my wife my second best bed with the furniture”.\n\nThe best bed was often kept for guests. The text does not say whether it is a tender gesture or a snub. The law, in any case, guaranteed the widow a share.\n\nShakespeare dies on 23 April 1616, according to his gravestone. He is buried in the chancel of Holy Trinity church in Stratford. On the slab, four lines curse anyone who moves his bones.\n\nNo record from 1616 gives a cause of death. Nearly half a century later, a Stratford clergyman notes in his notebook that Shakespeare and two other writers “had a merry meeting, and it seems drank too hard”. He adds that Shakespeare died of a fever caught there.\n\nThe clergyman may have questioned people who remembered the period. Yet he takes care to add: “as I have heard”.\n\n━━━━━━━━━━\n\nAFTER HIS DEATH: A FOLIO AND A LINE THAT DIES OUT\n\nSeven years after his death, in 1623, two of the three colleagues who received the rings publish his plays in a large volume, the First Folio. Without them, The Tempest, Macbeth or Julius Caesar might have been lost.\n\nThe dream of a dynasty fails. His granddaughter dies without children in 1670. New Place is pulled down in the eighteenth century.\n\nHis retirement, though, fixed a lasting image: the artist who makes a fortune and goes home. In 1709 the biographer sums up his last years as “ease, retirement, and the conversation of his friends”.\n\nThe documents, however, show a less peaceful retiree. He travels, buys, defends his income. A notebook even claims he still supplied two plays a year to the theatres.\n\nThe greatest writer in the English language ended up a country landowner, worried about his fields, his younger daughter and his beds.\n\nSources: Shakespeare's will (1616, Halliwell transcription, 1851); diary of Thomas Greene (1614-15, ed. Halliwell-Phillipps, 1887); notebook of John Ward (c. 1662, ed. 1839); Nicholas Rowe, Life (1709); First Folio (1623). Image: Shakespeare's signature on the third page of his will, 1616 (Wikimedia Commons, public domain)."
+  "methode": "Récit établi par lecture des actes de Blackfriars, des notes de Thomas Greene, des lettres sur le Globe, du testament et des premières éditions imprimées.",
+  "sections": [
+    {
+      "titre": "Une maison près du théâtre",
+      "paragraphes": [
+        "Le 10 mars 1613, William Shakespeare acheta pour cent quarante livres une maison de Londres aménagée dans l’ancienne porterie du couvent des dominicains de Blackfriars. Le vendeur se nommait Henry Walker. Shakespeare signa avec William Johnson et John Jackson. Un quatrième acquéreur, son camarade de troupe John Heminges, figurait dans l’acte. Le lendemain, un second document constata que soixante livres restaient garanties par une hypothèque sur le bien.",
+        "Dans l’acte, Shakespeare est qualifié de gentilhomme de Stratford-upon-Avon. Sa troupe, les King’s Men, jouait à quelques minutes de là, dans le théâtre couvert du même quartier. On a longtemps connu la maison grâce aux signatures laissées par l’acheteur et aux limites énumérées par le vendeur. En 2026, la chercheuse Lucy Munro a situé plus précisément le bâtiment à partir, notamment, d’un plan dressé en 1668 après le grand incendie de Londres. Le relevé montre la partie de la maison qui avait des fondations, à côté du passage. Une autre partie s’étendait au-dessus de la porte.",
+        "Le plan indique où se trouvait la maison. Il ne dit pas si Shakespeare y logeait quand il venait à Londres. Au moment de signer, il possédait déjà depuis des années une maison à Stratford. On fait pourtant souvent commencer sa retraite en 1611, deux ans avant cet achat, lorsque sa troupe joua La Tempête."
+      ]
+    },
+    {
+      "titre": "Après les adieux de Prospero",
+      "paragraphes": [
+        "Shakespeare avait acheté New Place en 1597. La maison se trouvait dans sa ville natale, où il avait épousé Anne Hathaway et où avaient grandi leurs trois enfants, Susanna, Hamnet et Judith. Leur fils était mort l’année précédant l’achat, à onze ans. En investissant à Stratford, Shakespeare gardait des intérêts dans la ville tout en travaillant avec sa troupe à Londres. Les deux attaches sont visibles bien avant ses dernières pièces.",
+        "En 1611, à quarante-sept ans, Shakespeare fit jouer La Tempête. Dans le dernier acte, Prospero promet de briser sa baguette puis de jeter son livre à la mer. Des lecteurs ont entendu dans ce passage les adieux de l’auteur au théâtre. En mai 1612, un document place Shakespeare à Westminster, où il témoigna dans un procès entre Stephen Bellott et son beau-père, Christopher Mountjoy. Il connaissait cette famille de fabricants de coiffes pour avoir logé chez elle quelques années auparavant.",
+        "Le 29 juin 1613, les spectateurs du Globe assistaient à une représentation de la pièce aujourd’hui appelée Henri VIII. Des tirs de canon de théâtre mirent le feu au chaume. Le lendemain, Thomas Lorkin écrivit à son ancien élève Thomas Puckering que le bâtiment avait brûlé en moins de deux heures. Henry Wotton raconta l’incendie dans une autre lettre. Ces correspondants s’intéressèrent à la foule sortie du théâtre et à la vitesse du feu. Aucun des deux ne dit où se trouvait Shakespeare.",
+        "Les spécialistes attribuent Henri VIII à Shakespeare et à John Fletcher, qui signent aussi ensemble Les Deux Nobles Cousins dans l’édition de 1634. La page de titre de cette dernière pièce rappelle qu’elle a été jouée à Blackfriars par les King’s Men. La pièce est généralement datée de 1613 ou de ses environs. Les King’s Men reconstruisirent le Globe, tandis que les collaborations avec Fletcher prolongeaient le travail dont on attribue parfois la fin au geste de Prospero."
+      ]
+    },
+    {
+      "titre": "À Londres pour des champs de Stratford",
+      "paragraphes": [
+        "À Stratford, Shakespeare avait payé quatre cent quarante livres en 1605 pour acquérir des droits sur une partie des dîmes, des prélèvements sur les récoltes. En 1614, un projet prévoyait de clore une partie des champs ouverts de Welcombe. La municipalité craignait pour ses revenus et chargea son administrateur, Thomas Greene, de défendre ses intérêts. Greene touchait lui-même une part des dîmes. Le 28 octobre, Shakespeare obtint de William Replingham, l’un des hommes mêlés au projet, un engagement de compensation pour les pertes que Greene et lui pourraient subir.",
+        "Le 17 novembre, Greene nota qu’il avait rendu visite à Shakespeare, arrivé la veille à Londres. Le dramaturge avait appris jusqu’où les promoteurs comptaient pousser les clôtures. Il parla d’un buisson, d’une haie et de la parcelle que les promoteurs voulaient inclure, et rapporta qu’ils entendaient faire arpenter le terrain en avril. Shakespeare et son gendre, le médecin John Hall, pensaient que le projet n’irait pas plus loin. En janvier, Greene consignait pourtant les premières opérations de creusement.",
+        "L’affaire de la maison de Londres revint elle aussi devant des juristes. En avril 1615, Shakespeare se joignit à des propriétaires de Blackfriars qui réclamaient à la chancellerie la remise de titres conservés par Matthew Bacon, l’exécuteur testamentaire de sa mère. Celui-ci répondit qu’il était prêt à rendre les pièces qui leur revenaient. Le dossier ne nomme pas la porterie, mais situe encore Shakespeare parmi ceux qui défendaient leurs biens dans le quartier.",
+        "La municipalité voulait préserver l’usage des terres et ses ressources. Shakespeare avait de son côté négocié une garantie, qu’il pouvait faire valoir si les travaux réduisaient ses recettes. En septembre 1615, une note de Greene rapporte une remarque attribuée à Shakespeare, mais sa formulation ne permet pas de dire avec certitude de qui viendrait l’opposition. L’accord d’octobre montre en revanche ce que Shakespeare a demandé et obtenu avant que les terrassements commencent."
+      ]
+    },
+    {
+      "titre": "Les maisons passent à Susanna",
+      "paragraphes": [
+        "Au début de 1616, Shakespeare fit préparer son testament. Sa fille Judith épousa Thomas Quiney en février, et le 25 mars Shakespeare signa chacune des trois feuilles d’un testament repris après le mariage. Il légua de l’argent à Judith, une partie de la somme étant assortie de conditions, et lui donna aussi une coupe d’argent doré. Trois camarades de la troupe, Richard Burbage, Henry Condell et John Heminges, reçurent chacun de quoi acheter une bague en souvenir.",
+        "À Susanna Hall, son aînée, Shakespeare laissa l’essentiel de ses biens immobiliers, dont New Place, qu’il désigna dans le testament comme la maison où il vivait alors. Il transmit aussi la maison de Blackfriars, en précisant que John Robinson l’occupait. Un John Robinson figure parmi les témoins du testament avec Francis Collins, le juriste qui assistait Shakespeare. À cette date, le bien de Londres avait un occupant dont le document donne le nom. Où Shakespeare avait dormi pendant sa visite de 1614 reste une autre question.",
+        "Une ligne ajoutée entre deux autres lègue à Anne son deuxième meilleur lit avec ses garnitures. Certains y ont vu le lit du couple, que l’on distinguait de celui des invités. Le testament ne décrit ni la chambre où il se trouvait ni l’usage qu’en faisait Anne. Selon le monument funéraire, Shakespeare mourut le 23 avril. Le registre paroissial note son inhumation le 25 à Holy Trinity, à Stratford. Le pasteur John Ward évoqua plus tard une fièvre, mais il recueillait ces propos plusieurs décennies après la mort de Shakespeare."
+      ]
+    },
+    {
+      "titre": "Deux compagnons retournent aux pièces",
+      "paragraphes": [
+        "En 1623, Heminges et Condell réunirent trente-six pièces dans un volume de grand format qu’on appelle le Premier Folio. Ils avaient connu Shakespeare sur scène et dans les affaires de la troupe. Le livre donna leur première édition à La Tempête, Macbeth et Jules César, entre autres. La gravure de Martin Droeshout associait au nom de l’auteur un visage qu’un lecteur pouvait désormais retrouver en ouvrant le recueil.",
+        "Le livre conserve le passage où Prospero renonce à sa magie. Il conserve aussi Henri VIII, l’une des pièces auxquelles Shakespeare travailla ensuite. La Tempête peut se lire comme un adieu, mais les papiers signés en 1612 et en 1613, puis la visite notée par Greene, montrent encore un homme qui se rend à Londres et y engage de l’argent. En 1616, quand il transmit à sa fille ses deux maisons, chacune tenait une ligne différente dans la même succession."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "L’acte de vente et l’hypothèque de Blackfriars sont conservés et transcrits. Le testament désigne le domicile de Shakespeare en mars 1616 et l’occupant de sa maison londonienne à cette date. Le plan retrouvé par Lucy Munro localise cette dernière. Les trois pièces n’établissent aucun calendrier de ses séjours. La date de la visite de novembre 1614 repose sur les notes de Thomas Greene, à lire avec les entrées voisines qui le situent près de Whitehall.",
+        "Les lettres de Lorkin et de Wotton documentent l’incendie du Globe. L’édition de 1634 des Deux Nobles Cousins nomme Fletcher et Shakespeare. Le registre paroissial et le monument donnent des dates différentes parce que l’un enregistre l’inhumation et l’autre le décès. Le récit de John Ward et la biographie de Nicholas Rowe, publiée en 1709, renseignent sur des traditions postérieures."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "L’acquisition de New Place",
+      "auteur": "Cour des plaids communs",
+      "date": "1597",
+      "bibliotheque": "The National Archives",
+      "cote": "Concord of fine, dossier Shakespeare Documented",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/node/375/"
+    },
+    {
+      "titre": "La déposition à Westminster",
+      "auteur": "William Shakespeare et autres témoins",
+      "date": "11 mai 1612",
+      "bibliotheque": "The National Archives",
+      "cote": "REQ 4/1/4/1, procès Bellott v. Mountjoy",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/resource/document/bellott-v-mountjoy-first-set-depositions-bellotts-behalf-including-shakespeares"
+    },
+    {
+      "titre": "L’achat de la porterie à Blackfriars",
+      "auteur": "Henry Walker, William Shakespeare et associés",
+      "date": "10 mars 1613",
+      "bibliotheque": "The London Archives",
+      "cote": "Copie signée par trois acquéreurs, DOI 10.37078/127",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/node/127"
+    },
+    {
+      "titre": "Les soixante livres garanties par hypothèque",
+      "auteur": "William Shakespeare et associés",
+      "date": "11 mars 1613",
+      "bibliotheque": "British Library",
+      "cote": "Additional Ch. 17863, DOI 10.37078/115",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/node/115"
+    },
+    {
+      "titre": "L’incendie du Globe, écrit le lendemain",
+      "auteur": "Thomas Lorkin",
+      "date": "30 juin 1613",
+      "bibliotheque": "British Library",
+      "cote": "Harleian MS 7002, f. 268r",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/node/587"
+    },
+    {
+      "titre": "Le Globe en flammes dans une seconde lettre",
+      "auteur": "Henry Wotton",
+      "date": "2 juillet 1613",
+      "bibliotheque": "Folger Shakespeare Library",
+      "cote": "W3644, p. 29–31, édition de 1661",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/resource/document/sir-henry-wotton-writes-sir-edmund-bacon-discusses-burning-globe"
+    },
+    {
+      "titre": "Une compensation en cas de perte sur les dîmes",
+      "auteur": "William Replingham et William Shakespeare",
+      "date": "28 octobre 1614",
+      "bibliotheque": "Shakespeare Birthplace Trust",
+      "cote": "Accord sur les dîmes de Welcombe",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/resource/document/william-shakespeare-reaches-agreement-william-replingham-safeguard-his-income"
+    },
+    {
+      "titre": "Entretien à Londres et suite du projet de clôture",
+      "auteur": "Thomas Greene",
+      "date": "1614–1617",
+      "bibliotheque": "Shakespeare Birthplace Trust",
+      "cote": "BRU 15/13/26a, 27–29, notes de l’administrateur",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/node/494"
+    },
+    {
+      "titre": "Le testament original et les trois signatures",
+      "auteur": "William Shakespeare",
+      "date": "25 mars 1616",
+      "bibliotheque": "The National Archives",
+      "cote": "PROB 1/4",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/node/110"
+    },
+    {
+      "titre": "L’inhumation à Stratford",
+      "auteur": "Paroisse de Holy Trinity",
+      "date": "25 avril 1616",
+      "bibliotheque": "Shakespeare Birthplace Trust",
+      "cote": "DR243/1, f. 46r",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/resource/document/parish-register-entry-recording-william-shakespeares-burial"
+    },
+    {
+      "titre": "Le premier recueil imprimé des pièces",
+      "auteur": "William Shakespeare, John Heminges et Henry Condell",
+      "date": "1623",
+      "bibliotheque": "Folger Shakespeare Library",
+      "cote": "STC 22273 Fo. 1 no. 1",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/resource/document/first-folio"
+    },
+    {
+      "titre": "La page de titre des Deux Nobles Cousins",
+      "auteur": "John Fletcher et William Shakespeare",
+      "date": "1634",
+      "bibliotheque": "Folger Shakespeare Library",
+      "cote": "STC 11075 copy 1",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/resource/document/two-noble-kinsmen-first-edition"
+    },
+    {
+      "titre": "Un récit tardif des dernières années",
+      "auteur": "Nicholas Rowe",
+      "date": "1709",
+      "bibliotheque": "Internet Archive",
+      "cote": "The Works of Mr. William Shakespear, t. I, introduction",
+      "langue": "en",
+      "url": "https://archive.org/details/worksofmrwilliam01shak"
+    },
+    {
+      "titre": "La mention tardive d’une fièvre",
+      "auteur": "John Ward",
+      "date": "Vers 1662",
+      "bibliotheque": "Internet Archive",
+      "cote": "Diary of the Rev. John Ward, édition de 1839",
+      "langue": "en",
+      "url": "https://archive.org/details/b29302808_0001"
+    },
+    {
+      "titre": "Le plan de 1668 et l’emplacement de la maison",
+      "auteur": "Lucy Munro, King’s College London",
+      "date": "16 avril 2026",
+      "bibliotheque": "King’s College London et The London Archives",
+      "cote": "Présentation du plan de Blackfriars et des actes retrouvés",
+      "langue": "en",
+      "url": "https://www.kcl.ac.uk/news/shakespeares-missing-london-house-mapped-with-new-discovery-1"
+    },
+    {
+      "titre": "La part de Shakespeare dans les dîmes",
+      "auteur": "Ralph Hubaud et William Shakespeare",
+      "date": "24 juillet 1605",
+      "bibliotheque": "Shakespeare Birthplace Trust",
+      "cote": "ER 27/2, cession du bail",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/resource/document/assignment-ralph-hubaud-ipsley-esquire-william-shakespeare-stratford-upon-avon"
+    },
+    {
+      "titre": "Des propriétaires de Blackfriars réclament leurs titres",
+      "auteur": "Court of Chancery",
+      "date": "26 avril et 5 mai 1615",
+      "bibliotheque": "The National Archives",
+      "cote": "C 2/JasI/B11/9, Bendish v. Bacon",
+      "langue": "en",
+      "url": "https://shakespearedocumented.folger.edu/resource/document/sir-thomas-bendish-william-shakespeare-et-al-v-matthew-bacon-relating-title"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Shakespeare a-t-il pris sa retraite à quarante-sept ans ?",
+      "reponse": "Cet âge correspond à l’année d’une représentation de La Tempête. Les actes de 1612 et 1613, les notes de Greene en 1614 et les collaborations tardives empêchent d’en faire une date de départ attestée.",
+      "nature": "source"
+    },
+    {
+      "question": "Shakespeare a-t-il logé dans la maison de Blackfriars ?",
+      "reponse": "L’acte et le plan localisent la propriété. Le testament de 1616 nomme John Robinson comme occupant. Aucun document cité n’identifie le logement utilisé par Shakespeare en novembre 1614.",
+      "nature": "source"
+    },
+    {
+      "question": "Pourquoi Anne a-t-elle reçu le deuxième meilleur lit ?",
+      "reponse": "Le testament désigne le bien et sa destinataire. Il ne précise ni la pièce où se trouvait le lit, ni la raison du legs.",
+      "nature": "source"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Shakespeare a-t-il vraiment pris sa retraite à 47 ans ? Après La Tempête, il achète une maison à Londres, écrit avec John Fletcher et revient discuter de champs de Stratford près de Whitehall.",
+  "tweetEn": "🏛️ HISTORY | Did Shakespeare really retire at forty-seven? After The Tempest he bought a London house, wrote with John Fletcher and came back to London to discuss fields near Stratford.",
+  "tweetLong": "🏛️ HISTOIRE | Shakespeare, de Blackfriars à Stratford\nOn date souvent la retraite de Shakespeare de La Tempête, jouée quand il avait quarante-sept ans. Deux ans plus tard, il achète encore une maison à Londres. Les actes de vente, les dernières pièces et son testament permettent de suivre ses allers-retours.\n\nUne maison près du théâtre\n\nLe 10 mars 1613, William Shakespeare acheta pour cent quarante livres une maison de Londres aménagée dans l’ancienne porterie du couvent des dominicains de Blackfriars. Le vendeur se nommait Henry Walker. Shakespeare signa avec William Johnson et John Jackson. Un quatrième acquéreur, son camarade de troupe John Heminges, figurait dans l’acte. Le lendemain, un second document constata que soixante livres restaient garanties par une hypothèque sur le bien.\n\nDans l’acte, Shakespeare est qualifié de gentilhomme de Stratford-upon-Avon. Sa troupe, les King’s Men, jouait à quelques minutes de là, dans le théâtre couvert du même quartier. On a longtemps connu la maison grâce aux signatures laissées par l’acheteur et aux limites énumérées par le vendeur. En 2026, la chercheuse Lucy Munro a situé plus précisément le bâtiment à partir, notamment, d’un plan dressé en 1668 après le grand incendie de Londres. Le relevé montre la partie de la maison qui avait des fondations, à côté du passage. Une autre partie s’étendait au-dessus de la porte.\n\nLe plan indique où se trouvait la maison. Il ne dit pas si Shakespeare y logeait quand il venait à Londres. Au moment de signer, il possédait déjà depuis des années une maison à Stratford. On fait pourtant souvent commencer sa retraite en 1611, deux ans avant cet achat, lorsque sa troupe joua La Tempête.\n\n━━━━━━━━━━\n\nAprès les adieux de Prospero\n\nShakespeare avait acheté New Place en 1597. La maison se trouvait dans sa ville natale, où il avait épousé Anne Hathaway et où avaient grandi leurs trois enfants, Susanna, Hamnet et Judith. Leur fils était mort l’année précédant l’achat, à onze ans. En investissant à Stratford, Shakespeare gardait des intérêts dans la ville tout en travaillant avec sa troupe à Londres. Les deux attaches sont visibles bien avant ses dernières pièces.\n\nEn 1611, à quarante-sept ans, Shakespeare fit jouer La Tempête. Dans le dernier acte, Prospero promet de briser sa baguette puis de jeter son livre à la mer. Des lecteurs ont entendu dans ce passage les adieux de l’auteur au théâtre. En mai 1612, un document place Shakespeare à Westminster, où il témoigna dans un procès entre Stephen Bellott et son beau-père, Christopher Mountjoy. Il connaissait cette famille de fabricants de coiffes pour avoir logé chez elle quelques années auparavant.\n\nLe 29 juin 1613, les spectateurs du Globe assistaient à une représentation de la pièce aujourd’hui appelée Henri VIII. Des tirs de canon de théâtre mirent le feu au chaume. Le lendemain, Thomas Lorkin écrivit à son ancien élève Thomas Puckering que le bâtiment avait brûlé en moins de deux heures. Henry Wotton raconta l’incendie dans une autre lettre. Ces correspondants s’intéressèrent à la foule sortie du théâtre et à la vitesse du feu. Aucun des deux ne dit où se trouvait Shakespeare.\n\nLes spécialistes attribuent Henri VIII à Shakespeare et à John Fletcher, qui signent aussi ensemble Les Deux Nobles Cousins dans l’édition de 1634. La page de titre de cette dernière pièce rappelle qu’elle a été jouée à Blackfriars par les King’s Men. La pièce est généralement datée de 1613 ou de ses environs. Les King’s Men reconstruisirent le Globe, tandis que les collaborations avec Fletcher prolongeaient le travail dont on attribue parfois la fin au geste de Prospero.\n\n━━━━━━━━━━\n\nÀ Londres pour des champs de Stratford\n\nÀ Stratford, Shakespeare avait payé quatre cent quarante livres en 1605 pour acquérir des droits sur une partie des dîmes, des prélèvements sur les récoltes. En 1614, un projet prévoyait de clore une partie des champs ouverts de Welcombe. La municipalité craignait pour ses revenus et chargea son administrateur, Thomas Greene, de défendre ses intérêts. Greene touchait lui-même une part des dîmes. Le 28 octobre, Shakespeare obtint de William Replingham, l’un des hommes mêlés au projet, un engagement de compensation pour les pertes que Greene et lui pourraient subir.\n\nLe 17 novembre, Greene nota qu’il avait rendu visite à Shakespeare, arrivé la veille à Londres. Le dramaturge avait appris jusqu’où les promoteurs comptaient pousser les clôtures. Il parla d’un buisson, d’une haie et de la parcelle que les promoteurs voulaient inclure, et rapporta qu’ils entendaient faire arpenter le terrain en avril. Shakespeare et son gendre, le médecin John Hall, pensaient que le projet n’irait pas plus loin. En janvier, Greene consignait pourtant les premières opérations de creusement.\n\nL’affaire de la maison de Londres revint elle aussi devant des juristes. En avril 1615, Shakespeare se joignit à des propriétaires de Blackfriars qui réclamaient à la chancellerie la remise de titres conservés par Matthew Bacon, l’exécuteur testamentaire de sa mère. Celui-ci répondit qu’il était prêt à rendre les pièces qui leur revenaient. Le dossier ne nomme pas la porterie, mais situe encore Shakespeare parmi ceux qui défendaient leurs biens dans le quartier.\n\nLa municipalité voulait préserver l’usage des terres et ses ressources. Shakespeare avait de son côté négocié une garantie, qu’il pouvait faire valoir si les travaux réduisaient ses recettes. En septembre 1615, une note de Greene rapporte une remarque attribuée à Shakespeare, mais sa formulation ne permet pas de dire avec certitude de qui viendrait l’opposition. L’accord d’octobre montre en revanche ce que Shakespeare a demandé et obtenu avant que les terrassements commencent.\n\n━━━━━━━━━━\n\nLes maisons passent à Susanna\n\nAu début de 1616, Shakespeare fit préparer son testament. Sa fille Judith épousa Thomas Quiney en février, et le 25 mars Shakespeare signa chacune des trois feuilles d’un testament repris après le mariage. Il légua de l’argent à Judith, une partie de la somme étant assortie de conditions, et lui donna aussi une coupe d’argent doré. Trois camarades de la troupe, Richard Burbage, Henry Condell et John Heminges, reçurent chacun de quoi acheter une bague en souvenir.\n\nÀ Susanna Hall, son aînée, Shakespeare laissa l’essentiel de ses biens immobiliers, dont New Place, qu’il désigna dans le testament comme la maison où il vivait alors. Il transmit aussi la maison de Blackfriars, en précisant que John Robinson l’occupait. Un John Robinson figure parmi les témoins du testament avec Francis Collins, le juriste qui assistait Shakespeare. À cette date, le bien de Londres avait un occupant dont le document donne le nom. Où Shakespeare avait dormi pendant sa visite de 1614 reste une autre question.\n\nUne ligne ajoutée entre deux autres lègue à Anne son deuxième meilleur lit avec ses garnitures. Certains y ont vu le lit du couple, que l’on distinguait de celui des invités. Le testament ne décrit ni la chambre où il se trouvait ni l’usage qu’en faisait Anne. Selon le monument funéraire, Shakespeare mourut le 23 avril. Le registre paroissial note son inhumation le 25 à Holy Trinity, à Stratford. Le pasteur John Ward évoqua plus tard une fièvre, mais il recueillait ces propos plusieurs décennies après la mort de Shakespeare.\n\n━━━━━━━━━━\n\nDeux compagnons retournent aux pièces\n\nEn 1623, Heminges et Condell réunirent trente-six pièces dans un volume de grand format qu’on appelle le Premier Folio. Ils avaient connu Shakespeare sur scène et dans les affaires de la troupe. Le livre donna leur première édition à La Tempête, Macbeth et Jules César, entre autres. La gravure de Martin Droeshout associait au nom de l’auteur un visage qu’un lecteur pouvait désormais retrouver en ouvrant le recueil.\n\nLe livre conserve le passage où Prospero renonce à sa magie. Il conserve aussi Henri VIII, l’une des pièces auxquelles Shakespeare travailla ensuite. La Tempête peut se lire comme un adieu, mais les papiers signés en 1612 et en 1613, puis la visite notée par Greene, montrent encore un homme qui se rend à Londres et y engage de l’argent. En 1616, quand il transmit à sa fille ses deux maisons, chacune tenait une ligne différente dans la même succession.\n\nSources — Actes de Blackfriars, déposition de Westminster, notes de Thomas Greene, lettres sur l’incendie du Globe, testament de 1616, Premier Folio et édition de 1634 des Deux Nobles Cousins.",
+  "tweetLongEn": "🏛️ HISTORY | Shakespeare, from Blackfriars to Stratford\nShakespeare is often said to have retired at forty-seven, around the time of The Tempest. Two years later he bought a house near the theatre in London.\n\n━━━━━━━━━━\n\nA house near the theatre\n\nOn March 10, 1613, William Shakespeare bought part of the former Dominican gatehouse in Blackfriars, London, for £140. He signed the deed with William Johnson and John Jackson. A fourth purchaser, his fellow player John Heminges, was named in the document. The following day a second document recorded a £60 mortgage on the property.\n\nThe deed called Shakespeare a gentleman of Stratford-upon-Avon. The King's Men had an indoor theatre a few minutes away. For a long time the house was known through the buyer's signatures and the boundaries set out in the deed. In 2026 Lucy Munro pinpointed its site using, among other records, a plan drawn in 1668 after the Great Fire of London. The plan shows the part beside the gateway that had foundations. Another part of the property extended over the passage.\n\nThe plan establishes where the house stood. It leaves open whether Shakespeare stayed there when he came to London. When he signed the deed, he had already owned a house at Stratford for years. The usual date offered for his retirement is 1611, two years before the Blackfriars purchase, when his company put on The Tempest.\n\n━━━━━━━━━━\n\nAfter Prospero's farewell\n\nShakespeare had bought New Place in 1597 in the town where he had married Anne Hathaway and where their children Susanna, Hamnet and Judith grew up. Their son died at eleven the year before the purchase. The investment gave Shakespeare a permanent stake in Stratford while he was still working with his company in London. Those ties to the two places were in place long before his final plays.\n\nShakespeare was forty-seven in 1611, when The Tempest was performed. In the last act Prospero promises to break his staff and drown his book. Readers have heard in those words the playwright taking leave of the theatre. In May 1612 Shakespeare gave evidence at Westminster in a dispute between Stephen Bellott and his father-in-law, Christopher Mountjoy. He knew the Mountjoys, a family of makers of fashionable headpieces, because he had once lodged with them in London.\n\nOn June 29, 1613, the Globe was staging the play now known as Henry VIII. The firing of theatrical cannon set its thatched roof alight. Thomas Lorkin told his former pupil Thomas Puckering the following day that the building had burned in less than two hours. Henry Wotton described the fire in another letter. They tell us about a crowd getting out and how quickly the theatre burned. Neither puts Shakespeare in the audience or in Stratford that day.\n\nScholars attribute Henry VIII to Shakespeare and John Fletcher. Both names also appear on the title page of The Two Noble Kinsmen, printed in 1634. That page says the King's Men performed it at Blackfriars. The play is usually dated to about 1613. The company rebuilt the Globe, and the collaboration with Fletcher extended beyond the work often associated with Shakespeare's farewell.\n\n━━━━━━━━━━\n\nStratford fields, London business\n\nIn 1605 Shakespeare had paid £440 for an interest in tithes, a share of the produce or its value. In 1614 a scheme was put forward to enclose some of the open fields at Welcombe. Stratford feared a reduction in its income and asked its steward, Thomas Greene, to resist the proposal. Greene held an interest in the tithes as well. On October 28 Shakespeare secured a promise from William Replingham that he and Greene would be compensated for losses the scheme might cause.\n\nOn November 17 Greene noted that he had called on Shakespeare, who had arrived in London the day before. Shakespeare had been told where the promoters meant to set the boundaries. He named a bush, a hedge and another piece of land they intended to take in. He understood they would survey the land in April. He and his son-in-law, the physician John Hall, thought nothing would come of it. By January Greene was already writing about ditches being dug.\n\nThe London property brought Shakespeare into another legal proceeding. In April 1615 he joined several Blackfriars owners in asking the Court of Chancery for title papers held by Matthew Bacon, the executor of his mother’s will. Bacon said he was ready to return any papers that belonged to them. The case does not name the gatehouse, but it puts Shakespeare among the owners taking steps to protect their property in the neighbourhood.\n\nThe town was concerned with how its fields were used and the income they provided. Shakespeare had secured a promise he could invoke if the work reduced his income. A September 1615 note claims Shakespeare made a remark about the enclosure, but the way Greene set it down leaves the speaker's meaning open. The October agreement is clearer about the protection Shakespeare sought.\n\n━━━━━━━━━━\n\nThe houses go to Susanna\n\nShakespeare had a will prepared early in 1616. In February his daughter Judith married Thomas Quiney. The document was revised and dated March 25, and Shakespeare signed each of its three sheets. He left Judith money, some of it subject to conditions, and a silver-gilt bowl. Three colleagues, Richard Burbage, Henry Condell and John Heminges, received money for memorial rings.\n\nMost of Shakespeare's real estate went to his elder daughter, Susanna Hall. It included New Place, the house in which he said he was now living, and the Blackfriars property, where he said John Robinson lived. A John Robinson was among the witnesses to the will, alongside the lawyer Francis Collins. The document tells us the name of the occupant in 1616. It leaves Shakespeare's lodging in London in November 1614 open.\n\nAn insertion between two lines leaves Anne his second-best bed and its furnishings. Some readers take it to have been the couple's bed, with a better one reserved for guests. The will does not identify a room or the use to which Anne put the bed. Shakespeare's monument records his death on April 23, and the parish register records his burial at Holy Trinity in Stratford on April 25. The vicar John Ward mentioned a fever decades later. There is no contemporary record establishing a cause of death.\n\n━━━━━━━━━━\n\nTwo players return to the plays\n\nIn 1623 Heminges and Condell gathered thirty-six plays into the large volume now called the First Folio. They had known Shakespeare on stage and in the business of the company. The volume gave The Tempest, Macbeth and Julius Caesar their first printing. With Martin Droeshout's engraving on its title page, readers had a face to put to the writer's name.\n\nThe book preserves Prospero's farewell to magic. It also gives us Henry VIII, one of the plays Shakespeare worked on after The Tempest. Elsewhere the papers show him signing his name in 1612 and 1613, then returning to London while Stratford's fields were under dispute. In 1616, when he passed his two houses on to his daughter, each was described in the same will.\n\nSources — Shakespeare Documented and The National Archives: Blackfriars deeds, Westminster deposition and probate will. Thomas Greene's notes, the Globe fire letters, the Stratford burial register, the First Folio and the 1634 quarto of The Two Noble Kinsmen. King's College London on Lucy Munro's archival research."
 }
