@@ -1,5 +1,15 @@
 [
  {
+  "id": "colette-banc-presse",
+  "titre": "Colette au banc de presse",
+  "chapeau": "Pendant la Grande Guerre, Colette partagea les repas d’une famille à Verdun et raconta le retour d’un blessé. En 1921, au procès Landru, la reporter du Matin scruta les gestes d’un homme que tout le monde croyait reconnaître.",
+  "image": "data/histoire/images/colette-banc-presse.jpg",
+  "date": "2026-12-15",
+  "annee": 1921,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
   "id": "watts-rue-incendiee",
   "titre": "Watts, la rue incendiée",
   "chapeau": "En août 1965, l’arrestation de Marquette Frye au sud de Los Angeles déclenche plusieurs jours d’affrontements. Des commerces brûlent sur la 103ᵉ Rue et la Garde nationale entre dans Watts. Quand la fumée retombe, les habitants doivent se procurer des vivres et faire entendre leurs demandes.",
