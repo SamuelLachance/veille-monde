@@ -309,12 +309,17 @@ function statique(req, res, url) {
     chemin = '\0';
   }
   if (chemin === '/') chemin = '/veille.html'; // le serveur local ouvre le registre de veille
-  const biographie = /^\/personnages\/a\/([a-z0-9-]+)\/?$/.exec(chemin)?.[1];
-  if (biographie) {
-    res.writeHead(302, { Location: '/index.html#/personnages/a/' + biographie });
+  const archivePage = /^\/(divers\/a\/[a-z0-9-]+\/\d{4})\/?$/.exec(chemin)?.[1];
+  if (archivePage) {
+    res.writeHead(302, { Location: '/index.html#/' + archivePage });
     return res.end();
   }
-  const rubriqueIndex = /^\/data\/(actualites|politique|mythes|personnages)\/index\.json$/.exec(chemin)?.[1];
+  const [, rubriquePage, articlePage] = /^\/(personnages|science|divers)\/a\/([a-z0-9-]+)\/?$/.exec(chemin) || [];
+  if (articlePage) {
+    res.writeHead(302, { Location: '/index.html#/' + rubriquePage + '/a/' + articlePage });
+    return res.end();
+  }
+  const rubriqueIndex = /^\/data\/(actualites|politique|mythes|personnages|science|divers)\/index\.json$/.exec(chemin)?.[1];
   if (rubriqueIndex) {
     try {
       return json(res, 200, indexActualites(depot.chemin(rubriqueIndex)));
@@ -323,7 +328,7 @@ function statique(req, res, url) {
       return json(res, 500, { erreur: 'Actualités indisponibles' });
     }
   }
-  const [, rubrique, identifiant] = /^\/data\/(actualites|politique|mythes|personnages)\/([a-z0-9-]+)\.json$/.exec(chemin) || [];
+  const [, rubrique, identifiant] = /^\/data\/(actualites|politique|mythes|personnages|science|divers)\/([a-z0-9-]+)\.json$/.exec(chemin) || [];
   if (identifiant) {
     try {
       const article = depot.lire(`${rubrique}/${identifiant}.json`, null);
@@ -342,7 +347,7 @@ function statique(req, res, url) {
   const autorise = !chemin.includes('\0') && (
     relatif === 'index.html' || relatif === 'veille.html' ||
     /^data\/histoire\/[a-z0-9-]+\.json$/.test(relatif) ||
-    /^data\/(?:histoire|actualites|politique|mythes|personnages)\/images\/[a-z0-9-]+\.(?:jpe?g|png|webp)$/.test(relatif) ||
+    /^data\/(?:histoire|actualites|politique|mythes|personnages|science|divers)\/images\/[a-z0-9-]+\.(?:jpe?g|png|webp)$/.test(relatif) ||
     /^assets\/[^/]+$/.test(relatif)
   );
   if (!autorise) {

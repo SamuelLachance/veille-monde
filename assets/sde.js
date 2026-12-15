@@ -14,7 +14,9 @@
     actualites: { nom: 'Actualités', tous: 'Toutes les actualités', vide: 'Les premiers articles arrivent bientôt.', image: 'assets/actualites-une.webp', liste: 'Les dernières actualités', cherche: 'Chercher une actualité', ph: 'Un pays, un sujet…', aucun: 'Aucune actualité ne correspond.', docs: 'Les documents consultés', date: true },
     politique: { nom: 'Politique', tous: 'Toutes les idées politiques', vide: 'Les premiers dossiers arrivent bientôt.', image: null, liste: 'Les autres dossiers', cherche: 'Chercher une idée politique', ph: 'Une idée, un penseur, un pays…', aucun: 'Aucun dossier ne correspond.', docs: 'Les textes et études consultés', date: false },
     mythes: { nom: 'Mythes et légendes', tous: 'Tous les mythes et légendes', vide: 'Les premiers récits arrivent bientôt.', image: null, liste: 'D’autres mythes et légendes', cherche: 'Chercher un mythe ou une légende', ph: 'Un dieu, un héros, un lieu…', aucun: 'Aucun récit ne correspond.', docs: 'Les textes anciens et les études consultés', date: false },
-    personnages: { nom: 'Les Personnages marquants', tous: 'Tous les personnages', vide: 'Les premières biographies arrivent bientôt.', cherche: 'Chercher un personnage', ph: 'Un nom, une époque…', aucun: 'Aucun personnage ne correspond.', docs: 'Les documents et études consultés', date: false }
+    personnages: { nom: 'Les Personnages marquants', tous: 'Tous les personnages', vide: 'Les premières biographies arrivent bientôt.', cherche: 'Chercher un personnage', ph: 'Un nom, une époque…', aucun: 'Aucun personnage ne correspond.', docs: 'Les documents et études consultés', date: false },
+    science: { nom: 'Science', tous: 'Tous les articles de science', vide: 'Les premiers articles de science arrivent bientôt.', liste: 'Les autres articles', cherche: 'Chercher un sujet scientifique', ph: 'Un sujet, une expérience…', aucun: 'Aucun article de science ne correspond.', docs: 'Les études et sources consultées', date: true, calendrier: false },
+    divers: { nom: 'Divers', tous: 'Tous les dossiers', vide: 'Les premiers dossiers arrivent bientôt.', liste: 'Les autres dossiers', cherche: 'Chercher un dossier', ph: 'Un sujet, un événement…', aucun: 'Aucun dossier ne correspond.', docs: 'Sources du dossier', date: false }
   };
   const D = {
     index: null,
@@ -42,7 +44,7 @@
     return el;
   }
   const urlSure = (u) => typeof u === 'string' && /^https?:\/\//.test(u);
-  const imageSure = (u) => urlSure(u) || /^data\/(?:histoire|actualites|politique|mythes|personnages)\/images\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(u || '');
+  const imageSure = (u) => urlSure(u) || /^data\/(?:histoire|actualites|politique|mythes|personnages|science|divers)\/images\/[a-z0-9-]+\.(jpe?g|png|webp)$/.test(u || '');
   const fond = (u) => (u === 'assets/actualites-une.webp' || imageSure(u) ? { backgroundImage: `url("${u.replace(/"/g, '%22')}")` } : null);
   const annee = (a) => (typeof a !== 'number' ? '' : a < 0 ? `${-a} av. J.-C.` : String(a));
   const melange = (l) => l.map((x) => [Math.random(), x]).sort((a, b) => a[0] - b[0]).map((x) => x[1]);
@@ -286,12 +288,92 @@
     const cible = s.querySelector('h2') || s;
     scrollTo({ top: Math.max(0, cible.getBoundingClientRect().top + scrollY - hauteurTete() - 16), behavior: 'smooth' });
   }
-  function article(id, actualite = false) {
+  function listeArchive(archive, retour) {
+    const annees = archive.annees;
+    const filtre = h('input', { type: 'search', id: 'filtre-archive', placeholder: '1921, Ohio, Bess Myerson…' });
+    const aucun = h('p', { hidden: true, role: 'status' }, 'Aucune année ne correspond.');
+    const groupes = new Map();
+    for (const a of annees) {
+      const decade = Math.floor(a.annee / 10) * 10;
+      if (!groupes.has(decade)) groupes.set(decade, []);
+      const photo = a.image;
+      const titre = a.nom || 'Sans titre décerné';
+      const lien = h('a', { href: retour + '/' + a.annee, class: 'annee-archive' },
+        photo && imageSure(photo.url) ? h('img', { loading: 'lazy', decoding: 'async', src: photo.url, alt: '' }) : null,
+        h('span', null, h('strong', null, String(a.annee)), h('span', null, titre),
+          a.representation ? h('small', null, a.representation) : null));
+      groupes.get(decade).push({ lien, recherche: simple([a.annee, a.nom, a.representation, a.succession?.nom, a.texte].filter(Boolean).join(' ')) });
+    }
+    const sections = [...groupes].map(([decade, cartes]) => ({
+      cartes, bloc: h('section', { class: 'decennie-archive' }, h('h3', null, 'Années ' + decade),
+        h('div', { class: 'grille-archive' }, cartes.map(carte => carte.lien)))
+    }));
+    filtre.addEventListener('input', () => {
+      const q = simple(filtre.value).trim();
+      for (const { cartes, bloc } of sections) {
+        for (const { lien, recherche } of cartes) lien.hidden = !recherche.includes(q);
+        bloc.hidden = cartes.every(({ lien }) => lien.hidden);
+      }
+      aucun.hidden = sections.some(({ bloc }) => !bloc.hidden);
+    });
+    return h('section', { id: 'chronologie', class: 'archive-editoriale' },
+      h('h2', null, 'Les éditions année par année'),
+      h('p', null, archive.intro),
+      h('label', { for: 'filtre-archive' }, 'Filtrer par année, nom ou État'), filtre,
+      aucun, sections.map(({ bloc }) => bloc));
+  }
+
+  function ficheArchive(a, actualite, cle) {
+    const retour = lienRecit(a.id, actualite);
+    const ligne = a.archive?.annees || [];
+    const pos = ligne.findIndex(e => String(e.annee) === cle);
+    const chronologie = retour + '/chronologie';
+    if (pos < 0) return h('div', { class: 'page' }, h('h1', null, 'Année introuvable'), h('a', { href: chronologie }, 'Retour à la chronologie'));
+    const e = ligne[pos];
+    const titre = (a.archive.label || a.titre) + ' ' + e.annee;
+    document.title = titre + ' — Source d’époque';
+    const champs = [
+      ['Couronnement', e.couronnement ? dateTexte(e.couronnement) : null],
+      ['Lieu de la finale', e.lieu], ['État ou district représenté', e.representation], ['Ville associée', e.ville],
+      ['Âge au couronnement', e.age ? e.age + ' ans' : null], ['Talent présenté', e.talent],
+      ['Nombre de candidates', e.participantes], ['Présentation', e.presentateurs], ['Diffusion', e.diffuseur],
+      ['Première dauphine', e.premiereDauphine], ['Deuxième dauphine', e.deuxiemeDauphine],
+      ['Troisième dauphine', e.troisiemeDauphine], ['Quatrième dauphine', e.quatriemeDauphine]
+    ].filter(([, valeur]) => valeur);
+    const liens = (e.sources || []).filter(x => urlSure(x.url));
+    const portrait = (img, nom) => img && imageSure(img.url) ? h('figure', null,
+      h('img', { src: img.url, alt: img.alt || nom || titre }),
+      h('figcaption', { class: 'meta' }, [
+        urlSure(img.page) ? h('a', { href: img.page, rel: 'noopener noreferrer' }, img.credit || 'Source de la photo') : img.credit,
+        img.licence ? ' · ' : null,
+        urlSure(img.licenceUrl) ? h('a', { href: img.licenceUrl, rel: 'noopener noreferrer' }, img.licence) : img.licence
+      ])) : null;
+    return h('div', { class: 'page fiche-archive' },
+      h('a', { href: chronologie, class: 'surtitre' }, '← Retour à la chronologie'),
+      h('h1', null, titre),
+      h('p', { class: 'fiche-archive-nom' }, e.nom || 'Sans titre décerné'),
+      h('button', { class: 'partage', type: 'button', onclick: () => copierLien(lienPartage(a.id, actualite) + e.annee + '/') }, 'Copier le lien de cette édition'),
+      h('div', { class: 'fiche-archive-grille' },
+        portrait(e.image, e.nom),
+        h('div', { class: 'texte' },
+          champs.length ? h('dl', { class: 'reperes-archive' }, champs.map(([label, valeur]) => [h('dt', null, label), h('dd', null, valeur)])) : null,
+          e.texte ? h('p', null, e.texte) : null,
+          e.succession ? h('section', null, h('h2', null, e.succession.nom), h('p', null, e.succession.texte),
+            portrait(e.succession.image, e.succession.nom)) : null,
+          e.portrait && urlSure(e.portrait) ? h('p', null, h('a', { href: e.portrait, rel: 'noopener noreferrer' }, 'Consulter les portraits dans les archives officielles')) : null,
+          liens.length ? h('section', null, h('h2', null, 'Sources'), h('ul', { class: 'liste' },
+            liens.map(x => h('li', null, h('a', { href: x.url, rel: 'noopener noreferrer' }, x.titre))))) : null)),
+      h('nav', { class: 'suite-temps', 'aria-label': 'Années voisines' },
+        ligne[pos - 1] ? h('a', { href: retour + '/' + ligne[pos - 1].annee }, '← ' + ligne[pos - 1].annee) : h('span'),
+        ligne[pos + 1] ? h('a', { href: retour + '/' + ligne[pos + 1].annee }, ligne[pos + 1].annee + ' →') : h('span')));
+  }
+
+  function article(id, actualite = false, sousPage = '') {
     const index = actualite ? D.rub[actualite].index || [] : D.index;
     const articles = actualite ? D.rub[actualite].articles : D.articles;
     const e = index.find((x) => x.id === id);
     const a = articles[id];
-    const label = actualite === 'personnages' ? 'la biographie' : actualite ? 'l’actualité' : 'l’histoire';
+    const label = actualite === 'personnages' ? 'la biographie' : actualite ? 'l’article' : 'l’histoire';
     if (a === false || !/^[a-z0-9-]+$/.test(id)) {
       return h('div', { class: 'page' }, h('p', null, actualite ? 'Article introuvable.' : 'Histoire introuvable.'),
         h('a', { href: actualite ? '#/' + actualite : '#/epoques' }, actualite ? RUB[actualite].tous : 'Toutes les histoires'));
@@ -301,10 +383,14 @@
         articles[id] = null;
         lireJson('data/' + (actualite || 'histoire') + '/' + id + '.json')
           .then((x) => { articles[id] = x?.titre && Array.isArray(x.sections) ? x : false; }, () => { articles[id] = false; })
-          .then(() => { if (location.hash === lienRecit(id, actualite)) rendre(); });
+          .then(() => {
+            const href = lienRecit(id, actualite);
+            if (location.hash === href || (actualite === 'divers' && location.hash.startsWith(href + '/'))) rendre();
+          });
       }
       return h('p', { class: 'chargement', role: 'status' }, 'Chargement de ' + label + '…');
     }
+    if (actualite === 'divers' && sousPage && sousPage !== 'chronologie') return ficheArchive(a, actualite, sousPage);
     document.title = a.titre + ' — Source d’époque';
     const ep = (e && e.epoque) || '';
     const secs = a.sections || [];
@@ -332,7 +418,9 @@
         urlSure(img.licenceUrl) ? h('a', { href: img.licenceUrl, rel: 'noopener noreferrer' }, img.licence) : img.licence) : null,
       h('div', { class: 'art-corps' },
         h('article', { class: 'texte' },
+          a.archive?.annees?.length ? h('p', null, h('a', { href: '#chronologie', onclick: (ev) => { ev.preventDefault(); allerA('chronologie'); } }, 'Explorer les éditions année par année ↓')) : null,
           recit.map((s, i) => h('section', { id: ancre(i) }, h('h2', null, s.titre), (s.paragraphes || []).map(bloc))),
+          a.archive?.annees?.length ? listeArchive(a.archive, lienRecit(id, actualite)) : null,
           (a.voirAussi || []).filter((v) => /^#\/[a-z0-9/-]+$/.test(v.href || '')).map((v) => h('p', { class: 'voir-aussi' }, h('a', { href: v.href }, v.titre + ' →'))),
           h('div', { class: 'ornement', 'aria-hidden': 'true' }, '❦ ❦ ❦'),
           sources.length || (a.documents || []).length
@@ -346,6 +434,7 @@
             : null),
         h('nav', { class: 'sommaire', 'aria-label': 'Sommaire' }, h('strong', null, actualite ? 'Dans cet article' : 'Dans cette histoire'),
           recit.map((s, i) => h('a', { href: '#' + ancre(i), 'data-ancre': ancre(i), onclick: (ev) => { ev.preventDefault(); allerA(ancre(i)); } }, s.titre)),
+          a.archive?.annees?.length ? h('a', { href: '#chronologie', 'data-ancre': 'chronologie', onclick: (ev) => { ev.preventDefault(); allerA('chronologie'); } }, 'Éditions année par année') : null,
           h('a', { href: '#sources', onclick: (ev) => { ev.preventDefault(); const s = document.getElementById('sources'); if (s) s.scrollIntoView({ behavior: 'smooth' }); } }, 'Comment on le sait'),
           h('p', { class: 'temps', id: 'temps-restant' }, `${minutes} min de lecture`))),
       h('div', { class: 'fin' },
@@ -439,6 +528,7 @@
 
   function rubrique(k, r = []) {
     const c = RUB[k], l = D.rub[k].index;
+    const avecCalendrier = c.date && c.calendrier !== false;
     if (!l) return h('p', { class: 'chargement', role: 'status' }, 'Chargement…');
     if (!l.length) return h('div', { class: 'page' }, h('h1', null, c.nom), h('p', null, D.rub[k].erreur ? 'Impossible de charger cette rubrique.' : c.vide));
     if (k === 'personnages') return [
@@ -446,7 +536,7 @@
       h('section', { class: 'bloc section', 'aria-label': 'Biographies' },
         h('div', { class: 'grille' }, l.map((e) => carte(e, false, k, 'h2'))))
     ];
-    if (c.date && r[1]) return [h('div', { class: 'page-tete' }, h('h1', null, c.nom)), calendrier(k, l, r)];
+    if (avecCalendrier && r[1]) return [h('div', { class: 'page-tete' }, h('h1', null, c.nom)), calendrier(k, l, r)];
     const [une, ...recents] = l;
     const img = une.image || c.image;
     return [
@@ -459,7 +549,7 @@
           h('span', { class: 'meta' }, [c.date ? dateTexte(une.date) : null, une.minutes + ' min de lecture'].filter(Boolean).join(' · '))
         ]
       }),
-      c.date ? calendrier(k, l, r) : recents.length ? h('section', { class: 'bloc section' },
+      avecCalendrier ? calendrier(k, l, r) : recents.length ? h('section', { class: 'bloc section' },
         teteSection(c.liste),
         h('div', { class: 'grille' }, recents.map((x, i) => carte(x, i === 0, k)))) : null
     ];
@@ -481,7 +571,7 @@
     if (nouvelles) {
       nav = nouvelles;
       document.title = RUB[nouvelles].nom + ' — Source d’époque';
-      vue = r[2] && r[1] === 'a' ? article(r[2], nouvelles) : rubrique(nouvelles, r);
+      vue = r[2] && r[1] === 'a' ? article(r[2], nouvelles, r[3]) : rubrique(nouvelles, r);
     }
     else if (!D.index) vue = h('p', { class: 'chargement' }, 'Chargement des histoires…');
     else if (!D.index.length) vue = h('p', { class: 'chargement' }, D.indexErreur ? 'Impossible de charger les histoires. Réessayez dans un instant.' : 'Les premières histoires arrivent bientôt.');
@@ -502,7 +592,9 @@
       else a.removeAttribute('aria-current');
     });
     if (r[0] === 'a' && D.articles[r[1]]) suivreLecture(r[1], D.index.find((x) => x.id === r[1])?.minutes || 0, 'Histoire terminée ✓');
-    if (nouvelles && r[1] === 'a' && D.rub[nouvelles].articles[r[2]]) suivreLecture(cleLecture(r[2], nouvelles), D.rub[nouvelles].index?.find((x) => x.id === r[2])?.minutes || 0, 'Article terminé ✓');
+    const ficheAnnuelle = nouvelles === 'divers' && r[3] && r[3] !== 'chronologie';
+    if (nouvelles && !ficheAnnuelle && r[1] === 'a' && D.rub[nouvelles].articles[r[2]]) suivreLecture(cleLecture(r[2], nouvelles), D.rub[nouvelles].index?.find((x) => x.id === r[2])?.minutes || 0, 'Article terminé ✓');
+    if (nouvelles === 'divers' && r[3] === 'chronologie') requestAnimationFrame(() => allerA('chronologie'));
   }
   addEventListener('hashchange', () => { rendre(); scrollTo(0, 0); });
   document.querySelector('.evitement').addEventListener('click', (ev) => {
@@ -529,14 +621,18 @@
       return;
     }
     const biographies = q ? (D.rub.personnages.index || []).filter((e) => simple(e.titre + ' ' + e.rubrique).includes(q)) : [];
+    const sciences = q ? (D.rub.science.index || []).filter((e) => simple([e.titre, e.chapeau, e.rubrique].join(' ')).includes(q)) : [];
+    const dossiers = q ? (D.rub.divers.index || []).filter((e) => simple([e.titre, e.chapeau, e.rubrique].join(' ')).includes(q)) : [];
     const histoires = (D.index || []).filter((e) => !q || simple(e.titre + ' ' + e.chapeau + ' ' + annee(e.annee) + ' ' + nomEpoque(e.epoque)).includes(q));
     const lignes = [
       ...biographies.map((e) => ({ e, rubrique: 'personnages', meta: e.rubrique })),
+      ...sciences.map((e) => ({ e, rubrique: 'science', meta: ['Science', e.rubrique].filter(Boolean).join(' · ') })),
+      ...dossiers.map((e) => ({ e, rubrique: 'divers', meta: ['Divers', e.rubrique].filter(Boolean).join(' · ') })),
       ...histoires.slice(0, 12).map((e) => ({ e, meta: [nomEpoque(e.epoque), annee(e.annee), e.minutes + ' min'].filter(Boolean).join(' · ') }))
     ].slice(0, 12);
     res.replaceChildren(...(lignes.length ? lignes.map(({ e, rubrique, meta }) =>
       h('a', { href: lienRecit(e.id, rubrique), onclick: fermer }, h('div', null, e.titre), h('small', null, meta)))
-      : [h('p', { class: 'meta' }, 'Aucune histoire ne correspond… pour l’instant.')]));
+      : [h('p', { class: 'meta' }, 'Aucun résultat pour cette recherche.')]));
   }
   document.getElementById('chercher-ouvrir').onclick = ouvrir;
   document.getElementById('chercher-fermer').onclick = fermer;
@@ -554,6 +650,6 @@
   });
   Object.keys(RUB).forEach((k) => lireJson('data/' + k + '/index.json').then((l) => { D.rub[k].index = k === 'personnages' ? l.slice().sort((a, b) => (a.annee ?? Infinity) - (b.annee ?? Infinity) || a.titre.localeCompare(b.titre, 'fr')) : l; }, () => { D.rub[k].index = []; D.rub[k].erreur = true; }).then(() => {
     if (location.hash.split('/')[1] === k) rendre();
-    if (!boite.hidden && k === 'personnages') chercher();
+    if (!boite.hidden) chercher();
   }));
 })();

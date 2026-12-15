@@ -1,0 +1,76 @@
+{
+  "id": "venin-abeille-cancer-sein",
+  "titre": "Venin d’abeille et cancer du sein",
+  "chapeau": "Un visuel viral affirme que le venin d’abeille détruit 100 % des cellules du cancer du sein en moins de 60 minutes. L’étude de 2020 a observé des effets sur des cellules en culture, dans des conditions précises. Elle n’a pas testé de traitement chez des patientes.",
+  "date": "2026-12-14",
+  "categorie": "science",
+  "rubrique": "Vérification · Santé",
+  "image": {
+    "url": "data/science/images/abeille-domestique.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Apis_Mellifera_Weston_Honey_Bee.jpg",
+    "credit": "Photoabc, Wikimedia Commons",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.fr",
+    "alt": "Une abeille domestique s’approche d’une fleur rose."
+  },
+  "sections": [
+    {
+      "titre": "Verdict — affirmation trompeuse",
+      "paragraphes": [
+        "La publication virale s’appuie sur une vraie étude. Elle généralise à tout le cancer du sein des résultats obtenus sur des cellules cultivées au laboratoire. Les chercheurs ont observé des dommages à la membrane de certaines cellules et une baisse de leur viabilité. Le chiffre de 100 % ne décrit pas les résultats de toutes les expériences menées pendant une heure."
+      ]
+    },
+    {
+      "titre": "D’où viennent les 60 minutes",
+      "paragraphes": [
+        "En 2020, l’équipe de Ciara Duffy a comparé l’effet du venin entier et celui de la mélittine, l’un de ses principaux composants. Certaines lignées de cancer du sein triple négatif et de cancer du sein enrichi en HER2 figuraient parmi les plus sensibles. Une lignée est une population de cellules que les chercheurs peuvent cultiver et étudier en laboratoire.",
+        "L’institut de recherche a résumé ses travaux en évoquant la destruction de membranes cellulaires en 60 minutes à une concentration précise. Dans l’article scientifique, la figure 2 distingue ce que les chercheurs voient au microscope des mesures de viabilité et de mort cellulaire. Dans un test à une heure, la part des cellules d’une lignée triple négative classées en mort cellulaire tardive ou en nécrose était de 8,3 % avec le venin et de 23,6 % avec la mélittine. Ces chiffres concernent ce test précis et cette catégorie de cellules.",
+        "Dans l’expérience qui a suivi la viabilité pendant une heure, le venin entier a aussi affecté les cellules normales testées. La mélittine a davantage réduit la viabilité des deux lignées cancéreuses que celle des cellules normales utilisées pour cette comparaison."
+      ]
+    },
+    {
+      "titre": "Ce qu’il reste à démontrer",
+      "paragraphes": [
+        "L’équipe a aussi testé la mélittine associée à une chimiothérapie chez des souris. Dans ce modèle, l’association a freiné la croissance des tumeurs. Pour établir un bénéfice chez des patientes, il faudrait des essais cliniques qui mesurent à la fois l’efficacité et les effets indésirables.",
+        "Le venin d’abeille n’est pas un traitement validé du cancer du sein. Une piqûre peut provoquer une réaction allergique grave. En cas de question sur un traitement du cancer, l’équipe d’oncologie peut expliquer les options qui conviennent à la personne et à sa situation."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Nous avons comparé le texte de l’image au communiqué de l’institut et aux résultats publiés dans la figure 2 de l’étude. UCLA Health présente la mélittine comme une piste expérimentale. La Société canadienne du cancer décrit les traitements utilisés pour le cancer du sein triple négatif."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Étude originale sur le venin d’abeille et la mélittine, figure 2",
+      "auteur": "Ciara Duffy et coll.",
+      "date": "2020",
+      "bibliotheque": "npj Precision Oncology",
+      "cote": "DOI 10.1038/s41698-020-00129-0",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7463160/#Fig2"
+    },
+    {
+      "titre": "La présentation des résultats par l’institut de recherche",
+      "auteur": "Harry Perkins Institute of Medical Research",
+      "url": "https://perkins.org.au/honeybee-venom-as-an-anti-cancer-treatment-continues/"
+    },
+    {
+      "titre": "Où en est la recherche sur le venin d’abeille et le cancer",
+      "auteur": "UCLA Health",
+      "date": "2026",
+      "url": "https://www.uclahealth.org/news/article/research-expands-using-bee-venom-treat-cancer"
+    },
+    {
+      "titre": "Traitements du cancer du sein triple négatif",
+      "auteur": "Société canadienne du cancer",
+      "url": "https://cancer.ca/fr/cancer-information/cancer-types/breast/treatment/triple-negative-breast-cancer"
+    },
+    {
+      "titre": "Piqûres d’abeille et risque de réaction allergique grave",
+      "auteur": "Health New Zealand",
+      "url": "https://www.healthnz.govt.nz/health-topics/tests-and-treatments/emergencies-and-first-aid/bites-stings/bee-wasp-stings"
+    }
+  ]
+}

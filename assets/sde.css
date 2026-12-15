@@ -276,3 +276,22 @@ a.cal-jour:hover { background: var(--papier-2); }
 
 ul.inconnus .question { display: block; }
 ul.inconnus .reponse { margin: 4px 0 10px; color: var(--encre-2, inherit); }
+
+.archive-editoriale label { display: block; margin-bottom: 7px; font: 600 15px var(--sans); }
+.archive-editoriale input { width: 100%; padding: 10px 12px; border: 1px solid var(--ligne); border-radius: 6px; background: var(--papier); color: var(--encre); font: 16px var(--sans); }
+.decennie-archive h3 { margin: 26px 0 10px; font-family: var(--sans); }
+.grille-archive { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(230px, 100%), 1fr)); gap: 9px; }
+.annee-archive { display: flex; min-height: 76px; gap: 10px; align-items: center; padding: 8px; border: 1px solid var(--ligne); border-radius: 6px; text-decoration: none; color: var(--encre); font: 15px/1.4 var(--sans); }
+.annee-archive:hover { background: var(--papier-2); }
+.annee-archive[hidden] { display: none; }
+.annee-archive img { width: 56px; height: 62px; object-fit: cover; object-position: center 25%; border-radius: 3px; }
+.annee-archive span span, .annee-archive small { display: block; }
+.annee-archive small { color: var(--encre-2); }
+.fiche-archive-nom { font: 600 clamp(20px, 4vw, 32px)/1.2 var(--serif); }
+.fiche-archive-grille { display: flex; flex-wrap: wrap; gap: clamp(20px, 4vw, 42px); margin: 24px 0; }
+.fiche-archive-grille figure { margin: 0; flex: 1 1 220px; max-width: 390px; }
+.fiche-archive-grille figure img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: contain; object-position: left top; }
+.fiche-archive-grille .texte { flex: 2 1 340px; min-width: 0; }
+.reperes-archive { margin: 0 0 24px; display: grid; grid-template-columns: minmax(95px, 1fr) 2fr; gap: 7px 16px; font: 16px/1.45 var(--sans); }
+.reperes-archive dt { color: var(--encre-2); }
+.reperes-archive dd { margin: 0; }

@@ -44,7 +44,7 @@ const signaux = path.resolve(process.env.VM_FLUX || path.join(racine, 'data', 'f
 const avecSignaux = fs.existsSync(signaux);
 if (avecSignaux) fs.copyFileSync(signaux, path.join(sortie, 'data', 'flux.json'));
 const rubriques = new Map();
-for (const nom of ['actualites', 'politique', 'mythes', 'personnages']) {
+for (const nom of ['actualites', 'politique', 'mythes', 'personnages', 'science', 'divers']) {
   const redaction = path.join(racine, 'data', nom);
   const dossier = path.join(sortie, 'data', nom);
   const articles = indexActualites(redaction);
@@ -61,9 +61,9 @@ fs.writeFileSync(path.join(sortie, '.nojekyll'), '');
 const SITE = (process.env.SITE_URL || 'https://sourcedepoque.ca').replace(/\/$/, '');
 const esc = (s) => String(s || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
 const court = (s, n) => { s = String(s || '').replace(/\s+/g, ' ').trim(); return s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)) + '…'; };
-function apercu(prefixe, e) {
+function apercu(prefixe, e, annee = '') {
   if (!e || !/^[a-z0-9-]+$/.test(e.id || '')) return 0;
-  const chemin = prefixe + 'a/' + e.id + '/';
+  const chemin = prefixe + 'a/' + e.id + '/' + (annee ? annee + '/' : '');
   const retour = '../'.repeat(chemin.split('/').length - 1) + '#/' + chemin.slice(0, -1);
   const url = SITE + '/' + chemin;
   // Les images hébergées ailleurs (Wikimedia) refusent souvent les robots d'aperçu : on sert alors
@@ -103,7 +103,20 @@ const indexHistoire = path.join(racine, 'data', 'histoire', 'index.json');
 let apercus = 0;
 if (fs.existsSync(indexHistoire)) for (const e of JSON.parse(fs.readFileSync(indexHistoire, 'utf8'))) apercus += apercu('', e);
 for (const [nom, articles] of rubriques) {
-  for (const article of articles) apercus += apercu(nom + '/', article);
+  for (const article of articles) {
+    apercus += apercu(nom + '/', article);
+    if (nom !== 'divers') continue;
+    const dossier = JSON.parse(fs.readFileSync(path.join(sortie, 'data', nom, article.id + '.json'), 'utf8'));
+    for (const edition of dossier.archive?.annees || []) {
+      if (!Number.isInteger(edition.annee) || !/^\d{4}$/.test(String(edition.annee))) continue;
+      apercus += apercu(nom + '/', {
+        id: article.id,
+        titre: (dossier.archive.label || article.titre) + ' ' + edition.annee + (edition.nom ? ' — ' + edition.nom : ''),
+        chapeau: edition.texte || [edition.nom, edition.representation, edition.lieu].filter(Boolean).join(' · '),
+        image: edition.image?.url
+      }, edition.annee);
+    }
+  }
 }
 
 // Version dans chaque adresse : le navigateur ne sert jamais un vieux programme.
