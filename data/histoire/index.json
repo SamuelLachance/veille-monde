@@ -1,5 +1,985 @@
 [
  {
+  "id": "marc-aurele-lettres-et-empire",
+  "titre": "Marc Aurèle, les lettres et l’empire",
+  "chapeau": "Jeune héritier, Marc Aurèle écrit à Fronton pour lui raconter ses lectures, les vendanges et le dîner. Devenu empereur, il continue d’écrire. Ses lettres et ses notes permettent de le suivre du travail d’élève aux décisions d’un souverain qui partage le pouvoir.",
+  "image": "data/histoire/images/marc-aurele-lettres-et-empire.jpg",
+  "date": "2026-12-16",
+  "annee": 161,
+  "epoque": "antiquite",
+  "minutes": 5
+ },
+ {
+  "id": "picasso-paris-vollard",
+  "titre": "Picasso, de l’exposition Vollard au Bateau-Lavoir",
+  "chapeau": "En 1900, Picasso vient voir Paris avec Carles Casagemas. L’année suivante, le marchand Ambroise Vollard fait circuler son nom. Il lui faut encore trois ans pour installer son atelier à Montmartre, où ses amis et ses modèles le voient reprendre sa manière de peindre.",
+  "image": "data/histoire/images/picasso-paris-vollard.jpg",
+  "date": "2026-12-16",
+  "annee": 1901,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "romantisme-allemand-iena-friedrich",
+  "titre": "Le romantisme allemand, de Iéna à Friedrich",
+  "chapeau": "À Iéna, les frères Schlegel et Novalis publient de courts fragments qui invitent le lecteur à poursuivre leur pensée. Douze ans plus tard, devant une toile de Friedrich, Kleist cherche à décrire ce qui arrive au regard quand le peintre a presque tout retiré.",
+  "image": "data/histoire/images/romantisme-allemand-iena-friedrich.jpg",
+  "date": "2026-12-16",
+  "annee": 1810,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "theodora-de-constantinople-a-ravenne",
+  "titre": "Théodora, de Constantinople à Ravenne",
+  "chapeau": "À l’hippodrome de Constantinople, les gens de théâtre vivent sous le regard des factions. Procope y situe l’enfance de Théodora. Devenue impératrice, elle apparaît dans son récit de la révolte de 532, puis sous son propre nom dans le serment que prêtent les gouverneurs.",
+  "image": "data/histoire/images/theodora-de-constantinople-a-ravenne.jpg",
+  "date": "2026-12-16",
+  "annee": 527,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "gene-kelly-la-danse-pour-la-camera",
+  "titre": "Gene Kelly, la danse pour la caméra",
+  "chapeau": "Gene Kelly débute au cinéma auprès de Judy Garland, puis invente des partenaires qu’on ne peut filmer à côté de lui. Avec Stanley Donen et les équipes des studios, il s’essaie au double, au dessin animé, aux rues de New York et à un ancien air que le cinéma remet sous la pluie.",
+  "image": "data/histoire/images/gene-kelly-la-danse-pour-la-camera.jpg",
+  "date": "2026-12-16",
+  "annee": 1952,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "vincenzo-bellini-de-pasta-aux-puritains",
+  "titre": "Vincenzo Bellini, de la voix de Pasta aux Puritains",
+  "chapeau": "Pour Giuditta Pasta, Bellini compose la jeune somnambule Amina puis la prêtresse Norma. Quand son travail avec le librettiste Felice Romani se défait, il emporte à Paris ce qu’il a appris auprès des chanteurs italiens. Quatre d’entre eux créent Les Puritains en 1835.",
+  "image": "data/histoire/images/vincenzo-bellini-de-pasta-aux-puritains.jpg",
+  "date": "2026-12-16",
+  "annee": 1831,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "marcel-proust-en-voyage",
+  "titre": "Marcel Proust en voyage, de Beg-Meil à Venise et Cabourg",
+  "chapeau": "Marcel Proust part en Bretagne avec Reynaldo Hahn, cherche à Venise les lieux décrits par Ruskin et revient plusieurs étés au Grand Hôtel de Cabourg. Entre les lettres du voyageur et les pages de la Recherche, les mêmes lieux changent de forme.",
+  "image": "data/histoire/images/marcel-proust-en-voyage.jpg",
+  "date": "2026-12-16",
+  "annee": 1900,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "de-gaulle-voyages-washington-quebec",
+  "titre": "Les voyages de De Gaulle, de Washington au balcon de Montréal",
+  "chapeau": "De Gaulle traverse l’Atlantique en 1944 pour parler à Roosevelt au nom d’une France encore occupée. Il revient auprès de Truman, puis s’adresse au Congrès sous Eisenhower. À Montréal, en 1967, il emploie le souvenir de la Libération devant une foule québécoise. Ottawa répond.",
+  "image": "data/histoire/images/de-gaulle-voyages-washington-quebec.jpg",
+  "date": "2026-12-16",
+  "annee": 1967,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "giscard-le-septennat-des-reformes",
+  "titre": "Valéry Giscard d’Estaing et le septennat des réformes",
+  "chapeau": "La majorité passe à dix-huit ans quelques semaines après l’arrivée de Valéry Giscard d’Estaing à l’Élysée. Le Parlement élargit ensuite l’accès au Conseil constitutionnel, débat de l’IVG et réforme le divorce. Le président qui voulait changer les règles doit aussi gouverner une France où le chômage progresse.",
+  "image": "data/histoire/images/giscard-le-septennat-des-reformes.jpg",
+  "date": "2026-12-16",
+  "annee": 1974,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "jacques-chirac-de-matignon-a-elysee",
+  "titre": "Jacques Chirac, de la cohabitation à l’Élysée",
+  "chapeau": "En 1988, Jacques Chirac affronte à la télévision le président dont il dirige le gouvernement. Sept ans plus tard, le maire de Paris se retrouve face à un autre Premier ministre, Édouard Balladur. Il doit le devancer avant de pouvoir disputer l’Élysée à Lionel Jospin.",
+  "image": "data/histoire/images/jacques-chirac-de-matignon-a-elysee.jpg",
+  "date": "2026-12-16",
+  "annee": 1995,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "federico-garcia-lorca-de-la-barraca-a-grenade",
+  "titre": "Federico García Lorca, de La Barraca au dernier été à Grenade",
+  "chapeau": "Federico García Lorca revient dans son village natal pour l’inauguration de la bibliothèque en 1931. Avec La Barraca, il porte les classiques sur les places d’Espagne, tandis que ses propres pièces traversent l’Atlantique. En juillet 1936, il reprend le train pour Grenade.",
+  "image": "data/histoire/images/federico-garcia-lorca-de-la-barraca-a-grenade.jpg",
+  "date": "2026-12-16",
+  "annee": 1936,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "jean-ii-premiere-captivite-1356-1360",
+  "titre": "Jean II, quatre ans pour sortir de captivité",
+  "chapeau": "Après Poitiers, Jean II passe de Bordeaux à l’Angleterre avec son fils Philippe et une partie de sa maison. Il conserve ses serviteurs et négocie avec Édouard III. À Paris, son fils aîné Charles mesure ce que le royaume peut céder pour le faire revenir.",
+  "image": "data/histoire/images/jean-ii-premiere-captivite-1356-1360.jpg",
+  "date": "2026-12-16",
+  "annee": 1356,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "mae-west-de-diamond-lil-a-hollywood",
+  "titre": "Mae West, de Diamond Lil aux studios de Hollywood",
+  "chapeau": "À Broadway, Mae West écrit les rôles qu’elle veut jouer. La police ferme certaines de ses pièces, mais Diamond Lil tient l’affiche. Paramount reprend le personnage pour le cinéma, et West construit une carrière au fil des négociations sur ses dialogues, ses titres et ses fins de films.",
+  "image": "data/histoire/images/mae-west-de-diamond-lil-a-hollywood.jpg",
+  "date": "2026-12-16",
+  "annee": 1933,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "prise-de-rome-1870-de-porta-pia-a-la-capitale",
+  "titre": "La prise de Rome en 1870, de la brèche de Porta Pia à la capitale",
+  "chapeau": "Le 20 septembre 1870, l’armée italienne entre dans Rome et la garnison pontificale capitule. Les habitants doivent remettre les services en marche, les provinces votent et le Parlement prépare le transfert depuis Florence. Pie IX refuse de reconnaître le nouvel ordre.",
+  "image": "data/histoire/images/prise-de-rome-1870-de-porta-pia-a-la-capitale.jpg",
+  "date": "2026-12-16",
+  "annee": 1870,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "erich-von-stroheim-greed-et-les-roles",
+  "titre": "Erich von Stroheim, de Greed au majordome de Sunset Boulevard",
+  "chapeau": "Erich von Stroheim tourne Greed dans les rues de San Francisco et dans la vallée de la Mort, mais le public n’en découvre qu’une copie de dix bobines. Derrière ces coupes, une carrière relie le faux comte de Foolish Wives à l’ancien cinéaste que Billy Wilder lui fait jouer dans Sunset Boulevard.",
+  "image": "data/histoire/images/erich-von-stroheim-greed-et-les-roles.png",
+  "date": "2026-12-16",
+  "annee": 1924,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "louis-jouvet-du-vieux-colombier-a-l-athenee",
+  "titre": "Louis Jouvet, du Vieux-Colombier à l’Athénée",
+  "chapeau": "Louis Jouvet commence par jouer au Vieux-Colombier et préparer les accessoires de la troupe. Après le succès de Knock, il monte Giraudoux et Molière à l’Athénée. Programmes, lettres et photographies suivent son travail à Paris, à New York et à Rio de Janeiro.",
+  "image": "data/histoire/images/louis-jouvet-du-vieux-colombier-a-l-athenee.jpg",
+  "date": "2026-12-16",
+  "annee": 1936,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "la-fontaine-trois-recueils-fables",
+  "titre": "La Fontaine, d’un prince à l’autre au fil des Fables",
+  "chapeau": "En 1668, La Fontaine offre ses premières fables au jeune fils de Louis XIV. Dix ans après, il dédie un autre recueil à Madame de Montespan. Quand vient le dernier livre, il invite le duc de Bourgogne à chercher lui-même la morale d’une histoire de chat et de moineaux.",
+  "image": "data/histoire/images/la-fontaine-trois-recueils-fables.jpg",
+  "date": "2026-12-16",
+  "annee": 1668,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "ginger-rogers-de-stage-door-a-kitty-foyle",
+  "titre": "Ginger Rogers, de Stage Door à l’Oscar de Kitty Foyle",
+  "chapeau": "À la RKO, Ginger Rogers danse avec Fred Astaire et joue déjà d’autres rôles, ceux d’une danseuse qui attend une audition, d’une vendeuse qui perd sa place, puis d’une salariée que son mariage confronte aux usages d’une famille fortunée. Ces personnages la mènent à l’Oscar de 1941.",
+  "image": "data/histoire/images/ginger-rogers-de-stage-door-a-kitty-foyle.jpg",
+  "date": "2026-12-16",
+  "annee": 1941,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "eugenie-des-tuileries-a-hastings",
+  "titre": "Eugénie quitte les Tuileries et retrouve son fils à Hastings",
+  "chapeau": "Le 4 septembre 1870, Eugénie quitte les Tuileries avec Adélaïde Lebreton. Pendant que la République est proclamée à Paris, elle cherche un moyen de gagner l’Angleterre. Les lettres et les témoignages suivent sa traversée et ses retrouvailles avec son fils.",
+  "image": "data/histoire/images/eugenie-des-tuileries-a-hastings.jpg",
+  "date": "2026-12-16",
+  "annee": 1870,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "tchaikovski-compose-casse-noisette",
+  "titre": "Tchaïkovski compose Casse-Noisette, de Rouen au Mariinski",
+  "chapeau": "En avril 1891, Tchaïkovski demande depuis Rouen le report de Casse-Noisette. De retour d’Amérique, il commande un célesta à Paris et reprend le ballet. Le public entend la suite en mars 1892, neuf mois avant la création au Mariinski.",
+  "image": "data/histoire/images/tchaikovski-compose-casse-noisette.jpg",
+  "date": "2026-12-16",
+  "annee": 1892,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "fornoue-1495-le-reliquaire-et-la-victoire",
+  "titre": "Fornoue, le passage de Charles VIII et la victoire de Gonzague",
+  "chapeau": "Le 6 juillet 1495, Charles VIII affronte la Ligue de Venise et poursuit sa route vers Asti. Dans ses bagages saisis se trouve un reliquaire royal. Les Vénitiens le déposent à Saint-Marc et François Gonzague commande à Mantegna le tableau qui fera de Fornoue une victoire à Mantoue.",
+  "image": "data/histoire/images/fornoue-1495-le-reliquaire-et-la-victoire.jpg",
+  "date": "2026-12-16",
+  "annee": 1495,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "guerres-italie-de-naples-au-cateau",
+  "titre": "Les guerres d’Italie, de Naples à la paix du Cateau-Cambrésis",
+  "chapeau": "En 1494, Charles VIII traverse les Alpes pour réclamer Naples. En 1559, Henri II rend l’essentiel de la Savoie et négocie encore le sort de places piémontaises. Entre ces dates, les alliances autour de Milan et de Naples transforment une querelle de succession en rivalité entre les Valois et les Habsbourg.",
+  "image": "data/histoire/images/guerres-italie-de-naples-au-cateau.jpg",
+  "date": "2026-12-16",
+  "annee": 1494,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "marie-jeanne-simon-au-temple",
+  "titre": "Marie-Jeanne Simon, six mois auprès de Louis XVII au Temple",
+  "chapeau": "Le 19 janvier 1794, Marie-Jeanne Aladame et son mari remettent le fils de Louis XVI aux commissaires du Temple. Vingt-deux ans plus tard, la police interroge la veuve Simon. Elle assure avoir revu l’enfant aux Incurables, où elle vit depuis 1796.",
+  "image": "data/histoire/images/marie-jeanne-simon-au-temple.jpg",
+  "date": "2026-12-16",
+  "annee": 1794,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "fouche-deux-restaurations",
+  "titre": "Fouché, de Waterloo au ministère de Louis XVIII",
+  "chapeau": "En 1814, Joseph Fouché conseille à Napoléon de partir pour l’Amérique. Après Waterloo, il préside le gouvernement provisoire puis reprend la Police sous Louis XVIII. Une ordonnance de juillet 1815 montre comment il en vient à surveiller les hommes avec qui il vient de gouverner.",
+  "image": "data/histoire/images/fouche-deux-restaurations.jpg",
+  "date": "2026-12-16",
+  "annee": 1815,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "vendome-espagne-1710",
+  "titre": "Vendôme en Espagne, de Valladolid à Villaviciosa",
+  "chapeau": "Au début de 1710, la reine d’Espagne demande à Versailles d’envoyer le duc de Vendôme. Après la défaite de Saragosse, il rejoint Philippe V. En décembre, la reddition de James Stanhope à Brihuega et la bataille de Villaviciosa changent les chances du roi de conserver sa couronne.",
+  "image": "data/histoire/images/vendome-espagne-1710.jpg",
+  "date": "2026-12-16",
+  "annee": 1710,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "david-hockney-piscines-printemps",
+  "titre": "David Hockney, des piscines au retour du printemps",
+  "chapeau": "En Californie, David Hockney consacra deux semaines à peindre une éclaboussure. Il assembla ensuite des photographies prises à des instants différents. Dans le Yorkshire puis en Normandie, il retourna dessiner les mêmes arbres au fil des jours.",
+  "image": "data/histoire/images/david-hockney-piscines-printemps.jpg",
+  "date": "2026-12-16",
+  "annee": 2020,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "hitler-paris-matinee-hoffmann",
+  "titre": "Hitler à Paris, une matinée dans l’objectif de Hoffmann",
+  "chapeau": "Neuf jours après l’entrée des troupes allemandes dans Paris, Adolf Hitler traverse la capitale avec des architectes, des officiers et son photographe. Les tirages conservés à la BnF montrent plusieurs étapes du trajet. La presse nazie en choisit quelques-unes pour mettre la victoire en images.",
+  "image": "data/histoire/images/hitler-paris-matinee-hoffmann.jpg",
+  "date": "2026-12-16",
+  "annee": 1940,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "samson-juge-dalila",
+  "titre": "Samson, de l’énigme à la dernière prière",
+  "chapeau": "Dans le Livre des Juges, Samson garde pour lui l’origine du miel qu’il rapporte à ses parents. Il en fait une énigme le jour de ses noces. Plus tard, après une suite d’affrontements, Dalila l’amène à lui confier le secret de sa force.",
+  "image": "data/histoire/images/samson-juge-dalila.jpg",
+  "date": "2026-12-16",
+  "annee": 1877,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "salome-nom-et-danse",
+  "titre": "Salomé, la reine et la danseuse",
+  "chapeau": "Une monnaie du Ier siècle porte le nom de la reine Salomé. La tradition l’a identifiée à la jeune fille qui danse devant Hérode dans les Évangiles. Moreau, Flaubert, Wilde et Strauss ont ensuite donné à cette danseuse des gestes, des paroles et des désirs.",
+  "image": "data/histoire/images/salome-nom-et-danse.jpg",
+  "date": "2026-12-16",
+  "annee": 1905,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "rithy-panh-image-manquante",
+  "titre": "Rithy Panh et les visages de L’Image manquante",
+  "chapeau": "Enfant, Rithy Panh fut chassé de Phnom Penh par les Khmers rouges. Devenu cinéaste, il recueillit les récits de réfugiés et de survivants, puis, avec L’Image manquante, il revint à sa propre famille et demanda à un sculpteur de rendre leurs visages aux gens dont il se souvenait.",
+  "image": "data/histoire/images/rithy-panh-image-manquante.jpg",
+  "date": "2026-12-16",
+  "annee": 2013,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "sartre-beauvoir-ecrire-agir",
+  "titre": "Sartre et Beauvoir, écrire et agir",
+  "chapeau": "En 1929, Simone de Beauvoir et Jean-Paul Sartre préparèrent ensemble un concours de philosophie. De la fondation des Temps modernes à la vente d’un journal saisi en 1970, leur travail commun prit plusieurs formes. Le Manifeste des 343 montre aussi comment Beauvoir engagea son nom dans une action menée avec d’autres femmes.",
+  "image": "data/histoire/images/sartre-beauvoir-ecrire-agir.jpg",
+  "date": "2026-12-16",
+  "annee": 1970,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "madame-henriette-la-viole",
+  "titre": "Madame Henriette et sa viole",
+  "chapeau": "Henriette de France vit sa sœur jumelle partir pour la cour d’Espagne à douze ans. Restée à Versailles auprès de Louis XV, elle apprit la basse de viole et reçut la dédicace d’un recueil de Forqueray. Elle mourut à vingt-quatre ans, avant que Nattier ait achevé son portrait.",
+  "image": "data/histoire/images/madame-henriette-la-viole.jpg",
+  "date": "2026-12-16",
+  "annee": 1752,
+  "epoque": "temps-modernes",
+  "minutes": 7
+ },
+ {
+  "id": "duras-enfance-indochine",
+  "titre": "Duras, la plaine et le barrage",
+  "chapeau": "Dans les années 1920, Marie Donnadieu investit dans des terres que la mer envahit sur la côte du Cambodge. Sa fille Marguerite suivit cette affaire pendant son adolescence. En 1950, elle la reprit dans un roman où une mère et ses deux enfants attendent que la plaine leur donne de quoi vivre.",
+  "image": "data/histoire/images/duras-enfance-indochine.jpg",
+  "date": "2026-12-16",
+  "annee": 1950,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "faure-ecole-niedermeyer",
+  "titre": "Gabriel Fauré, de la pension au Cantique de Jean Racine",
+  "chapeau": "À neuf ans, Gabriel Fauré entra dans une école parisienne qui formait des organistes. Il y apprit à faire chanter un chœur, découvrit Schumann et mit en musique ses premiers poèmes. Au concours de sortie de 1865, il présenta une prière de Jean Racine.",
+  "image": "data/histoire/images/faure-ecole-niedermeyer.jpg",
+  "date": "2026-12-16",
+  "annee": 1865,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "psyche-moliere-corneille-lully",
+  "titre": "Psyché, le spectacle de quatre auteurs",
+  "chapeau": "En janvier 1671, Molière fit jouer Psyché devant Louis XIV. Pierre Corneille l’aida à mettre la pièce en vers, Quinault écrivit les chants et Lully les mit en musique. Pour donner le spectacle à Paris l’été suivant, la troupe dut transformer le Palais-Royal.",
+  "image": "data/histoire/images/psyche-moliere-corneille-lully.png",
+  "date": "2026-12-16",
+  "annee": 1671,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "sedan-lempire-tombe-a-paris",
+  "titre": "De Sedan à la République",
+  "chapeau": "Le 2 septembre 1870, l’armée encerclée à Sedan se rendit et Napoléon III fut fait prisonnier. Deux jours plus tard, la foule entra au Palais-Bourbon. La République fut proclamée à l’Hôtel de Ville alors que la guerre continuait.",
+  "image": "data/histoire/images/sedan-lempire-tombe-a-paris.jpg",
+  "date": "2026-12-16",
+  "annee": 1870,
+  "epoque": "xixe",
+  "minutes": 7
+ },
+ {
+  "id": "georges-paques-le-proces-de-1964",
+  "titre": "Georges Pâques face à ses juges",
+  "chapeau": "En juillet 1964, Georges Pâques reconnut devant ses juges avoir renseigné Moscou. L’ancien cadre de la Défense et de l’OTAN soutint qu’il avait voulu empêcher une guerre, et la Cour de sûreté de l’État le jugea sur des actes dont une partie des pièces était restée secrète.",
+  "image": "data/histoire/images/georges-paques-le-proces-de-1964.jpg",
+  "date": "2026-12-16",
+  "annee": 1964,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "farewell-vetrov-le-dossier-de-moscou",
+  "titre": "Farewell, de Moscou au sommet d’Ottawa",
+  "chapeau": "En 1981, Vladimir Vetrov remit à la France des dossiers du KGB montrant comment Moscou cherchait à se procurer les techniques mises au point à l’Ouest. Le dossier parvint à Mitterrand puis à Reagan, et deux ans plus tard Paris fit partir quarante-sept ressortissants soviétiques.",
+  "image": "data/histoire/images/farewell-vetrov-le-dossier-de-moscou.jpg",
+  "date": "2026-12-16",
+  "annee": 1981,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "du-guesclin-le-siege-de-chateauneuf",
+  "titre": "Les derniers jours de Du Guesclin",
+  "chapeau": "En juillet 1380, Bertrand du Guesclin assiégeait Châteauneuf-de-Randon quand la maladie le cloua au lit. Il choisit sa tombe à Dinan tandis que ses hommes tenaient le siège. La place se rendit et Charles V voulut garder près de lui celui qui avait commandé ses armées.",
+  "image": "data/histoire/images/du-guesclin-le-siege-de-chateauneuf.jpg",
+  "date": "2026-12-16",
+  "annee": 1380,
+  "epoque": "moyen-age",
+  "minutes": 7
+ },
+ {
+  "id": "jo-attia-de-tanger-aux-assises",
+  "titre": "Jo Attia, de Tanger aux assises",
+  "chapeau": "En 1956, Jo Attia se disait prêt à parler d’un double meurtre en France pour sortir d’une prison de Tanger. Une fois ramené à Rambouillet, il revint sur ses déclarations. Aux assises, la cour dut juger le seul accusé sans avoir retrouvé les auteurs des tirs.",
+  "image": "data/histoire/images/jo-attia-de-tanger-aux-assises.jpg",
+  "date": "2026-12-16",
+  "annee": 1956,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "copperhead-clifton-james-le-double-de-montgomery",
+  "titre": "Clifton James, le double de Montgomery",
+  "chapeau": "En mai 1944, le lieutenant Clifton James fut reçu à Gibraltar avec les honneurs réservés au général Montgomery. Les Britanniques espéraient que le voyage du sosie ferait douter les Allemands de l’imminence du débarquement. Après la guerre, James rejoua au cinéma le rôle qui l’avait rendu célèbre.",
+  "image": "data/histoire/images/copperhead-clifton-james-le-double-de-montgomery.jpg",
+  "date": "2026-12-16",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "yamamoto-la-decision-de-nimitz",
+  "titre": "La mort de l’amiral Yamamoto",
+  "chapeau": "En avril 1943, les Américains apprirent que l’amiral japonais Isoroku Yamamoto allait rendre visite à ses troupes dans le Pacifique. Chester Nimitz autorisa une opération contre l’avion de l’amiral. À Tokyo, la population apprit sa mort un mois plus tard.",
+  "image": "data/histoire/images/yamamoto-la-decision-de-nimitz.jpg",
+  "date": "2026-12-16",
+  "annee": 1943,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "franche-comte-le-projet-de-colonisation-nazi",
+  "titre": "La Franche-Comté convoitée par Hitler",
+  "chapeau": "En 1940, des responsables nazis voulurent expulser les habitants d’une partie de la Franche-Comté pour y installer des familles germanophones du Tyrol du Sud. Après l’abandon du projet, des réfugiés butèrent encore sur la ligne qui leur barrait le chemin du retour.",
+  "image": "data/histoire/images/franche-comte-le-projet-de-colonisation-nazi.jpg",
+  "date": "2026-12-16",
+  "annee": 1940,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "guerre-de-secession-la-fin-de-lesclavage",
+  "titre": "La guerre de Sécession",
+  "chapeau": "En 1860, la Caroline du Sud quitte les États-Unis pour défendre une société fondée sur l’esclavage. Cinq ans plus tard, l’armée fédérale annonce aux habitants du Texas que les personnes asservies sont libres. Entre les deux, une guerre change le sens du mot Union.",
+  "image": "data/histoire/images/guerre-de-secession-la-fin-de-lesclavage.jpg",
+  "date": "2026-12-16",
+  "annee": 1863,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "washington-a-princeton-le-peale-de-paris",
+  "titre": "Washington à Princeton, l’histoire du portrait conservé à Paris",
+  "chapeau": "Charles Willson Peale peint George Washington après les victoires de Trenton et de Princeton. En 1780, les Britanniques saisissent en mer un portrait emporté lors d’une mission diplomatique. Deux siècles plus tard, une étiquette au dos du tableau aide à la reconnaître à Paris.",
+  "image": "data/histoire/images/washington-a-princeton-le-peale-de-paris.jpg",
+  "date": "2026-12-16",
+  "annee": 1779,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "la-meduse-du-banc-darguin-au-conseil-de-guerre",
+  "titre": "La Méduse, du banc d’Arguin au conseil de guerre",
+  "chapeau": "En juillet 1816, une frégate française s’échoue au large de l’Afrique de l’Ouest. Le plan du radeau, les récits des naufragés et le jugement de son commandant en retracent la suite, du banc d’Arguin jusqu’à Rochefort.",
+  "image": "data/histoire/images/la-meduse-du-banc-darguin-au-conseil-de-guerre.jpg",
+  "date": "2026-12-16",
+  "annee": 1816,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "les-carmelites-du-bondon-a-lisieux",
+  "titre": "Les carmélites, de Vannes à Lisieux",
+  "chapeau": "Avant l’arrivée des carmélites déchaussées à Paris en 1604, des religieuses du Carmel vivaient déjà en Bretagne. Les actes de fondation et les récits des sœurs permettent de suivre la réforme de Thérèse d’Avila, la dispersion révolutionnaire et l’ouverture du carmel de Lisieux.",
+  "image": "data/histoire/images/les-carmelites-du-bondon-a-lisieux.jpg",
+  "date": "2026-12-16",
+  "annee": 1604,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "duc-de-guise-blois-23-decembre-1588",
+  "titre": "Le duc de Guise, le dernier conseil de Blois",
+  "chapeau": "Le 23 décembre 1588, Henri de Guise se rend à un conseil au château de Blois. Il est tué sur ordre d’Henri III. Dans une lettre écrite quatre jours plus tard, Étienne Pasquier raconte le conseil, les arrestations et l’attente des nouvelles de Paris.",
+  "image": "data/histoire/images/duc-de-guise-blois-23-decembre-1588.jpg",
+  "date": "2026-12-16",
+  "annee": 1588,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "henri-iii-du-sacre-aux-barricades",
+  "titre": "Henri III, du sacre de Reims aux barricades de Paris",
+  "chapeau": "Sacré à Reims en 1575, Henri III cherche à maintenir son autorité au milieu des guerres de Religion. Treize ans plus tard, les Parisiens dressent des barricades et les députés réunis à Blois discutent des engagements qu’Henri a pris envers la Ligue.",
+  "image": "data/histoire/images/henri-iii-du-sacre-aux-barricades.jpg",
+  "date": "2026-12-16",
+  "annee": 1588,
+  "epoque": "temps-modernes",
+  "minutes": 5
+ },
+ {
+  "id": "mexicas-tenochtitlan-la-ville-et-le-tribut",
+  "titre": "Les Mexicas, de la fondation de Tenochtitlan à sa chute",
+  "chapeau": "De l’aigle peint dans le Codex Mendoza aux paniers de piments inscrits au tribut d’une province, les archives montrent comment Tenochtitlan a grandi. Le marché, le temple et les récits du siège éclairent la vie d’une capitale mexica jusqu’à la conquête de 1521.",
+  "image": "data/histoire/images/mexicas-tenochtitlan-la-ville-et-le-tribut.jpg",
+  "date": "2026-12-16",
+  "annee": 1428,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "marathon-la-plaine-et-le-retour-a-athenes",
+  "titre": "Marathon, de la plaine aux portes d’Athènes",
+  "chapeau": "En 490 avant notre ère, les Perses prennent Érétrie et débarquent à Marathon. Les Athéniens et leurs alliés de Platées les affrontent dans la plaine. Le récit d’Hérodote suit ensuite une seconde course, celle de l’armée qui doit rentrer avant les navires perses.",
+  "image": "data/histoire/images/marathon-la-plaine-et-le-retour-a-athenes.jpg",
+  "date": "2026-12-16",
+  "annee": -490,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "tallulah-bankhead-de-londres-a-broadway",
+  "titre": "Tallulah Bankhead, de Londres à Broadway",
+  "chapeau": "À Londres, les journaux remarquent la danseuse. À Broadway, Tallulah Bankhead donne à Lillian Hellman et à Thornton Wilder deux héroïnes que tout sépare. Son parcours se lit dans les programmes, les critiques et les enregistrements qui ont gardé la trace de son jeu.",
+  "image": "data/histoire/images/tallulah-bankhead-de-londres-a-broadway.jpg",
+  "date": "2026-12-16",
+  "annee": 1939,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "catherine-howard-de-hampton-court-a-la-tour",
+  "titre": "Catherine Howard, de Hampton Court à la Tour",
+  "chapeau": "Catherine Howard entre à la cour au service d’une reine et prend sa place quelques mois plus tard. Une chronique, une lettre de sa main et les pièces de l’enquête suivent le changement de fortune de la cinquième épouse d’Henri VIII.",
+  "image": "data/histoire/images/catherine-howard-de-hampton-court-a-la-tour.jpg",
+  "date": "2026-12-16",
+  "annee": 1540,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "hudson-lowe-apres-sainte-helene",
+  "titre": "Hudson Lowe après Sainte-Hélène",
+  "chapeau": "Après la mort de Napoléon, Hudson Lowe quitte Sainte-Hélène avec l’approbation de Londres, mais un ancien médecin de l’île publie sa version de la captivité. Lowe cherche à défendre sa réputation devant les juges, puis repart servir dans l’océan Indien.",
+  "image": "data/histoire/images/hudson-lowe-apres-sainte-helene.jpg",
+  "date": "2026-12-16",
+  "annee": 1823,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "gershwin-rhapsody-in-blue-1924",
+  "titre": "Gershwin, cinq semaines pour une rhapsodie",
+  "chapeau": "En janvier 1924, George Gershwin travaille à une comédie musicale quand la presse annonce qu’il compose aussi un concerto de jazz. Cinq semaines plus tard, il est au piano à l’Aeolian Hall. Dans la partition d’orchestre, une consigne demande encore à Paul Whiteman d’attendre le signe du pianiste avant de faire reprendre l’orchestre.",
+  "image": "data/histoire/images/gershwin-rhapsody-in-blue-1924.jpg",
+  "date": "2026-12-16",
+  "annee": 1924,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "philippe-1131-la-chute-et-le-sacre-de-louis",
+  "titre": "La chute de Philippe, le sacre de Louis",
+  "chapeau": "En octobre 1131, un porc surgit devant le cheval de Philippe, fils aîné de Louis VI et déjà sacré roi. Le jeune cavalier meurt de sa chute. Moins de deux semaines après l’accident, son frère Louis reçoit l’onction à Reims, où le pape Innocent II tient un concile.",
+  "image": "data/histoire/images/philippe-1131-la-chute-et-le-sacre-de-louis.jpg",
+  "date": "2026-12-16",
+  "annee": 1131,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "augusta-de-baviere-belle-fille-de-josephine",
+  "titre": "Augusta de Bavière, de Joséphine à la maison de Leuchtenberg",
+  "chapeau": "En 1806, Augusta-Amélie de Bavière épouse le fils de Joséphine et part vivre avec lui en Italie. Les lettres qui arrivent de France parlent de layette et de baptême. Près de vingt ans plus tard, à Munich, Augusta écrit à son tour pour régler la succession d’Eugène, commander son tombeau et préparer le mariage de sa fille.",
+  "image": "data/histoire/images/augusta-de-baviere-belle-fille-de-josephine.jpg",
+  "date": "2026-12-16",
+  "annee": 1806,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "marguerite-d-autriche-de-la-cour-a-malines",
+  "titre": "Marguerite d’Autriche, d’Amboise à Malines",
+  "chapeau": "Marguerite d’Autriche a trois ans quand elle arrive en France pour épouser le futur Charles VIII. Deux mariages et deux deuils suivent la rupture des fiançailles. À Malines, la veuve de Philibert de Savoie gouverne pour son neveu, le futur Charles Quint, et négocie à son tour des alliances.",
+  "image": "data/histoire/images/marguerite-d-autriche-de-la-cour-a-malines.jpg",
+  "date": "2026-12-16",
+  "annee": 1507,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "villeroy-gouverneur-du-jeune-louis-xv",
+  "titre": "Villeroy, le gouverneur qu’on retire à Louis XV",
+  "chapeau": "En 1715, Louis XIV confie la conduite de son arrière-petit-fils au maréchal de Villeroy. Sept ans plus tard, une dispute sur un entretien à huis clos avec le régent précède l’arrestation du gouverneur à Versailles. Louis XV a douze ans. Son précepteur, Fleury, quitte à son tour le château.",
+  "image": "data/histoire/images/villeroy-gouverneur-du-jeune-louis-xv.jpg",
+  "date": "2026-12-16",
+  "annee": 1722,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "jacques-chevallier-maire-alger",
+  "titre": "Jacques Chevallier, cinq ans pour loger Alger",
+  "chapeau": "En 1953, Jacques Chevallier lance de grands chantiers de logements à Alger. Avec Fernand Pouillon, il promet des cités où l’on pourra aussi faire ses courses et envoyer ses enfants à l’école. Quatre ans plus tard, en pleine guerre d’Algérie, le maire présente ses chiffres et annonce des loyers encore plus bas pour les habitants des bidonvilles.",
+  "image": "data/histoire/images/jacques-chevallier-maire-alger.jpg",
+  "date": "2026-12-16",
+  "annee": 1953,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "eugene-de-beauharnais-apres-empire",
+  "titre": "Eugène de Beauharnais, de Mantoue à Munich",
+  "chapeau": "Au printemps 1814, Eugène de Beauharnais perd le royaume d’Italie qu’il gouvernait pour Napoléon. Son beau-père, le roi de Bavière, lui écrit de penser à sa famille. Trois ans plus tard, une patente lui donne un rang à Munich et fixe les limites de ses pouvoirs à Eichstätt.",
+  "image": "data/histoire/images/eugene-de-beauharnais-apres-empire.jpg",
+  "date": "2026-12-16",
+  "annee": 1817,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "louis-xv-malade-a-metz-1744",
+  "titre": "Quand Louis XV tombe malade à Metz",
+  "chapeau": "En août 1744, une fièvre immobilise Louis XV à Metz. À Paris, la foule se presse dans la cour de la poste pour lire des bulletins qui ont déjà deux jours. Quelques semaines plus tard, le roi, en convalescence, écrit de Metz pour demander un Te Deum, et en novembre les marchands de Paris viennent féliciter la famille royale, ce que rappelle une médaille.",
+  "image": "data/histoire/images/louis-xv-malade-a-metz-1744.jpg",
+  "date": "2026-12-16",
+  "annee": 1744,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "paul-emile-victor-groenland",
+  "titre": "Paul-Émile Victor, deux hivers au Groenland",
+  "chapeau": "En 1934, le Pourquoi-Pas ? dépose Paul-Émile Victor et trois compagnons sur la côte orientale du Groenland. Les habitants leur apprennent à observer et à nommer ce qu’ils sont venus étudier. Après une traversée de la calotte en 1936, Victor reste pour un second hiver.",
+  "image": "data/histoire/images/paul-emile-victor-groenland.jpg",
+  "date": "2026-12-16",
+  "annee": 1936,
+  "epoque": "xxe",
+  "minutes": 7
+ },
+ {
+  "id": "pierre-dac-radio-londres",
+  "titre": "Pierre Dac, du cabaret à Radio Londres",
+  "chapeau": "À l’automne 1943, Pierre Dac retrouve à Londres un micro après les prisons espagnoles. Il reprend le ton qui l’a fait connaître avant-guerre. En mai 1944, il s’en sert pour répondre à Philippe Henriot, qui a attaqué ses origines juives sur Radio-Paris.",
+  "image": "data/histoire/images/pierre-dac-radio-londres.jpg",
+  "date": "2026-12-16",
+  "annee": 1944,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "donizetti-paris-1840",
+  "titre": "Donizetti à Paris, du régiment au grand opéra",
+  "chapeau": "En février 1840, Donizetti fait chanter une vivandière à l’Opéra-Comique. En décembre, il donne à l’Opéra une tragédie en quatre actes. Les livrets et les feuilletons de Berlioz et de Gautier racontent ce que le compositeur change en passant d’une scène à l’autre.",
+  "image": "data/histoire/images/donizetti-paris-1840.png",
+  "date": "2026-12-16",
+  "annee": 1840,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "brunehaut-lettres-et-royaumes",
+  "titre": "Brunehaut, la reine qui négociait entre les royaumes",
+  "chapeau": "Venue du royaume wisigoth pour épouser Sigebert, Brunehaut perd son mari, puis négocie au nom de sa famille. Les lettres envoyées à Constantinople, le pacte d’Andelot et les réponses de Grégoire le Grand la montrent à l’œuvre avant sa défaite de 613.",
+  "image": "data/histoire/images/brunehaut-lettres-et-royaumes.jpg",
+  "date": "2026-12-16",
+  "annee": 587,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "andre-citroen-javel",
+  "titre": "André Citroën, quinze ans d’automobiles à Javel",
+  "chapeau": "En 1919, André Citroën transforme son usine de guerre en fabrique d’automobiles. Quinze ans plus tard, la Traction Avant arrive chez les concessionnaires alors que la société manque d’argent. Entre les deux lancements, le quai de Javel change de visage et ses ouvriers se mettent en grève.",
+  "image": "data/histoire/images/andre-citroen-javel.jpg",
+  "date": "2026-12-16",
+  "annee": 1934,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "duc-aumale-chantilly",
+  "titre": "Comment le duc d’Aumale a ouvert Chantilly au public",
+  "chapeau": "À huit ans, Henri d’Orléans hérite de Chantilly. L’exil l’éloigne du château, mais c’est pendant ses années anglaises qu’il achète une partie des œuvres qui y entreront. Son testament et sa donation règlent ensuite le sort des tableaux, des jardins et des lecteurs qui viendront travailler sur place.",
+  "image": "data/histoire/images/duc-aumale-chantilly.jpg",
+  "date": "2026-12-16",
+  "annee": 1886,
+  "epoque": "xixe",
+  "minutes": 5
+ },
+ {
+  "id": "bossuet-les-deux-henriette",
+  "titre": "Bossuet parle pour les deux Henriette",
+  "chapeau": "En novembre 1669, Henriette-Anne entend Bossuet faire l’éloge de sa mère, la veuve de Charles Ier. Neuf mois plus tard, à Saint-Denis, le prédicateur doit parler de la fille. Entre les deux oraisons, il est venu à son chevet à Saint-Cloud.",
+  "image": "data/histoire/images/bossuet-les-deux-henriette.jpg",
+  "date": "2026-12-16",
+  "annee": 1670,
+  "epoque": "temps-modernes",
+  "minutes": 5
+ },
+ {
+  "id": "clodoald-le-prince-qui-devint-saint-cloud",
+  "titre": "Clodoald, le prince qui devint saint Cloud",
+  "chapeau": "Après la mort de Clodomir en 524, ses deux frères veulent se partager son royaume, et deux de ses fils sont tués. Le troisième, Clodoald, leur échappe, et trois siècles plus tard un homme qui écrit au bord de la Seine se sert déjà du nom du saint pour dire où il se trouve.",
+  "image": "data/histoire/images/clodoald-le-prince-qui-devint-saint-cloud.jpg",
+  "date": "2026-12-16",
+  "annee": 560,
+  "epoque": "moyen-age",
+  "minutes": 6
+ },
+ {
+  "id": "saint-germain-la-haye-1760",
+  "titre": "Le comte de Saint-Germain s’invite à La Haye",
+  "chapeau": "En pleine guerre de Sept Ans, le comte de Saint-Germain cherche à se faire entendre à La Haye. Un diplomate prend la mesure de son opale, un autre demande à Versailles ce qu’il doit faire de ses propositions.",
+  "image": "data/histoire/images/saint-germain-la-haye-1760.jpg",
+  "date": "2026-12-16",
+  "annee": 1760,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "timoleon-releve-syracuse",
+  "titre": "Timoléon relève Syracuse",
+  "chapeau": "Vers 344 av. J.-C., les Corinthiens envoient Timoléon en Sicile. Les récits antiques célèbrent sa victoire sur les tyrans et sur Carthage. Ils montrent aussi ce qui suit les combats : des maisons à attribuer, des lois à reprendre et des habitants à faire revenir.",
+  "image": "data/histoire/images/timoleon-releve-syracuse.jpg",
+  "date": "2026-12-16",
+  "annee": -344,
+  "epoque": "antiquite",
+  "minutes": 6
+ },
+ {
+  "id": "charles-bonaparte-la-pepiniere-des-salines",
+  "titre": "Charles Bonaparte et les mûriers d’Ajaccio",
+  "chapeau": "Charles Bonaparte plante des mûriers sur les terres humides des Salines, près d’Ajaccio. Avant de voyager, il cherche de quoi payer le jardinier. À sa mort, ses fils et Letizia Ramolino reprennent les lettres, les créances et les démarches qu’il n’a pas pu terminer.",
+  "image": "data/histoire/images/charles-bonaparte-la-pepiniere-des-salines.jpg",
+  "date": "2026-12-16",
+  "annee": 1785,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "presidentielle-1981-les-deux-tours",
+  "titre": "Giscard et Mitterrand, quinze jours pour convaincre",
+  "chapeau": "En avril 1981, dix candidats se présentent à la présidentielle. Au soir du premier tour, Giscard et Mitterrand doivent convaincre ceux qui ont voté pour d’autres. Une déclaration de Chirac, une lettre sur les règles du débat et les images du 10 mai racontent comment se joue ce second tour.",
+  "image": "data/histoire/images/presidentielle-1981-les-deux-tours.jpg",
+  "date": "2026-12-16",
+  "annee": 1981,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "anne-de-pisseleu-la-porte-de-la-cour",
+  "titre": "Anne de Pisseleu, de la faveur au procès",
+  "chapeau": "À la cour de François Ier, un poète demande à la duchesse d’Étampes de l’aider à se faire entendre. En 1547, à la mort du roi, elle doit redemander son logement à la cour, défendre ses terres et chercher qui parlera pour elle.",
+  "image": "data/histoire/images/anne-de-pisseleu-la-porte-de-la-cour.jpg",
+  "date": "2026-12-16",
+  "annee": 1547,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "marlborough-la-nouvelle-de-blenheim",
+  "titre": "Marlborough, la nouvelle de Blenheim",
+  "chapeau": "Après Blenheim, John Churchill confie un billet à un aide de camp. Sarah, sa femme, doit transmettre la nouvelle à la reine Anne. À Londres, une victoire remportée avec des alliés devient une affaire de Parlement, de médailles et de pierres.",
+  "image": "data/histoire/images/marlborough-la-nouvelle-de-blenheim.jpg",
+  "date": "2026-12-16",
+  "annee": 1704,
+  "epoque": "temps-modernes",
+  "minutes": 5
+ },
+ {
+  "id": "lepine-et-les-anarchistes-a-paris",
+  "titre": "Le préfet Lépine et les anarchistes",
+  "chapeau": "La veille du jour de l’An 1894, des commissaires reçoivent des mandats à la préfecture de police de Paris, et en août, au procès des Trente, l’accusation doit expliquer ce qui, selon elle, relie les personnes poursuivies.",
+  "image": "data/histoire/images/lepine-et-les-anarchistes-a-paris.jpg",
+  "date": "2026-12-16",
+  "annee": 1894,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "de-gaulle-lettres-de-la-grande-guerre",
+  "titre": "De Gaulle écrit depuis la captivité",
+  "chapeau": "En avril 1916, Henri de Gaulle recopie pour son fils une citation qui le dit tombé à Douaumont. Charles est vivant, prisonnier. Ses lettres, depuis l’Allemagne, racontent la guerre qu’il dut suivre dans les journaux et dans les nouvelles de sa famille.",
+  "image": "data/histoire/images/de-gaulle-lettres-de-la-grande-guerre.jpg",
+  "date": "2026-12-16",
+  "annee": 1916,
+  "epoque": "xxe",
+  "minutes": 5
+ },
+ {
+  "id": "madame-de-sevigne-lire-en-compagnie",
+  "titre": "Madame de Sévigné lit en compagnie",
+  "chapeau": "Aux Rochers, Charles de Sévigné lit Rabelais à voix haute. À Paris, sa mère voudrait envoyer la Champmeslé à sa fille avec le texte de Bajazet. Leurs lettres racontent ce que le roman et le théâtre devaient aux voix qui les faisaient entendre.",
+  "image": "data/histoire/images/madame-de-sevigne-lire-en-compagnie.jpg",
+  "date": "2026-12-16",
+  "annee": 1672,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "john-wayne-du-ringo-kid-aux-oscars",
+  "titre": "John Wayne, du Ringo Kid aux Oscars",
+  "chapeau": "Les enfants demandaient à John Wayne de chanter comme au cinéma, et quarante ans plus tard, au Capitole, une loi inscrivit « John Wayne, American » sur une médaille. Entre-temps, l’acteur et ses réalisateurs avaient donné plusieurs visages au héros de western.",
+  "image": "data/histoire/images/john-wayne-du-ringo-kid-aux-oscars.jpg",
+  "date": "2026-12-16",
+  "annee": 1970,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "theroigne-de-mericourt-prend-la-parole",
+  "titre": "Théroigne de Méricourt prend la parole",
+  "chapeau": "Anne-Josèphe Terwagne vint à Versailles pour écouter l’Assemblée. Trois ans plus tard, à Paris, elle prit la parole devant les femmes du faubourg Saint-Antoine. Entre les deux, des rumeurs lui avaient déjà valu plusieurs mois de captivité.",
+  "image": "data/histoire/images/theroigne-de-mericourt-prend-la-parole.jpg",
+  "date": "2026-12-16",
+  "annee": 1792,
+  "epoque": "xixe",
+  "minutes": 5
+ },
+ {
+  "id": "les-soeurs-song-aux-annees-de-guerre",
+  "titre": "Les sœurs Song, de Macon à la Chine en guerre",
+  "chapeau": "Ailing, Qingling et Meiling Song firent leurs études aux États-Unis avant de s’engager dans des camps différents en Chine. Les lettres et les discours de la guerre contre le Japon montrent ce qui les rapprocha un temps et ce que chacune demanda à ses interlocuteurs.",
+  "image": "data/histoire/images/les-soeurs-song-aux-annees-de-guerre.jpg",
+  "date": "2026-12-16",
+  "annee": 1940,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "simenon-apprend-a-ecrire-a-liege",
+  "titre": "À Liège, Georges Simenon apprend à écrire",
+  "chapeau": "À quinze ans, Georges Simenon entre à la Gazette de Liège. Entre les tournées des commissariats, les billets de Monsieur le Coq et son premier roman, le jeune journaliste apprend à écrire pour des lecteurs qui connaissent aussi bien que lui les rues et les visages qu’il décrit.",
+  "image": "data/histoire/images/simenon-apprend-a-ecrire-a-liege.jpg",
+  "date": "2026-12-16",
+  "annee": 1919,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "rocroi-la-victoire-arrive-a-paris",
+  "titre": "Rocroi, la victoire arrive à Paris",
+  "chapeau": "Le duc d’Enghien gagne à Rocroi cinq jours après la mort de Louis XIII. Dans la capitale, les étendards passent de l’hôtel de Condé à la cathédrale et les graveurs donnent à la bataille plusieurs vainqueurs.",
+  "image": "data/histoire/images/rocroi-la-victoire-arrive-a-paris.jpg",
+  "date": "2026-12-16",
+  "annee": 1643,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "erma-seize-refugies-sur-l-atlantique",
+  "titre": "Seize réfugiés estoniens sur l’Erma",
+  "chapeau": "En août 1945, seize Estoniens quittent la Suède sur un voilier de onze mètres. Ils atteignent la Virginie en décembre, puis écrivent à la presse américaine pour expliquer les deux départs qui les ont menés jusque-là.",
+  "image": "data/histoire/images/erma-seize-refugies-sur-l-atlantique.jpg",
+  "date": "2026-12-16",
+  "annee": 1945,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "levi-strauss-sur-la-ligne-rondon",
+  "titre": "Lévi-Strauss chez les Nambikwara, le long de la ligne Rondon",
+  "chapeau": "En 1938, une équipe franco-brésilienne suit les postes du télégraphe dans le Mato Grosso. Le compte rendu de Dina Dreyfus et les travaux tirés des notes de Claude Lévi-Strauss et de Luiz de Castro Faria gardent des traces différentes du voyage.",
+  "image": "data/histoire/images/levi-strauss-sur-la-ligne-rondon.jpg",
+  "date": "2026-12-16",
+  "annee": 1938,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "puyi-du-mandchoukouo-a-pekin",
+  "titre": "Puyi, du Mandchoukouo à Pékin",
+  "chapeau": "Chassé de la Cité interdite, Puyi retrouva un trône en Mandchourie grâce à l’armée japonaise. Après sa capture en 1945, il dut raconter plusieurs fois comment il y était arrivé.",
+  "image": "data/histoire/images/puyi-du-mandchoukouo-a-pekin.jpg",
+  "date": "2026-12-16",
+  "annee": 1932,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "alma-reville-signe-les-films",
+  "titre": "Alma Reville, du montage au scénario",
+  "chapeau": "Avant d’épouser Alfred Hitchcock, Alma Reville monte des films muets et organise des tournages. D’Islington à Hollywood, ses crédits racontent la carrière d’une technicienne devenue scénariste.",
+  "image": "data/histoire/images/alma-reville-signe-les-films.jpg",
+  "date": "2026-12-16",
+  "annee": 1923,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "francois-ier-prisonnier-pavie",
+  "titre": "À Pavie, François Ier perd son armée",
+  "chapeau": "François Ier passa l’hiver devant Pavie. Le 24 février 1525, l’armée venue secourir la ville le fit prisonnier. Ses lettres à Louise de Savoie et les dépêches de ses adversaires suivent le passage du siège à la négociation.",
+  "image": "data/histoire/images/francois-ier-prisonnier-pavie.jpg",
+  "date": "2026-12-16",
+  "annee": 1525,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "chostakovitch-deux-condamnations",
+  "titre": "Chostakovitch, deux condamnations et une symphonie",
+  "chapeau": "En 1936, la Pravda condamne un opéra de Chostakovitch. Sa Septième Symphonie est acclamée jusque dans Léningrad assiégée, puis le comité central relance en 1948 la campagne contre sa musique.",
+  "image": "data/histoire/images/chostakovitch-deux-condamnations.jpg",
+  "date": "2026-12-16",
+  "annee": 1936,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "henri-iv-se-fait-entendre",
+  "titre": "Les visages d’Henri IV, d’Ivry à Paris",
+  "chapeau": "Henri IV fit publier sa victoire d’Ivry, abjura à Saint-Denis et entra dans Paris par la porte Neuve. Ses lettres, les actes du règne et ses portraits racontent comment le premier Bourbon se fit reconnaître.",
+  "image": "data/histoire/images/henri-iv-se-fait-entendre.jpg",
+  "date": "2026-12-16",
+  "annee": 1590,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "louis-xiv-fait-fermer-sa-porte",
+  "titre": "Louis XIV reçoit dans son lit",
+  "chapeau": "En novembre 1686, Louis XIV avance d’un jour l’opération qui doit le délivrer d’une fistule, et son chirurgien entre dans la chambre avant le lever. Quelques semaines plus tard, la guérison est célébrée devant tout Paris.",
+  "image": "data/histoire/images/louis-xiv-fait-fermer-sa-porte.jpg",
+  "date": "2026-12-16",
+  "annee": 1686,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "foucauld-ecrit-le-touareg",
+  "titre": "Charles de Foucauld, du Maroc aux mots de l’Ahaggar",
+  "chapeau": "En 1883, le rabbin Mardochée Aby Serour accompagne Charles de Foucauld au Maroc. Deux décennies plus tard, à Tamanrasset, l’ancien officier, devenu prêtre, commence à réunir les mots et les phrases qui formeront son dictionnaire touareg-français.",
+  "image": "data/histoire/images/foucauld-ecrit-le-touareg.jpg",
+  "date": "2026-12-16",
+  "annee": 1883,
+  "epoque": "xixe",
+  "minutes": 5
+ },
+ {
+  "id": "mandrin-vend-aux-fermiers",
+  "titre": "Mandrin fait payer la Ferme",
+  "chapeau": "En 1754, Louis Mandrin apporte son tabac de contrebande jusque dans les bureaux qui devraient le saisir. À Montbrison et en Bourgogne, ses hommes imposent des ventes et délivrent des reçus. L’arrestation de Mandrin en Savoie conduira Louis XV à envoyer un ambassadeur à Turin.",
+  "image": "data/histoire/images/mandrin-vend-aux-fermiers.jpg",
+  "date": "2026-12-16",
+  "annee": 1754,
+  "epoque": "temps-modernes",
+  "minutes": 6
+ },
+ {
+  "id": "capote-ecrit-de-sang-froid",
+  "titre": "Capote écrit De sang-froid",
+  "chapeau": "Un entrefilet sur la mort de quatre personnes dans une ferme du Kansas conduit Truman Capote à Holcomb en 1959, où Harper Lee l’aide à recueillir des témoignages. Six ans plus tard, le New Yorker publie son récit en quatre livraisons et les critiques discutent de ce que l’écrivain a fait de ces faits.",
+  "image": "data/histoire/images/capote-ecrit-de-sang-froid.jpg",
+  "date": "2026-12-16",
+  "annee": 1965,
+  "epoque": "xxe",
+  "minutes": 5
+ },
+ {
+  "id": "pearl-harbor-les-nouvelles-du-dimanche",
+  "titre": "Pearl Harbor un dimanche matin",
+  "chapeau": "Le 7 décembre 1941, des aviateurs japonais attaquent la flotte américaine à Hawaï. Pendant que des marins cherchent des survivants dans le port, les habitants appellent les journaux et écoutent la radio. Le lendemain, le Congrès vote la déclaration de guerre au Japon.",
+  "image": "data/histoire/images/pearl-harbor-les-nouvelles-du-dimanche.jpg",
+  "date": "2026-12-16",
+  "annee": 1941,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
+  "id": "brazza-retour-sur-le-congo",
+  "titre": "Brazza retourne au Congo",
+  "chapeau": "En 1880, Pierre Savorgnan de Brazza plante le drapeau français à Okila. Vingt-cinq ans plus tard, Paris l’envoie inspecter la colonie dont ce poste fut l’un des points de départ. Près de Bangui, son enquête remonte de la mort de dizaines d’otages aux ordres de l’administration.",
+  "image": "data/histoire/images/brazza-retour-sur-le-congo.jpg",
+  "date": "2026-12-16",
+  "annee": 1905,
+  "epoque": "xixe",
+  "minutes": 6
+ },
+ {
+  "id": "boulgakov-reprend-son-roman",
+  "titre": "Boulgakov reprend son roman",
+  "chapeau": "En 1930, Mikhaïl Boulgakov jette au feu le brouillon d’un roman et demande à quitter l’URSS. Il reste à Moscou, retrouve du travail au théâtre et reprend le livre. Sa femme Elena le fera paraître en revue, vingt-six ans après sa mort.",
+  "image": "data/histoire/images/boulgakov-reprend-son-roman.jpg",
+  "date": "2026-12-16",
+  "annee": 1930,
+  "epoque": "xxe",
+  "minutes": 6
+ },
+ {
   "id": "anne-boleyn-et-sa-couronne",
   "titre": "La couronne d’Anne Boleyn",
   "chapeau": "Henri VIII écrit à Anne Boleyn pour savoir ce qu’elle attend de lui. Quelques années plus tard, il l’épouse et fait reconnaître les droits de leur fille Élisabeth. Anne perd sa couronne en 1536, mais l’enfant qu’elle a annoncée aux seigneurs du royaume finira par régner.",
@@ -406,7 +1386,7 @@
   "image": "data/histoire/images/schweitzer-les-soignants-de-lambarene.jpg",
   "date": "2026-12-15",
   "annee": 1913,
-  "epoque": "xxe",
+  "epoque": "xixe",
   "minutes": 7
  },
  {
@@ -416,7 +1396,7 @@
   "image": "data/histoire/images/modigliani-les-tetes-de-pierre.jpg",
   "date": "2026-12-15",
   "annee": 1912,
-  "epoque": "xxe",
+  "epoque": "xixe",
   "minutes": 6
  },
  {
@@ -6371,13 +7351,13 @@
  },
  {
   "id": "chopin-george-sand",
-  "titre": "Chopin et Sand, neuf ans d’orage",
-  "chapeau": "En 1836, un pianiste polonais exilé à Paris rencontre la romancière la plus scandaleuse de France. Selon une lettre dont l’original est détruit, il n’apprécie guère son visage. Deux ans plus tard, ils fuient ensemble à Majorque.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg/960px-Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg",
+  "titre": "Chopin et George Sand, de Majorque à Nohant",
+  "chapeau": "En juin 1838, George Sand écrit à un ami de Chopin pour savoir quelle place elle peut prendre dans la vie du musicien. Neuf ans plus tard, leur désaccord autour de Solange les sépare. Entre les deux, les lettres suivent leur vie commune, et les mémoires de Sand en donnent leur version.",
+  "image": "data/histoire/images/apercu/chopin-george-sand.jpg",
   "date": "2026-12-05",
   "annee": 1838,
   "epoque": "xixe",
-  "minutes": 8
+  "minutes": 6
  },
  {
   "id": "couple-straus-titanic",
@@ -6561,13 +7541,13 @@
  },
  {
   "id": "mort-tchaikovski",
-  "titre": "Tchaïkovski, choléra ou suicide ?",
-  "chapeau": "Fin octobre 1893, Tchaïkovski dirige à Saint-Pétersbourg la création de sa Sixième Symphonie, la « Pathétique ». Neuf jours plus tard, il est mort. Choléra, disent son frère et ses médecins ; suicide, murmurera la rumeur. Voici ses derniers jours, racontés par les témoins et la presse de l'époque.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_%281840-1893%29.jpg",
+  "titre": "Les derniers jours de Tchaïkovski",
+  "chapeau": "Neuf jours après avoir dirigé la création de sa Sixième Symphonie, Tchaïkovski meurt à Saint-Pétersbourg. Les médecins diagnostiquent le choléra. Les lettres, la presse et les souvenirs des proches éclairent la naissance des versions concurrentes.",
+  "image": "data/histoire/images/mort-tchaikovski-novosti.jpg",
   "date": "2026-12-05",
   "annee": 1893,
   "epoque": "xixe",
-  "minutes": 7
+  "minutes": 6
  },
  {
   "id": "olivia-de-havilland",
@@ -7422,12 +8402,12 @@
  {
   "id": "domaine-de-trianon",
   "titre": "Trianon, l'échappée des rois",
-  "chapeau": "En 1668, Louis XIV rase un village pour y bâtir une maison de repos. En un siècle, Trianon devient un palais de faïence, puis de marbre, une maison des serres et enfin le domaine privé de Marie-Antoinette. Voici l'histoire de ce lieu et le contexte qui l'explique.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/Vue_en_perspective_du_Trianon_de_Porcelaine%2C_du_c%C3%B4t%C3%A9_de_l%27entr%C3%A9e_par_une_membre_du_Famille_des_Perelle.jpg",
+  "chapeau": "En 1668, Louis XIV rase un village pour y bâtir une maison de repos. En un siècle, Trianon devient un palais de faïence, puis de marbre, une maison des serres et enfin le domaine privé de Marie-Antoinette. Trois témoins de l’époque racontent ce lieu.",
+  "image": "data/histoire/images/domaine-de-trianon.jpg",
   "date": "2026-12-05",
   "annee": 1774,
   "epoque": "temps-modernes",
-  "minutes": 7
+  "minutes": 6
  },
  {
   "id": "duel-pouchkine",
@@ -7842,12 +8822,12 @@
  {
   "id": "melbourne-1956-guerre-froide",
   "titre": "Melbourne 1956, des Jeux sous tension",
-  "chapeau": "En novembre 1956, Melbourne accueille les premiers Jeux de l'hémisphère Sud. Au même moment, les chars soviétiques écrasent la révolution hongroise et la crise de Suez embrase le Moyen-Orient. Forfaits, équipe hongroise en attente près de Prague, duel des médailles entre Américains et Soviétiques : la grande politique s'est invitée aux Jeux, racontée par la presse de l'époque.",
-  "image": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Vergadering_Olympisch_Comite_niet_naar_Olympische_Spelen%2C_Bestanddeelnr_908-1284.jpg",
+  "chapeau": "En 1956, sept pays renoncent aux Jeux de Melbourne pour des motifs liés à Budapest, à Suez et à la représentation de la Chine. La Hongrie dispute les épreuves et remporte le tournoi de water-polo. En Australie, ses athlètes doivent décider s’ils rentreront chez eux.",
+  "image": "data/histoire/images/melbourne-1956-guerre-froide.jpg",
   "date": "2026-12-05",
   "annee": 1956,
   "epoque": "xxe",
-  "minutes": 7
+  "minutes": 6
  },
  {
   "id": "olympiade-populaire-barcelone-1936",

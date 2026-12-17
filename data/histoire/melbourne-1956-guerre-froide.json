@@ -1,189 +1,382 @@
 {
   "id": "melbourne-1956-guerre-froide",
   "titre": "Melbourne 1956, des Jeux sous tension",
-  "chapeau": "En novembre 1956, Melbourne accueille les premiers Jeux de l'hémisphère Sud. Au même moment, les chars soviétiques écrasent la révolution hongroise et la crise de Suez embrase le Moyen-Orient. Forfaits, équipe hongroise en attente près de Prague, duel des médailles entre Américains et Soviétiques : la grande politique s'est invitée aux Jeux, racontée par la presse de l'époque.",
   "annee": 1956,
   "date": "2026-12-05",
   "categorie": "histoire",
+  "chapeau": "En 1956, sept pays renoncent aux Jeux de Melbourne pour des motifs liés à Budapest, à Suez et à la représentation de la Chine. La Hongrie dispute les épreuves et remporte le tournoi de water-polo. En Australie, ses athlètes doivent décider s’ils rentreront chez eux.",
   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Vergadering_Olympisch_Comite_niet_naar_Olympische_Spelen%2C_Bestanddeelnr_908-1284.jpg",
+    "url": "data/histoire/images/melbourne-1956-guerre-froide.jpg",
     "page": "https://commons.wikimedia.org/wiki/File:Vergadering_Olympisch_Comite_niet_naar_Olympische_Spelen,_Bestanddeelnr_908-1284.jpg",
-    "credit": "Harry Pot / Anefo, 6 novembre 1956, Nationaal Archief (La Haye), n° 908-1284",
-    "licence": "CC0",
-    "alt": "Photo noir et blanc : derrière une longue table, des hommes en costume ; l'un d'eux, debout, lit un texte au micro lors de la réunion où le comité olympique néerlandais renonce aux Jeux de Melbourne."
+    "credit": "Harry Pot, Anefo, réunion du comité olympique néerlandais, 6 novembre 1956. Nationaal Archief, 908-1284, CC0.",
+    "licence": "CC0 1.0",
+    "licenceUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "alt": "Un homme lit un feuillet près d’un micro. Les autres membres du comité olympique néerlandais restent assis derrière une longue table."
   },
-  "methode": "Les faits du récit viennent de dépêches d'agences publiées au jour le jour par le quotidien hongkongais China Mail (Internet Archive) et du journal sportif français Sport et plein air (FSGT, Gallica), lus directement. Le contexte général (guerre froide, révolution hongroise, crise de Suez, boycotts ultérieurs) s'appuie sur des connaissances de référence bien établies. Les épisodes célèbres absents des documents lus, comme le match de water-polo du 6 décembre, sont signalés comme tels.",
+  "methode": "Les dépêches contemporaines, les photographies, la lettre de John Ian Wing et les résultats officiels documentent les retraits, les épreuves et la clôture. Les sources d’archives distinguent ensuite les choix de retour et d’asile.",
   "sections": [
     {
-      "titre": "Melbourne prépare ses Jeux pendant que Budapest se soulève",
+      "titre": "Le comité néerlandais renonce",
       "paragraphes": [
-        "En 1956, Melbourne, une ville d'environ un million et demi d'habitants, se préparait à accueillir les premiers Jeux olympiques de l'hémisphère Sud. Ils devaient se tenir du 22 novembre au 8 décembre, en plein été austral, puisque les saisons y sont inversées. Mais le monde, lui, se déchirait.",
-        "Depuis la fin de la guerre, les États-Unis et l'Union soviétique étaient rivaux. On appelait cela la guerre froide, parce que les deux camps ne se battaient pas directement et s'affrontaient partout ailleurs. L'Europe était coupée par le rideau de fer, et à l'est la Hongrie et plusieurs de ses voisins avaient des gouvernements communistes, installés sous la protection de l'Armée rouge, qui ne choisissaient pas librement leur politique.",
-        "Le 23 octobre, à Budapest, une manifestation d'étudiants devint une révolution contre le régime et la présence soviétique. Le nouveau chef du gouvernement, Imre Nagy, un communiste réformateur, annonça que la Hongrie quittait le pacte de Varsovie, l'alliance militaire dirigée par Moscou. Au même moment, une autre crise éclatait autour du canal de Suez, qui relie la Méditerranée à l'océan Indien : l'Égypte du colonel Nasser l'avait nationalisé en juillet, alors qu'une compagnie franco-britannique le contrôlait jusque-là. Fin octobre, Israël attaqua l'Égypte, et début novembre la Grande-Bretagne et la France débarquèrent près du canal. Le 4 novembre, les chars soviétiques revinrent en force à Budapest et écrasèrent l'insurrection."
+        "Le 6 novembre 1956, à seize jours de l’ouverture des Jeux de Melbourne, le photographe Harry Pot assiste à une réunion du comité olympique néerlandais. Sur son négatif, un homme debout tient un feuillet devant un micro, et les autres responsables restent assis derrière la table. Ce jour-là, le comité que préside Jan Linthorst Homan renonce à envoyer les athlètes qui devaient partir, rappelle ceux qui sont déjà en Australie et met cent mille florins à la disposition des victimes de l’insurrection hongroise.",
+        "Pourtant, les Pays-Bas ont déjà pris part aux Jeux de 1956. Du 10 au 17 juin, leurs cavaliers ont concouru à Stockholm, où les épreuves d’équitation avaient été transférées à cause des règles australiennes de quarantaine, et des cavaliers espagnols et suisses y étaient aussi. À l’automne, c’est à des responsables qui suivent les nouvelles de Budapest, du canal de Suez et des autres comités olympiques de décider s’ils partent pour Melbourne."
       ]
     },
     {
-      "titre": "Les athlètes hongrois attendent un avion près de Prague",
+      "titre": "Les Hongrois attendent près de Prague",
       "paragraphes": [
-        "Les athlètes hongrois, eux, n'étaient pas chez eux. Ils se trouvaient en stage hors de Hongrie quand tout avait basculé, et ils attendaient à Nymburk, une petite ville près de Prague, en Tchécoslovaquie. Le 5 novembre, on annonça que l'équipe olympique partirait pour Melbourne dans la semaine : un avion d'une compagnie française devait venir la chercher, et un second appareil emporterait le mercredi le reste de la délégation.",
-        "Ces athlètes allaient disputer des médailles pour un pays dont le gouvernement venait d'être renversé par une armée étrangère, et leurs familles y vivaient encore. Au-dessus d'eux, le Comité international olympique (CIO), installé à Lausanne, répétait que les Jeux devaient rester à l'écart de la politique, et il découvrit vite que c'était plus facile à dire qu'à faire. Le même jour, la Suède lui demanda de tout faire pour que la Hongrie pût concourir, tandis que les autres comités avaient quelques jours à peine pour décider s'ils enverraient leurs équipes à l'autre bout du monde."
+        "Le 23 octobre, à Budapest, une manifestation étudiante devient un soulèvement contre le régime et la présence militaire soviétique. Imre Nagy reprend la tête du gouvernement et annonce, le 1er novembre, la neutralité hongroise et le retrait du pacte de Varsovie. Trois jours plus tard, à l’aube, une nouvelle intervention soviétique renverse son gouvernement et écrase la révolte.",
+        "Pour réunir les sportifs hongrois à Budapest avant le départ, les responsables avaient dû diffuser des appels à la radio. Quelques jours avant le 4 novembre, les journaux signalaient l’arrivée de membres de la délégation olympique à Nymburk, à l’est de Prague, et un journal suisse du 2 novembre décrivait des sportifs fatigués par le voyage. Le 6, le *China Mail* publie une dépêche de la veille sur le départ prévu et les appareils qui doivent emporter la délégation. Selon *Time*, certains apprennent en Tchécoslovaquie que la révolte a été réprimée, alors qu’ils avaient quitté la Hongrie en croyant qu’elle pouvait réussir.",
+        "Une fois les sportifs installés à Melbourne, l’entraîneur d’athlétisme Mihály Iglói dit à *Time* qu’il retrouve la maîtrise de leur préparation physique, puis ajoute que « leurs pensées sont en Hongrie » (notre traduction). L’entraînement donne un emploi du temps aux journées, mais quand la séance s’achève, les familles et la question du retour sont toujours là."
       ]
     },
     {
-      "titre": "Les forfaits tombent en série, mais le stade de Melbourne s'ouvre",
+      "titre": "Trois crises derrière les forfaits",
       "paragraphes": [
-        "Le 6 novembre, à Madrid, le gouvernement du général Franco annonça que l'Espagne n'enverrait pas son équipe de cinq athlètes. Son ministre, membre de la Phalange, le parti unique du régime, déclara que des sportifs espagnols ne pouvaient pas concourir quand « l'indépendance et la dignité des peuples souverains » étaient piétinées, et il visait nommément l'invasion sanglante de la Hongrie par les Russes.",
-        "Les forfaits tombèrent alors en série. Le soir même, à La Haye, le comité olympique néerlandais renonça aussi, et mit de l'argent à la disposition des victimes de la révolte hongroise. À Oslo, un club de voile demanda que la Norvège retire ses régatiers, et même toute son équipe. La Suisse se retira à son tour, puis tenta de revenir sur sa décision, trop tard pour que ses athlètes fassent le voyage. La crise de Suez emporta l'Égypte, l'Irak et le Liban, qui protestaient contre l'attaque de l'Égypte. La Chine communiste, elle, boycotta parce que le CIO acceptait une équipe de Taïwan, l'île où s'était réfugié le gouvernement chinois vaincu par les communistes en 1949 : pour Pékin, il n'existait qu'une seule Chine.",
-        "Pourtant, dans la nuit du 21 au 22 novembre, des centaines de jeunes campèrent devant le grand stade de Melbourne pour obtenir une place debout, tandis qu'à Budapest des chars soviétiques patrouillaient. Le lendemain, les grilles s'ouvrirent : les Jeux commençaient malgré tout. Plus de 100 000 spectateurs étaient attendus, surtout des jeunes. Le mari de la reine d'Angleterre ouvrit les Jeux au nom de la souveraine, que l'Australie avait pour chef d'État, et il faisait beau."
+        "Le 6 novembre aussi, à Madrid, l’Espagne de Francisco Franco annonce qu’elle renonce aux épreuves en Australie en réaction à la répression soviétique, et les Pays-Bas et la Suisse prennent eux aussi position contre cette intervention. Les Suisses ont déjà un résultat à Stockholm, où leur équipe de dressage a gagné le bronze. Pour ces pays, le boycott de novembre retire des sportifs à Melbourne alors que des cavaliers ont déjà porté leurs couleurs pendant la même édition olympique.",
+        "Pour l’Égypte, l’Irak et le Liban, le motif est tout autre. Gamal Abdel Nasser avait nationalisé la compagnie du canal de Suez en juillet, et le 29 octobre Israël intervient en Égypte, suivi par la France et le Royaume-Uni. Les trois délégations renoncent à Melbourne en réaction à cette guerre. Un cessez-le-feu est accepté le 6 novembre, mais à Melbourne les conséquences se voient encore dans le programme des compétitions.",
+        "La République populaire de Chine renonce, elle, parce que les organisateurs ont accepté la délégation de la République de Chine, installée à Taïwan, alors que les deux gouvernements revendiquent le droit de représenter la Chine. Pour ces différents motifs, le Comité international olympique retient sept boycotts. D’autres délégations attendues ne sont pas venues pour des raisons moins bien établies, et les listes changent quand on compte séparément les épreuves suédoises."
       ]
     },
     {
-      "titre": "La Hongrie bat l'URSS dans l'eau, puis la presse prend parti",
+      "titre": "Les drapeaux entrent au stade",
       "paragraphes": [
-        "Les journaux du monde entier publiaient surtout des résultats, mais à chaque épreuve on regardait les drapeaux. Soviétiques et Américains se disputaient la tête du tableau des médailles, que le CIO ne reconnaissait pas officiellement. L'URSS ne participait aux Jeux que depuis Helsinki, en 1952, et chaque médaille devenait un argument sur le système qui fabrique les meilleurs athlètes.",
-        "Le 6 décembre, en demi-finale de water-polo, la Hongrie battit l'URSS par quatre à zéro. Le match tourna à la bagarre, et un joueur hongrois sortit de l'eau le visage en sang. La Hongrie remporta ensuite le titre, puis, le lendemain, l'or en gymnastique féminine par équipes.",
-        "Le duel se jouait aussi dans la presse. En France, le journal de la FSGT, proche du Parti communiste, accusa le quotidien sportif L'Équipe d'attaquer les juges de gymnastique, et se demanda si ce n'était pas pour « diminuer le prestige des médailles gagnées par les Soviétiques à Melbourne ». Le 1er janvier 1957, il dressa son décompte de points et conclut que l'URSS avait comblé une grande partie de son retard sur les États-Unis."
+        "Le 22 novembre, environ 103 000 personnes, selon le musée national australien, assistent à l’ouverture au Melbourne Cricket Ground. Philip, duc d’Édimbourg, ouvre les Jeux au nom d’Élisabeth II, les délégations défilent derrière leurs drapeaux, et le coureur australien Ron Clarke, dix-neuf ans, apporte la flamme au stade.",
+        "Les Australiens peuvent suivre les actualités olympiques à la télévision, lancée dans le pays quelques semaines plus tôt. Betty Cuthbert, elle, avait acheté des billets pour les Jeux, tant elle doutait d’être sélectionnée, selon le comité olympique australien. À dix-huit ans, elle entre pourtant sur la piste, gagne le 100 mètres puis le 200 mètres, et le 1er décembre elle remporte avec ses trois équipières le relais 4 × 100 mètres. Sur la photographie des archives nationales australiennes, elles posent l’une à côté de l’autre avec leurs médailles dans leur écrin.",
+        "Les journaux américains comptent aussi les places et les médailles pour estimer la performance des États-Unis face à l’Union soviétique. La dépêche de l’Associated Press publiée le 6 décembre dans le *Daily Iowan* présente comme officieuse cette façon de départager les équipes. En France, *Sport et plein air*, journal de la Fédération sportive et gymnique du travail, reproche à *L’Équipe* ses critiques des juges de gymnastique et se demande si elles cherchent à « diminuer le prestige des médailles gagnées par les Soviétiques à Melbourne »."
       ]
     },
     {
-      "titre": "Ferenc Puskás et les athlètes hongrois doivent choisir entre rester et rentrer",
+      "titre": "Deux palmarès pour la Hongrie",
       "paragraphes": [
-        "À la fin des Jeux, chaque athlète hongrois devait choisir : rentrer dans une Hongrie occupée, ou partir ailleurs. Le 6 décembre, on apprit que Ferenc Puskás, capitaine de l'équipe nationale et vedette du club de l'armée hongroise, déciderait le 20 dans quel pays il vivrait. Sa femme et sa fille étaient déjà à Vienne, et plusieurs clubs étrangers le voulaient, l'Italie en tête.",
-        "Des dizaines de milliers de Hongrois avaient fui vers l'Autriche. Le 8 décembre, environ mille d'entre eux étaient internés, et seuls quatre-vingts avaient demandé à rentrer en Hongrie après les combats ; les autres obtenaient l'asile. Une partie de la délégation olympique ne rentra pas non plus, à Melbourne ou pendant le voyage de retour."
+        "Le 6 décembre, à l’Olympic Park, la Hongrie rencontre l’Union soviétique pour son avant-dernier match de la poule finale, où six équipes se retrouvent et où le classement dépend de leurs rencontres. Dans l’eau, la rencontre dégénère. Ervin Zádor sort blessé au visage et, selon la dépêche de l’Associated Press du lendemain, le match est écourté. Les résultats retiennent une victoire hongroise par quatre buts à zéro.",
+        "Le lendemain, la Hongrie joue encore contre la Yougoslavie, gagne deux buts à un et remporte le titre, devant les Yougoslaves et les Soviétiques. La dépêche américaine du 7 décembre sur le match de la veille rappelle aux lecteurs que des forces soviétiques viennent d’écraser le soulèvement à Budapest, et sur les photographies transmises par les agences, le visage de Zádor donne à cette lecture un personnage reconnaissable.",
+        "À la dernière journée de gymnastique, la Hongrie remporte l’épreuve collective aux agrès portatifs et prend la deuxième place du concours général par équipes, derrière l’URSS. La gymnaste Ágnes Keleti participe aux deux résultats. Au sol, sa note de 18,733 lui vaut l’or, et la Soviétique Larissa Latynina, qui obtient la même note, reçoit elle aussi la médaille d’or."
       ]
     },
     {
-      "titre": "Les Jeux de Melbourne laissent des boycotts et un défilé sans frontières",
+      "titre": "Le billet du retour reste ouvert",
       "paragraphes": [
-        "Neuf équipes avaient renoncé à Melbourne pour des raisons politiques, et les boycotts n'allaient pas s'arrêter là : de nombreux pays africains à Montréal en 1976, les États-Unis et leurs alliés à Moscou quatre ans plus tard, puis le bloc soviétique à Los Angeles, en 1984, qui rendit la pareille.",
-        "Ces Jeux laissèrent pourtant une tradition plus douce. À la clôture, le 8 décembre, les athlètes défilèrent mêlés pour la première fois, à l'idée d'un jeune Australien qui avait écrit aux organisateurs. La Hongrie, elle, avait concouru jusqu'au bout, et ses athlètes représentaient un pays occupé depuis peu par l'armée soviétique."
+        "Le 7 décembre, l’Associated Press annonce qu’au moins six membres de la délégation hongroise ont quitté le village pendant la nuit. Des Hongrois qui vivent déjà à Melbourne les hébergent, tandis que les responsables de l’équipe disent ne pas connaître de départs définitifs. Les chiffres publiés alors changent au fil des journées, et une première nuit passée hors du village ne donne pas encore le pays où quelqu’un va s’établir.",
+        "Le 17 décembre, *Time* cite un sportif qui dit devoir retourner auprès de ses parents âgés. D’autres choisissent l’Australie ou reçoivent de l’aide pour partir aux États-Unis. Des recherches sur ces départs ont retrouvé le rôle du magazine *Sports Illustrated*, mais cette filière ne recouvre qu’une partie des décisions prises après la compétition. Ágnes Keleti, elle, quitte Melbourne avec six médailles et reste en Australie avant de s’installer en Israël. Là, elle reprend le travail de gymnastique du côté de l’enseignement, puis entraîne l’équipe féminine nationale.",
+        "Le *China Mail* suit aussi, pendant ces journées, le cas de Ferenc Puskás. Le capitaine hongrois se trouve en Europe occidentale avec le Honvéd, qui poursuit sa Coupe d’Europe des clubs champions, alors que la sélection hongroise s’est retirée du tournoi de football de Melbourne. La question du retour se pose donc aussi à certains sportifs à des milliers de kilomètres du village olympique."
+      ]
+    },
+    {
+      "titre": "La lettre de John Ian Wing",
+      "paragraphes": [
+        "Quelques jours avant la clôture, à Melbourne, John Ian Wing écrit aux organisateurs. Cet apprenti menuisier de dix-sept ans propose de répartir les athlètes parmi les délégations et demande que les coéquipiers se dispersent dans le groupe. Dans sa lettre, il dit qu’il n’y aura « qu’une seule nation » (notre traduction), et il compte sur le défilé pour faire comprendre son idée.",
+        "Selon le rapport du comité d’organisation, Wilfrid Kent Hughes accueille la proposition, et les dernières autorisations sont réunies la veille de la cérémonie. Le 8 décembre, au Melbourne Cricket Ground, les athlètes entrent mêlés, tandis que la radio australienne enregistre la cérémonie et la foule. Les drapeaux de chaque délégation ouvrent encore la marche, et derrière eux les sportifs franchissent ensemble l’entrée du stade. On continuera de suivre cet usage lors des clôtures suivantes."
       ]
     },
     {
       "titre": "Comment on le sait",
       "paragraphes": [
-        "Le récit s'appuie sur des dépêches d'agence (AFP, United Press, Reuters) publiées par le China Mail, un quotidien anglophone de Hong Kong numérisé sur Internet Archive. Ce sont des informations envoyées à chaud, parfois mal reconnues par la lecture automatique des pages anciennes : les chiffres douteux ont été écartés.",
-        "Le point de vue communiste vient de Sport et plein air, journal de la FSGT consulté sur Gallica (15 décembre 1956 et 1er janvier 1957). C'est un journal militant : il défend le sport soviétique et attaque la presse sportive française. Son décompte de points ne précise pas les épreuves retenues. Il faut le lire comme un argument, pas comme un classement officiel.",
-        "Le match de water-polo du 6 décembre et le nombre de Hongrois restés à l'étranger ne figurent dans aucun des documents lus. Le cadre général (guerre froide, Hongrie, Suez, Taïwan, boycotts ultérieurs) relève des connaissances de référence.",
-        "Ce que le récit ne détaille pas : le comité olympique des Pays-Bas met 100 000 florins à la disposition des victimes de la révolte en Hongrie, le soir même du forfait de l'Espagne ; à Oslo, c'est le club royal de voile qui demande au comité norvégien de retirer ses régatiers ; le 5 novembre, les Danois hésitent et décideront une fois sur place ; au jour de l'ouverture, magasins et banques sont fermés, car c'est un jour férié olympique, et plus de 4 400 officiels et athlètes sont présents ; le ministre espagnol qualifie l'invasion de la Hongrie par les Russes de « sanglante »."
-      ]
-    },
-    {
-      "titre": "Nos théories",
-      "paragraphes": [
-        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
-        "– Le match de water-polo s'est déroulé comme on le raconte. Ce qui est supposé : le déroulement de la demi-finale. Raisonnement : deux semaines après l'écrasement de Budapest, une rencontre entre Hongrois et Soviétiques est chargée de colère, et une bagarre n'a rien d'étonnant. La victoire s'accorde avec le titre remporté ensuite. Appui : l'écrasement de l'insurrection le 4 novembre et le titre hongrois en water-polo.\n– Une partie seulement de la délégation est restée à l'étranger. Ce qui est supposé : l'absence de chiffre et la raison du choix de chacun. Raisonnement : les familles restées en Hongrie poussaient certains à rentrer, tandis que l'exil de dizaines de milliers de compatriotes encourageait d'autres à partir. Appui : les familles qui vivent encore sur place et l'exil des Hongrois vers l'Autriche.\n– L'idée du défilé mêlé répond au climat des Jeux. Ce qui est supposé : la raison du succès de cette idée. Raisonnement : après les boycotts et la crise de Hongrie, un défilé sans rangs par nations montre que les athlètes se retrouvent sans frontière. Appui : la lettre d'un jeune Australien aux organisateurs, qui fut retenue, et neuf équipes absentes pour des raisons politiques.\n– Le nombre de nations est réduit mais inconnu. Ce qui est supposé : l'ordre de grandeur du nombre de nations présentes. Raisonnement : neuf équipes renoncent pour des raisons politiques, ce qui réduit le total prévu, mais plus de 4 400 officiels et athlètes sont présents à l'ouverture. Appui : la liste des forfaits et l'effectif présent le jour de l'ouverture.\n– Le décompte de la FSGT est un argument, non un classement. Ce qui est supposé : la valeur du décompte de points. Raisonnement : un journal militant, qui défend le sport soviétique, choisit ses épreuves pour plaider sa cause ; le CIO ne reconnaît aucun classement par nations. Appui : l'attaque contre L'Équipe et l'absence de précision sur les épreuves retenues.\n– La presse australienne confirme l'essentiel. Ce qui est supposé : l'accord entre ce que raconte la presse locale et les dépêches. Raisonnement : les journaux de Melbourne parlent sans doute de la foule et de l'ambiance de la ville, sans contredire les dépêches. Appui : le beau temps de l'ouverture et les centaines de jeunes devant le stade."
+        "Les dépêches du *China Mail* suivent les annonces de voyage, les retraits et la cérémonie d’ouverture. Les journaux du 7 décembre et le tableau du tournoi permettent de dater le match Hongrie–URSS et de replacer le score dans la poule finale. Le palmarès de la gymnastique précise les deux épreuves par équipes, et la lettre de John Ian Wing est conservée par le Centre d’études olympiques.",
+        "Les annonces de départ des sportifs hongrois venaient de récits recueillis pendant que les intéressés se décidaient. Les dossiers d’asile des Archives nationales d’Australie et les études sur le rôle de *Sports Illustrated* éclairent une partie des destinations. Les chiffres de la presse à chaud décrivent des situations différentes, du départ du village à l’installation dans un autre pays."
       ]
     }
   ],
   "documents": [
     {
-      "titre": "China Mail, 6 novembre 1956 (dépêches France-Presse : « Hungarians Going To Melbourne », « Swedish Move », « Danes Uncertain »)",
-      "auteur": "Agence France-Presse",
-      "date": "1956-11-06",
-      "bibliotheque": "Internet Archive",
-      "cote": "NPCM19561106",
-      "langue": "en",
-      "url": "https://archive.org/details/NPCM19561106"
+      "titre": "Le comité olympique néerlandais décide de renoncer aux Jeux",
+      "auteur": "Harry Pot, Anefo",
+      "date": "6 novembre 1956",
+      "bibliotheque": "Nationaal Archief, via Wikimedia Commons",
+      "cote": "908-1284, négatif noir et blanc",
+      "url": "https://commons.wikimedia.org/wiki/File:Vergadering_Olympisch_Comite_niet_naar_Olympische_Spelen,_Bestanddeelnr_908-1284.jpg",
+      "langue": "nl"
     },
     {
-      "titre": "China Mail, 7 novembre 1956 (« Spain & Holland Won't Compete At Melbourne », « At Oslo »)",
-      "auteur": "United Press, Agence France-Presse",
-      "date": "1956-11-07",
+      "titre": "Les cavaliers de Stockholm et les retraits de Melbourne",
+      "auteur": "Olympedia",
+      "date": "1956",
+      "bibliotheque": "Olympedia",
+      "cote": "Édition 14, tableau et notice",
+      "url": "https://www.olympedia.org/editions/14",
+      "langue": "en"
+    },
+    {
+      "titre": "Melbourne 1956, une édition répartie entre deux pays",
+      "auteur": "Comité international olympique",
+      "date": "s. d.",
+      "bibliotheque": "Comité international olympique",
+      "cote": "Dossier rétrospectif, sept boycotts",
+      "url": "https://www.olympics.com/ioc/news/melbourne-1956-a-shared-olympic-games?displayAsWebViewlight=true",
+      "langue": "en"
+    },
+    {
+      "titre": "L’Olympisme et le boycott néerlandais de 1956",
+      "auteur": "Internationale Spectator",
+      "date": "2001",
+      "bibliotheque": "Clingendael",
+      "cote": "no 10, p. 41 du PDF, décision néerlandaise",
+      "url": "https://spectator.clingendael.org/sites/spectator/files/2017-07/2001-10_0.pdf#page=41",
+      "langue": "nl"
+    },
+    {
+      "titre": "La délégation hongroise se regroupe près de Prague",
+      "auteur": "Presse suisse",
+      "date": "2 novembre 1956",
+      "bibliotheque": "Bibliothèque numérique RERO",
+      "cote": "p. 4, arrivée à Nymburk",
+      "url": "https://doc.rero.ch/record/60638/files/1956-11-02.pdf#page=4",
+      "langue": "fr"
+    },
+    {
+      "titre": "Hungarians Going To Melbourne, dépêche de la veille",
+      "auteur": "Agence France-Presse",
+      "date": "6 novembre 1956",
+      "bibliotheque": "China Mail, Internet Archive",
+      "cote": "NPCM19561106",
+      "url": "https://archive.org/details/NPCM19561106",
+      "langue": "en"
+    },
+    {
+      "titre": "Spain & Holland Won’t Compete At Melbourne",
+      "auteur": "China Mail",
+      "date": "7 novembre 1956",
       "bibliotheque": "Internet Archive",
       "cote": "NPCM19561107",
-      "langue": "en",
-      "url": "https://archive.org/details/NPCM19561107"
+      "url": "https://archive.org/details/NPCM19561107",
+      "langue": "en"
     },
     {
-      "titre": "China Mail, 22 novembre 1956 (« Olympic Gates Open An Hour Earlier Than Scheduled »)",
-      "auteur": "United Press",
-      "date": "1956-11-22",
-      "bibliotheque": "Internet Archive",
-      "cote": "NPCM19561122",
-      "langue": "en",
-      "url": "https://archive.org/details/NPCM19561122"
+      "titre": "Parting in Melbourne, entretiens dans la délégation",
+      "auteur": "Time",
+      "date": "17 décembre 1956",
+      "bibliotheque": "Time Archive",
+      "cote": "Foreign News",
+      "url": "https://time.com/archive/6805011/foreign-news-parting-in-melbourne/",
+      "langue": "en"
     },
     {
-      "titre": "China Mail, 24 novembre 1956 (article sur les Jeux ouverts par le duc d'Édimbourg)",
+      "titre": "Crise de Suez, télégramme à la délégation américaine aux Nations unies",
+      "auteur": "Département d’État des États-Unis",
+      "date": "30 octobre 1956",
+      "bibliotheque": "Foreign Relations of the United States",
+      "cote": "1955–1957, vol. XVI, document 423",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v16/d423",
+      "langue": "en"
+    },
+    {
+      "titre": "Déroulement de la crise de Suez et cessez-le-feu",
+      "auteur": "Office of the Historian",
+      "date": "s. d.",
+      "bibliotheque": "Département d’État des États-Unis",
+      "cote": "Milestones in U.S. Foreign Relations",
+      "url": "https://history.state.gov/milestones/1953-1960/suez",
+      "langue": "en"
+    },
+    {
+      "titre": "Télévision et Jeux de Melbourne",
+      "auteur": "National Museum of Australia",
+      "date": "s. d.",
+      "bibliotheque": "National Museum of Australia",
+      "cote": "Defining Moments, cérémonie et retransmission",
+      "url": "https://www.nma.gov.au/defining-moments/resources/tv-and-melbourne-olympics",
+      "langue": "en"
+    },
+    {
+      "titre": "Betty Cuthbert et le relais australien après la finale",
+      "auteur": "Australian Overseas Information Service",
+      "date": "1er décembre 1956",
+      "bibliotheque": "National Archives of Australia",
+      "cote": "Photographie des médaillées du 4 × 100 m",
+      "url": "https://www.naa.gov.au/students-and-teachers/student-research-portal/learning-resource-themes/society-and-culture/sport-and-recreation/1956-womens-olympic-relay-team-including-betty-cuthbert",
+      "langue": "en"
+    },
+    {
+      "titre": "Les décomptes et les projets de départ à Melbourne",
+      "auteur": "Associated Press",
+      "date": "6 décembre 1956",
+      "bibliotheque": "University of Iowa Libraries",
+      "cote": "Daily Iowan, PDF p. 4",
+      "url": "https://dailyiowan.lib.uiowa.edu/DI/1956/di1956-12-06.pdf#page=4",
+      "langue": "en"
+    },
+    {
+      "titre": "Le match Hongrie–URSS et les départs du village",
+      "auteur": "Associated Press",
+      "date": "7 décembre 1956",
+      "bibliotheque": "University of Iowa Libraries",
+      "cote": "Daily Iowan, p. 9, PDF p. 5",
+      "url": "https://dailyiowan.lib.uiowa.edu/DI/1956/di1956-12-07.pdf#page=5",
+      "langue": "en"
+    },
+    {
+      "titre": "Tournoi masculin de water-polo et résultats de la poule finale",
+      "auteur": "Olympedia",
+      "date": "1956",
+      "bibliotheque": "Olympedia",
+      "cote": "Épreuve 38305",
+      "url": "https://www.olympedia.org/results/38305",
+      "langue": "en"
+    },
+    {
+      "titre": "Hongrie–URSS, fiche du 6 décembre",
+      "auteur": "Olympedia",
+      "date": "6 décembre 1956",
+      "bibliotheque": "Olympedia",
+      "cote": "Match no 9, résultat 38315",
+      "url": "https://www.olympedia.org/results/38315",
+      "langue": "en"
+    },
+    {
+      "titre": "Gymnastique et médailles soviétiques",
+      "auteur": "Fédération sportive et gymnique du travail",
+      "date": "15 décembre 1956",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "Sport et plein air, no 68, p. 5",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k32090493/f5.item",
+      "langue": "fr"
+    },
+    {
+      "titre": "Résultats de la Hongrie et d’Ágnes Keleti",
+      "auteur": "Olympedia",
+      "date": "1956",
+      "bibliotheque": "Olympedia",
+      "cote": "Hongrie, édition 14",
+      "url": "https://www.olympedia.org/countries/HUN/editions/14",
+      "langue": "en"
+    },
+    {
+      "titre": "Ágnes Keleti, palmarès et parcours",
+      "auteur": "Olympedia",
+      "date": "s. d.",
+      "bibliotheque": "Olympedia",
+      "cote": "Athlète 28630",
+      "url": "https://www.olympedia.org/athletes/28630",
+      "langue": "en"
+    },
+    {
+      "titre": "Les dossiers australiens de la délégation et de l’asile",
+      "auteur": "National Archives of Australia",
+      "date": "1956",
+      "bibliotheque": "National Archives of Australia",
+      "cote": "Fact sheet 57, p. 2, dossiers de l’équipe hongroise",
+      "url": "https://www.naa.gov.au/sites/default/files/2020-05/fs-57-Melbourne-Olympics-1956.pdf#page=2",
+      "langue": "en"
+    },
+    {
+      "titre": "Sports Illustrated and the Melbourne Defection",
+      "auteur": "Nicholas Evan Sarantakes",
+      "date": "2016",
+      "bibliotheque": "University of Illinois Press, Oxford Academic",
+      "cote": "Chapitre sur les départs de Melbourne",
+      "url": "https://academic.oup.com/illinois-scholarship-online/book/30406/chapter-abstract/257478440",
+      "langue": "en"
+    },
+    {
+      "titre": "Dépêche sur les projets de Ferenc Puskás",
       "auteur": "China Mail",
-      "date": "1956-11-24",
+      "date": "6 décembre 1956",
       "bibliotheque": "Internet Archive",
-      "cote": "NPCM19561124",
-      "langue": "en",
-      "url": "https://archive.org/details/NPCM19561124"
+      "cote": "NPCM19561206",
+      "url": "https://archive.org/details/NPCM19561206",
+      "langue": "en"
     },
     {
-      "titre": "China Mail, 6 décembre 1956 (Ferenc Puskás) et 7 décembre 1956 (« Hungary Wins A Gold In Team Gymnastics »)",
-      "auteur": "China Mail, Reuter",
-      "date": "1956-12-06/07",
-      "bibliotheque": "Internet Archive",
-      "cote": "NPCM19561206, NPCM19561207",
-      "langue": "en",
-      "url": "https://archive.org/details/NPCM19561207"
+      "titre": "Le Honvéd et la Coupe d’Europe après l’insurrection",
+      "auteur": "Hungarian Historical Review",
+      "date": "2017",
+      "bibliotheque": "Université de Debrecen, dépôt institutionnel",
+      "cote": "vol. 6, no 2, p. 20 du PDF",
+      "url": "https://dea.lib.unideb.hu/server/api/core/bitstreams/e48741e3-b45b-4a07-aa64-3ca76bb5bf36/content#page=20",
+      "langue": "en"
     },
     {
-      "titre": "China Mail, 8 décembre 1956 (internés hongrois en Autriche)",
-      "auteur": "Agence France-Presse",
-      "date": "1956-12-08",
-      "bibliotheque": "Internet Archive",
-      "cote": "NPCM19561208",
-      "langue": "en",
-      "url": "https://archive.org/details/NPCM19561208"
+      "titre": "Le tournoi olympique de football et le retrait hongrois",
+      "auteur": "Olympedia",
+      "date": "1956",
+      "bibliotheque": "Olympedia",
+      "cote": "Épreuve 33721",
+      "url": "https://www.olympedia.org/results/33721",
+      "langue": "en"
     },
     {
-      "titre": "Sport et plein air, n° 68, 15 décembre 1956, p. 5 (gymnastique et médailles soviétiques)",
-      "auteur": "Fédération sportive et gymnique du travail",
-      "date": "1956-12-15",
-      "bibliotheque": "Gallica (BnF)",
-      "cote": "bpt6k32090493",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k32090493/f5.item"
+      "titre": "Lettre de John Ian Wing au comité d’organisation",
+      "auteur": "John Ian Wing",
+      "date": "décembre 1956",
+      "bibliotheque": "Olympic Studies Centre",
+      "cote": "Lettre reproduite et transcrite, bulletin no 37",
+      "url": "https://oscnewsletter.olympics.com/article/48/did-you-know_lang=en.html",
+      "langue": "en"
     },
     {
-      "titre": "Sport et plein air, n° 69, 1er janvier 1957, p. 8 (« Après les Jeux de Melbourne… Cette fois, la leçon doit servir »)",
-      "auteur": "Fédération sportive et gymnique du travail",
-      "date": "1957-01-01",
-      "bibliotheque": "Gallica (BnF)",
-      "cote": "bpt6k3209050r",
-      "langue": "fr",
-      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k3209050r/f8.item"
+      "titre": "Rapport officiel des Jeux, préparation de la clôture",
+      "auteur": "Comité d’organisation de Melbourne",
+      "date": "1958",
+      "bibliotheque": "Rapport du comité d’organisation, copie numérique Victorian Race Walking Club",
+      "cote": "p. 27 du PDF",
+      "url": "https://www.vrwc.org.au/tim-archive/articles/1956%20Olympics%20-%20Official%20LOC%20Report.pdf#page=27",
+      "langue": "en"
+    },
+    {
+      "titre": "Enregistrement de la clôture",
+      "auteur": "ABC Radio",
+      "date": "8 décembre 1956",
+      "bibliotheque": "National Film and Sound Archive of Australia",
+      "cote": "Enregistrement souvenir officiel",
+      "url": "https://www.nfsa.gov.au/collection/item/olympic-games-melbourne-1956-official-souvenir-recording-closing-ceremony",
+      "langue": "en"
+    },
+    {
+      "titre": "Télégramme de la légation américaine au début du soulèvement hongrois",
+      "auteur": "Légation des États-Unis à Budapest",
+      "date": "27 octobre 1956",
+      "bibliotheque": "Foreign Relations of the United States",
+      "cote": "1955–1957, vol. XXV, document 125",
+      "url": "https://history.state.gov/historicaldocuments/frus1955-57v25/d125",
+      "langue": "en"
+    },
+    {
+      "titre": "Le bronze suisse en dressage à Stockholm",
+      "auteur": "Olympedia",
+      "date": "1956",
+      "bibliotheque": "Olympedia",
+      "cote": "Suisse, Jeux équestres, édition 48",
+      "url": "https://www.olympedia.org/countries/SUI/editions/48",
+      "langue": "en"
+    },
+    {
+      "titre": "Betty Cuthbert avant sa sélection en 1956",
+      "auteur": "Australian Olympic Committee",
+      "date": "s. d.",
+      "bibliotheque": "Australian Olympic Committee",
+      "cote": "Portrait et palmarès",
+      "url": "https://www.olympics.com.au/olympians/betty-cuthbert/",
+      "langue": "en"
+    },
+    {
+      "titre": "Le concours féminin au sol",
+      "auteur": "Olympedia",
+      "date": "7 décembre 1956",
+      "bibliotheque": "Olympedia",
+      "cote": "Épreuve 70203, égalité Keleti–Latynina",
+      "url": "https://www.olympedia.org/results/70203?id=70239",
+      "langue": "en"
     }
   ],
   "inconnus": [
     {
-      "question": "Le match de water-polo Hongrie-URSS du 6 décembre 1956 s'est-il déroulé comme on le raconte ?",
-      "reponse": "Pour l'essentiel, oui. Le contexte l'explique : deux semaines après l'écrasement de l'insurrection de Budapest, une demi-finale entre Hongrois et Soviétiques est chargée de colère, et une bagarre n'a rien d'étonnant. La victoire hongroise s'accorde avec le titre que l'équipe remporte ensuite. Les journaux du moment parlent surtout des résultats, ce qui explique que le détail de la rencontre vienne surtout de récits plus tardifs.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Combien d'athlètes hongrois sont restés à l'étranger après les Jeux ?",
-      "reponse": "Une partie seulement de la délégation, sans qu'on puisse chiffrer. Leurs familles vivaient encore en Hongrie, ce qui poussait certains à rentrer. Des dizaines de milliers de Hongrois avaient déjà fui vers l'Autriche, ce qui a encouragé d'autres à ne pas revenir. Les estimations varient d'un auteur à l'autre, et nous ne donnons pas de nombre.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Qui a eu l'idée de la clôture où les athlètes défilent mêlés ?",
-      "reponse": "Un jeune Australien qui avait écrit aux organisateurs, à qui l'on attribue l'idée. Elle répond au climat de l'époque : après les boycotts et la crise de Hongrie, un défilé sans rangs par nations montre, de façon visible, que les athlètes se retrouvent sans frontière. Nous ne donnons pas son nom.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Combien de nations ont finalement participé aux Jeux de Melbourne ?",
-      "reponse": "Un nombre réduit par rapport aux prévisions, puisque neuf équipes renoncent pour des raisons politiques, dont l'Espagne, les Pays-Bas, la Suisse, l'Égypte, l'Irak, le Liban et la Chine communiste. Plus de 4 400 officiels et athlètes sont pourtant présents le jour de l'ouverture. Aucun chiffre sûr du total n'est connu ici, et nous n'en donnons pas.",
-      "nature": "deduction"
-    },
-    {
-      "question": "Le décompte de points publié par le journal de la FSGT est-il un classement fiable ?",
-      "reponse": "Non, c'est un argument. Le journal défend le sport soviétique et attaque la presse sportive française ; il ne précise pas les épreuves retenues pour son décompte. Ce calcul est donc une façon de plaider que l'URSS a comblé son retard, pas un classement officiel, et le CIO ne reconnaissait aucun tableau des médailles par nations.",
-      "nature": "deduction"
-    },
-    {
-      "question": "La presse australienne de 1956 raconte-t-elle les Jeux autrement que les dépêches lues ?",
-      "reponse": "Probablement avec plus de détails locaux, sans contradiction sur l'essentiel. Des journaux de la ville organisatrice insistent naturellement sur la foule et l'ambiance de la ville, ce que des dépêches venues de loin ne donnent pas. Le beau temps de l'ouverture et les centaines de jeunes qui dorment devant le stade s'accordent avec ce tableau.",
-      "nature": "deduction"
+      "question": "Combien de membres de la délégation hongroise se sont installés à l’étranger ?",
+      "reponse": "Les journaux dénombrent à des dates différentes les départs du village ou les demandes d’asile. Les chiffres consacrés à la filière vers les États-Unis comprennent plusieurs métiers du sport et parfois des personnes d’autres pays. Une liste nominative, suivie jusqu’à la destination durable, serait nécessaire pour établir un chiffre unique.",
+      "nature": "source"
     }
   ],
-  "tweet": "🏛️ HISTOIRE | Novembre 1956 : Melbourne ouvre les premiers Jeux de l'hémisphère Sud pendant que les chars soviétiques écrasent Budapest et que Suez s'embrase. Espagne, Pays-Bas, Suisse renoncent. L'équipe hongroise, qui attendait près de Prague, joue pour un pays occupé.",
-  "tweetEn": "🏛️ HISTORY | Melbourne, November 1956: the first Olympics south of the equator opened days after Soviet tanks crushed Budapest and Suez erupted. Spain, the Netherlands and Switzerland stayed home. Hungary's team, waiting near Prague, played on for an occupied country.",
-  "tweetLong": "FIN OCTOBRE\n\nLe 23 octobre 1956, à Budapest, une manifestation d'étudiants devient une révolution. Elle vise le régime communiste et la présence soviétique. Les États-Unis et l'Union soviétique se disputent le monde sans se battre directement.\nLe nouveau chef du gouvernement, Imre Nagy, annonce que la Hongrie quitte le pacte de Varsovie. Le 4 novembre, les chars reviennent en force et écrasent l'insurrection.\nPendant ce temps, Suez s'embrase : Israël attaque l'Égypte, puis la France et la Grande-Bretagne débarquent près du canal. Melbourne, elle, se prépare aux premiers Jeux de l'hémisphère Sud.\n\n━━━━━━━━━━\n\nPRAGUE, OÙ ATTENDENT LES HONGROIS\n\nLe 5 novembre, l'AFP annonce que l'équipe olympique hongroise partira pour Melbourne. Ses athlètes attendent près de Prague. Ils vont disputer des médailles pour un pays dont le gouvernement vient d'être renversé par une armée étrangère.\n\n━━━━━━━━━━\n\nLES FORFAITS\n\nL'Espagne de Franco renonce le 6 novembre. Selon son ministre, des sportifs espagnols ne peuvent pas concourir pendant que « l'indépendance et la dignité des peuples souverains » sont piétinées.\n\nLe soir même, les Pays-Bas renoncent aussi et donnent 100 000 florins aux victimes hongroises. La Suisse se retire. La Chine boycotte à cause de Taïwan. L'Égypte, l'Irak et le Liban protestent contre l'attaque de l'Égypte.\n\n━━━━━━━━━━\n\nLA FÊTE QUAND MÊME\n\nDans la nuit du 21 au 22 novembre, des centaines de jeunes passent la nuit devant le stade pour une place debout. À Budapest, des chars soviétiques patrouillent.\n\nLe 22 novembre, les grilles s'ouvrent. Ce jour-là, magasins et banques sont fermés : c'est un jour férié olympique. Plus de 100 000 spectateurs sont attendus, surtout des jeunes. Le mari de la reine d'Angleterre ouvre les Jeux au nom de la souveraine, car l'Australie a cette reine pour chef d'État.\n\n━━━━━━━━━━\n\nLE DUEL DES MÉDAILLES\n\nLe 6 décembre, en demi-finale de water-polo, la Hongrie bat l'URSS 4 à 0 dans la piscine. Le match tourne à la bagarre, mais on le connaît surtout par des récits plus tardifs.\n\nLe 7 décembre, la Hongrie gagne l'or en gymnastique féminine par équipes. En France, le journal de la FSGT, proche des communistes, accuse L'Équipe de critiquer les juges pour « diminuer le prestige des médailles gagnées par les Soviétiques à Melbourne ».\n\n━━━━━━━━━━\n\nRESTER OU RENTRER\n\nFerenc Puskás, capitaine de l'équipe de football, décidera le 20 décembre où il vivra. Sa femme et sa fille sont déjà à Vienne. En Autriche, sur environ 1 000 Hongrois internés, seuls 80 demandent à rentrer.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nNeuf équipes ont renoncé à Melbourne pour des raisons politiques. Les boycotts suivent : Montréal en 1976, Moscou en 1980, Los Angeles en 1984.\n\nÀ la clôture, les athlètes défilent mêlés pour la première fois, et non plus rangés par pays. La Hongrie a concouru jusqu'au bout des Jeux, avec des athlètes dont le pays venait d'être occupé.\n\n━━━━━━━━━━\n\nSources : dépêches AFP, United Press et Reuters publiées par le China Mail (Hong Kong), novembre-décembre 1956 (Internet Archive) ; Sport et plein air (FSGT), 15 décembre 1956 et 1er janvier 1957 (Gallica).\nImage : réunion du comité olympique néerlandais, 6 novembre 1956, photo Harry Pot / Anefo, Nationaal Archief, CC0.",
-  "tweetLongEn": "LATE OCTOBER\n\nOn October 23, 1956, a student march in Budapest turns into a revolution against the communist regime and the Soviet presence. The United States and the Soviet Union compete for the world without ever fighting head-on.\nThe new prime minister, Imre Nagy, announces that Hungary is leaving the Warsaw Pact. On November 4, Soviet tanks return and crush the uprising.\nMeanwhile Suez erupts: Israel attacks Egypt, then France and Britain land near the canal. Melbourne, for its part, prepares to host the first Games in the Southern Hemisphere.\n\n━━━━━━━━━━\n\nPRAGUE, WHERE THE HUNGARIANS WAIT\n\nOn November 5, AFP reports that the Hungarian team will leave for Melbourne. Its athletes wait near Prague. They are about to chase medals for a country whose government has just been overthrown by a foreign army.\n\n━━━━━━━━━━\n\nTHE WITHDRAWALS\n\nFranco's Spain pulls out on November 6. Its minister says Spanish athletes cannot compete while “the independence and dignity of sovereign peoples” are being trampled.\n\nThat evening the Dutch withdraw too and give 100,000 guilders to Hungarian victims. Switzerland pulls out. China boycotts over Taiwan. Egypt, Iraq and Lebanon protest the attack on Egypt.\n\n━━━━━━━━━━\n\nTHE PARTY GOES ON\n\nFrom the night of November 21 to 22, hundreds of young people spend the night outside the stadium for a standing place. At the same time, Soviet tanks patrol Budapest.\n\nOn November 22, the gates open, and the Games go ahead anyway. Shops and banks are closed that day: it is an Olympic public holiday. More than 100,000 spectators are expected, most of them young. The Queen's husband, the Duke of Edinburgh, opens the Games in the sovereign's name, since Australia has the Queen as head of state.\n\n━━━━━━━━━━\n\nTHE MEDAL RACE\n\nOn December 6, in the water polo semi-final, Hungary beats the USSR 4-0 in the pool. The match turns into a brawl, but it is known mainly from later accounts.\n\nOn December 7, Hungary wins gold in women's team gymnastics. In France, the paper of the sports federation close to the communists accuses L'Équipe of attacking gymnastics judges to “diminish the prestige of the medals won by the Soviets in Melbourne.”\n\n━━━━━━━━━━\n\nGO HOME OR STAY\n\nFerenc Puskás, the football captain, will decide on December 20 where he lives. His wife and daughter are already in Vienna. In Austria, of about 1,000 Hungarians interned, only 80 ask to return.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nNine teams stayed away from Melbourne for political reasons. Boycotts followed: Montreal in 1976, Moscow in 1980, Los Angeles in 1984.\n\nAt the closing ceremony, athletes march mixed together for the first time, not by country. Hungary competed to the end, with athletes from a country that had just been occupied by Soviet troops.\n\n━━━━━━━━━━\n\nSources: AFP, United Press and Reuters dispatches printed in the China Mail (Hong Kong), Nov.-Dec. 1956 (Internet Archive); Sport et plein air (FSGT), Dec. 15, 1956 and Jan. 1, 1957 (Gallica).\nImage: Dutch Olympic Committee meeting, Nov. 6, 1956, photo Harry Pot / Anefo, Nationaal Archief, CC0."
+  "voirAussi": [
+    {
+      "titre": "Suez, la dernière expédition des empires",
+      "href": "#/a/crise-de-suez-1956"
+    },
+    {
+      "titre": "Ferdinand de Lesseps ouvre le chantier de Suez",
+      "href": "#/a/lesseps-premiere-pioche-suez"
+    }
+  ],
+  "tweet": "Melbourne, 1956. Sept pays renoncent aux Jeux pour des motifs politiques. La Hongrie bat l’URSS 4–0 en poule finale de water-polo, puis gagne le titre. À la clôture, à la suite d’une lettre de John Ian Wing, les athlètes défilent mêlés.",
+  "tweetEn": "Melbourne, 1956. Seven countries boycott over three separate disputes. Hungary beats the USSR 4–0 in the final pool of the water polo tournament and wins the title. At the close, a letter from John Ian Wing brings the athletes together for the parade.",
+  "tweetLong": "🏛️ HISTOIRE | Melbourne 1956, des Jeux sous tension\n\nLe comité néerlandais renonce\n\nLe 6 novembre 1956, à seize jours de l’ouverture des Jeux de Melbourne, le photographe Harry Pot assiste à une réunion du comité olympique néerlandais. Sur son négatif, un homme debout tient un feuillet devant un micro, et les autres responsables restent assis derrière la table. Ce jour-là, le comité que préside Jan Linthorst Homan renonce à envoyer les athlètes qui devaient partir, rappelle ceux qui sont déjà en Australie et met cent mille florins à la disposition des victimes de l’insurrection hongroise.\n\nPourtant, les Pays-Bas ont déjà pris part aux Jeux de 1956. Du 10 au 17 juin, leurs cavaliers ont concouru à Stockholm, où les épreuves d’équitation avaient été transférées à cause des règles australiennes de quarantaine, et des cavaliers espagnols et suisses y étaient aussi. À l’automne, c’est à des responsables qui suivent les nouvelles de Budapest, du canal de Suez et des autres comités olympiques de décider s’ils partent pour Melbourne.\n\n━━━━━━━━━━\n\nLes Hongrois attendent près de Prague\n\nLe 23 octobre, à Budapest, une manifestation étudiante devient un soulèvement contre le régime et la présence militaire soviétique. Imre Nagy reprend la tête du gouvernement et annonce, le 1er novembre, la neutralité hongroise et le retrait du pacte de Varsovie. Trois jours plus tard, à l’aube, une nouvelle intervention soviétique renverse son gouvernement et écrase la révolte.\n\nPour réunir les sportifs hongrois à Budapest avant le départ, les responsables avaient dû diffuser des appels à la radio. Quelques jours avant le 4 novembre, les journaux signalaient l’arrivée de membres de la délégation olympique à Nymburk, à l’est de Prague, et un journal suisse du 2 novembre décrivait des sportifs fatigués par le voyage. Le 6, le China Mail publie une dépêche de la veille sur le départ prévu et les appareils qui doivent emporter la délégation. Selon Time, certains apprennent en Tchécoslovaquie que la révolte a été réprimée, alors qu’ils avaient quitté la Hongrie en croyant qu’elle pouvait réussir.\n\nUne fois les sportifs installés à Melbourne, l’entraîneur d’athlétisme Mihály Iglói dit à Time qu’il retrouve la maîtrise de leur préparation physique, puis ajoute que « leurs pensées sont en Hongrie » (notre traduction). L’entraînement donne un emploi du temps aux journées, mais quand la séance s’achève, les familles et la question du retour sont toujours là.\n\n━━━━━━━━━━\n\nTrois crises derrière les forfaits\n\nLe 6 novembre aussi, à Madrid, l’Espagne de Francisco Franco annonce qu’elle renonce aux épreuves en Australie en réaction à la répression soviétique, et les Pays-Bas et la Suisse prennent eux aussi position contre cette intervention. Les Suisses ont déjà un résultat à Stockholm, où leur équipe de dressage a gagné le bronze. Pour ces pays, le boycott de novembre retire des sportifs à Melbourne alors que des cavaliers ont déjà porté leurs couleurs pendant la même édition olympique.\n\nPour l’Égypte, l’Irak et le Liban, le motif est tout autre. Gamal Abdel Nasser avait nationalisé la compagnie du canal de Suez en juillet, et le 29 octobre Israël intervient en Égypte, suivi par la France et le Royaume-Uni. Les trois délégations renoncent à Melbourne en réaction à cette guerre. Un cessez-le-feu est accepté le 6 novembre, mais à Melbourne les conséquences se voient encore dans le programme des compétitions.\n\nLa République populaire de Chine renonce, elle, parce que les organisateurs ont accepté la délégation de la République de Chine, installée à Taïwan, alors que les deux gouvernements revendiquent le droit de représenter la Chine. Pour ces différents motifs, le Comité international olympique retient sept boycotts. D’autres délégations attendues ne sont pas venues pour des raisons moins bien établies, et les listes changent quand on compte séparément les épreuves suédoises.\n\n━━━━━━━━━━\n\nLes drapeaux entrent au stade\n\nLe 22 novembre, environ 103 000 personnes, selon le musée national australien, assistent à l’ouverture au Melbourne Cricket Ground. Philip, duc d’Édimbourg, ouvre les Jeux au nom d’Élisabeth II, les délégations défilent derrière leurs drapeaux, et le coureur australien Ron Clarke, dix-neuf ans, apporte la flamme au stade.\n\nLes Australiens peuvent suivre les actualités olympiques à la télévision, lancée dans le pays quelques semaines plus tôt. Betty Cuthbert, elle, avait acheté des billets pour les Jeux, tant elle doutait d’être sélectionnée, selon le comité olympique australien. À dix-huit ans, elle entre pourtant sur la piste, gagne le 100 mètres puis le 200 mètres, et le 1er décembre elle remporte avec ses trois équipières le relais 4 × 100 mètres. Sur la photographie des archives nationales australiennes, elles posent l’une à côté de l’autre avec leurs médailles dans leur écrin.\n\nLes journaux américains comptent aussi les places et les médailles pour estimer la performance des États-Unis face à l’Union soviétique. La dépêche de l’Associated Press publiée le 6 décembre dans le Daily Iowan présente comme officieuse cette façon de départager les équipes. En France, Sport et plein air, journal de la Fédération sportive et gymnique du travail, reproche à L’Équipe ses critiques des juges de gymnastique et se demande si elles cherchent à « diminuer le prestige des médailles gagnées par les Soviétiques à Melbourne ».\n\n━━━━━━━━━━\n\nDeux palmarès pour la Hongrie\n\nLe 6 décembre, à l’Olympic Park, la Hongrie rencontre l’Union soviétique pour son avant-dernier match de la poule finale, où six équipes se retrouvent et où le classement dépend de leurs rencontres. Dans l’eau, la rencontre dégénère. Ervin Zádor sort blessé au visage et, selon la dépêche de l’Associated Press du lendemain, le match est écourté. Les résultats retiennent une victoire hongroise par quatre buts à zéro.\n\nLe lendemain, la Hongrie joue encore contre la Yougoslavie, gagne deux buts à un et remporte le titre, devant les Yougoslaves et les Soviétiques. La dépêche américaine du 7 décembre sur le match de la veille rappelle aux lecteurs que des forces soviétiques viennent d’écraser le soulèvement à Budapest, et sur les photographies transmises par les agences, le visage de Zádor donne à cette lecture un personnage reconnaissable.\n\nÀ la dernière journée de gymnastique, la Hongrie remporte l’épreuve collective aux agrès portatifs et prend la deuxième place du concours général par équipes, derrière l’URSS. La gymnaste Ágnes Keleti participe aux deux résultats. Au sol, sa note de 18,733 lui vaut l’or, et la Soviétique Larissa Latynina, qui obtient la même note, reçoit elle aussi la médaille d’or.\n\n━━━━━━━━━━\n\nLe billet du retour reste ouvert\n\nLe 7 décembre, l’Associated Press annonce qu’au moins six membres de la délégation hongroise ont quitté le village pendant la nuit. Des Hongrois qui vivent déjà à Melbourne les hébergent, tandis que les responsables de l’équipe disent ne pas connaître de départs définitifs. Les chiffres publiés alors changent au fil des journées, et une première nuit passée hors du village ne donne pas encore le pays où quelqu’un va s’établir.\n\nLe 17 décembre, Time cite un sportif qui dit devoir retourner auprès de ses parents âgés. D’autres choisissent l’Australie ou reçoivent de l’aide pour partir aux États-Unis. Des recherches sur ces départs ont retrouvé le rôle du magazine Sports Illustrated, mais cette filière ne recouvre qu’une partie des décisions prises après la compétition. Ágnes Keleti, elle, quitte Melbourne avec six médailles et reste en Australie avant de s’installer en Israël. Là, elle reprend le travail de gymnastique du côté de l’enseignement, puis entraîne l’équipe féminine nationale.\n\nLe China Mail suit aussi, pendant ces journées, le cas de Ferenc Puskás. Le capitaine hongrois se trouve en Europe occidentale avec le Honvéd, qui poursuit sa Coupe d’Europe des clubs champions, alors que la sélection hongroise s’est retirée du tournoi de football de Melbourne. La question du retour se pose donc aussi à certains sportifs à des milliers de kilomètres du village olympique.\n\n━━━━━━━━━━\n\nLa lettre de John Ian Wing\n\nQuelques jours avant la clôture, à Melbourne, John Ian Wing écrit aux organisateurs. Cet apprenti menuisier de dix-sept ans propose de répartir les athlètes parmi les délégations et demande que les coéquipiers se dispersent dans le groupe. Dans sa lettre, il dit qu’il n’y aura « qu’une seule nation » (notre traduction), et il compte sur le défilé pour faire comprendre son idée.\n\nSelon le rapport du comité d’organisation, Wilfrid Kent Hughes accueille la proposition, et les dernières autorisations sont réunies la veille de la cérémonie. Le 8 décembre, au Melbourne Cricket Ground, les athlètes entrent mêlés, tandis que la radio australienne enregistre la cérémonie et la foule. Les drapeaux de chaque délégation ouvrent encore la marche, et derrière eux les sportifs franchissent ensemble l’entrée du stade. On continuera de suivre cet usage lors des clôtures suivantes.\n\n━━━━━━━━━━\n\nLa dépêche du 7 décembre\nhttps://dailyiowan.lib.uiowa.edu/DI/1956/di1956-12-07.pdf#page=5\n\nLe classement du tournoi de water-polo\nhttps://www.olympedia.org/results/38305\n\nLe reportage de Time sur les choix de retour\nhttps://time.com/archive/6805011/foreign-news-parting-in-melbourne/\n\nLa lettre de John Ian Wing\nhttps://oscnewsletter.olympics.com/article/48/did-you-know_lang=en.html\n\nPhotographie Harry Pot, Anefo, 6 novembre 1956, CC0\nhttps://commons.wikimedia.org/wiki/File:Vergadering_Olympisch_Comite_niet_naar_Olympische_Spelen,_Bestanddeelnr_908-1284.jpg",
+  "tweetLongEn": "🏛️ HISTORY | Melbourne 1956 and the Cold War\n\nOn 6 November 1956, sixteen days before the opening of the Melbourne Games, the photographer Harry Pot sat in on a meeting of the Dutch Olympic committee. On his negative, one man stands holding a sheet of paper in front of a microphone while the other officials sit behind the table. That day the committee, chaired by Jan Linthorst Homan, decided not to send the athletes who had been due to leave, recalled those already in Australia, and put 100,000 guilders at the disposal of the victims of the Hungarian uprising.\n\nYet the Dutch had already taken part in the 1956 Games. From 10 to 17 June their riders had competed in Stockholm, where the equestrian events had been moved because of Australia’s quarantine rules, and Spanish and Swiss riders had been there too. By autumn, the question of going to Melbourne fell to officials who were following the news from Budapest, from the Suez Canal and from the other Olympic committees.\n\nOn 23 October in Budapest, a student demonstration turned into an uprising against the regime and the Soviet military presence. Imre Nagy took over the government and announced on 1 November that Hungary was neutral and leaving the Warsaw Pact. Three days later, at dawn, a new Soviet intervention overthrew his government and crushed the revolt.\n\nTo gather the Hungarian athletes in Budapest before departure, officials had had to broadcast appeals on the radio. In the days before 4 November, newspapers reported members of the Olympic delegation arriving in Nymburk, east of Prague, and a Swiss paper of 2 November described athletes tired from the journey. On 6 November the China Mail printed a dispatch from the day before about the planned departure and the aircraft that were to carry the delegation. According to Time, some learned in Czechoslovakia that the revolt had been put down, having left Hungary believing it might succeed.\n\n━━━━━━━━━━\n\nOnce the athletes were settled in Melbourne, the athletics coach Mihály Iglói told Time that he was getting their physical preparation back under control, but that “their minds are in Hungary.” Training gave the days a timetable, but when the session ended, the families and the question of going home were still there.\n\nOn 6 November, in Madrid, Francisco Franco’s Spain announced that it was withdrawing from the events in Australia in response to the Soviet repression, and the Netherlands and Switzerland took a stand against the intervention too. The Swiss already had a result from Stockholm, where their dressage team had won bronze. For these countries the November boycott took athletes out of Melbourne after riders had already worn their colours in the same Olympic year.\n\nEgypt, Iraq and Lebanon had a different motive. Gamal Abdel Nasser had nationalised the Suez Canal Company in July, and on 29 October Israel attacked Egypt, followed by France and the United Kingdom. The three delegations withdrew from Melbourne in reaction to this war. A ceasefire was accepted on 6 November, but in Melbourne the effects could still be seen in the programme of competition.\n\nThe People’s Republic of China withdrew because the organisers had accepted the delegation of the Republic of China, based in Taiwan, although both governments claimed the right to represent China. For these different reasons the International Olympic Committee counts seven boycotts. Other delegations that had been expected did not come, for reasons less well established, and the lists change depending on whether the Swedish events are counted separately.\n\nOn 22 November, according to the Australian national museum, about 103,000 people attended the opening at the Melbourne Cricket Ground. Philip, Duke of Edinburgh, opened the Games on behalf of Elizabeth II, the delegations marched behind their flags, and the Australian runner Ron Clarke, aged nineteen, brought the flame into the stadium.\n\nAustralians could follow the Olympic news on television, which had been launched in the country a few weeks earlier. Betty Cuthbert, according to the Australian Olympic Committee, had bought tickets for the Games because she doubted she would be selected. At eighteen she stepped onto the track nonetheless, won the 100 and 200 metres, and on 1 December won the 4 × 100 metres relay with her three teammates. In the photograph from the Australian national archives, they stand side by side with their medals in their cases.\n\nAmerican newspapers also counted places and medals to gauge how the United States was doing against the Soviet Union, and the Associated Press dispatch published on 6 December in the Daily Iowan described this way of ranking teams as unofficial. In France, Sport et plein air, the paper of the Fédération sportive et gymnique du travail, reproached L’Équipe for its criticism of the gymnastics judges and asked whether it was trying to “diminish the prestige of the medals won by the Soviets at Melbourne.”\n\n━━━━━━━━━━\n\nOn 6 December Hungary met the Soviet Union at the Olympic Park for its second-to-last match of the final pool, where six teams were competing and the ranking depended on the results of all their matches. In the water the game got out of hand. Ervin Zádor left the pool wounded in the face and, according to the Associated Press dispatch of the next day, the match was cut short. The results record a Hungarian win by four goals to nil.\n\nThe next day Hungary played Yugoslavia again, won two goals to one and took the title, ahead of the Yugoslavs and the Soviets. The American dispatch of 7 December on the previous day’s match reminded readers that Soviet forces had just crushed the uprising in Budapest, and in the photographs sent out by the agencies, Zádor’s face gave that reading a recognisable figure.\n\nOn the last day of gymnastics, Hungary won the team event with portable apparatus and took second place in the team all-around, behind the USSR. The gymnast Ágnes Keleti took part in both results. On the floor her score of 18.733 earned her gold, and the Soviet Larisa Latynina, who got the same score, also received the gold medal.\n\nOn 7 December the Associated Press reported that at least six members of the Hungarian delegation had left the village during the night. Hungarians already living in Melbourne were putting them up, while the team’s officials said they knew of no definitive departures. The numbers published at the time changed from day to day, and a first night spent outside the village did not yet say in which country anyone would settle.\n\nOn 17 December Time quoted an athlete who said he had to return to his elderly parents. Others chose Australia or received help to leave for the United States. Research on these departures has found the role of Sports Illustrated, but that channel covers only part of the decisions taken after the competition. Ágnes Keleti left Melbourne with six medals and stayed in Australia before settling in Israel. There she went back to gymnastics through teaching and later coached the national women’s team.\n\nThe China Mail also followed Ferenc Puskás in those days. The Hungarian captain was in Western Europe with Honvéd, which was continuing its European Champion Clubs’ Cup campaign, while the Hungarian national team had withdrawn from the football tournament in Melbourne. The question of going home thus reached some athletes thousands of kilometres from the Olympic village too.\n\n━━━━━━━━━━\n\nA few days before the closing, in Melbourne, John Ian Wing wrote to the organisers. This seventeen-year-old apprentice carpenter proposed spreading the athletes among the delegations and asked that teammates scatter through the group. In his letter he said there would be “only one nation,” and he counted on the parade to make his idea understood.\n\nAccording to the organising committee’s report, Wilfrid Kent Hughes welcomed the proposal, and the last authorisations were in place the day before the ceremony. On 8 December, at the Melbourne Cricket Ground, the athletes entered mixed together, while Australian radio recorded the ceremony and the crowd. The flags of each delegation still led the way, and behind them the athletes walked into the stadium together. This custom would be followed at later closing ceremonies.\n\n━━━━━━━━━━\n\nSources\nhttps://www.olympedia.org/editions/14\nhttps://www.olympedia.org/results/38305\nhttps://time.com/archive/6805011/foreign-news-parting-in-melbourne/\nhttps://dailyiowan.lib.uiowa.edu/DI/1956/di1956-12-07.pdf#page=5\nhttps://oscnewsletter.olympics.com/article/48/did-you-know_lang%3Den.html\n\nPhoto credit\nHarry Pot / Anefo, Dutch Olympic Committee meeting, 6 November 1956, CC0\nhttps://commons.wikimedia.org/wiki/File:Vergadering_Olympisch_Comite_niet_naar_Olympische_Spelen,_Bestanddeelnr_908-1284.jpg"
 }

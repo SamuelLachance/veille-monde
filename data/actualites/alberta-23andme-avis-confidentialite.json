@@ -1,0 +1,71 @@
+{
+  "id": "alberta-23andme-avis-confidentialite",
+  "titre": "Pas de nouvel avis pour 23andMe",
+  "chapeau": "La commissaire à la vie privée de l’Alberta a reconnu le 7 décembre un risque réel de préjudice grave après la fuite de données de 23andMe. Elle n’ordonne pas de nouvel avis aux personnes touchées dans la province, que l’entreprise évalue à 42 936.",
+  "date": "2026-12-07",
+  "rubrique": "Canada · Vie privée",
+  "image": {
+    "url": "data/actualites/images/alberta-23andme-avis-confidentialite.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Alberta_Legislature_Building.jpg",
+    "credit": "Alex Scuccato, Wikimedia Commons",
+    "alt": "L’édifice de l’Assemblée législative de l’Alberta à Edmonton, vu derrière un bassin en 2015.",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "titre": "Un risque réel reconnu",
+      "paragraphes": [
+        "La décision du 7 décembre porte sur les avis envoyés après l’atteinte à la vie privée de 2023 chez 23andMe, qui vend des tests génétiques et un service de recherche de liens familiaux. Diane McLeod, commissaire à l’information et à la vie privée de l’Alberta, conclut que les personnes touchées couraient un risque réel de préjudice grave. Elle exerce toutefois le pouvoir que lui donne la loi provinciale et ne demande pas à l’entreprise de les aviser une seconde fois.",
+        "Elle tranche deux questions séparées. Elle évalue d’abord le risque créé par la divulgation de renseignements, puis examine si une nouvelle notification apporterait quelque chose aux personnes qui y ont été exposées, compte tenu des avis déjà transmis, de l’information publique et du temps écoulé depuis l’incident."
+      ]
+    },
+    {
+      "titre": "Des profils liés entre eux",
+      "paragraphes": [
+        "D’après les chiffres remis par 23andMe à la commissaire, 42 936 personnes étaient touchées en Alberta. Selon les profils, les renseignements pouvaient comprendre le nom, la date de naissance, la localisation, des rapports de santé ou de prédisposition à des maladies, ainsi que des éléments sur l’origine familiale ou des variants génétiques.",
+        "Le service permettait aussi à des clients de retrouver des personnes avec lesquelles ils partageaient des liens génétiques. Une personne pouvait donc être concernée parce que des informations de son profil familial étaient visibles depuis un autre compte, si bien que le nombre de personnes touchées ne correspond pas au nombre de comptes directement compromis. Selon les renseignements sur lesquels la commissaire s’appuie, aucun téléchargement de données brutes d’ADN n’a concerné une personne en Alberta.",
+        "Le commissariat distingue 85 profils dont le compte a subi un accès direct, 33 121 profils touchés par la fonction de rapprochement génétique et 9 730 profils liés à un arbre familial. Il précise que certaines personnes avaient demandé l’effacement de leurs renseignements ou la fermeture de leur compte. D’après les renseignements remis au commissariat, les comptes concernés étaient encore actifs au moment de l’incident."
+      ]
+    },
+    {
+      "titre": "Pourquoi l’avis ne sera pas répété",
+      "paragraphes": [
+        "23andMe avait envoyé des avis de plusieurs types, selon les renseignements qui pouvaient avoir été exposés. La décision relève que les courriels et l’avis en ligne ne donnaient pas tous les éléments qu’exige le règlement provincial. En particulier, ils ne décrivaient pas complètement les mesures prises par l’entreprise pour limiter le risque après l’incident.",
+        "La société a expliqué que les premiers courriels avaient été envoyés avant la fin de son enquête, notamment aux personnes dont les renseignements avaient été mis en ligne. Elle n’avait alors pas établi la période précise de l’atteinte. Pour la commissaire, ce sont des écarts aux exigences de notification, même si les destinataires avaient reçu une première alerte.",
+        "La commissaire a néanmoins estimé qu’une répétition de ces avis, plus de trois ans après les faits et après les publications sur l’affaire, offrirait peu ou pas d’avantage. Sa décision laisse intact son constat sur le risque. Elle rappelle aussi que la loi provinciale peut s’appliquer à une entreprise présente dans plusieurs pays quand celle-ci recueille des renseignements en Alberta.",
+        "Pour McLeod, la portée familiale des données distingue cet incident d’une fuite limitée à des coordonnées. Les conséquences possibles incluent le dévoilement de liens biologiques ou de renseignements qui touchent les proches. La décision rappelle que le seuil légal est celui du risque et qu’il peut être atteint même quand aucun usage abusif précis n’a encore été constaté."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "La décision PIPA2026-ND-01 motive le constat de risque et le choix de ne pas imposer un nouvel avis. Le communiqué du commissariat précise la portée provinciale et rappelle les différences entre les règles du secteur privé et celles du secteur de la santé. Les données sur le nombre de personnes et les téléchargements proviennent de l’entreprise."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Décision PIPA2026-ND-01",
+      "url": "https://oipc.ab.ca/wp-content/uploads/2026/12/PIPA2026-ND-01.pdf",
+      "auteur": "Commissariat à l’information et à la vie privée de l’Alberta",
+      "date": "2026-12-07"
+    },
+    {
+      "titre": "Annonce de la décision",
+      "url": "https://oipc.ab.ca/information-and-privacy-commissioner-issues-decision-regarding-23andme-privacy-breach/",
+      "auteur": "Commissariat à l’information et à la vie privée de l’Alberta",
+      "date": "2026-12-07"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Le nombre de personnes touchées a-t-il été compté indépendamment ?",
+      "reponse": "La commissaire retient le total fourni par 23andMe pour les personnes dont les renseignements avaient été recueillis en Alberta."
+    }
+  ],
+  "tweet": "L’Alberta reconnaît un risque réel de préjudice grave après la fuite de 23andMe de 2023. La commissaire n’ordonne pas un nouvel avis aux 42 936 personnes que l’entreprise estime touchées dans la province.",
+  "tweetEn": "Alberta’s privacy commissioner found a real risk of significant harm from the 2023 23andMe breach. She declined to order a fresh notice to the 42,936 people the company says were affected in the province.",
+  "tweetLong": "Un risque réel reconnu\n\nLa décision du 7 décembre porte sur les avis envoyés après l’atteinte à la vie privée de 2023 chez 23andMe, qui vend des tests génétiques et un service de recherche de liens familiaux. Diane McLeod, commissaire à l’information et à la vie privée de l’Alberta, conclut que les personnes touchées couraient un risque réel de préjudice grave. Elle exerce toutefois le pouvoir que lui donne la loi provinciale et ne demande pas à l’entreprise de les aviser une seconde fois.\n\nElle tranche deux questions séparées. Elle évalue d’abord le risque créé par la divulgation de renseignements, puis examine si une nouvelle notification apporterait quelque chose aux personnes qui y ont été exposées, compte tenu des avis déjà transmis, de l’information publique et du temps écoulé depuis l’incident.\n\n━━━━━━━━━━\n\nDes profils liés entre eux\n\nD’après les chiffres remis par 23andMe à la commissaire, 42 936 personnes étaient touchées en Alberta. Selon les profils, les renseignements pouvaient comprendre le nom, la date de naissance, la localisation, des rapports de santé ou de prédisposition à des maladies, ainsi que des éléments sur l’origine familiale ou des variants génétiques.\n\nLe service permettait aussi à des clients de retrouver des personnes avec lesquelles ils partageaient des liens génétiques. Une personne pouvait donc être concernée parce que des informations de son profil familial étaient visibles depuis un autre compte, si bien que le nombre de personnes touchées ne correspond pas au nombre de comptes directement compromis. Selon les renseignements sur lesquels la commissaire s’appuie, aucun téléchargement de données brutes d’ADN n’a concerné une personne en Alberta.\n\nLe commissariat distingue 85 profils dont le compte a subi un accès direct, 33 121 profils touchés par la fonction de rapprochement génétique et 9 730 profils liés à un arbre familial. Il précise que certaines personnes avaient demandé l’effacement de leurs renseignements ou la fermeture de leur compte. D’après les renseignements remis au commissariat, les comptes concernés étaient encore actifs au moment de l’incident.\n\n━━━━━━━━━━\n\nPourquoi l’avis ne sera pas répété\n\n23andMe avait envoyé des avis de plusieurs types, selon les renseignements qui pouvaient avoir été exposés. La décision relève que les courriels et l’avis en ligne ne donnaient pas tous les éléments qu’exige le règlement provincial. En particulier, ils ne décrivaient pas complètement les mesures prises par l’entreprise pour limiter le risque après l’incident.\n\nLa société a expliqué que les premiers courriels avaient été envoyés avant la fin de son enquête, notamment aux personnes dont les renseignements avaient été mis en ligne. Elle n’avait alors pas établi la période précise de l’atteinte. Pour la commissaire, ce sont des écarts aux exigences de notification, même si les destinataires avaient reçu une première alerte.\n\nLa commissaire a néanmoins estimé qu’une répétition de ces avis, plus de trois ans après les faits et après les publications sur l’affaire, offrirait peu ou pas d’avantage. Sa décision laisse intact son constat sur le risque. Elle rappelle aussi que la loi provinciale peut s’appliquer à une entreprise présente dans plusieurs pays quand celle-ci recueille des renseignements en Alberta.\n\nPour McLeod, la portée familiale des données distingue cet incident d’une fuite limitée à des coordonnées. Les conséquences possibles incluent le dévoilement de liens biologiques ou de renseignements qui touchent les proches. La décision rappelle que le seuil légal est celui du risque et qu’il peut être atteint même quand aucun usage abusif précis n’a encore été constaté.\n\n━━━━━━━━━━\n\nComment on le sait\n\nLa décision PIPA2026-ND-01 motive le constat de risque et le choix de ne pas imposer un nouvel avis. Le communiqué du commissariat précise la portée provinciale et rappelle les différences entre les règles du secteur privé et celles du secteur de la santé. Les données sur le nombre de personnes et les téléchargements proviennent de l’entreprise.",
+  "tweetLongEn": "Alberta finds significant risk in 23andMe breach\n\nAlberta’s privacy commissioner found on 7 December that the 2023 breach at genetic testing company 23andMe created a real risk of significant harm. Diane McLeod declined to require the company to notify people again. According to the company, the breach affected 42,936 people in Alberta.\n\nThe two decisions answer separate questions. The finding of risk concerns what could happen after highly sensitive information was exposed. The decision against a new notice concerns what a second round of emails could add more than three years after the incident.\n\nThe information varied from one person to the next. It included personal details as well as some health, ancestry or genetic information. The service also let customers connect with genetic relatives. Information from one profile could therefore be exposed through another person’s account. The total of affected people cannot be read as a count of accounts that suffered a direct intrusion. On the evidence accepted by the commissioner, downloads of raw DNA data did not involve Alberta residents.\n\nThe company had issued notices. The commissioner found gaps in the earlier communications, including incomplete details about steps taken to reduce the risk of harm. Given the information already available and the time that had passed, she concluded that new notices would offer little or no benefit.\n\nThe written decision and the privacy commissioner’s announcement set out the reasons. Both distinguish the risk finding from the decision on notification. The company supplied the Alberta count.\n\nSource: Alberta Office of the Information and Privacy Commissioner, decision PIPA2026-ND-01 and release, 7 December 2026."
+}

@@ -1,0 +1,71 @@
+{
+  "id": "apple-powermat-licence-provisoire",
+  "titre": "Apple et Powermat, la licence provisoire",
+  "chapeau": "La Haute Cour anglaise a fixé le 7 décembre les bases d’une licence provisoire entre Apple et Powermat pour les brevets de recharge sans fil. Elle retient notamment un volet remboursable pouvant atteindre 100 millions de dollars américains.",
+  "date": "2026-12-07",
+  "rubrique": "Royaume-Uni · Brevets",
+  "image": {
+    "url": "data/actualites/images/apple-powermat-licence-provisoire.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:HM_Courts_%26_Tribunal_Service_Rolls_Building_-01.jpg",
+    "credit": "Roger Green, 2021, Wikimedia Commons",
+    "alt": "Le panneau des juridictions commerciales devant le Rolls Building, à Londres en 2021",
+    "licence": "CC BY-SA 4.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "sections": [
+    {
+      "titre": "Un accord d’attente encadré",
+      "paragraphes": [
+        "Le juge Richard Meade a rendu sa décision le 7 décembre à Londres. Apple et Powermat sont en litige sur des brevets de recharge sans fil que Powermat invoque. Le tribunal doit encore arrêter les termes de la licence définitive entre les deux groupes, et la décision du jour porte sur la licence qui s’appliquerait en attendant.",
+        "Les brevets en litige touchent la norme Qi, qui permet à des appareils et à des chargeurs sans fil de marques différentes de fonctionner ensemble. Pour les utiliser, les parties débattent d’une licence à des conditions raisonnables et non discriminatoires, dites RAND, et le juge règle pour l’instant les paiements de la période provisoire.",
+        "Powermat a poursuivi Apple au Texas en février 2026. Les deux groupes ont ensuite accepté que le tribunal anglais fixe les conditions de la licence. Les procédures au Texas ont donc été suspendues. La licence d’attente doit couvrir l’usage des brevets qu’elle vise pendant que le tribunal anglais traite le fond du litige."
+      ]
+    },
+    {
+      "titre": "Deux sommes de nature différente",
+      "paragraphes": [
+        "Dans sa décision, le juge distingue deux montants. Il retient d’abord un volet remboursable de 100 millions de dollars américains, prévu en trois versements au plus. Ce montant peut être reversé en partie ou en entier en fonction du règlement final. Le juge prend aussi en compte les sommes dues sur la période passée et la durée de la procédure.",
+        "Le second volet est non remboursable. Les parties doivent encore en calculer le montant selon le cadre indiqué par le juge, qui part de la base de calcul proposée par Apple, appliquée aux ventes à compter de 2018, avec des intérêts à 10 %. Le jugement fixe la méthode et laisse le résultat chiffré aux parties.",
+        "Les 100 millions représentent la partie que le juge entend rendre remboursable. Il faut les distinguer des offres faites au cours du litige, et le prix dû pour exploiter les brevets après le jugement sur la licence de fond reste à fixer.",
+        "La possibilité de rendre l’argent a aussi occupé les débats. Le jugement prévoit que le remboursement, s’il est dû, porte sur la somme brute, avant la retenue fiscale. Il prévoit également une garantie. Le juge se réserve le choix du taux d’intérêt applicable à un éventuel remboursement, une question distincte des 10 % pris en compte pour calculer le volet non remboursable."
+      ]
+    },
+    {
+      "titre": "Les termes encore à régler",
+      "paragraphes": [
+        "Le juge indique que des points autres que le paiement peuvent rester à traiter. Une nouvelle audience permettrait de les régler si les entreprises ne s’entendent pas. La licence d’attente doit courir jusqu’à ce que la licence fixée par le tribunal entre en vigueur. Ce passage d’un accord à l’autre doit aussi permettre de faire le compte des sommes déjà versées.",
+        "Le jugement examine une autre affaire de brevets, entre TP-Link et Huawei, pour éclairer le rôle d’une licence provisoire. Les chiffres de cette affaire ne sont pas un barème pour la recharge Qi. Le montant retenu dans le dossier Apple dépend des positions des parties et du risque que l’attente fait courir à chacune."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le jugement Apple et Powermat, en particulier son paragraphe 167, fixe les deux volets du paiement. Le jugement TP-Link et Huawei, cité dans le dossier, permet de lire les motifs d’un précédent sur les licences provisoires."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Apple c. Powermat, [2026] EWHC 3214 (Pat)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/pat/2026/3214",
+      "auteur": "Haute Cour de justice d’Angleterre et du pays de Galles",
+      "date": "2026-12-07"
+    },
+    {
+      "titre": "TP-Link c. Huawei, [2026] EWHC 179 (Pat)",
+      "url": "https://caselaw.nationalarchives.gov.uk/ewhc/pat/2026/179",
+      "auteur": "Haute Cour de justice d’Angleterre et du pays de Galles",
+      "date": "2026-01-30"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Combien vaudra la licence définitive ?",
+      "reponse": "Le tribunal doit encore en fixer les termes."
+    }
+  ],
+  "tweet": "Recharge sans fil Qi. La Haute Cour anglaise retient, entre Apple et Powermat, une part remboursable de 100 M$ US dans une licence provisoire. Les conditions de la licence définitive restent à fixer.",
+  "tweetEn": "A UK High Court ruling sets a refundable $100 million component for an interim licence between Apple and Powermat over Qi wireless charging patents. The final licence remains to be determined.",
+  "tweetLong": "Un accord d’attente encadré\n\nLe juge Richard Meade a rendu sa décision le 7 décembre à Londres. Apple et Powermat sont en litige sur des brevets de recharge sans fil que Powermat invoque. Le tribunal doit encore arrêter les termes de la licence définitive entre les deux groupes, et la décision du jour porte sur la licence qui s’appliquerait en attendant.\n\nLes brevets en litige touchent la norme Qi, qui permet à des appareils et à des chargeurs sans fil de marques différentes de fonctionner ensemble. Pour les utiliser, les parties débattent d’une licence à des conditions raisonnables et non discriminatoires, dites RAND, et le juge règle pour l’instant les paiements de la période provisoire.\n\nPowermat a poursuivi Apple au Texas en février 2026. Les deux groupes ont ensuite accepté que le tribunal anglais fixe les conditions de la licence. Les procédures au Texas ont donc été suspendues. La licence d’attente doit couvrir l’usage des brevets qu’elle vise pendant que le tribunal anglais traite le fond du litige.\n\n━━━━━━━━━━\n\nDeux sommes de nature différente\n\nDans sa décision, le juge distingue deux montants. Il retient d’abord un volet remboursable de 100 millions de dollars américains, prévu en trois versements au plus. Ce montant peut être reversé en partie ou en entier en fonction du règlement final. Le juge prend aussi en compte les sommes dues sur la période passée et la durée de la procédure.\n\nLe second volet est non remboursable. Les parties doivent encore en calculer le montant selon le cadre indiqué par le juge, qui part de la base de calcul proposée par Apple, appliquée aux ventes à compter de 2018, avec des intérêts à 10 %. Le jugement fixe la méthode et laisse le résultat chiffré aux parties.\n\nLes 100 millions représentent la partie que le juge entend rendre remboursable. Il faut les distinguer des offres faites au cours du litige, et le prix dû pour exploiter les brevets après le jugement sur la licence de fond reste à fixer.\n\nLa possibilité de rendre l’argent a aussi occupé les débats. Le jugement prévoit que le remboursement, s’il est dû, porte sur la somme brute, avant la retenue fiscale. Il prévoit également une garantie. Le juge se réserve le choix du taux d’intérêt applicable à un éventuel remboursement, une question distincte des 10 % pris en compte pour calculer le volet non remboursable.\n\n━━━━━━━━━━\n\nLes termes encore à régler\n\nLe juge indique que des points autres que le paiement peuvent rester à traiter. Une nouvelle audience permettrait de les régler si les entreprises ne s’entendent pas. La licence d’attente doit courir jusqu’à ce que la licence fixée par le tribunal entre en vigueur. Ce passage d’un accord à l’autre doit aussi permettre de faire le compte des sommes déjà versées.\n\nLe jugement examine une autre affaire de brevets, entre TP-Link et Huawei, pour éclairer le rôle d’une licence provisoire. Les chiffres de cette affaire ne sont pas un barème pour la recharge Qi. Le montant retenu dans le dossier Apple dépend des positions des parties et du risque que l’attente fait courir à chacune.\n\n━━━━━━━━━━\n\nComment on le sait\n\nLe jugement Apple et Powermat, en particulier son paragraphe 167, fixe les deux volets du paiement. Le jugement TP-Link et Huawei, cité dans le dossier, permet de lire les motifs d’un précédent sur les licences provisoires.",
+  "tweetLongEn": "A UK High Court judgment has set out the financial terms of a proposed interim patent licence between Apple and Powermat.\n\nThe dispute concerns patents invoked by Powermat in connection with the Qi wireless charging standard. The court is still due to set the terms of the substantive licence. The December 7 judgment addresses what can be paid in the meantime.\n\nThe ruling sets a refundable component of $100 million, payable in up to three tranches. The final terms can affect how much of that money Powermat ultimately retains. The judgment also provides for a non-refundable amount. The parties must calculate it using the basis set by the court, with Apple’s proposed basis applied to sales from 2018 and interest at 10%.\n\nThe court may need to hear the companies again if they disagree about non-financial terms. The interim arrangement is intended to last until the court-determined licence takes effect. The decision does not set a final royalty for wireless chargers or phones."
+}

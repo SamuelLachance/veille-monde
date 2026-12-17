@@ -1,180 +1,212 @@
 {
- "id": "mort-tchaikovski",
- "titre": "Tchaïkovski, choléra ou suicide ?",
- "chapeau": "Fin octobre 1893, Tchaïkovski dirige à Saint-Pétersbourg la création de sa Sixième Symphonie, la « Pathétique ». Neuf jours plus tard, il est mort. Choléra, disent son frère et ses médecins ; suicide, murmurera la rumeur. Voici ses derniers jours, racontés par les témoins et la presse de l'époque.",
- "annee": 1893,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_%281840-1893%29.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg",
-  "credit": "Nikolaï Kouznetsov (1850-1929), Portrait de Piotr Tchaïkovski, huile sur toile, galerie Tretiakov, Moscou (Wikimedia Commons)",
-  "licence": "Domaine public (peintre mort en 1929)",
-  "alt": "Portrait peint de Tchaïkovski, cheveux et barbe blancs, en costume noir, la main posée sur une partition"
- },
- "methode": "Le récit des derniers jours vient de la biographie écrite par Modeste Tchaïkovski, frère et témoin direct, lue dans la traduction anglaise de 1906 (Internet Archive), qui reprend aussi le témoignage du critique Nikolaï Kachkine. La réaction à chaud vient de la presse parisienne de novembre 1893 lue sur Gallica (Le Temps, Le Figaro, Le Ménestrel), et la rumeur de suicide d'un article néo-zélandais de 1920 (Papers Past). Le contexte général (Russie d'Alexandre III, calendrier julien, épidémie de choléra de 1892, inhumation au monastère Alexandre-Nevski, thèse d'Alexandra Orlova) relève des ouvrages de référence.",
- "sections": [
-  {
-   "titre": "Piotr Ilitch Tchaïkovski quitte Klin pour diriger sa Sixième Symphonie",
-   "paragraphes": [
-    "Au début d'octobre 1893, selon le calendrier russe, Piotr Ilitch Tchaïkovski quitta sa maison de campagne de Klin, entre Moscou et Saint-Pétersbourg, et il n'y reviendrait pas. La Russie suivait alors l'ancien calendrier julien, en retard de douze jours sur le nôtre. Le compositeur avait cinquante-trois ans, et il avait écrit Le Lac des cygnes et Casse-Noisette. Dans le train, il passa devant le cimetière de Frolovskoïé, où il dit à ses voisins qu'il voulait être enterré.",
-    "À Moscou, il dîna avec son ami Kachkine, critique musical. Ils parlèrent des amis disparus, et Kachkine assura que Tchaïkovski leur survivrait à tous. Le compositeur protesta, puis conclut qu'il ne s'était jamais senti mieux ni plus heureux. Il prit ensuite le train de nuit pour Saint-Pétersbourg, où il devait diriger sa Sixième Symphonie, et il confia à Kachkine un doute : il était sûr des trois premiers mouvements, mais le dernier lui posait problème. Les deux amis se quittèrent sans s'accompagner à la gare, comptant se revoir quinze jours plus tard."
-   ]
+  "id": "mort-tchaikovski",
+  "titre": "Les derniers jours de Tchaïkovski",
+  "annee": 1893,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "chapeau": "Neuf jours après avoir dirigé la création de sa Sixième Symphonie, Tchaïkovski meurt à Saint-Pétersbourg. Les médecins diagnostiquent le choléra. Les lettres, la presse et les souvenirs des proches éclairent la naissance des versions concurrentes.",
+  "image": {
+    "url": "data/histoire/images/mort-tchaikovski-novosti.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D1%81%D1%81%D0%B8%D1%8F._%D0%9B%D0%B8%D1%81%D1%82_%D1%81_%D1%81%D0%BE%D0%BE%D0%B1%D1%89.%D0%BE_%D1%81%D0%BC%D0%B5%D1%80%D1%82%D0%B8_%D0%9F.%D0%98.%D0%A7%D0%B0%D0%B9%D0%BA%D0%BE%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE._%D0%9E%D1%81%D0%BE%D0%B1.%D0%BF%D1%80%D0%B8%D0%BB%D0%BE%D0%B6_%D0%BA_%E2%84%963720_%C2%AB%D0%9D%D0%BE%D0%B2%D0%BE%D1%81%D1%82%D0%B8_%D0%B4%D0%BD%D1%8F%C2%BB._%D0%BE%D0%BA%D1%82.1893_e1.jpg",
+    "credit": "Novosti dnia, supplément au no 3720, 25 octobre 1893 du calendrier julien. Éditions I. N. Kouchnériov et Cie. Musée historique d’État, Moscou, 6278851, via Wikimedia Commons.",
+    "creditUrl": "https://catalog.shm.ru/entity/OBJECT/6278851",
+    "licence": "Domaine public",
+    "alt": "Supplément illustré russe de 1893 avec le portrait ovale de Piotr Ilitch Tchaïkovski et le texte de la dépêche annonçant sa mort"
   },
-  {
-   "titre": "Tchaïkovski dirige sa Sixième Symphonie devant une salle tiède",
-   "paragraphes": [
-    "Le 22 octobre, selon notre calendrier, il arriva à Saint-Pétersbourg, d'excellente humeur, et il logea chez son frère Modeste, auteur de pièces de théâtre. Une chose l'inquiétait pourtant : aux répétitions, les musiciens restaient froids devant la nouvelle symphonie, et Tchaïkovski dirigeait mal quand il sentait leur indifférence.",
-    "Le 28 octobre, ce fut la création. Le public applaudit, rappela le compositeur, sans plus, et les journaux se montrèrent mitigés : l'un trouvait les thèmes peu originaux. Tchaïkovski, lui, ne cachait pas sa satisfaction, et il écrivit à son éditeur qu'il était plus fier de cette symphonie que de toutes ses œuvres précédentes."
-   ]
-  },
-  {
-   "titre": "Au petit déjeuner, Modeste trouve pour la symphonie le titre de Pathétique",
-   "paragraphes": [
-    "Le lendemain matin, Modeste trouva son frère attablé devant la partition, qui devait partir le jour même chez l'éditeur et n'avait pas de titre. Tchaïkovski refusait un simple numéro. Modeste proposa symphonie tragique, et son frère refusa. Il quitta la pièce, puis revint avec un seul mot : pathétique.",
-    "« Bravo, Modeste, splendide ! » s'écria Tchaïkovski, et il inscrivit aussitôt le mot sur la partition. Ce mot n'avait pas exactement le sens moderne de pitoyable : en russe comme dans le français de l'époque, il désignait une passion intense, une émotion qui bouleverse. Les deux frères étaient seuls dans la pièce."
-   ]
-  },
-  {
-   "titre": "Tchaïkovski boit un verre d'eau non bouillie en pleine épidémie",
-   "paragraphes": [
-    "Les jours suivants, Tchaïkovski n'était ni gai ni abattu, et rien n'annonçait la fin. Le 1er novembre, il alla voir une comédie au théâtre. Pendant l'entracte, on parla de spiritisme et de la mort, et il plaisanta sur cette horreur au nez camus, qui ne viendrait pas l'emporter de sitôt : « Je sens que je vivrai longtemps. »",
-    "La soirée finit au restaurant, avec des neveux et des amis. Tchaïkovski mangea des macaronis et but, comme d'habitude, du vin blanc allongé d'eau gazeuse, puis ils rentrèrent vers deux heures du matin, et il était en parfaite santé.",
-    "Le jeudi 2 novembre, il ne descendit pas déjeuner. Il avait mal dormi, l'estomac le dérangeait, et il refusa d'appeler un médecin. Modeste ne s'inquiéta pas, car il avait souvent vu son frère souffrir de crises semblables.",
-    "Or le choléra se transmet surtout par l'eau souillée, et en 1892 l'épidémie avait fait des centaines de milliers de morts en Russie. La consigne des médecins était simple : ne boire que de l'eau bouillie. Au déjeuner, Tchaïkovski ne mangea rien, mais en parlant il se versa un verre d'eau et en but une longue gorgée. L'eau n'avait pas été bouillie, et toute la table fut consternée.",
-    "Lui resta calme. Il craignait le choléra moins que toute autre maladie, alors que le choléra avait tué sa mère en 1854, en quelques jours, quand il avait quatorze ans. Le soir, son état empira, et Modeste fit venir un médecin de sa propre initiative."
-   ]
-  },
-  {
-   "titre": "Quatre jours de lutte contre le choléra, auprès de son frère Modeste",
-   "paragraphes": [
-    "Le médecin arriva vers huit heures du soir et comprit tout de suite que c'était grave : le malade était très faible. Il se plaignait d'une oppression dans la poitrine, comme un poids qui l'étouffait, et il répéta plusieurs fois qu'il croyait que c'était la mort. Les médecins rendirent leur verdict : choléra. Toute la nuit, la famille se relaya pour combattre les crampes du malade.",
-    "Le vendredi, l'espoir revint. Tchaïkovski se croyait arraché aux mâchoires de la mort, et entre deux crises il plaisantait et suppliait ceux qui le veillaient d'aller se reposer. Le samedi, son moral s'effondra : « Laissez-moi, dit-il aux médecins, vous ne pouvez rien. Je ne guérirai jamais. » Ses reins cessèrent de fonctionner, signe le plus redouté de la maladie.",
-    "Dans son délire, il répétait le nom de Nadejda von Meck, sur un ton de reproche. Cette riche veuve l'avait financé pendant treize ans sans jamais le rencontrer, puis, en 1890, elle avait cessé brusquement ses envois. Il ne reconnaissait plus son domestique, venu de Klin. On tenta un bain chaud, en dernier recours, mais le pouls faiblit.",
-    "À Saint-Pétersbourg, autour de son lit, une dizaine de personnes veillaient : deux frères, trois neveux, trois médecins, tandis qu'un prêtre priait à voix haute sans que le malade l'entendît encore. Au tout dernier instant, son visage s'éclaira d'un regard de pleine conscience. Le lundi 6 novembre, à trois heures du matin, il mourut. En Russie, on était alors le 25 octobre, selon l'ancien calendrier julien."
-   ]
-  },
-  {
-   "titre": "Saint-Pétersbourg pleure Tchaïkovski, et la rumeur du suicide naît",
-   "paragraphes": [
-    "Le télégraphe porta la nouvelle à Paris dans la journée : Tchaïkovski était mort après une agonie cruelle. À Paris, on parla d'une atteinte soudaine de choléra et de quelques heures d'atroces souffrances, et l'on répéta même qu'il avait bu l'eau en dînant au restaurant et que tout s'était joué en un week-end. En réalité, le verre d'eau avait été bu au déjeuner, chez lui, et la maladie avait duré quatre jours : on confondait avec le dîner au restaurant de la veille.",
-    "En Russie, le deuil fut immense. Le Conservatoire de Saint-Pétersbourg suspendit ses cours pendant trois jours, et l'on moula le masque mortuaire du compositeur. Le 9 novembre, il fut inhumé au cimetière du monastère Alexandre-Nevski, à Saint-Pétersbourg, et non à Frolovskoïé, dont il avait parlé dans le train.",
-    "Douze jours après sa mort, la Pathétique fut rejouée à Saint-Pétersbourg, sous la direction du chef d'orchestre de l'Opéra impérial. Son dernier mouvement est lent et sombre, à l'inverse de la tradition, et beaucoup y entendirent un adieu. Pourtant, rien ne prouvait un programme secret : le titre avait été trouvé après coup, au petit déjeuner.",
-    "Très tôt, une autre version circula : celle du suicide. De graves rumeurs coururent à Saint-Pétersbourg le jour même des funérailles. À la fin des années 1970, une musicologue russe émigrée avança même un récit transmis de bouche à oreille : un tribunal d'honneur d'anciens camarades d'école l'aurait condamné au suicide, pour cacher son homosexualité. La plupart des spécialistes jugent cette thèse non démontrée.",
-    "Le choléra, lui, explique tout : l'eau non bouillie, les crampes, les reins qui cessent de fonctionner. Quelques jours plus tôt, pourtant, Tchaïkovski sentait qu'il vivrait longtemps."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Le récit de la maladie vient presque entièrement de Modeste Tchaïkovski, témoin direct. Sa biographie, publiée en russe vers 1900-1902, a été traduite en anglais par Rosa Newmarch en 1906. Source capitale mais intéressée, elle vient d'un frère qui écrit après coup. Les citations de Tchaïkovski données ici sont traduites de cette version anglaise.",
-    "La presse française de novembre 1893, lue sur Gallica (Le Temps, Le Figaro, Le Ménestrel), donne la réaction à chaud. Elle contredit Modeste sur le lieu et le jour du verre d'eau. Elle contient aussi des erreurs nettes.",
-    "Un article néo-zélandais de 1920 atteste que la rumeur de suicide circulait, sans apporter de preuve, et il contient une erreur sur l'année de la mort. La thèse du « tribunal d'honneur » est postérieure. Elle ne repose sur aucun document lu ici. Les dossiers médicaux originaux et la presse russe de 1893 n'ont pas été consultés.",
-    "Ce que le récit ne détaille pas : Tchaïkovski dit à Kachkine qu'il ne s'était jamais senti « mieux ni plus heureux », et à son éditeur qu'il était « plus fier » de cette symphonie que de toutes ses œuvres précédentes ; Modeste proposa d'abord « symphonie tragique », puis « pathétique » ; Tchaïkovski parla de la mort comme d'une « horreur au nez camus » ; il dit plusieurs fois « Je crois que c'est la mort » et se crut « arraché aux mâchoires de la mort » ; à son dernier instant, son visage s'éclaira d'un « regard de pleine conscience » ; les dépêches parisiennes parlaient d'une mort « après une agonie cruelle », d'« une atteinte soudaine de choléra », de « quelques heures d'atroces souffrances » et d'un verre d'eau bu « en dînant au restaurant » ; des « graves rumeurs » couraient à Saint-Pétersbourg le jour des funérailles, et la musicologue russe parlait d'un « tribunal d'honneur »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Pour écrire ce récit, nous avons comblé certains vides par des déductions logiques. Les voici, avec ce qui est supposé, le raisonnement et les éléments d'appui.",
-    "– Le verre d'eau a été bu au déjeuner du jeudi, chez lui. Raisonnement : le frère était à table, et les dépêches ont pu confondre deux repas. Appuis : le dîner au restaurant de la veille, le vin allongé d'eau gazeuse, la précipitation des premières dépêches.\n– Tchaïkovski est mort du choléra. Raisonnement : les faits de la maladie s'enchaînent sans lacune, et la thèse du suicide n'a pas de support. Appuis : l'eau non bouillie, les crampes, les reins qui cessent de fonctionner, l'épidémie de 1892.\n– Les sources non consultées confirmeraient le choléra. Raisonnement : tous les textes lus concordent sur la cause. Appuis : l'accord des témoignages et des dépêches sur la maladie.\n– L'inhumation à Saint-Pétersbourg s'explique par l'ampleur du deuil. Raisonnement : le vœu de Frolovskoïé est une parole de voyage, non une volonté écrite. Appuis : le Conservatoire fermé, les trois jours avant l'inhumation.\n– La date de 1906 est celle du livre qui reproduit le portrait. Raisonnement : une image reproduite dans un ouvrage de 1906 prend la date de cet ouvrage dans son fichier. Appuis : la parution de la biographie traduite en 1906."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "The Life & Letters of Peter Ilich Tchaikovsky (trad. et éd. Rosa Newmarch)",
-   "auteur": "Modeste Tchaïkovski",
-   "date": "1906 (original russe 1900-1902)",
-   "bibliotheque": "Internet Archive",
-   "cote": "lifelettersofpet00chaiuoft",
-   "langue": "anglais",
-   "url": "https://archive.org/details/lifelettersofpet00chaiuoft"
-  },
-  {
-   "titre": "Le Temps, 7 novembre 1893, p. 4 (« Mort de Tchaïkovsky »)",
-   "auteur": "Rédaction du Temps",
-   "date": "1893-11-07",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k2338975",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2338975/f4.item"
-  },
-  {
-   "titre": "Le Temps, 8 novembre 1893, p. 3 (dépêche de Saint-Pétersbourg)",
-   "auteur": "Rédaction du Temps",
-   "date": "1893-11-08",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k233898j",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k233898j/f3.item"
-  },
-  {
-   "titre": "Le Figaro, 7 novembre 1893, p. 1 (« Tchaïkowsky »)",
-   "auteur": "Rédaction du Figaro",
-   "date": "1893-11-07",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k2827124",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2827124/f1.item"
-  },
-  {
-   "titre": "Le Ménestrel, 12 novembre 1893, p. 8 (nécrologie « Pierre Tschaïkowsky »)",
-   "auteur": "A. P.",
-   "date": "1893-11-12",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k56150876",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k56150876/f8.item"
-  },
-  {
-   "titre": "Le Ménestrel, 19 novembre 1893, p. 7 (nouvelles de Russie)",
-   "auteur": "Rédaction du Ménestrel",
-   "date": "1893-11-19",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k5615092h",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k5615092h/f7.item"
-  },
-  {
-   "titre": "The Suicide Symphony, Otago Daily Times",
-   "auteur": "« Constant Reader »",
-   "date": "1920-02-14",
-   "bibliotheque": "Papers Past (Bibliothèque nationale de Nouvelle-Zélande)",
-   "cote": "ODT19200214.2.3.2",
-   "langue": "anglais",
-   "url": "https://paperspast.natlib.govt.nz/newspapers/ODT19200214.2.3.2"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Où et quand Tchaïkovski a-t-il bu l'eau non bouillie : au déjeuner du 2 novembre, chez lui, ou au restaurant, pendant un week-end ?",
-   "reponse": "Le frère de Tchaïkovski, présent à table, est le mieux placé pour situer le verre d'eau au déjeuner du jeudi. Les dépêches parisiennes, envoyées dans la hâte, ont sans doute mélangé deux repas : le dîner au restaurant de la veille, où il boit du vin allongé d'eau gazeuse, et le déjeuner fatal. Cela explique pourquoi elles parlent d'un restaurant et d'un week-end.",
-   "nature": "deduction"
-  },
-  {
-   "question": "De quoi Tchaïkovski est-il réellement mort : du choléra ou d'un suicide ?",
-   "reponse": "Le choléra rend compte de tout ce que décrit le récit : l'eau non bouillie, l'épidémie de l'année précédente, les crampes, les reins qui cessent de fonctionner. Le suicide repose sur une rumeur qui n'avance aucun fait de la maladie et sur un récit tardif. L'explication la plus simple reste le choléra.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Que diraient la presse russe de 1893, les bulletins des médecins et les mémoires de Rimski-Korsakov, non consultés ?",
-   "reponse": "Tous les textes lus s'accordent sur le choléra. Il est donc probable que les bulletins des médecins le confirment, et que la presse russe, plus détaillée, précise des heures et des visites plutôt qu'elle ne change l'essentiel. Aucune des pièces lues ne laisse attendre une autre cause.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Pourquoi Tchaïkovski est-il enterré le 9 novembre à Saint-Pétersbourg et non à Frolovskoïé ?",
-   "reponse": "Le souhait de Frolovskoïé est une phrase dite dans un train, non une volonté écrite. Les trois jours entre la mort et l'inhumation laissent le temps des hommages publics. L'ampleur du deuil, avec le Conservatoire fermé pendant trois jours, explique un lieu d'honneur dans la capitale plutôt qu'un cimetière de campagne.",
-   "nature": "deduction"
-  },
-  {
-   "question": "De quand date le portrait de Tchaïkovski : 1893 ou 1906 ?",
-   "reponse": "L'œuvre est généralement datée de 1893. La date de 1906 correspond sans doute à celle du livre où l'image est reproduite, publié cette année-là, et non à celle de l'œuvre elle-même.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | 28 octobre 1893 : Tchaïkovski crée sa Symphonie « Pathétique ». Selon son frère, le 2 novembre, il boit un verre d'eau non bouillie. Le 6, il meurt du choléra, comme sa mère. La rumeur d'un suicide ne l'a jamais quitté, sans preuve d'époque.",
- "tweetEn": "🏛️ HISTORY | On Oct 28, 1893, Tchaikovsky premiered his \"Pathétique\" symphony. Days later he drank a glass of unboiled water in cholera-hit St Petersburg. By Nov 6 he was dead at 53. Rumours of suicide followed him to the grave, but no evidence from the time.",
- "tweetLong": "UN ADIEU À MOSCOU\n\nDébut octobre 1893, selon le calendrier russe, Piotr Ilitch Tchaïkovski quitte Klin, sa maison de campagne. Il n'y reviendra pas.\n\nLa Russie suit encore l'ancien calendrier julien, douze jours en retard sur le nôtre. Dans le train, il passe devant le cimetière de Frolovskoïé. Il dit à ses voisins qu'il veut y être enterré, raconte son frère Modeste.\n\nÀ Moscou, il dîne avec son ami Kachkine, critique musical. Ils parlent des amis disparus. Kachkine jure que Tchaïkovski leur survivra à tous. Il conclut, selon Kachkine, qu'il ne s'est jamais senti « mieux ni plus heureux ».\n\nDans le train de nuit, il doute du dernier mouvement de sa symphonie. Les deux amis ne s'accompagnent pas à la gare. Ils comptent se revoir dans quinze jours.\n\n━━━━━━━━━━\n\nUNE SALLE TIÈDE\n\nLe 22 octobre, il arrive à Saint-Pétersbourg, d'excellente humeur, et loge chez Modeste. Aux répétitions, l'orchestre reste froid devant la nouvelle symphonie.\n\nLe 28 octobre, c'est la création. Le public applaudit, rappelle le compositeur, sans plus. Les journaux sont mitigés. Tchaïkovski écrit à son éditeur qu'il est « plus fier » de cette symphonie que de toutes ses œuvres précédentes.\n\n━━━━━━━━━━\n\nUN TITRE TROUVÉ AU PETIT DÉJEUNER\n\nLe lendemain, la partition doit partir chez l'éditeur. Pas de titre. Modeste propose « symphonie tragique ». Refusé. Il sort, revient : « pathétique ».\n\nSelon Modeste, Tchaïkovski s'écrie « Bravo, Modeste, splendide ! » et inscrit le mot sur la partition. Le mot signifie alors : qui exprime une passion bouleversante. Modeste insiste : il était seul témoin.\n\n━━━━━━━━━━\n\nUNE SOIRÉE AU THÉÂTRE, PUIS UN VERRE D'EAU\n\nLe 1ᵉʳ novembre, au théâtre, on parle de spiritisme et de la mort. Tchaïkovski se moque de cette « horreur au nez camus » qui ne viendra pas de sitôt. « Je sens que je vivrai longtemps », dit-il, selon Modeste.\n\nLe dîner finit au restaurant. Macaroni, vin blanc coupé d'eau gazeuse. Il rentre vers deux heures du matin, en parfaite santé, dit Modeste.\n\nLe jeudi 2 novembre, il ne déjeune pas, l'estomac dérangé. Il refuse un médecin.\n\nLe choléra se transmet surtout par l'eau souillée. En 1892, il a fait des centaines de milliers de morts en Russie. La consigne : ne boire que de l'eau bouillie.\n\nAu déjeuner, il se verse un verre d'eau et boit longuement. L'eau n'a pas été bouillie. La table est consternée. Lui reste calme. Pourtant, le choléra avait tué sa mère en 1854. Il avait 14 ans.\n\nLe soir, son état empire. Modeste fait venir un médecin de sa propre initiative.\n\n━━━━━━━━━━\n\nQUATRE JOURS DE LUTTE\n\nVers huit heures du soir, le médecin comprend : c'est grave. Le malade étouffe, comme sous un poids. « Je crois que c'est la mort », répète-t-il.\n\nDiagnostic : choléra. Nuit de crampes, relayée par la famille. Le vendredi, il se croit « arraché aux mâchoires de la mort ». Entre deux crises, il plaisante et renvoie ses gardes se reposer.\n\nLe samedi, le moral s'effondre. « Laissez-moi, dit-il aux médecins, vous ne pouvez rien. Je ne guérirai jamais. » Ses reins cessent de fonctionner, signe le plus redouté de la maladie.\n\nDans le délire, il répète le nom de Nadejda von Meck, sur un ton de reproche. Cette riche veuve l'a financé pendant treize ans, sans jamais le rencontrer. Il ne reconnaît plus son domestique.\n\nÀ Saint-Pétersbourg, autour de son lit, une dizaine de personnes veillent : deux frères, trois neveux, trois médecins. Un prêtre prie à voix haute, mais le malade ne l'entend plus.\n\nSelon son frère, au tout dernier instant, son visage s'éclaire d'un « regard de pleine conscience ». Le lundi 6 novembre, à trois heures du matin, il meurt. En Russie, on est alors le 25 octobre, selon l'ancien calendrier julien.\n\n━━━━━━━━━━\n\nLA NOUVELLE, LES FUNÉRAILLES, PUIS LA RUMEUR\n\nLe Temps écrit qu'il est mort « après une agonie cruelle ». Le Figaro parle d'« une atteinte soudaine de choléra ».\n\nSelon une dépêche reprise par Le Ménestrel, il aurait bu l'eau « en dînant au restaurant ». Modeste, lui, place le verre d'eau à la maison, et la maladie sur quatre jours.\n\nLe Conservatoire de Saint-Pétersbourg suspend ses cours pendant trois jours. On moule son masque mortuaire.\n\nLe 9 novembre, il est inhumé au monastère Alexandre-Nevski. Pas à Frolovskoïé, dont il avait parlé dans le train.\n\nDouze jours après sa mort, la Pathétique est rejouée à Saint-Pétersbourg. Son dernier mouvement est lent et sombre. Beaucoup y entendent un adieu. En 1920, un journal néo-zélandais parle de « graves rumeurs » de suicide, qui auraient couru le jour des funérailles.\n\nDans les années 1970, une musicologue russe émigrée publie un récit de seconde main : un « tribunal d'honneur » l'aurait condamné au suicide pour cacher son homosexualité. Aucun document d'époque connu ne le prouve.\n\n━━━━━━━━━━\n\nSources : Modeste Tchaïkovski, The Life & Letters of Peter Ilich Tchaikovsky (trad. Rosa Newmarch, 1906) ; Le Temps, 7 et 8 novembre 1893 ; Le Figaro, 7 novembre 1893 ; Le Ménestrel, 12 et 19 novembre 1893 ; Otago Daily Times, 14 février 1920.\nImage : Nikolaï Kouznetsov, Portrait de Piotr Tchaïkovski, domaine public (Wikimedia Commons).",
- "tweetLongEn": "GOODBYE TO MOSCOW\n\nEarly October 1893, by the Russian calendar, Pyotr Ilyich Tchaikovsky leaves Klin, his country house. He will never return. Russia still uses the old Julian calendar, twelve days behind ours.\n\nOn the train he passes the churchyard at Frolovskoye. He tells his fellow passengers he wants to be buried there, his brother Modest says.\n\nIn Moscow he dines with his friend, the critic Kashkin. They talk about dead friends. Kashkin swears Tchaikovsky will outlive them all. He concludes, according to Kashkin, that he has never felt \"better or happier.\"\n\nOn the night train he doubts the finale of his symphony. The two friends do not see each other off at the station. They plan to meet in two weeks.\n\n━━━━━━━━━━\n\nA LUKEWARM ROOM\n\nHe arrives in St Petersburg on October 22, in excellent spirits, and stays with Modest. At rehearsals the orchestra stays cold to the new symphony.\n\nOctober 28, the premiere. Polite applause, the composer says. Mixed reviews.\n\nTchaikovsky writes to his publisher that he is \"prouder\" of this symphony than of all his earlier works.\n\n━━━━━━━━━━\n\nA TITLE FOUND AT BREAKFAST\n\nNext morning the score must go to the publisher. No title. Modest proposes \"Tragic Symphony.\" Refused. He leaves the room, returns: \"Pathétique.\"\n\nBy Modest's account, Tchaikovsky cries \"Bravo, Modest, splendid!\" and writes the word on the score.\n\nIn 1893 the word meant full of overwhelming feeling. Modest insists he was the only witness.\n\n━━━━━━━━━━\n\nAN EVENING AT THE THEATRE, THEN A GLASS OF WATER\n\nOn November 1, at the theatre, talk turns to spiritualism and death. Tchaikovsky jokes about the \"snub-nosed horror,\" which won't come for him soon. \"I feel I shall live a long time,\" he says, according to Modest.\n\nThe evening ends at a restaurant. Macaroni, white wine with soda water. He is home around two a.m., in perfect health.\n\nOn Thursday, November 2, he skips lunch, his stomach upset. He refuses a doctor.\n\nCholera spreads mostly through dirty water. In 1892 it killed hundreds of thousands in Russia. The rule: drink only boiled water.\n\nAt lunch he pours a glass of water and drinks deeply. It has not been boiled. The table is alarmed. He stays calm. Yet cholera had killed his mother in 1854. He was 14.\n\nIn the evening he gets worse. Modest sends for a doctor.\n\n━━━━━━━━━━\n\nFOUR DAYS OF STRUGGLE\n\nAround eight in the evening the doctor understands: this is grave. The patient is gasping. \"I believe this is death.\"\n\nDiagnosis: cholera. A night of cramps. On Friday he thinks he has been \"snatched from the jaws of death.\" He jokes, and sends his nurses to bed.\n\nSaturday, the spirits collapse. \"Leave me, you can do nothing. I shall never recover.\" His kidneys fail.\n\nIn his delirium he repeats the name of Nadezhda von Meck, reproachfully. This wealthy widow funded him for thirteen years without ever meeting him. He no longer recognizes his servant.\n\nIn St Petersburg, around his bed, about ten people keep vigil: two brothers, three nephews, three doctors. A priest prays aloud, but the sick man can no longer hear him.\n\nBy his brother's account, at the very last moment his face lights up with a \"look of full consciousness.\" Monday, November 6, at three in the morning, he dies. In Russia it is October 25, by the old Julian calendar.\n\n━━━━━━━━━━\n\nTHE NEWS, THE FUNERAL, THEN THE RUMOUR\n\nThe Paris paper Le Temps reports he died \"after a cruel agony.\" Le Figaro speaks of \"a sudden attack of cholera.\"\n\nAccording to one wire, picked up by the weekly Le Ménestrel, he had drunk the water \"while dining at a restaurant.\" Modest places the glass at home, and the illness over four days.\n\nThe St Petersburg Conservatory suspends classes for three days. A death mask is taken.\n\nOn November 9 he is buried at the Alexander Nevsky Monastery. Not at Frolovskoye, where he had spoken of being buried on the train.\n\nTwelve days after his death, the Pathétique is played again in St Petersburg. Its slow, dark finale goes against tradition. Many hear a farewell.\n\nIn 1920 a New Zealand paper reports \"grave rumours\" of suicide that had run through the city on the day of the funeral.\n\nIn the late 1970s an émigré musicologist publishes a second-hand tale: a \"court of honour\" would have ordered him to kill himself to hide his homosexuality. No document from the time proves it.\n\n━━━━━━━━━━\n\nSources: Modest Tchaikovsky, The Life & Letters of Peter Ilich Tchaikovsky (tr. Rosa Newmarch, 1906); Le Temps, Nov 7-8, 1893; Le Figaro, Nov 7, 1893; Le Ménestrel, Nov 12 and 19, 1893; Otago Daily Times, Feb 14, 1920.\nImage: Nikolai Kuznetsov, Portrait of Pyotr Tchaikovsky, public domain (Wikimedia Commons)."
+  "methode": "Les lettres de 1893, la presse et les mémoires sont comparés pour suivre les derniers jours de Tchaïkovski et la circulation des récits après sa mort.",
+  "sections": [
+    {
+      "titre": "À Klin, la Sixième prend forme",
+      "paragraphes": [
+        "Au début d’août 1893, dans sa maison de Klin, Piotr Ilitch Tchaïkovski passa une journée sur deux pages de sa Sixième Symphonie. Il écrivait à son frère Modeste que l’orchestration devenait plus difficile à mesure qu’il avançait. Vingt ans plus tôt, il se serait lancé sans hésitation, mais à présent il reprenait le travail quand ce qu’il entendait ne correspondait pas à ce qu’il avait voulu écrire. Dans la lettre qu’il adressa le 14 août à son neveu Vladimir Davydov, qu’il appelait Bob, il lui dit être satisfait de ce qu’il avait à dire musicalement. « Pour une raison que j’ignore, cela ne sort pas comme je l’avais voulu », ajouta-t-il à propos de l’orchestration.",
+        "La partition complète fut achevée le 31 août. Tchaïkovski en prépara aussi une version pour piano à quatre mains et dédia l’œuvre à Bob. À Moscou, son éditeur Piotr Jurgenson réfléchissait déjà à ce qu’on imprimerait sur la page de titre, et le 2 octobre, avant le premier concert, il demanda à Tchaïkovski comment présenter le mot Pathétique et comment écrire le nom de Davydov.",
+        "Cette symphonie l’occupait depuis l’hiver. En février, il avait déjà mis en chantier le premier mouvement et expliqué à Bob qu’il avait en tête un programme intime, qu’il laisserait à chacun le soin de deviner. La façon de finir l’intéressait aussi, et le mouvement final ne serait pas le morceau vif par lequel on avait coutume de terminer une symphonie. Et quand Jurgenson imprima le numéro et le titre, il ne reçut aucun texte à joindre à la partition pour expliquer ce que le public devait y entendre."
+      ]
+    },
+    {
+      "titre": "Un concert et un titre à régler",
+      "paragraphes": [
+        "À l’automne, Tchaïkovski quitta Klin, dîna à Moscou avec son ami de longue date, le critique Nikolaï Kachkine, puis prit le train de nuit pour Saint-Pétersbourg, où il logea chez Modeste. Le 28 octobre, au concert de la Société musicale russe, il dirigea lui-même la création de sa Sixième. Le grand-duc Constantin nota dans son journal qu’il avait beaucoup aimé l’œuvre, mais Tchaïkovski, qui suivait de près les réactions de la salle, eut surtout le sentiment que l’auditoire avait été déconcerté.",
+        "Deux jours après le concert, il écrivit à Jurgenson que la symphonie avait semé la perplexité et lui confia « je suis plus fier d’elle que de toutes mes œuvres précédentes ». Dans la même lettre, il demanda de modifier la page de titre et indiqua qu’il comptait bientôt se rendre à Moscou pour en parler. Le 31 octobre, Jurgenson répondit que les pages étaient déjà gravées, mais qu’on pouvait encore y faire figurer le numéro suivi du mot « Pathétique ». Modeste raconta plus tard l’avoir proposé à son frère au petit déjeuner, le lendemain de la création. Jurgenson avait pourtant déjà employé le mot plusieurs semaines plus tôt."
+      ]
+    },
+    {
+      "titre": "La soirée se termine chez Leiner",
+      "paragraphes": [
+        "Le 1er novembre, Tchaïkovski alla au théâtre Alexandre voir une comédie d’Alexandre Ostrovski. À l’entracte, son frère et lui rendirent visite à un acteur dans sa loge, et la conversation tourna autour du spiritisme et de la mort. « Je sens que je vivrai longtemps », dit Tchaïkovski, suivant les souvenirs de Modeste. Après le spectacle, il alla avec des parents et des amis au restaurant Leiner, et Modeste les rejoignit après le repas. Quand les deux frères rentrèrent dans la nuit, Modeste trouva Piotr serein. Le lendemain matin, pourtant, Piotr ne vint pas prendre le petit déjeuner à l’heure habituelle.",
+        "Modeste alla le voir dans sa chambre. Tchaïkovski lui dit qu’il avait mal dormi et que son estomac le faisait souffrir, mais comme il avait déjà connu des malaises semblables, il refusa d’abord de faire venir un médecin. Modeste situa plus tard un verre d’eau non bouillie au déjeuner de ce jeudi, alors que Piotr se sentait déjà mal, tandis qu’un membre de la famille plaça au contraire le verre au restaurant, la veille. Le souvenir d’un repas et celui d’une gorgée prirent vite une place dans le récit de la maladie, sans permettre de retrouver le moment d’une éventuelle contamination."
+      ]
+    },
+    {
+      "titre": "Quatre jours dans l’appartement de Modeste",
+      "paragraphes": [
+        "Le 2 novembre au soir, Modeste fit venir un médecin, qui en appela un deuxième, et les frères Bertenson diagnostiquèrent le choléra. La famille se relaya au chevet du compositeur, qui souffrait de crampes et d’une gêne dans la poitrine, et Modeste se souvint que son frère demandait aux personnes qui s’occupaient de lui de prendre du repos. Une amélioration leur donna de l’espoir le vendredi, mais le samedi les médecins s’inquiétèrent, car les reins ne fonctionnaient plus. Les proches qui n’avaient pas accès à la chambre durent alors s’en remettre aux messages des personnes qui veillaient auprès de lui.",
+        "Le samedi 4 novembre, Constantin nota qu’on venait de lui annoncer que Tchaïkovski avait le choléra depuis le jeudi et se trouvait en grand danger. Le lendemain, il télégraphia à Modeste pour demander des nouvelles. Dans l’appartement, un autre frère, Nicolas, fit venir un prêtre, mais Tchaïkovski ne reprit pas durablement connaissance. Il mourut vers trois heures du matin, le lundi 6 novembre, soit le 25 octobre dans le calendrier russe. Modeste télégraphia la nouvelle à Constantin, qui écrivit dans son journal qu’il avait perdu un ami."
+      ]
+    },
+    {
+      "titre": "La ville accompagne la Sixième",
+      "paragraphes": [
+        "À Moscou, le journal Novosti dnia fit paraître un supplément illustré. Sous un portrait de Tchaïkovski, une dépêche de Saint-Pétersbourg donnait l’heure de sa mort et situait le verre d’eau crue à un dîner chez des hôtes. À Paris, les journaux donnèrent eux aussi leur version du repas, à partir des nouvelles arrivées par télégraphe. Ils eurent le temps de l’imprimer avant que la famille ait mis par écrit son récit détaillé.",
+        "Le 9 novembre, Constantin se rendit aux obsèques à la cathédrale Notre-Dame-de-Kazan. La foule emplissait l’église, où l’on n’entrait que sur présentation d’un billet. Pendant l’office, le grand-duc entendit les choristes chanter le Credo puis un deuxième passage de la liturgie composée par Tchaïkovski. Il put ainsi écouter la musique de son ami une dernière fois en sa présence, mais le cercueil étant déjà fermé, il ne put voir son visage. Après la cérémonie, on porta le corps au cimetière du monastère Alexandre-Nevski, où le compositeur fut inhumé.",
+        "Le 18 novembre, à Saint-Pétersbourg, Édouard Nápravník dirigea de nouveau la Sixième. Douze jours après la mort du compositeur, les auditeurs entendirent en son absence l’adagio final, dont l’énergie décline jusqu’au silence. La nouvelle partition fut publiée par Jurgenson avec le titre « Pathétique ». En 1899, le critique américain James Huneker rapporta que certains la surnommaient déjà la « Symphonie du suicide ». Il donna le choléra comme cause de la mort, tout en faisant état de rumeurs qui, selon lui, avaient circulé le jour des obsèques, et son livre atteste qu’elles avaient été reprises dans le monde musical au bout de quelques années.",
+        "En 1981, la musicologue Alexandra Orlova donna à la rumeur une forme plus précise et évoqua une réunion d’anciens condisciples qui aurait imposé le suicide à Tchaïkovski pour éviter un scandale lié à son homosexualité. Ses affirmations furent contestées. L’historien Alexander Poznansky reprit les lettres et les journaux conservés à Klin, et il n’y trouva aucun fait qui indique une autre cause que le choléra."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Les lettres à Modeste, à Davydov et à Jurgenson permettent de dater le travail et la réception de la Sixième. La correspondance de Jurgenson montre que le mot « pathétique » circulait avant la création. La biographie de Modeste, écrite après coup et traduite par Rosa Newmarch, décrit le déroulement de la maladie. Le journal de Constantin et la feuille de Novosti dnia sont contemporains du décès. Leur rapprochement avec la presse étrangère et les témoignages familiaux explique pourquoi le lieu du verre d’eau reste incertain. Les dates sont données dans le calendrier grégorien, sauf lorsque le calendrier julien est indiqué. La critique de Huneker témoigne de la circulation de la rumeur et les études modernes en examinent la portée. Les paroles tirées de la correspondance et des mémoires sont données en traduction française."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Lettre à Modeste sur l’orchestration",
+      "auteur": "Piotr Ilitch Tchaïkovski",
+      "date": "22 juillet / 3 août 1893",
+      "bibliotheque": "Tchaikovsky Research",
+      "cote": "Notice de la Sixième Symphonie, note 13",
+      "langue": "anglais",
+      "url": "https://en.tchaikovsky-research.net/pages/Sixth_Symphony#:~:text=now%20up%20to%20my%20neck"
+    },
+    {
+      "titre": "Lettre à Vladimir Davydov",
+      "auteur": "Piotr Ilitch Tchaïkovski",
+      "date": "2 / 14 août 1893",
+      "bibliotheque": "Tchaikovsky Research",
+      "cote": "Lettre 4998",
+      "langue": "anglais",
+      "url": "https://en.tchaikovsky-research.net/pages/Letter_4998"
+    },
+    {
+      "titre": "Lettre à Piotr Jurgenson après la création",
+      "auteur": "Piotr Ilitch Tchaïkovski",
+      "date": "18 / 30 octobre 1893",
+      "bibliotheque": "Tchaikovsky Research, et traduction de Rosa Newmarch",
+      "cote": "Lettre 5062",
+      "langue": "anglais",
+      "url": "https://en.tchaikovsky-research.net/pages/Letter_5062"
+    },
+    {
+      "titre": "Correspondance sur le titre et premières auditions de la Sixième",
+      "auteur": "Piotr Jurgenson et notice Tchaikovsky Research",
+      "date": "Septembre-octobre 1893 et notice moderne",
+      "bibliotheque": "Tchaikovsky Research",
+      "cote": "Lettres de Jurgenson, notes sur le titre",
+      "langue": "anglais",
+      "url": "https://en.tchaikovsky-research.net/pages/Sixth_Symphony"
+    },
+    {
+      "titre": "La dernière maladie dans The Life & Letters of Peter Ilich Tchaikovsky",
+      "auteur": "Modeste Tchaïkovski, traduction de Rosa Newmarch",
+      "date": "1902, traduction 1906",
+      "bibliotheque": "Project Gutenberg",
+      "cote": "P. 721-725",
+      "langue": "anglais",
+      "url": "https://www.gutenberg.org/cache/epub/45259/pg45259-images.html#:~:text=On%20the%20morning%20of%20Thursday"
+    },
+    {
+      "titre": "Journal et télégrammes de Constantin sur la maladie et le décès",
+      "auteur": "Grand-duc Constantin Constantinovitch",
+      "date": "23-25 octobre / 4-6 novembre 1893",
+      "bibliotheque": "Tchaikovsky Research, extraits traduits",
+      "cote": "Notes 24-26",
+      "langue": "anglais",
+      "url": "https://en.tchaikovsky-research.net/pages/Konstantin_Konstantinovich"
+    },
+    {
+      "titre": "Supplément annonçant la mort de Piotr Ilitch Tchaïkovski",
+      "auteur": "Novosti dnia",
+      "date": "25 octobre / 6 novembre 1893",
+      "bibliotheque": "Musée historique d’État, Moscou",
+      "cote": "Supplément au no 3720, 6278851",
+      "langue": "russe",
+      "url": "https://catalog.shm.ru/entity/OBJECT/6278851"
+    },
+    {
+      "titre": "Mort de Tchaïkovsky",
+      "auteur": "Le Temps",
+      "date": "7 novembre 1893",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "bpt6k2338975, p. 4",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2338975/f4.item"
+    },
+    {
+      "titre": "Dépêche de Saint-Pétersbourg",
+      "auteur": "Le Temps",
+      "date": "8 novembre 1893",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "bpt6k233898j, p. 3",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k233898j/f3.item"
+    },
+    {
+      "titre": "Mezzotints in Modern Music, chronique sur Tchaïkovski",
+      "auteur": "James Huneker",
+      "date": "1899",
+      "bibliotheque": "Project Gutenberg",
+      "cote": "P. 86",
+      "langue": "anglais",
+      "url": "https://www.gutenberg.org/cache/epub/70132/pg70132-images.html#:~:text=He%20died%20of%20cholera"
+    },
+    {
+      "titre": "Tchaikovsky: The Last Chapter",
+      "auteur": "Alexandra Orlova",
+      "date": "Avril 1981",
+      "bibliotheque": "Music & Letters, Oxford Academic",
+      "cote": "62 (2), p. 125-145",
+      "langue": "anglais",
+      "url": "https://academic.oup.com/ml/article-abstract/62/2/125/1265441"
+    },
+    {
+      "titre": "Tchaikovsky’s Last Days: A Documentary Study",
+      "auteur": "Alexander Poznansky",
+      "date": "1996",
+      "bibliotheque": "Oxford Academic",
+      "cote": "ISBN 9780198165965",
+      "langue": "anglais",
+      "url": "https://academic.oup.com/book/49272"
+    },
+    {
+      "titre": "Chronologie comparée des témoignages de la maladie",
+      "auteur": "Étude diffusée par l’université d’Oldenbourg",
+      "date": "Étude moderne",
+      "bibliotheque": "Université d’Oldenbourg",
+      "cote": "Tableau du 21 octobre ancien style",
+      "langue": "allemand",
+      "url": "https://uol.de/f/3/inst/musik/Personen/groenke/Scans_Beitraege/Tschaikowsky_Tod.pdf#page=10"
+    },
+    {
+      "titre": "La Sixième Symphonie, seconde exécution et réception",
+      "auteur": "Chicago Symphony Orchestra",
+      "date": "Notice de concert moderne",
+      "bibliotheque": "Chicago Symphony Orchestra",
+      "cote": "Programme des 17-19 avril 2015, p. 5",
+      "langue": "anglais",
+      "url": "https://assets.culturaldistrict.org/culturaldistrict/system/assets/11502/original/April_17-19__2015.pdf#page=5"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Où Tchaïkovski aurait-il bu de l’eau non bouillie ?",
+      "reponse": "Modeste situe un verre au déjeuner du 2 novembre, alors que les premiers troubles étaient apparus. D’autres témoignages le placent ailleurs. On ne connaît pas la source de la contamination.",
+      "nature": "source"
+    },
+    {
+      "question": "Qui a trouvé le titre « Pathétique » ?",
+      "reponse": "Modeste s’en attribue l’idée dans son récit tardif. Les lettres de Jurgenson prouvent que le mot était déjà discuté avant la création et laissent son origine ouverte.",
+      "nature": "source"
+    },
+    {
+      "question": "La thèse du suicide repose-t-elle sur une pièce contemporaine ?",
+      "reponse": "Les récits précoces attestent une rumeur. Les archives éditées par Poznansky n’apportent aucun élément factuel établissant une autre cause que le choléra.",
+      "nature": "source"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Tchaïkovski meurt neuf jours après la création de sa Sixième Symphonie. Les médecins diagnostiquent le choléra. Les lettres et les dépêches montrent comment le récit du verre d’eau et la rumeur de suicide ont circulé.",
+  "tweetEn": "🏛️ HISTORY | Tchaikovsky died nine days after conducting the premiere of his Sixth Symphony. Doctors diagnosed cholera. Letters and newspaper reports show how different stories about his final days began to circulate.",
+  "tweetLong": "🏛️ HISTOIRE | Les derniers jours de Tchaïkovski\nNeuf jours après avoir dirigé la création de sa Sixième Symphonie, Tchaïkovski meurt à Saint-Pétersbourg. Les médecins diagnostiquent le choléra. Les lettres, la presse et les souvenirs des proches éclairent la naissance des versions concurrentes.\n\nÀ Klin, la Sixième prend forme\n\nAu début d’août 1893, dans sa maison de Klin, Piotr Ilitch Tchaïkovski passa une journée sur deux pages de sa Sixième Symphonie. Il écrivait à son frère Modeste que l’orchestration devenait plus difficile à mesure qu’il avançait. Vingt ans plus tôt, il se serait lancé sans hésitation, mais à présent il reprenait le travail quand ce qu’il entendait ne correspondait pas à ce qu’il avait voulu écrire. Dans la lettre qu’il adressa le 14 août à son neveu Vladimir Davydov, qu’il appelait Bob, il lui dit être satisfait de ce qu’il avait à dire musicalement. « Pour une raison que j’ignore, cela ne sort pas comme je l’avais voulu », ajouta-t-il à propos de l’orchestration.\n\nLa partition complète fut achevée le 31 août. Tchaïkovski en prépara aussi une version pour piano à quatre mains et dédia l’œuvre à Bob. À Moscou, son éditeur Piotr Jurgenson réfléchissait déjà à ce qu’on imprimerait sur la page de titre, et le 2 octobre, avant le premier concert, il demanda à Tchaïkovski comment présenter le mot Pathétique et comment écrire le nom de Davydov.\n\nCette symphonie l’occupait depuis l’hiver. En février, il avait déjà mis en chantier le premier mouvement et expliqué à Bob qu’il avait en tête un programme intime, qu’il laisserait à chacun le soin de deviner. La façon de finir l’intéressait aussi, et le mouvement final ne serait pas le morceau vif par lequel on avait coutume de terminer une symphonie. Et quand Jurgenson imprima le numéro et le titre, il ne reçut aucun texte à joindre à la partition pour expliquer ce que le public devait y entendre.\n\n━━━━━━━━━━\n\nUn concert et un titre à régler\n\nÀ l’automne, Tchaïkovski quitta Klin, dîna à Moscou avec son ami de longue date, le critique Nikolaï Kachkine, puis prit le train de nuit pour Saint-Pétersbourg, où il logea chez Modeste. Le 28 octobre, au concert de la Société musicale russe, il dirigea lui-même la création de sa Sixième. Le grand-duc Constantin nota dans son journal qu’il avait beaucoup aimé l’œuvre, mais Tchaïkovski, qui suivait de près les réactions de la salle, eut surtout le sentiment que l’auditoire avait été déconcerté.\n\nDeux jours après le concert, il écrivit à Jurgenson que la symphonie avait semé la perplexité et lui confia « je suis plus fier d’elle que de toutes mes œuvres précédentes ». Dans la même lettre, il demanda de modifier la page de titre et indiqua qu’il comptait bientôt se rendre à Moscou pour en parler. Le 31 octobre, Jurgenson répondit que les pages étaient déjà gravées, mais qu’on pouvait encore y faire figurer le numéro suivi du mot « Pathétique ». Modeste raconta plus tard l’avoir proposé à son frère au petit déjeuner, le lendemain de la création. Jurgenson avait pourtant déjà employé le mot plusieurs semaines plus tôt.\n\n━━━━━━━━━━\n\nLa soirée se termine chez Leiner\n\nLe 1er novembre, Tchaïkovski alla au théâtre Alexandre voir une comédie d’Alexandre Ostrovski. À l’entracte, son frère et lui rendirent visite à un acteur dans sa loge, et la conversation tourna autour du spiritisme et de la mort. « Je sens que je vivrai longtemps », dit Tchaïkovski, suivant les souvenirs de Modeste. Après le spectacle, il alla avec des parents et des amis au restaurant Leiner, et Modeste les rejoignit après le repas. Quand les deux frères rentrèrent dans la nuit, Modeste trouva Piotr serein. Le lendemain matin, pourtant, Piotr ne vint pas prendre le petit déjeuner à l’heure habituelle.\n\nModeste alla le voir dans sa chambre. Tchaïkovski lui dit qu’il avait mal dormi et que son estomac le faisait souffrir, mais comme il avait déjà connu des malaises semblables, il refusa d’abord de faire venir un médecin. Modeste situa plus tard un verre d’eau non bouillie au déjeuner de ce jeudi, alors que Piotr se sentait déjà mal, tandis qu’un membre de la famille plaça au contraire le verre au restaurant, la veille. Le souvenir d’un repas et celui d’une gorgée prirent vite une place dans le récit de la maladie, sans permettre de retrouver le moment d’une éventuelle contamination.\n\n━━━━━━━━━━\n\nQuatre jours dans l’appartement de Modeste\n\nLe 2 novembre au soir, Modeste fit venir un médecin, qui en appela un deuxième, et les frères Bertenson diagnostiquèrent le choléra. La famille se relaya au chevet du compositeur, qui souffrait de crampes et d’une gêne dans la poitrine, et Modeste se souvint que son frère demandait aux personnes qui s’occupaient de lui de prendre du repos. Une amélioration leur donna de l’espoir le vendredi, mais le samedi les médecins s’inquiétèrent, car les reins ne fonctionnaient plus. Les proches qui n’avaient pas accès à la chambre durent alors s’en remettre aux messages des personnes qui veillaient auprès de lui.\n\nLe samedi 4 novembre, Constantin nota qu’on venait de lui annoncer que Tchaïkovski avait le choléra depuis le jeudi et se trouvait en grand danger. Le lendemain, il télégraphia à Modeste pour demander des nouvelles. Dans l’appartement, un autre frère, Nicolas, fit venir un prêtre, mais Tchaïkovski ne reprit pas durablement connaissance. Il mourut vers trois heures du matin, le lundi 6 novembre, soit le 25 octobre dans le calendrier russe. Modeste télégraphia la nouvelle à Constantin, qui écrivit dans son journal qu’il avait perdu un ami.\n\n━━━━━━━━━━\n\nLa ville accompagne la Sixième\n\nÀ Moscou, le journal Novosti dnia fit paraître un supplément illustré. Sous un portrait de Tchaïkovski, une dépêche de Saint-Pétersbourg donnait l’heure de sa mort et situait le verre d’eau crue à un dîner chez des hôtes. À Paris, les journaux donnèrent eux aussi leur version du repas, à partir des nouvelles arrivées par télégraphe. Ils eurent le temps de l’imprimer avant que la famille ait mis par écrit son récit détaillé.\n\nLe 9 novembre, Constantin se rendit aux obsèques à la cathédrale Notre-Dame-de-Kazan. La foule emplissait l’église, où l’on n’entrait que sur présentation d’un billet. Pendant l’office, le grand-duc entendit les choristes chanter le Credo puis un deuxième passage de la liturgie composée par Tchaïkovski. Il put ainsi écouter la musique de son ami une dernière fois en sa présence, mais le cercueil étant déjà fermé, il ne put voir son visage. Après la cérémonie, on porta le corps au cimetière du monastère Alexandre-Nevski, où le compositeur fut inhumé.\n\nLe 18 novembre, à Saint-Pétersbourg, Édouard Nápravník dirigea de nouveau la Sixième. Douze jours après la mort du compositeur, les auditeurs entendirent en son absence l’adagio final, dont l’énergie décline jusqu’au silence. La nouvelle partition fut publiée par Jurgenson avec le titre « Pathétique ». En 1899, le critique américain James Huneker rapporta que certains la surnommaient déjà la « Symphonie du suicide ». Il donna le choléra comme cause de la mort, tout en faisant état de rumeurs qui, selon lui, avaient circulé le jour des obsèques, et son livre atteste qu’elles avaient été reprises dans le monde musical au bout de quelques années.\n\nEn 1981, la musicologue Alexandra Orlova donna à la rumeur une forme plus précise et évoqua une réunion d’anciens condisciples qui aurait imposé le suicide à Tchaïkovski pour éviter un scandale lié à son homosexualité. Ses affirmations furent contestées. L’historien Alexander Poznansky reprit les lettres et les journaux conservés à Klin, et il n’y trouva aucun fait qui indique une autre cause que le choléra.\n\n━━━━━━━━━━\n\nSources · Lettres à Davydov et Jurgenson, mémoire de Modeste, journal de Constantin, Novosti dnia, Le Temps, James Huneker et étude documentaire d’Alexander Poznansky.\nImage · Novosti dnia, supplément au no 3720, 1893, Musée historique d’État de Moscou, domaine public.",
+  "tweetLongEn": "🏛️ HISTORY | Tchaikovsky’s last days\nNine days after conducting the premiere of his Sixth Symphony, Tchaikovsky died in St Petersburg. His doctors diagnosed cholera. Letters, newspapers and family memories show how different accounts of his death took shape.\n\nWorking on the Sixth at Klin\n\nIn early August 1893, at his house in Klin, Pyotr Ilyich Tchaikovsky spent a day on two pages of his Sixth Symphony. He told his brother Modest that the orchestration was getting harder as he went along. Twenty years earlier he would have charged ahead, but now he went back over passages when what he heard did not match what he had meant to write. On August 14, in a letter to his nephew Vladimir Davydov, whom he called Bob, he said he was satisfied with what he had to say musically. “For some reason I can’t name, it doesn’t come out as I wanted,” he added about the orchestration.\n\nThe full score was finished by August 31. Tchaikovsky also prepared a version for piano duet and dedicated the work to Bob. In Moscow his publisher, Pyotr Jurgenson, was already thinking about what would go on the title page, and on October 2, before the first concert, he asked how to present the word pathétique and how to spell Davydov’s name.\n\nThe symphony had occupied him since the winter. In February he had already started on the first movement and told Bob that he had an intimate programme in mind, which he would leave everyone to guess. How to end mattered to him too, and the finale would not be the lively piece with which a symphony was customarily finished. And when Jurgenson printed the number and the title, he received no text to attach to the score to explain what the public was meant to hear.\n\n━━━━━━━━━━\n\nA concert and an unsettled title\n\nIn the autumn Tchaikovsky left Klin, dined in Moscow with his friend of long standing, the critic Nikolay Kashkin, then took the night train to St Petersburg, where he stayed with Modest. On October 28, at a concert of the Russian Musical Society, he conducted the premiere of his Sixth himself. Grand Duke Konstantin wrote in his diary that he liked the work very much, but Tchaikovsky, who followed the audience’s reactions closely, felt above all that it had been puzzled.\n\nTwo days after the concert he wrote to Jurgenson that the symphony had left people perplexed, and confided: “I am prouder of it than of all my earlier works.” In the same letter he asked to have the title page changed and said he planned to go to Moscow soon to discuss it. On October 31 Jurgenson replied that the pages were already engraved, but that the number could still be followed by the word “Pathétique.” Modest later said he had suggested it to his brother at breakfast the day after the premiere. Yet Jurgenson had already used the word several weeks earlier.\n\n━━━━━━━━━━\n\nAn evening at Leiner’s\n\nOn November 1 Tchaikovsky went to the Alexandrinsky Theatre to see a comedy by Alexander Ostrovsky. During the interval his brother and he visited an actor in his dressing room, and the conversation turned to spiritualism and death. “I feel I shall live a long time,” Tchaikovsky said, according to Modest’s recollections. After the play he went with relatives and friends to Leiner’s restaurant, and Modest joined them after supper. When the two brothers came home late that night, Modest found Pyotr serene. The next morning, though, Pyotr did not come to breakfast at the usual time.\n\nModest went to see him in his room. Tchaikovsky told him he had slept badly and that his stomach was hurting, but as he had felt much the same on other occasions, he at first refused to send for a doctor. Modest later placed a glass of unboiled water at lunch that Thursday, when Pyotr already felt ill, while a member of the family placed the glass at the restaurant the evening before. The memory of a meal and that of a sip soon took their place in the story of the illness, without making it possible to find the moment of any contamination.\n\n━━━━━━━━━━\n\nThe doctors are called\n\nOn the evening of November 2, Modest sent for a doctor, who called in a second, and the Bertenson brothers diagnosed cholera. The family took turns at the composer’s bedside as he suffered from cramps and a tightness in the chest, and Modest remembered that his brother asked those looking after him to get some rest. An improvement gave them hope on Friday, but on Saturday the doctors grew worried, because the kidneys had stopped working. Relatives who could not enter the room then had to rely on messages from those keeping watch.\n\nOn Saturday, November 4, Konstantin noted that he had just been told Tchaikovsky had had cholera since Thursday and was in great danger. The next day he telegraphed Modest for news. In the apartment another brother, Nikolay, sent for a priest, but Tchaikovsky did not regain consciousness for long. He died about three in the morning on Monday, November 6, which was October 25 on the Russian calendar. Modest telegraphed the news to Konstantin, who wrote in his diary that he had lost a friend.\n\n━━━━━━━━━━\n\nThe city hears the Sixth again\n\nIn Moscow the newspaper Novosti dnia published an illustrated supplement. Under a portrait of Tchaikovsky, a telegram from St Petersburg gave the hour of his death and placed the unboiled water at a dinner at the house of the hosts. In Paris the newspapers also gave their version of the meal, from news that arrived by telegraph, and they had time to print it before the family had put its detailed account on paper.\n\nOn November 9 Konstantin went to the funeral at the Kazan Cathedral. The crowd filled the church, which could be entered only with a ticket. During the service the grand duke heard the choir sing the Creed and then a second passage from the liturgy Tchaikovsky had composed. So he could hear his friend’s music one last time in his presence, but the coffin was already closed and he could not see his face. After the ceremony the body was carried to the cemetery of the Alexander Nevsky Monastery, where the composer was buried.\n\nOn November 18, in St Petersburg, Eduard Nápravník conducted the Sixth again. Twelve days after the composer’s death, listeners heard the final adagio in his absence, its energy fading to silence. The new score was published by Jurgenson with the title “Pathétique.” In 1899 the American critic James Huneker reported that some already called it the “Suicide Symphony.” He gave cholera as the cause of death while also mentioning rumours that he said had circulated on the day of the funeral, and his book shows that they had been taken up in the musical world within a few years.\n\nIn 1981 the musicologist Alexandra Orlova gave the rumour a more precise shape and described a meeting of former classmates who, she said, had forced Tchaikovsky to take his life to avoid a scandal linked to his homosexuality. Her claims were disputed. The historian Alexander Poznansky went back over the letters and diaries kept at Klin, and he found in them no fact pointing to a cause other than cholera.\n\n━━━━━━━━━━\n\nSources · Letters to Davydov and Jurgenson, Modest Tchaikovsky’s biography, Grand Duke Konstantin’s diary, Novosti dnia, Le Temps, James Huneker and Alexander Poznansky’s documentary study.\nImage · Novosti dnia, supplement to no. 3720, 1893, State Historical Museum, Moscow, public domain."
 }

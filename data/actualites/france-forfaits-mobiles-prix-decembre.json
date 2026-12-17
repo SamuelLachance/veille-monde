@@ -1,0 +1,71 @@
+{
+  "id": "france-forfaits-mobiles-prix-decembre",
+  "titre": "Forfaits mobiles, le prix après promotion",
+  "chapeau": "Un relevé réalisé le 13 décembre compare 92 offres de téléphonie mobile sans engagement en France métropolitaine. Pour rapprocher les prix, son auteur distingue le tarif affiché au départ, celui payé après la promotion et les frais de carte SIM.",
+  "date": "2026-12-13",
+  "rubrique": "France · Télécommunications",
+  "image": {
+    "url": "data/actualites/images/france-forfaits-mobiles-prix-decembre.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Nano_SIM_card_and_tray.jpg",
+    "credit": "Brian Wong (BwDraco), 2016, Wikimedia Commons",
+    "alt": "Une carte nano-SIM et son tiroir à côté d’une règle graduée",
+    "licence": "CC BY-SA 3.0",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+  },
+  "sections": [
+    {
+      "titre": "Une photo de 92 offres",
+      "paragraphes": [
+        "Le comparateur CompareTelecom a relevé le 13 décembre les prix de 92 forfaits de 15 opérateurs, sans engagement et destinés à une nouvelle ligne. Son fichier est publié sur data.gouv.fr, avec le prix de chaque offre. Le relevé couvre la France métropolitaine, et le comparateur a retenu 66 offres de 13 opérateurs pour ses calculs.",
+        "C’est un relevé des offres accessibles à la date de collecte, telles qu’elles apparaissaient à un nouveau client. Les prix observés ne disent donc pas combien paient les clients déjà en contrat, et les réductions réservées aux abonnés d’une box internet ainsi que certains avantages liés aux cartes de fidélité sont écartés.",
+        "Le tableau indique aussi le réseau utilisé et la quantité de données incluse en France et en Europe, ce qui permet de rapprocher des forfaits destinés à un même usage. Parmi les 66 offres retenues, 43 donnent accès à la 5G."
+      ]
+    },
+    {
+      "titre": "Un premier prix qui peut changer",
+      "paragraphes": [
+        "Dans le relevé, plusieurs opérateurs proposent 1 gigaoctet de données pour 1,99 euro par mois. Pour les forfaits de 100 à 150 gigaoctets, le prix médian, au milieu du classement, est de 9,99 euros, et le plus bas de ce groupe est de 8,99 euros.",
+        "Plusieurs lignes du fichier portent aussi un tarif de départ plus bas que le tarif qui suit. Pour une offre de 120 gigaoctets, le comparateur a relevé 12,99 euros par mois pendant un an, puis 19,99 euros. C’est pourquoi le fichier recense le coût sur deux ans, où le tarif après promotion pèse autant de mois que le tarif de départ.",
+        "Le tarif affiché par mois peut aussi laisser de côté le prix de la carte SIM ou de la mise en service. Le relevé trouve des frais allant de zéro à dix euros selon les offres renseignées. Pour certaines marques, l’auteur n’a pas trouvé le montant sur les pages lues, et le fichier permet de voir où les exploitants avaient donné un chiffre.",
+        "À quantité égale, le réseau peut aussi changer le prix. Une offre de 30 gigaoctets d’un même opérateur apparaît à 5,99 euros sur un réseau, 6,99 euros sur un autre et 7,99 euros sur un troisième, et le tableau précise quel réseau correspond à chaque prix. Le détail compte quand deux annonces présentent le même volume de données."
+      ]
+    },
+    {
+      "titre": "Les limites de la comparaison",
+      "paragraphes": [
+        "CompareTelecom a surtout relevé les prix sur les sites des opérateurs, et parfois chez des comparateurs publics quand la page d’une marque était difficile à lire. Il indique quelles lignes viennent de ces sources et écarte du calcul certains prix qu’il n’a pas pu recouper. Pour un autre opérateur, il a gardé des prix lus chez deux comparateurs qui concordaient.",
+        "Le fichier complet garde également la trace des offres écartées des calculs, comme certaines formules vendues uniquement en magasin ou réservées aux moins de 18 ans. Les chiffres du relevé décrivent donc les offres qu’il retient. Le producteur prévoit un relevé chaque mois, et il faudra une autre collecte au même périmètre pour mesurer une éventuelle hausse ou baisse."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le relevé est publié avec le détail de ses colonnes sur data.gouv.fr. La note de méthode du producteur explique pourquoi 66 des 92 offres entrent dans les calculs. Elle donne la date des prix, les exclusions et les cas où le tarif a été lu ailleurs que sur le site d’un opérateur."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Données du baromètre des forfaits mobiles",
+      "url": "https://www.data.gouv.fr/datasets/prix-des-forfaits-mobiles-sans-engagement-en-france-barometre-mensuel",
+      "auteur": "Moussa Gaye, CompareTelecom, jeu de données publié sur data.gouv.fr",
+      "date": "2026-12-13"
+    },
+    {
+      "titre": "Résultats et méthode du relevé de décembre",
+      "url": "https://comparetelecom.net/etudes/barometre-prix-forfaits-mobiles",
+      "auteur": "CompareTelecom",
+      "date": "2026-12-13"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Les prix des forfaits ont-ils augmenté depuis novembre ?",
+      "reponse": "Le relevé consulté porte sur le 13 décembre. Une comparaison suppose une autre collecte au même périmètre."
+    }
+  ],
+  "tweet": "Un relevé du 13 décembre compare 92 offres mobiles sans engagement en France métropolitaine. Il donne le prix de départ, les hausses après promotion et les frais de carte SIM pour distinguer le tarif affiché du coût sur deux ans.",
+  "tweetEn": "A December 13 survey covered 92 mobile plans without a minimum term in metropolitan France. It records introductory prices, later price increases and SIM fees to help distinguish the advertised price from the cost over two years.",
+  "tweetLong": "Une photo de 92 offres\n\nLe comparateur CompareTelecom a relevé le 13 décembre les prix de 92 forfaits de 15 opérateurs, sans engagement et destinés à une nouvelle ligne. Son fichier est publié sur data.gouv.fr, avec le prix de chaque offre. Le relevé couvre la France métropolitaine, et le comparateur a retenu 66 offres de 13 opérateurs pour ses calculs.\n\nC’est un relevé des offres accessibles à la date de collecte, telles qu’elles apparaissaient à un nouveau client. Les prix observés ne disent donc pas combien paient les clients déjà en contrat, et les réductions réservées aux abonnés d’une box internet ainsi que certains avantages liés aux cartes de fidélité sont écartés.\n\nLe tableau indique aussi le réseau utilisé et la quantité de données incluse en France et en Europe, ce qui permet de rapprocher des forfaits destinés à un même usage. Parmi les 66 offres retenues, 43 donnent accès à la 5G.\n\n━━━━━━━━━━\n\nUn premier prix qui peut changer\n\nDans le relevé, plusieurs opérateurs proposent 1 gigaoctet de données pour 1,99 euro par mois. Pour les forfaits de 100 à 150 gigaoctets, le prix médian, au milieu du classement, est de 9,99 euros, et le plus bas de ce groupe est de 8,99 euros.\n\nPlusieurs lignes du fichier portent aussi un tarif de départ plus bas que le tarif qui suit. Pour une offre de 120 gigaoctets, le comparateur a relevé 12,99 euros par mois pendant un an, puis 19,99 euros. C’est pourquoi le fichier recense le coût sur deux ans, où le tarif après promotion pèse autant de mois que le tarif de départ.\n\nLe tarif affiché par mois peut aussi laisser de côté le prix de la carte SIM ou de la mise en service. Le relevé trouve des frais allant de zéro à dix euros selon les offres renseignées. Pour certaines marques, l’auteur n’a pas trouvé le montant sur les pages lues, et le fichier permet de voir où les exploitants avaient donné un chiffre.\n\nÀ quantité égale, le réseau peut aussi changer le prix. Une offre de 30 gigaoctets d’un même opérateur apparaît à 5,99 euros sur un réseau, 6,99 euros sur un autre et 7,99 euros sur un troisième, et le tableau précise quel réseau correspond à chaque prix. Le détail compte quand deux annonces présentent le même volume de données.\n\n━━━━━━━━━━\n\nLes limites de la comparaison\n\nCompareTelecom a surtout relevé les prix sur les sites des opérateurs, et parfois chez des comparateurs publics quand la page d’une marque était difficile à lire. Il indique quelles lignes viennent de ces sources et écarte du calcul certains prix qu’il n’a pas pu recouper. Pour un autre opérateur, il a gardé des prix lus chez deux comparateurs qui concordaient.\n\nLe fichier complet garde également la trace des offres écartées des calculs, comme certaines formules vendues uniquement en magasin ou réservées aux moins de 18 ans. Les chiffres du relevé décrivent donc les offres qu’il retient. Le producteur prévoit un relevé chaque mois, et il faudra une autre collecte au même périmètre pour mesurer une éventuelle hausse ou baisse.\n\n━━━━━━━━━━\n\nComment on le sait\n\nLe relevé est publié avec le détail de ses colonnes sur data.gouv.fr. La note de méthode du producteur explique pourquoi 66 des 92 offres entrent dans les calculs. Elle donne la date des prix, les exclusions et les cas où le tarif a été lu ailleurs que sur le site d’un opérateur.",
+  "tweetLongEn": "CompareTelecom recorded prices for 92 mobile plans from 15 providers in metropolitan France on December 13. The dataset covers new lines without a minimum contract term. Its statistical calculations use 66 plans from 13 providers.\n\nFive brands in the survey offered 1 GB of data for EUR 1.99 a month. The median advertised monthly price for plans with 100 to 150 GB was EUR 9.99. Forty-three of the 66 plans included 5G.\n\nThe dataset separates introductory prices from later charges. One 120 GB offer cost EUR 12.99 a month for the first year and EUR 19.99 afterwards. Some plans also had a SIM or activation fee.\n\nThe survey is a snapshot of offers to new subscribers. The producer identifies data it had to obtain from comparison sites and explains which offers were excluded from the calculations."
+}
