@@ -1,188 +1,187 @@
 {
- "id": "saint-just-archange",
- "titre": "Saint-Just, l'archange de la Terreur",
- "chapeau": "Élu député à vingt-cinq ans, Saint-Just réclame la mort du roi, entre au gouvernement de la Terreur, fait tomber Danton et rêve de « bonheur » pour l'Europe. Le 27 juillet 1794, on l'empêche de parler. Ses discours et le journal officiel de l'époque racontent son histoire, sur fond de Révolution.",
- "annee": 1794,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_%281767-1794%29%2C_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg/960px-Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_%281767-1794%29%2C_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_(1767-1794),_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg",
-  "credit": "Anonyme, Portrait de Louis-Antoine de Saint-Just, fin du XVIIIe siècle, musée Carnavalet, Paris (P859)",
-  "licence": "Domaine public",
-  "alt": "Portrait peint d'un jeune homme aux cheveux châtains mi-longs, cravate blanche nouée en gros nœud, manteau sombre à boutons dorés, sur fond gris."
- },
- "methode": "Les faits du récit viennent de sept documents d'époque lus : une lettre et trois discours de Saint-Just dans l'édition Vellay (1908) sur Wikisource, et trois numéros du Moniteur universel (mars et juillet 1794) sur Gallica. Le contexte général (Révolution, Convention, Terreur, Fleurus) s'appuie sur des connaissances de référence bien établies. Les notes de l'éditeur de 1908 sont signalées comme telles, et le surnom d'« archange » est présenté comme une invention postérieure.",
- "sections": [
-  {
-   "titre": "Louis-Antoine de Saint-Just, poète de province, est élu député à vingt-cinq ans",
-   "paragraphes": [
-    "Louis-Antoine de Saint-Just naquit en 1767 à Decize, dans la Nièvre, et grandit à Blérancourt, un bourg de l'Aisne. Fils d'un officier, il étudia le droit. À vingt-deux ans, il publia un long poème satirique et assez leste, Organt, qui ne lui valut aucune gloire.",
-    "En 1790, il écrivit à Camille Desmoulins, journaliste parisien célèbre, originaire de la même région, pour lui raconter une assemblée locale où il avait été admis malgré sa minorité : il n'avait pas encore vingt-cinq ans, l'âge requis pour voter et être élu. Dans la même lettre, il décrivait une scène digne du théâtre, avec des paysans venus le chercher, et lui qui coupait d'un coup de baguette la tête d'une fougère devant le château d'un comte, comme Tarquin, un roi de la Rome antique. Il signa : gloire, paix, et rage patriotique.",
-    "Saint-Just admirait Robespierre, avocat d'Arras et grande figure des Montagnards, et il devint son plus proche allié. Georges Danton, orateur puissant et jovial, était l'autre géant de la Révolution, et il deviendrait la victime de Saint-Just. Le 10 août 1792, les Parisiens prirent d'assaut les Tuileries et enfermèrent le monarque, puis une Convention proclama la République en septembre. L'Aisne y élut Saint-Just, qui venait d'avoir vingt-cinq ans et fut l'un des plus jeunes députés."
-   ]
+  "id": "saint-just-archange",
+  "titre": "Saint-Just, l'archange de la Terreur",
+  "chapeau": "Élu député à vingt-cinq ans, Saint-Just réclame la mort du roi, entre au gouvernement de la Terreur, fait tomber Danton et rêve de « bonheur » pour l'Europe. Le 27 juillet 1794, on l'empêche de parler. Ses discours et le journal officiel de l'époque racontent son histoire.",
+  "annee": 1794,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_%281767-1794%29%2C_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg/960px-Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_%281767-1794%29%2C_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Anonymous_-_Portrait_de_Louis-Antoine_de_Saint-Just_(1767-1794),_homme_politique._-_P859_-_Mus%C3%A9e_Carnavalet.jpg",
+    "credit": "Anonyme, Portrait de Louis-Antoine de Saint-Just, fin du XVIIIe siècle, musée Carnavalet, Paris (P859)",
+    "licence": "Domaine public",
+    "alt": "Portrait peint d'un jeune homme aux cheveux châtains mi-longs, cravate blanche nouée en gros nœud, manteau sombre à boutons dorés, sur fond gris."
   },
-  {
-   "titre": "Saint-Just réclame la mort de Louis XVI : « On ne peut point régner innocemment »",
-   "paragraphes": [
-    "La Convention se demandait que faire de Louis XVI. Beaucoup voulaient un procès, avec des preuves, une défense et des lois, mais le 13 novembre 1792, Saint-Just prit la parole pour la première fois et balaya tout cela. Pour lui, le procès était un faux problème : un souverain ne se jugeait pas comme un citoyen, mais comme un ennemi étranger, un prisonnier de guerre.",
-    "Puis il lança la phrase qui ferait sa réputation : « On ne peut point régner innocemment. » Louis XVI devait mourir pour assurer le repos du peuple. Être roi était déjà un crime, quoi qu'on eût fait, et l'idée choquait et séduisait. Un journal, le Républicain, demanda aux patriotes d'imprimer la phrase partout et en gros caractères, et la Convention fit imprimer et distribuer le discours.",
-    "Louis XVI fut condamné et guillotiné le 21 janvier 1793. Le jeune député inconnu était devenu, en une journée, un orateur que tout Paris connaissait."
-   ]
-  },
-  {
-   "titre": "Au Comité de salut public, Saint-Just entre dans la Terreur",
-   "paragraphes": [
-    "Au printemps 1793, la République semblait perdue. Les armées étrangères avançaient, l'Ouest s'était soulevé en Vendée, des villes comme Lyon se révoltaient, et en juin, les Montagnards chassèrent les Girondins de la Convention. Pour gouverner dans l'urgence, la Convention créa un petit groupe aux pouvoirs immenses, le Comité de salut public, où une douzaine d'hommes dirigeaient la guerre, l'économie et la police. Saint-Just y entra en 1793, aux côtés de Robespierre.",
-    "C'était l'époque qu'on appellerait la Terreur. Des lois permettaient d'arrêter les suspects sur simple soupçon, et un tribunal révolutionnaire jugeait vite, souvent à mort. En province, un député envoyé en mission fit noyer des prisonniers dans la Loire, à Nantes. Saint-Just, lui, partit surtout aux armées. À l'automne 1793, le Comité l'envoya en Alsace, où l'armée du Rhin reculait devant les Autrichiens, et il y imposa une discipline brutale aux officiers comme aux habitants de Strasbourg. Puis il passa à l'armée du Nord et fit la navette entre le front et Paris."
-   ]
-  },
-  {
-   "titre": "Saint-Just promet le bonheur à l'Europe avec les biens des ennemis de la Révolution",
-   "paragraphes": [
-    "Au début de 1794, Saint-Just présenta à la Convention des lois parmi les plus radicales de la Révolution, les décrets de ventôse, du nom d'un mois du nouveau calendrier républicain. Le principe : prendre les biens des ennemis de la Révolution emprisonnés pour les donner aux patriotes pauvres. Le 3 mars, il expliqua comment appliquer la loi : chaque commune devait dresser la liste de ses patriotes indigents, avec leurs noms, leur âge, leur métier et le nombre de leurs enfants.",
-    "Il voulait aussi que l'exemple français se répande, et que l'Europe apprenne que la France ne voulait plus ni malheureux ni oppresseur sur son territoire. Puis vint sa formule la plus célèbre : « Le bonheur est une idée neuve en Europe. » La phrase avait un revers, car le bonheur des uns devait être payé avec les biens des autres. Le même discours invitait à hâter la marche de la révolution, mais dans la pratique, ces décrets ne furent presque pas appliqués."
-   ]
-  },
-  {
-   "titre": "Saint-Just accuse Danton et Camille Desmoulins, son vieux correspondant",
-   "paragraphes": [
-    "Au printemps 1794, la Révolution se dévorait elle-même. Le Comité fit d'abord tomber l'aile la plus extrême, guillotinée en mars, puis vint le tour des Indulgents, qui réclamaient la fin de la Terreur : Danton et Camille Desmoulins, le vieux correspondant de Saint-Just.",
-    "Le 31 mars, à six heures du matin, Danton et ses amis furent arrêtés. Le jour même, Saint-Just lut à la Convention le rapport qui les accusait, rédigé en quelques heures à partir de notes fournies par Robespierre. Il l'ouvrit sur une phrase qui sonnait comme un avertissement : la révolution était dans le peuple, non dans la renommée de quelques personnages. Il accusa Danton d'avoir comploté avec tous les traîtres de la Révolution, et s'adressa directement à l'absent pour lui annoncer qu'il répondrait à la justice inévitable, inflexible.",
-    "La Convention vota le décret à l'unanimité, et Danton et Desmoulins furent guillotinés le 5 avril. Quatre ans plus tôt, Saint-Just terminait sa lettre à Desmoulins par un adieu à son cher ami."
-   ]
-  },
-  {
-   "titre": "Le 9 thermidor, Tallien interrompt Saint-Just, qui se tait jusqu'à la guillotine",
-   "paragraphes": [
-    "Le 26 juin 1794, la victoire de Fleurus éloigna la menace d'invasion. Pourtant, la Terreur continua : à Paris, en juin et juillet, les exécutions atteignirent des records, et fin juillet, beaucoup de députés se croyaient sur la prochaine liste de Robespierre. Le 26 juillet, Robespierre prononça un discours menaçant, sans donner de noms.",
-    "Cette nuit-là, Saint-Just écrivit le sien. Il devait le montrer d'abord à ses collègues du Comité, mais il ne le fit pas : il leur envoya seulement un message, où il disait qu'ils avaient flétri son cœur et qu'il allait l'ouvrir à la Convention. Le 27 juillet, vers midi, soit le 9 thermidor de l'an II, il monta à la tribune, qu'il évoquait lui-même comme une possible Roche Tarpéienne, la falaise de Rome d'où l'on précipitait les traîtres. Il commença par dire qu'il n'appartenait à aucune faction et qu'il les combattrait toutes.",
-    "Il n'alla pas plus loin : Tallien l'interrompit. Saint-Just ne descendit pas de la tribune, et resta là, sans un mot, pendant que l'assemblée votait son arrestation. Le soir, elle décréta aussi celle de Robespierre, de son frère et de leurs amis, dont Philippe Le Bas. Les prisonniers furent libérés dans la soirée par la Commune de Paris, restée fidèle à Robespierre, et se retrouvèrent à l'Hôtel de Ville, mais la Convention mit les fuyards hors la loi, ce qui permettait de les exécuter sans procès.",
-    "Dans la nuit, des troupes fidèles à l'assemblée entrèrent dans l'Hôtel de Ville. Le Bas se tua d'un coup de pistolet, un autre Montagnard, paralysé, se blessa en tombant, et le frère de Robespierre se jeta par une fenêtre. Robespierre fut blessé, et Saint-Just fut arrêté sur place, avec ceux qui restaient à l'Hôtel de Ville.",
-    "Le 28 juillet 1794 au soir, Saint-Just fut guillotiné avec Robespierre et une vingtaine de leurs partisans. Il avait vingt-six ans. Sa chute mit fin à la Terreur, et Tallien et ses alliés prirent le pouvoir. Il resta de lui des formules célèbres, un rapport qui avait envoyé Danton à l'échafaud, et un mythe : au XIXe siècle, historiens et écrivains firent de lui un personnage de légende, beau, pur et glacial, qu'on surnomma l'archange de la Révolution. Ce surnom ne venait pas de son temps."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Les discours de Saint-Just sont connus par leur impression officielle et par le Moniteur, le journal qui publiait les débats de la Convention. L'édition de ses œuvres par Charles Vellay, en 1908, les rassemble avec de courtes notes. Ces notes sont d'un éditeur du XXe siècle, pas d'un témoin.",
-    "Le récit du 9 thermidor vient du Moniteur, publié deux jours après la séance par le camp des vainqueurs. Il raconte la chute de leurs adversaires, pas la version des vaincus. Le discours de Saint-Just n'a jamais été entendu en entier : on ne le connaît que par sa version imprimée ensuite.",
-    "Plusieurs points restent sans réponse : ce que Saint-Just a fait exactement à l'Hôtel de Ville, ses derniers mots, la part réelle de Robespierre dans le rapport contre Danton. Son fameux silence à la tribune repose sur la note de l'éditeur, non sur un témoin direct.",
-    "Ce que le récit ne détaille pas : il signe sa lettre à Desmoulins « gloire, paix, et rage patriotique » et dit avoir été admis à l'assemblée locale « malgré ma minorité » ; Saint-Just dit que Louis XVI « doit être jugé comme un ennemi étranger » et le compare à un « étranger prisonnier de guerre » ; il dit que le roi « doit mourir pour assurer le repos du peuple » ; le Républicain demande d'imprimer la phrase « partout et en gros caractères » ; en mars 1794, il dit : « Que l'Europe apprenne que vous ne voulez plus un malheureux, ni un oppresseur sur le territoire français », puis invite à « hâter la marche de la révolution » ; le rapport contre Danton s'ouvre sur : « La révolution est dans le peuple et non point dans la renommée de quelques personnages » ; il y lance : « Danton, tu répondras à la justice inévitable, inflexible » ; Saint-Just terminait sa lettre de 1790 par « Adieu, mon cher Desmoulins » ; son message du 26 juillet dit : « Vous avez flétri mon cœur ; je vais l'ouvrir à la Convention » ; son discours commence par : « Je ne suis d'aucune faction ; je les combattrai toutes »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Ce qui suit a été déduit logiquement pour écrire le récit : chaque point est une hypothèse, avec son raisonnement et ses appuis.",
-    "– Le surnom d'« archange » est une invention du XIXe siècle, bâtie sur l'image d'un jeune homme pur et implacable. Raisonnement : aucun texte de l'époque ne l'emploie, et l'image d'un ange guerrier convient à ce que les écrivains romantiques aimaient chez lui. Appuis : l'âge de sa mort, sa réputation de froideur et le silence des textes de l'époque.\n– Saint-Just a envoyé un message de rupture à ses collègues du Comité et est resté silencieux à la tribune. Raisonnement : ces deux gestes sont cohérents avec un orateur interrompu qui sait que sa cause est perdue. Appuis : l'interruption par Tallien et le discours qu'il n'a pas montré d'abord au Comité.\n– Le rapport contre Danton repose sur des notes de Robespierre. Raisonnement : un texte aussi long, écrit entre l'arrestation et la lecture, ne peut pas être composé de zéro en quelques heures. Appuis : l'heure de l'arrestation, la lecture le jour même et le rôle de Robespierre dans l'affaire.\n– Saint-Just est envoyé en Alsace en mission par le Comité pour remettre l'armée du Rhin en ordre. Raisonnement : le Comité gouverne la guerre et les députés en mission sont son moyen d'action sur le terrain. Appuis : l'état de l'armée du Rhin à l'automne 1793 et la discipline qu'il impose.\n– Saint-Just est saisi vivant et valide à l'Hôtel de Ville, sans suicide ni fuite. Raisonnement : on le guillotine le lendemain avec les autres, ce qui suppose qu'il est resté en état de l'être. Appuis : l'exécution du 28 juillet et la formule selon laquelle il « a été saisi ».\n– Le compte rendu des vainqueurs est fiable pour les faits simples, comme l'interruption par Tallien. Raisonnement : un journal ne peut guère inventer un fait que toute l'assemblée a vu. Appuis : la présence de tous les députés à la séance et le caractère partisan, mais public, du journal.\n– Le cadre général est exact tel qu'il est donné. Raisonnement : ces faits sont bien établis et servent seulement à situer l'histoire. Appuis : leur place dans les ouvrages de référence."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Lettre à Camille Desmoulins (Œuvres complètes de Saint-Just, éd. Ch. Vellay, t. I, 1908, p. 220)",
-   "auteur": "Saint-Just",
-   "date": "1790",
-   "bibliotheque": "Wikisource",
-   "cote": "Œuvres complètes de Saint-Just/2/II",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Saint-Just/2/II"
-  },
-  {
-   "titre": "Discours concernant le jugement de Louis XVI (éd. Vellay, t. I, p. 364-372)",
-   "auteur": "Saint-Just",
-   "date": "13 novembre 1792",
-   "bibliotheque": "Wikisource",
-   "cote": "Œuvres complètes de Saint-Just/3/III",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Saint-Just/3/III"
-  },
-  {
-   "titre": "Gazette nationale ou le Moniteur universel, 14 ventôse an II (séance du 13 ventôse, rapport de Saint-Just)",
-   "auteur": "Moniteur universel",
-   "date": "4 mars 1794",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k4412607m, p. 4",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4412607m/f4.item"
-  },
-  {
-   "titre": "Rapport sur la conjuration ourdie pour obtenir un changement de dynastie, et contre Danton (éd. Vellay, t. II, p. 305-332)",
-   "auteur": "Saint-Just",
-   "date": "31 mars 1794 (11 germinal an II)",
-   "bibliotheque": "Wikisource",
-   "cote": "Œuvres complètes de Saint-Just/5/XIV",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Saint-Just/5/XIV"
-  },
-  {
-   "titre": "Discours pour la défense de Robespierre (éd. Vellay, t. II, partie « Du 10 messidor au 9 thermidor »)",
-   "auteur": "Saint-Just",
-   "date": "9 thermidor an II (27 juillet 1794)",
-   "bibliotheque": "Wikisource",
-   "cote": "Œuvres complètes de Saint-Just/6",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Saint-Just/6"
-  },
-  {
-   "titre": "Gazette nationale ou le Moniteur universel, 11 thermidor an II (séance du 9 thermidor)",
-   "auteur": "Moniteur universel",
-   "date": "29 juillet 1794",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k44127536, p. 2",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k44127536/f2.item"
-  },
-  {
-   "titre": "Gazette nationale ou le Moniteur universel, 12 thermidor an II (rapport sur la nuit du 9 au 10 thermidor)",
-   "auteur": "Moniteur universel",
-   "date": "30 juillet 1794",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k4412754m, p. 5",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4412754m/f5.item"
-  }
- ],
- "inconnus": [
-  {
-   "question": "D'où vient le surnom d'« archange » donné à Saint-Just ?",
-   "reponse": "Le surnom n'existe pas de son vivant. Il naît au XIXe siècle, chez les historiens et les écrivains que fascinent sa jeunesse, sa beauté supposée et sa froideur. L'archange est l'ange guerrier qui terrasse : l'image convient à un jeune homme implacable, mort à vingt-six ans.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Saint-Just a-t-il vraiment envoyé le message « Vous avez flétri mon cœur » et est-il resté silencieux à la tribune ?",
-   "reponse": "Aucun témoin direct n'est lu pour ces deux détails. Ils sont cohérents avec les faits connus : un orateur interrompu par Tallien, qui se sait attaqué et qui ne peut plus parler, peut rester à la tribune sans un mot. Le message est celui d'un homme qui a rompu avec ses collègues du Comité avant le discours.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quelle part Robespierre a-t-il eue dans le rapport contre Danton ?",
-   "reponse": "Une part essentielle, au moins pour la matière. Danton est arrêté à six heures du matin et le rapport est lu le jour même : Saint-Just n'a que quelques heures. Il a donc écrit à partir de notes fournies par Robespierre, qui conduit l'affaire.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Que faisait exactement Saint-Just en mission en Alsace et à l'armée du Rhin en 1793 ?",
-   "reponse": "Il y est envoyé par le Comité de salut public pour rétablir l'ordre et la discipline d'une armée qui recule. C'est la manière dont le Comité gouverne alors : des membres ou des députés partent en mission avec de grands pouvoirs. Les détails restent hors du récit.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Comment Saint-Just est-il arrêté à l'Hôtel de Ville dans la nuit du 9 au 10 thermidor ?",
-   "reponse": "Il est arrêté sur place, avec les autres partisans de Robespierre restés à l'Hôtel de Ville, quand les troupes de la Convention y entrent. Il ne se tue pas et ne s'enfuit pas : il est saisi, ce qui lui permettra d'être guillotiné le lendemain avec les autres.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Peut-on se fier au compte rendu du journal officiel sur le 9 thermidor, publié par les vainqueurs et très dégradé à la lecture ?",
-   "reponse": "Pour l'essentiel, oui. Le récit s'en tient à ce que le compte rendu dit sans ambiguïté : Saint-Just est interrompu par Tallien. Les passages obscurs, comme l'attribution d'une phrase sur le « rideau », sont laissés de côté.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Le cadre général du récit (naissance, élection, Comité, Fleurus, exécution du 28 juillet, décrets de ventôse peu appliqués) est-il aussi sûr que les discours ?",
-   "reponse": "Pour l'essentiel, oui. Ce cadre est connu par ailleurs et le récit n'en tire aucune conclusion nouvelle.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | Saint-Just, 25 ans en 1792 : « On ne peut régner innocemment ». Membre du Comité de salut public, il accuse Danton, rêve du « bonheur » pour l'Europe. Le 27 juillet 1794, on l'empêche de parler. Guillotiné le lendemain, à 26 ans.",
- "tweetEn": "🏛️ HISTORY | At 25, Saint-Just told France's revolutionary assembly that no king can reign innocently. Two years later he helped send Danton to the guillotine. On July 27, 1794, he was shouted down mid-speech. He was beheaded the next day, aged 26.",
- "tweetLong": "Louis-Antoine de Saint-Just naît en 1767, à Decize, dans la Nièvre, et grandit à Blérancourt, dans l'Aisne. Élu à la Convention à vingt-cinq ans, il devient en deux ans l'un des hommes les plus puissants et les plus craints de la Révolution française.\n\n━━━━━━━━━━\n\nUN POÈTE DE PROVINCE\n\nIl publie un poème satirique qui ne lui vaut aucune gloire. En 1790, il écrit à Camille Desmoulins : il a été admis dans une assemblée « malgré ma minorité ». Il signe « gloire, paix, et rage patriotique ». Devant un château, il coupe la tête d'une fougère « comme Tarquin ».\n\nLe 10 août 1792, Paris prend les Tuileries, et le roi est enfermé. En septembre, l'Aisne l'élit à la Convention. Il vient d'avoir vingt-cinq ans.\n\n━━━━━━━━━━\n\n« ON NE PEUT POINT RÉGNER INNOCEMMENT »\n\nLe 13 novembre 1792, il parle pour la première fois. Pas de procès : « Louis XVI doit être jugé comme un ennemi étranger ». Puis la phrase qui le rend célèbre : « On ne peut point régner innocemment ».\n\nLe roi est guillotiné le 21 janvier 1793. Le député inconnu est devenu en une journée un orateur que tout Paris connaît.\n\n━━━━━━━━━━\n\nLA TERREUR\n\n1793 : invasion, Vendée, villes révoltées. Saint-Just entre au Comité de salut public, aux côtés de Robespierre.\n\nÀ Nantes, un député fait noyer des prisonniers dans la Loire. Saint-Just, lui, court aux armées et impose une discipline brutale, notamment à Strasbourg.\n\n━━━━━━━━━━\n\n« LE BONHEUR EST UNE IDÉE NEUVE »\n\nDébut 1794, il fait voter les décrets de ventôse : prendre les biens des ennemis emprisonnés pour les donner aux patriotes pauvres. Le 3 mars, selon le Moniteur, chaque commune doit dresser la liste de ses « patriotes indigents ».\n\nIl lance : « Le bonheur est une idée neuve en Europe ». Le bonheur des uns doit être payé par les biens des autres, et ces décrets ne seront presque pas appliqués.\n\n━━━━━━━━━\n\nL'HOMME QUI ACCUSE DANTON\n\nAvril 1794 : la Révolution se dévore elle-même. Le 31 mars, Danton et ses amis sont arrêtés.\n\nLe jour même, Saint-Just lit le rapport qui les accuse : « Danton, tu répondras à la justice inévitable, inflexible ». Le décret passe à l'unanimité. Danton et Desmoulins sont guillotinés le 5 avril 1794.\n\n━━━━━━━━━━\n\nLE 9 THERMIDOR\n\nLe 26 juin, la victoire de Fleurus éloigne l'invasion. Pourtant, à Paris, les exécutions battent des records et la Terreur continue.\n\nLe 26 juillet, Robespierre menace sans nommer personne. Saint-Just écrit son propre discours, qu'il ne montre pas à ses collègues du Comité. « Je ne suis d'aucune faction ; je les combattrai toutes. »\n\nLe 27 juillet, vers midi, il monte à la tribune. Il est « interrompu par Tallien ». Selon l'éditeur de ses œuvres, il reste là, sans un mot, pendant que l'assemblée vote son arrestation. Tallien demande « que le rideau soit entièrement déchiré ». La salle applaudit. Le soir, l'assemblée décrète l'arrestation de Robespierre, de son frère, de Saint-Just et de leurs amis.\n\n━━━━━━━━━━\n\nLA DERNIÈRE NUIT\n\nLa Commune libère les prisonniers, qui se réfugient à l'Hôtel de Ville. La Convention les met « hors la loi ». Dans la nuit, les troupes fidèles à l'assemblée entrent dans l'Hôtel de Ville. Le Bas se tue d'un coup de pistolet. Robespierre est blessé. Saint-Just, lui, « a été saisi ».\n\nLe 28 juillet au soir, il est guillotiné avec Robespierre. Il avait vingt-six ans.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nSa chute met fin à la Terreur. Restent des formules célèbres, un rapport qui a envoyé Danton à l'échafaud, et un mythe. Au XIXe siècle, on le surnomme l'« archange ». Ce surnom ne vient pas de son temps.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nSes discours viennent de leur impression officielle et du Moniteur, réunis en 1908 par l'éditeur Charles Vellay. Le récit du 9 thermidor vient du camp des vainqueurs. Son célèbre silence à la tribune repose sur la note d'un éditeur, pas sur un témoin direct.\n\nSources : Saint-Just, lettre à Desmoulins (1790), discours sur Louis XVI (1792), rapport contre Danton (1794), discours du 9 thermidor (1794) · Gazette nationale ou le Moniteur universel, 4 mars, 29 et 30 juillet 1794.\nImage : anonyme, Portrait de Louis-Antoine de Saint-Just, fin du XVIIIe siècle, musée Carnavalet (domaine public).",
- "tweetLongEn": "Louis-Antoine de Saint-Just was born in 1767 at Decize, in the Nièvre. Elected to the Convention at twenty-five, he became within two years one of the most powerful and feared men of the French Revolution.\n\n━━━━━━━━━━\n\nA POET FROM THE PROVINCES\n\nRaised in the Aisne, he publishes a racy satirical poem that brings him no glory. In 1790 he writes to Camille Desmoulins: he was admitted to a local assembly \"despite my minority.\" He signs off \"glory, peace and patriotic rage.\" Outside a château he lops off a fern with his cane, \"like Tarquin.\"\n\nOn August 10, 1792, Paris storms the Tuileries. In September the Aisne elects him to the Convention. He has just turned twenty-five.\n\n━━━━━━━━━━\n\n\"NO ONE CAN REIGN INNOCENTLY\"\n\nOn November 13, 1792, he speaks for the first time. No trial, he says: Louis XVI \"must be judged as a foreign enemy.\" Then the line that makes him famous: \"One cannot reign innocently.\"\n\nThe king is guillotined on January 21, 1793. The unknown deputy has become a celebrity.\n\n━━━━━━━━━━\n\nTHE TERROR\n\n1793: invasion, the Vendée, cities in revolt. Saint-Just joins the Committee of Public Safety, alongside Robespierre.\n\nAt Nantes, a deputy has prisoners drowned in the Loire. Saint-Just, for his part, rides from army to army and imposes iron discipline.\n\n━━━━━━━━━━\n\n\"HAPPINESS IS A NEW IDEA\"\n\nEarly 1794 he pushes through the Ventôse decrees: seize the property of jailed enemies of the Revolution and give it to poor patriots.\n\nOn March 3, the official Moniteur reports, every commune must list its \"needy patriots.\" \"Let Europe learn that you no longer want a wretched man or an oppressor on French soil.\" And then: \"Happiness is a new idea in Europe.\"\n\nOne group's happiness is paid for with another's property. The decrees were hardly ever applied.\n\n━━━━━━━━━━\n\nTHE MAN WHO ACCUSED DANTON\n\nSpring 1794: the Revolution devours its own.\n\nOn March 31 Danton and his friends are arrested. That same day Saint-Just reads the report that accuses them: \"Danton, you will answer to justice, inevitable and inflexible.\" The decree passes unanimously. Danton and Desmoulins go to the guillotine on April 5.\n\n━━━━━━━━━━\n\n9 THERMIDOR\n\nOn June 26 the victory at Fleurus pushes the invasion back. Yet executions in Paris hit record levels.\n\nOn July 26 Robespierre threatens without naming names. Saint-Just writes his own speech and does not show it to the Committee. \"I belong to no faction; I will fight them all.\"\n\nOn July 27, around noon, he steps up to the rostrum. He is \"interrupted by Tallien.\" According to the editor, he stays there, silent, while the assembly votes his arrest. Tallien demands that \"the curtain be torn down entirely.\" The hall cheers. That evening the assembly orders the arrest of Robespierre, his brother, Saint-Just and their friends.\n\n━━━━━━━━━━\n\nTHE LAST NIGHT\n\nThe Paris Commune frees the prisoners, who take refuge at the Hôtel de Ville. The Convention declares them outlaws. In the night, troops break in. Le Bas shoots himself. Robespierre is wounded. As for Saint-Just, he \"was seized.\"\n\nOn the evening of July 28 he is guillotined alongside Robespierre. He was twenty-six.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nHis fall ends the Terror. What is left: famous one-liners, a report that sent Danton to the scaffold, and a myth. In the nineteenth century he is nicknamed the \"archangel\" of the Revolution. The nickname is not from his time.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nHis speeches survive in official prints and in the Moniteur, gathered in 1908 by the editor Charles Vellay. The account of 9 Thermidor comes from the winning side. His famous silence at the rostrum rests on the editor's note, not on an eyewitness.\n\nSources: Saint-Just, letter to Desmoulins (1790), speech on Louis XVI (1792), report against Danton (1794), 9 Thermidor speech (1794) · Gazette nationale ou le Moniteur universel, March 4, July 29 and 30, 1794.\nImage: anonymous, Portrait of Louis-Antoine de Saint-Just, late 18th century, Musée Carnavalet (public domain)."
+  "methode": "Les faits du récit viennent de sept documents d'époque lus : une lettre et trois discours de Saint-Just dans l'édition Vellay (1908) sur Wikisource, et trois numéros du Moniteur universel (mars et juillet 1794) sur Gallica. Le contexte général (Révolution, Convention, Terreur, Fleurus) s'appuie sur des connaissances de référence bien établies. Les notes de l'éditeur de 1908 sont signalées comme telles, et le surnom d'« archange » est présenté comme une invention postérieure.",
+  "sections": [
+    {
+      "titre": "Louis-Antoine de Saint-Just, poète de province, est élu député à vingt-cinq ans",
+      "paragraphes": [
+        "Louis-Antoine de Saint-Just naquit en 1767 à Decize, dans la Nièvre, et grandit à Blérancourt, dans l'Aisne. Fils d'un officier, il étudia le droit. À vingt-deux ans, il publia un long poème satirique et assez leste, Organt, qui ne lui valut aucune gloire.",
+        "En 1790, il écrivit à Camille Desmoulins, journaliste célèbre à Paris et originaire de la même région. Il lui racontait une assemblée locale où il avait été admis malgré sa minorité, lui qui n'avait pas encore vingt-cinq ans, l'âge qu'il fallait pour voter et être élu. Dans la même lettre, il décrivait une scène digne du théâtre. Des paysans étaient venus le chercher, et lui, devant le château d'un comte, coupait d'un coup de baguette la tête d'une fougère, comme le roi romain Tarquin. Il signa « gloire, paix, et rage patriotique ».",
+        "Saint-Just admirait Robespierre, la grande figure des Montagnards, et il devint son plus proche allié. Le 10 août 1792, les Parisiens prirent d'assaut les Tuileries et enfermèrent le monarque, puis une Convention proclama la République en septembre. L'Aisne y élut Saint-Just, qui venait d'avoir vingt-cinq ans et fut l'un des plus jeunes députés."
+      ]
+    },
+    {
+      "titre": "Saint-Just réclame la mort de Louis XVI : « On ne peut point régner innocemment »",
+      "paragraphes": [
+        "La Convention se demandait que faire de Louis XVI. Beaucoup voulaient un procès, avec des preuves, une défense et des lois. Le 13 novembre 1792, Saint-Just prit la parole pour la première fois et balaya tout cela. Pour lui, le procès était un faux problème. Un souverain devait être jugé comme un ennemi étranger, un prisonnier de guerre, et non comme un citoyen.",
+        "Puis il lança la phrase qui ferait sa réputation. « On ne peut point régner innocemment. » Louis XVI devait mourir pour assurer le repos du peuple. Être roi était déjà un crime, quoi qu'on eût fait, et l'idée choquait autant qu'elle séduisait. Un journal, le Républicain, demanda aux patriotes d'imprimer la phrase partout et en gros caractères, et la Convention fit imprimer et distribuer le discours.",
+        "Louis XVI fut condamné et guillotiné le 21 janvier 1793. En une journée, le jeune député inconnu était devenu un orateur connu de tout Paris."
+      ]
+    },
+    {
+      "titre": "Au Comité de salut public, Saint-Just entre dans la Terreur",
+      "paragraphes": [
+        "Au printemps 1793, la République semblait perdue. Les armées étrangères avançaient, l'Ouest s'était soulevé en Vendée, Lyon et d'autres villes se révoltaient, et en juin, les Montagnards chassèrent les Girondins de la Convention. Pour gouverner dans l'urgence, la Convention créa le Comité de salut public. Une douzaine d'hommes y avaient des pouvoirs immenses et dirigeaient la guerre, l'économie et la police. Saint-Just y entra à son tour, aux côtés de Robespierre.",
+        "C'était l'époque qu'on appellerait la Terreur. Des lois permettaient d'arrêter les suspects sur simple soupçon, et un tribunal révolutionnaire jugeait vite, souvent à mort. En province, un député envoyé en mission fit noyer des prisonniers dans la Loire, à Nantes. Saint-Just, lui, partit surtout aux armées. À l'automne 1793, le Comité l'envoya en Alsace, où l'armée du Rhin reculait devant les Autrichiens, et il y imposa une discipline brutale aux officiers comme aux habitants de Strasbourg. Puis il passa à l'armée du Nord et fit la navette entre le front et Paris."
+      ]
+    },
+    {
+      "titre": "Saint-Just promet le bonheur à l'Europe avec les biens des ennemis de la Révolution",
+      "paragraphes": [
+        "Au début de 1794, Saint-Just présenta à la Convention les décrets de ventôse, parmi les lois les plus radicales de la Révolution. Ils prenaient les biens des ennemis de la Révolution emprisonnés pour les donner aux patriotes pauvres. Le 3 mars, il expliqua comment appliquer la loi, et chaque commune devait dresser la liste de ses patriotes indigents, avec leurs noms, leur âge, leur métier et le nombre de leurs enfants.",
+        "Il voulait aussi que l'exemple français se répande, et que l'Europe apprenne que la France ne voulait plus ni malheureux ni oppresseur sur son territoire. Puis vint sa formule la plus célèbre. « Le bonheur est une idée neuve en Europe. » La phrase avait un revers, car le bonheur des uns devait être payé avec les biens des autres. Le même discours invitait à hâter la marche de la révolution, mais dans la pratique ces décrets ne furent presque pas appliqués."
+      ]
+    },
+    {
+      "titre": "Saint-Just accuse Danton et Camille Desmoulins, son vieux correspondant",
+      "paragraphes": [
+        "Au printemps 1794, la Révolution se dévorait elle-même. Le Comité fit d'abord tomber l'aile la plus extrême, guillotinée en mars. Puis vint le tour des Indulgents, qui réclamaient la fin de la Terreur. Le plus grand d'entre eux était Georges Danton, l'autre géant de la Révolution, et Camille Desmoulins, le vieux correspondant de Saint-Just, était avec lui.",
+        "Le 31 mars, à six heures du matin, Danton et ses amis furent arrêtés. Le jour même, Saint-Just lut à la Convention le rapport qui les accusait, rédigé en quelques heures à partir de notes fournies par Robespierre. Il l'ouvrit sur un avertissement, « La révolution est dans le peuple et non point dans la renommée de quelques personnages ». Il accusa Danton d'avoir comploté avec tous les traîtres de la Révolution, puis s'adressa directement à l'absent pour lui annoncer qu'il répondrait à la justice inévitable, inflexible.",
+        "La Convention vota le décret à l'unanimité, et Danton et Desmoulins furent guillotinés le 5 avril. Quatre ans plus tôt, Saint-Just terminait sa lettre à Desmoulins par un adieu à son cher ami."
+      ]
+    },
+    {
+      "titre": "Le 9 thermidor, Tallien interrompt Saint-Just, qui se tait jusqu'à la guillotine",
+      "paragraphes": [
+        "Le 26 juin 1794, la victoire de Fleurus éloigna la menace d'invasion, mais la Terreur continua et les exécutions atteignirent des records à Paris en juin et juillet. Fin juillet, beaucoup de députés se croyaient sur la prochaine liste de Robespierre, et le 26 juillet, celui-ci prononça un discours menaçant, sans donner de noms.",
+        "Cette nuit-là, Saint-Just écrivit le sien. Il devait le montrer d'abord à ses collègues du Comité, mais il ne le fit pas. Il leur envoya seulement un message, où il disait qu'ils avaient flétri son cœur et qu'il allait l'ouvrir à la Convention. Le 27 juillet, ce 9 thermidor de l'an II, il monta vers midi à la tribune, qu'il évoquait lui-même comme une possible Roche Tarpéienne, la falaise de Rome d'où l'on précipitait les traîtres. Il commença par dire qu'il n'appartenait à aucune faction et qu'il les combattrait toutes.",
+        "Tallien l'interrompit, et Saint-Just n'alla pas plus loin. Il ne descendit pas de la tribune et resta là, sans un mot, pendant que l'assemblée votait son arrestation. Le soir, elle décréta aussi celle de Robespierre, de son frère et de leurs amis, dont Philippe Le Bas. Dans la soirée, la Commune de Paris, restée fidèle à Robespierre, libéra les prisonniers, et tous se retrouvèrent à l'Hôtel de Ville. La Convention, elle, mit les fuyards hors la loi, ce qui permettait de les exécuter sans procès.",
+        "Dans la nuit, des troupes fidèles à l'assemblée entrèrent dans l'Hôtel de Ville. Le Bas se tua d'un coup de pistolet, un autre Montagnard, paralysé, se blessa en tombant, et le frère de Robespierre se jeta par une fenêtre. Robespierre fut blessé, et Saint-Just fut arrêté sur place, avec ceux qui restaient à l'Hôtel de Ville.",
+        "Le 28 juillet 1794 au soir, Saint-Just fut guillotiné avec Robespierre et une vingtaine de leurs partisans. Il avait vingt-six ans. Leur chute, à Robespierre et à lui, mit fin à la Terreur, et Tallien et ses alliés prirent le pouvoir. Il resta de lui des formules célèbres, un rapport qui avait envoyé Danton à l'échafaud, et un mythe. Au XIXe siècle, historiens et écrivains firent de lui un personnage de légende, beau, pur et glacial, qu'on surnomma l'archange de la Révolution. Ce surnom ne venait pas de son temps."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Les discours de Saint-Just sont connus par leur impression officielle et par le Moniteur, le journal qui publiait les débats de la Convention. L'édition de ses œuvres par Charles Vellay, en 1908, les rassemble avec de courtes notes. Ces notes sont d'un éditeur du XXe siècle, pas d'un témoin.",
+        "Le récit du 9 thermidor vient du Moniteur, publié deux jours après la séance par le camp des vainqueurs. Il raconte la chute de leurs adversaires, pas la version des vaincus. Le discours de Saint-Just n'a jamais été entendu en entier, et on ne le connaît que par sa version imprimée ensuite.",
+        "Plusieurs points restent sans réponse. On ignore ce que Saint-Just a fait exactement à l'Hôtel de Ville, quels furent ses derniers mots et quelle fut la part réelle de Robespierre dans le rapport contre Danton. Son fameux silence à la tribune repose sur la note de l'éditeur, non sur un témoin direct."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit : chaque point est une hypothèse, avec son raisonnement et ses appuis.",
+        "– Le surnom d'« archange » est une invention du XIXe siècle, bâtie sur l'image d'un jeune homme pur et implacable. Raisonnement : aucun texte de l'époque ne l'emploie, et l'image d'un ange guerrier convient à ce que les écrivains romantiques aimaient chez lui. Appuis : l'âge de sa mort, sa réputation de froideur et le silence des textes de l'époque.\n– Saint-Just a envoyé un message de rupture à ses collègues du Comité et est resté silencieux à la tribune. Raisonnement : ces deux gestes sont cohérents avec un orateur interrompu qui sait que sa cause est perdue. Appuis : l'interruption par Tallien et le discours qu'il n'a pas montré d'abord au Comité.\n– Le rapport contre Danton repose sur des notes de Robespierre. Raisonnement : un texte aussi long, écrit entre l'arrestation et la lecture, ne peut pas être composé de zéro en quelques heures. Appuis : l'heure de l'arrestation, la lecture le jour même et le rôle de Robespierre dans l'affaire.\n– Saint-Just est envoyé en Alsace en mission par le Comité pour remettre l'armée du Rhin en ordre. Raisonnement : le Comité gouverne la guerre et les députés en mission sont son moyen d'action sur le terrain. Appuis : l'état de l'armée du Rhin à l'automne 1793 et la discipline qu'il impose.\n– Saint-Just est saisi vivant et valide à l'Hôtel de Ville, sans suicide ni fuite. Raisonnement : on le guillotine le lendemain avec les autres, ce qui suppose qu'il est resté en état de l'être. Appuis : l'exécution du 28 juillet et la formule selon laquelle il « a été saisi ».\n– Le compte rendu des vainqueurs est fiable pour les faits simples, comme l'interruption par Tallien. Raisonnement : un journal ne peut guère inventer un fait que toute l'assemblée a vu. Appuis : la présence de tous les députés à la séance et le caractère partisan, mais public, du journal.\n– Le cadre général est exact tel qu'il est donné. Raisonnement : ces faits sont bien établis et servent seulement à situer l'histoire. Appuis : leur place dans les ouvrages de référence."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Lettre à Camille Desmoulins (Œuvres complètes de Saint-Just, éd. Ch. Vellay, t. I, 1908, p. 220)",
+      "auteur": "Saint-Just",
+      "date": "1790",
+      "bibliotheque": "Wikisource",
+      "cote": "Œuvres complètes de Saint-Just/2/II",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Saint-Just/2/II"
+    },
+    {
+      "titre": "Discours concernant le jugement de Louis XVI (éd. Vellay, t. I, p. 364-372)",
+      "auteur": "Saint-Just",
+      "date": "13 novembre 1792",
+      "bibliotheque": "Wikisource",
+      "cote": "Œuvres complètes de Saint-Just/3/III",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Saint-Just/3/III"
+    },
+    {
+      "titre": "Gazette nationale ou le Moniteur universel, 14 ventôse an II (séance du 13 ventôse, rapport de Saint-Just)",
+      "auteur": "Moniteur universel",
+      "date": "4 mars 1794",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k4412607m, p. 4",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4412607m/f4.item"
+    },
+    {
+      "titre": "Rapport sur la conjuration ourdie pour obtenir un changement de dynastie, et contre Danton (éd. Vellay, t. II, p. 305-332)",
+      "auteur": "Saint-Just",
+      "date": "31 mars 1794 (11 germinal an II)",
+      "bibliotheque": "Wikisource",
+      "cote": "Œuvres complètes de Saint-Just/5/XIV",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Saint-Just/5/XIV"
+    },
+    {
+      "titre": "Discours pour la défense de Robespierre (éd. Vellay, t. II, partie « Du 10 messidor au 9 thermidor »)",
+      "auteur": "Saint-Just",
+      "date": "9 thermidor an II (27 juillet 1794)",
+      "bibliotheque": "Wikisource",
+      "cote": "Œuvres complètes de Saint-Just/6",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_compl%C3%A8tes_de_Saint-Just/6"
+    },
+    {
+      "titre": "Gazette nationale ou le Moniteur universel, 11 thermidor an II (séance du 9 thermidor)",
+      "auteur": "Moniteur universel",
+      "date": "29 juillet 1794",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k44127536, p. 2",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k44127536/f2.item"
+    },
+    {
+      "titre": "Gazette nationale ou le Moniteur universel, 12 thermidor an II (rapport sur la nuit du 9 au 10 thermidor)",
+      "auteur": "Moniteur universel",
+      "date": "30 juillet 1794",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k4412754m, p. 5",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4412754m/f5.item"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "D'où vient le surnom d'« archange » donné à Saint-Just ?",
+      "reponse": "Le surnom n'existe pas de son vivant. Il naît au XIXe siècle, chez les historiens et les écrivains que fascinent sa jeunesse, sa beauté supposée et sa froideur. L'archange est l'ange guerrier qui terrasse : l'image convient à un jeune homme implacable, mort à vingt-six ans.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Saint-Just a-t-il vraiment envoyé le message « Vous avez flétri mon cœur » et est-il resté silencieux à la tribune ?",
+      "reponse": "Aucun témoin direct n'est lu pour ces deux détails. Ils sont cohérents avec les faits connus : un orateur interrompu par Tallien, qui se sait attaqué et qui ne peut plus parler, peut rester à la tribune sans un mot. Le message est celui d'un homme qui a rompu avec ses collègues du Comité avant le discours.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quelle part Robespierre a-t-il eue dans le rapport contre Danton ?",
+      "reponse": "Une part essentielle, au moins pour la matière. Danton est arrêté à six heures du matin et le rapport est lu le jour même : Saint-Just n'a que quelques heures. Il a donc écrit à partir de notes fournies par Robespierre, qui conduit l'affaire.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que faisait exactement Saint-Just en mission en Alsace et à l'armée du Rhin en 1793 ?",
+      "reponse": "Il y est envoyé par le Comité de salut public pour rétablir l'ordre et la discipline d'une armée qui recule. C'est la manière dont le Comité gouverne alors : des membres ou des députés partent en mission avec de grands pouvoirs. Les détails restent hors du récit.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Comment Saint-Just est-il arrêté à l'Hôtel de Ville dans la nuit du 9 au 10 thermidor ?",
+      "reponse": "Il est arrêté sur place, avec les autres partisans de Robespierre restés à l'Hôtel de Ville, quand les troupes de la Convention y entrent. Il ne se tue pas et ne s'enfuit pas : il est saisi, ce qui lui permettra d'être guillotiné le lendemain avec les autres.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Peut-on se fier au compte rendu du journal officiel sur le 9 thermidor, publié par les vainqueurs et très dégradé à la lecture ?",
+      "reponse": "Pour l'essentiel, oui. Le récit s'en tient à ce que le compte rendu dit sans ambiguïté : Saint-Just est interrompu par Tallien. Les passages obscurs, comme l'attribution d'une phrase sur le « rideau », sont laissés de côté.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Le cadre général du récit (naissance, élection, Comité, Fleurus, exécution du 28 juillet, décrets de ventôse peu appliqués) est-il aussi sûr que les discours ?",
+      "reponse": "Pour l'essentiel, oui. Ce cadre est connu par ailleurs et le récit n'en tire aucune conclusion nouvelle.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Saint-Just, 25 ans en 1792 : « On ne peut point régner innocemment ». Membre du Comité de salut public, il accuse Danton, rêve du « bonheur » pour l'Europe. Le 27 juillet 1794, on l'empêche de parler. Guillotiné le lendemain, à 26 ans.",
+  "tweetEn": "🏛️ HISTORY | At 25, Saint-Just told France's revolutionary assembly that no king can reign innocently. Two years later he helped send Danton to the guillotine. On July 27, 1794, he was shouted down mid-speech. He was beheaded the next day, aged 26.",
+  "tweetLong": "Louis-Antoine de Saint-Just naît en 1767, à Decize, dans la Nièvre, et grandit à Blérancourt, dans l'Aisne. Élu à la Convention à vingt-cinq ans, il devient en deux ans l'un des hommes les plus puissants et les plus craints de la Révolution française.\n\n━━━━━━━━━━\n\nUN POÈTE DE PROVINCE\n\nIl publie un long poème satirique qui ne lui vaut aucune gloire. En 1790, il écrit à Camille Desmoulins, journaliste célèbre à Paris, pour lui raconter qu'il a été admis dans une assemblée locale malgré sa minorité. Il signe « gloire, paix, et rage patriotique ». Devant le château d'un comte, il coupe d'un coup de baguette la tête d'une fougère, comme le roi romain Tarquin.\n\nLe 10 août 1792, les Parisiens prennent d'assaut les Tuileries et enferment le roi. En septembre, l'Aisne élit Saint-Just à la Convention. Il vient d'avoir vingt-cinq ans.\n\n━━━━━━━━━━\n\n« ON NE PEUT POINT RÉGNER INNOCEMMENT »\n\nLa Convention se demande que faire de Louis XVI, et beaucoup veulent un procès. Le 13 novembre 1792, Saint-Just prend la parole pour la première fois et balaie tout cela. Pour lui, un souverain doit être jugé comme un ennemi étranger, un prisonnier de guerre, et non comme un citoyen. Puis il lance la phrase qui le rendra célèbre. « On ne peut point régner innocemment. »\n\nLouis XVI est guillotiné le 21 janvier 1793. Le jeune député inconnu est devenu, en une journée, un orateur que tout Paris connaît.\n\n━━━━━━━━━━\n\nLA TERREUR\n\nAu printemps 1793, la République semble perdue. Les armées étrangères avancent, la Vendée se soulève, des villes se révoltent. Saint-Just entre au Comité de salut public, aux côtés de Robespierre.\n\nÀ Nantes, un député envoyé en mission fait noyer des prisonniers dans la Loire. Saint-Just, lui, part surtout aux armées, et il impose en Alsace une discipline brutale aux officiers comme aux habitants de Strasbourg.\n\n━━━━━━━━━━\n\n« LE BONHEUR EST UNE IDÉE NEUVE »\n\nDébut 1794, Saint-Just présente les décrets de ventôse, qui prennent les biens des ennemis emprisonnés de la Révolution pour les donner aux patriotes pauvres. Le 3 mars, il explique comment les appliquer, et chaque commune doit dresser la liste de ses patriotes indigents.\n\nIl veut que l'Europe apprenne que la France ne veut plus ni malheureux ni oppresseur sur son territoire. Puis vient sa formule la plus célèbre. « Le bonheur est une idée neuve en Europe. » Le bonheur des uns doit être payé avec les biens des autres, et ces décrets ne seront presque pas appliqués.\n\n━━━━━━━━━━\n\nL'HOMME QUI ACCUSE DANTON\n\nAu printemps 1794, la Révolution se dévore elle-même. Le Comité fait tomber l'aile la plus extrême, puis s'en prend aux Indulgents, qui réclament la fin de la Terreur, avec Georges Danton et Camille Desmoulins.\n\nLe 31 mars, Danton et ses amis sont arrêtés. Le jour même, Saint-Just lit à la Convention le rapport qui les accuse, rédigé en quelques heures à partir de notes de Robespierre. Il s'adresse à l'absent pour lui annoncer qu'il répondra à la justice inévitable, inflexible. La Convention vote le décret à l'unanimité, et Danton et Desmoulins sont guillotinés le 5 avril.\n\n━━━━━━━━━━\n\nLE 9 THERMIDOR\n\nLe 26 juin 1794, la victoire de Fleurus éloigne la menace d'invasion, mais à Paris les exécutions battent des records et la Terreur continue. Le 26 juillet, Robespierre prononce un discours menaçant, sans donner de noms.\n\nCette nuit-là, Saint-Just écrit le sien. Il devait le montrer d'abord à ses collègues du Comité, mais il ne le fait pas. Il leur envoie seulement un message, où il dit qu'ils ont flétri son cœur et qu'il va l'ouvrir à la Convention.\n\nLe 27 juillet, vers midi, il monte à la tribune et commence par dire qu'il n'appartient à aucune faction et qu'il les combattra toutes. Il n'ira pas plus loin, car Tallien l'interrompt. Saint-Just reste là, sans un mot, pendant que l'assemblée vote son arrestation. Le soir, elle décrète aussi celle de Robespierre, de son frère et de leurs amis.\n\n━━━━━━━━━━\n\nLA DERNIÈRE NUIT\n\nLa Commune de Paris libère les prisonniers, qui se retrouvent à l'Hôtel de Ville, mais la Convention met les fuyards hors la loi. Dans la nuit, des troupes fidèles à l'assemblée entrent dans l'Hôtel de Ville. Le Bas se tue d'un coup de pistolet, le frère de Robespierre se jette par une fenêtre et Robespierre est blessé. Saint-Just est arrêté sur place.\n\nLe 28 juillet au soir, il est guillotiné avec Robespierre et une vingtaine de leurs partisans. Il avait vingt-six ans.\n\n━━━━━━━━━━\n\nCE QU'IL EN RESTE\n\nLeur chute, à Robespierre et à lui, met fin à la Terreur, et Tallien et ses alliés prennent le pouvoir. Restent des formules célèbres, un rapport qui a envoyé Danton à l'échafaud, et un mythe. Au XIXe siècle, historiens et écrivains font de lui un personnage de légende, beau, pur et glacial, qu'on surnomme l'archange de la Révolution. Ce surnom ne vient pas de son temps.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nSes discours viennent de leur impression officielle et du Moniteur, réunis en 1908 par l'éditeur Charles Vellay. Le récit du 9 thermidor vient du camp des vainqueurs. Son célèbre silence à la tribune repose sur la note d'un éditeur, pas sur un témoin direct.\n\nSources : Saint-Just, lettre à Desmoulins (1790), discours sur Louis XVI (1792), rapport contre Danton (1794), discours du 9 thermidor (1794) · Gazette nationale ou le Moniteur universel, 4 mars, 29 et 30 juillet 1794.\nImage : anonyme, Portrait de Louis-Antoine de Saint-Just, fin du XVIIIe siècle, musée Carnavalet (domaine public).",
+  "tweetLongEn": "Louis-Antoine de Saint-Just was born in 1767 at Decize, in the Nièvre. Elected to the Convention at twenty-five, he became within two years one of the most powerful and feared men of the French Revolution.\n\n━━━━━━━━━━\n\nA PROVINCIAL POET\n\nHe publishes a long satirical poem that brings him no glory. In 1790 he writes to Camille Desmoulins, a famous journalist in Paris, to tell him he has been admitted to a local assembly despite being under age. He signs \"glory, peace and patriotic rage.\" Outside a count's château he lops the head off a fern with one stroke of his cane, like the Roman king Tarquin.\n\nOn August 10, 1792, the people of Paris storm the Tuileries and lock up the king. In September the Aisne elects Saint-Just to the Convention. He has just turned twenty-five.\n\n━━━━━━━━━━\n\n\"NO ONE CAN REIGN INNOCENTLY\"\n\nThe Convention wonders what to do with Louis XVI, and many want a trial. On November 13, 1792, Saint-Just speaks for the first time and sweeps all that aside. A sovereign, he says, must be judged as a foreign enemy, a prisoner of war, and not as a citizen. Then he launches the line that will make him famous. \"One cannot reign innocently.\"\n\nLouis XVI is guillotined on January 21, 1793. The unknown young deputy has become, in a single day, an orator all Paris knows.\n\n━━━━━━━━━━\n\nTHE TERROR\n\nIn the spring of 1793 the Republic seems lost. Foreign armies advance, the Vendée rises, cities revolt. Saint-Just joins the Committee of Public Safety, alongside Robespierre.\n\nAt Nantes, a deputy sent on mission has prisoners drowned in the Loire. Saint-Just, for his part, goes mostly to the armies, and in Alsace he imposes a brutal discipline on officers and on the people of Strasbourg alike.\n\n━━━━━━━━━━\n\n\"HAPPINESS IS A NEW IDEA\"\n\nIn early 1794 Saint-Just presents the Ventôse decrees, which take the property of imprisoned enemies of the Revolution to give it to poor patriots. On March 3 he explains how to apply them, and every commune must draw up a list of its needy patriots.\n\nHe wants Europe to learn that France no longer wants either a wretched man or an oppressor on its soil. Then comes his most famous line. \"Happiness is a new idea in Europe.\" One group's happiness is to be paid for with another's property, and the decrees will hardly ever be applied.\n\n━━━━━━━━━━\n\nTHE MAN WHO ACCUSES DANTON\n\nIn the spring of 1794 the Revolution devours itself. The Committee brings down the most extreme wing, then turns on the Indulgents, who call for an end to the Terror, among them Georges Danton and Camille Desmoulins.\n\nOn March 31, Danton and his friends are arrested. That same day Saint-Just reads the Convention the report that accuses them, written in a few hours from notes by Robespierre. He addresses the absent man to tell him he will answer to justice, inevitable and inflexible. The Convention passes the decree unanimously, and Danton and Desmoulins are guillotined on April 5.\n\n━━━━━━━━━━\n\n9 THERMIDOR\n\nOn June 26, 1794, the victory at Fleurus pushes back the threat of invasion, but in Paris the executions break records and the Terror goes on. On July 26 Robespierre gives a threatening speech without naming anyone.\n\nThat night Saint-Just writes his own. He was supposed to show it first to his colleagues on the Committee, but he does not. He sends them only a message saying that they have withered his heart and that he is going to open it to the Convention.\n\nOn July 27, around noon, he climbs to the rostrum and begins by saying that he belongs to no faction and will fight them all. He will get no further, because Tallien interrupts him. Saint-Just stays there without a word while the assembly votes his arrest. That evening it also orders the arrest of Robespierre, his brother and their friends.\n\n━━━━━━━━━━\n\nTHE LAST NIGHT\n\nThe Paris Commune frees the prisoners, who gather at the Hôtel de Ville, but the Convention declares the fugitives outlaws. In the night, troops loyal to the assembly enter the Hôtel de Ville. Le Bas shoots himself, Robespierre's brother throws himself out of a window, and Robespierre is wounded. Saint-Just is arrested on the spot.\n\nOn the evening of July 28 he is guillotined with Robespierre and some twenty of their followers. He was twenty-six.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nThe fall of Robespierre and of Saint-Just ends the Terror, and Tallien and his allies take power. What is left is famous lines, a report that sent Danton to the scaffold, and a myth. In the nineteenth century historians and writers turn him into a legendary figure, handsome, pure and icy, whom they nickname the archangel of the Revolution. The nickname is not from his time.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nHis speeches survive in official prints and in the Moniteur, gathered in 1908 by the editor Charles Vellay. The account of 9 Thermidor comes from the winning side. His famous silence at the rostrum rests on an editor's note, not on an eyewitness.\n\nSources: Saint-Just, letter to Desmoulins (1790), speech on Louis XVI (1792), report against Danton (1794), 9 Thermidor speech (1794) · Gazette nationale ou le Moniteur universel, March 4, July 29 and 30, 1794.\nImage: anonymous, Portrait of Louis-Antoine de Saint-Just, late 18th century, Musée Carnavalet (public domain)."
 }

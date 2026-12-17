@@ -1,159 +1,160 @@
 {
- "id": "rose-delaunay-bastille",
- "titre": "Muette à la Bastille",
- "chapeau": "En décembre 1718, la femme de chambre de la duchesse du Maine est jetée à la Bastille pour un complot avec l'Espagne. Pendant un an et demi, elle ne livre pas le fond de l'affaire aux ministres, vit une histoire d'amour par billets avec un autre prisonnier et observe tout. Devenue Mme de Staal, elle l'a raconté dans ses Mémoires.",
- "annee": 1719,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gezicht_op_de_Bastille_en_de_Porte_Saint-Antoine_te_Parijs_Vu%C3%AB_de_la_Bastille_de_Paris%2C_de_la_Porte_St._Antoine%2C_et_d%27une_partie_du_fauxbourg_%28titel_op_object%29%2C_RP-P-1980-457.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Bastille_en_de_Porte_Saint-Antoine_te_Parijs_Vu%C3%AB_de_la_Bastille_de_Paris,_de_la_Porte_St._Antoine,_et_d%27une_partie_du_fauxbourg_(titel_op_object),_RP-P-1980-457.jpg",
-  "credit": "« Vuë de la Bastille de Paris, de la Porte St. Antoine, et d'une partie du fauxbourg », estampe coloriée du XVIIIe siècle, Rijksmuseum, Amsterdam (RP-P-1980-457)",
-  "licence": "CC0 (domaine public)",
-  "alt": "Estampe coloriée du XVIIIe siècle : la forteresse de la Bastille et ses tours rondes, son bastion, et la porte Saint-Antoine à droite, avec des carrosses et des passants au premier plan."
- },
- "methode": "Le récit suit les Mémoires de Mme de Staal (née Cordier, dite Mlle Delaunay), lus dans l'édition originale de 1755 (Internet Archive) et dans l'édition de 1821 (Gallica). Il est recoupé par deux journaux parisiens contemporains, celui de Jean Buvat et celui de l'avocat Barbier, lus sur Gallica. Le contexte général (Régence, Philippe V, fonctionnement de la Bastille, prise de 1789) relève de connaissances de référence. Ce que les Mémoires disent seuls est présenté comme leur version.",
- "sections": [
-  {
-   "titre": "La duchesse du Maine conspire contre le régent, et Mlle Delaunay sait tout",
-   "paragraphes": [
-    "En 1718, le roi de France n'avait que huit ans, et c'était le régent, Philippe d'Orléans, qui gouvernait à sa place, trois ans après la mort du Roi-Soleil, qui avait régné soixante-douze ans. La duchesse du Maine, petite-fille du Grand Condé, le célèbre général, tenait au château de Sceaux, au sud de Paris, une cour brillante où l'on donnait fêtes, comédies et soupers d'esprit.",
-    "Son mari était un fils de Louis XIV et de sa maîtresse, que le vieux monarque avait reconnu et élevé presque au rang de prince du sang. En 1718, le régent lui retira ce rang, et la duchesse ne le lui pardonna pas. Elle se mit à comploter avec l'Espagne, par l'intermédiaire de l'ambassadeur espagnol à Paris. Le roi d'Espagne, Philippe V, était petit-fils de Louis XIV, Bourbon comme l'enfant qui régnait en France, et beaucoup pensaient qu'il rêvait de la couronne si ce dernier venait à mourir.",
-    "Sa femme de chambre, Mlle Delaunay, avait été élevée dans un couvent, sans famille puissante ni argent. Elle lisait à la duchesse une partie des nuits et lui servait de plume : elle en savait donc plus que personne. Elle dirait plus tard n'avoir ni nom ni bien, seulement un titre humiliant."
-   ]
+  "id": "rose-delaunay-bastille",
+  "titre": "Muette à la Bastille",
+  "chapeau": "En décembre 1718, la femme de chambre de la duchesse du Maine est jetée à la Bastille pour un complot avec l'Espagne. Pendant un an et demi, elle ne livre pas le fond de l'affaire aux ministres, vit une histoire d'amour par billets avec un autre prisonnier et observe tout. Devenue Mme de Staal, elle l'a raconté dans ses Mémoires.",
+  "annee": 1719,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Gezicht_op_de_Bastille_en_de_Porte_Saint-Antoine_te_Parijs_Vu%C3%AB_de_la_Bastille_de_Paris%2C_de_la_Porte_St._Antoine%2C_et_d%27une_partie_du_fauxbourg_%28titel_op_object%29%2C_RP-P-1980-457.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Gezicht_op_de_Bastille_en_de_Porte_Saint-Antoine_te_Parijs_Vu%C3%AB_de_la_Bastille_de_Paris,_de_la_Porte_St._Antoine,_et_d%27une_partie_du_fauxbourg_(titel_op_object),_RP-P-1980-457.jpg",
+    "credit": "« Vuë de la Bastille de Paris, de la Porte St. Antoine, et d'une partie du fauxbourg », estampe coloriée du XVIIIe siècle, Rijksmuseum, Amsterdam (RP-P-1980-457)",
+    "licence": "CC0 (domaine public)",
+    "alt": "Estampe coloriée du XVIIIe siècle : la forteresse de la Bastille et ses tours rondes, son bastion, et la porte Saint-Antoine à droite, avec des carrosses et des passants au premier plan."
   },
-  {
-   "titre": "Une lettre interceptée, une cassette brûlée, et la duchesse attend les gardes",
-   "paragraphes": [
-    "Au début de décembre 1718, un messager qui partait pour l'Espagne fut arrêté avec un paquet destiné à un ministre espagnol. Il contenait des lettres de l'ambassadeur et d'autres, écrites de la main de Mlle Delaunay sous la dictée de sa maîtresse. Le 9 décembre, l'ambassadeur fut reconduit à la frontière, et le gouvernement fit imprimer deux de ses lettres pour que le public juge ce qu'il appelait une détestable conjuration.",
-    "Le chevalier de Ménil, un gentilhomme, détenait une cassette confiée par un abbé en fuite. Il l'ouvrit et y trouva des projets, des mémoires et les noms de nombreuses personnes de qualité. Il jeta tout au feu, puis il fut arrêté peu après et finit par l'avouer.",
-    "La duchesse savait qu'on allait l'arrêter. Une nuit d'alerte, elle resta éveillée avec ses proches et plaisanta, et Mlle Delaunay attrapa au hasard un livre pour l'endormir : c'était Machiavel, ouvert au chapitre des conjurations. La duchesse éclata de rire et demanda qu'on ôte vite cet indice contre eux."
-   ]
-  },
-  {
-   "titre": "De la part du roi, Mlle Delaunay entre à la Bastille",
-   "paragraphes": [
-    "Le 29 décembre, vers six heures du matin, la porte de la chambre de Mlle Delaunay s'ouvrit. Une voix inconnue répondit à sa question qu'on venait de la part du roi. Ce n'était pas un tribunal qui l'envoyait à la Bastille, mais une lettre de cachet, un ordre signé au nom de l'enfant-roi, sans procès ni date de sortie. Un officier des gardes et deux mousquetaires lui ordonnèrent de se lever. Le même jour, la duchesse fut emmenée vers la citadelle de Dijon, en Bourgogne, avec deux femmes de chambre pour toute suite.",
-    "Pendant que des magistrats fouillaient ses papiers, Mlle Delaunay garda son sang-froid. Valets, secrétaires et même deux frotteuses de parquet furent pris d'un coup de filet et conduits à la Bastille. Elle prévint les magistrats que les lettres galantes qu'ils allaient trouver venaient d'un abbé de quatre-vingts ans, aveugle, qui les dictait à son jeune valet, et elle n'obtint qu'une faveur : que sa jeune servante, Rondel, pût la suivre.",
-    "À sept heures du soir, le carrosse s'arrêta au bout d'un petit pont, à l'est de Paris. La Bastille était une forteresse du Moyen Âge, aux huit tours rondes, la prison d'État la plus célèbre de France. Mlle Delaunay en descendit, coiffe de nuit sur la tête et presque rien dans ses bagages. On la conduisit dans une grande chambre vide, aux murs couverts de griffonnages au charbon, et on lui apporta une chaise de paille, deux pierres pour un fagot et un bout de chandelle collé au mur. Cinq ou six serrures se refermèrent derrière elle. Rondel arriva une heure plus tard, et cette heure d'attente fut la plus pénible de toute sa prison."
-   ]
-  },
-  {
-   "titre": "À la Bastille, Mlle Delaunay observe tout et ne dit rien aux ministres",
-   "paragraphes": [
-    "Les premières nuits, un bruit continu fit croire aux deux femmes à une machine terrible : c'était le tournebroche de la cuisine, juste en dessous. Le souper arrivait à onze heures du soir, et une sentinelle sonnait une petite cloche tous les quarts d'heure pour montrer qu'elle ne dormait pas, ce qui réveillait chaque fois les prisonniers. Le gouverneur fit couvrir de papier les vitres de la fenêtre, pour que Mlle Delaunay ne voie pas les autres détenus. Elle répondit qu'elle était presque aveugle, et c'était vrai, mais Rondel voyait très bien : postée derrière la vitre, elle observa tout.",
-    "Les deux femmes guettaient les juges qui traversaient la cour, et Mlle Delaunay se couchait sur le plancher pour tenter d'entendre les interrogatoires, à l'étage du dessous. Pour chasser les souris, elle demanda une chatte, qui eut des petits, qui en eurent d'autres. Elle lisait, jouait au piquet, et découvrit une idée qui l'amusait : en prison, on ne faisait pas sa volonté, mais on ne faisait pas non plus celle des autres.",
-    "Elle craignait surtout la question. L'abbé aveugle lui avait raconté qu'on donnait parfois à la Bastille la torture, sans procès, et, simple servante, elle se croyait la cible idéale. Elle aborda le sujet avec Maisonrouge, l'adjoint du gouverneur, un ancien officier de cavalerie, qui ne répondit rien et s'en alla. Elle se prépara au pire, jusqu'au jour où elle découvrit qu'il était sourd d'une oreille, justement du côté où elle lui avait parlé.",
-    "Au bout de trois semaines, elle fut enfin interrogée par le garde des sceaux, l'équivalent d'un ministre de la Justice, et par un secrétaire d'État. Avant d'y aller, elle se mit un peu de rouge pour cacher sa pâleur, puis on lui fit ôter son gant droit et lever la main pour prêter serment. À chaque question, elle avait une réponse qui ne livrait rien : sur ses nuits avec la duchesse, elle faisait la lecture ; sur ses lettres, il s'agissait de recherches sur les questions de rang ; sur le papier déchiré trouvé dans la chambre de la princesse, ce n'était pas elle. Elle s'écartait le moins possible de la vérité, sans jamais la dire tout entière, et pendant ce temps d'autres craquaient : le régent rêvait d'obtenir de pareils écrits de chacun."
-   ]
-  },
-  {
-   "titre": "Mlle Delaunay et le chevalier de Ménil s'aiment par billets sous les yeux de Maisonrouge",
-   "paragraphes": [
-    "Au printemps 1719, les prisonniers eurent droit à une promenade sur le bastion, le rempart de la forteresse. Maisonrouge s'était pris d'affection pour Mlle Delaunay, sans jamais le déclarer : il serait le seul homme dont elle se sentirait vraiment aimée. Pourtant, il alluma lui-même l'autre histoire : il proposa au chevalier de Ménil, logé en face d'elle, d'écrire des vers pour divertir sa voisine, et lui fournit papier et crayon.",
-    "Elle répondit en vers, puis vinrent des lettres en prose, chaque jour, que Maisonrouge transportait ouvertes. Ménil força ensuite la serrure de sa propre chambre et vint chez elle pendant que Maisonrouge soupait chez le gouverneur. Il lui parla d'un attachement sérieux et lui promit le mariage dès leur sortie. Elle refusa d'abord, puis céda : elle lui rappela qu'elle n'avait ni nom ni fortune, et il répondit que le jugement du monde ne l'arrêtait pas. Rondel faisait passer les billets et montait la garde.",
-    "Un soir d'été, à sa fenêtre, Mlle Delaunay chanta une scène de l'opéra Iphigénie, et à la fenêtre voisine, un autre prisonnier célèbre lui donna la réplique. Les amoureux devinrent imprudents. Un soir, les porte-clefs, gardiens chargés des portes, fermèrent les serrures alors que Ménil était encore chez elle. Qu'il eût passé la journée dans sa chambre était une faute contre le règlement ; qu'il y passât la nuit serait un scandale. Elle appela Maisonrouge depuis sa fenêtre. Il découvrit son rival, pâlit, alla chercher les clefs et ramena Ménil chez lui sans un mot.",
-    "Ménil acheta la complicité d'un gardien, et les visites reprirent. Puis un jour, le gouverneur surgit à l'improviste et ne trouva pas son prisonnier chez lui. Furieux, il fit transférer Ménil dans un cachot au fond d'une tour, et Mlle Delaunay, qui ne pleurait jamais, passa une nuit de désespoir. Le soir même, elle avoua tout à Maisonrouge. Il ne lui fit aucun reproche : il demanda seulement si Ménil voulait l'épouser, et dans ce cas, il promit de favoriser leur bonheur de tout son pouvoir. Il tint parole : il porta leurs nouvelles et apaisa le gouverneur."
-   ]
-  },
-  {
-   "titre": "Mlle Delaunay refuse de parler jusqu'à sa libération par la duchesse du Maine",
-   "paragraphes": [
-    "Pendant ce temps, à l'extérieur, la duchesse négociait. Pour retrouver la liberté, elle accepta d'écrire une déclaration complète sur l'affaire. Fin décembre 1719, le secrétaire d'État revint voir Mlle Delaunay : sa maîtresse avait parlé, elle n'avait plus de raison de se taire. Elle ne dit pas un mot. Il la menaça alors de la garder toute sa vie à la Bastille, puis ne put s'empêcher d'ajouter que la duchesse aurait été heureuse de ne s'être confiée qu'à elle. Elle répondit : « C'est un établissement pour une fille comme moi, qui n'a pas de bien. »",
-    "Le 5 janvier 1720, tous les domestiques de la duchesse furent libérés. Ménil reçut l'ordre de partir en exil chez lui et vint lui dire adieu à la hâte, médiocrement touché de la quitter, tandis qu'elle était gardée plus étroitement que jamais. Les mois passèrent. On lui fit parvenir en cachette la déclaration de sa maîtresse, puis un émissaire pour la délier de ses serments, et Rondel l'exhorta à tenir bon. Quand Ménil revint d'exil, ses lettres avaient changé de ton, et elle commença à douter de lui.",
-    "Au début de l'été 1720, la duchesse fit porter à la Bastille une carte qui lui ordonnait d'écrire. Mlle Delaunay obéit, mais n'écrivit que des choses sans importance, et le régent s'en contenta. Quelques jours plus tard, Maisonrouge traversa la cour en courant, un papier à la main : c'était la lettre de cachet qui la libérait, après environ un an et demi de prison. « Vous voilà libre, lui dit-il, et je vous perds. »",
-    "Elle partit aussitôt pour Sceaux. En chemin, elle rendit visite à l'abbé aveugle, mourant. Le soir, la duchesse l'aperçut dans le jardin, fit arrêter sa voiture et l'embrassa, bien aise de la revoir, et la servante reprit son service. Mariée en 1735 au baron de Staal, un officier, elle devint Mme de Staal, et mourut en 1750. Ses Mémoires parurent en 1755 et connurent un vrai succès. Ses pages sur la Bastille, pleines d'humour et de lucidité, comptent parmi les rares témoignages de l'intérieur de la forteresse. Celle qui s'était tue devant les ministres avait parlé, des années plus tard, de ce qu'elle avait vu, et le 14 juillet 1789, quand la foule prit la Bastille, son gouverneur était le fils de celui qui avait accueilli Mlle Delaunay."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Presque tout vient des Mémoires de Mme de Staal, lus dans l'édition de 1755 et dans celle de 1821. C'est un témoin direct, mais elle écrit des années plus tard, à son avantage. Elle ne dit rien du fond du complot, et certaines dates restent vagues.",
-    "Deux journaux tenus à Paris recoupent le cadre. Jean Buvat, copiste à la Bibliothèque du roi, note qu'une dame d'honneur et « la demoiselle de Launay » ont été enfermées à la Bastille. Il parle aussi de lettres de leur main saisies chez l'ambassadeur, que les Mémoires ne mentionnent jamais. Buvat se trompe parfois : une note ancienne, en marge de son manuscrit, conteste plusieurs de ses informations.",
-    "L'avocat Barbier décrit la peur dans Paris. Il décrit aussi la dispersion de la famille du Maine. Sur un point, les sources divergent : Buvat et Barbier placent l'arrestation de la duchesse à Paris, une note marginale chez Buvat la situe à Sceaux. Les Mémoires confirment Paris.",
-    "Ce que le récit ne détaille pas : Mlle Delaunay dira n'avoir « ni nom, ni bien », seulement « un titre humiliant » ; le gouvernement veut que le public juge la « détestable conjuration » ; la duchesse demande à la nuit du Machiavel : « Ôtez vite cet indice contre nous » ; à sa question, une voix inconnue répond : « C'est de la part du roi » ; valets, secrétaires et frotteuses sont pris « d'un coup de filet » ; Maisonrouge propose à Ménil d'écrire des vers « pour divertir votre voisine » ; Ménil vient lui dire adieu « médiocrement touché » ; la carte de la duchesse dit : « Madame la duchesse du Maine vous ordonne d'écrire » ; la duchesse, en l'embrassant, lui dit : « Je suis bien aise de vous revoir »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Ce qui suit a été déduit logiquement pour écrire le récit : chaque point est une hypothèse, avec son raisonnement et ses appuis.",
-    "– Elle s'appelle Marguerite-Jeanne Cordier, dite Mlle Delaunay, et non Rose. Raisonnement : un prénom que personne n'emploie de son vivant a toutes les chances d'être une erreur ou un usage tardif. Appuis : l'absence de ce prénom dans les textes, et l'usage constant de Delaunay ou de Launay.\n– Mlle Delaunay est une adulte de vingt-cinq à trente-quatre ans en 1718, sans précision possible. Raisonnement : son rôle de lectrice et de secrétaire suppose l'âge adulte, et son comportement devant les juges une certaine maturité. Appuis : les deux dates de naissance proposées et son mariage en 1735.\n– La libération a lieu au début de l'été 1720, après environ un an et demi de prison. Raisonnement : on additionne l'attente qui suit le retour de la duchesse, la déclaration de 1720 et la mort de Chaulieu. Appuis : ces trois repères et la date d'arrestation du 29 décembre 1718.\n– Les lettres de sa main saisies chez l'ambassadeur étaient des lettres de la duchesse écrites sous sa dictée. Raisonnement : sa fonction de secrétaire explique son écriture, et l'avouer l'aurait compromise. Appuis : le rôle de plume, le silence qu'elle garde devant les juges, et la saisie du paquet en décembre 1718.\n– Mlle Delaunay est la confidente et la secrétaire de la duchesse, non une conspiratrice. Raisonnement : une femme sans nom ni fortune ne décide pas d'un complot avec l'Espagne, mais elle en connaît les secrets à force de vivre auprès de sa maîtresse. Appuis : ses fonctions auprès de la duchesse, les lettres du baron de Walef et son silence devant les ministres.\n– Le cadre général est exact tel qu'il est donné. Raisonnement : ces faits sont bien établis et servent seulement à situer l'histoire. Appuis : leur place dans les ouvrages de référence."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Mémoires de Madame de Staal, écrits par elle-même, t. I et II",
-   "auteur": "Marguerite-Jeanne Cordier Delaunay, baronne de Staal",
-   "date": "rédigés vers 1720-1750 ; publiés à « Londres » en 1755",
-   "bibliotheque": "Internet Archive",
-   "cote": "bim_eighteenth-century_mmoires-de-madame-de-st_staal-marguerite-jeanne_1755_1 et _2",
-   "langue": "français",
-   "url": "https://archive.org/details/bim_eighteenth-century_mmoires-de-madame-de-st_staal-marguerite-jeanne_1755_2"
-  },
-  {
-   "titre": "Mémoires de madame de Staal, écrits par elle-même, t. I (éd. de 1821)",
-   "auteur": "Marguerite-Jeanne Cordier Delaunay, baronne de Staal",
-   "date": "1821",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k6209220x",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209220x/f263.item"
-  },
-  {
-   "titre": "Journal de la Régence (1715-1723), t. I",
-   "auteur": "Jean Buvat",
-   "date": "tenu au jour le jour ; éd. Campardon 1865",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k56589576",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k56589576/f354.item"
-  },
-  {
-   "titre": "Journal historique et anecdotique du règne de Louis XV, t. I",
-   "auteur": "Edmond-Jean-François Barbier",
-   "date": "tenu à partir de 1718 ; éd. La Villegille 1847",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k111940v",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k111940v/f51.item"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Pourquoi le sujet porte-t-il le prénom « Rose » alors que les textes de l'époque disent Mlle de Launay ou Delaunay ?",
-   "reponse": "Le prénom Rose est absent de tous les textes d'époque. La femme de chambre est appelée Mlle de Launay ou Delaunay, et son état civil la nomme Marguerite-Jeanne Cordier. Rose est donc une appellation tardive, sans appui dans les textes : le récit l'écarte et l'appelle Mlle Delaunay.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quand est-elle née : en 1684 ou en 1693 ?",
-   "reponse": "Le récit ne donne pas d'âge, et les deux dates sont compatibles avec les faits. En 1718, elle aurait trente-quatre ou vingt-cinq ans : un âge où l'on peut être élevée au couvent, lire la nuit à une duchesse et lui servir de plume, puis résister seule à des ministres.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quand a-t-elle été libérée exactement ?",
-   "reponse": "Au début de l'été 1720. Cette date se déduit de trois repères : sa dernière déclaration, qui date de 1720, les cinq mois d'attente qui suivent le retour de la duchesse, et la mort de Chaulieu, trois semaines plus tard. Cela fait environ un an et demi de prison depuis le 29 décembre 1718.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Pourquoi des lettres de sa main, saisies chez l'ambassadeur, ne sont-elles jamais évoquées par elle ?",
-   "reponse": "Elle servait de plume à la duchesse : ces lettres sont celles de sa maîtresse, écrites sous sa dictée. Les évoquer, c'était avouer qu'elle connaissait le complot et en avait été l'instrument. Elle se tait donc, comme elle se tait devant les ministres.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quel rôle exact a-t-elle joué dans le complot ?",
-   "reponse": "Elle sait beaucoup, car elle lit à la duchesse et lui sert de plume, mais elle ne livre jamais le fond de l'affaire. Elle reconnaît seulement avoir reçu des lettres du baron de Walef et répond sur le reste par des demi-vérités. Elle est une confidente et une secrétaire, non une conspiratrice.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Le cadre général du récit (Régence, Philippe V, fonctionnement de la Bastille, mariage de 1735, parenté entre les gouverneurs) est-il aussi sûr que les Mémoires ?",
-   "reponse": "Pour l'essentiel, oui. Ce cadre est connu par ailleurs et le récit n'en tire aucune conclusion nouvelle.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | Décembre 1718 : Mlle Delaunay, femme de chambre de la duchesse du Maine, entre à la Bastille pour un complot avec l'Espagne. Un an et demi sans rien avouer, un amour par billets avec un prisonnier : elle a tout raconté dans ses Mémoires.",
- "tweetEn": "🏛️ HISTORY | In December 1718, a duchess's maid was locked in the Bastille over a plot with Spain. For 18 months she told ministers nothing, fell for a fellow prisoner through smuggled notes, and later wrote it all down as Madame de Staal.",
- "tweetLong": "En 1718, le roi de France a huit ans, et c'est le régent qui gouverne à sa place. Le Roi-Soleil est mort trois ans plus tôt, après soixante-douze ans de règne.\n\n━━━━━━━━━━\n\nLE COMPLOT\n\nLa duchesse du Maine, petite-fille du Grand Condé, tient cour à Sceaux. En 1718, le régent retire son rang à ce fils de Louis XIV et de sa maîtresse. Elle se venge en complotant avec l'ambassadeur d'Espagne.\n\nDébut décembre, un messager est arrêté avec des lettres pour un ministre espagnol. Le 9, l'ambassadeur est reconduit à la frontière. Le chevalier de Ménil brûle les papiers compromettants qu'un abbé en fuite lui a confiés.\n\nUne nuit d'alerte, la duchesse plaisante. Sa femme de chambre, Mlle Delaunay, lui tend Machiavel, ouvert au chapitre des conjurations. « Ôtez vite cet indice contre nous. »\n\n━━━━━━━━━━\n\n« C'EST DE LA PART DU ROI »\n\n29 décembre, six heures du matin. Une voix inconnue répond à sa question : « C'est de la part du roi. » Valets, secrétaires et frotteuses de parquet sont arrêtés eux aussi. Ce n'est pas un tribunal qui l'envoie à la Bastille, mais une lettre de cachet : un ordre signé au nom du roi, sans procès ni date de sortie.\n\nElle prévient les magistrats : les lettres galantes qu'ils trouveront viennent d'un abbé aveugle de quatre-vingts ans. Une seule faveur : que sa jeune servante, Rondel, la suive.\n\nLe soir, vers sept heures, le carrosse s'arrête au bout du petit pont. La Bastille est une forteresse du Moyen Âge, aux huit tours rondes, la prison d'État la plus célèbre de France.\n\n━━━━━━━━━━\n\nDERRIÈRE LES VERROUS\n\nDans une grande chambre vide, on lui apporte une chaise de paille, deux pierres pour un fagot et un bout de chandelle collé au mur. La première nuit, un bruit continu fait croire à une machine terrible : c'est, juste en dessous, le tournebroche de la cuisine, qui fait tourner les viandes.\n\nUne sentinelle sonne une cloche tous les quarts d'heure. Le gouverneur fait couvrir de papier les vitres de sa fenêtre. Elle se dit presque aveugle, mais Rondel, elle, voit tout ce qui se passe.\n\nElle demande une chatte contre les souris. Elle a le temps de voir plusieurs générations danser devant elle. Sa conclusion : en prison, on ne fait pas sa volonté, mais on ne fait pas non plus celle des autres.\n\n━━━━━━━━━━\n\nL'INTERROGATOIRE\n\nElle craint la torture. Elle aborde la question avec Maisonrouge, l'adjoint du gouverneur, qui s'en va sans répondre. Elle découvre qu'il est sourd d'une oreille, du côté où elle lui parlait.\n\nAu bout de trois semaines, le garde des sceaux l'interroge. Avant d'y aller, elle se met un peu de rouge pour cacher sa pâleur.\n\nÀ chaque question, elle donne une réponse vraie qui ne livre pas l'essentiel. Sur ses lettres, elle parle de recherches sur les questions de rang.\n\n━━━━━━━━━━\n\nUN AMOUR PAR BILLETS\n\nMaisonrouge s'éprend d'elle sans jamais le dire. Il propose au chevalier de Ménil, logé en face, d'écrire des vers « pour divertir votre voisine ».\n\nVers, puis lettres quotidiennes, portées ouvertes par Maisonrouge. Ménil force sa serrure et vient chez elle. Il lui parle de mariage.\n\nUn soir d'été, elle chante un air d'opéra à sa fenêtre. Un autre prisonnier célèbre lui donne la réplique.\n\nUn soir, les gardiens verrouillent les portes alors que Ménil est encore chez elle. Maisonrouge le découvre, pâlit, et le ramène chez lui sans un mot. Ménil est ensuite jeté au fond d'une tour. Elle avoue tout à Maisonrouge, qui ne lui fait aucun reproche.\n\n━━━━━━━━━━\n\n« VOUS RESTEREZ TOUTE VOTRE VIE À LA BASTILLE »\n\nLa duchesse a tout avoué pour sortir. Le secrétaire d'État menace : la servante restera à vie. Sa réponse : « C'est un établissement pour une fille comme moi, qui n'a pas de bien. »\n\nAprès un an et demi, à l'été 1720, elle est libérée. Maisonrouge court dans la cour, la lettre de cachet à la main : « Vous voilà libre, et je vous perds. »\n\nÀ Sceaux, la duchesse l'embrasse. En 1735, elle épouse le baron de Staal, un officier.\n\nSes Mémoires paraissent en 1755. Le 14 juillet 1789, quand la foule prend la Bastille, son gouverneur est le fils de celui qui l'avait accueillie.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nSes Mémoires, témoignage direct écrit des années plus tard et à son avantage. Deux journaux parisiens les recoupent sans tout confirmer : Buvat et Barbier situent parfois l'arrestation autrement.\n\nSources : Mémoires de Mme de Staal (éd. 1755 et 1821) ; Journal de Jean Buvat ; Journal de l'avocat Barbier. BnF, Gallica ; Internet Archive.\nImage : estampe de la Bastille, XVIIIe siècle, Rijksmuseum (CC0).",
- "tweetLongEn": "In 1718 the King of France is eight, and the Regent governs in his place.\n\nThe Sun King had died three years earlier, after seventy-two years on the throne.\n\n━━━━━━━━━━\n\nTHE PLOT\n\nThe Duchess of Maine, granddaughter of the great general Condé, held court at Sceaux. In 1718 the Regent stripped her husband of his near-royal rank. She struck back by plotting with Spain's ambassador.\n\nIn early December a courier was arrested with letters for a Spanish minister. On the 9th the ambassador was escorted to the border. The chevalier de Ménil burned the incriminating papers a fleeing abbé had left in his keeping.\n\nOne night of alarm, the duchess joked. Her lady's maid, Delaunay, handed her Machiavelli, open at the chapter on conspiracies. \"Take that clue away at once.\"\n\n━━━━━━━━━━\n\n\"IN THE KING'S NAME\"\n\nDecember 29, six in the morning. An unknown voice answers her question: \"It is by order of the King.\" Servants and secretaries are arrested too, and even the floor-polishers.\n\nNo court sends her to the Bastille. A lettre de cachet does: an order in the king's name, with no trial and no release date.\n\nShe warns the magistrates: the love letters they find come from a blind abbé of eighty. One favor: that her young maid, Rondel, may follow her.\n\nAt seven in the evening the carriage stops at the end of the little bridge. The Bastille is a medieval fortress with eight round towers, France's most famous state prison.\n\n━━━━━━━━━━\n\nBEHIND THE BOLTS\n\nIn the large empty room she is brought a straw chair and a candle stub stuck to the wall. The first night, a relentless grinding noise makes her think of some terrible machine: it is the kitchen spit. A sentry rings a bell every quarter hour. Her windows are papered over. She claims to be nearly blind, but Rondel sees everything.\n\nShe asks for a cat against the mice. She has time to watch several generations of kittens grow up.\n\nHer verdict: in prison you cannot do as you please, but you do not have to do as others please either.\n\n━━━━━━━━━━\n\nTHE INTERROGATION\n\nShe fears torture. She raises the question with Maisonrouge, the governor's deputy, who walks away without answering. Later she finds he is deaf in the ear she had spoken to.\n\nThree weeks in, the Keeper of the Seals questions her. She has put on a little rouge to hide her pallor.\n\nEvery answer is true and gives nothing away. Her letters? Research on questions of rank.\n\n━━━━━━━━━━\n\nLOVE BY NOTE\n\nMaisonrouge falls for her and never says so. He suggests that the chevalier de Ménil, lodged opposite, write her verses \"to amuse your neighbor.\"\n\nVerse, then daily letters carried open by Maisonrouge. Ménil picks his lock and slips into her room. He talks of marriage.\n\nOne summer evening she sings an opera aria at her window. Another famous prisoner answers from the next window.\n\nOne night the turnkeys lock up while Ménil is still with her. Maisonrouge finds him there, goes pale, and walks him back to his cell without a word. Ménil is later thrown into a dungeon at the top of a tower. She confesses everything to Maisonrouge, who does not reproach her.\n\n━━━━━━━━━━\n\n\"YOU WILL STAY IN THE BASTILLE ALL YOUR LIFE\"\n\nThe duchess has confessed to win her freedom. The secretary of state threatens the maid with a life sentence. Her answer: \"For a girl like me, with no money, this is a fitting place.\"\n\nAfter a year and a half, in the summer of 1720, she is freed. Maisonrouge runs across the courtyard with the release order: \"You are free, and I am losing you.\"\n\nAt Sceaux, the duchess embraces her.\n\nIn 1735 she marries the Baron de Staal. Her memoirs appear in 1755. On July 14, 1789, when the crowd takes the Bastille, its governor is the son of the man who had received her.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nHer memoirs are a direct account, written years later and in her own favor. Two Paris diaries cross-check them without fully confirming them: Buvat and Barbier sometimes place the arrest differently.\n\nSources: Mémoires de Mme de Staal (1755 and 1821 editions); Jean Buvat's journal; the lawyer Barbier's journal. BnF, Gallica; Internet Archive.\nImage: 18th-century print of the Bastille, Rijksmuseum (CC0)."
+  "methode": "Le récit suit les Mémoires de Mme de Staal (née Cordier, dite Mlle Delaunay), lus dans l'édition originale de 1755 (Internet Archive) et dans l'édition de 1821 (Gallica). Il est recoupé par deux journaux parisiens contemporains, celui de Jean Buvat et celui de l'avocat Barbier, lus sur Gallica. Le contexte général (Régence, Philippe V, fonctionnement de la Bastille, prise de 1789) relève de connaissances de référence. Ce que les Mémoires disent seuls est présenté comme leur version.",
+  "sections": [
+    {
+      "titre": "La duchesse du Maine conspire contre le régent, et Mlle Delaunay sait tout",
+      "paragraphes": [
+        "En 1718, c'était un régent, Philippe d'Orléans, qui gouvernait la France. Le Roi-Soleil était mort trois ans plus tôt, après soixante-douze ans de règne, et le nouveau roi n'avait que huit ans. À Sceaux, au sud de Paris, la duchesse du Maine, petite-fille du Grand Condé, tenait dans son château une cour brillante, avec ses fêtes, ses comédies et ses soupers d'esprit.",
+        "Son mari, fils de Louis XIV et de sa maîtresse, avait été reconnu par le vieux monarque, qui l'avait élevé presque au rang de prince du sang. En 1718, le régent lui retira ce rang, et la duchesse ne le lui pardonna pas : elle se mit à comploter avec l'Espagne, par l'intermédiaire de l'ambassadeur espagnol à Paris. Or le roi d'Espagne, Philippe V, était petit-fils de Louis XIV, Bourbon comme l'enfant qui régnait en France, et beaucoup pensaient qu'il rêvait de la couronne si ce dernier venait à mourir.",
+        "Mlle Delaunay, la femme de chambre de la duchesse, avait été élevée dans un couvent, sans famille puissante ni argent. Elle lisait à sa maîtresse une partie des nuits et lui servait de plume, si bien qu'elle en savait plus que personne. Elle dirait plus tard n'avoir ni nom ni bien, seulement un titre humiliant."
+      ]
+    },
+    {
+      "titre": "Une lettre interceptée, une cassette brûlée, et la duchesse attend les gardes",
+      "paragraphes": [
+        "Au début de décembre 1718, on arrêta un messager qui partait pour l'Espagne avec un paquet destiné à un ministre espagnol. Le paquet contenait des lettres de l'ambassadeur et d'autres, écrites de la main de Mlle Delaunay sous la dictée de sa maîtresse. Puis, le 9 décembre, l'ambassadeur fut reconduit à la frontière, et le gouvernement, qui parlait d'une détestable conjuration, fit imprimer deux de ses lettres pour que le public en juge.",
+        "Le chevalier de Ménil, lui, gardait une cassette que lui avait confiée un abbé en fuite. Il l'ouvrit et y trouva des projets, des mémoires et les noms de nombreuses personnes de qualité, puis il jeta tout au feu. Il fut arrêté peu après et finit par l'avouer.",
+        "La duchesse savait qu'on allait l'arrêter. Une nuit d'alerte, elle resta éveillée avec ses proches et plaisanta, et Mlle Delaunay attrapa au hasard un livre pour l'endormir et tomba sur Machiavel, ouvert au chapitre des conjurations. La duchesse éclata de rire et demanda qu'on ôte vite cet indice contre eux."
+      ]
+    },
+    {
+      "titre": "De la part du roi, Mlle Delaunay entre à la Bastille",
+      "paragraphes": [
+        "Le 29 décembre, vers six heures du matin, la porte de la chambre de Mlle Delaunay s'ouvrit. À sa question, une voix inconnue répondit qu'on venait de la part du roi. Un officier des gardes et deux mousquetaires lui ordonnèrent de se lever. Aucun tribunal ne l'avait condamnée : une lettre de cachet, signée au nom de l'enfant-roi, l'envoyait à la Bastille sans procès ni date de sortie. Le même jour, la duchesse fut emmenée vers la citadelle de Dijon, en Bourgogne, avec deux femmes de chambre pour toute suite.",
+        "Des magistrats fouillaient ses papiers, et Mlle Delaunay garda son sang-froid. Valets, secrétaires et même deux frotteuses de parquet furent pris d'un coup de filet et conduits à la Bastille. Elle prévint les magistrats que les lettres galantes qu'ils allaient trouver venaient d'un abbé aveugle de quatre-vingts ans, qui les dictait à son jeune valet. Elle n'obtint qu'une faveur, que sa jeune servante, Rondel, pût la suivre.",
+        "À sept heures du soir, le carrosse s'arrêta au bout d'un petit pont, à l'est de Paris. Devant lui se dressaient les huit tours rondes de la Bastille, forteresse du Moyen Âge et prison d'État la plus célèbre de France. Mlle Delaunay descendit, coiffe de nuit sur la tête et presque rien dans ses bagages. On la conduisit dans une grande chambre vide, aux murs couverts de griffonnages au charbon, et on lui apporta une chaise de paille, deux pierres pour un fagot et un bout de chandelle collé au mur. Cinq ou six serrures se refermèrent derrière elle. Rondel arriva une heure plus tard, et cette heure d'attente fut la plus pénible de toute sa prison."
+      ]
+    },
+    {
+      "titre": "À la Bastille, Mlle Delaunay observe tout et ne dit rien aux ministres",
+      "paragraphes": [
+        "Les premières nuits, un bruit continu fit croire aux deux femmes à une machine terrible. C'était le tournebroche de la cuisine, juste en dessous. Le souper arrivait à onze heures du soir, et tous les quarts d'heure une sentinelle sonnait une petite cloche pour montrer qu'elle ne dormait pas, ce qui réveillait chaque fois les prisonniers. Le gouverneur fit couvrir de papier les vitres de la fenêtre, pour que Mlle Delaunay ne voie pas les autres détenus. Elle répondit qu'elle était presque aveugle, ce qui était vrai, mais Rondel voyait très bien, et postée derrière la vitre, elle observa tout.",
+        "Les deux femmes guettaient les juges qui traversaient la cour, et Mlle Delaunay se couchait sur le plancher pour tenter d'entendre les interrogatoires, à l'étage du dessous. Pour chasser les souris, elle demanda une chatte, qui eut des petits, qui en eurent d'autres. Elle lisait, jouait au piquet, et se plaisait à penser qu'en prison on ne faisait pas sa volonté, mais qu'on ne faisait pas non plus celle des autres.",
+        "Elle craignait surtout la torture. L'abbé aveugle lui avait raconté qu'on la donnait parfois à la Bastille, sans procès, et, simple servante, elle se croyait la cible idéale. Elle aborda le sujet avec Maisonrouge, l'adjoint du gouverneur, qui ne répondit rien et s'en alla. Elle se prépara au pire, jusqu'au jour où elle découvrit qu'il était sourd d'une oreille, justement du côté où elle lui avait parlé.",
+        "Au bout de trois semaines, elle fut enfin interrogée par le garde des sceaux et par un secrétaire d'État. Avant d'y aller, elle se mit un peu de rouge pour cacher sa pâleur, puis on lui fit ôter son gant droit et lever la main pour prêter serment. Elle répondit à chaque question sans rien livrer. Si elle veillait la nuit auprès de la duchesse, c'était pour lui faire la lecture ; ses lettres portaient sur des recherches sur les questions de rang ; quant au papier déchiré trouvé dans la chambre de la princesse, ce n'était pas elle. Elle s'écartait le moins possible de la vérité, sans jamais la dire tout entière. Pendant ce temps, d'autres craquaient, et le régent rêvait d'obtenir de pareils écrits de chacun."
+      ]
+    },
+    {
+      "titre": "Mlle Delaunay et le chevalier de Ménil s'aiment par billets sous les yeux de Maisonrouge",
+      "paragraphes": [
+        "Au printemps 1719, les prisonniers eurent droit à une promenade sur le bastion de la forteresse. Maisonrouge s'était pris d'affection pour Mlle Delaunay, sans jamais le déclarer, et il serait le seul homme dont elle se sentirait vraiment aimée. Pourtant, ce fut lui qui alluma l'autre histoire. Il proposa au chevalier de Ménil, logé en face d'elle, d'écrire des vers pour divertir sa voisine, et lui fournit papier et crayon.",
+        "Elle répondit en vers, puis vinrent chaque jour des lettres en prose, que Maisonrouge transportait ouvertes. Ménil força ensuite la serrure de sa propre chambre et vint chez elle pendant que Maisonrouge soupait chez le gouverneur. Il lui parla d'un attachement sérieux et lui promit le mariage dès leur sortie. Elle refusa d'abord, en lui rappelant qu'elle n'avait ni nom ni fortune, mais il répondit que le jugement du monde ne l'arrêtait pas, et elle céda. Rondel faisait passer les billets et montait la garde.",
+        "Cet été-là, Mlle Delaunay chanta à sa fenêtre une scène de l'opéra Iphigénie, et à la fenêtre voisine un autre prisonnier célèbre lui donna la réplique. Les amoureux devinrent imprudents. Un soir, les gardiens fermèrent les serrures alors que Ménil était encore chez elle. Il avait déjà enfreint le règlement en passant la journée chez elle, mais y passer la nuit serait un scandale. Elle appela Maisonrouge depuis sa fenêtre. Il découvrit son rival, pâlit, alla chercher les clefs et ramena Ménil chez lui sans un mot.",
+        "Ménil acheta la complicité d'un gardien, et les visites reprirent. Mais un jour, le gouverneur surgit à l'improviste et ne trouva pas son prisonnier chez lui. Furieux, il fit transférer Ménil dans un cachot au fond d'une tour. Mlle Delaunay, qui ne pleurait jamais, tomba dans le désespoir. Le soir même, elle avoua tout à Maisonrouge. Il ne lui fit aucun reproche et demanda seulement si Ménil voulait l'épouser ; dans ce cas, il promit de favoriser leur bonheur de tout son pouvoir. Il tint parole, porta leurs nouvelles et apaisa le gouverneur."
+      ]
+    },
+    {
+      "titre": "Mlle Delaunay refuse de parler jusqu'à sa libération par la duchesse du Maine",
+      "paragraphes": [
+        "Pendant ce temps, la duchesse négociait à l'extérieur. Pour retrouver la liberté, elle accepta d'écrire une déclaration complète sur l'affaire. Fin décembre 1719, le secrétaire d'État revint voir Mlle Delaunay et lui dit que sa maîtresse avait parlé, qu'elle n'avait plus de raison de se taire. Elle ne dit pas un mot. Il la menaça alors de la garder toute sa vie à la Bastille, puis ne put s'empêcher d'ajouter que la duchesse aurait été heureuse de ne s'être confiée qu'à elle. Elle répondit : « C'est un établissement pour une fille comme moi, qui n'a pas de bien. »",
+        "Le 5 janvier 1720, tous les domestiques de la duchesse furent libérés. Ménil reçut l'ordre de partir en exil chez lui et vint lui dire adieu à la hâte, médiocrement touché de la quitter, tandis qu'elle était gardée plus étroitement que jamais. Les mois passèrent. On lui fit parvenir en cachette la déclaration de sa maîtresse, puis un émissaire pour la délier de ses serments, et Rondel l'exhorta à tenir bon. Quand Ménil revint d'exil, ses lettres avaient changé de ton, et elle commença à douter de lui.",
+        "Au début de l'été 1720, la duchesse fit porter à la Bastille une carte qui lui ordonnait d'écrire. Mlle Delaunay obéit, mais n'écrivit que des choses sans importance, et le régent s'en contenta. Quelques jours plus tard, Maisonrouge traversa la cour en courant, avec à la main la lettre de cachet qui la libérait, après environ un an et demi de prison. « Vous voilà libre, lui dit-il, et je vous perds. »",
+        "Elle partit aussitôt pour Sceaux. En chemin, elle rendit visite à l'abbé aveugle, qui était mourant. Le soir, la duchesse l'aperçut dans le jardin, fit arrêter sa voiture et l'embrassa, bien aise de la revoir, et la servante reprit son service.",
+        "Elle épousa en 1735 un officier, le baron de Staal, et devint Mme de Staal. Elle mourut en 1750, et ses Mémoires parurent en 1755 avec un vrai succès. Ses pages sur la Bastille, pleines d'humour et de lucidité, comptent parmi les rares témoignages de l'intérieur de la forteresse, et celle qui s'était tue devant les ministres avait fini par raconter ce qu'elle avait vu.",
+        "Le 14 juillet 1789, quand la foule prit la Bastille, le gouverneur de la forteresse était le fils de celui qui avait accueilli Mlle Delaunay."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Presque tout vient des Mémoires de Mme de Staal, lus dans l'édition de 1755 et dans celle de 1821. C'est un témoin direct, mais elle écrit des années plus tard, à son avantage. Elle ne dit rien du fond du complot, et certaines dates restent vagues.",
+        "Deux journaux tenus à Paris recoupent le cadre. Jean Buvat, copiste à la Bibliothèque du roi, note qu'une dame d'honneur et « la demoiselle de Launay » ont été enfermées à la Bastille. Il parle aussi de lettres de leur main saisies chez l'ambassadeur, que les Mémoires ne mentionnent jamais. Buvat se trompe parfois : une note ancienne, en marge de son manuscrit, conteste plusieurs de ses informations.",
+        "L'avocat Barbier décrit la peur dans Paris et la dispersion de la famille du Maine. Sur un point, les sources divergent : Buvat et Barbier placent l'arrestation de la duchesse à Paris, mais une note marginale chez Buvat la situe à Sceaux. Les Mémoires confirment Paris."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit : chaque point est une hypothèse, avec son raisonnement et ses appuis.",
+        "– Elle s'appelle Marguerite-Jeanne Cordier, dite Mlle Delaunay, et non Rose. Raisonnement : un prénom que personne n'emploie de son vivant a toutes les chances d'être une erreur ou un usage tardif. Appuis : l'absence de ce prénom dans les textes, et l'usage constant de Delaunay ou de Launay.\n– Mlle Delaunay est une adulte de vingt-cinq à trente-quatre ans en 1718, sans précision possible. Raisonnement : son rôle de lectrice et de secrétaire suppose l'âge adulte, et son comportement devant les juges une certaine maturité. Appuis : les deux dates de naissance proposées et son mariage en 1735.\n– La libération a lieu au début de l'été 1720, après environ un an et demi de prison. Raisonnement : on additionne l'attente qui suit le retour de la duchesse, la déclaration de 1720 et la mort de Chaulieu. Appuis : ces trois repères et la date d'arrestation du 29 décembre 1718.\n– Les lettres de sa main saisies chez l'ambassadeur étaient des lettres de la duchesse écrites sous sa dictée. Raisonnement : sa fonction de secrétaire explique son écriture, et l'avouer l'aurait compromise. Appuis : le rôle de plume, le silence qu'elle garde devant les juges, et la saisie du paquet en décembre 1718.\n– Mlle Delaunay est la confidente et la secrétaire de la duchesse, non une conspiratrice. Raisonnement : une femme sans nom ni fortune ne décide pas d'un complot avec l'Espagne, mais elle en connaît les secrets à force de vivre auprès de sa maîtresse. Appuis : ses fonctions auprès de la duchesse, les lettres du baron de Walef et son silence devant les ministres.\n– Le cadre général est exact tel qu'il est donné. Raisonnement : ces faits sont bien établis et servent seulement à situer l'histoire. Appuis : leur place dans les ouvrages de référence."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Mémoires de Madame de Staal, écrits par elle-même, t. I et II",
+      "auteur": "Marguerite-Jeanne Cordier Delaunay, baronne de Staal",
+      "date": "rédigés vers 1720-1750 ; publiés à « Londres » en 1755",
+      "bibliotheque": "Internet Archive",
+      "cote": "bim_eighteenth-century_mmoires-de-madame-de-st_staal-marguerite-jeanne_1755_1 et _2",
+      "langue": "français",
+      "url": "https://archive.org/details/bim_eighteenth-century_mmoires-de-madame-de-st_staal-marguerite-jeanne_1755_2"
+    },
+    {
+      "titre": "Mémoires de madame de Staal, écrits par elle-même, t. I (éd. de 1821)",
+      "auteur": "Marguerite-Jeanne Cordier Delaunay, baronne de Staal",
+      "date": "1821",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k6209220x",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6209220x/f263.item"
+    },
+    {
+      "titre": "Journal de la Régence (1715-1723), t. I",
+      "auteur": "Jean Buvat",
+      "date": "tenu au jour le jour ; éd. Campardon 1865",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k56589576",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k56589576/f354.item"
+    },
+    {
+      "titre": "Journal historique et anecdotique du règne de Louis XV, t. I",
+      "auteur": "Edmond-Jean-François Barbier",
+      "date": "tenu à partir de 1718 ; éd. La Villegille 1847",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k111940v",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k111940v/f51.item"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Pourquoi le sujet porte-t-il le prénom « Rose » alors que les textes de l'époque disent Mlle de Launay ou Delaunay ?",
+      "reponse": "Le prénom Rose est absent de tous les textes d'époque. La femme de chambre est appelée Mlle de Launay ou Delaunay, et son état civil la nomme Marguerite-Jeanne Cordier. Rose est donc une appellation tardive, sans appui dans les textes : le récit l'écarte et l'appelle Mlle Delaunay.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quand est-elle née : en 1684 ou en 1693 ?",
+      "reponse": "Le récit ne donne pas d'âge, et les deux dates sont compatibles avec les faits. En 1718, elle aurait trente-quatre ou vingt-cinq ans : un âge où l'on peut être élevée au couvent, lire la nuit à une duchesse et lui servir de plume, puis résister seule à des ministres.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quand a-t-elle été libérée exactement ?",
+      "reponse": "Au début de l'été 1720. Cette date se déduit de trois repères : sa dernière déclaration, qui date de 1720, les cinq mois d'attente qui suivent le retour de la duchesse, et la mort de Chaulieu, trois semaines plus tard. Cela fait environ un an et demi de prison depuis le 29 décembre 1718.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi des lettres de sa main, saisies chez l'ambassadeur, ne sont-elles jamais évoquées par elle ?",
+      "reponse": "Elle servait de plume à la duchesse : ces lettres sont celles de sa maîtresse, écrites sous sa dictée. Les évoquer, c'était avouer qu'elle connaissait le complot et en avait été l'instrument. Elle se tait donc, comme elle se tait devant les ministres.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quel rôle exact a-t-elle joué dans le complot ?",
+      "reponse": "Elle sait beaucoup, car elle lit à la duchesse et lui sert de plume, mais elle ne livre jamais le fond de l'affaire. Elle reconnaît seulement avoir reçu des lettres du baron de Walef et répond sur le reste par des demi-vérités. Elle est une confidente et une secrétaire, non une conspiratrice.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Le cadre général du récit (Régence, Philippe V, fonctionnement de la Bastille, mariage de 1735, parenté entre les gouverneurs) est-il aussi sûr que les Mémoires ?",
+      "reponse": "Pour l'essentiel, oui. Ce cadre est connu par ailleurs et le récit n'en tire aucune conclusion nouvelle.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Décembre 1718 : Mlle Delaunay, femme de chambre de la duchesse du Maine, entre à la Bastille pour un complot avec l'Espagne. Un an et demi sans rien avouer, un amour par billets avec un prisonnier, et tout raconté ensuite dans ses Mémoires.",
+  "tweetEn": "🏛️ HISTORY | In December 1718, a duchess's maid was locked in the Bastille over a plot with Spain. For 18 months she told ministers nothing, fell for a fellow prisoner through smuggled notes, and later wrote it all down as Madame de Staal.",
+  "tweetLong": "En 1718, le roi de France a huit ans, et c'est le régent qui gouverne à sa place.\n\nLe Roi-Soleil est mort trois ans plus tôt, après soixante-douze ans de règne.\n\n━━━━━━━━━━\n\nLE COMPLOT\n\nÀ Sceaux, la duchesse du Maine, petite-fille du Grand Condé, tient une cour brillante. En 1718, le régent retire son rang à son mari, fils de Louis XIV et de sa maîtresse, et elle se met à comploter avec l'ambassadeur d'Espagne.\n\nDébut décembre, un messager est arrêté avec des lettres pour un ministre espagnol, et le 9, l'ambassadeur est reconduit à la frontière. Le chevalier de Ménil, lui, jette au feu les papiers compromettants qu'un abbé en fuite lui avait confiés.\n\nLa duchesse sait qu'on va l'arrêter. Une nuit d'alerte, elle plaisante avec ses proches, et sa femme de chambre, Mlle Delaunay, attrape au hasard un livre pour l'endormir. Elle tombe sur Machiavel, ouvert au chapitre des conjurations. La duchesse éclate de rire et fait ôter vite cet indice contre eux.\n\n━━━━━━━━━━\n\nDE LA PART DU ROI\n\nLe 29 décembre, à six heures du matin, une voix inconnue répond à Mlle Delaunay qu'on vient de la part du roi. Un officier des gardes et deux mousquetaires lui ordonnent de se lever. Aucun tribunal ne l'a condamnée : une lettre de cachet, signée au nom de l'enfant-roi, l'envoie à la Bastille sans procès ni date de sortie.\n\nElle prévient les magistrats que les lettres galantes qu'ils vont trouver viennent d'un abbé aveugle de quatre-vingts ans. Elle n'obtient qu'une faveur, que sa jeune servante, Rondel, la suive.\n\nÀ sept heures du soir, le carrosse s'arrête au bout du petit pont. Devant elle se dressent les huit tours rondes de la Bastille, forteresse du Moyen Âge et prison d'État la plus célèbre de France.\n\n━━━━━━━━━━\n\nDERRIÈRE LES VERROUS\n\nOn la conduit dans une grande chambre vide et on lui apporte une chaise de paille, deux pierres pour un fagot et un bout de chandelle collé au mur. La première nuit, un bruit continu lui fait croire à une machine terrible. C'est le tournebroche de la cuisine, juste en dessous.\n\nUne sentinelle sonne une cloche tous les quarts d'heure, et le gouverneur fait couvrir de papier les vitres de sa fenêtre. Elle répond qu'elle est presque aveugle, mais Rondel, elle, voit tout.\n\nPour chasser les souris, elle demande une chatte, qui a des petits, qui en ont d'autres. Elle lit, joue au piquet, et se plaît à penser qu'en prison on ne fait pas sa volonté, mais qu'on ne fait pas non plus celle des autres.\n\n━━━━━━━━━━\n\nL'INTERROGATOIRE\n\nElle craint la torture. Elle en parle à Maisonrouge, l'adjoint du gouverneur, qui s'en va sans répondre, et elle se prépare au pire, jusqu'au jour où elle découvre qu'il est sourd d'une oreille, du côté où elle lui parlait.\n\nAu bout de trois semaines, le garde des sceaux et un secrétaire d'État l'interrogent. Avant d'y aller, elle se met un peu de rouge pour cacher sa pâleur.\n\nÀ chaque question, elle a une réponse qui ne livre rien. Elle s'écarte le moins possible de la vérité, sans jamais la dire tout entière, pendant que d'autres craquent.\n\n━━━━━━━━━━\n\nUN AMOUR PAR BILLETS\n\nMaisonrouge s'est pris d'affection pour elle sans le dire. Pourtant, c'est lui qui propose au chevalier de Ménil, logé en face, d'écrire des vers pour divertir sa voisine.\n\nElle répond en vers, puis viennent des lettres chaque jour, que Maisonrouge porte ouvertes. Ménil force la serrure de sa chambre et vient chez elle. Il lui parle de mariage.\n\nCet été-là, elle chante une scène d'opéra à sa fenêtre, et un autre prisonnier célèbre lui donne la réplique.\n\nUn soir, les gardiens ferment les serrures alors que Ménil est encore chez elle. Elle appelle Maisonrouge, qui découvre son rival, pâlit et le ramène chez lui sans un mot. Un jour, le gouverneur ne trouve pas Ménil chez lui et le fait jeter dans un cachot au fond d'une tour. Elle avoue tout à Maisonrouge, qui ne lui fait aucun reproche.\n\n━━━━━━━━━━\n\nELLE NE DIT PAS UN MOT\n\nLa duchesse, pour retrouver la liberté, accepte d'écrire une déclaration complète. Fin décembre 1719, le secrétaire d'État dit à Mlle Delaunay que sa maîtresse a parlé. Elle ne dit pas un mot, et il la menace de la garder toute sa vie à la Bastille. Elle répond : « C'est un établissement pour une fille comme moi, qui n'a pas de bien. »\n\nAu début de l'été 1720, après environ un an et demi de prison, elle est libérée. Maisonrouge traverse la cour en courant, la lettre de cachet qui la libère à la main. « Vous voilà libre, lui dit-il, et je vous perds. »\n\nElle part pour Sceaux, où la duchesse l'embrasse. En 1735, elle épouse le baron de Staal, un officier, et devient Mme de Staal. Ses Mémoires paraissent en 1755. Le 14 juillet 1789, quand la foule prend la Bastille, le gouverneur de la forteresse est le fils de celui qui avait accueilli Mlle Delaunay.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nPresque tout vient des Mémoires de Mme de Staal, un témoignage direct, mais écrit des années plus tard et à son avantage. Deux journaux parisiens, ceux de Buvat et de Barbier, recoupent le cadre. Sur le lieu de l'arrestation de la duchesse, seule une note marginale chez Buvat diverge, et les Mémoires confirment Paris.\n\nSources : Mémoires de Mme de Staal (éd. 1755 et 1821) ; Journal de Jean Buvat ; Journal de l'avocat Barbier. BnF, Gallica ; Internet Archive.\nImage : estampe de la Bastille, XVIIIe siècle, Rijksmuseum (CC0).",
+  "tweetLongEn": "In 1718 the King of France is eight, and the Regent governs in his place.\n\nThe Sun King had died three years earlier, after seventy-two years on the throne.\n\n━━━━━━━━━━\n\nTHE PLOT\n\nAt Sceaux, the Duchess of Maine, granddaughter of the great Condé, keeps a brilliant court. In 1718 the Regent strips her husband, a son of Louis XIV and his mistress, of his rank, and she begins plotting with Spain's ambassador.\n\nIn early December a courier is arrested with letters for a Spanish minister, and on the 9th the ambassador is escorted to the border. The chevalier de Ménil, for his part, throws into the fire the incriminating papers a fleeing abbé had left with him.\n\nThe duchess knows she is about to be arrested. One night of alarm she stays up with her household and jokes, and her maid, Mlle Delaunay, picks a book at random to send her to sleep. She comes upon Machiavelli, open at the chapter on conspiracies. The duchess bursts out laughing and has this clue taken away at once.\n\n━━━━━━━━━━\n\nIN THE KING'S NAME\n\nOn December 29, at six in the morning, an unknown voice tells Mlle Delaunay that they come in the king's name. An officer of the guards and two musketeers order her to get up. No court has condemned her: a lettre de cachet, signed in the name of the boy king, sends her to the Bastille with no trial and no release date.\n\nShe warns the magistrates that the love letters they are about to find come from a blind abbé of eighty. She gets only one favour, that her young maid, Rondel, may follow her.\n\nAt seven in the evening the carriage stops at the end of the little bridge. Before her rise the eight round towers of the Bastille, a medieval fortress and France's most famous state prison.\n\n━━━━━━━━━━\n\nBEHIND THE BOLTS\n\nShe is taken to a large empty room and brought a straw chair, two stones for a bundle of sticks and a candle stub stuck to the wall. The first night, a steady noise makes her think of some terrible machine. It is the kitchen spit, just below.\n\nA sentry rings a bell every quarter of an hour, and the governor has the panes of her window papered over. She answers that she is nearly blind, but Rondel sees everything.\n\nTo drive off the mice she asks for a cat, which has kittens, which have kittens of their own. She reads, plays piquet, and likes to think that in prison you cannot do as you please, but neither do you have to do as others please.\n\n━━━━━━━━━━\n\nTHE INTERROGATION\n\nShe fears torture. She raises it with Maisonrouge, the governor's deputy, who walks away without answering, and she braces for the worst until the day she finds he is deaf in one ear, on the side she had spoken to.\n\nThree weeks in, the Keeper of the Seals and a secretary of state question her. Before going, she puts on a little rouge to hide her pallor.\n\nEvery answer gives nothing away. She strays from the truth as little as possible, without ever telling it whole, while others crack.\n\n━━━━━━━━━━\n\nLOVE BY NOTE\n\nMaisonrouge has grown fond of her without saying so. Yet it is he who suggests that the chevalier de Ménil, lodged opposite, write verses to amuse his neighbour.\n\nShe answers in verse, then daily letters follow, carried open by Maisonrouge. Ménil picks the lock of his room and comes to hers. He talks of marriage.\n\nThat summer she sings a scene from an opera at her window, and another famous prisoner answers from the next window.\n\nOne evening the guards lock up while Ménil is still with her. She calls Maisonrouge, who finds his rival, goes pale and walks him back to his room without a word. One day the governor does not find Ménil in his room and has him thrown into a dungeon at the foot of a tower. She confesses everything to Maisonrouge, who does not reproach her.\n\n━━━━━━━━━━\n\nNOT A WORD\n\nTo win back her freedom, the duchess agrees to write a full statement. At the end of December 1719 the secretary of state tells Mlle Delaunay that her mistress has talked. She says not a word, and he threatens to keep her in the Bastille for life. She answers: \"It is a place for a girl like me, who has no fortune.\"\n\nAt the beginning of the summer of 1720, after about a year and a half in prison, she is freed. Maisonrouge runs across the courtyard with the release order in his hand. \"You are free,\" he tells her, \"and I am losing you.\"\n\nShe goes to Sceaux, where the duchess embraces her. In 1735 she marries the Baron de Staal, an officer, and becomes Mme de Staal. Her memoirs appear in 1755. On July 14, 1789, when the crowd takes the Bastille, the fortress's governor is the son of the man who had received Mlle Delaunay.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nNearly everything comes from Mme de Staal's memoirs, a direct account but written years later and in her own favour. Two Paris diaries, Buvat's and Barbier's, cross-check the setting. On where the duchess was arrested, only a marginal note in Buvat differs, and the memoirs confirm Paris.\n\nSources: Mémoires de Mme de Staal (1755 and 1821 editions); Jean Buvat's journal; the lawyer Barbier's journal. BnF, Gallica; Internet Archive.\nImage: 18th-century print of the Bastille, Rijksmuseum (CC0)."
 }

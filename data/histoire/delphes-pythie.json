@@ -1,192 +1,195 @@
 {
- "id": "delphes-pythie",
- "titre": "La Pythie, l'oracle qui ruina Crésus",
- "chapeau": "Pendant plus de mille ans, rois, cités et paysans grecs sont venus demander l’avenir à une femme assise sur un trépied. Le temple se trouve au flanc du mont Parnasse. Ses réponses à double sens ont ruiné le richissime Crésus et nourri le débat athénien avant la victoire de Salamine.",
- "annee": -480,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Themis_Aigeus_Antikensammlung_Berlin_F2538.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Themis_Aigeus_Antikensammlung_Berlin_F2538.jpg",
-  "credit": "Peintre de Kodros, coupe attique à figures rouges, vers 440-430 av. J.-C., Antikensammlung de Berlin, F 2538 (Wikimedia Commons)",
-  "licence": "Domaine public",
-  "alt": "Médaillon de céramique grecque rouge sur fond noir : une femme voilée, assise sur un haut trépied, tient une coupe et un rameau de laurier ; face à elle, un roi barbu couronné l'écoute debout, près d'une colonne."
- },
- "methode": "Les faits du récit viennent d'auteurs antiques lus dans des éditions numérisées : Hérodote (livres I, VI et VII, traduction Larcher sur Wikisource), Diodore de Sicile (livre XVI), Strabon (livre IX) et deux traités de Plutarque. Aucun n'est un témoin des débuts de l'oracle ; les légendes sont présentées comme telles. Le contexte général (cités grecques, guerres médiques, fin des cultes païens) s'appuie sur des connaissances de référence. L'image, une coupe peinte à Athènes au Ve siècle avant notre ère, montre une scène mythologique et non une consultation réelle.",
- "sections": [
-  {
-   "titre": "Au flanc du Parnasse, une femme sur un trépied répond aux rois",
-   "paragraphes": [
-    "Pendant plus de mille ans, rois, cités et simples paysans grecs vinrent demander l’avenir à Delphes, au flanc du mont Parnasse, au centre de la Grèce. Les cités, Athènes, Sparte, Corinthe et des centaines d’autres, étaient indépendantes et se faisaient souvent la guerre, mais elles partageaient une langue, des poèmes et des dieux. Avant une guerre ou la fondation d’une ville, chacun voulait savoir ce que pensaient les dieux, et l’on consultait un oracle, un sanctuaire où un dieu répond aux humains. Delphes les éclipsait tous.",
-    "Là parlait la Pythie, prêtresse d’Apollon, par la bouche de qui le dieu était censé s’exprimer. Elle siégeait sur un haut trépied de bronze, au fond du temple, au-dessus d’une crevasse d’où les Grecs croyaient qu’un souffle montait, qui lui inspirait une fureur divine. Ce n’était pas une grande dame, mais une femme de la région. Autrefois, on choisissait des jeunes filles ; puis un visiteur en enleva une, et l’on prit désormais des femmes de plus de cinquante ans, habillées en jeunes filles, pour que pareil enlèvement ne se reproduise pas.",
-    "Autour d’elle, des prêtres et des interprètes encadraient les consultations. En face venaient des envoyés de rois, des ambassadeurs, des particuliers, qui sacrifiaient un animal avant d’interroger la Pythie. Ses paroles étaient brèves et obscures : les prêtres et les interprètes les recueillaient, parfois avec l’aide de poètes du sanctuaire, et les mettaient en vers pour les consultants."
-   ]
+  "id": "delphes-pythie",
+  "titre": "La Pythie, l'oracle qui ruina Crésus",
+  "chapeau": "Pendant plus de mille ans, rois, cités et paysans grecs sont venus demander l’avenir à une femme assise sur un trépied. Le temple se trouve au flanc du mont Parnasse. Ses réponses à double sens ont ruiné le richissime Crésus et nourri le débat athénien avant la victoire de Salamine.",
+  "annee": -480,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/79/Themis_Aigeus_Antikensammlung_Berlin_F2538.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Themis_Aigeus_Antikensammlung_Berlin_F2538.jpg",
+    "credit": "Peintre de Kodros, coupe attique à figures rouges, vers 440-430 av. J.-C., Antikensammlung de Berlin, F 2538 (Wikimedia Commons)",
+    "licence": "Domaine public",
+    "alt": "Médaillon de céramique grecque rouge sur fond noir : une femme voilée, assise sur un haut trépied, tient une coupe et un rameau de laurier ; face à elle, un roi barbu couronné l'écoute debout, près d'une colonne."
   },
-  {
-   "titre": "Crésus, roi de Lydie, met les oracles à l’épreuve",
-   "paragraphes": [
-    "Vers 550 avant notre ère, Crésus régnait à Sardes, en Lydie, sur un royaume célèbre pour son or. Il s’inquiétait de la montée des Perses, dont le chef, Cyrus, venait de renverser son voisin, et avant d’agir il voulut savoir quel oracle disait vrai. Il envoya donc des messagers dans plusieurs sanctuaires, dont Delphes, à des centaines de kilomètres de Sardes, avec une consigne : le centième jour, demander ce que faisait le roi.",
-    "Ce jour-là, Crésus choisit la chose la plus impossible à deviner. Il découpa lui-même une tortue et un agneau, et les fit cuire ensemble dans un chaudron de bronze fermé par un couvercle du même métal. Seule Delphes répondit juste : la Pythie dit sentir l’odeur d’une tortue cuite avec de l’agneau dans un vase de bronze, et elle prononça ces vers : « Je connais le nombre des grains de sable et les bornes de la mer ; je comprends le langage du muet. » Crésus fut convaincu.",
-    "Pour se concilier le dieu, il fit immoler trois mille animaux et brûler des lits dorés et des robes de pourpre. Puis il envoya à Delphes des lingots d’or, un lion d’or massif et deux grands vases pour mélanger l’eau et le vin, l’un d’or, l’autre d’argent."
-   ]
-  },
-  {
-   "titre": "Crésus franchit le fleuve Halys et détruit un grand empire : le sien",
-   "paragraphes": [
-    "Alors Crésus posa la vraie question : devait-il faire la guerre aux Perses ? La réponse parut claire : s’il attaquait, il détruirait un grand empire. Le roi jubila. Il en posa une troisième : son règne durerait-il ? La Pythie répondit que le jour où un mulet serait roi des Mèdes, il devrait fuir, et Crésus se crut tranquille, car un mulet sur le trône lui semblait impossible.",
-    "Il franchit le fleuve Halys, frontière entre les deux puissances, et attaqua. Mais la guerre tourna mal. Cyrus contre-attaqua, prit Sardes au bout de quatorze jours et captura le roi. Crésus avait bien détruit un grand empire, le sien.",
-    "Vaincu, il obtint de son vainqueur le droit d’envoyer ses chaînes à Delphes, et il demanda au dieu s’il n’avait pas honte de l’avoir trompé. La réponse fut cinglante : il aurait dû demander de quel empire il s’agissait. Le mulet, c’était Cyrus lui-même, né d’une mère mède de sang royal et d’un père perse de rang inférieur. Crésus finit par l’admettre : la faute venait de lui, et non du dieu."
-   ]
-  },
-  {
-   "titre": "Les Athéniens supplient la Pythie et reçoivent un mur de bois",
-   "paragraphes": [
-    "Un demi-siècle plus tard, les Perses possédaient le plus grand empire du monde, et en 480 leur roi Xerxès marcha sur la Grèce avec une armée immense. Athènes envoya ses députés à Delphes. La Pythie les accueillit par un cri : « Malheureux ! pourquoi vous tenez-vous assis ? » Elle leur ordonna de fuir jusqu’aux extrémités de la terre, car Athènes serait rasée et brûlée.",
-    "Les députés étaient effondrés. Un notable de Delphes leur donna une idée : revenir en suppliants, des rameaux d’olivier à la main, et jurer de ne pas quitter le sanctuaire avant d’avoir une meilleure réponse. La deuxième réponse fut plus obscure. Zeus, dit la Pythie, accordait aux Athéniens une muraille de bois qui seule ne serait pas prise, et elle ajouta que Salamine, la divine, perdrait les enfants des femmes."
-   ]
-  },
-  {
-   "titre": "Thémistocle déchiffre l’oracle, et Athènes gagne à Salamine",
-   "paragraphes": [
-    "À Athènes, l’assemblée se déchira. Les plus âgés pensaient que le mur de bois était l’ancienne palissade de l’Acropole, d’autres y voyaient les navires, et les devins lisaient dans le nom de Salamine l’annonce d’une défaite en mer. Thémistocle fit alors une remarque de bon sens : si le malheur devait frapper les Athéniens, la Pythie aurait appelé Salamine infortunée, et non divine. Les morts promis seraient donc ceux de l’ennemi, et le mur de bois, c’étaient les vaisseaux.",
-    "Les Athéniens le suivirent. Ils évacuèrent leur ville et livrèrent bataille sur mer, près de l’île de Salamine, où la flotte perse fut brisée, et Xerxès rentra en Asie. Crésus avait lu ce qu’il espérait ; les Athéniens, eux, avaient débattu, et ils avaient gagné."
-   ]
-  },
-  {
-   "titre": "Une Pythie achetée, une autre menacée, une autre morte",
-   "paragraphes": [
-    "Delphes n’était pourtant pas à l’abri des pressions. Un roi de Sparte fit soudoyer une Pythie pour écarter un rival ; l’intrigue fut découverte, le complice banni et la prêtresse destituée. Au IVe siècle avant notre ère, un chef de guerre s’empara du sanctuaire et ordonna à la Pythie de monter sur le trépied hors du jour prévu par la coutume. Elle refusa, il la menaça, et elle lâcha qu’il lui était permis de faire ce qu’il voulait. Il fit graver la phrase comme un oracle en sa faveur.",
-    "À l’époque romaine, on força une séance malgré de mauvais présages. La voix de la Pythie devint rauque, elle s’effondra en poussant un cri, et elle mourut quelques jours plus tard."
-   ]
-  },
-  {
-   "titre": "Delphes décline, puis se tait quand l’Empire romain devient chrétien",
-   "paragraphes": [
-    "Vers l’an 100, Delphes avait perdu de son éclat. La Grèce vivait sous la domination de Rome, et la plupart des oracles s’étaient tus. Delphes employait autrefois deux Pythies, et une troisième en réserve ; il n’en restait qu’une, et elle suffisait. Les contemporains avançaient des explications : la Grèce s’était dépeuplée, et il y avait moins de monde pour consulter ; les cités, sous la tutelle de Rome, n’avaient plus guère de guerres ni de colonies à décider ; ou bien le souffle de la terre faiblissait, comme une source qui tarit.",
-    "L’oracle parla encore trois siècles. Il se tut à la fin du IVe siècle de notre ère, quand l’Empire romain, devenu chrétien, interdit les cultes païens. Les ruines de Delphes, fouillées à partir de la fin du XIXe siècle, comptent aujourd’hui parmi les sites les plus visités de Grèce, et le mot pythie désigne encore quelqu’un qui prétend lire l’avenir."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Aucune Pythie n’a laissé de témoignage. Tout vient d’hommes qui écrivaient sur elle. Hérodote, vers 430 avant notre ère, est le plus ancien des auteurs lus ici. Il raconte Crésus un siècle après les faits, et cite des vers sans dire d’où il les tient.",
-    "Diodore et Strabon reprennent des récits plus anciens. Ils les présentent eux-mêmes comme des « on dit », dont la légende des chèvres. Plutarque, prêtre de Delphes, connaît le sanctuaire de l’intérieur, mais il écrit des dialogues philosophiques.",
-    "Les textes ne disent pas ce qui se passait dans la salle de l’oracle. La Pythie parlait-elle elle-même en vers, ou des prêtres mettaient-ils sa parole en forme ? Ce mystère reste entier.",
-    "Ce que le récit ne détaille pas : dès le début de notre ère, on appelait Delphes « le nombril de la terre », car deux aigles lâchés par Zeus aux deux bouts du monde s’y seraient rencontrés ; la légende des origines veut qu’une crevasse se soit ouverte dans le sol, que les chèvres qui s’en approchaient aient bondi en poussant des cris inconnus, et que le chevrier venu voir se soit mis à prédire l’avenir ; ceux qui se penchaient au-dessus du trou étaient saisis d’un délire prophétique, certains sautaient dedans et disparaissaient, et l’on confia alors ce don dangereux à une seule femme assise sur un trépied ; la Pythie prononçait ses oracles en vers ou en prose ; à la troisième question de Crésus, elle répondit que le jour où « un mulet » serait roi des Mèdes, il devrait fuir ; Athènes reçut d’abord l’ordre de fuir et la prédiction de sa ruine ; la deuxième réponse promettait « une muraille de bois » et ajoutait : « Ô divine Salamine ! tu perdras les enfants des femmes » ; Thémistocle fit remarquer qu’elle aurait dit « infortunée Salamine », pas « divine Salamine » ; menacée par le chef de guerre, la Pythie lâcha : « Il t’est permis de faire ce que tu veux »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Pour que le récit se lise sans trou, nous avons déduit certains points à partir des faits connus et du contexte de l’époque. Voici ce que nous avons supposé.",
-    "– Des prêtres qui mettent les paroles en vers. Nous supposons que la Pythie parle brièvement et que les prêtres mettent ses mots en vers. Le raisonnement : des interprètes et des poètes du sanctuaire entourent chaque consultation. Appuis : les prêtres et interprètes présents, et les hexamètres attribués à la Pythie.\n– Une crevasse née de la légende. Nous supposons que l’histoire de la crevasse et du souffle explique la transe après coup. Le raisonnement : un lieu sacré appelle une origine surnaturelle. Appuis : les récits d’origine, rapportés comme des « on dit ».\n– Des oracles à Crésus remaniés. Nous supposons que les réponses ont été arrangées après la chute du roi. Le raisonnement : les phrases à double sens expliquent la défaite et dédouanent le dieu. Appuis : un récit écrit un siècle après les faits et les dons de Crésus à Delphes.\n– Des Pythies âgées pour éviter les enlèvements. Nous supposons que le changement d’âge répond à l’enlèvement d’une jeune Pythie. Le raisonnement : des femmes plus âgées sont moins exposées. Appuis : l’anecdote de l’enlèvement et la tenue de jeune fille qu’elles gardent.\n– Une Pythie morte à une date inconnue. Nous supposons que l’épisode se place à l’époque romaine, quand une seule Pythie sert. Le raisonnement : celui qui le raconte est un prêtre de Delphes qui écrit vers l’an 100. Appuis : sa fonction et le déclin des Pythies, réduites à une seule.\n– Une fin à la fin du IVe siècle. Nous supposons que l’oracle se tait à la fin du IVe siècle de notre ère. Le raisonnement : il parle encore trois siècles après l’an 100. Appuis : l’interdiction des cultes païens par l’Empire devenu chrétien.\n– Moins de questions sous Rome. Nous supposons que la domination romaine réduit les consultations. Le raisonnement : les cités ne décident plus seules de leurs guerres. Appuis : les explications avancées à l’époque, dont le dépeuplement de la Grèce."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Histoire, livre I (trad. P.-H. Larcher, 1850), chap. 46-55, 75-91",
-   "auteur": "Hérodote",
-   "date": "vers 430 av. J.-C.",
-   "bibliotheque": "Wikisource",
-   "cote": "Histoire (Hérodote)/Trad. Larcher, 1850/Livre I",
-   "langue": "grec ancien (traduction française)",
-   "url": "https://fr.wikisource.org/wiki/Histoire_(H%C3%A9rodote)/Trad._Larcher,_1850/Livre_I"
-  },
-  {
-   "titre": "Histoire, livre VI (trad. P.-H. Larcher, 1850), chap. 66",
-   "auteur": "Hérodote",
-   "date": "vers 430 av. J.-C.",
-   "bibliotheque": "Wikisource",
-   "cote": "Histoire (Hérodote)/Trad. Larcher, 1850/Livre VI",
-   "langue": "grec ancien (traduction française)",
-   "url": "https://fr.wikisource.org/wiki/Histoire_(H%C3%A9rodote)/Trad._Larcher,_1850/Livre_VI"
-  },
-  {
-   "titre": "Histoire, livre VII (trad. P.-H. Larcher, 1850), chap. 140-143",
-   "auteur": "Hérodote",
-   "date": "vers 430 av. J.-C.",
-   "bibliotheque": "Wikisource",
-   "cote": "Histoire (Hérodote)/Trad. Larcher, 1850/Livre VII",
-   "langue": "grec ancien (traduction française)",
-   "url": "https://fr.wikisource.org/wiki/Histoire_(H%C3%A9rodote)/Trad._Larcher,_1850/Livre_VII"
-  },
-  {
-   "titre": "Bibliothèque historique, livre XVI, chap. 25-27 (trad. C. L. Sherman, Loeb, 1952)",
-   "auteur": "Diodore de Sicile",
-   "date": "Ier siècle av. J.-C.",
-   "bibliotheque": "LacusCurtius (Université de Chicago)",
-   "cote": "Diodorus Siculus XVI",
-   "langue": "grec ancien (traduction anglaise)",
-   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/16B*.html"
-  },
-  {
-   "titre": "Géographie, livre IX, chap. 3 (trad. H. L. Jones, Loeb, 1927)",
-   "auteur": "Strabon",
-   "date": "début du Ier siècle apr. J.-C.",
-   "bibliotheque": "LacusCurtius (Université de Chicago)",
-   "cote": "Strabo IX.3",
-   "langue": "grec ancien (traduction anglaise)",
-   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/9C*.html"
-  },
-  {
-   "titre": "Sur la disparition des oracles (De defectu oraculorum, trad. F. C. Babbitt, Loeb, 1936)",
-   "auteur": "Plutarque",
-   "date": "vers 100 apr. J.-C.",
-   "bibliotheque": "LacusCurtius (Université de Chicago)",
-   "cote": "Moralia, De defectu oraculorum",
-   "langue": "grec ancien (traduction anglaise)",
-   "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_defectu_oraculorum*.html"
-  },
-  {
-   "titre": "Sur le EI du temple de Delphes (trad. V. Bétolaud, 1870)",
-   "auteur": "Plutarque",
-   "date": "vers 100 apr. J.-C.",
-   "bibliotheque": "Wikisource",
-   "cote": "Sur le EI du temple de Delphes",
-   "langue": "grec ancien (traduction française)",
-   "url": "https://fr.wikisource.org/wiki/Sur_le_EI_du_temple_de_Delphes"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Qui met les réponses en vers, la Pythie ou les prêtres ?",
-   "reponse": "Les deux ont sans doute leur part. La Pythie, saisie par la transe, prononce des paroles brèves et obscures. Les prêtres et les interprètes, présents à chaque consultation, les recueillent, les clarifient et les mettent en vers. Ce partage explique que des hexamètres soient attribués à la Pythie elle-même.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Y a-t-il vraiment une crevasse et un souffle sous le trépied ?",
-   "reponse": "La légende de la crevasse et du souffle sert surtout à expliquer la transe de la Pythie. Elle a pu naître d’un lieu sacré dont on cherchait l’origine surnaturelle. Rien dans le récit ne prouve qu’un gaz ait réellement monté du sol.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les oracles rendus à Crésus sont-ils authentiques ?",
-   "reponse": "Probablement en partie seulement. Les dons de Crésus à Delphes et sa consultation sont plausibles, mais les réponses à double sens, qui expliquent après coup la chute du roi, ont tout d’une histoire reconstruite. Elle fait de la Pythie un oracle infaillible et de Crésus le seul fautif.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Pourquoi les Pythies sont-elles devenues des femmes de plus de cinquante ans ?",
-   "reponse": "L’histoire dit qu’un visiteur a enlevé une jeune Pythie. Pour éviter que cela se reproduise, on a choisi des femmes plus âgées, habillées en jeunes filles pour garder l’image de pureté. Le motif est logique, même si l’anecdote est une tradition.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Qui est la Pythie qui meurt après une séance forcée, et quand ?",
-   "reponse": "On ne peut donner ni nom ni date précise. L’épisode est rapporté par un prêtre de Delphes qui écrit vers l’an 100, et il se place donc à l’époque romaine, quand une seule Pythie suffit.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quand l’oracle de Delphes s’éteint-il ?",
-   "reponse": "À la fin du IVe siècle de notre ère. Vers l’an 100, l’oracle est déjà affaibli, et il parle encore trois siècles, ce qui mène à la fin du IVe siècle. Il se tait alors, quand l’Empire romain devenu chrétien interdit les cultes païens.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Pourquoi les consultations se font-elles plus rares à l’époque romaine ?",
-   "reponse": "La Grèce est sous la domination de Rome. Les cités, qui consultaient autrefois avant une guerre ou la fondation d’une ville, n’ont plus guère de ces décisions à prendre, et la population a diminué. Il y a donc moins de questions à poser au dieu.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | Vers 550 avant notre ère, Crésus fait cuire une tortue et un agneau. À Delphes, la Pythie décrit exactement le plat. Le roi la croit, puis apprend qu’un empire détruit sera le sien. Athènes, elle, débat du « mur de bois » avant Salamine.",
- "tweetEn": "🏛️ HISTORY | Around 550 BC, Croesus cooks a tortoise and a lamb. At Delphi, the Pythia describes the dish exactly. The king trusts her, then learns the empire destroyed will be his own. Athens debates the \"wooden wall\" before Salamis.",
- "tweetLong": "UN TEMPLE AU FLANC DU PARNASSE, ET UNE FEMME SUR UN TRÉPIED\n\nPendant plus de mille ans, rois, cités et simples paysans viennent demander l’avenir à Delphes. Le temple se trouve au flanc du mont Parnasse, au centre de la Grèce.\n\nLes cités grecques sont indépendantes : Athènes, Sparte, Corinthe et des centaines d’autres. Elles se font souvent la guerre. Pourtant, elles partagent une langue, des poèmes et des dieux.\n\nAvant une guerre ou la fondation d’une ville, on veut savoir ce que pensent les dieux. On consulte alors un oracle, un sanctuaire où un dieu répond aux humains. Delphes les éclipse tous.\n\nAu début de notre ère, le géographe Strabon note qu’on appelle le lieu « le nombril de la terre ». La légende raconte que deux aigles lâchés par Zeus aux deux bouts du monde s’y étaient rencontrés.\n\nLa Pythie est la prêtresse d’Apollon. C’est par sa bouche que le dieu est censé parler. Elle siège sur un haut trépied de bronze, au fond du temple, au-dessus de la crevasse.\n\nElle est une femme de la région, pas une grande dame. Diodore, historien du Ier siècle avant notre ère, rapporte qu’on choisissait autrefois des jeunes filles. Après qu’un visiteur en eut enlevé une, on aurait pris des femmes de plus de cinquante ans, habillées en jeunes filles.\n\nAutour d’elle, des prêtres et des « interprètes » encadrent les consultations. En face, des envoyés de rois, des ambassadeurs, des particuliers. Ils sacrifient un animal, puis interrogent la Pythie.\n\nDiodore raconte aussi la légende des origines. Une crevasse s’ouvre dans le sol. Les chèvres qui s’en approchent bondissent et poussent des cris inconnus. Le chevrier vient voir, et se met à prédire l’avenir.\n\nCeux qui se penchent au-dessus du trou sont saisis d’un délire prophétique. Certains sautent dedans et disparaissent. On confie alors ce don dangereux à une seule femme, assise sur un trépied au-dessus de la crevasse.\n\nStrabon parle de la même chose, toujours comme d’un « on dit » : un souffle monte d’une grotte profonde, et il inspire une fureur divine. La Pythie reçoit ce souffle et prononce ses oracles, en vers ou en prose.\n\n━━━━━━━━━━\n\nCRÉSUS MET LES DIEUX À L’ÉPREUVE\n\nVers 550 avant notre ère, à Sardes, Crésus, roi de Lydie, règne sur un royaume célèbre pour son or. Le roi s’inquiète de la montée des Perses. Leur chef, Cyrus, vient de renverser son voisin.\n\nAvant d’agir, il veut savoir quel oracle dit vrai. Ses messagers partent vers plusieurs sanctuaires, dont Delphes, à des centaines de kilomètres de Sardes, avec une consigne : le centième jour, demander ce que fait le roi.\n\nCe jour-là, Crésus choisit la chose la plus impossible à deviner. Il découpe lui-même une tortue et un agneau, et les fait cuire ensemble dans un chaudron de bronze fermé par un couvercle du même métal.\n\nSeule Delphes répond juste : la Pythie dit sentir l’odeur d’une tortue cuite avec de l’agneau dans un vase de bronze. Hérodote, qui écrit un siècle plus tard, cite les vers de la Pythie : « Je connais le nombre des grains de sable et les bornes de la mer ; je comprends le langage du muet. » Crésus est convaincu.\n\nPour se concilier le dieu, il fait immoler trois mille animaux. Il fait brûler des lits dorés et des robes de pourpre. Il envoie à Delphes des lingots d’or, un lion d’or massif et deux grands vases pour mélanger l’eau et le vin, l’un d’or, l’autre d’argent.\n\n━━━━━━━━━━\n\n« TU DÉTRUIRAS UN GRAND EMPIRE »\n\nPuis Crésus pose la vraie question : doit-il faire la guerre aux Perses ? Selon Hérodote, la réponse est claire : s’il attaque, il détruira un grand empire. Le roi jubile.\n\nIl pose une troisième question : son règne durera-t-il ? La Pythie répond que le jour où « un mulet » sera roi des Mèdes, il devra fuir. Crésus se croit tranquille. Un mulet sur le trône lui semble impossible.\n\nIl franchit le fleuve Halys, frontière entre les deux puissances, et attaque. La guerre tourne mal. Cyrus contre-attaque, prend Sardes au bout de quatorze jours, et capture le roi. Crésus a bien détruit un grand empire, note Hérodote : le sien.\n\nLe roi vaincu obtient de Cyrus, son vainqueur, le droit d’envoyer ses chaînes à Delphes. Il demande au dieu s’il n’a pas honte de l’avoir trompé. La réponse est cinglante : il aurait dû demander de quel empire il s’agissait.\n\nQuant au mulet, c’était Cyrus lui-même, né d’une mère mède de sang royal et d’un père perse de rang inférieur. « Il reconnut que c’était sa faute, et non celle du dieu », conclut Hérodote.\n\n━━━━━━━━━━\n\n480 AVANT NOTRE ÈRE : ATHÈNES ET LE « MUR DE BOIS »\n\nUn demi-siècle plus tard, les Perses ont le plus grand empire du monde. En 480, leur roi Xerxès marche sur la Grèce avec une armée immense. Athènes envoie ses députés à Delphes.\n\nLa Pythie les accueille par un cri : « Malheureux ! pourquoi vous tenez-vous assis ? » Elle leur ordonne de fuir jusqu’aux extrémités de la terre. Athènes sera rasée et brûlée.\n\nLes députés sont effondrés. Un notable de Delphes a une idée : qu’ils reviennent en suppliants, rameaux d’olivier à la main. Ils jurent de ne pas quitter le sanctuaire avant d’avoir une meilleure réponse.\n\nLa deuxième réponse est plus obscure. Zeus, dit la Pythie, accorde aux Athéniens « une muraille de bois » qui seule ne sera pas prise. Elle ajoute : « Ô divine Salamine ! tu perdras les enfants des femmes. »\n\nÀ Athènes, l’assemblée se déchire. Les plus âgés pensent que le mur de bois est l’ancienne palissade de l’Acropole. D’autres y voient les navires. Les devins, eux, lisent dans « Salamine » l’annonce d’une défaite en mer.\n\nThémistocle fait une remarque de bon sens. Si le malheur devait frapper les Athéniens, la Pythie aurait dit « infortunée Salamine », pas « divine Salamine ». Les morts promis seront ceux de l’ennemi. Le mur de bois, ce sont les vaisseaux.\n\nLes Athéniens le suivent. Ils évacuent leur ville et livrent bataille sur mer, près de l’île de Salamine. La flotte perse est brisée, et Xerxès rentre en Asie.\n\nCrésus avait lu ce qu’il espérait. Les Athéniens, eux, ont débattu, et ils ont gagné.\n\n━━━━━━━━━━\n\nUNE PYTHIE ACHETÉE, UNE AUTRE MENACÉE, UNE AUTRE MORTE\n\nDelphes n’est pas à l’abri des pressions. Selon Hérodote, un roi de Sparte fait soudoyer une Pythie pour écarter un rival. L’intrigue est découverte : le complice est banni, la prêtresse destituée.\n\nAu IVe siècle avant notre ère, un chef de guerre s’empare du sanctuaire. Il ordonne à la Pythie de monter sur le trépied, hors du jour prévu par la coutume. Elle refuse. Il la menace, et elle lâche : « Il t’est permis de faire ce que tu veux. » Il fait graver la phrase comme un oracle en sa faveur.\n\nPlutarque, prêtre de Delphes vers l’an 100, raconte une séance forcée malgré de mauvais présages. La voix de la Pythie devient rauque. Elle s’effondre en poussant un cri, puis meurt quelques jours plus tard.\n\n━━━━━━━━━━\n\nLE DÉCLIN, PUIS LE SILENCE\n\nÀ l’époque de Plutarque, Delphes a perdu de son éclat. La Grèce est sous la domination de Rome. Dans son dialogue Sur la disparition des oracles, la plupart d’entre eux se sont tus.\n\nDelphes employait autrefois deux Pythies, et une troisième en réserve. Il n’en reste qu’une, et elle suffit.\n\nLes personnages du dialogue avancent des explications. La Grèce s’est dépeuplée, il y a moins de monde pour consulter. Le souffle de la terre faiblit, comme une source qui tarit.\n\nL’oracle parle encore trois siècles. Il se tait à la fin du IVe siècle de notre ère, quand l’Empire romain, devenu chrétien, interdit les cultes païens.\n\nLe mot « pythie » désigne encore quelqu’un qui prétend lire l’avenir. Les ruines de Delphes, fouillées à partir de la fin du XIXe siècle, comptent parmi les sites les plus visités de Grèce.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nAucune Pythie n’a laissé de témoignage. Tout vient d’hommes qui écrivaient sur elle. Hérodote, vers 430 avant notre ère, est le plus ancien des auteurs lus ici. Il raconte Crésus un siècle après les faits, et cite des vers sans dire d’où il les tient.\n\nDiodore et Strabon reprennent des récits plus anciens. Ils les présentent eux-mêmes comme des « on dit », dont la légende des chèvres. Plutarque, prêtre de Delphes, connaît le sanctuaire de l’intérieur, mais il écrit des dialogues philosophiques.\n\nLes textes ne disent pas ce qui se passait dans la salle de l’oracle. La Pythie parlait-elle elle-même en vers, ou des prêtres mettaient-ils sa parole en forme ? Ce mystère reste entier.\n\nSources : Hérodote, Histoire, livres I, VI et VII (v. 430 av. J.-C.) · Diodore de Sicile, Bibliothèque historique, XVI (Ier s. av. J.-C.) · Strabon, Géographie, IX (début Ier s.) · Plutarque, Sur la disparition des oracles et Sur le EI de Delphes (v. 100).\nImage : Peintre de Kodros, Égée consultant Thémis sur le trépied de Delphes, coupe attique à figures rouges, vers 440-430 av. J.-C., Antikensammlung de Berlin, F 2538 (domaine public).",
- "tweetLongEn": "A TEMPLE ON THE SLOPES OF MOUNT PARNASSUS, AND A WOMAN ON A TRIPOD\n\nFor more than a thousand years, kings, cities and ordinary farmers have come to Delphi to ask about the future. The temple stands on the slopes of Mount Parnassus, in the heart of Greece.\n\nGreek cities are independent: Athens, Sparta, Corinth and hundreds of others. They often go to war with one another. Yet they share a language, poems and gods.\n\nBefore a war or the founding of a city, people want to know what the gods think. So they consult an oracle, a sanctuary where a god answers humans. Delphi outshines them all.\n\nIn the early first century AD, the geographer Strabo notes that people call the site “the navel of the earth.” Legend says that two eagles released by Zeus from opposite ends of the world met there.\n\nThe Pythia is the priestess of Apollo. The god is said to speak through her mouth. She sits on a tall bronze tripod, at the back of the temple, above the crack.\n\nShe is a local woman, not a great lady. Diodorus, a historian of the first century BC, reports that young virgins were once chosen. After a visitor carried one off, women over fifty were supposedly chosen instead, dressed as girls.\n\nAround her, priests and “interpreters” manage the consultations. Facing her are envoys of kings, ambassadors and private individuals. They sacrifice an animal, then put their question to her.\n\nDiodorus also tells the founding legend. A crack opens in the ground. Goats that approach it leap about and cry out strangely. The goatherd comes to look, and starts to predict the future.\n\nThose who lean over the hole are seized by prophetic frenzy. Some jump in and vanish. So the dangerous gift is entrusted to a single woman, seated on a tripod above the crack.\n\nStrabo describes the same thing, again as hearsay: a breath rises from a deep cave and inspires divine frenzy. The Pythia receives this breath and delivers her oracles, in verse or prose.\n\n━━━━━━━━━━\n\nCROESUS TESTS THE GODS\n\nAround 550 BC, in Sardis, Croesus, king of Lydia, rules a kingdom famous for its gold. The king worries about the rise of the Persians. Their leader, Cyrus, has just overthrown his neighbour.\n\nBefore acting, he wants to know which oracle tells the truth. His messengers set out for several sanctuaries, including Delphi, hundreds of kilometres from Sardis, with one instruction: on the hundredth day, ask what the king is doing.\n\nThat day, Croesus chooses the thing hardest to guess. He cuts up a tortoise and a lamb himself, and cooks them together in a bronze cauldron closed with a bronze lid.\n\nOnly Delphi answers correctly: the Pythia says she smells a tortoise cooked with lamb in a bronze pot. Herodotus, who writes a century later, quotes the Pythia’s verses: “I know the number of the grains of sand and the measure of the sea; I understand the speech of the mute.” Croesus is convinced.\n\nTo win over the god, he sacrifices three thousand animals. He burns gilded beds and purple robes. He sends Delphi gold ingots, a solid gold lion and two large mixing bowls for wine and water, one gold, one silver.\n\n━━━━━━━━━━\n\n“YOU WILL DESTROY A GREAT EMPIRE”\n\nThen Croesus asks the real question: should he make war on the Persians? According to Herodotus, the answer is clear: if he attacks, he will destroy a great empire. The king rejoices.\n\nHe asks a third question: will his reign last? The Pythia replies that the day “a mule” becomes king of the Medes, he must flee. Croesus feels safe. A mule on a throne seems impossible to him.\n\nHe crosses the river Halys, the border between the two powers, and attacks. The war goes badly. Cyrus strikes back, takes Sardis after fourteen days, and captures the king. Croesus has indeed destroyed a great empire, Herodotus notes: his own.\n\nThe defeated king gets permission from Cyrus, his conqueror, to send his chains to Delphi. He asks the god whether he is not ashamed to have deceived him. The reply is scathing: he should have asked which empire was meant.\n\nAs for the mule, it was Cyrus himself, born of a Median mother of royal blood and a Persian father of lower rank. “He admitted that the fault was his, not the god’s,” Herodotus concludes.\n\n━━━━━━━━━━\n\n480 BC: ATHENS AND THE “WOODEN WALL”\n\nHalf a century later, the Persians rule the greatest empire in the world. In 480 BC, their king Xerxes marches on Greece with a huge army. Athens sends envoys to Delphi.\n\nThe Pythia greets them with a cry: “Wretches, why sit you here?” She orders them to flee to the ends of the earth. Athens will be razed and burned.\n\nThe envoys are crushed. A notable of Delphi has an idea: they should return as suppliants, olive branches in hand. They swear not to leave the sanctuary until they get a better answer.\n\nThe second answer is more obscure. Zeus, says the Pythia, grants the Athenians “a wall of wood” that alone will not fall. She adds: “O divine Salamis, you will bring death to the sons of women.”\n\nIn Athens, the assembly splits. The elders think the wooden wall is the old palisade of the Acropolis. Others see ships. The professional seers read “Salamis” as a warning of defeat at sea.\n\nThemistocles makes a sensible point. If disaster were to strike the Athenians, the Pythia would have said “wretched Salamis,” not “divine Salamis.” The promised dead will be the enemy’s. The wooden wall is the ships.\n\nThe Athenians follow him. They evacuate their city and fight at sea, near the island of Salamis. The Persian fleet is smashed, and Xerxes returns to Asia.\n\nCroesus had read what he hoped to read. The Athenians debated, and they won.\n\n━━━━━━━━━━\n\nA PYTHIA BOUGHT, ANOTHER THREATENED, ANOTHER DEAD\n\nDelphi is not safe from pressure. According to Herodotus, a Spartan king has a Pythia bribed to discredit a rival. The plot is discovered: the accomplice is exiled, and the priestess is removed from office.\n\nIn the 4th century BC, a warlord seizes the sanctuary. He orders the Pythia onto her tripod, outside the day set by custom. She refuses. He threatens her, and she snaps: “You may do whatever you want.” He has the words carved as an oracle in his favour.\n\nPlutarch, a priest at Delphi around AD 100, describes a session forced through despite bad omens. The Pythia’s voice turns harsh. She collapses with a cry, and dies a few days later.\n\n━━━━━━━━━━\n\nTHE DECLINE, THEN SILENCE\n\nIn Plutarch’s time, Delphi has lost much of its shine. Greece is under Roman rule. In his dialogue On the Obsolescence of Oracles, most of them are found to have fallen silent.\n\nDelphi once employed two Pythias, plus a third in reserve. Only one is left, and she is enough.\n\nThe dialogue’s characters offer explanations. Greece has emptied out, so fewer people come to consult. The breath of the earth is weakening, like a spring running dry.\n\nThe oracle speaks on for three more centuries. It falls silent at the end of the 4th century AD, when the Roman Empire, now Christian, bans pagan worship.\n\nIn French, “pythie” still means someone who claims to read the future. The ruins of Delphi, excavated from the late 19th century, are among the most visited sites in Greece.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nNo Pythia left a written account. Everything comes from men who wrote about her. Herodotus, around 430 BC, is the oldest author read here. He tells the Croesus story a century after the events, and quotes verses without saying where he got them.\n\nDiodorus and Strabo repeat older accounts. They present these themselves as hearsay, including the legend of the goats. Plutarch, a priest at Delphi, knew the sanctuary from the inside, but he wrote philosophical dialogues.\n\nThe texts never say what happened in the oracle’s chamber. Did the Pythia speak in verse herself, or did priests shape her words? That mystery remains.\n\nSources: Herodotus, Histories I, VI, VII (c. 430 BC) · Diodorus Siculus, Library of History XVI (1st c. BC) · Strabo, Geography IX (early 1st c. AD) · Plutarch, On the Obsolescence of Oracles and On the E at Delphi (c. AD 100).\nImage: Kodros Painter, Aegeus consulting Themis on the Delphic tripod, Attic red-figure cup, c. 440-430 BC, Antikensammlung Berlin, F 2538 (public domain)."
+  "methode": "Les faits du récit viennent d'auteurs antiques lus dans des éditions numérisées : Hérodote (livres I, VI et VII, traduction Larcher sur Wikisource), Diodore de Sicile (livre XVI), Strabon (livre IX) et deux traités de Plutarque. Aucun n'est un témoin des débuts de l'oracle ; les légendes sont présentées comme telles. Le contexte général (cités grecques, guerres médiques, fin des cultes païens) s'appuie sur des connaissances de référence. L'image, une coupe peinte à Athènes au Ve siècle avant notre ère, montre une scène mythologique et non une consultation réelle.",
+  "sections": [
+    {
+      "titre": "Au flanc du Parnasse, une femme sur un trépied répond aux rois",
+      "paragraphes": [
+        "Pendant plus de mille ans, rois, cités et simples paysans grecs vinrent demander l’avenir à Delphes, au flanc du mont Parnasse, au centre de la Grèce. Les cités, Athènes, Sparte, Corinthe et des centaines d’autres, se faisaient souvent la guerre. Elles partageaient pourtant une langue, des poèmes et des dieux, et avant une guerre ou la fondation d’une ville, chacune voulait savoir ce que pensaient ces dieux. Beaucoup interrogeaient un oracle, et Delphes les éclipsait tous.",
+        "Là parlait la Pythie, prêtresse d’Apollon, par la bouche de qui le dieu était censé s’exprimer. C’était une femme de la région, pas une grande dame. Elle s’asseyait sur un haut trépied de bronze, au fond du temple, au-dessus d’une crevasse d’où, croyaient les Grecs, un souffle montait et lui inspirait une fureur divine. On choisissait autrefois des jeunes filles, mais un visiteur en enleva une, et l’on prit dès lors des femmes de plus de cinquante ans, habillées en jeunes filles, pour que pareil enlèvement ne se reproduise pas.",
+        "Des prêtres et des interprètes encadraient les consultations, où les envoyés des rois, les ambassadeurs et les particuliers sacrifiaient d’abord un animal avant d’interroger la Pythie. Ses paroles étaient brèves et obscures. Les prêtres les recueillaient et, parfois avec l’aide de poètes du sanctuaire, les mettaient en vers pour les consultants."
+      ]
+    },
+    {
+      "titre": "Crésus, roi de Lydie, met les oracles à l’épreuve",
+      "paragraphes": [
+        "Vers 550 avant notre ère, Crésus régnait à Sardes, en Lydie, sur un royaume célèbre pour son or. Les Perses montaient en puissance, et leur chef, Cyrus, venait de renverser son voisin. Crésus s’en inquiétait, et avant d’agir il voulut savoir quel oracle disait vrai. Il envoya donc des messagers dans plusieurs sanctuaires, dont Delphes, à des centaines de kilomètres de Sardes. Ils devaient, le centième jour, demander ce que faisait le roi.",
+        "Ce jour-là, Crésus choisit la chose la plus impossible à deviner. Il découpa lui-même une tortue et un agneau, et les fit cuire ensemble dans un chaudron de bronze fermé par un couvercle du même métal. Seule Delphes répondit juste. La Pythie dit sentir l’odeur d’une tortue cuite avec de l’agneau dans un vase de bronze, et elle prononça ces vers : « Je connais le nombre des grains de sable et les bornes de la mer ; je comprends le langage du muet. » Crésus fut convaincu.",
+        "Pour se concilier le dieu, il fit immoler trois mille animaux et brûler des lits dorés et des robes de pourpre. Puis il envoya à Delphes des lingots d’or, un lion d’or massif et deux grands vases pour mélanger l’eau et le vin, l’un d’or, l’autre d’argent."
+      ]
+    },
+    {
+      "titre": "Crésus franchit le fleuve Halys et détruit un grand empire : le sien",
+      "paragraphes": [
+        "Alors Crésus posa la vraie question : devait-il faire la guerre aux Perses ? La réponse parut claire. S’il attaquait, il détruirait un grand empire, et le roi jubila. Il en posa une troisième : son règne durerait-il ? La Pythie répondit que le jour où un mulet serait roi des Mèdes, il devrait fuir, et Crésus se crut tranquille, car un mulet sur le trône lui semblait impossible.",
+        "Il franchit le fleuve Halys, frontière entre les deux puissances, et attaqua. Mais la guerre tourna mal. Cyrus contre-attaqua, prit Sardes au bout de quatorze jours et captura le roi. Crésus avait bien détruit un grand empire, le sien.",
+        "Vaincu, il obtint de Cyrus le droit d’envoyer ses chaînes à Delphes, et il demanda au dieu s’il n’avait pas honte de l’avoir trompé. Le dieu répondit sans ménagement que Crésus aurait dû demander de quel empire il s’agissait, et que le mulet, c’était Cyrus lui-même, fils d’une mère mède de sang royal et d’un père perse de rang inférieur. Crésus finit par reconnaître que la faute venait de lui, et non du dieu."
+      ]
+    },
+    {
+      "titre": "Les Athéniens supplient la Pythie et reçoivent un mur de bois",
+      "paragraphes": [
+        "Un demi-siècle plus tard, les Perses possédaient le plus grand empire du monde, et en 480 leur roi Xerxès marcha sur la Grèce avec une armée immense. Athènes envoya ses députés à Delphes. La Pythie les accueillit par un cri : « Malheureux ! pourquoi vous tenez-vous assis ? » Elle leur ordonna de fuir jusqu’aux extrémités de la terre, car Athènes serait rasée et brûlée.",
+        "Les députés étaient effondrés, et un notable de Delphes leur suggéra de revenir en suppliants, des rameaux d’olivier à la main, et de jurer de ne pas quitter le sanctuaire avant d’avoir une meilleure réponse. La deuxième fut plus obscure que la première. Zeus, dit la Pythie, accordait aux Athéniens une muraille de bois qui seule ne serait pas prise, et elle ajouta que Salamine, la divine, perdrait les enfants des femmes."
+      ]
+    },
+    {
+      "titre": "Thémistocle déchiffre l’oracle, et Athènes gagne à Salamine",
+      "paragraphes": [
+        "À Athènes, l’assemblée se déchira. Les plus âgés pensaient que le mur de bois était l’ancienne palissade de l’Acropole, d’autres y voyaient les navires, et les devins lisaient dans le nom de Salamine l’annonce d’une défaite en mer. Thémistocle fit alors une remarque de bon sens. Si le malheur devait frapper les Athéniens, la Pythie aurait appelé Salamine infortunée, et non divine. Les morts promis seraient donc ceux de l’ennemi, et le mur de bois, c’étaient les vaisseaux.",
+        "Les Athéniens le suivirent. Ils évacuèrent leur ville et livrèrent bataille sur mer, près de l’île de Salamine, où la flotte perse fut brisée, et Xerxès rentra en Asie. Crésus avait lu ce qu’il espérait ; les Athéniens, eux, avaient débattu, et ils avaient gagné."
+      ]
+    },
+    {
+      "titre": "Une Pythie achetée, une autre menacée, une autre morte",
+      "paragraphes": [
+        "Delphes n’était pourtant pas à l’abri des pressions, et un roi de Sparte fit soudoyer une Pythie pour écarter un rival. L’intrigue fut découverte, le complice banni et la prêtresse destituée.",
+        "Au IVe siècle avant notre ère, un chef de guerre s’empara du sanctuaire et ordonna à la Pythie de monter sur le trépied hors du jour prévu par la coutume. Elle refusa. Il la menaça, et elle lâcha qu’il lui était permis de faire ce qu’il voulait. Il fit graver la phrase comme un oracle en sa faveur.",
+        "À l’époque romaine, on força une séance malgré de mauvais présages. La voix de la Pythie devint rauque, elle s’effondra en poussant un cri, et elle mourut quelques jours plus tard."
+      ]
+    },
+    {
+      "titre": "Delphes décline, puis se tait quand l’Empire romain devient chrétien",
+      "paragraphes": [
+        "Vers l’an 100, la Grèce vivait sous la domination de Rome, la plupart des oracles s’étaient tus et Delphes avait perdu de son éclat. Elle employait autrefois deux Pythies, plus une troisième en réserve, mais il n’en restait qu’une, et elle suffisait.",
+        "Les contemporains cherchaient pourquoi. Pour les uns, la Grèce s’était dépeuplée, et l’on était moins nombreux à consulter. D’autres pensaient que les cités, sous la tutelle de Rome, n’avaient plus guère de guerres ni de colonies à décider. D’autres encore disaient que le souffle de la terre faiblissait, comme une source qui tarit.",
+        "L’oracle parla encore trois siècles. Il se tut à la fin du IVe siècle de notre ère, quand l’Empire romain, devenu chrétien, interdit les cultes païens. Les ruines de Delphes, fouillées à partir de la fin du XIXe siècle, comptent aujourd’hui parmi les sites les plus visités de Grèce, et le mot pythie désigne encore quelqu’un qui prétend lire l’avenir."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Aucune Pythie n’a laissé de témoignage, et tout vient d’hommes qui écrivaient sur elle. Hérodote, le plus ancien des auteurs lus ici, écrit vers 430 avant notre ère, un siècle après les faits qu’il raconte à propos de Crésus, et il cite des vers sans dire d’où il les tient.",
+        "Diodore et Strabon reprennent des récits plus anciens, qu’ils présentent eux-mêmes comme des « on dit », dont la légende des chèvres. Plutarque, prêtre de Delphes, connaît le sanctuaire de l’intérieur, mais il écrit des dialogues philosophiques.",
+        "Les textes ne disent pas ce qui se passait dans la salle de l’oracle, ni si la Pythie parlait elle-même en vers ou si des prêtres mettaient sa parole en forme. Ce mystère reste entier.",
+        "Le récit laisse de côté quelques légendes. Dès le début de notre ère, on appelait Delphes « le nombril de la terre », car deux aigles lâchés par Zeus aux deux bouts du monde s’y seraient rencontrés. Pour les origines, on racontait qu’une crevasse s’était ouverte dans le sol, que les chèvres qui s’en approchaient bondissaient en poussant des cris inconnus et que le chevrier venu voir s’était mis à prédire l’avenir. Ceux qui se penchaient au-dessus du trou étaient saisis d’un délire prophétique, certains sautaient dedans et disparaissaient, et l’on confia alors ce don dangereux à une seule femme assise sur un trépied.",
+        "La Pythie prononçait ses oracles en vers ou en prose. Pour Athènes, sa deuxième réponse promettait « une muraille de bois » et ajoutait : « Ô divine Salamine ! tu perdras les enfants des femmes. » Thémistocle fit remarquer qu’elle aurait dit « infortunée Salamine », pas « divine Salamine ». Menacée par le chef de guerre, la Pythie lâcha : « Il t’est permis de faire ce que tu veux. »"
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Pour que le récit se lise sans trou, nous avons déduit certains points à partir des faits connus et du contexte de l’époque. Voici ce que nous avons supposé.",
+        "– Des prêtres qui mettent les paroles en vers. Nous supposons que la Pythie parle brièvement et que les prêtres mettent ses mots en vers. Le raisonnement : des interprètes et des poètes du sanctuaire entourent chaque consultation. Appuis : les prêtres et interprètes présents, et les hexamètres attribués à la Pythie.\n– Une crevasse née de la légende. Nous supposons que l’histoire de la crevasse et du souffle explique la transe après coup. Le raisonnement : un lieu sacré appelle une origine surnaturelle. Appuis : les récits d’origine, rapportés comme des « on dit ».\n– Des oracles à Crésus remaniés. Nous supposons que les réponses ont été arrangées après la chute du roi. Le raisonnement : les phrases à double sens expliquent la défaite et dédouanent le dieu. Appuis : un récit écrit un siècle après les faits et les dons de Crésus à Delphes.\n– Des Pythies âgées pour éviter les enlèvements. Nous supposons que le changement d’âge répond à l’enlèvement d’une jeune Pythie. Le raisonnement : des femmes plus âgées sont moins exposées. Appuis : l’anecdote de l’enlèvement et la tenue de jeune fille qu’elles gardent.\n– Une Pythie morte à une date inconnue. Nous supposons que l’épisode se place à l’époque romaine, quand une seule Pythie sert. Le raisonnement : celui qui le raconte est un prêtre de Delphes qui écrit vers l’an 100. Appuis : sa fonction et le déclin des Pythies, réduites à une seule.\n– Une fin à la fin du IVe siècle. Nous supposons que l’oracle se tait à la fin du IVe siècle de notre ère. Le raisonnement : il parle encore trois siècles après l’an 100. Appuis : l’interdiction des cultes païens par l’Empire devenu chrétien.\n– Moins de questions sous Rome. Nous supposons que la domination romaine réduit les consultations. Le raisonnement : les cités ne décident plus seules de leurs guerres. Appuis : les explications avancées à l’époque, dont le dépeuplement de la Grèce."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Histoire, livre I (trad. P.-H. Larcher, 1850), chap. 46-55, 75-91",
+      "auteur": "Hérodote",
+      "date": "vers 430 av. J.-C.",
+      "bibliotheque": "Wikisource",
+      "cote": "Histoire (Hérodote)/Trad. Larcher, 1850/Livre I",
+      "langue": "grec ancien (traduction française)",
+      "url": "https://fr.wikisource.org/wiki/Histoire_(H%C3%A9rodote)/Trad._Larcher,_1850/Livre_I"
+    },
+    {
+      "titre": "Histoire, livre VI (trad. P.-H. Larcher, 1850), chap. 66",
+      "auteur": "Hérodote",
+      "date": "vers 430 av. J.-C.",
+      "bibliotheque": "Wikisource",
+      "cote": "Histoire (Hérodote)/Trad. Larcher, 1850/Livre VI",
+      "langue": "grec ancien (traduction française)",
+      "url": "https://fr.wikisource.org/wiki/Histoire_(H%C3%A9rodote)/Trad._Larcher,_1850/Livre_VI"
+    },
+    {
+      "titre": "Histoire, livre VII (trad. P.-H. Larcher, 1850), chap. 140-143",
+      "auteur": "Hérodote",
+      "date": "vers 430 av. J.-C.",
+      "bibliotheque": "Wikisource",
+      "cote": "Histoire (Hérodote)/Trad. Larcher, 1850/Livre VII",
+      "langue": "grec ancien (traduction française)",
+      "url": "https://fr.wikisource.org/wiki/Histoire_(H%C3%A9rodote)/Trad._Larcher,_1850/Livre_VII"
+    },
+    {
+      "titre": "Bibliothèque historique, livre XVI, chap. 25-27 (trad. C. L. Sherman, Loeb, 1952)",
+      "auteur": "Diodore de Sicile",
+      "date": "Ier siècle av. J.-C.",
+      "bibliotheque": "LacusCurtius (Université de Chicago)",
+      "cote": "Diodorus Siculus XVI",
+      "langue": "grec ancien (traduction anglaise)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Diodorus_Siculus/16B*.html"
+    },
+    {
+      "titre": "Géographie, livre IX, chap. 3 (trad. H. L. Jones, Loeb, 1927)",
+      "auteur": "Strabon",
+      "date": "début du Ier siècle apr. J.-C.",
+      "bibliotheque": "LacusCurtius (Université de Chicago)",
+      "cote": "Strabo IX.3",
+      "langue": "grec ancien (traduction anglaise)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Strabo/9C*.html"
+    },
+    {
+      "titre": "Sur la disparition des oracles (De defectu oraculorum, trad. F. C. Babbitt, Loeb, 1936)",
+      "auteur": "Plutarque",
+      "date": "vers 100 apr. J.-C.",
+      "bibliotheque": "LacusCurtius (Université de Chicago)",
+      "cote": "Moralia, De defectu oraculorum",
+      "langue": "grec ancien (traduction anglaise)",
+      "url": "https://penelope.uchicago.edu/Thayer/E/Roman/Texts/Plutarch/Moralia/De_defectu_oraculorum*.html"
+    },
+    {
+      "titre": "Sur le EI du temple de Delphes (trad. V. Bétolaud, 1870)",
+      "auteur": "Plutarque",
+      "date": "vers 100 apr. J.-C.",
+      "bibliotheque": "Wikisource",
+      "cote": "Sur le EI du temple de Delphes",
+      "langue": "grec ancien (traduction française)",
+      "url": "https://fr.wikisource.org/wiki/Sur_le_EI_du_temple_de_Delphes"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Qui met les réponses en vers, la Pythie ou les prêtres ?",
+      "reponse": "Les deux ont sans doute leur part. La Pythie, saisie par la transe, prononce des paroles brèves et obscures. Les prêtres et les interprètes, présents à chaque consultation, les recueillent, les clarifient et les mettent en vers. Ce partage explique que des hexamètres soient attribués à la Pythie elle-même.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Y a-t-il vraiment une crevasse et un souffle sous le trépied ?",
+      "reponse": "La légende de la crevasse et du souffle sert surtout à expliquer la transe de la Pythie. Elle a pu naître d’un lieu sacré dont on cherchait l’origine surnaturelle. Rien dans le récit ne prouve qu’un gaz ait réellement monté du sol.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les oracles rendus à Crésus sont-ils authentiques ?",
+      "reponse": "Probablement en partie seulement. Les dons de Crésus à Delphes et sa consultation sont plausibles, mais les réponses à double sens, qui expliquent après coup la chute du roi, ont tout d’une histoire reconstruite. Elle fait de la Pythie un oracle infaillible et de Crésus le seul fautif.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi les Pythies sont-elles devenues des femmes de plus de cinquante ans ?",
+      "reponse": "L’histoire dit qu’un visiteur a enlevé une jeune Pythie. Pour éviter que cela se reproduise, on a choisi des femmes plus âgées, habillées en jeunes filles pour garder l’image de pureté. Le motif est logique, même si l’anecdote est une tradition.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Qui est la Pythie qui meurt après une séance forcée, et quand ?",
+      "reponse": "On ne peut donner ni nom ni date précise. L’épisode est rapporté par un prêtre de Delphes qui écrit vers l’an 100, et il se place donc à l’époque romaine, quand une seule Pythie suffit.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quand l’oracle de Delphes s’éteint-il ?",
+      "reponse": "À la fin du IVe siècle de notre ère. Vers l’an 100, l’oracle est déjà affaibli, et il parle encore trois siècles, ce qui mène à la fin du IVe siècle. Il se tait alors, quand l’Empire romain devenu chrétien interdit les cultes païens.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi les consultations se font-elles plus rares à l’époque romaine ?",
+      "reponse": "La Grèce est sous la domination de Rome. Les cités, qui consultaient autrefois avant une guerre ou la fondation d’une ville, n’ont plus guère de ces décisions à prendre, et la population a diminué. Il y a donc moins de questions à poser au dieu.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Vers 550 avant notre ère, Crésus fait cuire une tortue et un agneau. À Delphes, la Pythie décrit exactement le plat. Le roi la croit, puis apprend qu’un empire détruit sera le sien. Athènes, elle, débat du « mur de bois » avant Salamine.",
+  "tweetEn": "🏛️ HISTORY | Around 550 BC, Croesus cooks a tortoise and a lamb. At Delphi, the Pythia describes the dish exactly. The king trusts her, then learns the empire destroyed will be his own. Athens debates the \"wooden wall\" before Salamis.",
+  "tweetLong": "🏛️ HISTOIRE | La Pythie, l’oracle qui ruina Crésus\nPendant plus de mille ans, rois, cités et paysans grecs sont venus demander l’avenir à une femme assise sur un trépied. Le temple se trouve au flanc du mont Parnasse. Ses réponses à double sens ont ruiné le richissime Crésus et nourri le débat athénien avant la victoire de Salamine.\n\n━━━━━━━━━━\nAu flanc du Parnasse, une femme sur un trépied répond aux rois\n\nPendant plus de mille ans, rois, cités et simples paysans grecs vinrent demander l’avenir à Delphes, au flanc du mont Parnasse, au centre de la Grèce. Les cités, Athènes, Sparte, Corinthe et des centaines d’autres, se faisaient souvent la guerre.\n\nElles partageaient pourtant une langue, des poèmes et des dieux, et avant une guerre ou la fondation d’une ville, chacune voulait savoir ce que pensaient ces dieux. Beaucoup interrogeaient un oracle, et Delphes les éclipsait tous.\n\nLà parlait la Pythie, prêtresse d’Apollon, par la bouche de qui le dieu était censé s’exprimer. C’était une femme de la région, pas une grande dame. Elle s’asseyait sur un haut trépied de bronze, au fond du temple, au-dessus d’une crevasse d’où, croyaient les Grecs, un souffle montait et lui inspirait une fureur divine.\n\nOn choisissait autrefois des jeunes filles, mais un visiteur en enleva une, et l’on prit dès lors des femmes de plus de cinquante ans, habillées en jeunes filles, pour que pareil enlèvement ne se reproduise pas.\n\nDes prêtres et des interprètes encadraient les consultations, où les envoyés des rois, les ambassadeurs et les particuliers sacrifiaient d’abord un animal avant d’interroger la Pythie. Ses paroles étaient brèves et obscures. Les prêtres les recueillaient et, parfois avec l’aide de poètes du sanctuaire, les mettaient en vers pour les consultants.\n\n━━━━━━━━━━\nCrésus, roi de Lydie, met les oracles à l’épreuve\n\nVers 550 avant notre ère, Crésus régnait à Sardes, en Lydie, sur un royaume célèbre pour son or. Les Perses montaient en puissance, et leur chef, Cyrus, venait de renverser son voisin. Crésus s’en inquiétait, et avant d’agir il voulut savoir quel oracle disait vrai. Il envoya donc des messagers dans plusieurs sanctuaires, dont Delphes, à des centaines de kilomètres de Sardes. Ils devaient, le centième jour, demander ce que faisait le roi.\n\nCe jour-là, Crésus choisit la chose la plus impossible à deviner. Il découpa lui-même une tortue et un agneau, et les fit cuire ensemble dans un chaudron de bronze fermé par un couvercle du même métal. Seule Delphes répondit juste.\n\nLa Pythie dit sentir l’odeur d’une tortue cuite avec de l’agneau dans un vase de bronze, et elle prononça ces vers : « Je connais le nombre des grains de sable et les bornes de la mer ; je comprends le langage du muet. » Crésus fut convaincu.\n\nPour se concilier le dieu, il fit immoler trois mille animaux et brûler des lits dorés et des robes de pourpre. Puis il envoya à Delphes des lingots d’or, un lion d’or massif et deux grands vases pour mélanger l’eau et le vin, l’un d’or, l’autre d’argent.\n\n━━━━━━━━━━\nCrésus franchit le fleuve Halys et détruit un grand empire : le sien\n\nAlors Crésus posa la vraie question : devait-il faire la guerre aux Perses ? La réponse parut claire. S’il attaquait, il détruirait un grand empire, et le roi jubila. Il en posa une troisième : son règne durerait-il ? La Pythie répondit que le jour où un mulet serait roi des Mèdes, il devrait fuir, et Crésus se crut tranquille, car un mulet sur le trône lui semblait impossible.\n\nIl franchit le fleuve Halys, frontière entre les deux puissances, et attaqua. Mais la guerre tourna mal. Cyrus contre-attaqua, prit Sardes au bout de quatorze jours et captura le roi. Crésus avait bien détruit un grand empire, le sien.\n\nVaincu, il obtint de Cyrus le droit d’envoyer ses chaînes à Delphes, et il demanda au dieu s’il n’avait pas honte de l’avoir trompé. Le dieu répondit sans ménagement que Crésus aurait dû demander de quel empire il s’agissait, et que le mulet, c’était Cyrus lui-même, fils d’une mère mède de sang royal et d’un père perse de rang inférieur. Crésus finit par reconnaître que la faute venait de lui, et non du dieu.\n\n━━━━━━━━━━\nLes Athéniens supplient la Pythie et reçoivent un mur de bois\n\nUn demi-siècle plus tard, les Perses possédaient le plus grand empire du monde, et en 480 leur roi Xerxès marcha sur la Grèce avec une armée immense. Athènes envoya ses députés à Delphes. La Pythie les accueillit par un cri : « Malheureux ! pourquoi vous tenez-vous assis ? » Elle leur ordonna de fuir jusqu’aux extrémités de la terre, car Athènes serait rasée et brûlée.\n\nLes députés étaient effondrés, et un notable de Delphes leur suggéra de revenir en suppliants, des rameaux d’olivier à la main, et de jurer de ne pas quitter le sanctuaire avant d’avoir une meilleure réponse. La deuxième fut plus obscure que la première. Zeus, dit la Pythie, accordait aux Athéniens une muraille de bois qui seule ne serait pas prise, et elle ajouta que Salamine, la divine, perdrait les enfants des femmes.\n\n━━━━━━━━━━\nThémistocle déchiffre l’oracle, et Athènes gagne à Salamine\n\nÀ Athènes, l’assemblée se déchira. Les plus âgés pensaient que le mur de bois était l’ancienne palissade de l’Acropole, d’autres y voyaient les navires, et les devins lisaient dans le nom de Salamine l’annonce d’une défaite en mer.\n\nThémistocle fit alors une remarque de bon sens. Si le malheur devait frapper les Athéniens, la Pythie aurait appelé Salamine infortunée, et non divine. Les morts promis seraient donc ceux de l’ennemi, et le mur de bois, c’étaient les vaisseaux.\n\nLes Athéniens le suivirent. Ils évacuèrent leur ville et livrèrent bataille sur mer, près de l’île de Salamine, où la flotte perse fut brisée, et Xerxès rentra en Asie. Crésus avait lu ce qu’il espérait ; les Athéniens, eux, avaient débattu, et ils avaient gagné.\n\n━━━━━━━━━━\nUne Pythie achetée, une autre menacée, une autre morte\n\nDelphes n’était pourtant pas à l’abri des pressions, et un roi de Sparte fit soudoyer une Pythie pour écarter un rival. L’intrigue fut découverte, le complice banni et la prêtresse destituée.\n\nAu IVe siècle avant notre ère, un chef de guerre s’empara du sanctuaire et ordonna à la Pythie de monter sur le trépied hors du jour prévu par la coutume. Elle refusa. Il la menaça, et elle lâcha qu’il lui était permis de faire ce qu’il voulait. Il fit graver la phrase comme un oracle en sa faveur.\n\nÀ l’époque romaine, on força une séance malgré de mauvais présages. La voix de la Pythie devint rauque, elle s’effondra en poussant un cri, et elle mourut quelques jours plus tard.\n\n━━━━━━━━━━\nDelphes décline, puis se tait quand l’Empire romain devient chrétien\n\nVers l’an 100, la Grèce vivait sous la domination de Rome, la plupart des oracles s’étaient tus et Delphes avait perdu de son éclat. Elle employait autrefois deux Pythies, plus une troisième en réserve, mais il n’en restait qu’une, et elle suffisait.\n\nLes contemporains cherchaient pourquoi. Pour les uns, la Grèce s’était dépeuplée, et l’on était moins nombreux à consulter. D’autres pensaient que les cités, sous la tutelle de Rome, n’avaient plus guère de guerres ni de colonies à décider. D’autres encore disaient que le souffle de la terre faiblissait, comme une source qui tarit.\n\nL’oracle parla encore trois siècles. Il se tut à la fin du IVe siècle de notre ère, quand l’Empire romain, devenu chrétien, interdit les cultes païens. Les ruines de Delphes, fouillées à partir de la fin du XIXe siècle, comptent aujourd’hui parmi les sites les plus visités de Grèce, et le mot pythie désigne encore quelqu’un qui prétend lire l’avenir.\n\n━━━━━━━━━━\nComment on le sait\n\nAucune Pythie n’a laissé de témoignage, et tout vient d’hommes qui écrivaient sur elle. Hérodote, le plus ancien des auteurs lus ici, écrit vers 430 avant notre ère, un siècle après les faits qu’il raconte à propos de Crésus, et il cite des vers sans dire d’où il les tient.\n\nDiodore et Strabon reprennent des récits plus anciens, qu’ils présentent eux-mêmes comme des « on dit », dont la légende des chèvres. Plutarque, prêtre de Delphes, connaît le sanctuaire de l’intérieur, mais il écrit des dialogues philosophiques.\n\nLes textes ne disent pas ce qui se passait dans la salle de l’oracle, ni si la Pythie parlait elle-même en vers ou si des prêtres mettaient sa parole en forme. Ce mystère reste entier.\n\nLe récit laisse de côté quelques légendes. Dès le début de notre ère, on appelait Delphes « le nombril de la terre », car deux aigles lâchés par Zeus aux deux bouts du monde s’y seraient rencontrés. Pour les origines, on racontait qu’une crevasse s’était ouverte dans le sol, que les chèvres qui s’en approchaient bondissaient en poussant des cris inconnus et que le chevrier venu voir s’était mis à prédire l’avenir.\n\nCeux qui se penchaient au-dessus du trou étaient saisis d’un délire prophétique, certains sautaient dedans et disparaissaient, et l’on confia alors ce don dangereux à une seule femme assise sur un trépied.\n\nLa Pythie prononçait ses oracles en vers ou en prose. Pour Athènes, sa deuxième réponse promettait « une muraille de bois » et ajoutait : « Ô divine Salamine ! tu perdras les enfants des femmes. » Thémistocle fit remarquer qu’elle aurait dit « infortunée Salamine », pas « divine Salamine ». Menacée par le chef de guerre, la Pythie lâcha : « Il t’est permis de faire ce que tu veux. »\n\nSources : Hérodote, Histoire, livres I, VI et VII (v. 430 av. J.-C.) · Diodore de Sicile, Bibliothèque historique, XVI (Ier s. av. J.-C.) · Strabon, Géographie, IX (début Ier s.) · Plutarque, Sur la disparition des oracles et Sur le EI de Delphes (v. 100).\nImage : Peintre de Kodros, Égée consultant Thémis sur le trépied de Delphes, coupe attique à figures rouges, vers 440-430 av. J.-C., Antikensammlung de Berlin, F 2538 (domaine public).",
+  "tweetLongEn": "🏛️ HISTORY | The Pythia, the oracle that ruined Croesus\nFor more than a thousand years, Greek kings, cities and farmers came to ask the future of a woman seated on a tripod. The temple stands on the slopes of Mount Parnassus. Her double-edged answers ruined the fabulously rich Croesus and fed the Athenian debate before the victory at Salamis.\n\n━━━━━━━━━━\nOn the slopes of Parnassus, a woman on a tripod answers kings\n\nFor more than a thousand years, kings, cities and ordinary Greek farmers came to Delphi, on the slopes of Mount Parnassus in the middle of Greece, to ask about the future. The cities, Athens, Sparta, Corinth and hundreds of others, often made war on one another. Yet they shared a language, poems and gods, and before a war or the founding of a city each wanted to know what those gods thought. Many consulted an oracle, and Delphi outshone them all.\n\nThere spoke the Pythia, priestess of Apollo, through whose mouth the god was said to speak. She was a local woman, not a great lady. She sat on a tall bronze tripod at the back of the temple, above a crack in the ground from which, the Greeks believed, a breath rose and filled her with divine frenzy. Young girls had once been chosen, but a visitor carried one off, and from then on women over fifty were taken, dressed as girls, so that such an abduction would not happen again.\n\nPriests and interpreters oversaw the consultations, where envoys of kings, ambassadors and private individuals first sacrificed an animal before questioning the Pythia. Her words were brief and obscure. The priests gathered them and, sometimes with the help of poets of the sanctuary, put them into verse for the visitors.\n\n━━━━━━━━━━\nCroesus, king of Lydia, puts the oracles to the test\n\nAround 550 BC, Croesus ruled at Sardis, in Lydia, a kingdom famous for its gold. The Persians were rising, and their leader, Cyrus, had just overthrown his neighbour. Croesus worried about it, and before acting he wanted to know which oracle spoke truly. So he sent messengers to several sanctuaries, Delphi among them, hundreds of kilometres from Sardis. On the hundredth day they were to ask what the king was doing.\n\nThat day Croesus chose the thing hardest to guess. He cut up a tortoise and a lamb himself and cooked them together in a bronze cauldron closed with a bronze lid. Only Delphi answered correctly. The Pythia said she smelled a tortoise cooked with lamb in a bronze pot, and she spoke these verses: “I know the number of the grains of sand and the measure of the sea; I understand the speech of the mute.” Croesus was convinced.\n\nTo win over the god, he had three thousand animals sacrificed and gilded beds and purple robes burned. Then he sent Delphi gold ingots, a solid gold lion and two large bowls for mixing water and wine, one of gold and one of silver.\n\n━━━━━━━━━━\nCroesus crosses the river Halys and destroys a great empire, his own\n\nThen Croesus asked the real question: should he make war on the Persians? The answer seemed clear. If he attacked, he would destroy a great empire, and the king rejoiced. He asked a third question, whether his reign would last. The Pythia replied that on the day a mule became king of the Medes, he would have to flee, and Croesus felt safe, since a mule on a throne seemed impossible to him.\n\nHe crossed the river Halys, the border between the two powers, and attacked. But the war went badly. Cyrus struck back, took Sardis after fourteen days and captured the king. Croesus had indeed destroyed a great empire, his own.\n\nDefeated, he obtained leave from Cyrus to send his chains to Delphi, and he asked the god whether he was not ashamed to have deceived him. The god answered bluntly that Croesus should have asked which empire was meant, and that the mule was Cyrus himself, the son of a Median mother of royal blood and a Persian father of lower rank. In the end Croesus admitted that the fault was his, not the god’s.\n\n━━━━━━━━━━\nThe Athenians beg the Pythia and receive a wall of wood\n\nHalf a century later the Persians held the greatest empire in the world, and in 480 their king Xerxes marched on Greece with a huge army. Athens sent envoys to Delphi. The Pythia greeted them with a cry: “Wretches, why sit you here?” She ordered them to flee to the ends of the earth, for Athens would be razed and burned.\n\nThe envoys were crushed, and a notable of Delphi suggested that they return as suppliants, olive branches in hand, and swear not to leave the sanctuary until they had a better answer. The second answer was more obscure than the first. Zeus, said the Pythia, granted the Athenians a wall of wood that alone would not be taken, and she added that Salamis, the divine, would lose the sons of women.\n\n━━━━━━━━━━\nThemistocles reads the oracle, and Athens wins at Salamis\n\nIn Athens the assembly split. The elders thought the wooden wall was the old palisade of the Acropolis, others saw ships, and the seers read in the name of Salamis the announcement of a defeat at sea. Themistocles then made a sensible point. If disaster were to strike the Athenians, the Pythia would have called Salamis wretched, not divine. The promised dead would therefore be the enemy’s, and the wooden wall was the ships.\n\nThe Athenians followed him. They evacuated their city and gave battle at sea, near the island of Salamis, where the Persian fleet was smashed, and Xerxes went back to Asia. Croesus had read what he hoped to read; the Athenians had debated, and they had won.\n\n━━━━━━━━━━\nOne Pythia bought, another threatened, another dead\n\nDelphi was not safe from pressure, though, and a Spartan king had a Pythia bribed to get rid of a rival. The plot was discovered, the accomplice exiled and the priestess removed from office.\n\nIn the 4th century BC a warlord seized the sanctuary and ordered the Pythia onto her tripod outside the day set by custom. She refused. He threatened her, and she snapped that he was allowed to do whatever he wanted. He had the words carved as an oracle in his favour.\n\nIn Roman times a session was forced through despite bad omens. The Pythia’s voice turned harsh, she collapsed with a cry, and she died a few days later.\n\n━━━━━━━━━━\nDelphi declines, then falls silent when the Roman Empire turns Christian\n\nAround AD 100, Greece lived under Roman rule, most oracles had fallen silent and Delphi had lost much of its shine. It had once employed two Pythias, plus a third in reserve, but only one was left, and she was enough.\n\nPeople of the time looked for reasons. Some said Greece had emptied out and fewer people came to consult. Others thought the cities, under Rome’s tutelage, had hardly any wars or colonies left to decide. Others still said the breath of the earth was weakening, like a spring running dry.\n\nThe oracle spoke on for three more centuries. It fell silent at the end of the 4th century AD, when the Roman Empire, now Christian, banned pagan worship. The ruins of Delphi, excavated from the late 19th century, are among the most visited sites in Greece today, and the word pythia still means someone who claims to read the future.\n\n━━━━━━━━━━\nHow we know\n\nNo Pythia left a written account, and everything comes from men who wrote about her. Herodotus, the oldest author read here, wrote around 430 BC, a century after the events he tells about Croesus, and he quotes verses without saying where he got them.\n\nDiodorus and Strabo repeat older accounts, which they themselves present as hearsay, the legend of the goats among them. Plutarch, a priest at Delphi, knew the sanctuary from the inside, but he wrote philosophical dialogues.\n\nThe texts do not say what happened in the oracle’s chamber, nor whether the Pythia spoke in verse herself or priests shaped her words. That mystery remains.\n\nThe account leaves aside a few legends. From the start of our era Delphi was called “the navel of the earth,” because two eagles released by Zeus at the two ends of the world were said to have met there. As for the origins, it was told that a crack had opened in the ground, that goats approaching it leapt and cried out strangely, and that the goatherd who came to look began to foretell the future. Those who leaned over the hole were seized by prophetic delirium, some jumped in and vanished, and this dangerous gift was then entrusted to a single woman seated on a tripod.\n\nThe Pythia delivered her oracles in verse or in prose. For Athens, her second answer promised “a wall of wood” and added: “O divine Salamis, you will lose the sons of women.” Themistocles pointed out that she would have said “wretched Salamis,” not “divine Salamis.” Threatened by the warlord, the Pythia snapped: “You are allowed to do whatever you want.”\n\nSources: Herodotus, Histories I, VI, VII (c. 430 BC) · Diodorus Siculus, Library of History XVI (1st c. BC) · Strabo, Geography IX (early 1st c. AD) · Plutarch, On the Obsolescence of Oracles and On the E at Delphi (c. AD 100).\nImage: Kodros Painter, Aegeus consulting Themis on the Delphic tripod, Attic red-figure cup, c. 440-430 BC, Antikensammlung Berlin, F 2538 (public domain)."
 }

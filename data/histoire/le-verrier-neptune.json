@@ -1,175 +1,175 @@
 {
- "id": "le-verrier-neptune",
- "titre": "Neptune, trouvée au bout d'une plume",
- "chapeau": "En 1846, un mathématicien parisien de trente-cinq ans annonce qu'une planète invisible tourne au-delà d'Uranus, et dit où la chercher. À Berlin, un astronome pointe sa lunette au bon endroit : le soir même, il repère un point absent de sa carte. Le lendemain, une nouvelle observation confirme que c'était bien la planète. Les documents de 1846 racontent la découverte de Neptune, d'Urbain Le Verrier à Johann Galle.",
- "date": "2026-12-05",
- "categorie": "histoire",
- "annee": 1846,
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/T4-_d721_-_Fig._445_%E2%80%94_M._Le_Verrier_re%C3%A7u_par_le_roi_Louis-Philippe.png",
-  "page": "https://commons.wikimedia.org/wiki/File:T4-_d721_-_Fig._445_%E2%80%94_M._Le_Verrier_re%C3%A7u_par_le_roi_Louis-Philippe.png",
-  "credit": "Gravure, « M. Le Verrier reçu par le roi Louis-Philippe », dans Louis Figuier, Les Merveilles de la science, t. IV, vers 1870, fig. 445 (Wikimedia Commons)",
-  "licence": "Domaine public",
-  "alt": "Gravure du XIXe siècle : dans une bibliothèque, un jeune homme en habit montre une liasse de feuilles à un homme corpulent, le roi, près d'une sphère armillaire, devant un groupe de courtisans."
- },
- "methode": "Les faits du récit viennent des Comptes rendus de l'Académie des sciences de 1846 (tome 23), qui reproduisent le mémoire de Le Verrier du 31 août, son post-scriptum après la découverte, la lettre de Galle, celles d'Encke, de Schumacher, de Challis et d'Airy, le compte rendu des interventions d'Arago et la lettre du ministre ; et du Journal des débats du 7 octobre 1846. Le contexte général (découverte d'Uranus, monarchie de Juillet, carrière de Le Verrier, nom de Neptune, orbite réelle) s'appuie sur des connaissances de référence bien établies. La gravure date d'environ vingt-cinq ans après les faits : c'est une scène imaginée, pas un témoignage.",
- "sections": [
-  {
-   "titre": "Uranus s'écarte de sa route, et les astronomes ne comprennent pas pourquoi",
-   "paragraphes": [
-    "En 1781, un astronome anglais découvrit au télescope une septième planète : Uranus. Jusque-là, on n'en connaissait que six, celles que l'on voit à l'œil nu, sans le moindre instrument. Depuis la fin du XVIIe siècle, on savait que toutes obéissaient à une seule loi, la gravitation, qui attire tous les corps, d'autant plus fort qu'ils sont lourds et proches, et aucune n'y échappait.",
-    "Chaque planète est un peu tirée par les autres et déviée de sa route : les astronomes appelaient ces petits écarts des perturbations, et ils savaient les calculer. Pour Uranus pourtant, le calcul ne collait pas. En 1821, un astronome français publia des tables qui prévoyaient sa route, mais quelques années plus tard la planète s'écartait déjà du chemin annoncé, et les tables ne la suivaient plus.",
-    "Deux explications étaient possibles. Soit la gravitation se trompait loin du Soleil, soit une planète invisible tirait Uranus en arrière, plus loin encore. Il aurait fallu savoir où la chercher, dans cet immense ciel étoilé, et remonter ainsi de l'effet à la cause, ce que personne n'avait jamais réussi : des mois de calculs à la main, sur des dizaines de colonnes de chiffres posées les unes sous les autres."
-   ]
+  "id": "le-verrier-neptune",
+  "titre": "Neptune, trouvée au bout d'une plume",
+  "chapeau": "En 1846, Urbain Le Verrier, mathématicien parisien de trente-cinq ans, annonce qu'une planète invisible tourne au-delà d'Uranus, et dit où la chercher. À Berlin, Johann Galle pointe sa lunette au bon endroit : le soir même, il repère un point absent de sa carte. Le lendemain, une nouvelle observation confirme que c'était bien la planète, Neptune.",
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "annee": 1846,
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/T4-_d721_-_Fig._445_%E2%80%94_M._Le_Verrier_re%C3%A7u_par_le_roi_Louis-Philippe.png",
+    "page": "https://commons.wikimedia.org/wiki/File:T4-_d721_-_Fig._445_%E2%80%94_M._Le_Verrier_re%C3%A7u_par_le_roi_Louis-Philippe.png",
+    "credit": "Gravure, « M. Le Verrier reçu par le roi Louis-Philippe », dans Louis Figuier, Les Merveilles de la science, t. IV, vers 1870, fig. 445 (Wikimedia Commons)",
+    "licence": "Domaine public",
+    "alt": "Gravure du XIXe siècle : dans une bibliothèque, un jeune homme en habit montre une liasse de feuilles à un homme corpulent, le roi, près d'une sphère armillaire, devant un groupe de courtisans."
   },
-  {
-   "titre": "Urbain Le Verrier, poussé par François Arago, traque la planète invisible",
-   "paragraphes": [
-    "Urbain Le Verrier, né à Saint-Lô, en Normandie, ancien élève de Polytechnique, avait fait de la chimie avant l'astronomie. À trente-cinq ans, il siégeait à l'Académie des sciences, avec la réputation d'un travailleur acharné, au caractère difficile.",
-    "François Arago, l'astronome le plus célèbre de France et directeur de l'Observatoire de Paris, le poussa vers Uranus, et il resterait au fil des années son défenseur le plus ardent. Le Verrier reprit toutes les observations de la planète. Le 1er juin 1846, il annonça à l'Académie que les écarts ne venaient ni du Soleil ni des planètes connues : la cause se trouvait au-delà, et il en donnait déjà la position, calculée avec précision.",
-    "Trois mois plus tard, il alla plus loin encore. Dans un long mémoire, il donna la masse de l'astre, sa route et sa place exacte : au début de 1847, la planète devait se trouver à environ cinq degrés à l'est d'une étoile du Capricorne. Il annonça même son aspect, un petit disque, assez large pour qu'on le distingue des étoiles, qui restent des points. Le moment était idéal, précisait-il, car la planète se trouvait au plus près de la Terre depuis le 19 août.",
-    "Il ne manquait plus que quelqu'un pour regarder. À Paris, on dressait de nouvelles cartes de la région, étoile par étoile, mais le travail était long, et Le Verrier s'impatientait."
-   ]
-  },
-  {
-   "titre": "Une lettre part pour Berlin, et Johann Galle trouve la planète en une soirée",
-   "paragraphes": [
-    "Le 18 septembre 1846, Le Verrier écrivit à Johann Galle, à l'Observatoire de Berlin, pour lui demander son bienveillant concours. La lettre mit quelques jours à arriver.",
-    "Galle avait un atout : la carte de cette région du ciel venait justement d'être publiée à Berlin. Pour repérer une planète, on compare le ciel avec une carte, et tout point en trop est suspect ; sans elle, Galle aurait été aussi démuni que les astronomes français. Le 23 septembre, il observa le soir même une petite région du ciel, dans le Verseau, tandis qu'un assistant vérifiait chaque étoile sur la carte. Une étoile trop faible pour l'œil nu, de huitième grandeur, n'y figurait pas.",
-    "Le lendemain, une nouvelle observation confirma que c'était bien la planète cherchée. Le 25, Galle répondit à Le Verrier : « La planète dont vous avez signalé la position existe réellement. » Le Verrier compara aussitôt : la position observée différait de sa prévision de 52 minutes d'arc, moins d'un degré, c'est-à-dire à peu près deux fois la largeur de la pleine Lune. Il avait prévu la place de l'astre à moins d'un degré près."
-   ]
-  },
-  {
-   "titre": "Paris applaudit un calcul, et le roi décore Le Verrier et Galle",
-   "paragraphes": [
-    "Le lundi 5 octobre, Arago lut à l'Académie la lettre de Galle. Il salua un homme qui avait trouvé l'astre sans regarder le ciel : Le Verrier l'avait vu, dit-il, « au bout de sa plume ».",
-    "Les félicitations vinrent aussi d'Allemagne : un astronome allemand écrivit à Le Verrier que son nom serait à jamais lié à la plus éclatante preuve de la justesse de l'attraction universelle. Le roi s'en mêla. Le Verrier devint officier de la Légion d'honneur, une décoration française, et Galle chevalier, et le ministre résuma l'affaire d'une formule : la science avait ses services d'exception et ses actions d'éclat comme la guerre.",
-    "Arago voulait donner à l'astre le nom de son découvreur, comme pour les comètes, et l'on parlait déjà de la planète Le Verrier. Les astronomes choisirent finalement le nom d'un dieu, comme pour les autres planètes : Neptune."
-   ]
-  },
-  {
-   "titre": "À Cambridge, James Challis avait déjà noté la planète six semaines plus tôt",
-   "paragraphes": [
-    "Quelques semaines plus tard, une lettre de Cambridge compliqua tout. Son auteur, James Challis, directeur de l'observatoire, cherchait la planète depuis le 29 juillet, à partir des calculs d'Adams, un jeune mathématicien de Cambridge qui travaillait sur le même problème. Personne, en France, ne le savait.",
-    "Peu avant la découverte de Berlin, Challis avait remarqué un astre qui semblait avoir un disque, mais il ne pouvait pas le vérifier avant d'apprendre cette découverte. En relisant ses notes, il s'aperçut qu'il avait noté la planète dès le début d'août, six semaines avant Galle. Il n'avait pas comparé ses observations, en partie parce que d'autres occupations le pressaient.",
-    "Puis l'astronome royal anglais révéla qu'Adams lui avait transmis dès octobre 1845 une position presque identique à celle de Le Verrier, mais Adams n'avait rien publié. Arago contre-attaqua devant l'Académie : il parla du travail clandestin d'Adams, qui n'avait pas le droit de figurer dans cette histoire, pas même par la plus légère allusion. Une querelle entre Paris et Londres s'engagea."
-   ]
-  },
-  {
-   "titre": "Neptune confirme la gravitation, mais Vulcain n'existera jamais",
-   "paragraphes": [
-    "La découverte confirmait que la loi de la gravitation tenait jusqu'aux confins du système solaire, et, pour la première fois, une planète avait été trouvée par le calcul avant d'être vue. La réussite avait pourtant ses limites : l'orbite calculée par Le Verrier était trop grande, avec une année de 217 ans au lieu de 165. Mais il avait visé au bon moment et dans la bonne direction.",
-    "Les Britanniques finirent par reconnaître Adams comme codécouvreur. Le Verrier devint directeur de l'Observatoire de Paris en 1854, et il y mourut en 1877.",
-    "Il avait tenté le même coup avec Mercure, dont la route présente aussi un petit écart. Il avait imaginé une planète cachée près du Soleil, Vulcain, mais elle n'existait pas. L'écart de Mercure ne serait expliqué qu'en 1915, par une nouvelle théorie de la gravitation."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "L'essentiel vient des Comptes rendus de l'Académie des sciences de 1846. On y lit le mémoire de Le Verrier du 31 août et son post-scriptum après la découverte. On y trouve aussi les lettres de Galle, Encke, Schumacher, Challis, Airy et Gauss, publiées au fil des séances. Ces documents sont d'époque, mais les lettres étrangères n'y figurent qu'en extraits, souvent traduits.",
-    "Les paroles d'Arago, dont la formule « au bout de sa plume », sont rapportées par le compte rendu, pas sténographiées mot pour mot. Arago est l'ami et le protecteur de Le Verrier : sa charge contre Adams se lit donc comme un plaidoyer.",
-    "Le Journal des débats du 7 octobre 1846 confirme la séance du 5 octobre et la Légion d'honneur. Les documents lus ne disent pas qui, de Galle ou d'un assistant, a le premier repéré l'astre à Berlin ; Galle écrit à la première personne.",
-    "Ce que le récit ne détaille pas : Le Verrier naquit à Saint-Lô en 1811 ; il annonça le 1er juin 1846 que la cause était au-delà des planètes connues, puis le 31 août il fixa la position de l'astre, qui devait se trouver au 1er janvier 1847 « à 5 degrés environ à l'Est » d'une étoile du Capricorne ; sa lettre du 18 septembre sollicitait le « bienveillant concours » de Galle, qui la reçut le 23 septembre ; dans sa réponse du 25, Galle décrit l'étoile « de huitième grandeur » ; Le Verrier dit : « Ainsi la position avait été prévue à moins d'un degré près » ; Arago salua l'astre trouvé « sans avoir besoin de jeter un seul regard vers le ciel » ; l'astronome allemand écrivit que le nom de Le Verrier serait « à jamais lié à la plus éclatante preuve de la justesse de l'attraction universelle » ; le ministre dit : « La science a ses services d'exception et ses actions d'éclat comme la guerre » ; Challis cherchait depuis le 29 juillet, avait remarqué le 29 septembre un astre qui semblait avoir un disque, avait noté la planète le 4 et le 12 août, et n'avait pas comparé ses observations, « pressé par d'autres occupations » ; Arago déclara qu'Adams n'avait le droit de figurer dans cette histoire « ni par une citation détaillée, ni même par la plus légère allusion »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Ce qui suit a été déduit logiquement pour écrire le récit : ce sont des hypothèses, pas des faits établis par un document.",
-    "– Les paroles d'Arago. Supposé : le sens de son discours est sûr, même si les mots exacts peuvent varier. Raisonnement : un ami et protecteur de Le Verrier s'emporte contre Adams ; ses formules, dont « au bout de sa plume », frappent et se retiennent. Appui : sa position à l'Observatoire de Paris, sa défense constante de Le Verrier.\n– Les lettres étrangères. Supposé : les extraits traduits rendent l'essentiel de ces lettres. Raisonnement : une traduction conserve les faits, même si elle peut modifier des nuances. Appui : la position de l'astre pour Galle, les félicitations allemandes, les observations de Challis.\n– Le repérage à Berlin. Supposé : Galle et un assistant ont partagé le repérage. Raisonnement : l'un observe, l'autre vérifie la carte, ce que le travail de comparaison demande. Appui : la méthode du repérage par comparaison avec une carte, la lettre de Galle à la première personne.\n– Les dates des lettres anglaises. Supposé : elles sont lues à l'Académie à la mi-octobre ou plus tard. Raisonnement : elles viennent après la séance du 5 octobre et la nouvelle de la découverte à Cambridge. Appui : l'enchaînement des événements, l'expression « quelques semaines plus tard ».\n– Le choix de Neptune. Supposé : les astronomes se mettent d'accord sur le nom du dieu, par tradition. Raisonnement : toutes les autres planètes portent un nom de dieu. Appui : la proposition d'Arago, la « planète Le Verrier » dont on parle un temps.\n– L'audience chez le roi. Supposé : l'image de l'audience est une reconstitution tardive. Raisonnement : la gravure date d'environ 1870, bien après les faits. Appui : l'intérêt du roi pour l'affaire, qui décore Le Verrier et Galle."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Sur la planète qui produit les anomalies observées dans le mouvement d'Uranus (mémoire du 31 août 1846), Comptes rendus hebdomadaires des séances de l'Académie des sciences, t. 23, p. 428-438",
-   "auteur": "Urbain Le Verrier",
-   "date": "31 août 1846",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "ark:/12148/bpt6k2980r",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f432.item"
-  },
-  {
-   "titre": "Post-scriptum de Le Verrier, lettre de Galle du 25 septembre, intervention d'Arago, lettres d'Encke et de Schumacher, Comptes rendus, t. 23, p. 658-661",
-   "auteur": "Urbain Le Verrier, Johann Galle, François Arago, Johann Encke, Heinrich Schumacher",
-   "date": "séance du 5 octobre 1846",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "ark:/12148/bpt6k2980r",
-   "langue": "français (lettres étrangères traduites)",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f663.item"
-  },
-  {
-   "titre": "Lettre du ministre de l'Instruction publique (Légion d'honneur de Le Verrier et Galle), Comptes rendus, t. 23, p. 676",
-   "auteur": "Ministre de l'Instruction publique",
-   "date": "octobre 1846",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "ark:/12148/bpt6k2980r",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f680.item"
-  },
-  {
-   "titre": "Lettre de Challis du 5 octobre 1846, Comptes rendus, t. 23, p. 715-716",
-   "auteur": "James Challis",
-   "date": "5 octobre 1846",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "ark:/12148/bpt6k2980r",
-   "langue": "français (traduction)",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f719.item"
-  },
-  {
-   "titre": "Lettres de Herschel, Airy et Challis sur Adams, réponse d'Arago, lettre de Gauss, Comptes rendus, t. 23, p. 748-754",
-   "auteur": "John Herschel, George Airy, James Challis, François Arago, Carl Friedrich Gauss",
-   "date": "octobre 1846",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "ark:/12148/bpt6k2980r",
-   "langue": "français (lettres étrangères traduites)",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f754.item"
-  },
-  {
-   "titre": "Journal des débats politiques et littéraires, numéro du 7 octobre 1846",
-   "auteur": "Rédaction du Journal des débats",
-   "date": "7 octobre 1846",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "ark:/12148/bpt6k4474291",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4474291/f2.item"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Qu'a dit exactement Arago à l'Académie ?",
-   "reponse": "Le sens est sûr, les mots exacts le sont moins. Arago salue un calcul qui a fait voir l'astre « au bout de sa plume », sans qu'il faille regarder le ciel, et il défend Le Verrier contre Adams. Cet enthousiasme est celui d'un ami et protecteur, ce qui explique la vigueur de sa charge.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les lettres de Galle, Encke, Schumacher, Challis et Airy sont-elles fidèles ?",
-   "reponse": "Dans l'ensemble, oui. Elles sont connues par des extraits traduits en français, qui conservent l'essentiel : la position de l'astre pour Galle, les félicitations des astronomes allemands, les observations anglaises de Challis. Seuls les détails de formulation ont pu changer à la traduction.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Qui, à Berlin, a repéré l'astre le premier ?",
-   "reponse": "Galle et son assistant ensemble. Pour repérer une planète, on compare le ciel à une carte : l'un observe, l'autre vérifie chaque étoile sur la carte, et la dernière, absente de la carte, est l'astre. Galle, qui dirige l'observatoire, écrit à la première personne, mais le travail a sans doute été partagé.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quand les lettres de Challis et d'Airy sont-elles lues à l'Académie ?",
-   "reponse": "Quelques semaines après la séance du 5 octobre, donc en octobre 1846, à la mi-octobre ou plus tard. La suite des événements l'impose : Challis écrit après avoir appris la découverte de Berlin, puis Airy révèle qu'Adams lui avait transmis une position dès octobre 1845.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Comment le nom de Neptune a-t-il été choisi ?",
-   "reponse": "Par un accord entre astronomes, plutôt que par la décision d'un seul. Arago veut d'abord donner à l'astre le nom de son découvreur, comme pour les comètes, et l'on parle déjà de la « planète Le Verrier ». Mais la tradition des autres planètes, qui portent toutes des noms de dieux, l'emporte, et c'est Neptune qui reste.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Le roi a-t-il reçu Le Verrier après la découverte ?",
-   "reponse": "On ne le sait pas. Le roi s'intéresse à l'affaire : Le Verrier est nommé officier de la Légion d'honneur et Galle chevalier. La gravure qui montre une audience a été imaginée plus tard, vers 1870 ; elle illustre l'idée que l'on se faisait de la scène, non un fait établi.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | 1846 : Urbain Le Verrier calcule où se cache une planète qui dérange Uranus. À Berlin, le 23 septembre, Johann Galle repère un astre absent de sa carte ; le lendemain, c'est bien la planète, à moins d'un degré de la place annoncée.",
- "tweetEn": "🏛️ HISTORY | In 1846 Urbain Le Verrier calculated where an unseen planet tugging on Uranus had to be. On Sept. 23 Johann Galle in Berlin spotted a star missing from his chart; the next night confirmed it was the planet, less than a degree from the prediction.",
- "tweetLong": "En 1781, un astronome anglais découvre une septième planète : Uranus.\nEn 1821, des tables prévoient sa route. Quelques années plus tard, elle s'en écarte déjà.\n\n━━━━━━━━━━\n\nL'homme : Urbain Le Verrier. La planète : Neptune.\n\n━━━━━━━━━━\n\nLE PROBLÈME\n\nUranus ne suit pas ses tables. Quelque chose d'invisible la tire vers l'arrière.\n\nIl faudrait savoir où chercher dans un ciel immense. Remonter de l'effet à la cause, personne ne l'a jamais réussi.\n\n━━━━━━━━━━\n\nLE CALCUL\n\nLe 31 août 1846, Le Verrier donne la masse, la route et la place de la planète : « à 5 degrés environ à l'Est » d'une étoile du Capricorne.\n\nÀ Paris, on dresse de nouvelles cartes du ciel. Il manque seulement quelqu'un pour regarder à la lunette.\n\n━━━━━━━━━━\n\nBERLIN\n\nLe 18 septembre, Le Verrier écrit à Galle. Le 23, Galle observe le ciel de Berlin. Le 25, il répond : « La planète dont vous avez signalé la position existe réellement. »\n\nSans la carte publiée à Berlin, dit Arago, Galle n'aurait pas pu repérer l'astre.\n\nL'écart avec la prévision : moins d'un degré.\n\n━━━━━━━━━━\n\nPARIS APPLAUDIT\n\nLe 5 octobre, Arago salue un homme qui a vu l'astre « au bout de sa plume ». Un astronome allemand le félicite. Le roi en fait un officier de la Légion d'honneur.\n\nLe nom retenu : Neptune, celui d'un dieu, comme pour les autres planètes.\n\n━━━━━━━━━━\n\nLE COUP DE THÉÂTRE\n\nL'astronome anglais James Challis avait noté la planète dès le 4 et le 12 août, six semaines avant Galle. Il ne l'avait pas comparé à ses relevés.\n\nAdams, un jeune mathématicien de Cambridge, avait calculé la position lui aussi. Mais il n'avait rien publié, et les Britanniques ne reconnaîtraient son mérite que bien plus tard.\n\n━━━━━━━━━━\n\nCE QUE NEPTUNE A CHANGÉ\n\nPour la première fois, une planète a été trouvée par le calcul avant d'être vue. L'orbite de Le Verrier était trop grande, une année de 217 ans au lieu de 165, mais il avait visé juste.\n\nLe Verrier finit directeur de l'Observatoire de Paris. Son pari suivant, Vulcain, une planète cachée près du Soleil, n'existait pas.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe mémoire de Le Verrier, les Comptes rendus de l'Académie de 1846 et le Journal des débats du 7 octobre. Les lettres étrangères n'y figurent qu'en extraits traduits. Les paroles d'Arago sont rapportées, pas sténographiées.",
- "tweetLongEn": "In 1781, an English astronomer discovered a seventh planet: Uranus.\nIn 1821, tables predicted its path. A few years later, it had already strayed from them.\n\n━━━━━━━━━━\n\nThe man: Urbain Le Verrier. The planet: Neptune.\n\n━━━━━━━━━━\n\nTHE PROBLEM\n\nUranus does not follow its tables. Something unseen is pulling it back.\n\nThe hard part was knowing where to look in an enormous sky. Working backward from effect to cause, nobody had ever managed it.\n\n━━━━━━━━━━\n\nTHE CALCULATION\n\nOn Aug. 31, 1846, Le Verrier gave the planet's mass, path and place: \"about 5 degrees east\" of a star in Capricorn.\n\nIn Paris, astronomers drew new star charts. Someone still had to look.\n\n━━━━━━━━━━\n\nBERLIN\n\nOn Sept. 18, Le Verrier wrote to Galle. On the 23rd, Galle observed. On the 25th he replied: \"The planet whose position you indicated really exists.\"\n\nWithout the chart just published in Berlin, Arago said, Galle could not have spotted it.\n\nThe gap with the prediction: less than one degree.\n\n━━━━━━━━━━\n\nPARIS CELEBRATES\n\nOn Oct. 5, Arago hailed a man who had seen the planet \"at the tip of his pen.\" A German astronomer congratulated him. The king made him an officer of the Legion of Honor.\n\nThe name chosen: Neptune, a god's name, as with the other planets.\n\n━━━━━━━━━━\n\nTHE TWIST\n\nBritish astronomer James Challis had recorded the planet on Aug. 4 and 12, six weeks before Galle. He had never compared it with his readings.\n\nAdams, a young Cambridge mathematician, had calculated the position too. But he had published nothing.\n\n━━━━━━━━━━\n\nWHAT NEPTUNE CHANGED\n\nFor the first time, a planet was found by calculation before anyone saw it. Le Verrier's orbit was too big, but he had aimed right.\n\nHe later ran the Paris Observatory. His next bet, Vulcan, did not exist.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nLe Verrier's paper, the 1846 Comptes rendus of the French Academy, and the Journal des débats of Oct. 7. Foreign letters survive only as translated extracts. Arago's words come from the minutes, not a transcript."
+  "methode": "Les faits du récit viennent des Comptes rendus de l'Académie des sciences de 1846 (tome 23), qui reproduisent le mémoire de Le Verrier du 31 août, son post-scriptum après la découverte, la lettre de Galle, celles d'Encke, de Schumacher, de Challis et d'Airy, le compte rendu des interventions d'Arago et la lettre du ministre ; et du Journal des débats du 7 octobre 1846. Le contexte général (découverte d'Uranus, monarchie de Juillet, carrière de Le Verrier, nom de Neptune, orbite réelle) s'appuie sur des connaissances de référence bien établies. La gravure date d'environ vingt-cinq ans après les faits : c'est une scène imaginée, pas un témoignage.",
+  "sections": [
+    {
+      "titre": "Uranus s'écarte de sa route, et les astronomes ne comprennent pas pourquoi",
+      "paragraphes": [
+        "En 1781, un astronome anglais découvrit au télescope une septième planète, Uranus. Jusque-là, on n’en connaissait que six, toutes visibles à l’œil nu. Depuis la fin du XVIIe siècle, on savait qu’elles obéissaient toutes à la gravitation, par laquelle les corps s’attirent d’autant plus fort qu’ils sont lourds et proches. Aucune n’y échappait.",
+        "Chaque planète est un peu tirée par les autres et déviée de sa route, et les astronomes savaient calculer ces petits écarts. Pour Uranus pourtant, le calcul ne collait pas. En 1821, un astronome français publia des tables qui prévoyaient sa route, mais quelques années plus tard la planète s’écartait déjà du chemin annoncé, et les tables ne la suivaient plus.",
+        "Deux explications étaient possibles. Soit la gravitation se trompait loin du Soleil, soit une planète invisible tirait Uranus en arrière, plus loin encore. Encore fallait-il savoir où la chercher, dans cet immense ciel étoilé. Il fallait remonter de l’effet à la cause, ce que personne n’avait jamais réussi, et cela voulait dire des mois de calculs à la main, sur des dizaines de colonnes de chiffres posées les unes sous les autres."
+      ]
+    },
+    {
+      "titre": "Urbain Le Verrier, poussé par François Arago, traque la planète invisible",
+      "paragraphes": [
+        "À trente-cinq ans, Urbain Le Verrier siégeait déjà à l’Académie des sciences. Ancien élève de Polytechnique, normand de Saint-Lô, il avait fait de la chimie avant l’astronomie, et passait pour un travailleur acharné, au caractère difficile.",
+        "François Arago, directeur de l’Observatoire de Paris, poussa Le Verrier vers Uranus. Celui-ci reprit toutes les observations de la planète, et le 1er juin 1846 il annonça à l’Académie que les écarts ne venaient ni du Soleil ni des planètes connues. La cause se trouvait au-delà, et il en donnait déjà la position, calculée avec précision.",
+        "Trois mois plus tard, il alla plus loin encore. Dans un long mémoire, il donna la masse de l’astre, sa route et sa place exacte. Au début de 1847, disait-il, la planète devait se trouver à environ cinq degrés à l’est d’une étoile du Capricorne. Il annonça même que l’astre apparaîtrait comme un petit disque, assez large pour qu’on ne le confonde pas avec une étoile, qui n’est qu’un point. Le moment était idéal, précisait-il, car depuis le 19 août la planète se trouvait au plus près de la Terre.",
+        "Il ne manquait plus que quelqu'un pour regarder. À Paris, on dressait de nouvelles cartes de la région, étoile par étoile, mais le travail était long, et Le Verrier s'impatientait."
+      ]
+    },
+    {
+      "titre": "Une lettre part pour Berlin, et Johann Galle trouve la planète en une soirée",
+      "paragraphes": [
+        "Le 18 septembre 1846, Le Verrier écrivit à Johann Galle, à l'Observatoire de Berlin, pour lui demander son bienveillant concours. La lettre mit quelques jours à arriver.",
+        "À Berlin, la carte de cette région du ciel venait justement d’être publiée. Sans elle, Galle aurait été aussi démuni que les astronomes français. La lettre lui parvint le 23 septembre, et il observa le soir même une petite région du ciel, dans le Verseau, pendant qu’un assistant vérifiait chaque étoile sur la carte, car tout point en trop était suspect. Une étoile de huitième grandeur, trop faible pour l’œil nu, n’y figurait pas.",
+        "Le lendemain, une nouvelle observation confirma que c’était bien la planète cherchée. Le 25, Galle répondit à Le Verrier : « La planète dont vous avez signalé la position existe réellement. » Le Verrier compara aussitôt la position observée à sa prévision. Elles différaient de 52 minutes d’arc, à peu près deux fois la largeur de la pleine Lune : il avait prévu la place de l’astre à moins d’un degré près."
+      ]
+    },
+    {
+      "titre": "Paris applaudit un calcul, et le roi décore Le Verrier et Galle",
+      "paragraphes": [
+        "Le lundi 5 octobre, Arago lut à l’Académie la lettre de Galle. Il salua en Le Verrier un homme qui avait trouvé l’astre sans regarder le ciel : il l’avait vu, dit-il, « au bout de sa plume ».",
+        "Un astronome allemand écrivit aussi à Le Verrier que son nom serait à jamais lié à la plus éclatante preuve de la justesse de l’attraction universelle. Le roi s’en mêla. Il fit Le Verrier officier de la Légion d’honneur, et Galle chevalier. Le ministre résuma l’affaire en disant que la science avait ses services d’exception et ses actions d’éclat comme la guerre.",
+        "Arago voulait donner à l’astre le nom de son découvreur, comme pour les comètes, et l’on parlait déjà de la planète Le Verrier. Mais les astronomes choisirent finalement le nom d’un dieu, comme pour les autres planètes. Ce fut Neptune."
+      ]
+    },
+    {
+      "titre": "À Cambridge, James Challis avait déjà noté la planète six semaines plus tôt",
+      "paragraphes": [
+        "Une lettre de Cambridge, écrite le 5 octobre, compliqua tout. James Challis, qui dirigeait l’observatoire, y écrivait qu’il cherchait la planète depuis le 29 juillet. Il s’appuyait sur les calculs d’un jeune mathématicien de Cambridge, Adams, qui travaillait sur le même problème que Le Verrier. En France, personne ne le savait.",
+        "Peu avant d’apprendre la découverte de Berlin, Challis avait remarqué un astre qui semblait avoir un disque, mais il n’avait pas pu le vérifier. En relisant ses notes, il s’aperçut qu’il avait noté la planète dès le début d’août, six semaines avant Galle. Il n’avait pas comparé ses observations, en partie parce que d’autres occupations le pressaient.",
+        "Puis Airy, l’astronome royal anglais, révéla qu’Adams lui avait transmis dès octobre 1845 une position presque identique à celle de Le Verrier. Adams, pourtant, n’avait rien publié. Arago, le plus ardent défenseur de Le Verrier, contre-attaqua devant l’Académie. Il parla du travail clandestin d’Adams et déclara qu’Adams n’avait pas le droit de figurer dans cette histoire, pas même par la plus légère allusion. Une querelle entre Paris et Londres s’engagea."
+      ]
+    },
+    {
+      "titre": "Neptune confirme la gravitation, mais Vulcain n'existera jamais",
+      "paragraphes": [
+        "La découverte confirmait que la loi de la gravitation tenait jusqu’aux confins du système solaire. Pour la première fois, une planète avait été trouvée par le calcul avant d’être vue. La réussite avait pourtant ses limites. L’orbite calculée par Le Verrier était trop grande, et l’année de sa planète durait 217 ans au lieu de 165. Mais il avait visé au bon moment et dans la bonne direction.",
+        "Les Britanniques finirent par reconnaître Adams comme codécouvreur. Le Verrier devint directeur de l'Observatoire de Paris en 1854, et il y mourut en 1877.",
+        "Il avait tenté le même coup avec Mercure, dont la route présente aussi un petit écart. Il avait imaginé une planète cachée près du Soleil, Vulcain, mais elle n'existait pas. L'écart de Mercure ne serait expliqué qu'en 1915, par une nouvelle théorie de la gravitation."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "L'essentiel vient des Comptes rendus de l'Académie des sciences de 1846. On y lit le mémoire de Le Verrier du 31 août et son post-scriptum après la découverte. On y trouve aussi les lettres de Galle, Encke, Schumacher, Challis, Airy et Gauss, publiées au fil des séances. Ces documents sont d'époque, mais les lettres étrangères n'y figurent qu'en extraits, souvent traduits.",
+        "Les paroles d'Arago, dont la formule « au bout de sa plume », sont rapportées par le compte rendu, pas sténographiées mot pour mot. Arago est l'ami et le protecteur de Le Verrier : sa charge contre Adams se lit donc comme un plaidoyer.",
+        "Le Journal des débats du 7 octobre 1846 confirme la séance du 5 octobre et la Légion d'honneur. Les documents lus ne disent pas qui, de Galle ou d'un assistant, a le premier repéré l'astre à Berlin ; Galle écrit à la première personne.",
+        "Les textes donnent des dates précises pour Challis. Il avait noté la planète le 4 et le 12 août sans comparer ses observations, « pressé par d’autres occupations », et remarqué le 29 septembre un astre qui semblait avoir un disque."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit : ce sont des hypothèses, pas des faits établis par un document.",
+        "– Les paroles d'Arago. Supposé : le sens de son discours est sûr, même si les mots exacts peuvent varier. Raisonnement : un ami et protecteur de Le Verrier s'emporte contre Adams ; ses formules, dont « au bout de sa plume », frappent et se retiennent. Appui : sa position à l'Observatoire de Paris, sa défense constante de Le Verrier.\n– Les lettres étrangères. Supposé : les extraits traduits rendent l'essentiel de ces lettres. Raisonnement : une traduction conserve les faits, même si elle peut modifier des nuances. Appui : la position de l'astre pour Galle, les félicitations allemandes, les observations de Challis.\n– Le repérage à Berlin. Supposé : Galle et un assistant ont partagé le repérage. Raisonnement : l'un observe, l'autre vérifie la carte, ce que le travail de comparaison demande. Appui : la méthode du repérage par comparaison avec une carte, la lettre de Galle à la première personne.\n– Les dates des lettres anglaises. Supposé : elles sont lues à l'Académie à la mi-octobre ou plus tard. Raisonnement : elles viennent après la séance du 5 octobre et la nouvelle de la découverte à Cambridge. Appui : l'enchaînement des événements, la date de la lettre de Challis, le 5 octobre.\n– Le choix de Neptune. Supposé : les astronomes se mettent d'accord sur le nom du dieu, par tradition. Raisonnement : toutes les autres planètes portent un nom de dieu. Appui : la proposition d'Arago, la « planète Le Verrier » dont on parle un temps.\n– L'audience chez le roi. Supposé : l'image de l'audience est une reconstitution tardive. Raisonnement : la gravure date d'environ 1870, bien après les faits. Appui : l'intérêt du roi pour l'affaire, qui décore Le Verrier et Galle."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Sur la planète qui produit les anomalies observées dans le mouvement d'Uranus (mémoire du 31 août 1846), Comptes rendus hebdomadaires des séances de l'Académie des sciences, t. 23, p. 428-438",
+      "auteur": "Urbain Le Verrier",
+      "date": "31 août 1846",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "ark:/12148/bpt6k2980r",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f432.item"
+    },
+    {
+      "titre": "Post-scriptum de Le Verrier, lettre de Galle du 25 septembre, intervention d'Arago, lettres d'Encke et de Schumacher, Comptes rendus, t. 23, p. 658-661",
+      "auteur": "Urbain Le Verrier, Johann Galle, François Arago, Johann Encke, Heinrich Schumacher",
+      "date": "séance du 5 octobre 1846",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "ark:/12148/bpt6k2980r",
+      "langue": "français (lettres étrangères traduites)",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f663.item"
+    },
+    {
+      "titre": "Lettre du ministre de l'Instruction publique (Légion d'honneur de Le Verrier et Galle), Comptes rendus, t. 23, p. 676",
+      "auteur": "Ministre de l'Instruction publique",
+      "date": "octobre 1846",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "ark:/12148/bpt6k2980r",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f680.item"
+    },
+    {
+      "titre": "Lettre de Challis du 5 octobre 1846, Comptes rendus, t. 23, p. 715-716",
+      "auteur": "James Challis",
+      "date": "5 octobre 1846",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "ark:/12148/bpt6k2980r",
+      "langue": "français (traduction)",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f719.item"
+    },
+    {
+      "titre": "Lettres de Herschel, Airy et Challis sur Adams, réponse d'Arago, lettre de Gauss, Comptes rendus, t. 23, p. 748-754",
+      "auteur": "John Herschel, George Airy, James Challis, François Arago, Carl Friedrich Gauss",
+      "date": "octobre 1846",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "ark:/12148/bpt6k2980r",
+      "langue": "français (lettres étrangères traduites)",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2980r/f754.item"
+    },
+    {
+      "titre": "Journal des débats politiques et littéraires, numéro du 7 octobre 1846",
+      "auteur": "Rédaction du Journal des débats",
+      "date": "7 octobre 1846",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "ark:/12148/bpt6k4474291",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4474291/f2.item"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Qu'a dit exactement Arago à l'Académie ?",
+      "reponse": "Le sens est sûr, les mots exacts le sont moins. Arago salue un calcul qui a fait voir l'astre « au bout de sa plume », sans qu'il faille regarder le ciel, et il défend Le Verrier contre Adams. Cet enthousiasme est celui d'un ami et protecteur, ce qui explique la vigueur de sa charge.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les lettres de Galle, Encke, Schumacher, Challis et Airy sont-elles fidèles ?",
+      "reponse": "Dans l'ensemble, oui. Elles sont connues par des extraits traduits en français, qui conservent l'essentiel : la position de l'astre pour Galle, les félicitations des astronomes allemands, les observations anglaises de Challis. Seuls les détails de formulation ont pu changer à la traduction.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Qui, à Berlin, a repéré l'astre le premier ?",
+      "reponse": "Galle et son assistant ensemble. Pour repérer une planète, on compare le ciel à une carte : l'un observe, l'autre vérifie chaque étoile sur la carte, et la dernière, absente de la carte, est l'astre. Galle, qui dirige l'observatoire, écrit à la première personne, mais le travail a sans doute été partagé.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quand les lettres de Challis et d'Airy sont-elles lues à l'Académie ?",
+      "reponse": "Peu après la séance du 5 octobre, donc en octobre 1846, à la mi-octobre ou plus tard. La suite des événements l'impose : Challis écrit après avoir appris la découverte de Berlin, puis Airy révèle qu'Adams lui avait transmis une position dès octobre 1845.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Comment le nom de Neptune a-t-il été choisi ?",
+      "reponse": "Par un accord entre astronomes, plutôt que par la décision d'un seul. Arago veut d'abord donner à l'astre le nom de son découvreur, comme pour les comètes, et l'on parle déjà de la « planète Le Verrier ». Mais la tradition des autres planètes, qui portent toutes des noms de dieux, l'emporte, et c'est Neptune qui reste.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Le roi a-t-il reçu Le Verrier après la découverte ?",
+      "reponse": "On ne le sait pas. Le roi s'intéresse à l'affaire : Le Verrier est nommé officier de la Légion d'honneur et Galle chevalier. La gravure qui montre une audience a été imaginée plus tard, vers 1870 ; elle illustre l'idée que l'on se faisait de la scène, non un fait établi.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 1846 : Urbain Le Verrier calcule où se cache une planète qui dérange Uranus. À Berlin, le 23 septembre, Johann Galle repère un astre absent de sa carte ; le lendemain, c'est bien la planète, à moins d'un degré de la place annoncée.",
+  "tweetEn": "🏛️ HISTORY | In 1846 Urbain Le Verrier calculated where an unseen planet tugging on Uranus had to be. On Sept. 23 Johann Galle in Berlin spotted a star missing from his chart; the next night confirmed it was the planet, less than a degree from the prediction.",
+  "tweetLong": "🏛️ HISTOIRE | Neptune, trouvée au bout d'une plume\n\nUranus s'écarte de sa route, et les astronomes ne comprennent pas pourquoi\n\nEn 1781, un astronome anglais découvrit au télescope une septième planète, Uranus. Jusque-là, on n’en connaissait que six, toutes visibles à l’œil nu. Depuis la fin du XVIIe siècle, on savait qu’elles obéissaient toutes à la gravitation, par laquelle les corps s’attirent d’autant plus fort qu’ils sont lourds et proches. Aucune n’y échappait.\n\nChaque planète est un peu tirée par les autres et déviée de sa route, et les astronomes savaient calculer ces petits écarts. Pour Uranus pourtant, le calcul ne collait pas. En 1821, un astronome français publia des tables qui prévoyaient sa route, mais quelques années plus tard la planète s’écartait déjà du chemin annoncé, et les tables ne la suivaient plus.\n\nDeux explications étaient possibles. Soit la gravitation se trompait loin du Soleil, soit une planète invisible tirait Uranus en arrière, plus loin encore. Encore fallait-il savoir où la chercher, dans cet immense ciel étoilé. Il fallait remonter de l’effet à la cause, ce que personne n’avait jamais réussi, et cela voulait dire des mois de calculs à la main, sur des dizaines de colonnes de chiffres posées les unes sous les autres.\n\n━━━━━━━━━━\n\nUrbain Le Verrier, poussé par François Arago, traque la planète invisible\n\nÀ trente-cinq ans, Urbain Le Verrier siégeait déjà à l’Académie des sciences. Ancien élève de Polytechnique, normand de Saint-Lô, il avait fait de la chimie avant l’astronomie, et passait pour un travailleur acharné, au caractère difficile.\n\nFrançois Arago, directeur de l’Observatoire de Paris, poussa Le Verrier vers Uranus. Celui-ci reprit toutes les observations de la planète, et le 1er juin 1846 il annonça à l’Académie que les écarts ne venaient ni du Soleil ni des planètes connues. La cause se trouvait au-delà, et il en donnait déjà la position, calculée avec précision.\n\nTrois mois plus tard, il alla plus loin encore. Dans un long mémoire, il donna la masse de l’astre, sa route et sa place exacte. Au début de 1847, disait-il, la planète devait se trouver à environ cinq degrés à l’est d’une étoile du Capricorne. Il annonça même que l’astre apparaîtrait comme un petit disque, assez large pour qu’on ne le confonde pas avec une étoile, qui n’est qu’un point. Le moment était idéal, précisait-il, car depuis le 19 août la planète se trouvait au plus près de la Terre.\n\nIl ne manquait plus que quelqu'un pour regarder. À Paris, on dressait de nouvelles cartes de la région, étoile par étoile, mais le travail était long, et Le Verrier s'impatientait.\n\n━━━━━━━━━━\n\nUne lettre part pour Berlin, et Johann Galle trouve la planète en une soirée\n\nLe 18 septembre 1846, Le Verrier écrivit à Johann Galle, à l'Observatoire de Berlin, pour lui demander son bienveillant concours. La lettre mit quelques jours à arriver.\n\nÀ Berlin, la carte de cette région du ciel venait justement d’être publiée. Sans elle, Galle aurait été aussi démuni que les astronomes français. La lettre lui parvint le 23 septembre, et il observa le soir même une petite région du ciel, dans le Verseau, pendant qu’un assistant vérifiait chaque étoile sur la carte, car tout point en trop était suspect. Une étoile de huitième grandeur, trop faible pour l’œil nu, n’y figurait pas.\n\nLe lendemain, une nouvelle observation confirma que c’était bien la planète cherchée. Le 25, Galle répondit à Le Verrier : « La planète dont vous avez signalé la position existe réellement. » Le Verrier compara aussitôt la position observée à sa prévision. Elles différaient de 52 minutes d’arc, à peu près deux fois la largeur de la pleine Lune : il avait prévu la place de l’astre à moins d’un degré près.\n\n━━━━━━━━━━\n\nParis applaudit un calcul, et le roi décore Le Verrier et Galle\n\nLe lundi 5 octobre, Arago lut à l’Académie la lettre de Galle. Il salua en Le Verrier un homme qui avait trouvé l’astre sans regarder le ciel : il l’avait vu, dit-il, « au bout de sa plume ».\n\nUn astronome allemand écrivit aussi à Le Verrier que son nom serait à jamais lié à la plus éclatante preuve de la justesse de l’attraction universelle. Le roi s’en mêla. Il fit Le Verrier officier de la Légion d’honneur, et Galle chevalier. Le ministre résuma l’affaire en disant que la science avait ses services d’exception et ses actions d’éclat comme la guerre.\n\nArago voulait donner à l’astre le nom de son découvreur, comme pour les comètes, et l’on parlait déjà de la planète Le Verrier. Mais les astronomes choisirent finalement le nom d’un dieu, comme pour les autres planètes. Ce fut Neptune.\n\n━━━━━━━━━━\n\nÀ Cambridge, James Challis avait déjà noté la planète six semaines plus tôt\n\nUne lettre de Cambridge, écrite le 5 octobre, compliqua tout. James Challis, qui dirigeait l’observatoire, y écrivait qu’il cherchait la planète depuis le 29 juillet. Il s’appuyait sur les calculs d’un jeune mathématicien de Cambridge, Adams, qui travaillait sur le même problème que Le Verrier. En France, personne ne le savait.\n\nPeu avant d’apprendre la découverte de Berlin, Challis avait remarqué un astre qui semblait avoir un disque, mais il n’avait pas pu le vérifier. En relisant ses notes, il s’aperçut qu’il avait noté la planète dès le début d’août, six semaines avant Galle. Il n’avait pas comparé ses observations, en partie parce que d’autres occupations le pressaient.\n\nPuis Airy, l’astronome royal anglais, révéla qu’Adams lui avait transmis dès octobre 1845 une position presque identique à celle de Le Verrier. Adams, pourtant, n’avait rien publié. Arago, le plus ardent défenseur de Le Verrier, contre-attaqua devant l’Académie. Il parla du travail clandestin d’Adams et déclara qu’Adams n’avait pas le droit de figurer dans cette histoire, pas même par la plus légère allusion. Une querelle entre Paris et Londres s’engagea.\n\n━━━━━━━━━━\n\nNeptune confirme la gravitation, mais Vulcain n'existera jamais\n\nLa découverte confirmait que la loi de la gravitation tenait jusqu’aux confins du système solaire. Pour la première fois, une planète avait été trouvée par le calcul avant d’être vue. La réussite avait pourtant ses limites. L’orbite calculée par Le Verrier était trop grande, et l’année de sa planète durait 217 ans au lieu de 165. Mais il avait visé au bon moment et dans la bonne direction.\n\nLes Britanniques finirent par reconnaître Adams comme codécouvreur. Le Verrier devint directeur de l'Observatoire de Paris en 1854, et il y mourut en 1877.\n\nIl avait tenté le même coup avec Mercure, dont la route présente aussi un petit écart. Il avait imaginé une planète cachée près du Soleil, Vulcain, mais elle n'existait pas. L'écart de Mercure ne serait expliqué qu'en 1915, par une nouvelle théorie de la gravitation.\n\nSources — Comptes rendus de l’Académie des sciences de 1846 (tome 23), Journal des débats du 7 octobre 1846.\nImage — Gravure « M. Le Verrier reçu par le roi Louis-Philippe », Louis Figuier, Les Merveilles de la science, vers 1870. Domaine public.",
+  "tweetLongEn": "🏛️ HISTORY | Neptune, found at the tip of a pen\n\nUranus strays from its path, and astronomers cannot say why\n\nIn 1781 an English astronomer discovered a seventh planet through his telescope, Uranus. Until then only six had been known, all visible to the naked eye. Since the end of the seventeenth century it had been known that they all obeyed gravitation, by which bodies attract one another the more strongly the heavier and closer they are. None escaped it.\n\nEach planet is pulled a little by the others and turned from its path, and astronomers knew how to calculate these small deviations. For Uranus, however, the calculation did not work. In 1821 a French astronomer published tables predicting its course, but a few years later the planet was already straying from the predicted path, and the tables no longer followed it.\n\nTwo explanations were possible. Either gravitation went wrong far from the Sun, or an invisible planet, farther out still, was pulling Uranus back. But where to look for it, in that immense starry sky? One had to work back from effect to cause, which nobody had ever managed, and that meant months of calculation by hand, on dozens of columns of figures set one beneath another.\n\n━━━━━━━━━━\n\nUrbain Le Verrier, pushed by François Arago, hunts the invisible planet\n\nAt thirty-five, Urbain Le Verrier already sat in the Academy of Sciences. A former student of the École Polytechnique, a Norman from Saint-Lô, he had done chemistry before astronomy, and had a reputation as a tireless worker with a difficult character.\n\nFrançois Arago, director of the Paris Observatory, pushed Le Verrier toward Uranus. Le Verrier went back over all the observations of the planet, and on June 1, 1846 he told the Academy that the deviations came neither from the Sun nor from the known planets. The cause lay beyond, and he already gave its position, calculated with precision.\n\nThree months later he went further still. In a long paper he gave the mass of the body, its path and its exact place. At the start of 1847, he said, the planet should be about five degrees east of a star in Capricorn. He even announced how it would look, a small disc, wide enough not to be mistaken for a star, which is only a point. The moment was ideal, he specified, because since August 19 the planet had been at its closest to the Earth.\n\nAll that was missing was someone to look. In Paris, new charts of the region were being drawn, star by star, but the work was slow, and Le Verrier was growing impatient.\n\n━━━━━━━━━━\n\nA letter goes to Berlin, and Johann Galle finds the planet in one evening\n\nOn September 18, 1846, Le Verrier wrote to Johann Galle at the Berlin Observatory to ask for his kind assistance. The letter took a few days to arrive.\n\nIn Berlin, the chart of that region of the sky had just been published. Without it, Galle would have been as helpless as the French astronomers. The letter reached him on September 23, and he observed a small region of the sky in Aquarius that same evening, while an assistant checked each star against the chart, since any extra point was suspect. A star of the eighth magnitude, too faint for the naked eye, was not on it.\n\nThe next day a new observation confirmed that it was indeed the planet he was looking for. On the 25th Galle answered Le Verrier: \"The planet whose position you indicated really exists.\" Le Verrier at once compared the observed position with his prediction. They differed by 52 minutes of arc, about twice the width of the full Moon: he had predicted the place of the body to within a degree.\n\n━━━━━━━━━━\n\nParis applauds a calculation, and the king decorates Le Verrier and Galle\n\nOn Monday, October 5, Arago read Galle's letter to the Academy. He hailed in Le Verrier a man who had found the body without looking at the sky: he had seen it, he said, \"at the tip of his pen.\"\n\nA German astronomer also wrote to Le Verrier that his name would be forever linked to the most brilliant proof of the correctness of universal attraction. The king took a hand. He made Le Verrier an officer of the Legion of Honour, and Galle a knight. The minister summed up the affair by saying that science had its exceptional services and its brilliant exploits, as war has.\n\nArago wanted to give the body the name of its discoverer, as with comets, and people were already speaking of the planet Le Verrier. But the astronomers finally chose the name of a god, as for the other planets. It was Neptune.\n\n━━━━━━━━━━\n\nAt Cambridge, James Challis had already noted the planet six weeks earlier\n\nA letter from Cambridge, written on October 5, complicated everything. James Challis, who directed the observatory, wrote that he had been looking for the planet since July 29. He was relying on the calculations of a young Cambridge mathematician, Adams, who was working on the same problem as Le Verrier. In France, nobody knew it.\n\nShortly before learning of the Berlin discovery, Challis had noticed a body that seemed to have a disc, but he had not been able to check it. Rereading his notes, he realised that he had recorded the planet as early as the beginning of August, six weeks before Galle. He had not compared his observations, partly because other occupations pressed on him.\n\nThen Airy, the English Astronomer Royal, revealed that Adams had sent him as early as October 1845 a position almost identical to Le Verrier's. Adams, however, had published nothing. Arago, Le Verrier's most ardent defender, hit back before the Academy. He spoke of Adams's clandestine work and declared that Adams had no right to figure in this story, not even by the slightest allusion. A quarrel between Paris and London began.\n\n━━━━━━━━━━\n\nNeptune confirms gravitation, but Vulcan will never exist\n\nThe discovery confirmed that the law of gravitation held to the edges of the solar system. For the first time, a planet had been found by calculation before being seen. The success had its limits, however. The orbit calculated by Le Verrier was too large, and the year of his planet lasted 217 years instead of 165. But he had aimed at the right moment and in the right direction.\n\nThe British eventually recognised Adams as co-discoverer. Le Verrier became director of the Paris Observatory in 1854, and died there in 1877.\n\nHe had tried the same stroke with Mercury, whose path also shows a small deviation. He had imagined a hidden planet near the Sun, Vulcan, but it did not exist. Mercury's deviation would be explained only in 1915, by a new theory of gravitation.\n\nSources — Comptes rendus of the Académie des sciences, 1846 (vol. 23); Journal des débats, October 7, 1846.\nImage — Engraving \"M. Le Verrier reçu par le roi Louis-Philippe\", Louis Figuier, Les Merveilles de la science, c. 1870. Public domain."
 }

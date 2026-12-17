@@ -1,169 +1,168 @@
 {
- "id": "saint-exupery-new-york",
- "titre": "Saint-Exupéry, exilé à New York",
- "chapeau": "Pendant la Seconde Guerre mondiale, l'auteur de Terre des hommes passe plus de deux ans à New York. En France occupée, on le lit dans les théâtres et dans les camps de prisonniers. À New York, un journal des Français exilés lui fait un procès en règle. Les journaux de l'époque racontent cette histoire, et le contexte aide à la comprendre.",
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "data/histoire/images/saint-exupery-new-york.jpg",
-  "page": "https://gallica.bnf.fr/ark:/12148/bpt6k2786869w/f6.item",
-  "credit": "France-Amérique (New York), 25 juillet 1943, p. 6, BnF, Gallica, GR FOL-PB-9399",
-  "licence": "Domaine public",
-  "alt": "Page de journal titrée « Vie de l'Esprit » : à gauche, la « Chronique des Livres » consacrée à Lettre à un otage ; au centre, un dessin de Toulouse-Lautrec."
- },
- "methode": "Les faits du récit viennent de cinq numéros de journaux d'époque numérisés par la BnF (Gallica) : deux numéros de France-Amérique, l'hebdomadaire français de New York, en juillet 1943, deux du Temps (1941 et 1942) et un du Figaro (1942). Le contexte général (défaite de 1940, régime de Vichy, France libre, guerre en Afrique du Nord, Aéropostale) s'appuie sur des connaissances de référence bien établies. Les œuvres de Saint-Exupéry et le compte rendu de 1943 ne sont cités que par courts extraits. Quand les textes se taisent, l'article le dit.",
- "sections": [
-  {
-   "titre": "Antoine de Saint-Exupéry, aviateur écrivain, quitte la France vaincue pour New York",
-   "paragraphes": [
-    "En six semaines, l'armée allemande d'Hitler écrasa l'armée française, et le 22 juin 1940, la France signa un armistice, un arrêt des combats aux conditions du vainqueur. Le Nord et la côte atlantique, avec Paris, furent occupés. Le Sud restait libre jusqu'en novembre 1942, gouverné depuis Vichy par le maréchal Pétain, un héros de la Première Guerre mondiale âgé de 84 ans, dont le régime choisit de collaborer avec l'Allemagne. Depuis Londres, le général de Gaulle appelait à continuer le combat dès le 18 juin 1940 : c'était la France libre. Entre les fidèles de Pétain et ceux de De Gaulle, le fossé était profond, et ceux qui hésitaient devenaient suspects aux deux camps.",
-    "Antoine de Saint-Exupéry, né à Lyon en 1900, était pilote de l'Aéropostale, une compagnie qui transportait le courrier en avion. Dans les années 1920, voler de nuit au-dessus du désert ou des Andes était une aventure où beaucoup mouraient, et il en tira des livres à succès, Vol de nuit en 1931 et Terre des hommes en 1939. Avec ses camarades de ligne, dont Guillaumet, il formait la légende de l'aviation française.",
-    "En 1940, il fit la guerre comme pilote de reconnaissance ; après la défaite, il quitta la France et arriva aux États-Unis à la fin de l'année, où il écrivit Pilote de guerre, le récit d'une mission au-dessus d'Arras, puis Lettre à un otage. Il voulait rester au-dessus des querelles entre Français, et c'est justement ce qu'on allait lui reprocher."
-   ]
+  "id": "saint-exupery-new-york",
+  "titre": "Saint-Exupéry, exilé à New York",
+  "chapeau": "Pendant la Seconde Guerre mondiale, l'auteur de Terre des hommes passe plus de deux ans à New York. En France occupée, on le lit dans les théâtres et dans les camps de prisonniers. À New York, un journal des Français exilés lui fait un procès en règle. Les journaux de l'époque racontent cette histoire.",
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "data/histoire/images/saint-exupery-new-york.jpg",
+    "page": "https://gallica.bnf.fr/ark:/12148/bpt6k2786869w/f6.item",
+    "credit": "France-Amérique (New York), 25 juillet 1943, p. 6, BnF, Gallica, GR FOL-PB-9399",
+    "licence": "Domaine public",
+    "alt": "Page de journal titrée « Vie de l'Esprit » : à gauche, la « Chronique des Livres » consacrée à Lettre à un otage ; au centre, un dessin de Toulouse-Lautrec."
   },
-  {
-   "titre": "En France, on lit Saint-Exupéry dans les théâtres et sur la paille des camps",
-   "paragraphes": [
-    "En France, en 1941 et 1942, Saint-Exupéry restait une gloire. Une conférence à Lyon, au théâtre des Célestins, lui rendit hommage en janvier 1941. Le 10 mars 1942, un écrivain membre de l'Académie française dressa un bilan du roman français, plaça Saint-Exupéry à côté des poètes et le salua comme le chantre épique de l'aviation, sans un mot sur l'endroit où vivait l'écrivain ni sur la guerre qu'il avait faite.",
-    "Ses livres circulaient aussi dans les camps de prisonniers. Un écrivain publia une page sur la vie des prisonniers français en Allemagne : des soirées sans lumière, sur la paille d'un grenier, à lire ce qu'on trouvait. Un seul livre le touchait, Monts et Merveilles, où il sentait une tentative courageuse pour trouver un sens à la vie."
-   ]
-  },
-  {
-   "titre": "À New York, un critique de France-Amérique fait le procès de Saint-Exupéry",
-   "paragraphes": [
-    "Le dimanche 25 juillet 1943, à New York, l'hebdomadaire France-Amérique, écrit en français pour ceux qui avaient fui leur pays en guerre, consacra sa chronique des livres à un mince volume de 72 pages, Lettre à un otage, publié à New York par la librairie Brentano's. Le lecteur attendait sans doute un éloge, et il lut un réquisitoire, signé de trois lettres, PAW, celles d'un chroniqueur de la maison, gagné à ceux qui se battaient.",
-    "La colonie française de New York avait ses librairies, comme Brentano's, et ses journaux, comme France-Amérique, et chaque livre, chaque discours, chaque silence d'un Français célèbre y était lu comme une prise de position. France-Amérique soutenait ceux qui se battaient et dénonçait ceux qui servaient Vichy.",
-    "Le critique ne donna aucune adresse à l'écrivain. Il l'imagina, moqueur, au vingt-troisième ou au trente-septième étage d'un hôtel, sur un parc municipal, saupoudrant son encre de la poussière de ses exploits. Il parla de trois ans de calme et de trois ans de silence, sans les reprocher à un homme au corps brisé, car Saint-Exupéry souffrait des suites de graves accidents d'avion : ce qu'il attaquait, c'était ce que l'écrivain avait publié pendant ce temps.",
-    "Son premier grief était presque mondain. Au début de Lettre à un otage, Saint-Exupéry se moquait des réfugiés de luxe qui voyageaient avec lui vers l'exil, échangeaient des adresses et s'offraient des cocktails. Pour le critique, la cible était trop facile pour un compagnon de Guillaumet."
-   ]
-  },
-  {
-   "titre": "Le critique reproche à Saint-Exupéry la fin de Pilote de guerre",
-   "paragraphes": [
-    "Le cœur de l'attaque portait sur le livre précédent, Pilote de guerre, dont le critique s'était déjà étonné de la fin. Selon lui, Saint-Exupéry y confondait le silence du repos et le silence de l'abandon : il faisait de son besoin de repos un système politique, et il avait ainsi habillé de grandes idées l'acceptation de la défaite.",
-    "Quelques jours après la parution, un académicien avait cité le livre dans une conférence, sans que le critique le nomme, et il accusait de grands intérêts commerciaux d'avoir poussé Saint-Ex. en avant. Son verdict tomba : l'écrivain avait « rendu de bons services à de mauvaises gens ».",
-    "Le lecteur de 1943 comprenait à qui il pensait. Le 18 juillet, France-Amérique avait publié les lettres du ministre des Affaires étrangères d'Hitler, qui félicitait un amiral de Vichy en Tunisie d'avoir servi l'Axe, l'alliance de l'Allemagne, de l'Italie et du Japon, au nom du maréchal Pétain. Pour le journal, il y avait ceux qui combattaient et ceux qui servaient l'ennemi, et le critique reprochait à Saint-Exupéry d'avoir oublié, dans un écrit publié, les camarades qui n'avaient jamais cessé le combat."
-   ]
-  },
-  {
-   "titre": "Un otage juif, resté en France occupée",
-   "paragraphes": [
-    "Un passage du compte rendu arrête encore le lecteur d'aujourd'hui. « M. de St-Exupéry a voulu que son otage soit juif », écrivait le critique. En 1943, sous Vichy et sous l'occupation allemande, les juifs de France étaient persécutés et déportés, et le critique demandait de quoi l'auteur voulait se défendre, puisqu'on ne l'en accusait pas.",
-    "L'ami à qui la lettre s'adressait était resté en France occupée, otage comme l'était alors la population entière du pays, quarante millions de Français. Le critique ne le nommait pas."
-   ]
-  },
-  {
-   "titre": "Saint-Exupéry repart combattre avec l'armée d'Afrique",
-   "paragraphes": [
-    "En novembre 1942, les armées américaine et britannique avaient débarqué en Afrique du Nord française, au Maroc et en Algérie, et une armée française d'Afrique avait repris le combat aux côtés des Alliés. Pour les pilotes français, c'était l'occasion de revoler contre l'Allemagne. Saint-Exupéry avait quitté New York, et les pages de Lettre à un otage étaient les dernières qu'il eût écrites avant son départ pour l'armée d'Afrique.",
-    "Dans ses dernières lignes, le critique changeait de ton. L'écrivain, notait-il, s'était échappé volontairement des états-majors et des bureaux, alors qu'il aurait pu réclamer un poste tranquille, et il se proposait de nouveau pour les missions dangereuses. Le critique disait attendre avec émotion un Vol sur la France par le Capitaine Antoine de Saint-Exupéry : celui qui venait de l'accabler terminait en espérant le voir voler.",
-    "Aujourd'hui, on se souvient surtout du héros et du poète. En France, on le lisait dans les théâtres de Lyon et sur la paille des camps. À New York, un critique lui reprochait ses silences, et lui avait déjà repris l'uniforme."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "La source principale est le compte rendu du 25 juillet 1943. Elle est complétée par la publicité de Brentano's et par les lettres publiées le 18 juillet. Le critique « PAW » n'a pas été identifié. C'est un texte engagé, qui juge plus qu'il ne décrit : ses détails sur la vie de l'écrivain, l'hôtel et les étages, sont des images.",
-    "Pour la France, trois articles : Le Temps du 23 janvier 1941 et du 10 mars 1942, Le Figaro du 28 janvier 1942. Une recherche dans ces journaux n'a rien donné d'autre que ces passages.",
-    "Les silences sont nombreux. Aucun document lu ne parle du Petit Prince, publié à New York pendant ce séjour. La presse américaine de l'époque n'a pas été lue : la collection Chronicling America bloque les robots. Enfin, les numéros de France-Amérique numérisés par la BnF ne commencent qu'en juillet 1943, après son départ.",
-    "Ce que le récit ne détaille pas : la conférence de Lyon, le 30 janvier 1941, porte le titre « Une épopée française : Mermoz, Guillaumet, de Saint-Exupéry et leurs compagnons » ; l'académicien du 10 mars 1942 le place « à côté des poètes » et le salue comme le « chantre épique de l'aviation » ; la page sur les prisonniers paraît le 28 janvier 1942, et le livre que le prisonnier aime y est jugé « une tentative courageuse pour trouver un sens à la vie » ; la chronique de France-Amérique est en page 6, sous le titre « Vie de l'Esprit », dans la rubrique « Chronique des Livres », et le critique imagine l'écrivain « au 23ème ou au 37ème étage d'un hôtel, sur un parc municipal » ; il parle de « trois ans de calme et trois ans de silence », d'un « corps brisé », de « réfugiés de luxe » et d'une cible « trop facile » ; Saint-Exupéry, selon lui, confond « le silence du repos et le silence de l'abandon » ; les « grands intérêts commerciaux » ont poussé « St-Ex. » en avant ; dans sa publicité du 18 juillet 1943, la librairie Brentano's présente l'ami comme un « ami captif », otage « comme le sont maintenant quarante millions de Français », et le livre se vend 1,10 dollar ; l'écrivain s'est échappé « volontairement », « d'après ce qu'on nous dit », et se propose « aux missions dangereuses »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Ce qui suit a été déduit logiquement pour écrire le récit : chaque point est une hypothèse, avec son raisonnement et ses appuis.",
-    "– « PAW » est un chroniqueur littéraire de France-Amérique, favorable à ceux qui se battent. Raisonnement : un journal engagé confie sa chronique des livres à un de ses collaborateurs, que ses lecteurs connaissent sous ses initiales. Appuis : la rubrique « Chronique des Livres », la ligne du journal et le ton du compte rendu.\n– L'académicien visé est une personnalité connue de la presse, que les lecteurs de 1943 reconnaissent. Raisonnement : un critique qui ne cite pas de nom compte sur l'allusion, comme pour les « grands intérêts commerciaux ». Appuis : la façon dont le critique désigne l'académicien sans le nommer, et les éloges venus d'un autre académicien en 1942.\n– Saint-Exupéry vit à New York de son travail d'écrivain, dans un logement qu'on ne connaît pas. Raisonnement : il publie plusieurs livres sur place et souffre des suites d'accidents. Appuis : les titres publiés à New York et la phrase sur son « corps brisé ».\n– Saint-Exupéry n'est pas en bons termes avec les gaullistes de New York. Raisonnement : un journal de ce camp l'accuse de servir de mauvaises gens, et lui-même refuse de prendre parti. Appuis : le ton du compte rendu et l'opposition entre fidèles de Pétain et de De Gaulle.\n– La presse américaine ne modifie pas le portrait donné par la presse française. Raisonnement : le procès fait à Saint-Exupéry porte sur des positions entre Français, qui n'intéressent guère un journal américain. Appuis : le caractère interne à la colonie française de la polémique.\n– La presse française de 1941 et 1942 évite de dire où vit Saint-Exupéry. Raisonnement : parler de son exil mettrait en cause le départ de ceux qui ont choisi de quitter la France. Appuis : les éloges sans mention de sa résidence et la rareté des articles.\n– La scène se passe dans un camp de prisonniers français en Allemagne, dont le nom importe peu. Raisonnement : le décor de paille et de nuits sans lumière est celui de tous les camps. Appuis : la description du grenier et la mention des prisonniers français."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "France-Amérique, 25 juillet 1943, p. 6 : « Chronique des Livres », compte rendu de Lettre à un otage, signé PAW",
-   "auteur": "PAW (non identifié)",
-   "date": "1943-07-25",
-   "bibliotheque": "Gallica, BnF",
-   "cote": "GR FOL-PB-9399",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2786869w/f6.item"
-  },
-  {
-   "titre": "France-Amérique, 18 juillet 1943, p. 2 : publicité de la librairie Brentano's pour Lettre à un otage ; lettres Ribbentrop-Esteva",
-   "auteur": "France-Amérique corporation",
-   "date": "1943-07-18",
-   "bibliotheque": "Gallica, BnF",
-   "cote": "GR FOL-PB-9399",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2786868g/f2.item"
-  },
-  {
-   "titre": "Le Temps, 23 janvier 1941, p. 4 : annonce de la conférence d'André Rousseaux à Lyon",
-   "auteur": "Le Temps",
-   "date": "1941-01-23",
-   "bibliotheque": "Gallica, BnF",
-   "cote": "bpt6k2645375",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2645375/f4.item"
-  },
-  {
-   "titre": "Le Temps, 10 mars 1942, p. 3 : chronique d'Edmond Jaloux sur le roman français",
-   "auteur": "Edmond Jaloux",
-   "date": "1942-03-10",
-   "bibliotheque": "Gallica, BnF",
-   "cote": "bpt6k264607f",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k264607f/f3.item"
-  },
-  {
-   "titre": "Le Figaro, 28 janvier 1942, p. 2 : « Les roses de septembre », page du manuscrit de Claude Jamet sur la vie des camps",
-   "auteur": "Claude Jamet",
-   "date": "1942-01-28",
-   "bibliotheque": "Gallica, BnF",
-   "cote": "bpt6k410973c",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k410973c/f2.item"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Qui est le critique qui signe « PAW » dans France-Amérique ?",
-   "reponse": "On ne peut pas lui donner de nom. Le ton et le lieu de publication désignent un chroniqueur littéraire de l'hebdomadaire, un Français exilé qui soutient ouvertement ceux qui continuent le combat. Ses initiales suffisaient à son public.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quel est l'académicien qui aurait cité Pilote de guerre dans une conférence ?",
-   "reponse": "Le critique ne le nomme pas, et le récit non plus. Il s'agit d'un membre de l'Académie française qui parle de ce livre en public : un lecteur de 1943 comprend de qui on parle, mais rien ne permet de l'identifier aujourd'hui.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Où et comment vivait Saint-Exupéry à New York ?",
-   "reponse": "On n'en sait presque rien. Les seuls indices sont l'image de l'hôtel et du parc imaginée par le critique, et le fait qu'il écrit et publie sur place. Le récit ne lui donne donc ni adresse, ni emploi du temps.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Que faisait-il d'autre pendant son séjour (Le Petit Prince, Lettre aux Français) et comment s'entendait-il avec les gaullistes de New York ?",
-   "reponse": "Le récit se limite à ce que dit le critique et à ce que dit la presse française. On peut en déduire une relation difficile avec les gaullistes de la ville : le critique fait partie de leur camp, et Saint-Exupéry veut rester au-dessus des querelles.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Que disait la presse américaine de 1941 à 1943 sur Saint-Exupéry ?",
-   "reponse": "On ne peut pas le dire. Mais l'affaire est avant tout une querelle entre Français : la presse américaine, lue ou non, ne change rien à ce que reproche France-Amérique à son compatriote.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Pourquoi les journaux français de 1941 et 1942 parlent-ils si peu de Saint-Exupéry en dehors de quelques éloges ?",
-   "reponse": "Il est loin, et parler de lui, c'est parler de l'exil. La presse de zone libre le cite comme une gloire de l'aviation et du roman, sans dire où il vit, ce qui évite un sujet gênant. Cela explique le petit nombre d'articles.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Dans quel camp un prisonnier lisait-il ces livres sur la paille d'un grenier ?",
-   "reponse": "Le nom du lieu n'est pas lisible. Le récit parle seulement d'un camp de prisonniers français en Allemagne, avec ses soirées sans lumière : cela suffit à comprendre la scène.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | New York, juillet 1943. Saint-Exupéry vient de partir rejoindre l'armée d'Afrique. Le journal des Français exilés, France-Amérique, éreinte sa Lettre à un otage et l'accuse d'avoir servi « de mauvaises gens ». Ce que racontent les journaux de l'époque.",
- "tweetEn": "🏛️ HISTORY | July 1943: Saint-Exupéry has just left New York to rejoin the war in North Africa. A French exile weekly in Manhattan savages his Letter to a Hostage, then ends by hoping to see him fly again. What the newspapers of the time actually said.",
- "tweetLong": "🏛️ HISTOIRE | En 1940, après la défaite, le plus célèbre aviateur-écrivain de France prend le chemin de New York.\n\n━━━━━━━━━━\n\nLA DÉFAITE DE 1940\n\nEn six semaines, l'armée d'Hitler écrase l'armée française. Le 22 juin, la France signe un armistice. Le Sud reste « libre » sous le maréchal Pétain, à Vichy, qui choisit de collaborer. Depuis Londres, le général de Gaulle appelle à continuer la guerre : c'est la France libre.\n\nSaint-Exupéry, pilote de reconnaissance en 1940, gagne les États-Unis à la fin de l'année. Il y écrit Pilote de guerre, puis Lettre à un otage. Il veut rester au-dessus des querelles entre Français, et c'est ce qu'on va lui reprocher.\n\n━━━━━━━━━━\n\nPENDANT CE TEMPS, LA FRANCE LE LIT\n\nEn janvier 1941, Le Temps annonce une conférence à Lyon : « Une épopée française : Mermoz, Guillaumet, de Saint-Exupéry et leurs compagnons ». En mars 1942, un académicien le salue comme le « chantre épique de l'aviation ». Pas un mot sur sa guerre.\n\n━━━━━━━━━━\n\nLE CRITIQUE ATTAQUE\n\nLe dimanche 25 juillet 1943, France-Amérique, hebdomadaire des Français exilés, consacre à la page 6 sa « Chronique des Livres » à un seul livre. Il s'agit de Lettre à un otage, 72 pages, chez Brentano's. Le lecteur attend un éloge. Il lit une attaque signée « PAW ».\n\nPAW imagine l'écrivain « au 23ème ou au 37ème étage d'un hôtel ». Il ne lui reproche pas « trois ans de calme et trois ans de silence », dus à un « corps brisé ». Il lui reproche ce qu'il a écrit. Le livre se moque des « réfugiés de luxe » : cible « trop facile » pour un compagnon de Guillaumet, tranche le critique.\n\n━━━━━━━━━━\n\nLE VRAI GRIEF : PILOTE DE GUERRE\n\nSaint-Exupéry y confondrait « le silence du repos et le silence de l'abandon ». Un académicien aurait cité le livre, poussé par des « grands intérêts commerciaux ». Verdict : il a « rendu de bons services à de mauvaises gens ».\n\nLe 18 juillet, le même journal publiait les lettres du ministre d'Hitler félicitant un amiral de Vichy d'avoir servi l'Axe au nom de Pétain. Pour France-Amérique, il y a ceux qui combattent et ceux qui servent l'ennemi. Aucune réponse de Saint-Exupéry n'a été retrouvée.\n\n━━━━━━━━━━\n\nL'OTAGE\n\n« M. de St-Exupéry a voulu que son otage soit juif », écrit le critique. En 1943, sous Vichy et l'occupation, les juifs de France sont persécutés et déportés. L'otage est un ami resté en France occupée. Le critique ne le nomme pas.\n\n━━━━━━━━━━\n\nLE DÉPART\n\nEn novembre 1942, les Alliés débarquent en Afrique du Nord française. Saint-Exupéry a quitté New York pour l'armée d'Afrique. Le critique change de ton : l'écrivain se propose de nouveau « aux missions dangereuses ». Celui qui vient de l'accabler termine pourtant en espérant un « Vol sur la France par le Capitaine Antoine de Saint-Exupéry ».\n\nAujourd'hui, on se souvient surtout du héros et du poète. En France, on le lisait dans les théâtres de Lyon et sur la paille des camps. À New York, un critique lui reprochait ses silences ; lui avait déjà repris l'uniforme.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe critique PAW n'est pas identifié, et son texte est engagé. Les numéros de France-Amérique numérisés par la BnF commencent en juillet 1943, après son départ. Aucun document lu ne parle du Petit Prince, publié à New York pendant ce séjour.\n\nSources : France-Amérique (New York), 18 et 25 juillet 1943 ; Le Temps, 23 janvier 1941 et 10 mars 1942 ; Le Figaro, 28 janvier 1942. BnF, Gallica.\nImage : France-Amérique, 25 juillet 1943, page 6. BnF, Gallica, domaine public.",
- "tweetLongEn": "🏛️ HISTORY | In 1940, after the defeat, France's most famous flier-writer heads for New York.\n\n━━━━━━━━━━\n\nTHE 1940 DEFEAT\n\nIn six weeks Hitler's army crushes the French army. On June 22 France signs an armistice. The South stays \"free\" under Marshal Pétain, governing from Vichy, which chooses to collaborate. From London, de Gaulle calls for the fight to go on: Free France is born.\n\nSaint-Exupéry, a reconnaissance pilot in 1940, reaches the United States at the end of the year. There he writes Flight to Arras, then Letter to a Hostage. He wants to stay above the quarrels among the French. That is what he will be blamed for.\n\n━━━━━━━━━━\n\nMEANWHILE, FRANCE STILL READS HIM\n\nIn January 1941 Le Temps announces a lecture in Lyon: \"A French epic: Mermoz, Guillaumet, de Saint-Exupéry and their companions.\" In March 1942 an academician calls him the \"epic bard of aviation.\" Not a word about his war.\n\n━━━━━━━━━━\n\nTHE CRITIC STRIKES\n\nOn Sunday, July 25, 1943, France-Amérique, the weekly of French exiles in New York, gives its book column on page 6 to a single title: Lettre à un otage (Letter to a Hostage), 72 pages, from Brentano's. Readers expect praise. They get an attack signed PAW.\n\nPAW pictures him \"on the 23rd or 37th floor of a hotel.\" He does not hold against him \"three years of calm and three years of silence,\" owed to a \"broken body.\" He holds against him what he wrote.\n\nThe book mocks the \"luxury refugees\" he travelled with. Too easy a target for a comrade of Guillaumet, the critic says.\n\n━━━━━━━━━━\n\nTHE REAL GRIEVANCE: FLIGHT TO ARRAS\n\nSaint-Exupéry, he argues, confused \"the silence of rest and the silence of abandonment.\" An academician supposedly quoted the book, pushed by \"big commercial interests.\" The verdict: he \"did good service for bad people.\"\n\nOn July 18 the same paper had printed letters from Hitler's foreign minister praising a Vichy admiral for serving the Axis in Pétain's name. For France-Amérique, there are those who fight and those who serve the enemy.\n\nNo reply from Saint-Exupéry has turned up.\n\n━━━━━━━━━━\n\nTHE HOSTAGE\n\n\"Saint-Exupéry wanted his hostage to be Jewish,\" the critic writes. In 1943, under Vichy and the occupation, Jews in France are persecuted and deported. The hostage is a friend left behind in occupied France. The critic does not name him.\n\n━━━━━━━━━━\n\nTHE DEPARTURE\n\nIn November 1942 the Allies land in French North Africa. Saint-Exupéry has left New York for the army in Africa. The critic's tone shifts: the writer volunteers again \"for dangerous missions.\" The man who has just torn him apart ends by hoping for a \"Flight over France\" by Captain Antoine de Saint-Exupéry.\n\nToday we remember the hero and the poet. In France he was read in Lyon theaters and on prison-camp straw. In New York a critic blamed him for his silences. He had already put the uniform back on.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe critic PAW is unidentified, and his piece is openly partisan. The BnF's run of France-Amérique starts only in July 1943, after he left. No document read mentions The Little Prince, published in New York during this stay.\n\nSources: France-Amérique (New York), July 18 and 25, 1943; Le Temps, January 23, 1941 and March 10, 1942; Le Figaro, January 28, 1942. BnF, Gallica.\nImage: France-Amérique, July 25, 1943, page 6. BnF, Gallica, public domain.",
- "annee": 1941
+  "methode": "Les faits du récit viennent de cinq numéros de journaux d'époque numérisés par la BnF (Gallica) : deux numéros de France-Amérique, l'hebdomadaire français de New York, en juillet 1943, deux du Temps (1941 et 1942) et un du Figaro (1942). Le contexte général (défaite de 1940, régime de Vichy, France libre, guerre en Afrique du Nord, Aéropostale) s'appuie sur des connaissances de référence bien établies. Les œuvres de Saint-Exupéry et le compte rendu de 1943 ne sont cités que par courts extraits. Quand les textes se taisent, l'article le dit.",
+  "sections": [
+    {
+      "titre": "Antoine de Saint-Exupéry, aviateur écrivain, quitte la France vaincue pour New York",
+      "paragraphes": [
+        "En six semaines de 1940, l'armée allemande d'Hitler écrasa l'armée française. Le 22 juin, la France signa un armistice aux conditions du vainqueur, et le Nord et la côte atlantique, avec Paris, furent occupés. Le Sud restait libre jusqu'en novembre 1942, mais il était gouverné depuis Vichy par le maréchal Pétain, qui avait 84 ans et dont la gloire datait de la Première Guerre mondiale, et son régime choisit de collaborer avec l'Allemagne. Depuis Londres, le général de Gaulle appelait dès le 18 juin à continuer le combat, et c'était la France libre. Entre les fidèles de Pétain et ceux de De Gaulle, le fossé était profond, et ceux qui hésitaient devenaient suspects aux deux camps.",
+        "Antoine de Saint-Exupéry, né à Lyon en 1900, était pilote de l'Aéropostale, la compagnie qui transportait le courrier en avion. Dans les années 1920, voler de nuit au-dessus du désert ou des Andes était une aventure où beaucoup mouraient. Il en tira des livres à succès, Vol de nuit en 1931 et Terre des hommes en 1939, et avec ses camarades de ligne, dont Guillaumet, il formait la légende de l'aviation française.",
+        "Il fit la guerre en 1940 comme pilote de reconnaissance, puis, après la défaite, il quitta la France et arriva aux États-Unis à la fin de l'année. Là, il écrivit Pilote de guerre, le récit d'une mission au-dessus d'Arras, puis Lettre à un otage. Il voulait rester au-dessus des querelles entre Français, et c'est justement ce qu'on allait lui reprocher."
+      ]
+    },
+    {
+      "titre": "En France, on lit Saint-Exupéry dans les théâtres et sur la paille des camps",
+      "paragraphes": [
+        "Pendant ce temps, en France, Saint-Exupéry restait une gloire. En janvier 1941, une conférence à Lyon, au théâtre des Célestins, lui rendit hommage. Le 10 mars 1942, un académicien dressa un bilan du roman français, plaça Saint-Exupéry à côté des poètes et le salua comme le chantre épique de l'aviation, sans un mot sur l'endroit où l'écrivain vivait ni sur la guerre qu'il avait faite.",
+        "Ses livres circulaient aussi dans les camps de prisonniers. Un écrivain publia une page sur la vie des prisonniers français en Allemagne, avec leurs soirées sans lumière, sur la paille d'un grenier, à lire ce qu'on trouvait. Un seul livre touchait l'un d'eux, Monts et Merveilles, où ce prisonnier sentait une tentative courageuse pour trouver un sens à la vie."
+      ]
+    },
+    {
+      "titre": "À New York, un critique de France-Amérique fait le procès de Saint-Exupéry",
+      "paragraphes": [
+        "Le dimanche 25 juillet 1943, à New York, France-Amérique consacra sa chronique des livres à Lettre à un otage, un mince volume de 72 pages publié par la librairie Brentano's. Ce journal paraissait chaque semaine, en français, pour ceux qui avaient fui leur pays en guerre. Le lecteur attendait sans doute un éloge, et il lut un réquisitoire. L'article était signé de trois lettres, PAW, celles d'un chroniqueur de la maison, gagné à ceux qui se battaient.",
+        "Dans la colonie française de New York, avec ses librairies et ses journaux, chaque livre, chaque discours, chaque silence d'un Français célèbre était lu comme une prise de position. Et France-Amérique soutenait ceux qui se battaient et dénonçait ceux qui servaient Vichy.",
+        "Le critique ne donna aucune adresse à l'écrivain, mais il l'imagina, moqueur, au vingt-troisième ou au trente-septième étage d'un hôtel, sur un parc municipal, saupoudrant son encre de la poussière de ses exploits. Il parla de trois ans de calme et de trois ans de silence, sans les reprocher à un homme au corps brisé, car Saint-Exupéry souffrait des suites de graves accidents d'avion. Il en voulait à ce que l'écrivain avait publié pendant ce temps.",
+        "Son premier grief était presque mondain. Au début de Lettre à un otage, Saint-Exupéry se moquait des réfugiés de luxe qui voyageaient avec lui vers l'exil, échangeaient des adresses et s'offraient des cocktails. Pour le critique, c'était une cible trop facile pour un compagnon de Guillaumet."
+      ]
+    },
+    {
+      "titre": "Le critique reproche à Saint-Exupéry la fin de Pilote de guerre",
+      "paragraphes": [
+        "Le cœur de l'attaque portait sur le livre précédent, Pilote de guerre, dont le critique s'était déjà étonné de la fin. Selon lui, Saint-Exupéry y confondait le silence du repos et le silence de l'abandon. Il faisait de son besoin de repos un système politique, et il avait ainsi habillé de grandes idées l'acceptation de la défaite.",
+        "Quelques jours après la parution de ce livre, un académicien l'avait cité dans une conférence, sans que le critique le nomme. Le critique accusait aussi de grands intérêts commerciaux d'avoir poussé Saint-Ex. en avant. Puis son verdict tomba : l'écrivain avait « rendu de bons services à de mauvaises gens ».",
+        "Le lecteur de 1943 comprenait à qui il pensait. Or le 18 juillet, France-Amérique avait publié les lettres du ministre des Affaires étrangères d'Hitler. Il y félicitait un amiral de Vichy en Tunisie d'avoir servi l'Axe, l'alliance de l'Allemagne, de l'Italie et du Japon, au nom du maréchal Pétain. Pour le journal, il y avait ceux qui combattaient et ceux qui servaient l'ennemi. Le critique reprochait à Saint-Exupéry d'avoir oublié, dans un écrit publié, les camarades qui n'avaient jamais cessé le combat."
+      ]
+    },
+    {
+      "titre": "Un otage juif, resté en France occupée",
+      "paragraphes": [
+        "« M. de St-Exupéry a voulu que son otage soit juif », écrivait le critique. En 1943, sous Vichy et sous l'occupation allemande, les juifs de France étaient persécutés et déportés, et le critique demandait de quoi l'auteur voulait se défendre, puisqu'on ne l'en accusait pas.",
+        "L'ami à qui la lettre s'adressait était resté en France occupée, otage comme l'était alors la population entière du pays, quarante millions de Français. Le critique ne le nommait pas."
+      ]
+    },
+    {
+      "titre": "Saint-Exupéry repart combattre avec l'armée d'Afrique",
+      "paragraphes": [
+        "En novembre 1942, les armées américaine et britannique avaient débarqué en Afrique du Nord française, au Maroc et en Algérie, et une armée française d'Afrique avait repris le combat aux côtés des Alliés. Pour les pilotes français, c'était l'occasion de revoler contre l'Allemagne. Saint-Exupéry avait quitté New York pour cette armée d'Afrique, et les pages de Lettre à un otage étaient les dernières qu'il avait écrites avant son départ.",
+        "Dans ses dernières lignes, le critique changeait de ton. L'écrivain, notait-il, s'était échappé volontairement des états-majors et des bureaux, alors qu'il aurait pu réclamer un poste tranquille, et il se proposait de nouveau pour les missions dangereuses. Le critique disait attendre avec émotion un Vol sur la France par le Capitaine Antoine de Saint-Exupéry. Celui qui venait de l'accabler terminait en espérant le voir voler.",
+        "Aujourd'hui, on se souvient surtout du héros et du poète. En France, on le lisait dans les théâtres de Lyon et sur la paille des camps ; à New York, un critique lui reprochait ses silences, alors qu'il avait déjà repris l'uniforme."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "La source principale est le compte rendu du 25 juillet 1943. Elle est complétée par la publicité de Brentano's et par les lettres publiées le 18 juillet. Le critique « PAW » n'a pas été identifié. C'est un texte engagé, qui juge plus qu'il ne décrit : ses détails sur la vie de l'écrivain, l'hôtel et les étages, sont des images.",
+        "Pour la France, il y a trois articles, dans Le Temps du 23 janvier 1941 et du 10 mars 1942 et dans Le Figaro du 28 janvier 1942. Une recherche dans ces journaux n'a rien donné d'autre que ces passages.",
+        "Les silences sont nombreux. Aucun document lu ne parle du Petit Prince, publié à New York pendant ce séjour. La presse américaine de l'époque n'a pas été lue, car la collection Chronicling America bloque les robots. Enfin, les numéros de France-Amérique numérisés par la BnF ne commencent qu'en juillet 1943, après son départ."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit : chaque point est une hypothèse, avec son raisonnement et ses appuis.",
+        "– « PAW » est un chroniqueur littéraire de France-Amérique, favorable à ceux qui se battent. Raisonnement : un journal engagé confie sa chronique des livres à un de ses collaborateurs, que ses lecteurs connaissent sous ses initiales. Appuis : la rubrique « Chronique des Livres », la ligne du journal et le ton du compte rendu.\n– L'académicien visé est une personnalité connue de la presse, que les lecteurs de 1943 reconnaissent. Raisonnement : un critique qui ne cite pas de nom compte sur l'allusion, comme pour les « grands intérêts commerciaux ». Appuis : la façon dont le critique désigne l'académicien sans le nommer, et les éloges venus d'un autre académicien en 1942.\n– Saint-Exupéry vit à New York de son travail d'écrivain, dans un logement qu'on ne connaît pas. Raisonnement : il publie plusieurs livres sur place et souffre des suites d'accidents. Appuis : les titres publiés à New York et la phrase sur son « corps brisé ».\n– Saint-Exupéry n'est pas en bons termes avec les gaullistes de New York. Raisonnement : un journal de ce camp l'accuse de servir de mauvaises gens, et lui-même refuse de prendre parti. Appuis : le ton du compte rendu et l'opposition entre fidèles de Pétain et de De Gaulle.\n– La presse américaine ne modifie pas le portrait donné par la presse française. Raisonnement : le procès fait à Saint-Exupéry porte sur des positions entre Français, qui n'intéressent guère un journal américain. Appuis : le caractère interne à la colonie française de la polémique.\n– La presse française de 1941 et 1942 évite de dire où vit Saint-Exupéry. Raisonnement : parler de son exil mettrait en cause le départ de ceux qui ont choisi de quitter la France. Appuis : les éloges sans mention de sa résidence et la rareté des articles.\n– La scène se passe dans un camp de prisonniers français en Allemagne, dont le nom importe peu. Raisonnement : le décor de paille et de nuits sans lumière est celui de tous les camps. Appuis : la description du grenier et la mention des prisonniers français."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "France-Amérique, 25 juillet 1943, p. 6 : « Chronique des Livres », compte rendu de Lettre à un otage, signé PAW",
+      "auteur": "PAW (non identifié)",
+      "date": "1943-07-25",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "GR FOL-PB-9399",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2786869w/f6.item"
+    },
+    {
+      "titre": "France-Amérique, 18 juillet 1943, p. 2 : publicité de la librairie Brentano's pour Lettre à un otage ; lettres Ribbentrop-Esteva",
+      "auteur": "France-Amérique corporation",
+      "date": "1943-07-18",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "GR FOL-PB-9399",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2786868g/f2.item"
+    },
+    {
+      "titre": "Le Temps, 23 janvier 1941, p. 4 : annonce de la conférence d'André Rousseaux à Lyon",
+      "auteur": "Le Temps",
+      "date": "1941-01-23",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "bpt6k2645375",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k2645375/f4.item"
+    },
+    {
+      "titre": "Le Temps, 10 mars 1942, p. 3 : chronique d'Edmond Jaloux sur le roman français",
+      "auteur": "Edmond Jaloux",
+      "date": "1942-03-10",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "bpt6k264607f",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k264607f/f3.item"
+    },
+    {
+      "titre": "Le Figaro, 28 janvier 1942, p. 2 : « Les roses de septembre », page du manuscrit de Claude Jamet sur la vie des camps",
+      "auteur": "Claude Jamet",
+      "date": "1942-01-28",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "bpt6k410973c",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k410973c/f2.item"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Qui est le critique qui signe « PAW » dans France-Amérique ?",
+      "reponse": "On ne peut pas lui donner de nom. Le ton et le lieu de publication désignent un chroniqueur littéraire de l'hebdomadaire, un Français exilé qui soutient ouvertement ceux qui continuent le combat. Ses initiales suffisaient à son public.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quel est l'académicien qui aurait cité Pilote de guerre dans une conférence ?",
+      "reponse": "Le critique ne le nomme pas, et le récit non plus. Il s'agit d'un membre de l'Académie française qui parle de ce livre en public : un lecteur de 1943 comprend de qui on parle, mais rien ne permet de l'identifier aujourd'hui.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Où et comment vivait Saint-Exupéry à New York ?",
+      "reponse": "On n'en sait presque rien. Les seuls indices sont l'image de l'hôtel et du parc imaginée par le critique, et le fait qu'il écrit et publie sur place. Le récit ne lui donne donc ni adresse, ni emploi du temps.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que faisait-il d'autre pendant son séjour (Le Petit Prince, Lettre aux Français) et comment s'entendait-il avec les gaullistes de New York ?",
+      "reponse": "Le récit se limite à ce que dit le critique et à ce que dit la presse française. On peut en déduire une relation difficile avec les gaullistes de la ville : le critique fait partie de leur camp, et Saint-Exupéry veut rester au-dessus des querelles.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que disait la presse américaine de 1941 à 1943 sur Saint-Exupéry ?",
+      "reponse": "On ne peut pas le dire. Mais l'affaire est avant tout une querelle entre Français : la presse américaine, lue ou non, ne change rien à ce que reproche France-Amérique à son compatriote.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi les journaux français de 1941 et 1942 parlent-ils si peu de Saint-Exupéry en dehors de quelques éloges ?",
+      "reponse": "Il est loin, et parler de lui, c'est parler de l'exil. La presse de zone libre le cite comme une gloire de l'aviation et du roman, sans dire où il vit, ce qui évite un sujet gênant. Cela explique le petit nombre d'articles.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Dans quel camp un prisonnier lisait-il ces livres sur la paille d'un grenier ?",
+      "reponse": "Le nom du lieu n'est pas lisible. Le récit parle seulement d'un camp de prisonniers français en Allemagne, avec ses soirées sans lumière : cela suffit à comprendre la scène.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | New York, juillet 1943. Saint-Exupéry vient de partir rejoindre l'armée d'Afrique. Le journal des Français exilés, France-Amérique, éreinte sa Lettre à un otage et l'accuse d'avoir servi « de mauvaises gens ». Ce que racontent les journaux de l'époque.",
+  "tweetEn": "🏛️ HISTORY | July 1943: Saint-Exupéry has just left New York to rejoin the war in North Africa. A French exile weekly in Manhattan savages his Letter to a Hostage, then ends by hoping to see him fly again. What the newspapers of the time actually said.",
+  "tweetLong": "🏛️ HISTOIRE | En 1940, après la défaite, le plus célèbre aviateur-écrivain de France prend le chemin de New York.\n\n━━━━━━━━━━\n\nLA DÉFAITE DE 1940\n\nEn six semaines, l'armée d'Hitler écrase l'armée française, et le 22 juin la France signe un armistice. Le Sud reste libre sous le maréchal Pétain, qui gouverne depuis Vichy et choisit de collaborer. Depuis Londres, le général de Gaulle appelle à continuer la guerre, et c'est la France libre.\n\nSaint-Exupéry, pilote de reconnaissance en 1940, gagne les États-Unis à la fin de l'année. Il y écrit Pilote de guerre, puis Lettre à un otage. Il veut rester au-dessus des querelles entre Français, et c'est justement ce qu'on va lui reprocher.\n\n━━━━━━━━━━\n\nPENDANT CE TEMPS, LA FRANCE LE LIT\n\nEn janvier 1941, une conférence à Lyon rend hommage à Saint-Exupéry. En mars 1942, un académicien le salue comme le chantre épique de l'aviation, sans un mot sur l'endroit où il vit ni sur la guerre qu'il a faite. Ses livres circulent aussi dans les camps de prisonniers.\n\n━━━━━━━━━━\n\nLE CRITIQUE ATTAQUE\n\nLe dimanche 25 juillet 1943, l'hebdomadaire des Français exilés à New York, France-Amérique, consacre sa chronique des livres à Lettre à un otage, 72 pages publiées par la librairie Brentano's. Le lecteur attend un éloge, et il lit une attaque signée PAW.\n\nLe critique imagine l'écrivain au vingt-troisième ou au trente-septième étage d'un hôtel. Il parle de trois ans de calme et de trois ans de silence, sans les reprocher à un homme au corps brisé. Il en veut à ce que l'écrivain a publié. Le livre se moque des réfugiés de luxe, une cible trop facile pour un compagnon de Guillaumet.\n\n━━━━━━━━━━\n\nLE VRAI GRIEF, PILOTE DE GUERRE\n\nSelon le critique, Saint-Exupéry y confond le silence du repos et le silence de l'abandon. Il fait de son besoin de repos un système politique et habille de grandes idées l'acceptation de la défaite. Son verdict tombe : l'écrivain a « rendu de bons services à de mauvaises gens ».\n\nLe lecteur de 1943 comprend à qui il pense. Le 18 juillet, le même journal avait publié les lettres du ministre des Affaires étrangères d'Hitler, qui félicitait un amiral de Vichy en Tunisie d'avoir servi l'Axe au nom de Pétain. Pour France-Amérique, il y a ceux qui combattent et ceux qui servent l'ennemi.\n\n━━━━━━━━━━\n\nL'OTAGE\n\n« M. de St-Exupéry a voulu que son otage soit juif », écrit le critique. En 1943, sous Vichy et sous l'occupation, les juifs de France sont persécutés et déportés. L'otage est un ami resté en France occupée, et le critique ne le nomme pas.\n\n━━━━━━━━━━\n\nLE DÉPART\n\nEn novembre 1942, les Alliés ont débarqué en Afrique du Nord française, et une armée française d'Afrique a repris le combat. Saint-Exupéry a quitté New York pour la rejoindre. Dans ses dernières lignes, le critique change de ton. Il note que l'écrivain se propose de nouveau pour les missions dangereuses, et celui qui vient de l'accabler termine en espérant un Vol sur la France par le Capitaine Antoine de Saint-Exupéry.\n\nAujourd'hui, on se souvient surtout du héros et du poète. En France, on le lisait dans les théâtres de Lyon et sur la paille des camps. À New York, un critique lui reprochait ses silences, alors qu'il avait déjà repris l'uniforme.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe critique PAW n'est pas identifié, et son texte est engagé. Les numéros de France-Amérique numérisés par la BnF commencent en juillet 1943, après son départ. Aucun document lu ne parle du Petit Prince, publié à New York pendant ce séjour.\n\nSources : France-Amérique (New York), 18 et 25 juillet 1943 ; Le Temps, 23 janvier 1941 et 10 mars 1942 ; Le Figaro, 28 janvier 1942. BnF, Gallica.\nImage : France-Amérique, 25 juillet 1943, page 6. BnF, Gallica, domaine public.",
+  "tweetLongEn": "🏛️ HISTORY | In 1940, after the defeat, France's most famous flier-writer heads for New York.\n\n━━━━━━━━━━\n\nTHE 1940 DEFEAT\n\nIn six weeks Hitler's army crushes the French army, and on June 22 France signs an armistice. The South stays free under Marshal Pétain, who governs from Vichy and chooses to collaborate. From London, General de Gaulle calls for the fight to go on, and that is Free France.\n\nSaint-Exupéry, a reconnaissance pilot in 1940, reaches the United States at the end of the year. There he writes Flight to Arras, then Letter to a Hostage. He wants to stay above the quarrels among the French, and that is exactly what he will be blamed for.\n\n━━━━━━━━━━\n\nMEANWHILE, FRANCE STILL READS HIM\n\nIn January 1941 a lecture in Lyon pays tribute to Saint-Exupéry. In March 1942 an academician hails him as the epic bard of aviation, without a word about where he lives or the war he has fought. His books also circulate in the prisoner-of-war camps.\n\n━━━━━━━━━━\n\nTHE CRITIC STRIKES\n\nOn Sunday, July 25, 1943, the weekly of French exiles in New York, France-Amérique, gives its book column to Lettre à un otage (Letter to a Hostage), 72 pages published by the Brentano's bookshop. Readers expect praise, and they read an attack signed PAW.\n\nThe critic pictures the writer on the twenty-third or thirty-seventh floor of a hotel. He speaks of three years of calm and three years of silence, without holding them against a man with a broken body. What he holds against him is what the writer has published. The book mocks the luxury refugees, a target too easy for a comrade of Guillaumet.\n\n━━━━━━━━━━\n\nTHE REAL GRIEVANCE, FLIGHT TO ARRAS\n\nAccording to the critic, Saint-Exupéry confuses the silence of rest with the silence of abandonment. He turns his need for rest into a political system and dresses up the acceptance of defeat in grand ideas. The verdict falls: the writer has \"done good service for bad people.\"\n\nReaders in 1943 understand whom he means. On July 18 the same paper had printed letters from Hitler's foreign minister congratulating a Vichy admiral in Tunisia for serving the Axis in Pétain's name. For France-Amérique, there are those who fight and those who serve the enemy.\n\n━━━━━━━━━━\n\nTHE HOSTAGE\n\n\"Saint-Exupéry wanted his hostage to be Jewish,\" the critic writes. In 1943, under Vichy and the occupation, Jews in France are persecuted and deported. The hostage is a friend left behind in occupied France, and the critic does not name him.\n\n━━━━━━━━━━\n\nTHE DEPARTURE\n\nIn November 1942 the Allies landed in French North Africa, and a French army in Africa took up the fight again. Saint-Exupéry has left New York to join it. In his last lines the critic changes tone. He notes that the writer is volunteering again for dangerous missions, and the man who has just torn him apart ends by hoping for a Flight over France by Captain Antoine de Saint-Exupéry.\n\nToday we remember mostly the hero and the poet. In France he was read in the theatres of Lyon and on the straw of the camps. In New York a critic blamed him for his silences, though he had already put the uniform back on.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe critic PAW is unidentified, and his piece is openly partisan. The BnF's run of France-Amérique starts only in July 1943, after he left. No document read mentions The Little Prince, published in New York during this stay.\n\nSources: France-Amérique (New York), July 18 and 25, 1943; Le Temps, January 23, 1941 and March 10, 1942; Le Figaro, January 28, 1942. BnF, Gallica.\nImage: France-Amérique, July 25, 1943, page 6. BnF, Gallica, public domain.",
+  "annee": 1941
 }

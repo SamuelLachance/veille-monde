@@ -1,159 +1,158 @@
 {
- "id": "charles-peguy",
- "titre": "Péguy, tombé la veille de la Marne",
- "chapeau": "Fils de vignerons, dreyfusard enragé, imprimeur de sa propre revue, chrétien sans messe et poète de Jeanne d’Arc : Charles Péguy meurt, selon le récit d’André Suarès, d’une balle au front le 5 septembre 1914, près de Meaux, la veille de la bataille de la Marne. Son parcours raconte la France d’avant la Grande Guerre, ses déchirements et ses passions.",
- "annee": 1914,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Jean-Pierre_Laurens-P%C3%A9guy.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Laurens-P%C3%A9guy.jpg",
-  "credit": "Jean-Pierre Laurens (1875-1932), Portrait de Charles Péguy, 1908 (Wikimedia Commons)",
-  "licence": "Domaine public",
-  "alt": "Portrait peint : un homme barbu à lorgnon, vêtu d'une grande cape noire, assis, les mains posées sur les genoux, sur fond sombre."
- },
- "methode": "Les faits du récit viennent de quatre textes d'époque lus en version numérisée : Notre jeunesse de Péguy (1910, édition originale des Cahiers de la Quinzaine), l'hommage de René Doumic (1914), le livre d'André Suarès (1915) et les souvenirs d'Alexandre Millerand (1916). Le contexte général (IIIe République, affaire Dreyfus, crise de Tanger, bataille de la Marne, postérité) s'appuie sur des connaissances de référence. Le récit de la mort vient d'un témoin indirect, ce que l'article signale.",
- "sections": [
-  {
-   "titre": "Charles Péguy, fils de vignerons, entre à l’École normale",
-   "paragraphes": [
-    "Charles Péguy naquit à Orléans en janvier 1873, dans une France vaincue. Deux ans plus tôt, la Prusse avait écrasé l’armée de Napoléon III et pris à la France l’Alsace et une partie de la Lorraine, et toute sa génération grandit avec cette blessure.",
-    "Sa famille était modeste. Ses ancêtres étaient vignerons et bûcherons, au bord de la Loire, et sa grand-mère, qui gardait les vaches, ne savait ni lire ni écrire. Péguy ne s’en cacha jamais : il écrirait un jour qu’il était peuple.",
-    "Son destin tenait à un fil. On le destinait à l’école professionnelle, celle des futurs ouvriers, mais un enseignant le remarqua et lui ouvrit les portes du lycée d’Orléans. Puis il monta à Paris, à l’École normale supérieure, qui formait l’élite des professeurs."
-   ]
+  "id": "charles-peguy",
+  "titre": "Péguy, tombé la veille de la Marne",
+  "chapeau": "Charles Péguy était fils de vignerons, dreyfusard enragé, imprimeur de sa propre revue, chrétien sans messe et poète de Jeanne d’Arc. Il mourut, selon le récit d’André Suarès, d’une balle au front le 5 septembre 1914, près de Meaux, la veille de la bataille de la Marne. Son parcours raconte la France d’avant la Grande Guerre, ses déchirements et ses passions.",
+  "annee": 1914,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Jean-Pierre_Laurens-P%C3%A9guy.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Jean-Pierre_Laurens-P%C3%A9guy.jpg",
+    "credit": "Jean-Pierre Laurens (1875-1932), Portrait de Charles Péguy, 1908 (Wikimedia Commons)",
+    "licence": "Domaine public",
+    "alt": "Portrait peint : un homme barbu à lorgnon, vêtu d'une grande cape noire, assis, les mains posées sur les genoux, sur fond sombre."
   },
-  {
-   "titre": "Charles Péguy somme les socialistes de défendre Alfred Dreyfus",
-   "paragraphes": [
-    "En 1894, un capitaine juif, Alfred Dreyfus, fut condamné pour espionnage au profit de l’Allemagne, puis envoyé au bagne, alors qu’il était innocent. La France se coupa en deux, et la IIIe République, encore fragile, subit le choc. D’un côté, les dreyfusards réclamaient la vérité ; de l’autre, les antidreyfusards défendaient l’armée et refusaient de rouvrir le jugement. Péguy se rangea parmi les premiers, et il se heurta donc à l’armée.",
-    "Vers 1898, il débarqua dans une salle de rédaction, à la tête d’une poignée d’étudiants. Alexandre Millerand, avocat socialiste qui deviendrait président de la République, vit entrer ce jeune homme têtu, les yeux brillant derrière le lorgnon, et il n’en retiendrait qu’un refrain : nous vous sommons. Péguy reprochait aux socialistes leur prudence, et il voulait qu’ils se jettent dans la bataille pour Dreyfus. Son modèle restait alors Jean Jaurès, le grand chef socialiste."
-   ]
-  },
-  {
-   "titre": "Charles Péguy imprime lui-même ses Cahiers de la Quinzaine",
-   "paragraphes": [
-    "Péguy quitta l’École normale avant la fin de ses études, car il avait hâte d’agir. En 1897, il publia une première Jeanne d’Arc. Il se maria à vingt-quatre ans, mais la petite fortune apportée par le mariage fut engloutie dans une librairie socialiste, qui échoua. De cet échec naquit son grand œuvre.",
-    "Le 5 janvier 1900 parut le premier numéro des Cahiers de la Quinzaine, une revue qui sortait en principe tous les quinze jours. Péguy en était l’éditeur, le gérant, le correcteur, et souvent l’auteur, et le siège se trouvait dans une boutique du 8, rue de la Sorbonne. Dans le premier cahier, il publia sa règle : « Dire la vérité, toute la vérité, rien que la vérité, dire bêtement la vérité bête, ennuyeusement la vérité ennuyeuse, tristement la vérité triste ».",
-    "Il était un artisan maniaque : pas une faute d’impression, un papier modeste mais solide, de pur chiffon. Péguy disait, mi-fier mi-farceur, que dans vingt ans on ne lirait plus que lui et ses amis. Les abonnés restaient peu nombreux, et l’argent manquait toujours."
-   ]
-  },
-  {
-   "titre": "La victoire de Dreyfus tourne à l’aigre, et Péguy rompt avec Jean Jaurès",
-   "paragraphes": [
-    "En 1905, l’empereur allemand débarqua à Tanger, au Maroc, pour contester l’influence française, et pendant quelques semaines la guerre parut possible. Péguy écrivit alors que la liberté du monde se jouerait aux rives de la Meuse et aux défilés d’Argonne. Dix ans plus tard, ces noms désigneraient des champs de bataille sanglants.",
-    "L’affaire Dreyfus, elle, s’acheva par une victoire : Dreyfus fut réhabilité en 1906. Mais pour Péguy cette victoire eut un goût amer, car ceux qui s’étaient battus pour la vérité se partageaient maintenant les places et les ministères.",
-    "Il régla ses comptes en 1910, dans Notre jeunesse. Il y distinguait la mystique, l’élan désintéressé pour une cause, et la politique, l’usage que les partis en font ensuite, et sa formule resta : « Tout commence en mystique et finit en politique ». Sa cible était Jaurès, son ancien héros, qu’il accusait d’avoir transformé l’élan dreyfusard en machine électorale, ce qu’il jugeait un détournement inexpiable.",
-    "Le prix fut lourd. Péguy perdit des amis, des abonnés, des appuis, et il se retrouva isolé, méprisé à gauche, regardé avec méfiance à droite."
-   ]
-  },
-  {
-   "titre": "Charles Péguy revient à la foi sans retourner à la messe",
-   "paragraphes": [
-    "Péguy, ancien incroyant, revint vers la foi chrétienne, sans aller pourtant à la messe, et il écrivit sur la foi avec l’enthousiasme du catholique le plus docile. Sa femme n’était pas croyante, et ses enfants n’étaient pas baptisés. De ce retour naquirent ses grands poèmes.",
-    "En 1910, Le Mystère de la charité de Jeanne d’Arc montra une Jeanne adolescente, révoltée par le mal et la souffrance du monde. Suivirent Le Porche du mystère de la deuxième vertu, en 1911, puis Ève, un poème de plusieurs milliers de vers, en 1913. En 1912 et 1913, il marcha jusqu’à Chartres, en pèlerin, à travers les blés de la Beauce.",
-    "Son style déroutait. Il répétait les mêmes mots et avançait par petites variations, comme une litanie, et ce que les uns appelaient du génie, les autres l’appelaient du rabâchage."
-   ]
-  },
-  {
-   "titre": "Le lieutenant Péguy tombe la veille de la Marne, et chacun le réclame",
-   "paragraphes": [
-    "Le 31 juillet 1914, Jaurès, son ancien héros, fut assassiné à Paris par un nationaliste. Trois jours plus tard, l’Allemagne déclara la guerre à la France, et des millions d’hommes furent mobilisés.",
-    "Péguy avait quarante et un ans, et son âge le destinait à l’armée territoriale, faite d’hommes plus âgés et moins exposés. Il demanda pourtant à servir dans la réserve, avec les plus jeunes. Dreyfusard, il s’était opposé à l’armée qui refusait de rouvrir le procès ; en 1914, il n’hésita pas à la rejoindre, et il partit comme lieutenant au 276e régiment d’infanterie.",
-    "Les armées allemandes traversaient la Belgique et fonçaient vers Paris, et le chef de l’armée française préparait une contre-attaque sur la Marne. Le régiment de Péguy tenait l’extrémité de ce front, près de Meaux.",
-    "Le samedi 5 septembre, la veille du grand choc, des soldats français avancèrent par bonds dans un champ d’avoine, à cinq ou six cents mètres de l’ennemi. Péguy, leur lieutenant, les fit coucher, mais resta debout pour leur crier d’avancer. Une balle le frappa au front, près du village de Villeroy, et un soldat de son régiment, tout près de lui, le vit tomber. Il fut enterré avec ses camarades tombés dans ces champs.",
-    "Le lendemain commença la bataille de la Marne, et une semaine plus tard les Allemands reculèrent : Paris était sauvé. Dès l’automne 1914, la mort de Péguy en fit un symbole, un civil devenu soldat exemplaire, et ses vers d’Ève sur les morts des grandes batailles furent récités dans les écoles pendant des décennies.",
-    "Cette image avait un revers : chacun tira Péguy à soi. Catholiques, nationalistes, socialistes et républicains revendiquèrent une part de lui, et sous l’Occupation le régime de Vichy le cita, tout comme des résistants. Ses œuvres restent lues, le pèlerinage de Chartres attire chaque année des milliers de marcheurs qui se réclament de lui, et sa formule sur la mystique et la politique revient chaque fois qu’un idéal s’use dans les partis."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Les souvenirs viennent de témoins qui l’ont connu, mais qui écrivent dans l’émotion de la guerre. René Doumic publie son hommage à l’automne 1914 : un éloge très patriotique, qui passe vite sur les années dreyfusardes. Alexandre Millerand, qui le rencontre en 1898, donne ses souvenirs en 1916.",
-    "Le récit de la mort vient d’André Suarès, en 1915. Suarès connaissait Péguy, mais ne dit pas avoir assisté à la scène, et ne cite pas ses informateurs. La balle au front et les détails de la mort sont donc de seconde main.",
-    "La pensée de Péguy se lit dans ses propres textes : Notre jeunesse, paru en 1910 dans l’édition originale des Cahiers, et les vers d’Ève. Le contexte général relève des connaissances historiques de référence : la IIIe République, l’affaire Dreyfus, la crise de Tanger, la bataille de la Marne.",
-    "Ce que le récit ne détaille pas : Péguy disait « Je suis peuple » ; Millerand garde le souvenir d’un jeune homme à l’« air têtu, les yeux brillant derrière le lorgnon », qui répétait « Nous vous sommons… » ; le papier des Cahiers était du « pur chiffon », et Péguy disait : « Dans vingt ans, on ne lira plus que nous » ; en 1905, il écrit que la liberté du monde se jouera « aux rives de Meuse, aux défilés d’Argonne » ; contre Jaurès, il écrit : « Faire de la politique et la nommer mystique, prendre de la mystique et en faire de la politique, c’est un détournement inexpiable » ; sur le champ d’avoine, le lieutenant reste debout pour crier « en avant » ; les vers d’Ève récités dans les écoles parlent des morts des « grandes batailles »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Ce qui suit a été déduit logiquement pour écrire le récit : ces points ne sont pas établis par un document.",
-    "– Le choix de la réserve. Supposé : Péguy a demandé à servir dans la réserve, avec les plus jeunes. Raisonnement : son âge le destinait à la territoriale, mais il part lieutenant d’infanterie dans un régiment du front. Appui : ses écrits de 1905 sur la guerre sur la Meuse et dans l’Argonne.\n– Les détails de référence. Supposé : la date de naissance, les pèlerinages de Chartres, l’absence de baptême des enfants et la postérité de Péguy sont exacts. Raisonnement : ce sont des faits établis par les ouvrages de référence. Appui : leur cohérence avec le retour à la foi sans messe et avec les revendications des camps opposés.\n– Le dreyfusard face à l’armée. Supposé : Péguy a été critique envers l’armée pendant l’affaire Dreyfus. Raisonnement : il se range chez les dreyfusards, que l’armée refuse de suivre. Appui : l’opposition entre les deux camps, et son engagement volontaire en 1914.\n– Le contexte. Supposé : Tanger 1905, l’assassinat de Jaurès et le départ du gouvernement pour Bordeaux sont exacts. Raisonnement : ces événements sont établis par les ouvrages de référence. Appui : leur accord avec la chronologie du récit."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Notre jeunesse (Cahiers de la Quinzaine, XIe série, 12e cahier)",
-   "auteur": "Charles Péguy",
-   "date": "1910",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "8-Z-15709 (11,12) ; ark bpt6k65770401",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k65770401/f37.item"
-  },
-  {
-   "titre": "Essais et notices : Charles Péguy (Revue des Deux Mondes, 6e période, t. 23, p. 475-486)",
-   "auteur": "René Doumic",
-   "date": "1914",
-   "bibliotheque": "Wikisource",
-   "cote": "Revue des Deux Mondes - 1914 - tome 23",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/Essais_et_Notices_-_Charles_P%C3%A9guy)"
-  },
-  {
-   "titre": "Péguy, chapitre I (Émile-Paul frères)",
-   "auteur": "André Suarès",
-   "date": "1915",
-   "bibliotheque": "Wikisource",
-   "cote": "Suarès Péguy.djvu",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/P%C3%A9guy_(Andr%C3%A9_Suar%C3%A8s)/Chapitre_I"
-  },
-  {
-   "titre": "Charles Péguy et ses premiers « Cahiers » (Revue des Deux Mondes, 6e période, t. 35, p. 51-62)",
-   "auteur": "Alexandre Millerand",
-   "date": "1916",
-   "bibliotheque": "Wikisource",
-   "cote": "Revue des Deux Mondes - 1916 - tome 35",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/Charles_Peguy_et_ses_premiers_%C2%AB_Cahiers_%C2%BB"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Dans quelles circonstances Péguy est-il mort le 5 septembre 1914 ?",
-   "reponse": "Maurice Barrès, dans son introduction aux Œuvres complètes de Péguy (NRF, 1920, texte lu sur Wikisource), rapporte le témoignage d’un soldat du 276e d’infanterie, Victor Boudon. Blessé le 6 septembre à la bataille de l’Ourcq, il avait vu la veille, à Villeroy, tomber près de lui son lieutenant Charles Péguy, « alors que nous marchions à l’assaut des positions allemandes ». Le lieu, la date et la scène sont donc confirmés par un témoin. Le détail de la balle au front reste celui du récit d’André Suarès.",
-   "nature": "source"
-  },
-  {
-   "question": "Dans quel régiment servait Péguy ?",
-   "reponse": "Dans le 276e régiment d’infanterie, selon l’introduction de Maurice Barrès aux Œuvres complètes de Péguy (1920, texte lu sur Wikisource), qui parle d’un « soldat du 276e d’infanterie » ayant vu tomber son lieutenant.",
-   "nature": "source"
-  },
-  {
-   "question": "Péguy a-t-il demandé à servir dans la réserve plutôt que dans la territoriale ?",
-   "reponse": "C’est très vraisemblable. Il part comme lieutenant d’infanterie dans un régiment qui tient le front, alors que son âge le destinait à l’armée territoriale, moins exposée. Un homme qui avait écrit dès 1905 que le sort du monde se jouerait sur la Meuse et dans l’Argonne a dû choisir la première ligne. Sa place au front suppose une démarche volontaire.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Que valent les détails de référence (date de naissance, pèlerinages de Chartres, enfants non baptisés, postérité sous Vichy et dans la Résistance) ?",
-   "reponse": "Ils relèvent des connaissances historiques établies. Ces détails cadrent avec le reste du récit : un homme revenu à la foi sans aller à la messe, une famille où la mère n’est pas croyante, une œuvre que chaque camp s’approprie après sa mort.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quelle était l’attitude de Péguy envers l’armée pendant l’affaire Dreyfus ?",
-   "reponse": "Elle était sans doute critique. Il se range chez les dreyfusards, qui réclament la vérité, face aux antidreyfusards qui défendent l’armée et refusent de rouvrir le jugement. Un dreyfusard enragé s’opposait donc à l’armée dans cette affaire. En 1914, il la rejoint pourtant de lui-même : le patriote l’emporte sur le polémiste.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les événements de contexte (Tanger 1905, assassinat de Jaurès, départ du gouvernement pour Bordeaux) sont-ils fiables ?",
-   "reponse": "Oui, ils sont établis par les ouvrages d’histoire de référence. Ils s’accordent avec la chronologie du récit : une crise franco-allemande en 1905, la mort de Jaurès le 31 juillet 1914, puis la guerre quelques jours plus tard.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | 5 septembre 1914, près de Meaux : le lieutenant Charles Péguy, 41 ans, tombe la veille de la Marne, d'une balle au front selon André Suarès. Dreyfusard, poète de Jeanne d'Arc, il écrivait : « Tout commence en mystique et finit en politique ».",
- "tweetEn": "🏛️ HISTORY | Sept. 5, 1914: French writer and lieutenant Charles Péguy, 41, falls near Meaux on the eve of the Battle of the Marne, shot in the forehead per André Suarès. Dreyfus defender, poet of Joan of Arc, he wrote that everything begins in mystique and ends in politics.",
- "tweetLong": "Charles Péguy naît à Orléans en 1873, deux ans après la défaite face à la Prusse. La France a perdu l’Alsace et une partie de la Lorraine.\n\nSa grand-mère gardait les vaches et ne savait ni lire ni écrire. « Je suis peuple », écrira-t-il.\n\n━━━━━━━━━━\n\nEn 1894, le capitaine Dreyfus est condamné pour espionnage. Il est innocent. La France se coupe en deux.\n\nVers 1898, Péguy débarque dans une salle de rédaction avec une poignée d’étudiants. Il somme les socialistes d’agir : « Nous vous sommons… »\n\n━━━━━━━━━━\n\nEn 1900, il fait sa revue à la main. Les Cahiers de la Quinzaine : éditeur, correcteur, gérant, souvent auteur. Sa règle : dire la vérité, toute la vérité.\n\n━━━━━━━━━━\n\nEn 1905, l’empereur allemand débarque à Tanger. Péguy écrit que la liberté du monde se jouera « aux rives de Meuse, aux défilés d’Argonne ».\n\nDreyfus est réhabilité en 1906. La victoire a un goût amer. En 1910, Péguy rompt avec Jaurès : « Tout commence en mystique et finit en politique ».\n\nIl perd des amis, des abonnés, des appuis.\n\n━━━━━━━━━━\n\nIl revient vers la foi sans aller à la messe. Il écrit ses grands poèmes, puis marche jusqu’à Chartres, en pèlerin, en 1912 et 1913.\n\n━━━━━━━━━━\n\nEn 1914, Jaurès est assassiné le 31 juillet. Péguy a 41 ans et part comme lieutenant. Le 5 septembre, près de Villeroy, des soldats avancent par bonds dans un champ d’avoine, à cinq ou six cents mètres de l’ennemi. Leur lieutenant les fait coucher, mais reste debout pour crier « en avant ». Une balle, selon Suarès, le frappe au front. Le lendemain commence la bataille de la Marne.\n\nDès l’automne, sa mort en fait un symbole. Chacun tire Péguy à soi : catholiques, nationalistes, socialistes, Vichy, résistants.\n\nSes œuvres restent lues. Sa formule revient chaque fois qu’un idéal s’use dans les partis.\n\nSources : Charles Péguy, Notre jeunesse (1910) · René Doumic, Revue des Deux Mondes (1914) · André Suarès, Péguy (1915) · Alexandre Millerand, Revue des Deux Mondes (1916).\nImage : Jean-Pierre Laurens, Portrait de Charles Péguy, 1908 (domaine public).",
- "tweetLongEn": "Charles Péguy is born in Orléans in 1873, two years after defeat by Prussia. France has lost Alsace and part of Lorraine.\n\nHis grandmother herded cows and could not read. “I am the people,” he would write.\n\n━━━━━━━━━━\n\nIn 1894 Captain Dreyfus is convicted of spying. He is innocent. France splits in two.\n\nAround 1898 Péguy bursts into a newsroom with a handful of students. He pushes the Socialists to act: “We summon you…”\n\n━━━━━━━━━━\n\nIn 1900 he makes his magazine by hand. The Cahiers de la Quinzaine: publisher, proofreader, manager, often author. His rule: tell the whole truth.\n\n━━━━━━━━━━\n\nIn 1905 the German emperor lands at Tangier. Péguy writes that the freedom of the world will be decided “on the banks of the Meuse, in the passes of the Argonne.”\n\nDreyfus is cleared in 1906. The victory tastes bitter. In 1910 Péguy breaks with Jaurès: “Everything begins in mystique and ends in politics.”\n\nHe loses friends, subscribers, allies.\n\n━━━━━━━━━━\n\nHe drifts back toward faith without going to Mass. He writes his great poems, then walks to Chartres as a pilgrim in 1912 and 1913.\n\n━━━━━━━━━━\n\nIn 1914 Jaurès is assassinated on July 31. Péguy, 41, leaves as a lieutenant. On September 5, near Villeroy, French soldiers advance in short rushes through a field of oats, five or six hundred meters from the enemy. Their lieutenant makes them lie down, but stays on his feet to shout “forward!” A bullet, Suarès writes, strikes him in the forehead. The Battle of the Marne begins the next day.\n\nFrom autumn on, his death makes him a symbol. Everyone claims Péguy: Catholics, nationalists, socialists, Vichy, the Resistance.\n\nHis works are still read. His formula returns whenever an ideal wears thin in party politics.\n\nSources: Charles Péguy, Notre jeunesse (1910) · René Doumic, Revue des Deux Mondes (1914) · André Suarès, Péguy (1915) · Alexandre Millerand, Revue des Deux Mondes (1916).\nImage: Jean-Pierre Laurens, Portrait of Charles Péguy, 1908 (public domain)."
+  "methode": "Les faits du récit viennent de quatre textes d'époque lus en version numérisée : Notre jeunesse de Péguy (1910, édition originale des Cahiers de la Quinzaine), l'hommage de René Doumic (1914), le livre d'André Suarès (1915) et les souvenirs d'Alexandre Millerand (1916). Le contexte général (IIIe République, affaire Dreyfus, crise de Tanger, bataille de la Marne, postérité) s'appuie sur des connaissances de référence. Le récit de la mort vient d'un témoin indirect, ce que l'article signale.",
+  "sections": [
+    {
+      "titre": "Charles Péguy, fils de vignerons, entre à l’École normale",
+      "paragraphes": [
+        "Charles Péguy naquit à Orléans en janvier 1873, dans une France vaincue. Deux ans plus tôt, la Prusse avait écrasé l’armée de Napoléon III et pris à la France l’Alsace et une partie de la Lorraine, et toute sa génération grandit avec cette blessure.",
+        "Sa famille était modeste. Ses ancêtres étaient vignerons et bûcherons au bord de la Loire, et sa grand-mère gardait les vaches sans savoir ni lire ni écrire. Péguy ne s’en cacha jamais, et il écrirait un jour qu’il était peuple.",
+        "Son destin tenait à un fil. On le destinait à l’école professionnelle, celle des futurs ouvriers, mais un enseignant le remarqua et lui ouvrit les portes du lycée d’Orléans. Puis il monta à Paris, à l’École normale supérieure, qui formait l’élite des professeurs."
+      ]
+    },
+    {
+      "titre": "Charles Péguy somme les socialistes de défendre Alfred Dreyfus",
+      "paragraphes": [
+        "En 1894, un capitaine juif, Alfred Dreyfus, fut condamné pour espionnage au profit de l’Allemagne et envoyé au bagne, alors qu’il était innocent. La France se coupa en deux, et la IIIe République, encore fragile, subit le choc. Les dreyfusards réclamaient la vérité, tandis que les antidreyfusards défendaient l’armée et refusaient de rouvrir le jugement. Péguy se rangea parmi les premiers, et il se heurta donc à l’armée.",
+        "Vers 1898, il débarqua dans une salle de rédaction, à la tête d’une poignée d’étudiants. Alexandre Millerand, avocat socialiste qui deviendrait président de la République, vit entrer ce jeune homme têtu, aux yeux brillant derrière le lorgnon, et il n’en retiendrait qu’un refrain, « Nous vous sommons ». Péguy reprochait aux socialistes leur prudence et voulait qu’ils se jettent dans la bataille pour Dreyfus. Son modèle restait alors Jean Jaurès, le grand chef socialiste."
+      ]
+    },
+    {
+      "titre": "Charles Péguy imprime lui-même ses Cahiers de la Quinzaine",
+      "paragraphes": [
+        "Péguy quitta l’École normale avant la fin de ses études, car il avait hâte d’agir. En 1897, il publia une première Jeanne d’Arc. Il se maria à vingt-quatre ans, mais la petite fortune apportée par le mariage fut engloutie dans une librairie socialiste, qui échoua. De cet échec naquit son grand œuvre.",
+        "Le 5 janvier 1900 parut le premier numéro des Cahiers de la Quinzaine, qui devaient en principe sortir tous les quinze jours. Péguy en était l’éditeur, le gérant, le correcteur et souvent l’auteur, et la revue avait son siège dans une boutique du 8, rue de la Sorbonne. Dans le premier cahier, il publia sa règle : « Dire la vérité, toute la vérité, rien que la vérité, dire bêtement la vérité bête, ennuyeusement la vérité ennuyeuse, tristement la vérité triste ».",
+        "Il était un artisan maniaque. Il veillait à ce qu’il n’y ait pas une faute d’impression et il choisissait un papier modeste mais solide, de pur chiffon. Péguy disait, mi-fier mi-farceur, que dans vingt ans on ne lirait plus que lui et ses amis. Les abonnés restaient peu nombreux, et l’argent manquait toujours."
+      ]
+    },
+    {
+      "titre": "La victoire de Dreyfus tourne à l’aigre, et Péguy rompt avec Jean Jaurès",
+      "paragraphes": [
+        "En 1905, l’empereur allemand débarqua à Tanger, au Maroc, pour contester l’influence française, et pendant quelques semaines la guerre parut possible. Péguy écrivit alors que la liberté du monde se jouerait aux rives de la Meuse et aux défilés d’Argonne. Dix ans plus tard, ces noms désigneraient des champs de bataille sanglants.",
+        "L’affaire Dreyfus, elle, s’acheva sur une victoire. Dreyfus fut réhabilité en 1906. Mais pour Péguy cette victoire eut un goût amer, car ceux qui s’étaient battus pour la vérité se partageaient maintenant les places et les ministères.",
+        "Il régla ses comptes en 1910, dans Notre jeunesse. Il y opposait l’élan désintéressé pour une cause, qu’il appelait la mystique, à l’usage que les partis en font ensuite, la politique. Sa formule resta : « Tout commence en mystique et finit en politique ». Il visait Jaurès, son ancien héros, qu’il accusait d’avoir transformé l’élan dreyfusard en machine électorale, ce qu’il jugeait un détournement inexpiable.",
+        "Le prix fut lourd. Péguy perdit des amis, des abonnés et des appuis, et il se retrouva isolé, méprisé à gauche, regardé avec méfiance à droite."
+      ]
+    },
+    {
+      "titre": "Charles Péguy revient à la foi sans retourner à la messe",
+      "paragraphes": [
+        "Péguy, qui ne croyait plus, revint vers la foi chrétienne sans aller pourtant à la messe, et il écrivit sur la foi avec l’enthousiasme du catholique le plus docile. Sa femme n’était pas croyante, et ses enfants n’étaient pas baptisés. De ce retour naquirent ses grands poèmes.",
+        "En 1910, Le Mystère de la charité de Jeanne d’Arc montra une Jeanne adolescente, révoltée par le mal et la souffrance du monde. Puis vinrent Le Porche du mystère de la deuxième vertu en 1911, et en 1913 Ève, qui comptait plusieurs milliers de vers. En 1912 et 1913, il marcha aussi jusqu’à Chartres, en pèlerin, à travers les blés de la Beauce.",
+        "Son style déroutait. Il répétait les mêmes mots et avançait par petites variations, comme une litanie, et ce que les uns appelaient du génie, les autres l’appelaient du rabâchage."
+      ]
+    },
+    {
+      "titre": "Le lieutenant Péguy tombe la veille de la Marne, et chacun le réclame",
+      "paragraphes": [
+        "Le 31 juillet 1914, un nationaliste assassina Jaurès à Paris. Trois jours plus tard, l’Allemagne déclara la guerre à la France, et des millions d’hommes furent mobilisés.",
+        "Péguy avait quarante et un ans, et son âge le destinait à l’armée territoriale, faite d’hommes plus âgés et moins exposés. Il demanda pourtant à servir dans la réserve, avec les plus jeunes. Dreyfusard, il s’était opposé à l’armée qui refusait de rouvrir le procès, mais en 1914 il n’hésita pas à la rejoindre. Il partit comme lieutenant au 276e régiment d’infanterie.",
+        "Les armées allemandes traversaient la Belgique et fonçaient vers Paris, et le chef de l’armée française préparait une contre-attaque sur la Marne. Le régiment de Péguy tenait l’extrémité de ce front, près de Meaux.",
+        "Le samedi 5 septembre, la veille du grand choc, les soldats de Péguy avancèrent par bonds dans un champ d’avoine, à cinq ou six cents mètres de l’ennemi. Leur lieutenant les fit coucher, mais resta debout pour leur crier d’avancer. Une balle le frappa au front, près du village de Villeroy. Un soldat de son régiment, tout près de lui, le vit tomber. Il fut enterré avec ses camarades tombés dans ces champs.",
+        "Le lendemain commença la bataille de la Marne, et une semaine plus tard les Allemands reculèrent. Paris était sauvé. Dès l’automne 1914, la mort de Péguy fit de lui le symbole du civil devenu soldat exemplaire, et ses vers d’Ève sur les morts des grandes batailles furent récités dans les écoles pendant des décennies.",
+        "Cette image avait un revers. Chacun tira Péguy à soi. Catholiques, nationalistes, socialistes et républicains revendiquèrent une part de lui, et sous l’Occupation le régime de Vichy le cita, tout comme des résistants. Ses œuvres restent lues, le pèlerinage de Chartres attire chaque année des milliers de marcheurs qui se réclament de lui, et sa formule sur la mystique et la politique revient chaque fois qu’un idéal s’use dans les partis."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Les souvenirs viennent de témoins qui l’ont connu, mais qui écrivent dans l’émotion de la guerre. René Doumic publie son hommage à l’automne 1914. C’est un éloge très patriotique, qui passe vite sur les années dreyfusardes. Alexandre Millerand, qui le rencontre en 1898, donne ses souvenirs en 1916.",
+        "Le récit de la mort vient d’André Suarès, en 1915. Suarès connaissait Péguy, mais ne dit pas avoir assisté à la scène, et ne cite pas ses informateurs. La balle au front et les détails de la mort sont donc de seconde main.",
+        "La pensée de Péguy se lit dans ses propres textes : Notre jeunesse, paru en 1910 dans l’édition originale des Cahiers, et les vers d’Ève. Le contexte général relève des connaissances historiques de référence : la IIIe République, l’affaire Dreyfus, la crise de Tanger, la bataille de la Marne."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Ce qui suit a été déduit logiquement pour écrire le récit : ces points ne sont pas établis par un document.",
+        "– Le choix de la réserve. On suppose que Péguy a demandé à servir dans la réserve, avec les plus jeunes, parce que son âge le destinait à la territoriale alors qu’il part lieutenant d’infanterie dans un régiment du front. Ses écrits de 1905, qui placent la guerre sur la Meuse et dans l’Argonne, vont dans le même sens.\n– Les détails de référence. On suppose exacts la date de naissance, les pèlerinages de Chartres, l’absence de baptême des enfants et la postérité de Péguy, parce que les ouvrages de référence les établissent. Ils cadrent avec le retour à la foi sans messe et avec les revendications des camps opposés.\n– Le dreyfusard face à l’armée. On suppose que Péguy a été critique envers l’armée pendant l’affaire Dreyfus, puisqu’il se range chez les dreyfusards, que l’armée refuse de suivre. L’opposition entre les deux camps et son engagement volontaire en 1914 vont dans ce sens.\n– Le contexte. On suppose exacts Tanger 1905, l’assassinat de Jaurès et le départ du gouvernement pour Bordeaux, parce que les ouvrages de référence les établissent et qu’ils s’accordent avec la chronologie du récit."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Notre jeunesse (Cahiers de la Quinzaine, XIe série, 12e cahier)",
+      "auteur": "Charles Péguy",
+      "date": "1910",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "8-Z-15709 (11,12) ; ark bpt6k65770401",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k65770401/f37.item"
+    },
+    {
+      "titre": "Essais et notices : Charles Péguy (Revue des Deux Mondes, 6e période, t. 23, p. 475-486)",
+      "auteur": "René Doumic",
+      "date": "1914",
+      "bibliotheque": "Wikisource",
+      "cote": "Revue des Deux Mondes - 1914 - tome 23",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/Essais_et_Notices_-_Charles_P%C3%A9guy)"
+    },
+    {
+      "titre": "Péguy, chapitre I (Émile-Paul frères)",
+      "auteur": "André Suarès",
+      "date": "1915",
+      "bibliotheque": "Wikisource",
+      "cote": "Suarès Péguy.djvu",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/P%C3%A9guy_(Andr%C3%A9_Suar%C3%A8s)/Chapitre_I"
+    },
+    {
+      "titre": "Charles Péguy et ses premiers « Cahiers » (Revue des Deux Mondes, 6e période, t. 35, p. 51-62)",
+      "auteur": "Alexandre Millerand",
+      "date": "1916",
+      "bibliotheque": "Wikisource",
+      "cote": "Revue des Deux Mondes - 1916 - tome 35",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/Charles_Peguy_et_ses_premiers_%C2%AB_Cahiers_%C2%BB"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Dans quelles circonstances Péguy est-il mort le 5 septembre 1914 ?",
+      "reponse": "Maurice Barrès, dans son introduction aux Œuvres complètes de Péguy (NRF, 1920, texte lu sur Wikisource), rapporte le témoignage d’un soldat du 276e d’infanterie, Victor Boudon. Blessé le 6 septembre à la bataille de l’Ourcq, il avait vu la veille, à Villeroy, tomber près de lui son lieutenant Charles Péguy, « alors que nous marchions à l’assaut des positions allemandes ». Le lieu, la date et la scène sont donc confirmés par un témoin. Le détail de la balle au front reste celui du récit d’André Suarès.",
+      "nature": "source"
+    },
+    {
+      "question": "Dans quel régiment servait Péguy ?",
+      "reponse": "Dans le 276e régiment d’infanterie, selon l’introduction de Maurice Barrès aux Œuvres complètes de Péguy (1920, texte lu sur Wikisource), qui parle d’un « soldat du 276e d’infanterie » ayant vu tomber son lieutenant.",
+      "nature": "source"
+    },
+    {
+      "question": "Péguy a-t-il demandé à servir dans la réserve plutôt que dans la territoriale ?",
+      "reponse": "C’est très vraisemblable. Il part comme lieutenant d’infanterie dans un régiment qui tient le front, alors que son âge le destinait à l’armée territoriale, moins exposée. Un homme qui avait écrit dès 1905 que le sort du monde se jouerait sur la Meuse et dans l’Argonne a dû choisir la première ligne. Sa place au front suppose une démarche volontaire.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que valent les détails de référence (date de naissance, pèlerinages de Chartres, enfants non baptisés, postérité sous Vichy et dans la Résistance) ?",
+      "reponse": "Ils relèvent des connaissances historiques établies. Ces détails cadrent avec le reste du récit : un homme revenu à la foi sans aller à la messe, une famille où la mère n’est pas croyante, une œuvre que chaque camp s’approprie après sa mort.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quelle était l’attitude de Péguy envers l’armée pendant l’affaire Dreyfus ?",
+      "reponse": "Elle était sans doute critique. Il se range chez les dreyfusards, qui réclament la vérité, face aux antidreyfusards qui défendent l’armée et refusent de rouvrir le jugement. Un dreyfusard enragé s’opposait donc à l’armée dans cette affaire. En 1914, il la rejoint pourtant de lui-même : le patriote l’emporte sur le polémiste.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les événements de contexte (Tanger 1905, assassinat de Jaurès, départ du gouvernement pour Bordeaux) sont-ils fiables ?",
+      "reponse": "Oui, ils sont établis par les ouvrages d’histoire de référence. Ils s’accordent avec la chronologie du récit : une crise franco-allemande en 1905, la mort de Jaurès le 31 juillet 1914, puis la guerre quelques jours plus tard.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 5 septembre 1914, près de Meaux. Le lieutenant Charles Péguy, 41 ans, tombe la veille de la Marne, d'une balle au front selon André Suarès. Dreyfusard, poète de Jeanne d'Arc, il avait écrit « Tout commence en mystique et finit en politique ».",
+  "tweetEn": "🏛️ HISTORY | Sept. 5, 1914, near Meaux. Lieutenant Charles Péguy, 41, falls on the eve of the Battle of the Marne, shot in the forehead per André Suarès. Dreyfus defender, poet of Joan of Arc, he wrote that everything begins in mystique and ends in politics.",
+  "tweetLong": "Charles Péguy naquit à Orléans en 1873, deux ans après la défaite face à la Prusse. La France avait perdu l’Alsace et une partie de la Lorraine.\n\nSa grand-mère gardait les vaches sans savoir ni lire ni écrire. « Je suis peuple », écrirait-il.\n\n━━━━━━━━━━\n\nEn 1894, le capitaine Dreyfus fut condamné pour espionnage. Il était innocent. La France se coupa en deux.\n\nVers 1898, Péguy débarqua dans une salle de rédaction avec une poignée d’étudiants. Il voulait que les socialistes se jettent dans la bataille, et Millerand n’en retint qu’un refrain, « Nous vous sommons… »\n\n━━━━━━━━━━\n\nEn 1900, il fit sa revue à la main. Dans les Cahiers de la Quinzaine, il était éditeur, correcteur, gérant et souvent auteur. Sa règle était de dire la vérité, toute la vérité.\n\n━━━━━━━━━━\n\nEn 1905, l’empereur allemand débarqua à Tanger. Péguy écrivit que la liberté du monde se jouerait « aux rives de Meuse, aux défilés d’Argonne ».\n\nDreyfus fut réhabilité en 1906, mais la victoire eut un goût amer. En 1910, Péguy rompit avec Jaurès : « Tout commence en mystique et finit en politique ». Il y perdit des amis, des abonnés et des appuis.\n\n━━━━━━━━━━\n\nIl revint vers la foi sans aller à la messe. Il écrivit ses grands poèmes, puis marcha jusqu’à Chartres, en pèlerin, en 1912 et 1913.\n\n━━━━━━━━━━\n\nLe 31 juillet 1914, un nationaliste assassina Jaurès. Péguy, qui avait 41 ans, partit comme lieutenant. Le 5 septembre, près de Villeroy, ses soldats avancèrent par bonds dans un champ d’avoine, à cinq ou six cents mètres de l’ennemi. Leur lieutenant les fit coucher, mais resta debout pour crier « en avant ». Une balle, selon Suarès, le frappa au front. Le lendemain commença la bataille de la Marne.\n\nDès l’automne, sa mort fit de lui un symbole, et chacun tira Péguy à soi : catholiques, nationalistes, socialistes, Vichy, résistants.\n\nSes œuvres restent lues. Sa formule revient chaque fois qu’un idéal s’use dans les partis.\n\nSources : Charles Péguy, Notre jeunesse (1910) · René Doumic, Revue des Deux Mondes (1914) · André Suarès, Péguy (1915) · Alexandre Millerand, Revue des Deux Mondes (1916).\nImage : Jean-Pierre Laurens, Portrait de Charles Péguy, 1908 (domaine public).",
+  "tweetLongEn": "Charles Péguy was born in Orléans in 1873, two years after the defeat by Prussia. France had lost Alsace and part of Lorraine.\n\nHis grandmother kept cows and could neither read nor write. “I am the people,” he would write.\n\n━━━━━━━━━━\n\nIn 1894 Captain Dreyfus was convicted of spying. He was innocent. France split in two.\n\nAround 1898 Péguy burst into a newsroom with a handful of students. He wanted the Socialists to throw themselves into the fight, and Millerand would remember only a refrain, “We summon you…”\n\n━━━━━━━━━━\n\nIn 1900 he made his magazine by hand. In the Cahiers de la Quinzaine he was publisher, proofreader, manager and often author. His rule was to tell the truth, the whole truth.\n\n━━━━━━━━━━\n\nIn 1905 the German emperor landed at Tangier. Péguy wrote that the freedom of the world would be decided “on the banks of the Meuse, in the passes of the Argonne.”\n\nDreyfus was cleared in 1906, but the victory tasted bitter. In 1910 Péguy broke with Jaurès: “Everything begins in mystique and ends in politics.” He lost friends, subscribers and allies.\n\n━━━━━━━━━━\n\nHe drifted back toward faith without going to Mass. He wrote his great poems, then walked to Chartres as a pilgrim in 1912 and 1913.\n\n━━━━━━━━━━\n\nOn 31 July 1914 a nationalist assassinated Jaurès. Péguy, who was 41, left as a lieutenant. On 5 September, near Villeroy, his soldiers advanced in short rushes through a field of oats, five or six hundred metres from the enemy. Their lieutenant made them lie down, but stayed on his feet to shout “forward!” A bullet, according to Suarès, struck him in the forehead. The Battle of the Marne began the next day.\n\nFrom autumn on, his death made him a symbol, and everyone claimed Péguy: Catholics, nationalists, socialists, Vichy, the Resistance.\n\nHis works are still read. His formula returns whenever an ideal wears thin in party politics.\n\nSources: Charles Péguy, Notre jeunesse (1910) · René Doumic, Revue des Deux Mondes (1914) · André Suarès, Péguy (1915) · Alexandre Millerand, Revue des Deux Mondes (1916).\nImage: Jean-Pierre Laurens, Portrait of Charles Péguy, 1908 (public domain)."
 }

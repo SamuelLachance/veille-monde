@@ -1,198 +1,197 @@
 {
- "id": "lincoln-en-guerre",
- "titre": "Lincoln, président d'un pays coupé en deux",
- "chapeau": "En 1861, un avocat de l'Illinois devient président d'un pays qui se coupe en deux. Il promet de ne pas toucher à l'esclavage, puis en engage la fin en pleine guerre, avant d'être assassiné cinq jours après la victoire. Les quatre années de guerre d'Abraham Lincoln sont racontées à partir de ses propres mots et de la presse de l'époque.",
- "annee": 1863,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Lincoln_and_McClellan_1862-10-03.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Lincoln_and_McClellan_1862-10-03.jpg",
-  "credit": "Alexander Gardner, « Le président Lincoln et le général McClellan sous la tente du général à Antietam », 3 octobre 1862, Library of Congress, cwpb.04351",
-  "licence": "Domaine public (photographe mort en 1882, image publiée en 1862)",
-  "alt": "Photographie noir et blanc : sous une tente militaire, Abraham Lincoln, barbu, en costume sombre, est assis face au général McClellan en uniforme, de part et d'autre d'une table couverte de papiers ; un drapeau étoilé recouvre une autre table."
- },
- "methode": "Les faits du récit viennent de sept documents d'époque lus : les deux discours d'investiture de Lincoln, sa lettre à Horace Greeley, la copie signée du discours de Gettysburg, le compte rendu du Daily Illinois State Journal sur la cérémonie de Gettysburg, et deux numéros du Journal des débats (Gallica) qui publient la proclamation d'émancipation traduite et les dépêches sur l'assassinat. Le contexte général (sécession, batailles, pertes, élection de 1864, treizième amendement) s'appuie sur des connaissances de référence bien établies. Les légendes sont signalées comme telles.",
- "sections": [
-  {
-   "titre": "Abraham Lincoln, avocat de l'Illinois, devient président d'un pays coupé en deux",
-   "paragraphes": [
-    "Au début des années 1860, les États-Unis étaient une fédération : chaque État avait ses lois, sous un gouvernement central à Washington. Une question divisait pourtant le pays : l'esclavage. Dans le Sud, des millions de Noirs étaient la propriété de leurs maîtres, qui les achetaient, les vendaient et les faisaient travailler sans salaire dans les plantations de coton et de tabac. Le Nord, lui, avait aboli l'esclavage depuis des décennies et construisait des usines et des chemins de fer.",
-    "La grande dispute portait sur les nouveaux territoires de l'Ouest, où il fallait décider si l'esclavage serait permis. Le Sud y voyait une question de survie : si ces États étaient libres, il deviendrait minoritaire au Congrès, et il craignait qu'on lui impose un jour l'abolition.",
-    "Abraham Lincoln était né dans une cabane du Kentucky. Il s'était formé seul, puis il était devenu avocat dans l'Illinois, un État du Nord, et il appartenait au jeune Parti républicain, opposé à l'extension de l'esclavage dans les nouveaux territoires. Il jugeait l'esclavage injuste, mais il ne proposait pas de l'abolir là où il existait : la Constitution, selon lui, ne lui en donnait pas le pouvoir.",
-    "En novembre 1860, il fut élu président sans avoir obtenu une seule voix dans la plupart des États du Sud. En décembre, la Caroline du Sud quitta l'Union, et six autres États suivirent. En février 1861, ils formèrent les États confédérés d'Amérique, présidés par un planteur du Mississippi. On appellerait désormais l'Union le camp du Nord, et la Confédération celui du Sud. Lincoln n'était pas encore entré en fonction, et le pays était déjà coupé en deux."
-   ]
+  "id": "lincoln-en-guerre",
+  "titre": "Lincoln, président d'un pays coupé en deux",
+  "chapeau": "En 1861, un avocat de l'Illinois devient président d'un pays qui se coupe en deux. Il promet de ne pas toucher à l'esclavage, puis en engage la fin en pleine guerre, avant d'être assassiné cinq jours après la victoire. Les quatre années de guerre d'Abraham Lincoln sont racontées à partir de ses propres mots et de la presse de l'époque.",
+  "annee": 1863,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/92/Lincoln_and_McClellan_1862-10-03.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Lincoln_and_McClellan_1862-10-03.jpg",
+    "credit": "Alexander Gardner, « Le président Lincoln et le général McClellan sous la tente du général à Antietam », 3 octobre 1862, Library of Congress, cwpb.04351",
+    "licence": "Domaine public (photographe mort en 1882, image publiée en 1862)",
+    "alt": "Photographie noir et blanc : sous une tente militaire, Abraham Lincoln, barbu, en costume sombre, est assis face au général McClellan en uniforme, de part et d'autre d'une table couverte de papiers ; un drapeau étoilé recouvre une autre table."
   },
-  {
-   "titre": "Lincoln promet au Sud de ne pas toucher à l'esclavage, mais Fort Sumter ouvre la guerre",
-   "paragraphes": [
-    "Le 4 mars 1861, Lincoln prêta serment devant le Capitole, et son discours voulait rassurer le Sud : il n'avait aucune intention, directe ou indirecte, de toucher à l'esclavage là où il existait. Mais il restait ferme sur un point : l'Union était perpétuelle, et un État ne pouvait donc pas partir de sa seule volonté.",
-    "Puis il s'adressa aux sudistes. La question de la guerre civile, leur dit-il, était entre leurs mains, et non dans les siennes ; le gouvernement ne les attaquerait pas. Il conclut : « Nous ne sommes pas ennemis, mais amis. »",
-    "Lincoln ne tirerait pas le premier, mais il ne céderait pas non plus les forts fédéraux du Sud. L'un d'eux, Fort Sumter, se trouvait dans le port de Charleston. Le 12 avril 1861, les canons confédérés ouvrirent le feu sur le fort, dont la petite garnison se rendit au bout d'un jour et demi, et Lincoln appela aussitôt soixante-quinze mille volontaires pour mater ce qu'il considérait comme une rébellion.",
-    "Cet appel fit basculer quatre autres États du Sud, dont la Virginie, et la Confédération installa sa capitale à Richmond, à seulement 160 kilomètres de Washington. Quatre ans plus tard, Lincoln résumerait ce moment en une phrase : les deux camps redoutaient la guerre, dirait-il, mais l'un préférait la faire plutôt que laisser vivre la nation, et l'autre préférait l'accepter plutôt que la laisser périr. « Et la guerre vint. »",
-    "Chacun croyait d'abord à une guerre courte. En juillet 1861, à Bull Run, près de Washington, l'armée du Nord fut mise en déroute, et des spectateurs venus pique-niquer pour voir la bataille s'enfuirent avec les soldats."
-   ]
-  },
-  {
-   "titre": "Après Antietam, Lincoln, qui voulait sauver l'Union, libère les esclaves",
-   "paragraphes": [
-    "Lincoln n'avait presque aucune expérience militaire. Il lisait des livres de stratégie et passait des heures au télégraphe, à lire les dépêches du front. Son général, George McClellan, organisait bien, mais il hésitait sans cesse à attaquer, tandis qu'en face le général sudiste Lee remportait victoire sur victoire.",
-    "En août 1862, le directeur du grand journal New York Tribune publia une lettre ouverte où il accusait Lincoln de ménager les esclavagistes. Lincoln répondit que son but suprême, dans ce combat, était de sauver l'Union : s'il pouvait la sauver sans libérer un seul esclave, il le ferait, et en les libérant tous, il le ferait aussi.",
-    "Il ne le disait pas, mais il avait déjà rédigé un texte d'émancipation. Il attendait une victoire pour le publier, afin qu'il ne passe pas pour un geste de désespoir, et Antietam la lui donna. Le 17 septembre, dans le Maryland, les deux armées s'affrontèrent lors de la journée la plus sanglante de l'histoire américaine : plus de vingt mille tués ou blessés. Lee se retira, mais McClellan ne le poursuivit pas.",
-    "Cinq jours plus tard, Lincoln annonça que le 1er janvier suivant, les esclaves des régions encore en rébellion seraient libres. Le Sud avait cent jours pour rentrer dans l'Union, et il n'en fit rien. Entre-temps, le 3 octobre, Lincoln était venu lui-même sous la tente de McClellan, et un photographe l'avait saisi, assis face au général, sous la toile ; un mois plus tard, il le releva de son commandement.",
-    "Le 1er janvier 1863, Lincoln signa la proclamation. Il agissait, précisait le texte, comme commandant en chef de l'armée et de la marine, et il présentait la mesure comme une mesure de guerre nécessaire. Il énumérait les États concernés, de l'Arkansas à la Virginie, où toutes les personnes tenues comme esclaves étaient et seraient dorénavant libres.",
-    "Il y avait pourtant des exceptions de taille. Les régions déjà reprises par le Nord restaient exclues, et les États esclavagistes restés fidèles à l'Union, comme le Kentucky, n'étaient pas cités. Concrètement, le texte libérait d'abord les esclaves là où le Nord n'avait pas d'autorité, mais chaque avancée de l'armée devenait une libération."
-   ]
-  },
-  {
-   "titre": "À Gettysburg, Lincoln parle quelques minutes après un orateur de deux heures",
-   "paragraphes": [
-    "Au printemps 1863, Lee tenta un coup d'audace : envahir le Nord. Du 1er au 3 juillet, son armée affronta celle de l'Union autour de Gettysburg, en Pennsylvanie, et dut battre en retraite. Le lendemain, la forteresse sudiste de Vicksburg se rendit à un général de l'Union, et le Nord contrôla désormais le Mississippi, le grand fleuve qui coupe la Confédération en deux.",
-    "Le 19 novembre 1863, on inaugura à Gettysburg, sur les lieux de la bataille, un cimetière pour les soldats tombés. Entre trente mille et cinquante mille personnes étaient présentes, et l'orateur principal, un ancien ministre réputé pour son éloquence, parla pendant deux heures et quatre minutes.",
-    "Puis Lincoln se leva, et il ne parla qu'à peine quelques minutes. Il y avait quatre-vingt-sept ans, commença-t-il, que les pères fondateurs avaient créé une nation vouée à l'idée que tous les hommes naissent égaux. Il demanda aux vivants de se consacrer à la tâche inachevée des morts : la nation devait connaître une nouvelle naissance de la liberté, et le gouvernement du peuple, par le peuple, pour le peuple, ne devait pas disparaître de la terre."
-   ]
-  },
-  {
-   "titre": "Atlanta tombe, et Lincoln, qui s'attendait à perdre, est réélu",
-   "paragraphes": [
-    "En mars 1864, Lincoln nomma Grant commandant de toutes les armées de l'Union. Grant attaqua Lee sans relâche, au prix de lourdes pertes, tandis qu'un autre général s'enfonçait en Géorgie. À l'été, une élection approchait, et Lincoln s'attendait à la perdre : son adversaire démocrate n'était autre que son ancien général, McClellan.",
-    "Le 2 septembre, Atlanta tomba, grande ville de Géorgie et nœud de chemins de fer, au cœur du Sud, et la nouvelle retourna l'opinion. En novembre, Lincoln fut réélu largement, avec le vote massif des soldats. En janvier 1865, le Congrès vota le treizième amendement, qui abolissait l'esclavage dans tout le pays ; Lincoln avait pesé de tout son poids pour l'obtenir, mais il faudrait encore que les États le ratifient."
-   ]
-  },
-  {
-   "titre": "Lincoln tend la main au Sud, et l'acteur John Wilkes Booth tire",
-   "paragraphes": [
-    "Le 4 mars 1865, Lincoln prononça son second discours d'investiture. Il était court et ne célébrait aucune victoire. Tout le monde savait, dit-il, que l'esclavage était, d'une manière ou d'une autre, la cause de la guerre, et les deux camps lisaient pourtant la même Bible et priaient le même Dieu. Il conclut qu'il fallait finir le travail sans malveillance envers quiconque et avec charité pour tous, panser les plaies de la nation et prendre soin des veuves et des orphelins.",
-    "Le 9 avril, à Appomattox, en Virginie, Lee se rendit à Grant. Deux jours plus tard, depuis la Maison-Blanche, Lincoln évoqua la reconstruction du Sud, et il regretta que le droit de vote ne soit pas encore donné aux hommes de couleur.",
-    "Dans la foule se trouvait John Wilkes Booth, un acteur célèbre, partisan fanatique du Sud. Le 14 avril au soir, au théâtre Ford, Lincoln assistait à une comédie depuis sa loge, au-dessus de la scène. Booth entra derrière lui et lui tira une balle dans la tête, puis il cria la devise de la Virginie : sic semper tyrannis, ainsi toujours aux tyrans.",
-    "Le même soir, un complice poignarda dans son lit le ministre des Affaires étrangères, qui survécut. Lincoln, lui, mourut le 15 avril au matin. Il avait 56 ans, et la victoire datait de cinq jours."
-   ]
-  },
-  {
-   "titre": "Ce que la guerre a tranché, et ce qu'elle a laissé ouvert",
-   "paragraphes": [
-    "La guerre avait fait environ 620 000 morts, sans doute davantage : proportionnellement à la population, c'était comme si la France perdait environ 1,3 million d'habitants. Elle avait tranché deux questions. Un État ne pouvait pas quitter l'Union, et les États-Unis restaient un seul pays. Environ quatre millions de personnes étaient sorties de l'esclavage, et près de 180 000 soldats noirs avaient servi dans l'armée de l'Union pendant la guerre.",
-    "Pourtant, le Sud blanc reprit vite le pouvoir localement et imposa pendant près d'un siècle la ségrégation. Le droit de vote, que Lincoln évoquait dans son dernier discours, ne serait vraiment garanti aux Noirs du Sud que dans les années 1960.",
-    "Mais ses mots étaient restés. Le discours de Gettysburg est gravé dans le marbre du Lincoln Memorial, à Washington, et la formule du peuple, par le peuple, pour le peuple figure aussi dans la Constitution française de 1958."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Les mots de Lincoln viennent de ses propres textes : discours d'investiture, lettre à Horace Greeley, proclamation et copie signée de Gettysburg. Ce sont des textes publics, pesés pour convaincre.",
-    "Le discours de Gettysburg pose un problème. La version notée par un journal de l'Illinois, prise au vol, diffère sur bien des mots de la copie signée plus tard par Lincoln. L'histoire selon laquelle il l'aurait écrit au dos d'une enveloppe, dans le train, est une légende.",
-    "La presse française montre aussi comment voyageaient les nouvelles. Le Journal des débats du 27 avril 1865 annonce le meurtre douze jours après les faits. Il contient des erreurs : un « coup de fusil » au lieu d'un pistolet, et un agresseur présenté comme le « frère de Booth ».",
-    "Le contexte général vient des connaissances de référence, et non des documents lus ici.",
-    "Ce que le récit ne détaille pas : les États-Unis comptaient alors environ 31 millions d'habitants ; Lincoln était né en 1809 ; dans son premier discours, il n'avait « aucune intention, directe ou indirecte » de toucher à l'esclavage, l'Union était « perpétuelle », la question de la guerre civile était entre leurs mains « et non dans les miennes », et il dit : « Le gouvernement ne vous attaquera pas. » ; la lettre ouverte de 1862 avait pour auteur le directeur du New York Tribune, et Lincoln y écrivit : « Mon but suprême dans ce combat est de sauver l'Union » ; la proclamation fut annoncée le 22 septembre 1862 ; Lincoln était venu sous la tente de McClellan le 3 octobre ; le texte du 1er janvier 1863 parle du « commandant en chef de l'armée et de la marine », d'une mesure de guerre « nécessaire », et de personnes qui « sont et seront dorénavant libres » ; à Gettysburg, Lincoln commença par « Il y a quatre-vingt-sept ans », puis évoqua la « tâche inachevée » des morts et « une nouvelle naissance de la liberté » ; l'orateur principal parla 2 heures et 4 minutes devant 30 000 à 50 000 personnes ; Atlanta tomba le 2 septembre 1864 ; dans le second discours, l'esclavage était « d'une manière ou d'une autre, la cause de la guerre », et il conclut : « Sans malveillance envers quiconque, avec charité pour tous » ; Booth cria « Sic semper tyrannis », « ainsi toujours aux tyrans » ; Lincoln fut tiré le 14 avril 1865, mourut le 15 avril, et la victoire d'Appomattox datait du 9 avril ; la formule « du peuple, par le peuple, pour le peuple » est celle du discours de Gettysburg."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
-    "– Le discours de Gettysburg a duré deux ou trois minutes. Ce qui est supposé : sa durée exacte. Raisonnement : un texte aussi court se dit très vite, en face des deux heures de l'orateur principal. Appui : la brièveté du texte signé et le contraste avec l'orateur principal.\n– L'histoire de l'enveloppe est une légende. Ce qui est supposé : la rédaction soignée avant la cérémonie. Raisonnement : un texte aussi ciselé ne s'improvise pas dans un train. Appui : l'existence d'une copie manuscrite signée par Lincoln.\n– La traduction parisienne de la proclamation rend le sens de l'original. Ce qui est supposé : la fidélité du texte. Raisonnement : un journal sérieux traduit avec soin un texte juridique. Appui : la publication intégrale de la proclamation à Paris en janvier 1863.\n– Lincoln a bien regretté l'absence de droit de vote pour les hommes de couleur. Ce qui est supposé : l'esprit du discours du 11 avril. Raisonnement : le résumé est cohérent avec le second discours d'investiture et avec la fin de la guerre. Appui : la traduction publiée dans la presse parisienne.\n– Les erreurs des premières dépêches viennent de la confusion. Ce qui est supposé : l'origine des erreurs (arme, identité de l'agresseur, mort supposée d'un fils du ministre). Raisonnement : la nouvelle circule plus vite que les faits, et les témoins sont affolés. Appui : les corrections apportées ensuite et la gravité de la nuit du 14 au 15 avril.\n– Les repères généraux du récit sont des faits bien établis. Ce qui est supposé : leur exactitude, y compris le bilan de 620 000 morts, que des travaux récents jugent sous-estimé. Raisonnement : ce sont des connaissances courantes d'histoire américaine. Appui : leur accord avec les textes de Lincoln."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "First Inaugural Address (Life and Works of Abraham Lincoln)",
-   "auteur": "Abraham Lincoln",
-   "date": "4 mars 1861",
-   "bibliotheque": "Wikisource (en)",
-   "cote": "Abraham Lincoln's First Inaugural Address",
-   "langue": "anglais",
-   "url": "https://en.wikisource.org/wiki/Abraham_Lincoln%27s_First_Inaugural_Address"
-  },
-  {
-   "titre": "Lettre à Horace Greeley (Life and Works of Abraham Lincoln, vol. 9)",
-   "auteur": "Abraham Lincoln",
-   "date": "22 août 1862",
-   "bibliotheque": "Wikisource (en)",
-   "cote": "Life and Works of Abraham Lincoln/Volume 9/Greeley, Horace",
-   "langue": "anglais",
-   "url": "https://en.wikisource.org/wiki/Life_and_Works_of_Abraham_Lincoln/Volume_9/Greeley,_Horace"
-  },
-  {
-   "titre": "Journal des débats politiques et littéraires, 19 janvier 1863 (traduction de la proclamation d'émancipation)",
-   "auteur": "Abraham Lincoln (texte) ; rédaction du Journal des débats",
-   "date": "19 janvier 1863",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k4533048",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4533048/f1.item"
-  },
-  {
-   "titre": "Inauguration of the Gettysburg Cemetery (Daily Illinois State Journal)",
-   "auteur": "Dépêches spéciales du Daily Illinois State Journal",
-   "date": "novembre 1863",
-   "bibliotheque": "Wikisource (en)",
-   "cote": "Inauguration of the Gettysburg Cemetery",
-   "langue": "anglais",
-   "url": "https://en.wikisource.org/wiki/Inauguration_of_the_Gettysburg_Cemetery"
-  },
-  {
-   "titre": "Gettysburg Address (copie Bliss, manuscrit signé)",
-   "auteur": "Abraham Lincoln",
-   "date": "19 novembre 1863 (copie de 1864)",
-   "bibliotheque": "Wikisource (en)",
-   "cote": "Gettysburg Address (Bliss copy)",
-   "langue": "anglais",
-   "url": "https://en.wikisource.org/wiki/Gettysburg_Address_(Bliss_copy)"
-  },
-  {
-   "titre": "Second Inaugural Address (Life and Works of Abraham Lincoln)",
-   "auteur": "Abraham Lincoln",
-   "date": "4 mars 1865",
-   "bibliotheque": "Wikisource (en)",
-   "cote": "Abraham Lincoln's Second Inaugural Address",
-   "langue": "anglais",
-   "url": "https://en.wikisource.org/wiki/Abraham_Lincoln%27s_Second_Inaugural_Address"
-  },
-  {
-   "titre": "Journal des débats politiques et littéraires, 27 avril 1865 (dépêches sur l'assassinat et le discours du 11 avril)",
-   "auteur": "Service télégraphique Havas-Bullier ; rédaction du Journal des débats",
-   "date": "27 avril 1865",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k4557678",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4557678/f1.item"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Quels mots Lincoln a-t-il exactement prononcés à Gettysburg, et pendant combien de temps ?",
-   "reponse": "Le texte exact varie : la version prise au vol par un journaliste diffère sur bien des mots de la copie que Lincoln a signée plus tard. La copie signée sert donc de référence. Le discours est très court et dure quelques minutes seulement, sans doute deux ou trois, en face des deux heures de l'orateur principal.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Lincoln a-t-il écrit son discours de Gettysburg au dos d'une enveloppe, dans le train ?",
-   "reponse": "Non, très probablement. L'histoire est une légende, qui rend bien l'image d'un homme simple et improvisateur. Un texte aussi ciselé, suppose un travail posé avant et après la cérémonie.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les mots cités de la proclamation d'émancipation sont-ils fidèles à l'original anglais ?",
-   "reponse": "Pour le sens, oui. Le texte anglais n'a pas pu être consulté, et la proclamation est citée d'après la traduction intégrale publiée à Paris en janvier 1863. Une traduction faite quelques semaines après les faits, pour un journal sérieux, rend sans doute fidèlement les formules juridiques, mais le choix de certains mots peut différer de l'original.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Lincoln a-t-il vraiment regretté, le 11 avril 1865, que les hommes de couleur n'aient pas le droit de vote ?",
-   "reponse": "Oui, dans l'esprit. Le discours n'est connu que par un résumé traduit, qui rapporte l'idée plutôt que les mots exacts. Ce résumé est cohérent avec le dernier discours de Lincoln et avec la fin de la guerre, où la question du vote se pose naturellement. Les mots précis, eux, restent incertains.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Pourquoi les premières nouvelles de l'assassinat contiennent-elles des erreurs ?",
-   "reponse": "Parce que les dépêches ont été écrites dans la panique, dans un pays où la nouvelle courait plus vite que les faits. Un « coup de fusil » au lieu d'un pistolet, un agresseur du ministre pris pour le « frère de Booth », une mort supposée du fils du ministre : ces confusions viennent de témoins affolés. Le récit retient les faits que les rapports ultérieurs ont établis.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les repères généraux du récit (sécession, batailles, pertes, élection de 1864, treizième amendement, soldats noirs, ségrégation) sont-ils sûrs ?",
-   "reponse": "Ce sont des connaissances de référence, bien établies mais non tirées des textes de Lincoln. Le bilan humain, lui, reste discuté : environ 620 000 morts selon l'estimation classique, davantage selon des travaux plus récents. Le récit emploie donc la formule « sans doute davantage ».",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | 1861-1865 : Lincoln promet de ne pas toucher à l'esclavage, puis engage la fin de l'esclavage en pleine guerre civile. Antietam, la proclamation de 1863, Gettysburg, la réélection, la victoire. Et cinq jours après, une balle au théâtre.",
- "tweetEn": "🏛️ HISTORY | 1861-1865: Abraham Lincoln vowed not to touch slavery, then set its end in motion mid-war. Antietam, the 1863 proclamation, Gettysburg, a reelection he expected to lose, victory. Five days later, a bullet at Ford's Theatre.",
- "tweetLong": "En novembre 1860, Lincoln est élu président, sans une seule voix dans la plupart des États du Sud.\n\n━━━━━━━━━━\n\nUN PAYS COUPÉ\n\nDans le Sud, des millions de Noirs sont la propriété de leurs maîtres. Le Nord, lui, a aboli l'esclavage depuis des décennies et bâtit ses usines. La dispute porte sur les nouveaux territoires de l'Ouest.\n\nSix États quittent l'Union.\n\n━━━━━━━━━━\n\nUN DISCOURS POUR ÉVITER LA GUERRE\n\nLe 4 mars 1861, il rassure le Sud : il ne touchera pas à l'esclavage là où il existe. Mais l'Union est « perpétuelle » : un État ne peut pas partir de sa seule volonté.\n\nLe 12 avril 1861, Fort Sumter est bombardé. Lincoln appelle aussitôt 75 000 volontaires pour mater la rébellion. Plus tard, il résume : « Et la guerre vint. »\n\n━━━━━━━━━━\n\nANTIETAM, PUIS LA PROCLAMATION\n\nLe 17 septembre 1862, Antietam fait plus de 20 000 tués ou blessés en une journée. Lincoln n'a presque aucune expérience militaire.\n\n« Mon but suprême dans ce combat est de sauver l'Union. » Le texte de l'émancipation attend déjà dans un tiroir.\n\nLe 1er janvier 1863, la proclamation annonce que les esclaves des États rebelles « sont et seront dorénavant libres ».\n\n━━━━━━━━━━\n\nGETTYSBURG, PUIS LA RÉÉLECTION\n\nJuillet 1863 : Lee recule à Gettysburg. Le Nord tient le Mississippi.\n\nNovembre 1863 : Lincoln parle quelques minutes au cimetière. « Une nouvelle naissance de la liberté. »\n\nNovembre 1864 : il est réélu. Son adversaire est McClellan, son ancien général.\n\n━━━━━━━━━━\n\nLA VICTOIRE ET LA BALLE\n\nLe 4 mars 1865, il ne célèbre aucune victoire : « Sans malveillance envers quiconque, avec charité pour tous ».\n\nLe 9 avril 1865, Lee se rend à Grant. Lincoln vient de gagner la guerre la plus meurtrière de l'histoire américaine.\n\nLe 14 avril 1865, au théâtre Ford, un acteur lui tire une balle dans la tête. Le lendemain matin, Lincoln meurt.\n\n━━━━━━━━━━\n\nCE QUI EN RESTE\n\nEnviron 620 000 morts selon l'estimation classique, sans doute davantage. Les États-Unis restent un seul pays. Environ quatre millions de personnes sortent de l'esclavage.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLes mots de Lincoln viennent de ses propres textes. La version de Gettysburg notée par un journal diffère de la copie signée. Et la presse française de 1865 se trompe sur le coup de feu.",
- "tweetLongEn": "In November 1860, Lincoln is elected president, with not a single vote in most Southern states.\n\n━━━━━━━━━━\n\nA SPLIT COUNTRY\n\nIn the South, millions of Black people are legally property. The North had abolished slavery decades earlier. The fight is over the new western territories.\n\nSix states leave the Union.\n\n━━━━━━━━━━\n\nA SPEECH TO STOP A WAR\n\nOn March 4, 1861, he reassures the South: he will not touch slavery where it exists. But the Union is \"perpetual.\"\n\nOn April 12, 1861, Fort Sumter is bombarded. Lincoln calls for 75,000 volunteers. \"And the war came.\"\n\n━━━━━━━━━━\n\nANTIETAM, THEN THE PROCLAMATION\n\nOn September 17, 1862, Antietam leaves over 20,000 killed or wounded in a single day. Lincoln has almost no military experience.\n\n\"My paramount object in this struggle is to save the Union.\" An emancipation order already sits in his drawer.\n\nOn January 1, 1863, the proclamation says slaves in the rebel states \"are and henceforth shall be free.\"\n\n━━━━━━━━━━\n\nGETTYSBURG, THEN REELECTION\n\nJuly 1863: Lee falls back from Gettysburg. The North controls the Mississippi.\n\nNovember 1863: Lincoln speaks for a few minutes at the cemetery. \"A new birth of freedom.\"\n\nNovember 1864: he wins reelection. His opponent is McClellan, his former general.\n\n━━━━━━━━━━\n\nVICTORY, THEN A BULLET\n\nOn March 4, 1865, he celebrates no victory: \"With malice toward none; with charity for all.\"\n\nOn April 9, 1865, Lee surrenders to Grant. Lincoln has just won the bloodiest war in American history.\n\nOn April 14, 1865, at Ford's Theatre, an actor fires a bullet into his head. Lincoln dies the next morning.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nAround 620,000 dead by the classic estimate, probably more. The United States stays one country. About four million people walk out of slavery.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nLincoln's words come from his own texts. The Gettysburg text survives in several versions, and the French press of 1865 got the gunshot wrong."
+  "methode": "Les faits du récit viennent de sept documents d'époque lus : les deux discours d'investiture de Lincoln, sa lettre à Horace Greeley, la copie signée du discours de Gettysburg, le compte rendu du Daily Illinois State Journal sur la cérémonie de Gettysburg, et deux numéros du Journal des débats (Gallica) qui publient la proclamation d'émancipation traduite et les dépêches sur l'assassinat. Le contexte général (sécession, batailles, pertes, élection de 1864, treizième amendement) s'appuie sur des connaissances de référence bien établies. Les légendes sont signalées comme telles.",
+  "sections": [
+    {
+      "titre": "Abraham Lincoln, avocat de l'Illinois, devient président d'un pays coupé en deux",
+      "paragraphes": [
+        "Au début des années 1860, chaque État américain avait ses lois sous un gouvernement central à Washington. Une question divisait pourtant le pays, celle de l’esclavage. Dans le Sud, des millions de Noirs étaient la propriété de leurs maîtres, qui les achetaient, les vendaient et les faisaient travailler sans salaire dans les plantations de coton et de tabac. Le Nord, lui, avait aboli l’esclavage depuis des décennies et construisait des usines et des chemins de fer.",
+        "La grande dispute portait sur les nouveaux territoires de l'Ouest, où il fallait décider si l'esclavage serait permis. Pour le Sud, c'était une question de survie. Si ces États étaient libres, il deviendrait minoritaire au Congrès, et il craignait qu'on lui impose un jour l'abolition.",
+        "Abraham Lincoln était né dans une cabane du Kentucky. Il s'était formé seul, puis il était devenu avocat dans l'État nordiste de l'Illinois. Il appartenait au jeune Parti républicain, qui refusait d'étendre l'esclavage aux nouveaux territoires. Lui-même jugeait l'esclavage injuste, mais il ne proposait pas de l'abolir là où il existait, car la Constitution, selon lui, ne lui en donnait pas le pouvoir.",
+        "En novembre 1860, il fut élu président sans avoir obtenu une seule voix dans la plupart des États du Sud. En décembre, la Caroline du Sud quitta l'Union, et six autres États suivirent. En février 1861, ils formèrent les États confédérés d'Amérique, présidés par un planteur du Mississippi. Désormais, le camp du Nord s'appellerait l'Union, et celui du Sud la Confédération. Lincoln n'était pas encore entré en fonction, et le pays était déjà coupé en deux."
+      ]
+    },
+    {
+      "titre": "Lincoln promet au Sud de ne pas toucher à l'esclavage, mais Fort Sumter ouvre la guerre",
+      "paragraphes": [
+        "Le 4 mars 1861, Lincoln prêta serment devant le Capitole. Son discours voulait rassurer le Sud : il n'avait aucune intention, directe ou indirecte, de toucher à l'esclavage là où il existait. Mais il ne cédait pas sur un point. L'Union était perpétuelle, et un État ne pouvait donc pas partir de sa seule volonté.",
+        "Puis il s'adressa aux sudistes. La question de la guerre civile, leur dit-il, était entre leurs mains, et non dans les siennes ; le gouvernement ne les attaquerait pas. Il conclut : « Nous ne sommes pas ennemis, mais amis. »",
+        "Lincoln ne tirerait pas le premier, mais il ne céderait pas non plus les forts fédéraux du Sud. L'un d'eux, Fort Sumter, se trouvait dans le port de Charleston. Le 12 avril 1861, les canons confédérés ouvrirent le feu sur le fort, dont la petite garnison se rendit au bout d'un jour et demi, et Lincoln appela aussitôt soixante-quinze mille volontaires pour mater ce qu'il considérait comme une rébellion.",
+        "Cet appel fit basculer quatre autres États du Sud, dont la Virginie, et la Confédération installa sa capitale à Richmond, à seulement 160 kilomètres de Washington. Quatre ans plus tard, Lincoln résumerait ce moment en une phrase : les deux camps redoutaient la guerre, dirait-il, mais l'un préférait la faire plutôt que laisser vivre la nation, et l'autre préférait l'accepter plutôt que la laisser périr. « Et la guerre vint. »",
+        "Chacun croyait d'abord à une guerre courte. En juillet 1861, à Bull Run, près de Washington, l'armée du Nord fut mise en déroute, et des spectateurs venus pique-niquer pour voir la bataille s'enfuirent avec les soldats."
+      ]
+    },
+    {
+      "titre": "Après Antietam, Lincoln, qui voulait sauver l'Union, libère les esclaves",
+      "paragraphes": [
+        "Lincoln n'avait presque aucune expérience militaire. Il lisait des livres de stratégie et passait des heures au télégraphe, à lire les dépêches du front. Son général, George McClellan, organisait bien, mais il hésitait sans cesse à attaquer, tandis qu'en face le général sudiste Lee remportait victoire sur victoire.",
+        "En août 1862, le directeur du grand journal New York Tribune publia une lettre ouverte où il accusait Lincoln de ménager les esclavagistes. Lincoln répondit que son but suprême, dans ce combat, était de sauver l'Union. S'il pouvait la sauver sans libérer un seul esclave, il le ferait, et s'il pouvait la sauver en les libérant tous, il le ferait aussi.",
+        "Il ne le disait pas, mais il avait déjà rédigé un texte d'émancipation. Il attendait une victoire pour le publier, afin qu'il ne passe pas pour un geste de désespoir, et Antietam la lui donna. Le 17 septembre, dans le Maryland, les deux armées s'affrontèrent lors de la journée la plus sanglante de l'histoire américaine, avec plus de vingt mille tués ou blessés. Lee se retira, mais McClellan ne le poursuivit pas.",
+        "Cinq jours plus tard, Lincoln annonça que le 1er janvier suivant, les esclaves des régions encore en rébellion seraient libres. Le Sud avait cent jours pour rentrer dans l’Union, et il n’en fit rien. Entre-temps, le 3 octobre, Lincoln était venu lui-même sous la tente de McClellan, où un photographe l’avait saisi, assis face au général. Un mois plus tard, il releva McClellan de son commandement.",
+        "Le 1er janvier 1863, Lincoln signa la proclamation. Il agissait, précisait le texte, comme commandant en chef de l'armée et de la marine, et il présentait la décision comme une mesure de guerre nécessaire. Il énumérait les États concernés, de l'Arkansas à la Virginie, où toutes les personnes tenues comme esclaves étaient et seraient dorénavant libres.",
+        "Il y avait pourtant des exceptions de taille. Les régions déjà reprises par le Nord restaient exclues, et les États esclavagistes restés fidèles à l'Union, comme le Kentucky, n'étaient pas cités. Concrètement, le texte libérait d'abord les esclaves là où le Nord n'avait pas d'autorité, mais chaque avancée de l'armée devenait une libération."
+      ]
+    },
+    {
+      "titre": "À Gettysburg, Lincoln parle quelques minutes après un orateur de deux heures",
+      "paragraphes": [
+        "Au printemps 1863, Lee tenta un coup d'audace et voulut envahir le Nord. Du 1er au 3 juillet, son armée affronta celle de l'Union autour de Gettysburg, en Pennsylvanie, et dut battre en retraite. Le lendemain, la forteresse sudiste de Vicksburg se rendit à un général de l'Union, et le Nord contrôla désormais le Mississippi, le grand fleuve qui coupe la Confédération en deux.",
+        "Le 19 novembre 1863, on inaugura sur les lieux de la bataille, à Gettysburg, le cimetière des soldats tombés. Entre trente mille et cinquante mille personnes étaient présentes, et l'orateur principal, ancien ministre réputé pour son éloquence, parla pendant deux heures et quatre minutes.",
+        "Puis Lincoln se leva, et il ne parla qu'à peine quelques minutes. Il y avait quatre-vingt-sept ans, commença-t-il, que les pères fondateurs avaient créé une nation vouée à l'idée que tous les hommes naissent égaux. Il demanda aux vivants de se consacrer à la tâche inachevée des morts. La nation devait connaître une nouvelle naissance de la liberté, et le gouvernement du peuple, par le peuple, pour le peuple, ne devait pas disparaître de la terre."
+      ]
+    },
+    {
+      "titre": "Atlanta tombe, et Lincoln, qui s'attendait à perdre, est réélu",
+      "paragraphes": [
+        "En mars 1864, Lincoln nomma Grant commandant de toutes les armées de l'Union. Grant attaqua Lee sans relâche, au prix de lourdes pertes, tandis qu'un autre général s'enfonçait en Géorgie. À l'été, une élection approchait, et Lincoln s'attendait à la perdre. Son adversaire démocrate n'était autre que son ancien général, McClellan.",
+        "Le 2 septembre, Atlanta, nœud de chemins de fer au cœur du Sud, tomba, et la nouvelle retourna l’opinion. En novembre, Lincoln fut réélu largement, avec le vote massif des soldats. En janvier 1865, le Congrès vota le treizième amendement, qui abolissait l’esclavage dans tout le pays. Lincoln avait pesé de tout son poids pour l’obtenir, mais il faudrait encore que les États le ratifient."
+      ]
+    },
+    {
+      "titre": "Lincoln tend la main au Sud, et l'acteur John Wilkes Booth tire",
+      "paragraphes": [
+        "Le 4 mars 1865, Lincoln prononça son second discours d'investiture. Il était court et ne célébrait aucune victoire. Tout le monde savait, dit-il, que l'esclavage était, d'une manière ou d'une autre, la cause de la guerre, et les deux camps lisaient pourtant la même Bible et priaient le même Dieu. Il conclut qu'il fallait finir le travail sans malveillance envers quiconque et avec charité pour tous, panser les plaies de la nation et prendre soin des veuves et des orphelins.",
+        "Le 9 avril, à Appomattox, en Virginie, Lee se rendit à Grant. Deux jours plus tard, depuis la Maison-Blanche, Lincoln évoqua la reconstruction du Sud, et il regretta que le droit de vote ne soit pas encore donné aux hommes de couleur.",
+        "Dans la foule qui l’écoutait se trouvait John Wilkes Booth, un acteur célèbre, partisan fanatique du Sud. Le 14 avril au soir, au théâtre Ford, Lincoln assistait à une comédie depuis sa loge, au-dessus de la scène. Booth entra derrière lui et lui tira une balle dans la tête, puis il cria la devise de la Virginie, sic semper tyrannis, ainsi toujours aux tyrans.",
+        "Le même soir, un complice poignarda dans son lit le ministre des Affaires étrangères, qui survécut. Lincoln, lui, mourut le 15 avril au matin. Il avait 56 ans, et la victoire datait de cinq jours."
+      ]
+    },
+    {
+      "titre": "Ce que la guerre a tranché, et ce qu'elle a laissé ouvert",
+      "paragraphes": [
+        "La guerre avait fait environ 620 000 morts, sans doute davantage. Proportionnellement à la population, c'était comme si la France perdait environ 1,3 million d'habitants. Elle avait tranché deux questions. Un État ne pouvait pas quitter l'Union, et les États-Unis restaient un seul pays. Sur l'esclavage, environ quatre millions de personnes en étaient sorties, et près de 180 000 soldats noirs avaient servi dans l'armée de l'Union pendant la guerre.",
+        "Pourtant, le Sud blanc reprit vite le pouvoir localement et imposa pendant près d'un siècle la ségrégation. Le droit de vote, que Lincoln évoquait dans son dernier discours, ne serait vraiment garanti aux Noirs du Sud que dans les années 1960.",
+        "Mais ses mots étaient restés. Le discours de Gettysburg est gravé dans le marbre du Lincoln Memorial, à Washington, et la formule du peuple, par le peuple, pour le peuple figure aussi dans la Constitution française de 1958."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Les mots de Lincoln viennent de ses propres textes : discours d'investiture, lettre à Horace Greeley, proclamation et copie signée de Gettysburg. Ce sont des textes publics, pesés pour convaincre.",
+        "Le discours de Gettysburg pose un problème. La version notée par un journal de l'Illinois, prise au vol, diffère sur bien des mots de la copie signée plus tard par Lincoln. L'histoire selon laquelle il l'aurait écrit au dos d'une enveloppe, dans le train, est une légende.",
+        "La presse française montre aussi comment voyageaient les nouvelles. Le Journal des débats du 27 avril 1865 annonce le meurtre douze jours après les faits. Il contient des erreurs : un « coup de fusil » au lieu d'un pistolet, et un agresseur présenté comme le « frère de Booth ».",
+        "Le contexte général vient des connaissances de référence, et non des documents lus ici."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+        "– Le discours de Gettysburg a duré deux ou trois minutes. Ce qui est supposé : sa durée exacte. Raisonnement : un texte aussi court se dit très vite, en face des deux heures de l'orateur principal. Appui : la brièveté du texte signé et le contraste avec l'orateur principal.\n– L'histoire de l'enveloppe est une légende. Ce qui est supposé : la rédaction soignée avant la cérémonie. Raisonnement : un texte aussi ciselé ne s'improvise pas dans un train. Appui : l'existence d'une copie manuscrite signée par Lincoln.\n– La traduction parisienne de la proclamation rend le sens de l'original. Ce qui est supposé : la fidélité du texte. Raisonnement : un journal sérieux traduit avec soin un texte juridique. Appui : la publication intégrale de la proclamation à Paris en janvier 1863.\n– Lincoln a bien regretté l'absence de droit de vote pour les hommes de couleur. Ce qui est supposé : l'esprit du discours du 11 avril. Raisonnement : le résumé est cohérent avec le second discours d'investiture et avec la fin de la guerre. Appui : la traduction publiée dans la presse parisienne.\n– Les erreurs des premières dépêches viennent de la confusion. Ce qui est supposé : l'origine des erreurs (arme, identité de l'agresseur, mort supposée d'un fils du ministre). Raisonnement : la nouvelle circule plus vite que les faits, et les témoins sont affolés. Appui : les corrections apportées ensuite et la gravité de la nuit du 14 au 15 avril.\n– Les repères généraux du récit sont des faits bien établis. Ce qui est supposé : leur exactitude, y compris le bilan de 620 000 morts, que des travaux récents jugent sous-estimé. Raisonnement : ce sont des connaissances courantes d'histoire américaine. Appui : leur accord avec les textes de Lincoln."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "First Inaugural Address (Life and Works of Abraham Lincoln)",
+      "auteur": "Abraham Lincoln",
+      "date": "4 mars 1861",
+      "bibliotheque": "Wikisource (en)",
+      "cote": "Abraham Lincoln's First Inaugural Address",
+      "langue": "anglais",
+      "url": "https://en.wikisource.org/wiki/Abraham_Lincoln%27s_First_Inaugural_Address"
+    },
+    {
+      "titre": "Lettre à Horace Greeley (Life and Works of Abraham Lincoln, vol. 9)",
+      "auteur": "Abraham Lincoln",
+      "date": "22 août 1862",
+      "bibliotheque": "Wikisource (en)",
+      "cote": "Life and Works of Abraham Lincoln/Volume 9/Greeley, Horace",
+      "langue": "anglais",
+      "url": "https://en.wikisource.org/wiki/Life_and_Works_of_Abraham_Lincoln/Volume_9/Greeley,_Horace"
+    },
+    {
+      "titre": "Journal des débats politiques et littéraires, 19 janvier 1863 (traduction de la proclamation d'émancipation)",
+      "auteur": "Abraham Lincoln (texte) ; rédaction du Journal des débats",
+      "date": "19 janvier 1863",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k4533048",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4533048/f1.item"
+    },
+    {
+      "titre": "Inauguration of the Gettysburg Cemetery (Daily Illinois State Journal)",
+      "auteur": "Dépêches spéciales du Daily Illinois State Journal",
+      "date": "novembre 1863",
+      "bibliotheque": "Wikisource (en)",
+      "cote": "Inauguration of the Gettysburg Cemetery",
+      "langue": "anglais",
+      "url": "https://en.wikisource.org/wiki/Inauguration_of_the_Gettysburg_Cemetery"
+    },
+    {
+      "titre": "Gettysburg Address (copie Bliss, manuscrit signé)",
+      "auteur": "Abraham Lincoln",
+      "date": "19 novembre 1863 (copie de 1864)",
+      "bibliotheque": "Wikisource (en)",
+      "cote": "Gettysburg Address (Bliss copy)",
+      "langue": "anglais",
+      "url": "https://en.wikisource.org/wiki/Gettysburg_Address_(Bliss_copy)"
+    },
+    {
+      "titre": "Second Inaugural Address (Life and Works of Abraham Lincoln)",
+      "auteur": "Abraham Lincoln",
+      "date": "4 mars 1865",
+      "bibliotheque": "Wikisource (en)",
+      "cote": "Abraham Lincoln's Second Inaugural Address",
+      "langue": "anglais",
+      "url": "https://en.wikisource.org/wiki/Abraham_Lincoln%27s_Second_Inaugural_Address"
+    },
+    {
+      "titre": "Journal des débats politiques et littéraires, 27 avril 1865 (dépêches sur l'assassinat et le discours du 11 avril)",
+      "auteur": "Service télégraphique Havas-Bullier ; rédaction du Journal des débats",
+      "date": "27 avril 1865",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k4557678",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k4557678/f1.item"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Quels mots Lincoln a-t-il exactement prononcés à Gettysburg, et pendant combien de temps ?",
+      "reponse": "Le texte exact varie : la version prise au vol par un journaliste diffère sur bien des mots de la copie que Lincoln a signée plus tard. La copie signée sert donc de référence. Le discours est très court et dure quelques minutes seulement, sans doute deux ou trois, en face des deux heures de l'orateur principal.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Lincoln a-t-il écrit son discours de Gettysburg au dos d'une enveloppe, dans le train ?",
+      "reponse": "Non, très probablement. L'histoire est une légende, qui rend bien l'image d'un homme simple et improvisateur. Un texte aussi ciselé, suppose un travail posé avant et après la cérémonie.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les mots cités de la proclamation d'émancipation sont-ils fidèles à l'original anglais ?",
+      "reponse": "Pour le sens, oui. Le texte anglais n'a pas pu être consulté, et la proclamation est citée d'après la traduction intégrale publiée à Paris en janvier 1863. Une traduction faite quelques semaines après les faits, pour un journal sérieux, rend sans doute fidèlement les formules juridiques, mais le choix de certains mots peut différer de l'original.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Lincoln a-t-il vraiment regretté, le 11 avril 1865, que les hommes de couleur n'aient pas le droit de vote ?",
+      "reponse": "Oui, dans l'esprit. Le discours n'est connu que par un résumé traduit, qui rapporte l'idée plutôt que les mots exacts. Ce résumé est cohérent avec le dernier discours de Lincoln et avec la fin de la guerre, où la question du vote se pose naturellement. Les mots précis, eux, restent incertains.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi les premières nouvelles de l'assassinat contiennent-elles des erreurs ?",
+      "reponse": "Parce que les dépêches ont été écrites dans la panique, dans un pays où la nouvelle courait plus vite que les faits. Un « coup de fusil » au lieu d'un pistolet, un agresseur du ministre pris pour le « frère de Booth », une mort supposée du fils du ministre : ces confusions viennent de témoins affolés. Le récit retient les faits que les rapports ultérieurs ont établis.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les repères généraux du récit (sécession, batailles, pertes, élection de 1864, treizième amendement, soldats noirs, ségrégation) sont-ils sûrs ?",
+      "reponse": "Ce sont des connaissances de référence, bien établies mais non tirées des textes de Lincoln. Le bilan humain, lui, reste discuté : environ 620 000 morts selon l'estimation classique, davantage selon des travaux plus récents. Le récit emploie donc la formule « sans doute davantage ».",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 1861-1865 : Lincoln promet de ne pas toucher à l'esclavage, puis engage la fin de l'esclavage en pleine guerre civile. Antietam, la proclamation de 1863, Gettysburg, la réélection, la victoire. Et cinq jours après, une balle au théâtre.",
+  "tweetEn": "🏛️ HISTORY | 1861-1865: Abraham Lincoln vowed not to touch slavery, then set its end in motion mid-war. Antietam, the 1863 proclamation, Gettysburg, a reelection he expected to lose, victory. Five days later, a bullet at Ford's Theatre.",
+  "tweetLong": "En novembre 1860, Lincoln est élu président, sans une seule voix dans la plupart des États du Sud.\n\n━━━━━━━━━━\n\nUN PAYS COUPÉ\n\nDans le Sud, des millions de Noirs sont la propriété de leurs maîtres. Le Nord, lui, a aboli l'esclavage depuis des décennies et bâtit ses usines. La dispute porte sur les nouveaux territoires de l'Ouest.\n\nSept États quittent l'Union.\n\n━━━━━━━━━━\n\nUN DISCOURS POUR ÉVITER LA GUERRE\n\nLe 4 mars 1861, il rassure le Sud : il ne touchera pas à l'esclavage là où il existe. Mais l'Union est « perpétuelle » : un État ne peut pas partir de sa seule volonté.\n\nLe 12 avril 1861, Fort Sumter est bombardé. Lincoln appelle aussitôt 75 000 volontaires pour mater la rébellion. Plus tard, il résume : « Et la guerre vint. »\n\n━━━━━━━━━━\n\nANTIETAM, PUIS LA PROCLAMATION\n\nLe 17 septembre 1862, Antietam fait plus de 20 000 tués ou blessés en une journée. Lincoln n'a presque aucune expérience militaire.\n\n« Mon but suprême dans ce combat est de sauver l'Union. » Le texte de l'émancipation attend déjà dans un tiroir.\n\nLe 1er janvier 1863, la proclamation annonce que les esclaves des États rebelles « sont et seront dorénavant libres ».\n\n━━━━━━━━━━\n\nGETTYSBURG, PUIS LA RÉÉLECTION\n\nJuillet 1863 : Lee recule à Gettysburg. Le Nord tient le Mississippi.\n\nNovembre 1863 : Lincoln parle quelques minutes au cimetière. « Une nouvelle naissance de la liberté. »\n\nNovembre 1864 : il est réélu. Son adversaire est McClellan, son ancien général.\n\n━━━━━━━━━━\n\nLA VICTOIRE ET LA BALLE\n\nLe 4 mars 1865, il ne célèbre aucune victoire : « Sans malveillance envers quiconque, avec charité pour tous ».\n\nLe 9 avril 1865, Lee se rend à Grant. Lincoln vient de gagner la guerre la plus meurtrière de l'histoire américaine.\n\nLe 14 avril 1865, au théâtre Ford, un acteur lui tire une balle dans la tête. Le lendemain matin, Lincoln meurt.\n\n━━━━━━━━━━\n\nCE QUI EN RESTE\n\nEnviron 620 000 morts selon l'estimation classique, sans doute davantage. Les États-Unis restent un seul pays. Environ quatre millions de personnes sortent de l'esclavage.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLes mots de Lincoln viennent de ses propres textes. La version de Gettysburg notée par un journal diffère de la copie signée. Et la presse française de 1865 se trompe sur le coup de feu.",
+  "tweetLongEn": "In November 1860, Lincoln is elected president, with not a single vote in most Southern states.\n\n━━━━━━━━━━\n\nA SPLIT COUNTRY\n\nIn the South, millions of Black people are legally property. The North had abolished slavery decades earlier. The fight is over the new western territories.\n\nSeven states leave the Union.\n\n━━━━━━━━━━\n\nA SPEECH TO STOP A WAR\n\nOn March 4, 1861, he reassures the South: he will not touch slavery where it exists. But the Union is \"perpetual.\"\n\nOn April 12, 1861, Fort Sumter is bombarded. Lincoln calls for 75,000 volunteers. \"And the war came.\"\n\n━━━━━━━━━━\n\nANTIETAM, THEN THE PROCLAMATION\n\nOn September 17, 1862, Antietam leaves over 20,000 killed or wounded in a single day. Lincoln has almost no military experience.\n\n\"My paramount object in this struggle is to save the Union.\" An emancipation order already sits in his drawer.\n\nOn January 1, 1863, the proclamation says slaves in the rebel states \"are and henceforth shall be free.\"\n\n━━━━━━━━━━\n\nGETTYSBURG, THEN REELECTION\n\nJuly 1863: Lee falls back from Gettysburg. The North controls the Mississippi.\n\nNovember 1863: Lincoln speaks for a few minutes at the cemetery. \"A new birth of freedom.\"\n\nNovember 1864: he wins reelection. His opponent is McClellan, his former general.\n\n━━━━━━━━━━\n\nVICTORY, THEN A BULLET\n\nOn March 4, 1865, he celebrates no victory: \"With malice toward none; with charity for all.\"\n\nOn April 9, 1865, Lee surrenders to Grant. Lincoln has just won the bloodiest war in American history.\n\nOn April 14, 1865, at Ford's Theatre, an actor fires a bullet into his head. Lincoln dies the next morning.\n\n━━━━━━━━━━\n\nWHAT REMAINS\n\nAround 620,000 dead by the classic estimate, probably more. The United States stays one country. About four million people walk out of slavery.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nLincoln's words come from his own texts. The Gettysburg text survives in several versions, and the French press of 1865 got the gunshot wrong."
 }

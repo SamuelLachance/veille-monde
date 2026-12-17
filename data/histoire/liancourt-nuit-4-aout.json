@@ -1,153 +1,152 @@
 {
- "id": "liancourt-nuit-4-aout",
- "titre": "Le duc, la médaille et la nuit du 4 août",
- "chapeau": "Dans la nuit du 4 au 5 août 1789, à Versailles, nobles et prêtres renoncent un à un à leurs privilèges. Au milieu de la fièvre, le duc de Liancourt, président de l'Assemblée jusqu'au 3 août, demande une médaille pour que personne n'oublie. Les procès-verbaux de l'époque racontent cette nuit, et le monde qui l'explique.",
- "annee": 1789,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "data/histoire/images/liancourt-nuit-4-aout.jpg",
-  "page": "https://gallica.bnf.fr/ark:/12148/btv1b6943987x/f1.item",
-  "credit": "Isidore-Stanislas Helman, gravure d'après Charles Monnet, eau-forte d'Antoine-Jean Duclos, « Assemblée nationale, abandon de tous les privilèges, à Versailles, séance de la nuit du 4 au 5 août 1789 », 1790, BnF, département des Estampes (Gallica)",
-  "licence": "Domaine public (auteurs morts au début du XIXe siècle)",
-  "alt": "Gravure de 1790 : la vaste salle de l'Assemblée à Versailles, colonnes et lustres, des centaines de députés en habit sur des gradins, certains se pressant vers le bureau du président."
- },
- "methode": "Les faits du récit viennent de trois documents d'époque lus dans leurs versions numérisées : le procès-verbal des séances des 15 juillet et 4 août 1789 (repris dans les Archives parlementaires, t. VIII, Gallica), le récit de voyage d'Arthur Young, témoin direct et hôte de Liancourt (Internet Archive), et le texte imprimé des décrets des 4-11 août 1789 (Wikisource). Le contexte général (société d'ordres, Grande Peur, club breton, suites de la Révolution, vie de Liancourt après 1792) s'appuie sur des connaissances de référence. Le mot « Non, Sire, c'est une révolution » est présenté comme une tradition non vérifiée.",
- "sections": [
-  {
-   "titre": "Le paysan de 1789 paie trois fois, et les campagnes s'enflamment",
-   "paragraphes": [
-    "En 1789, sous Louis XVI, huit Français sur dix étaient des paysans, et le paysan payait trois fois. La société comptait trois ordres : le clergé priait, la noblesse était censée combattre, et le tiers état travaillait. Les deux premiers ordres avaient des privilèges, c'est-à-dire des lois à part : ils payaient moins d'impôts et avaient leurs propres tribunaux.",
-    "Le paysan, lui, versait l'impôt au roi, la dîme à l'Église, et des droits à son seigneur. Ces droits féodaux, hérités du Moyen Âge, étaient notés dans les terriers, de vieux registres gardés au château. Le seigneur gardait la chasse, le pigeonnier et le moulin où chacun devait payer pour moudre son grain, et dans certaines régions le paysan ne pouvait même pas léguer librement sa terre à ses enfants : c'était la mainmorte.",
-    "L'État, de son côté, était en faillite, et le roi convoqua les États généraux, qui ne s'étaient plus réunis depuis plus d'un siècle et demi. Les députés du tiers état se proclamèrent Assemblée nationale, puis, le 14 juillet, Paris prit la Bastille, une forteresse-prison. Alors, dans les campagnes, une rumeur courut : des brigands payés par les nobles viendraient couper les blés. On appellerait cette panique la Grande Peur.",
-    "Les paysans s'armèrent et attaquèrent les châteaux. Ils brûlaient les terriers, car sans ces papiers il n'y avait plus de preuve des dettes. À Versailles, les députés, presque tous propriétaires, recevaient chaque jour des nouvelles d'incendies."
-   ]
+  "id": "liancourt-nuit-4-aout",
+  "titre": "Le duc, la médaille et la nuit du 4 août",
+  "chapeau": "Dans la nuit du 4 au 5 août 1789, à Versailles, nobles et prêtres renoncent un à un à leurs privilèges. Au milieu de la fièvre, le duc de Liancourt, président de l'Assemblée jusqu'au 3 août, demande une médaille pour que personne n'oublie. Les procès-verbaux de l'époque racontent cette nuit, et le monde qui l'explique.",
+  "annee": 1789,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "data/histoire/images/liancourt-nuit-4-aout.jpg",
+    "page": "https://gallica.bnf.fr/ark:/12148/btv1b6943987x/f1.item",
+    "credit": "Isidore-Stanislas Helman, gravure d'après Charles Monnet, eau-forte d'Antoine-Jean Duclos, « Assemblée nationale, abandon de tous les privilèges, à Versailles, séance de la nuit du 4 au 5 août 1789 », 1790, BnF, département des Estampes (Gallica)",
+    "licence": "Domaine public (auteurs morts au début du XIXe siècle)",
+    "alt": "Gravure de 1790 : la vaste salle de l'Assemblée à Versailles, colonnes et lustres, des centaines de députés en habit sur des gradins, certains se pressant vers le bureau du président."
   },
-  {
-   "titre": "Le duc de Liancourt, proche du roi, devient président de l'Assemblée",
-   "paragraphes": [
-    "Parmi ces députés se trouvait le duc de Liancourt, grand maître de la garde-robe, qui approchait Louis XVI tous les jours. Avant la Révolution, il avait fait travailler les pauvres de son village : sa fabrique de toiles comptait vingt-cinq métiers à tisser, et une école apprenait aux filles pauvres à lire, à écrire et à filer le coton, puis leur donnait une dot. En 1789, la noblesse de Clermont-en-Beauvaisis l'avait élu député.",
-    "Au lendemain de la Bastille, l'Assemblée envoya des députés à Louis XVI pour protester contre les troupes massées autour de Paris, et Liancourt fit partie de la délégation. Puis il annonça que Louis XVI viendrait de son propre mouvement au milieu des représentants de la nation. La salle éclata en applaudissements, mais Mirabeau, le grand orateur de l'Assemblée, les fit taire : « Le silence du peuple est la leçon des rois. »",
-    "Trois jours plus tard, l'Assemblée élut Liancourt président. Pendant deux semaines, il dirigea les débats et lut les lettres venues des provinces en flammes, et personne dans la salle ne mesurait mieux que lui le danger. Le 3 août, un député breton le remplaça."
-   ]
-  },
-  {
-   "titre": "Deux nobles allument la mèche, le soir du 4 août",
-   "paragraphes": [
-    "La séance du soir, le 4 août, s'ouvrit vers huit heures. On lut un projet de proclamation : les impôts et les droits seigneuriaux devaient continuer d'être payés. C'était un appel à l'ordre.",
-    "Un jeune vicomte se leva alors. Il demanda comment on calmerait les campagnes sans savoir ce qu'elles voulaient, puis il proposa que l'impôt fût payé par tous selon leurs revenus, et que les droits féodaux pussent être rachetés. Il demanda aussi que les corvées, la mainmorte et les servitudes personnelles fussent détruites sans rachat.",
-    "Aussitôt, un duc, l'un des plus riches seigneurs de France, alla plus loin. Il reconnut que le peuple tout entier formait une sorte de ligue pour détruire les châteaux, et que cette révolte, quoique coupable, pouvait trouver son excuse dans les vexations dont il était la victime.",
-    "Une joie inexprimable saisit la salle. Le club breton, un groupe de députés, avait préparé la scène la veille, mais personne n'avait prévu la suite."
-   ]
-  },
-  {
-   "titre": "La nuit où les députés renoncent à tout, et où Liancourt demande une médaille",
-   "paragraphes": [
-    "Un député breton évoqua ces vieux titres qui obligeaient des hommes à battre les étangs la nuit, pour que les grenouilles ne réveillent pas le seigneur, et il proposa un bûcher pour ces infâmes parchemins. L'enthousiasme saisit toutes les âmes, et toute la noblesse suivit. Un évêque abandonna son droit de chasse, et des curés offrirent l'argent qu'ils touchaient pour les baptêmes et les enterrements.",
-    "Puis vinrent les provinces, comme la Bretagne, la Provence et le Dauphiné, et les villes suivirent. Dans la salle éclairée aux lustres, les députés se bousculaient sur les marches pour déposer leurs renonciations.",
-    "Dans cette cohue, Liancourt proposa de frapper une médaille pour que personne n'oublie l'union sincère de tous les ordres et l'abandon de tous les privilèges. L'Assemblée accepta et le chargea de surveiller la fabrication.",
-    "Un autre député demanda de proclamer Louis XVI restaurateur de la liberté française, et la salle cria vive le roi pendant un quart d'heure. La séance se prolongea bien avant dans la nuit, au-delà de minuit, puis le président relut la liste des sacrifices, et tout fut voté à l'unanimité."
-   ]
-  },
-  {
-   "titre": "Le décret du 11 août fait racheter les droits, et le duc de Liancourt doit fuir",
-   "paragraphes": [
-    "Du 5 au 11 août, les députés transformèrent ces promesses en décret, et le texte s'ouvrit sur une phrase restée célèbre : « L'Assemblée nationale détruit entièrement le régime féodal ». La suite était plus prudente. Seuls la mainmorte et la servitude personnelle disparaissaient sans indemnité, et tous les autres droits étaient déclarés rachetables : le paysan devrait payer pour s'en libérer.",
-    "Le décret gardait aussi la médaille de Liancourt. Certains se moquaient de ces députés qui se décernaient eux-mêmes une médaille, qu'ils auraient voulue offerte par les provinces.",
-    "Le 26 août, la Déclaration des droits de l'homme affirma que les hommes naissent et demeurent libres et égaux en droits, mais racheter coûtait cher aux paysans, et les derniers droits seigneuriaux ne tombèrent sans indemnité qu'en 1793.",
-    "Liancourt, resté fidèle au roi constitutionnel, dut fuir après la chute de la monarchie, le 10 août 1792. Il passa en Angleterre, puis aux États-Unis, et il ne rentra en France que sous Napoléon. Son école d'orphelins de soldats devint l'ancêtre des Arts et Métiers, et il mourut en 1827, à quatre-vingts ans. Emportée par la suite des événements, sa médaille semble n'avoir jamais eu de suite, mais la nuit qu'elle devait rappeler est restée dans toutes les mémoires."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Le récit de la séance vient des Archives parlementaires, recueil publié au XIXe siècle qui reprend les procès-verbaux de 1789. C'est un compte rendu collectif et enthousiaste, écrit sur le moment : il résume beaucoup de discours et ne nomme pas toujours les orateurs.",
-    "Le portrait de Liancourt sur ses terres vient d'Arthur Young, témoin direct et ami du duc, donc bienveillant. Le texte du décret vient d'une édition imprimée en 1789, commentée par un auteur anonyme hostile à certaines décisions.",
-    "Le mot « Non, Sire, c'est une révolution » n'apparaît dans aucun de ces documents. Les deux semaines de présidence de Liancourt sont attestées, mais son rôle exact dans la préparation de la nuit du 4 août n'est pas documenté.",
-    "Ce que le récit ne détaille pas : les députés du tiers état se proclamèrent « Assemblée nationale » le 17 juin, et les États généraux ne s'étaient plus réunis depuis 1614 ; les trois « ordres » et les droits « féodaux » désignent la société d'ancien régime ; la fabrique de toiles de Liancourt comptait 25 métiers à tisser ; la délégation envoyée au roi partit le 15 juillet, et Liancourt annonça que le roi viendrait « de son propre mouvement » ; Liancourt fut élu président le 18 juillet ; la légende veut que Liancourt ait réveillé Louis XVI pour lui annoncer la prise de la Bastille : « C'est une révolte ? » aurait demandé le roi, et « Non, Sire, c'est une révolution », aurait répondu le duc ; le vicomte demanda la destruction sans rachat des « servitudes personnelles » ; le duc dit que « le peuple tout entier forme une espèce de ligue pour détruire les châteaux » et que cette révolte, quoique coupable, « peut trouver son excuse dans les vexations dont il est la victime » ; un « transport de joie inexprimable » saisit la salle ; le député breton proposa un « bûcher expiatoire de ces infâmes parchemins » ; « L'enthousiasme saisit toutes les âmes. » ; Liancourt proposa la médaille « pour éterniser la mémoire de l'union sincère de tous les ordres, de l'abandon de tous les privilèges » ; un député demanda de proclamer Louis XVI « Restaurateur de la liberté française », et la salle cria « Vive le Roi » ; la séance dura « bien avant dans la nuit » ; mainmorte et servitude personnelle disparaissaient « sans indemnité », les autres droits étaient « déclarés rachetables » ; la Déclaration affirme que les hommes « naissent et demeurent libres et égaux en droits »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
-    "– Le dialogue « Non, Sire, c'est une révolution » est une légende. Ce qui est supposé : l'échange n'a pas eu lieu tel quel. Raisonnement : la phrase est trop parfaite pour un réveil en pleine crise, et elle n'a pas de témoin. Appui : son absence de tous les comptes rendus de l'Assemblée.\n– Liancourt est un témoin, non un organisateur de la nuit. Ce qui est supposé : son rôle avant la séance. Raisonnement : président jusqu'au 3 août, il lisait les lettres des provinces et voyait le roi chaque jour, donc il mesurait le danger. Appui : les deux semaines de présidence attestées, et la médaille, seule initiative qu'on lui prête.\n– La séance a dépassé minuit. Ce qui est supposé : l'heure de la fin. Raisonnement : un compte rendu qui parle de « bien avant dans la nuit » ne peut parler d'une séance close avant minuit. Appui : l'ouverture vers huit heures du soir et le nom de « nuit du 4 au 5 août ».\n– Les citations rendent fidèlement le sens des interventions. Ce qui est supposé : l'exactitude du texte cité. Raisonnement : la lecture automatique abîme les mots mais pas les phrases entières, et le recoupement permet de les rétablir. Appui : la comparaison des passages avec le sens général du compte rendu.\n– La visite d'Arthur Young date de 1787. Ce qui est supposé : l'année de sa visite. Raisonnement : son voyage couvre 1787 à 1789 et il décrit un village calme. Appui : l'ordre de son journal, et l'absence de toute trace de la Révolution dans sa description.\n– Les repères généraux sont des connaissances d'histoire de France. Ce qui est supposé : leur exactitude. Raisonnement : ce sont des faits largement admis, que le récit utilise pour situer la nuit du 4 août. Appui : leur cohérence avec les faits attestés par les séances.\n– La médaille est restée sans suite. Ce qui est supposé : l'abandon du projet. Raisonnement : les semaines suivantes sont prises par le décret, la Déclaration des droits et les troubles. Appui : le vote de la médaille, et l'absence de toute trace de sa fabrication dans les textes lus.\n– Le club breton a préparé la scène. Ce qui est supposé : une concertation de députés avant la séance. Raisonnement : un programme proposé, puis renchéri dans le bon ordre, suppose une entente préalable. Appui : l'enchaînement du vicomte, du duc et du député breton."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Archives parlementaires de 1787 à 1860, 1re série, t. VIII (5 mai-15 septembre 1789) : séances du 15 juillet et du 4 août 1789 au soir",
-   "auteur": "Assemblée nationale constituante (procès-verbaux et comptes rendus de presse), éd. J. Mavidal et E. Laurent",
-   "date": "1789 (éd. 1875)",
-   "bibliotheque": "Gallica, BnF",
-   "cote": "bpt6k495230, f. 304, 315, 317, 403-404, 411-418",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k495230/f411.item"
-  },
-  {
-   "titre": "Travels during the years 1787, 1788, & 1789 (2e éd.)",
-   "auteur": "Arthur Young",
-   "date": "1792-1794",
-   "bibliotheque": "Internet Archive",
-   "cote": "gri_33125008539633",
-   "langue": "anglais",
-   "url": "https://archive.org/details/gri_33125008539633"
-  },
-  {
-   "titre": "Décrets des 4, 6, 7, 8 et 11 août 1789 (avec réflexions d'un commentateur anonyme)",
-   "auteur": "Assemblée nationale constituante",
-   "date": "1789",
-   "bibliotheque": "Wikisource",
-   "cote": "Décrets du 4 aout 1789/Texte entier",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/D%C3%A9crets_du_4_aout_1789"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Le dialogue « C'est une révolte ? » / « Non, Sire, c'est une révolution » a-t-il vraiment eu lieu ?",
-   "reponse": "Très probablement pas dans ces termes. La formule est trop brillante pour une conversation de réveil, elle est rapportée sans témoin, et aucun compte rendu de l'Assemblée ne la contient. Elle ressemble à ces mots d'esprit que l'on prête après coup aux grands moments. Le récit la donne donc comme une légende.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quel rôle Liancourt a-t-il joué dans la préparation de la séance du 4 août ?",
-   "reponse": "Sans doute un rôle de témoin attentif plus que d'organisateur. Président jusqu'au 3 août, il lisait chaque jour les lettres de provinces et voyait le roi tous les jours : il savait mieux que quiconque la gravité de la situation. Noble réformateur, il pouvait souhaiter des concessions. Rien n'indique pourtant qu'il ait pris part aux préparatifs du club breton, et la seule initiative qu'on lui attribue ce soir-là est la médaille.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Qui sont les orateurs de la nuit, et à quelle heure la séance s'achève-t-elle ?",
-   "reponse": "Le compte rendu résume les interventions et désigne les orateurs par leur rang (un vicomte, un duc, un député breton) plutôt que par leur nom. La séance s'ouvre vers huit heures et dure « bien avant dans la nuit » : elle dépasse donc minuit, ce que confirme le nom donné à cette séance, la nuit du 4 au 5 août.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les citations tirées des comptes rendus de l'Assemblée sont-elles exactes à la lettre ?",
-   "reponse": "Pour le sens, oui. Le texte numérisé est abîmé par la lecture automatique, et chaque passage a été recoupé avant d'être cité, avec une graphie corrigée. Les mots peuvent donc différer légèrement de l'original imprimé, mais l'idée et les tournures essentielles sont celles des séances.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quand l'agronome Arthur Young a-t-il visité la fabrique et l'école de Liancourt ?",
-   "reponse": "Probablement en 1787. Son récit de voyage couvre les années 1787 à 1789 et décrit un village paisible, sans trace de la Révolution : la visite précède donc l'été de 1789. Les jours précis n'ont pas été vérifiés page par page.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Sur quoi reposent les repères généraux du récit (huit Français sur dix paysans, Grande Peur, abolition de 1793, exil de Liancourt, lien avec les Arts et Métiers) ?",
-   "reponse": "Ce sont des connaissances courantes d'histoire de France, non tirées des comptes rendus de la nuit. Le récit les tient pour acquis, les chiffres comme « huit sur dix » restant des ordres de grandeur. Ils servent seulement à faire comprendre les faits de 1789.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Que devient la médaille votée pendant la nuit du 4 août ?",
-   "reponse": "Elle semble n'avoir eu aucune suite. L'Assemblée charge Liancourt d'en surveiller la fabrication, mais les semaines suivantes sont absorbées par le décret, la Déclaration des droits et les troubles. Une médaille que certains jugeaient déplacée pouvait vite passer au second plan.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Le club breton a-t-il vraiment préparé la scène du 4 août ?",
-   "reponse": "Probablement oui. La séquence est trop bien ordonnée pour être un hasard : un jeune noble propose un programme, un grand seigneur renchérit, la salle s'enflamme. Cette mise en scène suppose une concertation de députés qui voulaient désamorcer les campagnes, mais personne n'avait prévu l'ampleur de l'élan qui a suivi.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | Nuit du 4 août 1789 : à Versailles, nobles et clergé renoncent à leurs privilèges. Le duc de Liancourt, ex-président de l'Assemblée, demande une médaille pour « éterniser » la nuit. Le décret détruit « entièrement le régime féodal ».",
- "tweetEn": "🏛️ HISTORY | On the night of Aug. 4, 1789, French nobles and clergy gave up their privileges one after another. The Duke of Liancourt, who had chaired the Assembly until August 3, asked for a medal to mark it. The decree ended the feudal regime, on paper.",
- "tweetLong": "En 1789, huit Français sur dix sont des paysans.\n\n━━━━━━━━━━\n\nLE DÉCOR\n\nLe paysan paie trois fois : l'impôt au roi, la dîme à l'Église, et des droits à son seigneur. Ces droits « féodaux » sont notés dans les terriers du château.\n\n━━━━━━━━━━\n\nL'ÉTÉ DE LA PEUR\n\nLe 14 juillet, Paris prend la Bastille. Une rumeur court : des brigands payés par les nobles couperaient les blés. C'est la Grande Peur.\n\nLes paysans attaquent les châteaux et brûlent les terriers.\n\n━━━━━━━━━━\n\nLE DUC\n\nLiancourt approche Louis XVI tous les jours. Il fait aussi travailler les pauvres de son village.\n\nLe 18 juillet, l'Assemblée l'élit président. Il le restera jusqu'au 3 août, quand un député breton le remplace.\n\n━━━━━━━━━━\n\nLE 4 AOÛT\n\nUn jeune vicomte demande comment calmer les campagnes sans savoir ce qu'elles veulent. Un duc, l'un des plus riches seigneurs de France, admet que « le peuple tout entier forme une espèce de ligue pour détruire les châteaux ».\n\nSelon les historiens, le club breton avait préparé la scène. Personne n'avait prévu la suite.\n\n━━━━━━━━━━\n\nLA NUIT DES SACRIFICES\n\nUn député breton veut un bûcher pour « ces infâmes parchemins ». L'évêque abandonne son droit de chasse. La noblesse suit, puis les provinces, de la Bretagne au Dauphiné.\n\n━━━━━━━━━━\n\nLA MÉDAILLE\n\nLiancourt demande une médaille « pour éterniser la mémoire de l'union sincère de tous les ordres ». L'Assemblée accepte et la fait fabriquer.\n\n━━━━━━━━━━\n\nLE DÉCRET\n\n« L'Assemblée nationale détruit entièrement le régime féodal. » Mais seuls la mainmorte et la servitude personnelle disparaissent sans indemnité. Le reste est rachetable.\n\n━━━━━━━━━━\n\nCE QUI A CHANGÉ\n\nLe 26 août, la Déclaration affirme que les hommes naissent « libres et égaux en droits ». Liancourt, fidèle au roi constitutionnel, doit fuir en 1792, quand la monarchie tombe. Il meurt en 1827, à quatre-vingts ans.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe procès-verbal, repris dans les Archives parlementaires, est collectif et enthousiaste. Arthur Young, témoin et ami du duc, n'est pas neutre. Le mot « Non, Sire, c'est une révolution » n'apparaît dans aucun document lu.",
- "tweetLongEn": "In 1789, eight out of ten French people were peasants.\n\n━━━━━━━━━━\n\nTHE SETTING\n\nA peasant paid three times: taxes to the king, the tithe to the Church, dues to his lord. Those feudal dues were written in old ledgers kept at the château.\n\n━━━━━━━━━━\n\nA SUMMER OF FEAR\n\nOn July 14 Paris stormed the Bastille. In the countryside a rumor spread: brigands paid by the nobles were coming to cut the wheat. The Great Fear.\n\nPeasants attacked châteaux and burned the ledgers.\n\n━━━━━━━━━━\n\nTHE DUKE\n\nLiancourt saw Louis XVI every day. He also employed the poor of his village in a linen workshop.\n\nOn July 18 the Assembly elected him president. He held the chair until August 3.\n\n━━━━━━━━━━\n\nAUGUST 4\n\nA young viscount asked how to calm the countryside without knowing what it wanted. A duke, one of France's richest lords, admitted that the whole people had formed \"a kind of league to destroy the châteaux.\"\n\nAccording to historians, the Breton Club had prepared the scene. Nobody foresaw what came next.\n\n━━━━━━━━━━\n\nA NIGHT OF SACRIFICES\n\nA Breton deputy wanted a bonfire for \"those infamous parchments.\" The bishop gave up his hunting rights. The nobility followed, then the provinces.\n\n━━━━━━━━━━\n\nTHE MEDAL\n\nLiancourt proposed a medal \"to immortalize the sincere union of all the orders.\" The Assembly agreed.\n\n━━━━━━━━━━\n\nTHE DECREE\n\n\"The National Assembly entirely destroys the feudal regime.\" But only serfdom and personal servitude vanished without compensation. The rest was redeemable.\n\n━━━━━━━━━━\n\nWHAT CHANGED\n\nOn August 26 the Declaration said men \"are born and remain free and equal in rights.\" Liancourt, loyal to the king, fled in 1792. He died in 1827.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe minutes, reprinted in the Archives parlementaires, are collective and euphoric. Arthur Young, an eyewitness and the duke's friend, is not neutral. The line \"No, Sire, it is a revolution\" appears in no document read."
+  "methode": "Les faits du récit viennent de trois documents d'époque lus dans leurs versions numérisées : le procès-verbal des séances des 15 juillet et 4 août 1789 (repris dans les Archives parlementaires, t. VIII, Gallica), le récit de voyage d'Arthur Young, témoin direct et hôte de Liancourt (Internet Archive), et le texte imprimé des décrets des 4-11 août 1789 (Wikisource). Le contexte général (société d'ordres, Grande Peur, club breton, suites de la Révolution, vie de Liancourt après 1792) s'appuie sur des connaissances de référence. Le mot « Non, Sire, c'est une révolution » est présenté comme une tradition non vérifiée.",
+  "sections": [
+    {
+      "titre": "Le paysan de 1789 paie trois fois, et les campagnes s'enflamment",
+      "paragraphes": [
+        "En 1789, sous Louis XVI, huit Français sur dix étaient des paysans, et le paysan payait trois fois. La société se divisait en trois ordres. Le clergé priait, la noblesse était censée combattre et le tiers état travaillait. Les deux premiers avaient leurs propres tribunaux et payaient moins d’impôts. On appelait ces lois à part des privilèges.",
+        "Le paysan, lui, versait l'impôt au roi, la dîme à l'Église et des droits à son seigneur. Ces droits féodaux venaient du Moyen Âge, et les terriers, de vieux registres gardés au château, en tenaient le compte. Le seigneur gardait la chasse, le pigeonnier et le moulin, où chacun devait payer pour moudre son grain. Dans certaines régions, le paysan ne pouvait même pas léguer librement sa terre à ses enfants, et cela s'appelait la mainmorte.",
+        "L'État, de son côté, était en faillite, et le roi convoqua les États généraux, qui ne s'étaient plus réunis depuis plus d'un siècle et demi. Les députés du tiers état se proclamèrent Assemblée nationale, puis, le 14 juillet, Paris prit la forteresse-prison de la Bastille. Alors, dans les campagnes, une rumeur courut selon laquelle des brigands payés par les nobles viendraient couper les blés. On appellerait cette panique la Grande Peur.",
+        "Les paysans s'armèrent et attaquèrent les châteaux. Ils brûlaient les terriers, car sans ces papiers il n'y avait plus de preuve des dettes. À Versailles, les députés, presque tous propriétaires, recevaient chaque jour des nouvelles d'incendies."
+      ]
+    },
+    {
+      "titre": "Le duc de Liancourt, proche du roi, devient président de l'Assemblée",
+      "paragraphes": [
+        "Parmi ces députés se trouvait le duc de Liancourt, qui approchait Louis XVI tous les jours comme grand maître de la garde-robe. Avant la Révolution, il avait fait travailler les pauvres de son village. Sa fabrique de toiles comptait vingt-cinq métiers à tisser, et une école apprenait aux filles pauvres à lire, à écrire et à filer le coton, puis leur donnait une dot. En 1789, la noblesse de Clermont-en-Beauvaisis l'avait élu député.",
+        "Au lendemain de la Bastille, l'Assemblée envoya des députés à Louis XVI pour protester contre les troupes massées autour de Paris, et Liancourt fit partie de la délégation. Puis il annonça que Louis XVI viendrait de son propre mouvement au milieu des représentants de la nation. La salle éclata en applaudissements, mais Mirabeau, le grand orateur de l'Assemblée, les fit taire : « Le silence du peuple est la leçon des rois. »",
+        "Trois jours plus tard, l'Assemblée élut Liancourt président. Pendant deux semaines, il dirigea les débats et lut les lettres venues des provinces en flammes, et personne dans la salle ne mesurait mieux que lui le danger. Le 3 août, un député breton le remplaça."
+      ]
+    },
+    {
+      "titre": "Deux nobles allument la mèche, le soir du 4 août",
+      "paragraphes": [
+        "La séance du soir, le 4 août, s'ouvrit vers huit heures. On y lut un projet de proclamation qui rappelait que les impôts et les droits seigneuriaux devaient continuer d'être payés. C'était un appel à l'ordre.",
+        "Un jeune vicomte se leva alors. Il demanda comment on calmerait les campagnes sans savoir ce qu'elles voulaient, puis il proposa que l'impôt fût payé par tous selon leurs revenus, et que les droits féodaux pussent être rachetés. Il demanda aussi que les corvées, la mainmorte et les servitudes personnelles fussent détruites sans rachat.",
+        "Aussitôt, un duc alla plus loin. Il comptait parmi les plus riches seigneurs de France, et il reconnut que le peuple tout entier formait une sorte de ligue pour détruire les châteaux, et que cette révolte, quoique coupable, pouvait trouver son excuse dans les vexations dont il était la victime.",
+        "Une joie inexprimable saisit la salle. Les députés du club breton avaient préparé la scène la veille, mais personne n'avait prévu la suite."
+      ]
+    },
+    {
+      "titre": "La nuit où les députés renoncent à tout, et où Liancourt demande une médaille",
+      "paragraphes": [
+        "Un député breton évoqua ces vieux titres qui obligeaient des hommes à battre les étangs la nuit, pour que les grenouilles ne réveillent pas le seigneur, et il proposa un bûcher pour ces infâmes parchemins. L'enthousiasme saisit toutes les âmes, et toute la noblesse suivit. Un évêque abandonna son droit de chasse, et des curés offrirent l'argent qu'ils touchaient pour les baptêmes et les enterrements.",
+        "Puis vinrent les provinces, comme la Bretagne, la Provence et le Dauphiné, et les villes suivirent. Dans la salle éclairée aux lustres, les députés se bousculaient sur les marches pour déposer leurs renonciations.",
+        "Dans cette cohue, Liancourt proposa de frapper une médaille pour que personne n'oublie l'union sincère de tous les ordres et l'abandon de tous les privilèges. L'Assemblée accepta et le chargea de surveiller la fabrication.",
+        "Un autre député demanda de proclamer Louis XVI restaurateur de la liberté française, et la salle cria vive le roi pendant un quart d'heure. La séance se prolongea bien avant dans la nuit, au-delà de minuit, puis le président relut la liste des sacrifices, et tout fut voté à l'unanimité."
+      ]
+    },
+    {
+      "titre": "Le décret du 11 août fait racheter les droits, et le duc de Liancourt doit fuir",
+      "paragraphes": [
+        "Du 5 au 11 août, les députés transformèrent ces promesses en décret, et le texte s'ouvrit sur une phrase restée célèbre : « L'Assemblée nationale détruit entièrement le régime féodal ». La suite était plus prudente. Seuls la mainmorte et la servitude personnelle disparaissaient sans indemnité, et tous les autres droits étaient déclarés rachetables, ce qui voulait dire que le paysan devrait payer pour s'en libérer.",
+        "Le décret gardait aussi la médaille de Liancourt. Certains se moquaient de ces députés qui se décernaient eux-mêmes une médaille, qu'ils auraient voulue offerte par les provinces.",
+        "Le 26 août, la Déclaration des droits de l'homme affirma que les hommes naissent et demeurent libres et égaux en droits, mais racheter coûtait cher aux paysans, et les derniers droits seigneuriaux ne tombèrent sans indemnité qu'en 1793.",
+        "Liancourt, resté fidèle au roi constitutionnel, dut fuir après la chute de la monarchie, le 10 août 1792. Il passa en Angleterre, puis aux États-Unis, et il ne rentra en France que sous Napoléon. Son école d’orphelins de soldats devint l’ancêtre des Arts et Métiers, et il mourut en 1827, à quatre-vingts ans. Emportée par le cours des événements, sa médaille semble être restée sans suite, mais la nuit qu’elle devait rappeler est demeurée dans toutes les mémoires."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Le récit de la séance vient des Archives parlementaires, recueil publié au XIXe siècle qui reprend les procès-verbaux de 1789. C'est un compte rendu collectif et enthousiaste, écrit sur le moment : il résume beaucoup de discours et ne nomme pas toujours les orateurs.",
+        "Le portrait de Liancourt sur ses terres vient d'Arthur Young, témoin direct et ami du duc, donc bienveillant. Le texte du décret vient d'une édition imprimée en 1789, commentée par un auteur anonyme hostile à certaines décisions.",
+        "La légende veut que Liancourt ait réveillé Louis XVI pour lui annoncer la prise de la Bastille. « C'est une révolte ? » aurait demandé le roi, et le duc aurait répondu : « Non, Sire, c'est une révolution ». Ce mot n'apparaît dans aucun de ces documents. Les deux semaines de présidence de Liancourt sont attestées, mais son rôle exact dans la préparation de la nuit du 4 août n'est pas documenté."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+        "– Le dialogue « Non, Sire, c'est une révolution » est une légende. Ce qui est supposé : l'échange n'a pas eu lieu tel quel. Raisonnement : la phrase est trop parfaite pour un réveil en pleine crise, et elle n'a pas de témoin. Appui : son absence de tous les comptes rendus de l'Assemblée.\n– Liancourt est un témoin, non un organisateur de la nuit. Ce qui est supposé : son rôle avant la séance. Raisonnement : président jusqu'au 3 août, il lisait les lettres des provinces et voyait le roi chaque jour, donc il mesurait le danger. Appui : les deux semaines de présidence attestées, et la médaille, seule initiative qu'on lui prête.\n– La séance a dépassé minuit. Ce qui est supposé : l'heure de la fin. Raisonnement : un compte rendu qui parle de « bien avant dans la nuit » ne peut parler d'une séance close avant minuit. Appui : l'ouverture vers huit heures du soir et le nom de « nuit du 4 au 5 août ».\n– Les citations rendent fidèlement le sens des interventions. Ce qui est supposé : l'exactitude du texte cité. Raisonnement : la lecture automatique abîme les mots mais pas les phrases entières, et le recoupement permet de les rétablir. Appui : la comparaison des passages avec le sens général du compte rendu.\n– La visite d'Arthur Young date de 1787. Ce qui est supposé : l'année de sa visite. Raisonnement : son voyage couvre 1787 à 1789 et il décrit un village calme. Appui : l'ordre de son journal, et l'absence de toute trace de la Révolution dans sa description.\n– Les repères généraux sont des connaissances d'histoire de France. Ce qui est supposé : leur exactitude. Raisonnement : ce sont des faits largement admis, que le récit utilise pour situer la nuit du 4 août. Appui : leur cohérence avec les faits attestés par les séances.\n– La médaille est restée sans suite. Ce qui est supposé : l'abandon du projet. Raisonnement : les semaines suivantes sont prises par le décret, la Déclaration des droits et les troubles. Appui : le vote de la médaille, et l'absence de toute trace de sa fabrication dans les textes lus.\n– Le club breton a préparé la scène. Ce qui est supposé : une concertation de députés avant la séance. Raisonnement : un programme proposé, puis renchéri dans le bon ordre, suppose une entente préalable. Appui : l'enchaînement du vicomte, du duc et du député breton."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Archives parlementaires de 1787 à 1860, 1re série, t. VIII (5 mai-15 septembre 1789) : séances du 15 juillet et du 4 août 1789 au soir",
+      "auteur": "Assemblée nationale constituante (procès-verbaux et comptes rendus de presse), éd. J. Mavidal et E. Laurent",
+      "date": "1789 (éd. 1875)",
+      "bibliotheque": "Gallica, BnF",
+      "cote": "bpt6k495230, f. 304, 315, 317, 403-404, 411-418",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k495230/f411.item"
+    },
+    {
+      "titre": "Travels during the years 1787, 1788, & 1789 (2e éd.)",
+      "auteur": "Arthur Young",
+      "date": "1792-1794",
+      "bibliotheque": "Internet Archive",
+      "cote": "gri_33125008539633",
+      "langue": "anglais",
+      "url": "https://archive.org/details/gri_33125008539633"
+    },
+    {
+      "titre": "Décrets des 4, 6, 7, 8 et 11 août 1789 (avec réflexions d'un commentateur anonyme)",
+      "auteur": "Assemblée nationale constituante",
+      "date": "1789",
+      "bibliotheque": "Wikisource",
+      "cote": "Décrets du 4 aout 1789/Texte entier",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/D%C3%A9crets_du_4_aout_1789"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Le dialogue « C'est une révolte ? » / « Non, Sire, c'est une révolution » a-t-il vraiment eu lieu ?",
+      "reponse": "Très probablement pas dans ces termes. La formule est trop brillante pour une conversation de réveil, elle est rapportée sans témoin, et aucun compte rendu de l'Assemblée ne la contient. Elle ressemble à ces mots d'esprit que l'on prête après coup aux grands moments. Le récit la donne donc comme une légende.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quel rôle Liancourt a-t-il joué dans la préparation de la séance du 4 août ?",
+      "reponse": "Sans doute un rôle de témoin attentif plus que d'organisateur. Président jusqu'au 3 août, il lisait chaque jour les lettres de provinces et voyait le roi tous les jours : il savait mieux que quiconque la gravité de la situation. Noble réformateur, il pouvait souhaiter des concessions. Rien n'indique pourtant qu'il ait pris part aux préparatifs du club breton, et la seule initiative qu'on lui attribue ce soir-là est la médaille.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Qui sont les orateurs de la nuit, et à quelle heure la séance s'achève-t-elle ?",
+      "reponse": "Le compte rendu résume les interventions et désigne les orateurs par leur rang (un vicomte, un duc, un député breton) plutôt que par leur nom. La séance s'ouvre vers huit heures et dure « bien avant dans la nuit » : elle dépasse donc minuit, ce que confirme le nom donné à cette séance, la nuit du 4 au 5 août.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les citations tirées des comptes rendus de l'Assemblée sont-elles exactes à la lettre ?",
+      "reponse": "Pour le sens, oui. Le texte numérisé est abîmé par la lecture automatique, et chaque passage a été recoupé avant d'être cité, avec une graphie corrigée. Les mots peuvent donc différer légèrement de l'original imprimé, mais l'idée et les tournures essentielles sont celles des séances.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quand l'agronome Arthur Young a-t-il visité la fabrique et l'école de Liancourt ?",
+      "reponse": "Probablement en 1787. Son récit de voyage couvre les années 1787 à 1789 et décrit un village paisible, sans trace de la Révolution : la visite précède donc l'été de 1789. Les jours précis n'ont pas été vérifiés page par page.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Sur quoi reposent les repères généraux du récit (huit Français sur dix paysans, Grande Peur, abolition de 1793, exil de Liancourt, lien avec les Arts et Métiers) ?",
+      "reponse": "Ce sont des connaissances courantes d'histoire de France, non tirées des comptes rendus de la nuit. Le récit les tient pour acquis, les chiffres comme « huit sur dix » restant des ordres de grandeur. Ils servent seulement à faire comprendre les faits de 1789.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Que devient la médaille votée pendant la nuit du 4 août ?",
+      "reponse": "Elle semble n'avoir eu aucune suite. L'Assemblée charge Liancourt d'en surveiller la fabrication, mais les semaines suivantes sont absorbées par le décret, la Déclaration des droits et les troubles. Une médaille que certains jugeaient déplacée pouvait vite passer au second plan.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Le club breton a-t-il vraiment préparé la scène du 4 août ?",
+      "reponse": "Probablement oui. La séquence est trop bien ordonnée pour être un hasard : un jeune noble propose un programme, un grand seigneur renchérit, la salle s'enflamme. Cette mise en scène suppose une concertation de députés qui voulaient désamorcer les campagnes, mais personne n'avait prévu l'ampleur de l'élan qui a suivi.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Nuit du 4 août 1789 : à Versailles, nobles et clergé renoncent à leurs privilèges. Le duc de Liancourt, ex-président de l'Assemblée, demande une médaille pour « éterniser » la nuit. Le décret détruit « entièrement le régime féodal ».",
+  "tweetEn": "🏛️ HISTORY | On the night of Aug. 4, 1789, French nobles and clergy gave up their privileges one after another. The Duke of Liancourt, who had chaired the Assembly until August 3, asked for a medal to mark it. The decree ended the feudal regime, on paper.",
+  "tweetLong": "En 1789, huit Français sur dix sont des paysans.\n\n━━━━━━━━━━\n\nLE DÉCOR\n\nLe paysan paie trois fois : l'impôt au roi, la dîme à l'Église, et des droits à son seigneur. Ces droits « féodaux » sont notés dans les terriers du château.\n\n━━━━━━━━━━\n\nL'ÉTÉ DE LA PEUR\n\nLe 14 juillet, Paris prend la Bastille. Une rumeur court : des brigands payés par les nobles viendraient couper les blés. C'est la Grande Peur.\n\nLes paysans attaquent les châteaux et brûlent les terriers.\n\n━━━━━━━━━━\n\nLE DUC\n\nLiancourt approche Louis XVI tous les jours. Il fait aussi travailler les pauvres de son village.\n\nLe 18 juillet, l'Assemblée l'élit président. Il le restera jusqu'au 3 août, quand un député breton le remplace.\n\n━━━━━━━━━━\n\nLE 4 AOÛT\n\nUn jeune vicomte demande comment calmer les campagnes sans savoir ce qu'elles veulent. Un duc, l'un des plus riches seigneurs de France, admet que « le peuple tout entier forme une espèce de ligue pour détruire les châteaux ».\n\nSelon les historiens, le club breton avait préparé la scène. Personne n'avait prévu la suite.\n\n━━━━━━━━━━\n\nLA NUIT DES SACRIFICES\n\nUn député breton veut un bûcher pour « ces infâmes parchemins ». L'évêque abandonne son droit de chasse. La noblesse suit, puis les provinces, de la Bretagne au Dauphiné.\n\n━━━━━━━━━━\n\nLA MÉDAILLE\n\nLiancourt demande une médaille « pour éterniser la mémoire de l'union sincère de tous les ordres ». L'Assemblée accepte et la fait fabriquer.\n\n━━━━━━━━━━\n\nLE DÉCRET\n\n« L'Assemblée nationale détruit entièrement le régime féodal. » Mais seuls la mainmorte et la servitude personnelle disparaissent sans indemnité. Le reste est rachetable.\n\n━━━━━━━━━━\n\nCE QUI A CHANGÉ\n\nLe 26 août, la Déclaration affirme que les hommes naissent « libres et égaux en droits ». Liancourt, fidèle au roi constitutionnel, doit fuir en 1792, quand la monarchie tombe. Il meurt en 1827, à quatre-vingts ans.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nLe procès-verbal, repris dans les Archives parlementaires, est collectif et enthousiaste. Arthur Young, témoin et ami du duc, n'est pas neutre. Le mot « Non, Sire, c'est une révolution » n'apparaît dans aucun document lu.",
+  "tweetLongEn": "In 1789, eight out of ten French people were peasants.\n\n━━━━━━━━━━\n\nTHE SETTING\n\nA peasant paid three times: taxes to the king, the tithe to the Church, dues to his lord. Those feudal dues were written in old ledgers kept at the château.\n\n━━━━━━━━━━\n\nA SUMMER OF FEAR\n\nOn July 14 Paris stormed the Bastille. In the countryside a rumor spread: brigands paid by the nobles were coming to cut the wheat. The Great Fear.\n\nPeasants attacked châteaux and burned the ledgers.\n\n━━━━━━━━━━\n\nTHE DUKE\n\nLiancourt saw Louis XVI every day. He also employed the poor of his village in a linen workshop.\n\nOn July 18 the Assembly elected him president. He held the chair until August 3.\n\n━━━━━━━━━━\n\nAUGUST 4\n\nA young viscount asked how to calm the countryside without knowing what it wanted. A duke, one of France's richest lords, admitted that the whole people had formed \"a kind of league to destroy the châteaux.\"\n\nAccording to historians, the Breton Club had prepared the scene. Nobody foresaw what came next.\n\n━━━━━━━━━━\n\nA NIGHT OF SACRIFICES\n\nA Breton deputy wanted a bonfire for \"those infamous parchments.\" The bishop gave up his hunting rights. The nobility followed, then the provinces.\n\n━━━━━━━━━━\n\nTHE MEDAL\n\nLiancourt proposed a medal \"to immortalize the sincere union of all the orders.\" The Assembly agreed.\n\n━━━━━━━━━━\n\nTHE DECREE\n\n\"The National Assembly entirely destroys the feudal regime.\" But only serfdom and personal servitude vanished without compensation. The rest was redeemable.\n\n━━━━━━━━━━\n\nWHAT CHANGED\n\nOn August 26 the Declaration said men \"are born and remain free and equal in rights.\" Liancourt, loyal to the king, fled in 1792. He died in 1827.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nThe minutes, reprinted in the Archives parlementaires, are collective and euphoric. Arthur Young, an eyewitness and the duke's friend, is not neutral. The line \"No, Sire, it is a revolution\" appears in no document read."
 }

@@ -1,207 +1,211 @@
 {
- "id": "elvire-popesco",
- "titre": "Elvire Popesco, l’accent qui conquit Paris",
- "chapeau": "En décembre 1923, une vedette de Bucarest inconnue des Parisiens joue pour la première fois en français. Après trois semaines de répétitions et une première repoussée, c'est un triomphe. Le récit des débuts d'Elvire Popesco, d'après le journal de théâtre qui les a suivis de près.",
- "annee": 1923,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg/960px-Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg",
-  "page": "https://commons.wikimedia.org/wiki/File:Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg",
-  "credit": "Charles Gesmar (1900-1928), affiche « Elvire Popesco », 1925, impr. H. Chachoin, BnF (btv1b90109725), via Wikimedia Commons",
-  "licence": "Domaine public (auteur mort en 1928)",
-  "alt": "Affiche de 1925 : une femme rousse aux joues fardées, en robe noire, manteau brodé de perles et col de fourrure, sur fond rouge, au-dessus du nom Elvire Popesco en lettres vertes."
- },
- "methode": "Les faits du récit viennent de neuf numéros du quotidien parisien Comœdia, lus en texte intégral sur Gallica via l'outil archives.js : la tournée roumaine de juin 1923, l'arrivée et les répétitions de novembre-décembre 1923, le compte rendu de Ma cousine de Varsovie, puis la critique de Tovaritch en octobre 1933. Le contexte général (Années folles, Grande Roumanie, émigration russe, dates de vie de Popesco) relève des ouvrages de référence.",
- "sections": [
-  {
-   "titre": "À Paris, un critique prend Elvire Popesco pour une Parisienne",
-   "paragraphes": [
-    "À Bucarest, la bonne société parlait français, et l’on surnommait la ville le petit Paris. Elvire Popesco, actrice, y dirigeait le Petit Théâtre, où l’on jouait en roumain les comédies françaises du moment. Avant de jouer en français, elle tenta pourtant une première sortie à Paris : en juin 1923, sa troupe donna trois soirs de suite, au théâtre de l’Œuvre, une pièce roumaine, La Passion rouge, de Mihail Sorbul, un drame sur les ravages de l’amour.",
-    "Le spectacle était en roumain, et un critique avoua son ignorance totale de la langue, mais il trouva le jeu assez vivant pour suivre l’intrigue. Quatre jours plus tard, un autre critique, Gabriel Boissy, alla plus loin : si ces acteurs avaient parlé français, ils auraient paru français, et Elvire Popesco aurait été une Parisienne accomplie. La formule allait lui ouvrir une porte."
-   ]
+  "id": "elvire-popesco",
+  "titre": "Elvire Popesco, l’accent qui conquit Paris",
+  "chapeau": "En décembre 1923, une vedette de Bucarest inconnue des Parisiens joue pour la première fois en français. Après trois semaines de répétitions et une première repoussée, c'est un triomphe. Le journal de théâtre Comœdia suit de près les débuts d'Elvire Popesco.",
+  "annee": 1923,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/37/Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg/960px-Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg",
+    "page": "https://commons.wikimedia.org/wiki/File:Elvire_Popesco_-_affiche_-_C._Gesmar_-_btv1b90109725.jpg",
+    "credit": "Charles Gesmar (1900-1928), affiche « Elvire Popesco », 1925, impr. H. Chachoin, BnF (btv1b90109725), via Wikimedia Commons",
+    "licence": "Domaine public (auteur mort en 1928)",
+    "alt": "Affiche de 1925 : une femme rousse aux joues fardées, en robe noire, manteau brodé de perles et col de fourrure, sur fond rouge, au-dessus du nom Elvire Popesco en lettres vertes."
   },
-  {
-   "titre": "Louis Verneuil exige une étrangère pour sa nouvelle pièce",
-   "paragraphes": [
-    "Cinq ans après la guerre, le théâtre était à Paris le grand divertissement du soir. Louis Verneuil, trente ans, y écrivait des comédies à la chaîne, et elles marchaient. Les critiques les jugeaient faciles, et il leur répondait en montrant ses chiffres de recettes.",
-    "Pour sa nouvelle pièce, Ma cousine de Varsovie, dont l’héroïne, Sonia, venait de l’Est, Verneuil avait besoin d’une actrice étrangère. Le Théâtre Michel, une petite salle près de la Madeleine, devait la monter à la rentrée de 1923. Tenir un faux accent pendant trois actes était très difficile pour une actrice française, et les directeurs préféraient une vraie étrangère. Robert de Flers, auteur célèbre qui avait longtemps séjourné en Roumanie, leur indiqua Elvire Popesco. Verneuil s’entêta : ce serait elle ou personne, et il préféra repousser la pièce de plusieurs mois."
-   ]
-  },
-  {
-   "titre": "Elvire Popesco prend l’Orient-Express pour jouer en français",
-   "paragraphes": [
-    "Elvire Popesco jouait encore à Bucarest jusqu’au 24 novembre, dans une comédie française, Un homme en habit. Le dimanche suivant, elle monta dans l’Orient-Express, et elle arriva à Paris dans ce même train, à la gare de l’Est, un mercredi de la fin de novembre 1923, après plus de trois jours de voyage. Un auteur de théâtre à la mode l’attendait sur le quai. À l’hôtel, elle ouvrit aussitôt le texte qu’elle devait jouer dans trois semaines, écrit dans une langue qui n’était pas la sienne.",
-    "Dès le lendemain, elle répéta avec ses trois partenaires. La pièce n’avait que quatre rôles, sans domestiques ni figurants : si elle échouait, rien ne cacherait l’échec. Les rares témoins de ces répétitions furent émerveillés par sa beauté, sa grâce, son esprit, et par son délicieux accent, si personnel. Verneuil, interrogé pendant une répétition, jouait la modestie : si la pièce triomphait, disait-il, elle le devrait plus à l’interprète qu’à lui, car c’était une comédie légère, où le rire naissait des caractères.",
-    "Puis survint un accroc. Le 20 décembre, la première fut repoussée, parce que Popesco était indisposée, épuisée par trois semaines de travail dans une langue qui n’était pas la sienne. La répétition générale eut lieu peu avant Noël, devant la critique et le Tout-Paris, la haute société parisienne."
-   ]
-  },
-  {
-   "titre": "Le soir du triomphe, Paris applaudit la cousine de Varsovie",
-   "paragraphes": [
-    "L’intrigue était simple. Un mari d’affaires venait passer des vacances près de Saumur, et il gênait sa femme et l’amant de celle-ci. Puis arrivait la cousine de Varsovie, une veuve richissime qui avait fait le tour du monde et des hommes. La femme lui demandait de séduire le mari, pour l’occuper, et le mari lui demandait de séduire l’amant, pour l’éloigner. Sonia tranchait à pile ou face avec une assiette, qui se brisait sans retomber d’un côté, et elle décidait alors de jouer les deux. À la fin, elle tombait vraiment amoureuse de l’amant, qui retournait à sa maîtresse, et Sonia repartait seule, en étouffant un sanglot.",
-    "Un critique trouva le premier acte excellent, et les autres plus laborieux, mais le jeu des acteurs faisait illusion, et il conclut que tout Paris irait applaudir Popesco. Le pronostic se confirma. Le 28 décembre, on put lire que, depuis la veille, « une grande comédienne s’est révélée au public parisien », et les jours suivants on parla de triomphe."
-   ]
-  },
-  {
-   "titre": "Dix ans plus tard, Elvire Popesco joue une grande-duchesse en tablier",
-   "paragraphes": [
-    "Elvire Popesco ne repartit pas. Elle resta à Paris, où elle jouerait pendant des décennies, toujours avec cet accent qu’elle ne perdrait jamais. En octobre 1933, au Théâtre de Paris, elle joua dans Tovaritch, de Jacques Deval, dont le titre russe veut dire camarade. Elle y incarnait une grande-duchesse, nièce du dernier tsar, exilée à Paris avec son mari. Le couple vivait dans la misère, alors que le mari gardait à la Banque de France quatre milliards confiés par le tsar avant la révolution, et qu’il refusait d’y toucher. Pour survivre, la grande-duchesse et le général se plaçaient comme femme de chambre et maître d’hôtel chez un banquier.",
-    "La pièce faisait écho à l’actualité : en 1930, un général russe exilé avait été enlevé à Paris par des agents soviétiques. Popesco et son partenaire portaient même, par leur jeu, le dernier tableau, le plus fragile.",
-    "Elvire Popesco, née vers 1894, mourut à Paris en 1993, à quatre-vingt-dix-huit ans. Pendant soixante-dix ans, elle avait été pour les Français la grande actrice étrangère du boulevard. Son accent roumain était devenu sa signature, et la formule de Boissy, en 1923, lui allait toujours : une étrangère qu’on prenait pour une Parisienne accomplie."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Presque tout ce récit vient de Comœdia, le grand quotidien parisien des spectacles, lu dans ses numéros de juin, novembre et décembre 1923, puis d'octobre 1933. Ce sont des témoins directs : les journalistes assistent aux répétitions et aux premières.",
-    "Mais ce sont aussi des témoins intéressés. Comœdia vit en partie de la publicité des théâtres, et certains textes enthousiastes ressemblent à des annonces. Seules les critiques signées, comme celle de Gabriel Boissy, jugent vraiment.",
-    "Les dates de naissance et de mort de Popesco relèvent des ouvrages de référence, pas de ces journaux.",
-    "Ce que le récit ne détaille pas : La Passion rouge fut donnée du 15 au 17 juin 1923, et le premier critique avoua son « ignorance hélas totale » de la langue ; Boissy écrivit que Popesco serait « une Parisienne accomplie » ; Popesco arriva à trois heures de l’après-midi ; les témoins des répétitions vantaient « son délicieux accent si personnel » ; la répétition générale eut lieu vers le 22 ou le 23 décembre ; le critique de la générale écrivit que le jeu des acteurs « fait illusion », et que « Tout Paris ira applaudir » Popesco."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Pour écrire ce récit, nous avons comblé certains trous par des déductions logiques. Les voici, avec le raisonnement qui y mène.\n– La générale vers le 22 ou le 23 décembre. Nous supposons cette date parce que la première est repoussée le 20 et qu’un compte rendu de la pièce paraît le 24.\n– L’« indisposition » due à l’épuisement. Nous supposons que Popesco est fatiguée après trois semaines de travail dans une langue qui n’est pas la sienne, le mot étant le terme poli qu’on emploie pour un malaise sans détail.\n– Des éloges de répétitions qui sont parfois de la publicité. Nous supposons que les louanges avant la première servent à promouvoir la pièce, mais que le triomphe est réel : les critiques signées et d’autres journaux le confirment.\n– Une naissance vers 1894 et une carrière qui dure. Nous la déduisons de sa mort en 1993, à quatre-vingt-dix-huit ans, et de ses soixante-dix ans de théâtre à Paris.\n– Robert de Flers plutôt que « de Fiers ». Nous supposons une erreur de lecture automatique d’un texte imprimé, car le personnage décrit, auteur célèbre qui a séjourné en Roumanie, correspond à Robert de Flers.\n– Trois semaines de répétitions. Nous les déduisons de l’arrivée à Paris, fin novembre, et de la générale, vers le 22 ou le 23 décembre."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Comœdia, 14 juin 1923 : répétition de La Passion rouge au théâtre de l'Œuvre",
-   "auteur": "Rédaction de Comœdia",
-   "date": "14 juin 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k76481350",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76481350/f1.item"
-  },
-  {
-   "titre": "Comœdia, 18 juin 1923 : critique de Gabriel Boissy sur la compagnie roumaine",
-   "auteur": "Rédaction de Comœdia",
-   "date": "18 juin 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k7648139n",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7648139n/f3.item"
-  },
-  {
-   "titre": "Comœdia, 15 novembre 1923 : « Mme Elvire Popesco va jouer au Théâtre Michel »",
-   "auteur": "Rédaction de Comœdia",
-   "date": "15 novembre 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k76471845",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76471845/f1.item"
-  },
-  {
-   "titre": "Comœdia, 3 décembre 1923 : arrivée par l'Orient-Express et répétitions",
-   "auteur": "Rédaction de Comœdia",
-   "date": "3 décembre 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k7647202n",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647202n/f2.item"
-  },
-  {
-   "titre": "Comœdia, 19 décembre 1923 : rôle de Robert de Flers et choix d'une actrice étrangère",
-   "auteur": "Rédaction de Comœdia",
-   "date": "19 décembre 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k7647218h",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647218h/f5.item"
-  },
-  {
-   "titre": "Comœdia, 20 décembre 1923 : première repoussée pour indisposition",
-   "auteur": "Rédaction de Comœdia",
-   "date": "20 décembre 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k7647219x",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647219x/f5.item"
-  },
-  {
-   "titre": "Comœdia, 23 décembre 1923 : entretien avec Louis Verneuil",
-   "auteur": "Rédaction de Comœdia",
-   "date": "23 décembre 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k7647222d",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647222d/f2.item"
-  },
-  {
-   "titre": "Comœdia, 24 décembre 1923 : compte rendu de Ma cousine de Varsovie",
-   "auteur": "Rédaction de Comœdia",
-   "date": "24 décembre 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k7647223t",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647223t/f1.item"
-  },
-  {
-   "titre": "Comœdia, 28 décembre 1923 : revue de presse citant Excelsior",
-   "auteur": "Rédaction de Comœdia",
-   "date": "28 décembre 1923",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k7647227g",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647227g/f5.item"
-  },
-  {
-   "titre": "Comœdia, 13 octobre 1933 : avant-première de Tovaritch",
-   "auteur": "Rédaction de Comœdia",
-   "date": "13 octobre 1933",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k76493016",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76493016/f2.item"
-  },
-  {
-   "titre": "Comœdia, 15 octobre 1933 : critique de Tovaritch",
-   "auteur": "Rédaction de Comœdia",
-   "date": "15 octobre 1933",
-   "bibliotheque": "Gallica (BnF)",
-   "cote": "bpt6k76493031",
-   "langue": "français",
-   "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76493031/f2.item"
-  }
- ],
- "inconnus": [
-  {
-   "question": "À quelle date exacte ont eu lieu la répétition générale et la première de Ma cousine de Varsovie ?",
-   "reponse": "La première, d’abord prévue, est repoussée le 20 décembre ; un compte rendu de la pièce paraît le 24. La générale, devant la critique, a donc lieu entre ces deux dates, vers le 22 ou le 23 décembre, avant la première publique qui suit dans les jours d’après. Le jour exact reste approximatif.",
-   "nature": "deduction"
-  },
-  {
-   "question": "De quoi Popesco était-elle « indisposée » le 20 décembre ?",
-   "reponse": "Le mot est vague et ne précise ni trac ni fatigue. Après trois semaines de répétitions dans une langue qui n’est pas la sienne, l’épuisement est l’explication la plus logique. Le mot « indisposée » est aussi celui qu’on emploie couramment pour ne pas détailler un malaise.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les textes enthousiastes de décembre 1923 sur Popesco sont-ils de vraies critiques ou des annonces publicitaires ?",
-   "reponse": "Ceux qui parlent des répétitions, avant que le public ait vu la pièce, louent « son délicieux accent si personnel » et sa beauté : ils ressemblent à des annonces plus qu’à des critiques. Mais le triomphe lui-même ne repose pas sur eux. Les critiques signées jugent la pièce, les autres journaux saluent « une grande comédienne », et Popesco joue ensuite pendant des décennies à Paris.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Quand Popesco est-elle née, et comment sa carrière se poursuit-elle après 1933 ?",
-   "reponse": "Elle meurt à Paris en 1993 à quatre-vingt-dix-huit ans : elle est donc née vers 1894. Elle joue ensuite à Paris pendant soixante-dix ans, d’abord avec les triomphes de 1923 et de 1933, puis jusqu’à la fin de sa vie. Le détail des pièces après 1933 ne se déduit pas.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Qui est « Robert de Fiers », cité dans l’un des textes lus ?",
-   "reponse": "Il s’agit de Robert de Flers, l’auteur dramatique célèbre qui a longtemps séjourné en Roumanie. La confusion entre « l » et « i » est une erreur courante quand un texte imprimé est lu par un logiciel de reconnaissance de caractères, et le rôle qu’on lui prête, indiquer une actrice roumaine, colle au personnage.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Combien de temps Popesco a-t-elle répété ?",
-   "reponse": "Elle arrive à Paris un mercredi de fin novembre 1923 et répète dès le lendemain. La générale a lieu vers le 22 ou le 23 décembre. Cela fait un peu plus de trois semaines de travail, ce qui s’accorde avec ses mots : elle ouvre le texte dès son arrivée en disant qu’elle doit le jouer dans trois semaines.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | Décembre 1923 : Elvire Popesco, vedette de Bucarest inconnue à Paris, joue pour la première fois en français dans Ma cousine de Varsovie. Trois semaines de répétitions, un accent assumé, et la presse salue « une grande comédienne ».",
- "tweetEn": "🏛️ HISTORY | December 1923: Elvire Popesco, a Bucharest star unknown in Paris, stepped off the Orient Express and three weeks later opened in a French comedy. Her thick Romanian accent became her trademark. Critics hailed \"a great actress.\"",
- "tweetLong": "JUIN 1923 : UNE TROUPE ROUMAINE JOUE À PARIS\n\nÀ Bucarest, la bonne société parle français, et l'on surnomme la ville « le petit Paris ». Popesco y dirige le Petit Théâtre. On y joue en roumain les comédies françaises du moment.\n\nAvant de jouer en français, elle tente une première sortie à Paris. Du 15 au 17 juin 1923, sa troupe donne au théâtre de l'Œuvre une pièce roumaine : La Passion rouge, de Mihail Sorbul, un drame sur les ravages de l'amour.\n\nLe spectacle est en roumain. Le journal de théâtre Comœdia avoue son « ignorance hélas totale » de la langue. Il trouve pourtant le jeu assez vivant pour suivre l'intrigue.\n\nQuatre jours plus tard, le critique Gabriel Boissy va plus loin. Si ces acteurs avaient parlé français, écrit-il, ils auraient paru français. Elvire Popesco serait « une Parisienne accomplie ». La formule va lui ouvrir une porte.\n\n━━━━━━━━━━\n\nUNE PIÈCE ÉCRITE POUR UNE ÉTRANGÈRE\n\nÀ Paris, cinq ans après la guerre, le théâtre est le grand divertissement du soir. Louis Verneuil, trente ans, écrit des comédies à la chaîne, et elles marchent. Les critiques le jugent facile. Il leur répond, raconte un journal, en montrant ses chiffres de recettes.\n\nVerneuil a besoin d'une actrice étrangère pour sa nouvelle pièce, Ma cousine de Varsovie. Son héroïne, Sonia, vient de l'Est. Le Théâtre Michel, petite salle près de la Madeleine, doit la monter à la rentrée de 1923.\n\nTenir un faux accent pendant trois actes est très difficile pour une actrice française. Les directeurs préfèrent une vraie étrangère, rapporte Comœdia. Robert de Flers, auteur célèbre qui a longtemps séjourné en Roumanie, leur indique Popesco.\n\nVerneuil s'entête : ce sera elle ou personne. Il préfère repousser la pièce de plusieurs mois. Popesco joue encore à Bucarest jusqu'au 24 novembre, dans une comédie française, Un homme en habit. Le dimanche suivant, elle monte dans l'Orient-Express.\n\nElle arrive à Paris dans ce même train, gare de l'Est, un mercredi de fin novembre 1923, à trois heures de l'après-midi, après plus de trois jours de train. Un auteur de théâtre à la mode l'attend sur le quai. À l'hôtel, elle ouvre aussitôt le texte qu'elle doit jouer dans trois semaines, écrit dans une langue qui n'est pas la sienne. Dès le lendemain, elle répète avec ses trois partenaires. La pièce n'a que quatre rôles, sans domestiques ni figurants : si elle échoue, rien ne cachera l'échec.\n\n━━━━━━━━━━\n\nTROIS SEMAINES POUR CONVAINCRE PARIS\n\nComœdia suit les répétitions de près. Les rares témoins, écrit le journal, sont émerveillés par sa beauté, sa grâce, son esprit, et par « son délicieux accent si personnel ».\n\nVerneuil, interrogé pendant une répétition, joue la modestie. Si la pièce triomphe, dit-il, elle le devra plus à l'interprète qu'à lui. Il la décrit comme une comédie légère, où le rire naît des caractères.\n\nPuis survient un accroc. Le 20 décembre, la première est repoussée : Popesco est « indisposée ». Le journal ne précise ni le trac ni la fatigue.\n\nPeu avant Noël a lieu la répétition générale : une représentation devant la critique et le Tout-Paris, c'est-à-dire la haute société parisienne.\n\n━━━━━━━━━━\n\nLE SOIR DU TRIOMPHE\n\nLe 24 décembre, Comœdia raconte la pièce. Un mari d'affaires vient passer des vacances près de Saumur, et il gêne sa femme et l'amant de celle-ci. Puis arrive la cousine de Varsovie, une veuve richissime qui a fait le tour du monde et des hommes.\n\nLa femme lui demande de séduire le mari, pour l'occuper. Le mari lui demande de séduire l'amant, pour l'éloigner. Sonia tranche à pile ou face avec une assiette, qui se brise sans retomber d'un côté. Elle décide alors de jouer les deux.\n\nÀ la fin, elle tombe vraiment amoureuse de l'amant, qui retourne à sa maîtresse. Sonia repart seule, en étouffant un sanglot.\n\nLe critique trouve le premier acte excellent, et les autres plus laborieux. Mais le jeu des acteurs, écrit-il, « fait illusion ». Sa conclusion : « Tout Paris ira applaudir » Popesco.\n\nLe pronostic se confirme. Le 28 décembre, Comœdia cite le quotidien Excelsior : depuis la veille, « une grande comédienne s'est révélée au public parisien ». Les jours suivants, le journal parle de « triomphe ».\n\n━━━━━━━━━━\n\nDIX ANS PLUS TARD : LA GRANDE-DUCHESSE EN TABLIER\n\nPopesco ne repart pas. Elle reste à Paris, où elle jouera pendant des décennies, toujours avec cet accent qu'elle ne perdra jamais.\n\nEn octobre 1933, elle joue au Théâtre de Paris dans Tovaritch, de Jacques Deval. Le mot russe veut dire « camarade ». Elle y incarne une grande-duchesse, nièce du dernier tsar, exilée à Paris avec son mari.\n\nLe couple vit dans la misère. Pourtant, le mari garde à la Banque de France quatre milliards confiés par le tsar avant la révolution. Il refuse d'y toucher. Pour survivre, la grande-duchesse et le général se placent comme femme de chambre et maître d'hôtel chez un banquier.\n\nLa pièce fait écho à l'actualité : en 1930, un général russe exilé avait été enlevé à Paris par des agents soviétiques. Selon le critique de Comœdia, Popesco et son partenaire élèvent même le dernier tableau, le plus fragile.\n\n━━━━━━━━━━\n\nSOIXANTE-DIX ANS DE THÉÂTRE À PARIS\n\nElvire Popesco est morte à Paris en 1993, à quatre-vingt-dix-huit ans. Pendant soixante-dix ans, elle a été pour les Français la grande actrice étrangère du boulevard.\n\nSon accent roumain est devenu sa signature. La formule de Boissy, en 1923, lui va toujours : une étrangère qu'on prenait pour une Parisienne accomplie.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nPresque tout ce récit vient de Comœdia, le grand quotidien parisien des spectacles, lu dans ses numéros de juin, novembre et décembre 1923, puis d'octobre 1933. Ce sont des témoins directs : les journalistes assistent aux répétitions et aux premières.\n\nMais ce sont aussi des témoins intéressés. Comœdia vit en partie de la publicité des théâtres, et certains textes enthousiastes ressemblent à des annonces. Seules les critiques signées, comme celle de Gabriel Boissy, jugent vraiment.\n\nLes dates de naissance et de mort de Popesco relèvent des ouvrages de référence, pas de ces journaux.\n\nSources : Comœdia, juin, novembre et décembre 1923, octobre 1933 (Gallica, BnF).\nImage : affiche de Charles Gesmar, 1925 (BnF, domaine public).",
- "tweetLongEn": "JUNE 1923: A ROMANIAN TROUPE PLAYS IN PARIS\n\nIn Bucharest, polite society speaks French, and the city is nicknamed “Little Paris.” Popesco runs the Little Theatre there, where the latest French comedies are performed in Romanian.\n\nBefore performing in French, she makes a first attempt in Paris. From June 15 to 17, 1923, her company stages a Romanian play at the Théâtre de l'Œuvre: The Red Passion by Mihail Sorbul, a drama about the ravages of love.\n\nThe show is in Romanian. The theater daily Comœdia admits its “sadly total ignorance” of the language. Yet it finds the acting lively enough to follow the plot.\n\nFour days later, the critic Gabriel Boissy goes further. If these actors had spoken French, he writes, they would have sounded French. Elvire Popesco would be “an accomplished Parisienne.” The phrase will open a door for her.\n\n━━━━━━━━━━\n\nA PLAY WRITTEN FOR A FOREIGNER\n\nIn Paris, five years after the war, theater is the great evening entertainment. Louis Verneuil, thirty, churns out comedies by the dozen, and they sell. Critics find his plays facile. He answers, a newspaper reports, by showing his box-office receipts.\n\nVerneuil needs a foreign actress for his new play, My Cousin from Warsaw. Its heroine, Sonia, comes from the East. The Théâtre Michel, a small house near the Madeleine, is to stage it for the autumn season of 1923.\n\nHolding a fake accent through three acts is very hard for a French actress. The managers prefer a real foreigner, Comœdia reports. Robert de Flers, a famous playwright who lived for a long time in Romania, points them to Popesco.\n\nVerneuil will not budge: it is her or nobody. He prefers to postpone the play by several months. Popesco is still playing in Bucharest until November 24, in a French comedy, Un homme en habit. The following Sunday, she boards the Orient Express.\n\nShe reaches Paris on that same train, at the Gare de l'Est, on a Wednesday at the end of November 1923, at three in the afternoon, after more than three days on the train. A fashionable playwright is waiting for her on the platform. At the hotel she immediately opens the text she must perform in three weeks, written in a language that is not her own. The next day she is rehearsing with her three co-stars. The play has only four roles, with no servants or extras: if she fails, nothing will hide the failure.\n\n━━━━━━━━━━\n\nTHREE WEEKS TO WIN OVER PARIS\n\nComœdia follows the rehearsals closely. The few witnesses, the paper writes, are dazzled by her beauty, her grace, her wit, and by her “delightful, very personal accent.”\n\nVerneuil, asked during a rehearsal, plays the modest man. If the play is a hit, he says, the credit will go more to the actress than to him. He describes a light comedy where the laughs come from character.\n\nThen comes a setback. On December 20, the opening is postponed: Popesco is “indisposed.” The paper specifies neither stage fright nor exhaustion.\n\nShortly before Christmas comes the dress rehearsal: a performance before the critics and Tout-Paris, the Parisian high society.\n\n━━━━━━━━━━\n\nTHE NIGHT OF TRIUMPH\n\nOn December 24, Comœdia tells the story of the play. A businessman comes to spend a holiday near Saumur, and he gets in the way of his wife and her lover. Then the cousin from Warsaw arrives, a fabulously rich widow who has been around the world and its men.\n\nThe wife asks her to seduce the husband, to keep him busy. The husband asks her to seduce the lover, to get rid of him. Sonia settles it by tossing a plate for heads or tails; it shatters without landing either way. She decides to play both.\n\nIn the end, she truly falls for the lover, who goes back to his mistress. Sonia leaves alone, choking back a sob.\n\nThe critic finds the first act excellent and the others more laboured. But the acting, he writes, “makes an illusion.” His verdict: “All Paris will come to applaud” Popesco.\n\nThe prediction comes true. On December 28, Comœdia quotes the daily Excelsior: since the day before, “a great actress has revealed herself to the Parisian public.” In the following days, the paper speaks of “triumph.”\n\n━━━━━━━━━━\n\nTEN YEARS LATER: THE GRAND DUCHESS IN AN APRON\n\nPopesco does not go home. She stays in Paris, where she will play for decades, always with the accent she will never lose.\n\nIn October 1933, she is at the Théâtre de Paris in Jacques Deval's Tovaritch. The Russian word means “comrade.” She plays a grand duchess, a niece of the last tsar, exiled in Paris with her husband.\n\nThe couple lives in poverty. Yet the husband keeps four billion in the Bank of France, entrusted by the tsar before the revolution. He refuses to touch it. To survive, the grand duchess and the general take jobs as a lady's maid and a butler for a banker.\n\nThe play echoes current events: in 1930, an exiled Russian general had been kidnapped in Paris by Soviet agents. According to Comœdia's critic, Popesco and her co-star even lift the last scene, the most fragile one.\n\n━━━━━━━━━━\n\nSEVENTY YEARS OF THEATER IN PARIS\n\nElvire Popesco died in Paris in 1993, aged ninety-eight. For seventy years she was the great foreign star of French boulevard theater.\n\nHer Romanian accent became her signature. Boissy's 1923 phrase still fits her: a foreigner people took for an accomplished Parisienne.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nAlmost all of this story comes from Comœdia, the Paris daily devoted to entertainment, read in its June, November and December 1923 issues and in October 1933. They are direct witnesses: its journalists attend rehearsals and opening nights.\n\nThey are also interested witnesses. Comœdia lives partly from theater advertising, and some enthusiastic pieces read like ads. Only the signed reviews, such as Gabriel Boissy's, really judge.\n\nPopesco's birth and death dates come from standard reference works, not from these newspapers.\n\nSources: Comœdia, June, November and December 1923, October 1933 (Gallica, BnF).\nImage: poster by Charles Gesmar, 1925 (BnF, public domain)."
+  "methode": "Les faits du récit viennent de neuf numéros du quotidien parisien Comœdia, lus en texte intégral sur Gallica via l'outil archives.js : la tournée roumaine de juin 1923, l'arrivée et les répétitions de novembre-décembre 1923, le compte rendu de Ma cousine de Varsovie, puis la critique de Tovaritch en octobre 1933. Le contexte général (Années folles, Grande Roumanie, émigration russe, dates de vie de Popesco) relève des ouvrages de référence.",
+  "sections": [
+    {
+      "titre": "À Paris, un critique prend Elvire Popesco pour une Parisienne",
+      "paragraphes": [
+        "À Bucarest, la bonne société parlait français, et l’on surnommait la ville le petit Paris. Elvire Popesco, actrice, y dirigeait le Petit Théâtre, où l’on jouait en roumain les comédies françaises du moment. Avant de jouer en français, elle tenta pourtant une première sortie à Paris. En juin 1923, sa troupe donna La Passion rouge au théâtre de l’Œuvre, trois soirs de suite. Cette pièce roumaine de Mihail Sorbul parlait des ravages de l’amour.",
+        "Le spectacle était en roumain, et un critique avoua son ignorance totale de la langue, mais il trouva le jeu assez vivant pour suivre l’intrigue. Quatre jours plus tard, un autre critique, Gabriel Boissy, alla plus loin. Si ces acteurs avaient parlé français, écrivit-il, ils auraient paru français, et Elvire Popesco aurait été une Parisienne accomplie. La formule allait lui ouvrir une porte."
+      ]
+    },
+    {
+      "titre": "Louis Verneuil exige une étrangère pour sa nouvelle pièce",
+      "paragraphes": [
+        "Cinq ans après la guerre, le théâtre était à Paris le grand divertissement du soir. Louis Verneuil, trente ans, y écrivait des comédies à la chaîne, et elles marchaient. Les critiques les jugeaient faciles, et il leur répondait en montrant ses chiffres de recettes.",
+        "Pour sa nouvelle pièce, Ma cousine de Varsovie, Verneuil avait besoin d’une actrice étrangère, car son héroïne, Sonia, venait de l’Est. Le Théâtre Michel devait la monter à la rentrée de 1923.",
+        "Tenir un faux accent pendant trois actes était très difficile pour une actrice française, et les directeurs préféraient une vraie étrangère. Robert de Flers, qui avait longtemps séjourné en Roumanie, leur indiqua Elvire Popesco. Verneuil s’entêta : ce serait elle ou personne. Il préféra repousser la pièce de plusieurs mois."
+      ]
+    },
+    {
+      "titre": "Elvire Popesco prend l’Orient-Express pour jouer en français",
+      "paragraphes": [
+        "Elvire Popesco joua à Bucarest jusqu’au 24 novembre, dans une comédie française, Un homme en habit. Le dimanche suivant, elle monta dans l’Orient-Express. Elle arriva à Paris, à la gare de l’Est, un mercredi de la fin de novembre 1923, après plus de trois jours de voyage, et un auteur de théâtre à la mode l’attendait sur le quai. À l’hôtel, elle ouvrit aussitôt le texte qu’elle devait jouer dans trois semaines, écrit dans une langue qui n’était pas la sienne.",
+        "Dès le lendemain, elle répéta avec ses trois partenaires. La pièce n’avait que quatre rôles, sans domestiques ni figurants, et en cas d’échec rien ne le cacherait. Les rares témoins de ces répétitions furent émerveillés par sa beauté, sa grâce, son esprit, et par son délicieux accent, si personnel.",
+        "Verneuil, interrogé pendant une répétition, jouait la modestie. Si la pièce triomphait, disait-il, elle le devrait plus à l’interprète qu’à lui, car c’était une comédie légère, où le rire naissait des caractères.",
+        "Puis survint un accroc. Le 20 décembre, la première fut repoussée, parce que Popesco était indisposée, épuisée par trois semaines de travail dans une langue qui n’était pas la sienne. Peu avant Noël, la répétition générale eut lieu devant la critique et le Tout-Paris."
+      ]
+    },
+    {
+      "titre": "Le soir du triomphe, Paris applaudit la cousine de Varsovie",
+      "paragraphes": [
+        "Dans Ma cousine de Varsovie, un mari d’affaires venait passer des vacances près de Saumur, et il gênait sa femme et l’amant de celle-ci. Puis arrivait la cousine de Varsovie, une veuve richissime qui avait fait le tour du monde et des hommes. La femme lui demandait de séduire le mari, pour l’occuper, et le mari lui demandait de séduire l’amant, pour l’éloigner.",
+        "La cousine, Sonia, tranchait à pile ou face avec une assiette, mais l’assiette se brisait sans retomber d’un côté, et elle décidait alors de jouer les deux. À la fin, elle tombait vraiment amoureuse de l’amant, qui retournait à sa maîtresse, et Sonia repartait seule, en étouffant un sanglot.",
+        "Après la générale, un critique trouva le premier acte excellent, et les autres plus laborieux, mais le jeu des acteurs faisait illusion, et il conclut que tout Paris irait applaudir Popesco. Le pronostic se confirma. Le 28 décembre, on put lire que, depuis la veille, « une grande comédienne s’est révélée au public parisien », et les jours suivants on parla de triomphe."
+      ]
+    },
+    {
+      "titre": "Dix ans plus tard, Elvire Popesco joue une grande-duchesse en tablier",
+      "paragraphes": [
+        "Elvire Popesco ne repartit pas. Elle resta à Paris, où elle jouerait pendant des décennies, toujours avec cet accent qu’elle ne perdrait jamais.",
+        "En octobre 1933, au Théâtre de Paris, elle joua dans Tovaritch, de Jacques Deval. Elle y incarnait une grande-duchesse, nièce du dernier tsar, exilée à Paris avec son mari, le général. Le couple vivait dans la misère, alors que le mari gardait à la Banque de France quatre milliards confiés par le tsar avant la révolution et refusait d’y toucher. Pour survivre, la grande-duchesse et le général se plaçaient comme femme de chambre et maître d’hôtel chez un banquier.",
+        "En 1930, un général russe exilé avait été enlevé à Paris par des agents soviétiques, et la pièce faisait écho à cette actualité. Popesco et son partenaire portaient même, par leur jeu, le dernier tableau, le plus fragile.",
+        "Elvire Popesco, née vers 1894, mourut à Paris en 1993, à quatre-vingt-dix-huit ans. Pendant soixante-dix ans, elle avait été pour les Français la grande actrice étrangère du boulevard. Son accent roumain était devenu sa signature, et la formule de Boissy, en 1923, lui allait toujours, celle d’une étrangère qu’on prenait pour une Parisienne accomplie."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Presque tout ce récit vient de Comœdia, le grand quotidien parisien des spectacles, lu dans ses numéros de juin, novembre et décembre 1923, puis d'octobre 1933. Ce sont des témoins directs, puisque les journalistes assistent aux répétitions et aux premières.",
+        "Mais ce sont aussi des témoins intéressés. Comœdia vit en partie de la publicité des théâtres, et certains textes enthousiastes ressemblent à des annonces. Seules les critiques signées, comme celle de Gabriel Boissy, jugent vraiment.",
+        "Les dates de naissance et de mort de Popesco relèvent des ouvrages de référence, pas de ces journaux.",
+        "Les journaux ne donnent pas la date de la répétition générale. Elle se situe vers le 22 ou le 23 décembre, entre le report du 20 et le compte rendu du 24."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Pour écrire ce récit, nous avons comblé certains trous par des déductions logiques. Les voici, avec le raisonnement qui y mène.\n– La générale vers le 22 ou le 23 décembre. Nous supposons cette date parce que la première est repoussée le 20 et qu’un compte rendu de la pièce paraît le 24.\n– L’« indisposition » due à l’épuisement. Nous supposons que Popesco est fatiguée après trois semaines de travail dans une langue qui n’est pas la sienne, le mot étant le terme poli qu’on emploie pour un malaise sans détail.\n– Des éloges de répétitions qui sont parfois de la publicité. Nous supposons que les louanges avant la première servent à promouvoir la pièce, mais que le triomphe est réel : les critiques signées et d’autres journaux le confirment.\n– Une naissance vers 1894 et une carrière qui dure. Nous la déduisons de sa mort en 1993, à quatre-vingt-dix-huit ans, et de ses soixante-dix ans de théâtre à Paris.\n– Robert de Flers plutôt que « de Fiers ». Nous supposons une erreur de lecture automatique d’un texte imprimé, car le personnage décrit, auteur célèbre qui a séjourné en Roumanie, correspond à Robert de Flers.\n– Trois semaines de répétitions. Nous les déduisons de l’arrivée à Paris, fin novembre, et de la générale, vers le 22 ou le 23 décembre."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Comœdia, 14 juin 1923 : répétition de La Passion rouge au théâtre de l'Œuvre",
+      "auteur": "Rédaction de Comœdia",
+      "date": "14 juin 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k76481350",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76481350/f1.item"
+    },
+    {
+      "titre": "Comœdia, 18 juin 1923 : critique de Gabriel Boissy sur la compagnie roumaine",
+      "auteur": "Rédaction de Comœdia",
+      "date": "18 juin 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k7648139n",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7648139n/f3.item"
+    },
+    {
+      "titre": "Comœdia, 15 novembre 1923 : « Mme Elvire Popesco va jouer au Théâtre Michel »",
+      "auteur": "Rédaction de Comœdia",
+      "date": "15 novembre 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k76471845",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76471845/f1.item"
+    },
+    {
+      "titre": "Comœdia, 3 décembre 1923 : arrivée par l'Orient-Express et répétitions",
+      "auteur": "Rédaction de Comœdia",
+      "date": "3 décembre 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k7647202n",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647202n/f2.item"
+    },
+    {
+      "titre": "Comœdia, 19 décembre 1923 : rôle de Robert de Flers et choix d'une actrice étrangère",
+      "auteur": "Rédaction de Comœdia",
+      "date": "19 décembre 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k7647218h",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647218h/f5.item"
+    },
+    {
+      "titre": "Comœdia, 20 décembre 1923 : première repoussée pour indisposition",
+      "auteur": "Rédaction de Comœdia",
+      "date": "20 décembre 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k7647219x",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647219x/f5.item"
+    },
+    {
+      "titre": "Comœdia, 23 décembre 1923 : entretien avec Louis Verneuil",
+      "auteur": "Rédaction de Comœdia",
+      "date": "23 décembre 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k7647222d",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647222d/f2.item"
+    },
+    {
+      "titre": "Comœdia, 24 décembre 1923 : compte rendu de Ma cousine de Varsovie",
+      "auteur": "Rédaction de Comœdia",
+      "date": "24 décembre 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k7647223t",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647223t/f1.item"
+    },
+    {
+      "titre": "Comœdia, 28 décembre 1923 : revue de presse citant Excelsior",
+      "auteur": "Rédaction de Comœdia",
+      "date": "28 décembre 1923",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k7647227g",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k7647227g/f5.item"
+    },
+    {
+      "titre": "Comœdia, 13 octobre 1933 : avant-première de Tovaritch",
+      "auteur": "Rédaction de Comœdia",
+      "date": "13 octobre 1933",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k76493016",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76493016/f2.item"
+    },
+    {
+      "titre": "Comœdia, 15 octobre 1933 : critique de Tovaritch",
+      "auteur": "Rédaction de Comœdia",
+      "date": "15 octobre 1933",
+      "bibliotheque": "Gallica (BnF)",
+      "cote": "bpt6k76493031",
+      "langue": "français",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k76493031/f2.item"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "À quelle date exacte ont eu lieu la répétition générale et la première de Ma cousine de Varsovie ?",
+      "reponse": "La première, d’abord prévue, est repoussée le 20 décembre ; un compte rendu de la pièce paraît le 24. La générale, devant la critique, a donc lieu entre ces deux dates, vers le 22 ou le 23 décembre, avant la première publique qui suit dans les jours d’après. Le jour exact reste approximatif.",
+      "nature": "deduction"
+    },
+    {
+      "question": "De quoi Popesco était-elle « indisposée » le 20 décembre ?",
+      "reponse": "Le mot est vague et ne précise ni trac ni fatigue. Après trois semaines de répétitions dans une langue qui n’est pas la sienne, l’épuisement est l’explication la plus logique. Le mot « indisposée » est aussi celui qu’on emploie couramment pour ne pas détailler un malaise.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les textes enthousiastes de décembre 1923 sur Popesco sont-ils de vraies critiques ou des annonces publicitaires ?",
+      "reponse": "Ceux qui parlent des répétitions, avant que le public ait vu la pièce, louent « son délicieux accent si personnel » et sa beauté : ils ressemblent à des annonces plus qu’à des critiques. Mais le triomphe lui-même ne repose pas sur eux. Les critiques signées jugent la pièce, les autres journaux saluent « une grande comédienne », et Popesco joue ensuite pendant des décennies à Paris.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Quand Popesco est-elle née, et comment sa carrière se poursuit-elle après 1933 ?",
+      "reponse": "Elle meurt à Paris en 1993 à quatre-vingt-dix-huit ans : elle est donc née vers 1894. Elle joue ensuite à Paris pendant soixante-dix ans, d’abord avec les triomphes de 1923 et de 1933, puis jusqu’à la fin de sa vie. Le détail des pièces après 1933 ne se déduit pas.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Qui est « Robert de Fiers », cité dans l’un des textes lus ?",
+      "reponse": "Il s’agit de Robert de Flers, l’auteur dramatique célèbre qui a longtemps séjourné en Roumanie. La confusion entre « l » et « i » est une erreur courante quand un texte imprimé est lu par un logiciel de reconnaissance de caractères, et le rôle qu’on lui prête, indiquer une actrice roumaine, colle au personnage.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Combien de temps Popesco a-t-elle répété ?",
+      "reponse": "Elle arrive à Paris un mercredi de fin novembre 1923 et répète dès le lendemain. La générale a lieu vers le 22 ou le 23 décembre. Cela fait un peu plus de trois semaines de travail, ce qui s’accorde avec ses mots : elle ouvre le texte dès son arrivée en disant qu’elle doit le jouer dans trois semaines.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | Décembre 1923 : Elvire Popesco, vedette de Bucarest inconnue à Paris, joue pour la première fois en français dans Ma cousine de Varsovie. Trois semaines de répétitions, un accent assumé, et la presse salue « une grande comédienne ».",
+  "tweetEn": "🏛️ HISTORY | December 1923: Elvire Popesco, a Bucharest star unknown in Paris, stepped off the Orient Express and three weeks later opened in a French comedy. Her thick Romanian accent became her trademark. Critics hailed \"a great actress.\"",
+  "tweetLong": "À PARIS, UN CRITIQUE PREND ELVIRE POPESCO POUR UNE PARISIENNE\n\nÀ Bucarest, la bonne société parlait français, et l’on surnommait la ville le petit Paris. Elvire Popesco, actrice, y dirigeait le Petit Théâtre, où l’on jouait en roumain les comédies françaises du moment.\n\nAvant de jouer en français, elle tenta pourtant une première sortie à Paris. En juin 1923, sa troupe donna La Passion rouge au théâtre de l’Œuvre, trois soirs de suite.\n\nCette pièce roumaine de Mihail Sorbul parlait des ravages de l’amour.\n\nLe spectacle était en roumain, et un critique avoua son ignorance totale de la langue, mais il trouva le jeu assez vivant pour suivre l’intrigue. Quatre jours plus tard, un autre critique, Gabriel Boissy, alla plus loin.\n\nSi ces acteurs avaient parlé français, écrivit-il, ils auraient paru français, et Elvire Popesco aurait été une Parisienne accomplie. La formule allait lui ouvrir une porte.\n\n━━━━━━━━━━\n\nLOUIS VERNEUIL EXIGE UNE ÉTRANGÈRE POUR SA NOUVELLE PIÈCE\n\nCinq ans après la guerre, le théâtre était à Paris le grand divertissement du soir. Louis Verneuil, trente ans, y écrivait des comédies à la chaîne, et elles marchaient.\n\nLes critiques les jugeaient faciles, et il leur répondait en montrant ses chiffres de recettes.\n\nPour sa nouvelle pièce, Ma cousine de Varsovie, Verneuil avait besoin d’une actrice étrangère, car son héroïne, Sonia, venait de l’Est. Le Théâtre Michel devait la monter à la rentrée de 1923.\n\nTenir un faux accent pendant trois actes était très difficile pour une actrice française, et les directeurs préféraient une vraie étrangère. Robert de Flers, qui avait longtemps séjourné en Roumanie, leur indiqua Elvire Popesco.\n\nVerneuil s’entêta : ce serait elle ou personne. Il préféra repousser la pièce de plusieurs mois.\n\n━━━━━━━━━━\n\nELVIRE POPESCO PREND L’ORIENT-EXPRESS POUR JOUER EN FRANÇAIS\n\nElvire Popesco joua à Bucarest jusqu’au 24 novembre, dans une comédie française, Un homme en habit. Le dimanche suivant, elle monta dans l’Orient-Express.\n\nElle arriva à Paris, à la gare de l’Est, un mercredi de la fin de novembre 1923, après plus de trois jours de voyage, et un auteur de théâtre à la mode l’attendait sur le quai. À l’hôtel, elle ouvrit aussitôt le texte qu’elle devait jouer dans trois semaines, écrit dans une langue qui n’était pas la sienne.\n\nDès le lendemain, elle répéta avec ses trois partenaires. La pièce n’avait que quatre rôles, sans domestiques ni figurants, et en cas d’échec rien ne le cacherait.\n\nLes rares témoins de ces répétitions furent émerveillés par sa beauté, sa grâce, son esprit, et par son délicieux accent, si personnel.\n\nVerneuil, interrogé pendant une répétition, jouait la modestie. Si la pièce triomphait, disait-il, elle le devrait plus à l’interprète qu’à lui, car c’était une comédie légère, où le rire naissait des caractères.\n\nPuis survint un accroc. Le 20 décembre, la première fut repoussée, parce que Popesco était indisposée, épuisée par trois semaines de travail dans une langue qui n’était pas la sienne.\n\nPeu avant Noël, la répétition générale eut lieu devant la critique et le Tout-Paris.\n\n━━━━━━━━━━\n\nLE SOIR DU TRIOMPHE, PARIS APPLAUDIT LA COUSINE DE VARSOVIE\n\nDans Ma cousine de Varsovie, un mari d’affaires venait passer des vacances près de Saumur, et il gênait sa femme et l’amant de celle-ci. Puis arrivait la cousine de Varsovie, une veuve richissime qui avait fait le tour du monde et des hommes.\n\nLa femme lui demandait de séduire le mari, pour l’occuper, et le mari lui demandait de séduire l’amant, pour l’éloigner.\n\nLa cousine, Sonia, tranchait à pile ou face avec une assiette, mais l’assiette se brisait sans retomber d’un côté, et elle décidait alors de jouer les deux. À la fin, elle tombait vraiment amoureuse de l’amant, qui retournait à sa maîtresse, et Sonia repartait seule, en étouffant un sanglot.\n\nAprès la générale, un critique trouva le premier acte excellent, et les autres plus laborieux, mais le jeu des acteurs faisait illusion, et il conclut que tout Paris irait applaudir Popesco. Le pronostic se confirma.\n\nLe 28 décembre, on put lire que, depuis la veille, « une grande comédienne s’est révélée au public parisien », et les jours suivants on parla de triomphe.\n\n━━━━━━━━━━\n\nDIX ANS PLUS TARD, ELVIRE POPESCO JOUE UNE GRANDE-DUCHESSE EN TABLIER\n\nElvire Popesco ne repartit pas. Elle resta à Paris, où elle jouerait pendant des décennies, toujours avec cet accent qu’elle ne perdrait jamais.\n\nEn octobre 1933, au Théâtre de Paris, elle joua dans Tovaritch, de Jacques Deval. Elle y incarnait une grande-duchesse, nièce du dernier tsar, exilée à Paris avec son mari, le général.\n\nLe couple vivait dans la misère, alors que le mari gardait à la Banque de France quatre milliards confiés par le tsar avant la révolution et refusait d’y toucher. Pour survivre, la grande-duchesse et le général se plaçaient comme femme de chambre et maître d’hôtel chez un banquier.\n\nEn 1930, un général russe exilé avait été enlevé à Paris par des agents soviétiques, et la pièce faisait écho à cette actualité. Popesco et son partenaire portaient même, par leur jeu, le dernier tableau, le plus fragile.\n\nElvire Popesco, née vers 1894, mourut à Paris en 1993, à quatre-vingt-dix-huit ans. Pendant soixante-dix ans, elle avait été pour les Français la grande actrice étrangère du boulevard.\n\nSon accent roumain était devenu sa signature, et la formule de Boissy, en 1923, lui allait toujours, celle d’une étrangère qu’on prenait pour une Parisienne accomplie.\n\n━━━━━━━━━━\n\nCOMMENT ON LE SAIT\n\nPresque tout ce récit vient de Comœdia, le grand quotidien parisien des spectacles, lu dans ses numéros de juin, novembre et décembre 1923, puis d'octobre 1933. Ce sont des témoins directs, puisque les journalistes assistent aux répétitions et aux premières.\n\nMais ce sont aussi des témoins intéressés. Comœdia vit en partie de la publicité des théâtres, et certains textes enthousiastes ressemblent à des annonces. Seules les critiques signées, comme celle de Gabriel Boissy, jugent vraiment.\n\nLes dates de naissance et de mort de Popesco relèvent des ouvrages de référence, pas de ces journaux.\n\nLes journaux ne donnent pas la date de la répétition générale. Elle se situe vers le 22 ou le 23 décembre, entre le report du 20 et le compte rendu du 24.\n\nSources : Comœdia, juin, novembre et décembre 1923, octobre 1933 (Gallica, BnF).\nImage : affiche de Charles Gesmar, 1925 (BnF, domaine public).",
+  "tweetLongEn": "IN PARIS, A CRITIC TAKES ELVIRE POPESCO FOR A PARISIENNE\n\nIn Bucharest, polite society spoke French, and the city was nicknamed little Paris. Elvire Popesco, an actress, ran the Little Theatre there, where the French comedies of the day were played in Romanian.\n\nBefore acting in French, she nonetheless made a first foray to Paris. In June 1923, her company gave three evenings in a row, at the Théâtre de l’Œuvre, of The Red Passion, a Romanian drama by Mihail Sorbul about the ravages of love.\n\nThe show was in Romanian, and one critic confessed his total ignorance of the language, but he found the acting lively enough to follow the plot. Four days later another critic, Gabriel Boissy, went further.\n\nIf these actors had spoken French, he wrote, they would have seemed French, and Elvire Popesco would have been an accomplished Parisienne. The phrase was going to open a door for her.\n\n━━━━━━━━━━\n\nLOUIS VERNEUIL DEMANDS A FOREIGNER FOR HIS NEW PLAY\n\nFive years after the war, the theatre was the great evening entertainment in Paris. Louis Verneuil, thirty, wrote comedies there by the dozen, and they were hits.\n\nThe critics found them facile, and he answered them by showing his box-office figures.\n\nFor his new play, My Cousin from Warsaw, Verneuil needed a foreign actress, because his heroine, Sonia, came from the East. The Théâtre Michel was to stage it at the start of the 1923 season.\n\nKeeping up a fake accent for three acts was very hard for a French actress, and the managers preferred a real foreigner. Robert de Flers, who had spent a long time in Romania, pointed them to Elvire Popesco.\n\nVerneuil dug in his heels: it would be her or nobody. He chose to postpone the play by several months.\n\n━━━━━━━━━━\n\nELVIRE POPESCO TAKES THE ORIENT EXPRESS TO ACT IN FRENCH\n\nElvire Popesco played in Bucharest until November 24, in a French comedy, Un homme en habit. The following Sunday she boarded the Orient Express.\n\nShe arrived in Paris at the Gare de l’Est, on a Wednesday at the end of November 1923, after more than three days of travel, and a fashionable playwright was waiting for her on the platform. At the hotel she at once opened the text she was to perform in three weeks, written in a language that was not her own.\n\nThe very next day she rehearsed with her three partners. The play had only four roles, with no servants or extras, and if it failed, nothing would hide the failure.\n\nThe few witnesses of these rehearsals were dazzled by her beauty, her grace, her wit, and by her delightful, very personal accent.\n\nVerneuil, questioned during a rehearsal, played the modest man. If the play triumphed, he said, she would owe it more to the performer than to him, because it was a light comedy in which the laughs came from character.\n\nThen came a snag. On December 20 the opening was postponed, because Popesco was indisposed, exhausted by three weeks of work in a language that was not her own.\n\nShortly before Christmas the dress rehearsal took place before the critics and Tout-Paris.\n\n━━━━━━━━━━\n\nON THE NIGHT OF HER TRIUMPH, PARIS APPLAUDS THE COUSIN FROM WARSAW\n\nIn My Cousin from Warsaw, a businessman came to spend a holiday near Saumur, and he was in the way of his wife and her lover. Then the cousin from Warsaw arrived, a fabulously rich widow who had been around the world and its men.\n\nThe wife asked her to seduce the husband, to keep him busy, and the husband asked her to seduce the lover, to get rid of him.\n\nThe cousin, Sonia, settled it by tossing a plate for heads or tails, but the plate shattered without landing either way, and she decided to play both. In the end she truly fell in love with the lover, who went back to his mistress, and Sonia left alone, choking back a sob.\n\nAfter the dress rehearsal, one critic found the first act excellent and the others more laboured, but the acting made it convincing, and he concluded that all Paris would go and applaud Popesco. The prediction came true.\n\nOn December 28 one could read that, since the day before, “a great actress has revealed herself to the Parisian public,” and in the days that followed people spoke of a triumph.\n\n━━━━━━━━━━\n\nTEN YEARS LATER, ELVIRE POPESCO PLAYS A GRAND DUCHESS IN AN APRON\n\nElvire Popesco did not leave again. She stayed in Paris, where she would act for decades, always with the accent she would never lose.\n\nIn October 1933, at the Théâtre de Paris, she played in Tovaritch, by Jacques Deval. She played a grand duchess, a niece of the last tsar, exiled in Paris with her husband, the general.\n\nThe couple lived in poverty, although the husband kept at the Bank of France four billion entrusted to him by the tsar before the revolution, and he refused to touch it. To survive, the grand duchess and the general took jobs as a lady’s maid and a butler with a banker.\n\nIn 1930, an exiled Russian general had been kidnapped in Paris by Soviet agents, and the play echoed that news. Popesco and her partner even carried the last scene, the most fragile one, with their acting.\n\nElvire Popesco, born around 1894, died in Paris in 1993, aged ninety-eight. For seventy years she had been, for the French, the great foreign actress of the boulevard theatres.\n\nHer Romanian accent had become her signature, and Boissy’s phrase of 1923 still suited her, that of a foreigner mistaken for an accomplished Parisienne.\n\n━━━━━━━━━━\n\nHOW WE KNOW\n\nAlmost all of this story comes from Comœdia, the great Paris daily of the stage, read in its issues of June, November and December 1923, then October 1933. They are direct witnesses, since the journalists attend rehearsals and opening nights.\n\nBut they are also interested witnesses. Comœdia lives partly on theatre advertising, and some enthusiastic pieces read like announcements. Only signed reviews, like Gabriel Boissy’s, really judge.\n\nPopesco’s dates of birth and death come from reference works, not from these papers.\n\nThe papers do not give the date of the dress rehearsal. It falls around December 22 or 23, between the postponement of the 20th and the review published on the 24th.\n\nSources: Comœdia, June, November and December 1923, October 1933 (Gallica, BnF).\nImage: poster by Charles Gesmar, 1925 (BnF, public domain)."
 }

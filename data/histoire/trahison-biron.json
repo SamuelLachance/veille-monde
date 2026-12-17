@@ -1,158 +1,158 @@
 {
- "id": "trahison-biron",
- "titre": "Biron, l'ami trahi d'Henri IV",
- "chapeau": "En 1602, Henri IV fait juger et décapiter le duc de Biron, maréchal de France et son compagnon de toutes les batailles, accusé d'avoir comploté avec l'Espagne et la Savoie.",
- "annee": 1602,
- "date": "2026-12-05",
- "categorie": "histoire",
- "image": {
-  "url": "data/histoire/images/trahison-biron.jpg",
-  "page": "https://gallica.bnf.fr/ark:/12148/btv1b10585761t/f1.item",
-  "credit": "Charles de Gontault, duc de Biron, pair et maréchal de France, gravure vers 1600, Musée national du château de Pau, P.1700 (Gallica)",
-  "licence": "Domaine public",
-  "alt": "Gravure ancienne : le duc de Biron en armure, épée levée, sur un cheval cabré, avec une bataille à l'arrière-plan et quatre vers à sa gloire en bas."
- },
- "methode": "Les faits du récit viennent de documents d'époque lus dans leurs éditions numérisées : le journal parisien de Pierre de L'Estoile, la Chronologie septénaire de l'historiographe Palma Cayet (1605), les lettres d'Henri IV de juin à septembre 1602 et, pour le caractère du maréchal, les Historiettes de Tallemant des Réaux, plus tardives. Le contexte général (guerres de Religion, édit de Nantes, paix de Vervins et de Lyon, population du royaume) s'appuie sur des connaissances de référence bien établies. Les dialogues viennent surtout de Cayet, qui écrit pour le roi. La gravure est un portrait à la gloire de Biron, antérieur à sa chute.",
- "sections": [
-  {
-   "titre": "Le duc de Biron, refusé à Bourg, négocie avec la Savoie",
-   "paragraphes": [
-    "Charles de Gontaut, duc de Biron, était né vers 1562 dans le Périgord. Son père était mort au service d'Henri IV en 1592, et le fils avait combattu à ses côtés dans toutes les grandes batailles. Henri l'avait fait maréchal, puis duc et pair, c'est-à-dire l'un des plus grands seigneurs du royaume, et gouverneur de la Bourgogne, une province frontière. Ses contemporains le jugeaient brave, mais démesurément ambitieux, fier et hautain, et Biron estimait n'avoir jamais été assez récompensé.",
-    "Henri IV voulait la paix. En 1598, l'édit de Nantes avait accordé aux protestants le droit de culte, et la paix de Vervins avait fermé la guerre avec l'Espagne. Il voulait aussi qu'aucun grand seigneur ne redevienne un petit roi dans sa province. Entre la France et l'Espagne se trouvait la Savoie, un État alpin, et en 1600 Henri lui fit la guerre ; la paix de Lyon, en janvier 1601, donna à la France la Bresse et le Bugey.",
-    "Pendant cette guerre, Biron commandait une partie de l'armée en Bresse. Il demanda à Henri la citadelle de Bourg, une fois la ville prise, mais Henri refusa. Ce refus fut le déclic : Biron en fut si troublé qu'il se résolut à agir contre Henri en personne.",
-    "Son agent secret, Jacques de La Fin, un gentilhomme bourguignon, porta ses messages en Italie, d'abord à Turin, chez le duc de Savoie, puis à Milan. On y discuta un marché étonnant : Biron épouserait la troisième fille du duc de Savoie, avec 500 000 écus de dot, et il recevrait la souveraineté de la Bourgogne, un prince indépendant découpé dans le royaume. En échange, il aiderait l'Espagne et la Savoie à donner à Henri tant de soucis qu'il en oublierait ses conquêtes, et il prévenait aussi l'ennemi de l'état de l'armée royale, dont il était l'un des chefs."
-   ]
+  "id": "trahison-biron",
+  "titre": "Biron, l'ami trahi d'Henri IV",
+  "chapeau": "En 1602, Henri IV fait juger et décapiter le duc de Biron, maréchal de France et son compagnon de toutes les batailles, accusé d'avoir comploté avec l'Espagne et la Savoie.",
+  "annee": 1602,
+  "date": "2026-12-05",
+  "categorie": "histoire",
+  "image": {
+    "url": "data/histoire/images/trahison-biron.jpg",
+    "page": "https://gallica.bnf.fr/ark:/12148/btv1b10585761t/f1.item",
+    "credit": "Charles de Gontault, duc de Biron, pair et maréchal de France, gravure vers 1600, Musée national du château de Pau, P.1700 (Gallica)",
+    "licence": "Domaine public",
+    "alt": "Gravure ancienne : le duc de Biron en armure, épée levée, sur un cheval cabré, avec une bataille à l'arrière-plan et quatre vers à sa gloire en bas."
   },
-  {
-   "titre": "Henri IV pardonne à Biron à Lyon, mais Biron recommence",
-   "paragraphes": [
-    "À Lyon, en janvier 1601, Biron apprit qu'Henri connaissait les tractations de La Fin, et il prit les devants. Il trouva Henri dans le cloître des Cordeliers et avoua une partie de l'affaire : il avait cherché ce mariage sans permission, et par colère, après le refus de Bourg, il avait eu de mauvaises intentions. Il demanda pardon. Henri voulait tout savoir, et Biron n'en dit que le moins possible, mais Henri pardonna quand même, à condition qu'il n'y revienne plus.",
-    "Ce pardon serait son argument devant ses juges. Pourtant, Biron recommença presque aussitôt et envoya de nouveaux messagers à La Fin. À Milan, le gouverneur espagnol se méfiait de La Fin : il suggéra au duc de Savoie de s'en débarrasser, et La Fin flaira le piège et rentra en France par la Suisse, tandis que son secrétaire était jeté en prison en Piémont. Biron changea de messager, et La Fin se sentit trahi."
-   ]
-  },
-  {
-   "titre": "Jacques de La Fin livre ses preuves à Henri IV",
-   "paragraphes": [
-    "Henri convoqua La Fin, et Biron, inquiet, lui écrivit de brûler ses papiers. Il lui demanda de jurer à Henri qu'il n'était en Italie qu'en pèlerinage à Notre-Dame de Lorette. La Fin fit l'inverse. En mars 1602, il arriva à Fontainebleau, la grande résidence royale au sud de Paris, et il montra à Henri et à ses conseillers des preuves écrites si nombreuses qu'ils en restèrent stupéfaits. Ses papiers furent remis au chancelier, qui dirigeait la justice royale, et en échange La Fin obtint le pardon de ses propres fautes. Henri tenait désormais toutes les cartes. Il ne lui restait qu'à faire venir Biron."
-   ]
-  },
-  {
-   "titre": "À Fontainebleau, Henri IV offre une dernière chance à Biron",
-   "paragraphes": [
-    "Biron se fit prier. Il invoqua une armée espagnole qui menaçait la frontière, puis les états de Bourgogne, l'assemblée de la province où il devait siéger. Henri lui envoya un magistrat de confiance, avec un message clair : s'il ne venait pas, il s'accusait lui-même. Sur la route, ses amis le supplièrent de fuir en Franche-Comté, car à la cour il aurait la tête tranchée, mais Biron continua. Il arriva à Fontainebleau le mercredi 12 juin 1602, avec très peu de monde.",
-    "Henri l'embrassa en lui disant qu'il avait bien fait de venir, car autrement il serait allé le chercher. Puis il le promena dans les jardins et lui parla des rumeurs. Biron répondit qu'il n'était pas venu se justifier, mais connaître ses accusateurs, et qu'il n'avait pas besoin de pardon, puisqu'il n'avait rien fait. Après le dîner, Henri lui montra une statue de lui en vainqueur et demanda ce qu'en dirait le roi d'Espagne. « Sire, il ne vous craindrait guère », répondit Biron. Henri le fixa durement, et Biron se reprit : il parlait de la statue, pas de son maître. Tous les seigneurs présents l'avaient noté.",
-    "Peu après, Henri le conjura, seul à seul, de dire toute la vérité, et il promit le secret. Biron, convaincu que La Fin n'avait rien dit, nia tout, puis joua à la paume, l'ancêtre du tennis, contre Henri. Le lendemain, jeudi 13 juin, le Conseil trancha : il fallait l'arrêter, mais Henri hésitait encore, car il ne voulait pas perdre cet homme, disait-il, et cet homme voulait se perdre lui-même.",
-    "Le soir, un billet avertit Biron : s'il ne se retirait pas dans les deux heures, il serait arrêté. Il resta, et joua aux cartes avec la reine. Vers minuit, Henri le prit à part une dernière fois. S'il avouait, promit-il, il le couvrirait de sa protection et oublierait tout, mais Biron répéta qu'il n'avait rien à dire. Henri lui lança adieu, baron de Biron, comme pour le rabaisser de duc à simple baron. Dans l'antichambre, un capitaine des gardes lui saisit le bras et demanda son épée. « Ah ! mon épée, qui a tant fait de bons services ! » s'écria Biron, pendant qu'un autre seigneur compromis était arrêté au même moment. Le 15 juin, les deux prisonniers entrèrent à la Bastille."
-   ]
-  },
-  {
-   "titre": "Cent vingt-sept juges condamnent le duc de Biron, sans les pairs",
-   "paragraphes": [
-    "Henri confia l'affaire au parlement de Paris, la plus haute cour du royaume, qui n'était pas une assemblée élue : ses magistrats étaient propriétaires de leur charge. Dès son premier interrogatoire, Biron reconnut avoir rédigé de sa main des mémoires qui prouvaient ses contacts secrets avec l'ennemi, et Henri écrivit, le 22 juin, qu'il avait confessé de lui-même. Un duc et pair devait être jugé en présence des autres pairs du royaume. Henri les convoqua, et aucun ne vint : l'un se disait parent de l'accusé, d'autres invoquaient une querelle ou une maladie, car personne ne voulait signer la mort d'un des siens.",
-    "Le 15 juillet, La Fin fut confronté à Biron, qui l'insulta, et il maintint tout. Il circulait dans Paris escorté de quinze à vingt cavaliers armés, car des amis du maréchal avaient juré de le tuer. La famille supplia Henri de laisser la vie à Biron, et il répondit qu'après tant de bienfaits, l'épargner serait plutôt cruauté que clémence.",
-    "Le 27 juillet, Biron fut amené au Palais en bateau, sous forte garde. D'abord désemparé, il répondit ensuite avec assurance pendant plus de deux heures. Il nia la plupart des accusations et répéta qu'Henri lui avait tout pardonné à Lyon. Le 29 juillet, cent vingt-sept juges le condamnèrent à avoir la tête tranchée en place de Grève, devant l'Hôtel de Ville."
-   ]
-  },
-  {
-   "titre": "Le duc de Biron meurt dans la cour de la Bastille",
-   "paragraphes": [
-    "Le 30 juillet, une foule immense attendit en place de Grève, mais rien ne se passa : Henri avait accordé à la famille une faveur, l'exécution aurait lieu dans la Bastille, pour épargner au maréchal la honte d'un spectacle public. Le 31, vers onze heures, le chancelier entra dans sa chambre et le trouva en train de comparer des almanachs pour y lire la lune et les signes. On lui retira le collier de l'ordre du Saint-Esprit, la plus haute décoration du royaume. Pendant la lecture de l'arrêt, Biron l'interrompit pour crier que rien n'était vrai, traita Henri d'ingrat et rappela que d'autres avaient trahi bien davantage et avaient été pardonnés. Puis il se calma.",
-    "Il régla ses dettes et confia ses frères à Sully, le principal ministre d'Henri. Il annonça aussi qu'une jeune femme attendait un enfant de lui. Le mercredi 31 juillet 1602, vers midi, dans la cour de la Bastille, devant environ soixante-dix témoins, Biron, qui avait quarante ans, se mit à genoux devant le bourreau. Il se banda les yeux, puis arracha le bandeau en criant qu'il voulait encore voir le ciel, et il recommença trois fois de suite. Il refusa que le bourreau le touche. Le bourreau frappa pendant que Biron lui parlait, au moment où il levait encore la main : deux doigts furent entaillés. Le corps fut enterré le soir même à l'église Saint-Paul.",
-    "Paris ne parla presque plus d'autre chose pendant des semaines, et Henri répétait tout haut, même en jouant à la paume, que cela était aussi vrai qu'il était vrai que Biron était un traître. En privé, il était plus nuancé : le 17 septembre, il confia à son ambassadeur en Écosse que Biron avait eu plus de volonté que de pouvoir de mal faire.",
-    "Le message était passé : même le plus glorieux soldat du royaume n'était pas au-dessus de son souverain. Le duché de Biron fut rattaché à la Couronne, mais Henri n'avait voulu frapper qu'un seul chef, car l'autre seigneur compromis fut relâché quelques mois plus tard. Cette fermeté annonçait la monarchie absolue de Richelieu, puis de Louis XIV, et pour ses partisans Biron restait un héros mal récompensé.",
-    "Une légende, née après sa mort, raconta qu'un magicien lui avait prédit sa fin par un homme de Dijon : son bourreau venait justement de Dijon."
-   ]
-  },
-  {
-   "titre": "Comment on le sait",
-   "paragraphes": [
-    "Pierre de L'Estoile, officier de justice parisien, tient un journal au jour le jour. Il n'était pas à la Bastille : son récit détaillé de l'exécution vient de témoins ou de relations qui circulaient alors. Il voit dans Biron un homme livré au diable.",
-    "Palma Cayet, historiographe du roi, publie en 1605 sa Chronologie septénaire. Il écrit pour le roi et reprend les dépositions de La Fin : ses paroles rapportées sont à prendre avec prudence.",
-    "Les lettres d'Henri IV donnent la version du roi. Elles ne concordent pas avec L'Estoile : le roi écrit que Biron a avoué, alors que le diariste dit qu'il niait la plupart des accusations.",
-    "Tallemant des Réaux, qui écrit à partir de 1657, rapporte des anecdotes sur l'orgueil de Biron, sans l'avoir connu. Les pièces du procès ne sont connues ici qu'à travers ces récits.",
-    "Ce que le récit ne détaille pas : les contemporains disaient de Biron qu'il était « plus vaillant que son espée », mais « ambitieux desmesurément, fier et hautain » ; il fut « troublé » par le refus de Bourg et avoua à Lyon de « mauvaises intentions » ; Henri écrivit de lui qu'il avait « confessé de luy-mesme » ; à son arrivée à Fontainebleau, le roi lui dit : « Vous avez bien fait de venir, car autrement je vous allais quérir » ; il dit de lui : « Je ne veux point perdre cet homme, mais il se veut perdre luy-mesme » ; il lui lança : « Adieu, baron de Biron » ; devant l'arrêt, Biron s'écria : « Il n'est pas vray ! » ; Henri jugeait que l'épargner serait « plustost cruauté que clémence » ; il répétait : « Cela est aussi vrai qu'il est vrai que Biron estoit traistre » ; il confia que Biron avait eu « plus de volonté que de pouvoir de mal faire » ; la légende disait que Biron mourrait « par ung qui estoit de Dijon »."
-   ]
-  },
-  {
-   "titre": "Nos théories",
-   "paragraphes": [
-    "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
-    "– Le dossier du procès contenait de vraies preuves. Ce qui est supposé : l'existence de lettres et d'échanges avec la Savoie et l'Espagne. Raisonnement : on ne condamne pas à mort un maréchal sans pièces écrites solides, et La Fin avait livré de nombreux papiers. Appui : les papiers remis au chancelier et la condamnation prononcée par cent vingt-sept juges.\n– Biron a avoué en juin puis nié en juillet. Ce qui est supposé : les deux versions se complètent. Raisonnement : à son premier interrogatoire, il reconnaît une partie des faits, puis il adapte sa défense devant ses juges. Appui : l'aveu des mémoires écrits de sa main et son recours constant au pardon de Lyon.\n– Les dialogues de Fontainebleau sont vrais dans leur sens. Ce qui est supposé : l'exactitude relative des paroles. Raisonnement : La Fin et son secrétaire connaissaient les faits, mais un historien du roi arrange les mots pour glorifier le roi. Appui : les dépositions de La Fin et la tonalité très favorable à Henri IV des échanges.\n– Le récit de l'exécution s'appuie sur des témoins nombreux. Ce qui est supposé : la fiabilité du récit des derniers instants. Raisonnement : une soixantaine de témoins dans la cour de la Bastille font circuler le récit à Paris, et leurs versions concordent sur l'essentiel. Appui : les détails du bandeau arraché et des deux doigts entaillés.\n– La prédiction du magicien est une légende tardive. Ce qui est supposé : l'histoire a été composée après la mort. Raisonnement : une prédiction qui colle parfaitement à une fin tragique se compose à rebours. Appui : le bourreau venu de Dijon, qui sert de détail frappant à l'anecdote.\n– Le roi veut un exemple, pas deux. Ce qui est supposé : la raison de la libération de l'autre seigneur compromis. Raisonnement : frapper le plus illustre suffit à marquer les esprits. Appui : le but d'Henri IV d'empêcher qu'un grand seigneur redevienne un petit roi dans sa province."
-   ]
-  }
- ],
- "documents": [
-  {
-   "titre": "Mémoires-journaux, tome VIII (1602-1607), éd. Brunet, Champollion et al., 1883",
-   "auteur": "Pierre de L'Estoile",
-   "date": "1602 (journal tenu au jour le jour)",
-   "bibliotheque": "Internet Archive",
-   "cote": "lestoile-memoires-journaux-de-pierre-de-lestoile-v-8-1602-1607",
-   "langue": "français",
-   "url": "https://archive.org/details/lestoile-memoires-journaux-de-pierre-de-lestoile-v-8-1602-1607"
-  },
-  {
-   "titre": "Chronologie septénaire de l'histoire de la paix entre les roys de France et d'Espagne (1598-1604)",
-   "auteur": "Pierre-Victor Palma Cayet",
-   "date": "1605",
-   "bibliotheque": "Internet Archive",
-   "cote": "chronologiesepte00caye",
-   "langue": "français",
-   "url": "https://archive.org/details/chronologiesepte00caye"
-  },
-  {
-   "titre": "Recueil des lettres missives de Henri IV, tome V (lettres des 15 et 22 juin et du 17 septembre 1602), éd. Berger de Xivrey",
-   "auteur": "Henri IV",
-   "date": "1602",
-   "bibliotheque": "Internet Archive",
-   "cote": "recueildeslettre05henr",
-   "langue": "français",
-   "url": "https://archive.org/details/recueildeslettre05henr"
-  },
-  {
-   "titre": "Les Historiettes, tome 1, « Le maréchal de Biron le fils »",
-   "auteur": "Gédéon Tallemant des Réaux",
-   "date": "à partir de 1657 (éd. 1834)",
-   "bibliotheque": "Wikisource",
-   "cote": "Les_Historiettes/Tome_1/3",
-   "langue": "français",
-   "url": "https://fr.wikisource.org/wiki/Les_Historiettes/Tome_1/3"
-  }
- ],
- "inconnus": [
-  {
-   "question": "Que contenaient les pièces originales du procès de Biron (interrogatoires, lettres à La Fin) ?",
-   "reponse": "Leur texte n'est pas connu directement. Mais le roi n'a pas fait condamner par cent vingt-sept juges le plus illustre de ses maréchaux sans preuves écrites solides. La Fin avait remis au chancelier des papiers nombreux, et les juges ont pu comparer ces lettres à l'écriture de Biron. Il est donc très probable que le dossier contenait bien des échanges avec la Savoie et l'Espagne, tels que le récit les décrit.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Biron a-t-il avoué ou nié devant ses juges ?",
-   "reponse": "Les deux versions peuvent être vraies à des moments différents. À son premier interrogatoire, en juin, quand il se croyait encore protégé, il a sans doute reconnu une partie des faits, comme les mémoires écrits de sa main. Un mois plus tard, devant ses juges, il recule, nie la plupart des accusations et se réfugie derrière le pardon obtenu à Lyon. Un homme que l'on juge pour sa vie change facilement de ligne de défense.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Les dialogues de Fontainebleau entre Henri IV et Biron sont-ils exacts ?",
-   "reponse": "Ils sont probablement authentiques pour le sens, mais pas mot pour mot. Ils reposent sur les dépositions de La Fin et de son secrétaire, qui connaissaient les faits, mais ils ont été arrangés par l'historien du roi, qui écrit pour glorifier la patience d'Henri IV. Les échanges sont donc vraisemblables sans être des procès-verbaux.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Qui a assisté à l'exécution de Biron, et comment connaît-on ses derniers instants ?",
-   "reponse": "Une cour de la Bastille remplie d'une soixantaine de témoins choisis suffit pour que le récit circule vite à Paris. Un diariste qui n'y était pas a recueilli les relations de ces témoins, et leurs versions concordent sur l'essentiel : le bandeau arraché, les deux doigts entaillés, l'enterrement le soir même. Les détails mineurs ont pu varier d'une relation à l'autre.",
-   "nature": "deduction"
-  },
-  {
-   "question": "La prédiction du magicien et le bourreau de Dijon sont-ils vrais ?",
-   "reponse": "C'est très probablement une légende née après la mort de Biron. Une prédiction qui colle parfaitement à la fin d'un homme est typique des histoires qu'on compose a posteriori. Un bourreau venu de Dijon, qui est la ville de sa province de Bourgogne, donne à l'anecdote un air de coïncidence.",
-   "nature": "deduction"
-  },
-  {
-   "question": "Pourquoi le comte d'Auvergne est-il relâché, et que signifie la mort de Biron pour la monarchie ?",
-   "reponse": "Le roi cherche à marquer les esprits par un exemple unique. Frapper le plus illustre des chefs suffit, et épargner l'autre seigneur compromis montre sa mesure. Le lien avec la monarchie absolue de Richelieu et de Louis XIV est une lecture d'après : à son époque, Henri IV veut surtout empêcher qu'un grand seigneur redevienne un petit roi dans sa province.",
-   "nature": "deduction"
-  }
- ],
- "tweet": "🏛️ HISTOIRE | 1602 : le duc de Biron, maréchal de France et héros d'Henri IV, est accusé d'avoir comploté avec l'Espagne et la Savoie. Le roi lui offre son pardon jusqu'à minuit. Biron nie. Il est décapité à la Bastille le 31 juillet.",
- "tweetEn": "🏛️ HISTORY | In 1602, the Duke of Biron, Marshal of France and Henry IV's star general, was caught plotting with Spain and Savoy. The king begged him to confess and offered a pardon until midnight. Biron refused. He was beheaded inside the Bastille on July 31.",
- "tweetLong": "Henri IV a un compagnon de toutes les grandes batailles : Charles de Gontaut, duc de Biron, né vers 1562 dans le Périgord.\n\n━━━━━━━━━━\n\n1600 : LA CITADELLE REFUSÉE\n\nLa France sort de plus de trente ans de guerres civiles. Pendant la guerre de Savoie, Biron demande la citadelle de Bourg, et Henri IV refuse.\n\nSelon l'historien du roi, Palma Cayet, Biron envoie son agent La Fin à Turin, puis à Milan. Le marché : épouser la troisième fille du duc de Savoie, avec 500 000 écus de dot, et régner sur la Bourgogne.\n\n━━━━━━━━━━\n\n1601 : UN PREMIER PARDON\n\nÀ Lyon, Biron avoue une partie de l'affaire. Le roi lui pardonne, à condition qu'il n'y revienne plus. Il recommence presque aussitôt, selon Cayet, avec de nouveaux messagers.\n\n━━━━━━━━━━\n\nMARS 1602 : LA FIN PARLE\n\nBiron demande à La Fin de brûler ses papiers. La Fin fait l'inverse : il remet au roi des preuves écrites en nombre, et obtient son pardon.\n\n━━━━━━━━━━\n\nJUIN 1602 : LA DERNIÈRE CHANCE\n\nFontainebleau. « Vous avez bien fait de venir, car autrement je vous allais quérir. » Biron nie tout. Vers minuit, le roi lui offre une dernière fois de tout oublier s'il avoue. Biron refuse.\n\n━━━━━━━━━━\n\nLE PROCÈS\n\nLes pairs de France, convoqués, ne viennent pas. Personne ne veut juger un des siens. Le 29 juillet, cent vingt-sept juges le condamnent à mort.\n\n━━━━━━━━━━\n\nLE 31 JUILLET\n\nLe mercredi 31 juillet 1602, à la Bastille, Biron interrompt la lecture de l'arrêt : « Il n'est pas vray ! » Il règle ses dettes, confie ses frères à Sully et annonce qu'une jeune femme attend un enfant de lui. Vers midi, devant soixante-dix témoins, il se met à genoux devant le bourreau, à quarante ans. Il se bande les yeux, puis arrache le bandeau en criant qu'il veut encore voir le ciel. Trois fois de suite. Il refuse que le bourreau le touche. Le bourreau frappe pendant qu'il lui parle.\n\n━━━━━━━━━━\n\nCE QUE ÇA A CHANGÉ\n\nLe roi répète tout haut : « Cela est aussi vrai qu'il est vrai que Biron estoit traistre. » Le message est passé : même le plus glorieux soldat n'est pas au-dessus du roi. C'est un pas vers la monarchie absolue.\n\n━━━━━━━━━━\n\nSources : Pierre de L'Estoile, Mémoires-journaux (1602) · Palma Cayet, Chronologie septénaire (1605) · Lettres missives d'Henri IV (1602) · Tallemant des Réaux, Historiettes (à partir de 1657).\nImage : Charles de Gontault, duc de Biron, gravure vers 1600, musée national du château de Pau (domaine public, via Gallica).",
- "tweetLongEn": "Henry IV has a comrade in every great battle: Charles de Gontaut, Duke of Biron, born around 1562 in Périgord.\n\n━━━━━━━━━━\n\n1600: A FORTRESS REFUSED\n\nFrance is emerging from more than thirty years of civil war. During the Savoy war, Biron asks for the citadel of Bourg. Henry says no.\n\nAccording to the royal historian Palma Cayet, Biron sends his agent La Fin to Turin, then to Milan. The deal: marry the third daughter of the Duke of Savoy, with a 500,000-crown dowry, and rule Burgundy.\n\n━━━━━━━━━━\n\n1601: A FIRST PARDON\n\nAt Lyon, Biron confesses part of the affair. The king forgives him, on condition it never happens again. He goes back to plotting almost at once, according to Cayet.\n\n━━━━━━━━━━\n\nMARCH 1602: LA FIN SPEAKS\n\nBiron tells La Fin to burn his papers. La Fin does the opposite: he hands the king written proof in quantity, and wins his own pardon.\n\n━━━━━━━━━━\n\nJUNE 1602: ONE LAST CHANCE\n\nFontainebleau. \"You did well to come, or I would have come to fetch you.\" Biron denies everything. Near midnight the king offers him one last chance to confess and be forgiven. Biron refuses.\n\n━━━━━━━━━━\n\nTHE TRIAL\n\nThe peers of France, summoned, do not come. Nobody wants to judge one of their own. On July 29, 127 judges sentence him to death.\n\n━━━━━━━━━━\n\nJULY 31\n\nOn Wednesday, July 31, 1602, at the Bastille, Biron interrupts the reading of the sentence: \"It is not true!\" He settles his debts, entrusts his brothers to Sully, and announces that a young woman is expecting his child. Around noon, before seventy witnesses, he kneels before the executioner, at forty. He blindfolds himself, then tears the blindfold off, crying that he wants to see the sky again. Three times. He refuses to let the executioner touch him. The executioner strikes while he is still speaking.\n\n━━━━━━━━━━\n\nWHAT IT CHANGED\n\nThe king repeats aloud: \"As true as it is that Biron was a traitor.\" The message lands: not even France's most glorious soldier stands above the king. It is a step toward absolute monarchy.\n\n━━━━━━━━━━\n\nSources: Pierre de L'Estoile, Mémoires-journaux (1602) · Palma Cayet, Chronologie septénaire (1605) · Letters of Henry IV (1602) · Tallemant des Réaux, Historiettes (from 1657).\nImage: Charles de Gontault, Duke of Biron, engraving c. 1600, Musée national du château de Pau (public domain, via Gallica)."
+  "methode": "Les faits du récit viennent de documents d'époque lus dans leurs éditions numérisées : le journal parisien de Pierre de L'Estoile, la Chronologie septénaire de l'historiographe Palma Cayet (1605), les lettres d'Henri IV de juin à septembre 1602 et, pour le caractère du maréchal, les Historiettes de Tallemant des Réaux, plus tardives. Le contexte général (guerres de Religion, édit de Nantes, paix de Vervins et de Lyon, population du royaume) s'appuie sur des connaissances de référence bien établies. Les dialogues viennent surtout de Cayet, qui écrit pour le roi. La gravure est un portrait à la gloire de Biron, antérieur à sa chute.",
+  "sections": [
+    {
+      "titre": "Le duc de Biron, refusé à Bourg, négocie avec la Savoie",
+      "paragraphes": [
+        "Charles de Gontaut, duc de Biron, était né vers 1562 dans le Périgord. Son père était mort au service d'Henri IV en 1592, et lui avait combattu à ses côtés dans toutes les grandes batailles. Le roi l'avait fait maréchal, puis duc et pair, puis gouverneur de la Bourgogne, une province frontière, et pourtant Biron estimait n'avoir jamais été assez récompensé. Ses contemporains le jugeaient brave, mais démesurément ambitieux, fier et hautain.",
+        "Henri IV voulait la paix. En 1598, l'édit de Nantes avait accordé aux protestants le droit de culte, et la paix de Vervins avait fermé la guerre avec l'Espagne. Il voulait aussi qu'aucun grand seigneur ne redevienne un petit roi dans sa province. Mais en 1600 il fit la guerre à la Savoie, un État alpin placé entre la France et l'Espagne ; la paix de Lyon, en janvier 1601, donna à la France la Bresse et le Bugey.",
+        "Pendant cette guerre, Biron commandait une partie de l'armée en Bresse. Une fois la ville de Bourg prise, il demanda à Henri la citadelle, mais le roi refusa. Biron en fut si troublé qu'il se résolut à agir contre Henri en personne.",
+        "Son agent secret, Jacques de La Fin, porta ses messages en Italie, d'abord à Turin, chez le duc de Savoie, puis à Milan. On y discuta d'un marché étonnant, où Biron épouserait la troisième fille du duc de Savoie, avec 500 000 écus de dot, et deviendrait prince indépendant, avec une Bourgogne découpée dans le royaume. En échange, il aiderait l'Espagne et la Savoie à donner à Henri tant de soucis qu'il en oublierait ses conquêtes, et il prévenait aussi l'ennemi de l'état de l'armée royale, dont il était l'un des chefs."
+      ]
+    },
+    {
+      "titre": "Henri IV pardonne à Biron à Lyon, mais Biron recommence",
+      "paragraphes": [
+        "À Lyon, en janvier 1601, Biron apprit qu'Henri connaissait les tractations de La Fin, et il prit les devants. Il trouva Henri dans le cloître des Cordeliers et avoua une partie de l'affaire. Il avait cherché ce mariage sans permission, et par colère, après le refus de Bourg, il avait eu de mauvaises intentions. Il demanda pardon. Henri voulait tout savoir, et Biron n'en dit que le moins possible, mais Henri pardonna quand même, à condition qu'il n'y revienne plus.",
+        "Pourtant, Biron recommença presque aussitôt et envoya de nouveaux messagers à La Fin. À Milan, le gouverneur espagnol se méfiait de La Fin et suggéra au duc de Savoie de s'en débarrasser. La Fin flaira le piège et rentra en France par la Suisse, tandis que son secrétaire était jeté en prison en Piémont. Biron changea de messager, et La Fin se sentit trahi."
+      ]
+    },
+    {
+      "titre": "Jacques de La Fin livre ses preuves à Henri IV",
+      "paragraphes": [
+        "Henri convoqua La Fin, et Biron, inquiet, lui écrivit de brûler ses papiers. Il lui demanda de jurer à Henri qu'il n'était en Italie qu'en pèlerinage à Notre-Dame de Lorette. La Fin fit l'inverse. En mars 1602, il arriva à la résidence royale de Fontainebleau, et il montra à Henri et à ses conseillers des preuves écrites si nombreuses qu'ils en restèrent stupéfaits. Ses papiers furent remis au chancelier, qui dirigeait la justice royale, et en échange La Fin obtint le pardon de ses propres fautes. Henri tenait désormais toutes les cartes. Il ne lui restait qu'à faire venir Biron."
+      ]
+    },
+    {
+      "titre": "À Fontainebleau, Henri IV offre une dernière chance à Biron",
+      "paragraphes": [
+        "Biron se fit prier. Il invoqua une armée espagnole qui menaçait la frontière, puis les états de Bourgogne, l'assemblée de la province où il devait siéger. Henri lui envoya un magistrat de confiance dire que, s'il ne venait pas, il s'accusait lui-même. Sur la route, ses amis le supplièrent de fuir en Franche-Comté, car à la cour il aurait la tête tranchée, mais Biron continua. Il arriva à Fontainebleau le mercredi 12 juin 1602, avec très peu de monde.",
+        "Henri l'embrassa en lui disant qu'il avait bien fait de venir, car autrement il serait allé le chercher. Puis il le promena dans les jardins et lui parla des rumeurs. Biron répondit qu'il n'était pas venu se justifier, mais connaître ses accusateurs, et qu'il n'avait pas besoin de pardon, puisqu'il n'avait rien fait. Après le dîner, Henri lui montra une statue de lui en vainqueur et demanda ce qu'en dirait le roi d'Espagne. « Sire, il ne vous craindrait guère », répondit Biron. Henri le fixa durement, et Biron se reprit en disant qu'il parlait de la statue, pas de son maître. Tous les seigneurs présents l'avaient noté.",
+        "Peu après, Henri le conjura, seul à seul, de dire toute la vérité, et il promit le secret. Biron, convaincu que La Fin n'avait rien dit, nia tout, puis joua à la paume contre Henri. Le lendemain, jeudi 13 juin, le Conseil trancha qu'il fallait l'arrêter, mais Henri hésitait encore, car, disait-il, il ne voulait pas perdre cet homme, et cet homme voulait se perdre lui-même.",
+        "Le soir, un billet avertit Biron que, s'il ne se retirait pas dans les deux heures, il serait arrêté. Il resta, et joua aux cartes avec la reine. Vers minuit, Henri le prit à part une dernière fois. S'il avouait, promit-il, il le couvrirait de sa protection et oublierait tout, mais Biron répéta qu'il n'avait rien à dire. Henri lui lança « Adieu, baron de Biron », comme pour le rabaisser de duc à simple baron. Dans l'antichambre, un capitaine des gardes lui saisit le bras et demanda son épée. « Ah ! mon épée, qui a tant fait de bons services ! » s'écria Biron, pendant qu'un autre seigneur compromis était arrêté. Le 15 juin, les deux prisonniers entrèrent à la Bastille."
+      ]
+    },
+    {
+      "titre": "Cent vingt-sept juges condamnent le duc de Biron, sans les pairs",
+      "paragraphes": [
+        "Henri confia l'affaire au parlement de Paris, la plus haute cour du royaume. Dès son premier interrogatoire, Biron reconnut avoir rédigé de sa main des mémoires qui prouvaient ses contacts secrets avec l'ennemi, et Henri écrivit, le 22 juin, qu'il avait confessé de lui-même. Mais Biron étant duc et pair, il devait être jugé en présence des autres pairs du royaume. Henri les convoqua, et aucun ne vint, l'un se disant parent de l'accusé, d'autres invoquant une querelle ou une maladie, car personne ne voulait signer la mort d'un des siens.",
+        "Le 15 juillet, La Fin fut confronté à Biron, qui l'insulta, et il maintint tout. La Fin circulait dans Paris escorté de quinze à vingt cavaliers armés, car des amis du maréchal avaient juré de le tuer. La famille de Biron supplia Henri de lui laisser la vie, et le roi répondit qu'après tant de bienfaits, l'épargner serait plutôt cruauté que clémence.",
+        "Le 27 juillet, Biron fut amené au Palais en bateau, sous forte garde. D'abord désemparé, il répondit ensuite avec assurance pendant plus de deux heures. Il nia la plupart des accusations et répéta qu'Henri lui avait tout pardonné à Lyon. Le 29 juillet, cent vingt-sept juges le condamnèrent à avoir la tête tranchée en place de Grève, devant l'Hôtel de Ville."
+      ]
+    },
+    {
+      "titre": "Le duc de Biron meurt dans la cour de la Bastille",
+      "paragraphes": [
+        "Le 30 juillet, une foule immense attendit en place de Grève, mais rien ne se passa. Henri avait accordé à la famille une faveur, celle de faire exécuter Biron dans la Bastille, pour épargner au maréchal la honte d'un spectacle public. Le 31, vers onze heures, le chancelier entra dans sa chambre et le trouva en train de comparer des almanachs pour y lire la lune et les signes. On lui retira le collier de l'ordre du Saint-Esprit, la plus haute décoration du royaume. Pendant la lecture de l'arrêt, Biron l'interrompit pour crier que rien n'était vrai, traita Henri d'ingrat et rappela que d'autres avaient trahi bien davantage et avaient été pardonnés. Puis il se calma.",
+        "Il régla ses dettes et confia ses frères à Sully, le principal ministre d'Henri. Il annonça aussi qu'une jeune femme attendait un enfant de lui. Le mercredi 31 juillet 1602, vers midi, dans la cour de la Bastille, devant environ soixante-dix témoins, Biron, à quarante ans, se mit à genoux devant le bourreau. Il se banda les yeux, puis arracha le bandeau en criant qu'il voulait encore voir le ciel, et il recommença trois fois de suite. Il refusa que le bourreau le touche. Le bourreau frappa pendant que Biron lui parlait, et comme il levait encore la main, deux doigts furent entaillés. Le corps fut enterré le soir même à l'église Saint-Paul.",
+        "Paris ne parla presque plus d'autre chose pendant des semaines, et Henri répétait tout haut, même en jouant à la paume, que cela était aussi vrai qu'il était vrai que Biron était un traître. En privé, il se montrait plus nuancé. Le 17 septembre, il confia à son ambassadeur en Écosse que Biron avait eu plus de volonté que de pouvoir de mal faire.",
+        "Le message était passé. Même le plus glorieux soldat du royaume n'était pas au-dessus de son souverain. Le duché de Biron fut rattaché à la Couronne, et Henri n'avait voulu frapper qu'un seul chef, comme le montra la libération, quelques mois plus tard, de l'autre seigneur compromis. Cette fermeté annonçait la monarchie absolue de Richelieu, puis de Louis XIV, et pour ses partisans Biron restait un héros mal récompensé.",
+        "Une légende, née après sa mort, raconta qu'un magicien lui avait prédit sa fin par un homme de Dijon. Or son bourreau venait justement de Dijon."
+      ]
+    },
+    {
+      "titre": "Comment on le sait",
+      "paragraphes": [
+        "Pierre de L'Estoile, officier de justice parisien, tient un journal au jour le jour. Il n'était pas à la Bastille, et son récit détaillé de l'exécution vient de témoins ou de relations qui circulaient alors. Il voit dans Biron un homme livré au diable.",
+        "Palma Cayet, historiographe du roi, publie en 1605 sa Chronologie septénaire. Il écrit pour le roi et reprend les dépositions de La Fin, si bien que les paroles qu'il rapporte sont à prendre avec prudence.",
+        "Les lettres d'Henri IV donnent la version du roi. Elles ne concordent pas avec L'Estoile : le roi écrit que Biron a avoué, alors que le diariste dit qu'il niait la plupart des accusations.",
+        "Tallemant des Réaux, qui écrit à partir de 1657, rapporte des anecdotes sur l'orgueil de Biron, sans l'avoir connu. Les pièces du procès ne sont connues ici qu'à travers ces récits.",
+        "Le récit met en français d'aujourd'hui des paroles d'époque, comme « Vous avez bien fait de venir, car autrement je vous allais quérir » ou « Adieu, baron de Biron »."
+      ]
+    },
+    {
+      "titre": "Nos théories",
+      "paragraphes": [
+        "Les points suivants ont été déduits logiquement pour écrire le récit : aucun document ne les établit. Chaque théorie dit ce qui est supposé, le raisonnement et les éléments d'appui.",
+        "– Le dossier du procès contenait de vraies preuves. Ce qui est supposé : l'existence de lettres et d'échanges avec la Savoie et l'Espagne. Raisonnement : on ne condamne pas à mort un maréchal sans pièces écrites solides, et La Fin avait livré de nombreux papiers. Appui : les papiers remis au chancelier et la condamnation prononcée par cent vingt-sept juges.\n– Biron a avoué en juin puis nié en juillet. Ce qui est supposé : les deux versions se complètent. Raisonnement : à son premier interrogatoire, il reconnaît une partie des faits, puis il adapte sa défense devant ses juges. Appui : l'aveu des mémoires écrits de sa main et son recours constant au pardon de Lyon.\n– Les dialogues de Fontainebleau sont vrais dans leur sens. Ce qui est supposé : l'exactitude relative des paroles. Raisonnement : La Fin et son secrétaire connaissaient les faits, mais un historien du roi arrange les mots pour glorifier le roi. Appui : les dépositions de La Fin et la tonalité très favorable à Henri IV des échanges.\n– Le récit de l'exécution s'appuie sur des témoins nombreux. Ce qui est supposé : la fiabilité du récit des derniers instants. Raisonnement : environ soixante-dix témoins dans la cour de la Bastille font circuler le récit à Paris, et leurs versions concordent sur l'essentiel. Appui : les détails du bandeau arraché et des deux doigts entaillés.\n– La prédiction du magicien est une légende tardive. Ce qui est supposé : l'histoire a été composée après la mort. Raisonnement : une prédiction qui colle parfaitement à une fin tragique se compose à rebours. Appui : le bourreau venu de Dijon, qui sert de détail frappant à l'anecdote.\n– Le roi veut un exemple, pas deux. Ce qui est supposé : la raison de la libération de l'autre seigneur compromis. Raisonnement : frapper le plus illustre suffit à marquer les esprits. Appui : le but d'Henri IV d'empêcher qu'un grand seigneur redevienne un petit roi dans sa province."
+      ]
+    }
+  ],
+  "documents": [
+    {
+      "titre": "Mémoires-journaux, tome VIII (1602-1607), éd. Brunet, Champollion et al., 1883",
+      "auteur": "Pierre de L'Estoile",
+      "date": "1602 (journal tenu au jour le jour)",
+      "bibliotheque": "Internet Archive",
+      "cote": "lestoile-memoires-journaux-de-pierre-de-lestoile-v-8-1602-1607",
+      "langue": "français",
+      "url": "https://archive.org/details/lestoile-memoires-journaux-de-pierre-de-lestoile-v-8-1602-1607"
+    },
+    {
+      "titre": "Chronologie septénaire de l'histoire de la paix entre les roys de France et d'Espagne (1598-1604)",
+      "auteur": "Pierre-Victor Palma Cayet",
+      "date": "1605",
+      "bibliotheque": "Internet Archive",
+      "cote": "chronologiesepte00caye",
+      "langue": "français",
+      "url": "https://archive.org/details/chronologiesepte00caye"
+    },
+    {
+      "titre": "Recueil des lettres missives de Henri IV, tome V (lettres des 15 et 22 juin et du 17 septembre 1602), éd. Berger de Xivrey",
+      "auteur": "Henri IV",
+      "date": "1602",
+      "bibliotheque": "Internet Archive",
+      "cote": "recueildeslettre05henr",
+      "langue": "français",
+      "url": "https://archive.org/details/recueildeslettre05henr"
+    },
+    {
+      "titre": "Les Historiettes, tome 1, « Le maréchal de Biron le fils »",
+      "auteur": "Gédéon Tallemant des Réaux",
+      "date": "à partir de 1657 (éd. 1834)",
+      "bibliotheque": "Wikisource",
+      "cote": "Les_Historiettes/Tome_1/3",
+      "langue": "français",
+      "url": "https://fr.wikisource.org/wiki/Les_Historiettes/Tome_1/3"
+    }
+  ],
+  "inconnus": [
+    {
+      "question": "Que contenaient les pièces originales du procès de Biron (interrogatoires, lettres à La Fin) ?",
+      "reponse": "Leur texte n'est pas connu directement. Mais le roi n'a pas fait condamner par cent vingt-sept juges le plus illustre de ses maréchaux sans preuves écrites solides. La Fin avait remis au chancelier des papiers nombreux, et les juges ont pu comparer ces lettres à l'écriture de Biron. Il est donc très probable que le dossier contenait bien des échanges avec la Savoie et l'Espagne, tels que le récit les décrit.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Biron a-t-il avoué ou nié devant ses juges ?",
+      "reponse": "Les deux versions peuvent être vraies à des moments différents. À son premier interrogatoire, en juin, quand il se croyait encore protégé, il a sans doute reconnu une partie des faits, comme les mémoires écrits de sa main. Un mois plus tard, devant ses juges, il recule, nie la plupart des accusations et se réfugie derrière le pardon obtenu à Lyon. Un homme que l'on juge pour sa vie change facilement de ligne de défense.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Les dialogues de Fontainebleau entre Henri IV et Biron sont-ils exacts ?",
+      "reponse": "Ils sont probablement authentiques pour le sens, mais pas mot pour mot. Ils reposent sur les dépositions de La Fin et de son secrétaire, qui connaissaient les faits, mais ils ont été arrangés par l'historien du roi, qui écrit pour glorifier la patience d'Henri IV. Les échanges sont donc vraisemblables sans être des procès-verbaux.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Qui a assisté à l'exécution de Biron, et comment connaît-on ses derniers instants ?",
+      "reponse": "Une cour de la Bastille remplie d'environ soixante-dix témoins choisis suffit pour que le récit circule vite à Paris. Un diariste qui n'y était pas a recueilli les relations de ces témoins, et leurs versions concordent sur l'essentiel : le bandeau arraché, les deux doigts entaillés, l'enterrement le soir même. Les détails mineurs ont pu varier d'une relation à l'autre.",
+      "nature": "deduction"
+    },
+    {
+      "question": "La prédiction du magicien et le bourreau de Dijon sont-ils vrais ?",
+      "reponse": "C'est très probablement une légende née après la mort de Biron. Une prédiction qui colle parfaitement à la fin d'un homme est typique des histoires qu'on compose a posteriori. Un bourreau venu de Dijon, qui est la ville de sa province de Bourgogne, donne à l'anecdote un air de coïncidence.",
+      "nature": "deduction"
+    },
+    {
+      "question": "Pourquoi le comte d'Auvergne est-il relâché, et que signifie la mort de Biron pour la monarchie ?",
+      "reponse": "Le roi cherche à marquer les esprits par un exemple unique. Frapper le plus illustre des chefs suffit, et épargner l'autre seigneur compromis montre sa mesure. Le lien avec la monarchie absolue de Richelieu et de Louis XIV est une lecture d'après : à son époque, Henri IV veut surtout empêcher qu'un grand seigneur redevienne un petit roi dans sa province.",
+      "nature": "deduction"
+    }
+  ],
+  "tweet": "🏛️ HISTOIRE | 1602 : le duc de Biron, maréchal de France et héros d'Henri IV, est accusé d'avoir comploté avec l'Espagne et la Savoie. Le roi lui offre son pardon jusqu'à minuit. Biron nie. Il est décapité à la Bastille le 31 juillet.",
+  "tweetEn": "🏛️ HISTORY | In 1602, the Duke of Biron, Marshal of France and Henry IV's star general, was caught plotting with Spain and Savoy. The king begged him to confess and offered a pardon until midnight. Biron refused. He was beheaded inside the Bastille on July 31.",
+  "tweetLong": "Dans toutes les grandes batailles, Henri IV a près de lui le même compagnon, Charles de Gontaut, duc de Biron, né vers 1562 dans le Périgord.\n\n━━━━━━━━━━\n\n1600 : LA CITADELLE REFUSÉE\n\nLa France sort de plus de trente ans de guerres civiles. Pendant la guerre de Savoie, Biron demande la citadelle de Bourg, et Henri IV refuse.\n\nSelon l'historien du roi, Palma Cayet, Biron envoie alors son agent La Fin à Turin, puis à Milan. Il épouserait la troisième fille du duc de Savoie, avec 500 000 écus de dot, et régnerait sur la Bourgogne.\n\n━━━━━━━━━━\n\n1601 : UN PREMIER PARDON\n\nÀ Lyon, Biron avoue une partie de l'affaire. Le roi lui pardonne, à condition qu'il n'y revienne plus. Il recommence presque aussitôt, selon Cayet, avec de nouveaux messagers.\n\n━━━━━━━━━━\n\nMARS 1602 : LA FIN PARLE\n\nBiron demande à La Fin de brûler ses papiers. La Fin fait l'inverse, remet au roi des preuves écrites en nombre et obtient son pardon.\n\n━━━━━━━━━━\n\nJUIN 1602 : LA DERNIÈRE CHANCE\n\nÀ Fontainebleau, Henri accueille Biron en lui disant : « Vous avez bien fait de venir, car autrement je vous allais quérir. » Biron nie tout. Vers minuit, le roi lui offre une dernière fois de tout oublier s'il avoue, et Biron refuse.\n\n━━━━━━━━━━\n\nLE PROCÈS\n\nLes pairs de France, convoqués, ne viennent pas. Personne ne veut juger un des siens. Le 29 juillet, cent vingt-sept juges le condamnent à mort.\n\n━━━━━━━━━━\n\nLE 31 JUILLET\n\nLe mercredi 31 juillet 1602, à la Bastille, Biron interrompt la lecture de l'arrêt : « Il n'est pas vray ! » Il règle ses dettes, confie ses frères à Sully et annonce qu'une jeune femme attend un enfant de lui. Vers midi, devant soixante-dix témoins, il se met à genoux devant le bourreau, à quarante ans. Il se bande les yeux, puis arrache le bandeau en criant qu'il veut encore voir le ciel, et il recommence trois fois de suite. Il refuse que le bourreau le touche. Le bourreau frappe pendant qu'il lui parle.\n\n━━━━━━━━━━\n\nCE QUE ÇA A CHANGÉ\n\nLe roi répète tout haut : « Cela est aussi vrai qu'il est vrai que Biron estoit traistre. » Le message est passé, même le plus glorieux soldat n'est pas au-dessus du roi, et c'est un pas vers la monarchie absolue.\n\n━━━━━━━━━━\n\nSources : Pierre de L'Estoile, Mémoires-journaux (1602) · Palma Cayet, Chronologie septénaire (1605) · Lettres missives d'Henri IV (1602) · Tallemant des Réaux, Historiettes (à partir de 1657).\nImage : Charles de Gontault, duc de Biron, gravure vers 1600, musée national du château de Pau (domaine public, via Gallica).",
+  "tweetLongEn": "In every great battle, Henry IV has the same comrade beside him, Charles de Gontaut, Duke of Biron, born around 1562 in Périgord.\n\n━━━━━━━━━━\n\n1600: A FORTRESS REFUSED\n\nFrance is emerging from more than thirty years of civil war. During the Savoy war, Biron asks for the citadel of Bourg. Henry says no.\n\nAccording to the royal historian Palma Cayet, Biron then sends his agent La Fin to Turin, then to Milan. Biron would marry the third daughter of the Duke of Savoy, with a 500,000-crown dowry, and rule Burgundy.\n\n━━━━━━━━━━\n\n1601: A FIRST PARDON\n\nAt Lyon, Biron confesses part of the affair. The king forgives him, on condition it never happens again. He goes back to plotting almost at once, according to Cayet.\n\n━━━━━━━━━━\n\nMARCH 1602: LA FIN SPEAKS\n\nBiron tells La Fin to burn his papers. La Fin does the opposite, hands the king written proof in quantity and wins his own pardon.\n\n━━━━━━━━━━\n\nJUNE 1602: ONE LAST CHANCE\n\nAt Fontainebleau, Henry greets Biron with the words: \"You did well to come, or I would have come to fetch you.\" Biron denies everything. Near midnight the king offers him one last chance to confess and be forgiven, and Biron refuses.\n\n━━━━━━━━━━\n\nTHE TRIAL\n\nThe peers of France, summoned, do not come. Nobody wants to judge one of their own. On July 29, 127 judges sentence him to death.\n\n━━━━━━━━━━\n\nJULY 31\n\nOn Wednesday, July 31, 1602, at the Bastille, Biron interrupts the reading of the sentence: \"It is not true!\" He settles his debts, entrusts his brothers to Sully, and announces that a young woman is expecting his child. Around noon, before seventy witnesses, he kneels before the executioner, at forty. He blindfolds himself, then tears the blindfold off, crying that he wants to see the sky again, and he does it three times. He refuses to let the executioner touch him. The executioner strikes while he is still speaking.\n\n━━━━━━━━━━\n\nWHAT IT CHANGED\n\nThe king repeats aloud: \"As true as it is that Biron was a traitor.\" The message lands, and not even France's most glorious soldier stands above the king. It is a step toward absolute monarchy.\n\n━━━━━━━━━━\n\nSources: Pierre de L'Estoile, Mémoires-journaux (1602) · Palma Cayet, Chronologie septénaire (1605) · Letters of Henry IV (1602) · Tallemant des Réaux, Historiettes (from 1657).\nImage: Charles de Gontault, Duke of Biron, engraving c. 1600, Musée national du château de Pau (public domain, via Gallica)."
 }

@@ -18,13 +18,13 @@
       "paragraphes": [
         "Le Centre canadien pour la cybersécurité a relayé le 11 décembre un guide mis à jour avec des agences de quatre pays partenaires. Un agent d’intelligence artificielle peut préparer une suite d’actions et utiliser des outils pour accomplir une tâche. Les auteurs conseillent de le mettre d’abord au travail sur des tâches peu risquées et sans données sensibles.",
         "Le guide s’adresse aux administrations, aux grandes organisations et aux exploitants de services essentiels. Il vise le moment où une équipe décide quels outils mettre à la portée de l’agent. Les droits donnés au départ fixent ce que le programme pourra consulter ou modifier.",
-        "Prenons une équipe qui veut résumer des documents publics. Elle peut donner à l’agent accès à ces textes et lui faire préparer un brouillon. Les mêmes droits n’ont pas à s’étendre aux dossiers des clients. Cet exemple illustre la portée limitée que propose le guide."
+        "Prenons une équipe qui veut résumer des documents publics. Elle peut donner à l’agent accès à ces textes et lui faire préparer un brouillon, sans que les mêmes droits s’étendent aux dossiers des clients."
       ]
     },
     {
       "titre": "Garder une décision humaine",
       "paragraphes": [
-        "Les agences préconisent l’accord d’une personne avant toute action difficile à annuler ou dont les effets peuvent être graves. Une équipe peut ainsi laisser un agent préparer une opération puis demander à un responsable de valider son exécution. Le programme accomplit la tâche prévue dans les limites des droits qui lui ont été donnés.",
+        "Les agences préconisent l’accord d’une personne avant toute action difficile à annuler ou dont les effets peuvent être graves. Une équipe peut ainsi laisser un agent préparer une opération, puis demander à un responsable de valider son exécution. Pour le reste, le programme travaille dans les limites des droits qui lui ont été donnés.",
         "Il faut savoir ce que l’agent va faire. Les auteurs demandent aussi de définir qui répond de son usage dans l’organisation. Les équipes doivent pouvoir suivre ses actions pour comprendre ce qui s’est passé si un résultat les surprend.",
         "Le contrôle des droits doit se poursuivre après la mise en service. Les agences invitent à surveiller et à vérifier l’activité de l’agent. Elles recommandent aussi de prévoir comment contenir un incident et remettre les systèmes en état."
       ]
@@ -34,7 +34,7 @@
       "paragraphes": [
         "Avant de confier davantage de travail à un agent, le document recommande de l’essayer et de chercher les écarts entre le comportement attendu et celui qui est observé. Le déploiement peut ensuite avancer par étapes. Chaque étape donne à l’organisation l’occasion de revoir ses droits d’accès et les contrôles en place.",
         "L’agence australienne a ajouté des précisions sur l’ensemble d’outils qui encadrent l’agent et permettent de suivre son travail. Elle demande de prévoir plusieurs protections. Si l’une d’elles échoue, une autre peut encore limiter les effets d’une action imprévue.",
-        "Pour les responsables de service, le choix se pose avant de mettre un agent au travail. Ils peuvent décider qui autorise les actions, quels outils seront ouverts et comment leur équipe reprendra la main. Les agences placent la capacité d’arrêter ou de corriger une action parmi les critères à examiner. Ce choix peut aussi servir lors des essais. L’équipe peut alors vérifier qu’une action lancée par erreur peut être interrompue et que le service peut reprendre."
+        "Pour les responsables de service, le choix se pose avant de mettre un agent au travail. Ils peuvent décider qui autorise les actions, quels outils seront ouverts et comment leur équipe reprendra la main. Les agences placent la capacité d’arrêter ou de corriger une action parmi les critères à examiner. Les essais permettent aussi de vérifier qu’une action lancée par erreur peut être interrompue et que le service peut reprendre."
       ]
     },
     {
